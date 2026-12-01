@@ -107,10 +107,10 @@ ECHO_HELPER = Path(__file__).resolve().parent / "php_echo_statements.php"
 # Only functions whose return value is safe to print where it is printed. esc_sql(), esc_like() and esc_url_raw() are
 # NOT output escapers (they protect SQL or a stored URL, and leave HTML intact); wp_json_encode() and do_shortcode()
 # are not either. Anything not listed here is judged unescaped and needs an escaper or a justified phpcs:ignore.
-SAFE_CALL = re.compile(r"^(?:esc_html|esc_attr|esc_url|esc_js|esc_textarea|esc_xml|esc_html__|esc_attr__|esc_html_x"
+SAFE_CALL = re.compile(r"^\\?(?:esc_html|esc_attr|esc_url|esc_js|esc_textarea|esc_xml|esc_html__|esc_attr__|esc_html_x"
                        r"|esc_attr_x|wp_kses|wp_kses_post|wp_kses_data|absint|intval|floatval|number_format_i18n"
                        r"|wc_price|theme2exsel_core_render_field|get_submit_button|submit_button|wp_nonce_field"
-                       r"|settings_fields|checked|selected|disabled)\s*(?=\()")
+                       r"|settings_fields|checked|selected|disabled)\s*(?=\()", re.I)  # PHP function names are case-insensitive
 CAST = re.compile(r"^\(\s*(?:int|integer|float|double|bool|boolean)\s*\)\s*")
 OPERAND = re.compile(r"\$[A-Za-z_\x7f-\U0010ffff][\w\x7f-\U0010ffff]*(?:\[[^\[\]]*\]|->[A-Za-z_\x7f-\U0010ffff][\w\x7f-\U0010ffff]*)*")
 
@@ -310,6 +310,8 @@ ECHO_FIXTURES = {
     # PHP's tokenizer decides what a string interpolates: heredocs, ${x}, backticks (Codex pass 7)
     "echo <<<EOT\nHello $name\nEOT;": True, "echo <<<EOT\nplain text\nEOT;": False, 'echo "a ${x} b";': True,
     "echo `ls $d`;": True, "echo <<<'EOT'\nHello $name\nEOT;": False,
+    # function names are case-insensitive and may be fully qualified (Codex pass 8)
+    "echo ESC_HTML( $x );": False, "echo \\esc_html( $x );": False, "echo Esc_Sql( $x );": True,
     # PHP names may start with a byte from 0x7f up (Codex pass 7)
     'echo "$©";': True, 'echo "a {$é}";': True, 'echo "cost $5";': False, "echo (int) $©;": False,
     "echo 'it\\'s' . esc_html( $x );": False, "echo \"a\" ? 'x' : 'y';": False,
