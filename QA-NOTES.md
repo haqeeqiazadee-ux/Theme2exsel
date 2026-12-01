@@ -137,8 +137,11 @@ row: 7bc21ef.
     case (`ECHO`), `echo(`, `print`, `<?=`, multi-line statements and comments are read as PHP reads them, while
     `print_r`, `->echo()` and the text "Print / save" in HTML are not statements. The gate fails if the tokenizer
     cannot run.
+  - a call counts as an output escaper only from an explicit list (`esc_html`, `esc_attr`, `esc_url`, `esc_js`, ...);
+    `esc_sql`, `esc_like`, `esc_url_raw`, `wp_json_encode` and `do_shortcode` are not, so the two plain-text email lines
+    that print `esc_url_raw()` carry a justified `phpcs:ignore` (text/plain body, no HTML context).
 
-  Its 53 fixtures run on every packaging run (`--self-test` runs them alone). They must flag `echo "$x"`,
+  Its 59 fixtures run on every packaging run (`--self-test` runs them alone). They must flag `echo "$x"`,
   `echo "a" . $x` and `echo esc_html($a), "$x"`, and must not flag `echo 'literal'` or `echo esc_html($x)`.
 - Closure passes: pass 1 and pass 2 each returned OPEN on a narrower case (no installer provenance and the `"\$x"`
   escape; then the time-window provenance and comma-separated echo arguments). Each was fixed in the code above.

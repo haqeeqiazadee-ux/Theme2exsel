@@ -104,9 +104,13 @@ def theme_version(style: Path) -> str:
 # strings, comments, inline HTML and multi-line statements are read exactly as PHP reads them.
 ECHO_HELPER = Path(__file__).resolve().parent / "php_echo_statements.php"
 # Calls whose output is escaped (or is markup WordPress builds safely); a part of an echo that starts with one is safe.
-SAFE_CALL = re.compile(r"^(?:esc_[a-z_]+|wp_kses(?:_post|_data)?|wp_json_encode|absint|intval|floatval"
-                       r"|number_format_i18n|wc_price|theme2exsel_core_render_field|get_submit_button|submit_button"
-                       r"|wp_nonce_field|settings_fields|do_shortcode|checked|selected|disabled)\s*(?=\()")
+# Only functions whose return value is safe to print where it is printed. esc_sql(), esc_like() and esc_url_raw() are
+# NOT output escapers (they protect SQL or a stored URL, and leave HTML intact); wp_json_encode() and do_shortcode()
+# are not either. Anything not listed here is judged unescaped and needs an escaper or a justified phpcs:ignore.
+SAFE_CALL = re.compile(r"^(?:esc_html|esc_attr|esc_url|esc_js|esc_textarea|esc_xml|esc_html__|esc_attr__|esc_html_x"
+                       r"|esc_attr_x|wp_kses|wp_kses_post|wp_kses_data|absint|intval|floatval|number_format_i18n"
+                       r"|wc_price|theme2exsel_core_render_field|get_submit_button|submit_button|wp_nonce_field"
+                       r"|settings_fields|checked|selected|disabled)\s*(?=\()")
 CAST = re.compile(r"^\(\s*(?:int|integer|float|double|bool|boolean)\s*\)\s*")
 OPERAND = re.compile(r"\$[A-Za-z_]\w*(?:\[[^\[\]]*\]|->[A-Za-z_]\w*)*")
 
@@ -294,6 +298,9 @@ ECHO_FIXTURES = {
     'ECHO "$x";': True, 'Echo("a" . $x);': True, 'PRINT $x;': True, "echo 'a' .\n    $x;": True,
     "echo 'a' . /* note: $x */ esc_html( $y );": False, "echo esc_html(\n    $x\n);": False,
     "<?php esc_html_e( 'Print / save' ); ?> Print $x; echo: $y <?php": False,
+    # only real output escapers are safe: esc_sql / esc_like / esc_url_raw leave HTML intact (Codex pass 6)
+    "echo esc_sql( $x );": True, "echo esc_like( $x );": True, "echo esc_url_raw( $x );": True,
+    "echo wp_json_encode( $x );": True, "echo do_shortcode( $x );": True, "echo esc_html__( 'a', 'b' );": False,
     "echo 'it\\'s' . esc_html( $x );": False, "echo \"a\" ? 'x' : 'y';": False,
 }
 
