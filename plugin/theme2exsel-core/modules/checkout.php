@@ -56,17 +56,35 @@ if ( ! function_exists( 'theme2exsel_core_paying_real_order' ) ) {
 		// The request itself must be the order-pay route for this very order, judged from the URL so it holds
 		// before the 'wp' action too (classic add-to-cart and checkout run on wp_loaded). Basket and checkout
 		// actions never ride along.
+		// No AJAX (admin-ajax or wc-ajax), REST, admin or cron request is ever the order-pay page, and no basket,
+		// checkout or other action may ride along.
 		// phpcs:disable WordPress.Security.NonceVerification -- read-only routing check.
-		if ( isset( $_REQUEST['add-to-cart'] ) || isset( $_POST['woocommerce-process-checkout-nonce'] ) || isset( $_GET['wc-ajax'] ) ) {
+		if ( wp_doing_ajax() || is_admin() || wp_doing_cron() || ( defined( 'REST_REQUEST' ) && REST_REQUEST )
+			|| isset( $_GET['wc-ajax'] ) || isset( $_GET['rest_route'] ) || isset( $_REQUEST['action'] )
+			|| isset( $_REQUEST['add-to-cart'] ) || isset( $_POST['woocommerce-process-checkout-nonce'] ) ) {
 			return false;
 		}
-		$endpoint = (string) get_option( 'woocommerce_checkout_order_pay_endpoint', 'order-pay' );
-		$on_route = isset( $_GET[ $endpoint ] ) && (int) $_GET[ $endpoint ] === $order_id;
-		// phpcs:enable
-		if ( ! $on_route ) {
-			$path     = (string) wp_parse_url( isset( $_SERVER['REQUEST_URI'] ) ? esc_url_raw( wp_unslash( $_SERVER['REQUEST_URI'] ) ) : '', PHP_URL_PATH );
-			$on_route = '' !== $endpoint && (bool) preg_match( '#/' . preg_quote( $endpoint, '#' ) . '/' . $order_id . '/?$#', $path );
+		$path = (string) wp_parse_url( isset( $_SERVER['REQUEST_URI'] ) ? esc_url_raw( wp_unslash( $_SERVER['REQUEST_URI'] ) ) : '', PHP_URL_PATH );
+		if ( function_exists( 'rest_get_url_prefix' ) && false !== strpos( $path, '/' . rest_get_url_prefix() . '/' ) ) {
+			return false;
 		}
+		$endpoint    = (string) get_option( 'woocommerce_checkout_order_pay_endpoint', 'order-pay' );
+		$checkout_id = function_exists( 'wc_get_page_id' ) ? (int) wc_get_page_id( 'checkout' ) : 0;
+		if ( '' === $endpoint || $checkout_id <= 0 ) {
+			return false;
+		}
+		// Pretty permalinks: exactly <checkout page path>/<endpoint>/<order id>/.
+		$checkout_path = (string) wp_parse_url( (string) get_permalink( $checkout_id ), PHP_URL_PATH );
+		$on_route      = '' !== $checkout_path && (bool) preg_match(
+			'#^' . preg_quote( untrailingslashit( $checkout_path ), '#' ) . '/' . preg_quote( $endpoint, '#' ) . '/' . $order_id . '/?$#',
+			$path
+		);
+		// Plain permalinks: the checkout page by id with the endpoint query variable naming this order.
+		if ( ! $on_route && isset( $_GET['page_id'], $_GET[ $endpoint ] ) ) {
+			$on_route = (int) $_GET['page_id'] === $checkout_id && (int) $_GET[ $endpoint ] === $order_id
+				&& (bool) preg_match( '#^/(?:index\.php)?$#', $path );
+		}
+		// phpcs:enable
 		if ( ! $on_route ) {
 			return false;
 		}
@@ -832,6 +850,24 @@ if ( theme2exsel_core_enabled( 'pricing' ) && ! function_exists( 'theme2exsel_co
 		return $response;
 	}
 	add_filter( 'rest_request_before_callbacks', 'theme2exsel_core_pricing_store_api_filters', 1, 3 );
+
+	/**
+	 * Variation data (the variation form, and the wc-ajax / admin-ajax get_variation lookups) carries its own
+	 * numeric prices and price HTML: removed whenever the buying model hides prices from this visitor.
+	 *
+	 * @param array $data Variation data.
+	 * @return array
+	 */
+	function theme2exsel_core_pricing_variation_data( $data ) {
+		if ( ! is_array( $data ) || theme2exsel_core_pricing_visible() ) {
+			return $data;
+		}
+		foreach ( array( 'display_price', 'display_regular_price', 'price_html' ) as $field ) {
+			unset( $data[ $field ] );
+		}
+		return $data;
+	}
+	add_filter( 'woocommerce_available_variation', 'theme2exsel_core_pricing_variation_data', 99 );
 
 	/*
 	 * Guest buying for priced items. The theme asks through its theme2exsel_guest_can_buy filter; its function is
