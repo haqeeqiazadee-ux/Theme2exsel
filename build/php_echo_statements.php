@@ -35,6 +35,7 @@ function t2x_render( $tokens, $count, $from, $stop_at_semicolon, $call_mode ) {
 		if ( '' !== $open ) {
 			$k       = $j + 1;
 			$text    = is_array( $x ) ? $x[1] : $x;
+			$body    = '';
 			$has_var = false;
 			for ( ; $k < $count; $k++ ) {
 				$y = $tokens[ $k ];
@@ -42,12 +43,15 @@ function t2x_render( $tokens, $count, $from, $stop_at_semicolon, $call_mode ) {
 					$has_var = true;
 				}
 				$text .= is_array( $y ) ? $y[1] : $y;
+				if ( is_array( $y ) && T_ENCAPSED_AND_WHITESPACE === $y[0] ) {
+					$body .= $y[1];
+				}
 				if ( 'heredoc' === $open ? ( is_array( $y ) && T_END_HEREDOC === $y[0] ) : ( ! is_array( $y ) && $y === $open ) ) {
 					break;
 				}
 			}
 			// A backtick string runs a shell command whatever it contains, so it always counts as interpolating.
-			$expr .= ( $has_var || '`' === $open ) ? '"{$__interpolated__}"' : ( 'heredoc' === $open ? '""' : $text );
+			$expr .= ( $has_var || '`' === $open ) ? '"{$__interpolated__}"' : ( 'heredoc' === $open ? "'" . addcslashes( $body, "'\\" ) . "'" : $text );
 			$j     = $k;
 			continue;
 		}

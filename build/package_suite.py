@@ -225,8 +225,8 @@ def allowed_html_ok(arg: str) -> bool:
     attribute or a javascript: scheme. A policy that is not written out (self::svg_tags(), a variable) is the
     developer's own and is not analysed."""
     arg = arg.strip()
-    if not re.match(r"^(?:\\?array\s*\(|\[)", arg, re.I):
-        return True
+    if not re.search(r"\\?array\s*\(|\[", arg, re.I):
+        return True  # a call or a variable: the developer's own policy, not analysed
     if re.search(r"""['"]on[a-z]+['"]|javascript:""", arg, re.I) or "\\" in arg:
         return False
     skeleton = re.sub(r"'[^']*'|\"[^\"$]*\"", "S", arg)
@@ -679,6 +679,12 @@ ECHO_FIXTURES = {
     "\\var_dump( $x );": True, "\\readfile( $x );": True, "\\passthru( $x );": True, "\\vprintf( '%s', array( $x ) );": True,
     "$debug = print_r( $x, true );": False, "$debug = var_export( $x, true );": False,
     "echo esc_html( print_r( $x, true ) );": False, "$d = print_r( $x, $return );": True, "$d = print_r( $x, false );": True,
+    # Codex pass 25: a parenthesised static policy is still static; a heredoc / nowdoc sprintf format is read
+    "echo wp_kses( $x, ( [ 'a' => [ 'onclick' => true ] ] ) );": True, "echo wp_kses( $x, ( [ 'a' => [ 'href' => true ] ] ) );": False,
+    "echo wp_kses( $x, $policy['a'] );": True, "echo wp_kses( $x, self::policy() );": False,
+    "echo sprintf( <<<'FMT'\n%s\nFMT, $x );": True, "echo sprintf( <<<FMT\n%s\nFMT, $x );": True,
+    "echo sprintf( <<<'FMT'\n%d\nFMT, $x );": False, "echo sprintf( <<<'FMT'\n%s\nFMT, esc_html( $x ) );": False,
+    "echo sprintf( <<<FMT\n%s $x\nFMT, esc_html( $x ) );": True,
     # Codex pass 24: flags and static policies are read strictly
     "echo htmlspecialchars( $x, ENT_QUOTES & 0 );": True, "echo htmlentities( $x, ENT_QUOTES ^ ENT_QUOTES );": True,
     "echo htmlspecialchars( $x, ENT_QUOTES | ENT_HTML5, 'UTF-8' );": False, "echo htmlspecialchars( $x, \\ENT_QUOTES );": False,
