@@ -53,6 +53,23 @@ if ( ! function_exists( 'theme2exsel_core_paying_real_order' ) ) {
 		if ( ! $order || ! hash_equals( (string) $order->get_order_key(), $key ) || ! $order->needs_payment() ) {
 			return false;
 		}
+		// The request itself must be the order-pay route for this very order, judged from the URL so it holds
+		// before the 'wp' action too (classic add-to-cart and checkout run on wp_loaded). Basket and checkout
+		// actions never ride along.
+		// phpcs:disable WordPress.Security.NonceVerification -- read-only routing check.
+		if ( isset( $_REQUEST['add-to-cart'] ) || isset( $_POST['woocommerce-process-checkout-nonce'] ) || isset( $_GET['wc-ajax'] ) ) {
+			return false;
+		}
+		$endpoint = (string) get_option( 'woocommerce_checkout_order_pay_endpoint', 'order-pay' );
+		$on_route = isset( $_GET[ $endpoint ] ) && (int) $_GET[ $endpoint ] === $order_id;
+		// phpcs:enable
+		if ( ! $on_route ) {
+			$path     = (string) wp_parse_url( isset( $_SERVER['REQUEST_URI'] ) ? esc_url_raw( wp_unslash( $_SERVER['REQUEST_URI'] ) ) : '', PHP_URL_PATH );
+			$on_route = '' !== $endpoint && (bool) preg_match( '#/' . preg_quote( $endpoint, '#' ) . '/' . $order_id . '/?$#', $path );
+		}
+		if ( ! $on_route ) {
+			return false;
+		}
 		return ! did_action( 'wp' ) || ! function_exists( 'is_wc_endpoint_url' ) || is_wc_endpoint_url( 'order-pay' );
 	}
 }
@@ -763,17 +780,24 @@ if ( theme2exsel_core_enabled( 'pricing' ) && ! function_exists( 'theme2exsel_co
 			|| theme2exsel_core_pricing_visible() ) {
 			return $response;
 		}
-		$strip = static function ( $item ) {
+		$fields = array( 'prices', 'price_html', 'on_sale', 'price_range' );
+		$strip  = static function ( $item ) use ( $fields ) {
+			if ( is_object( $item ) ) {
+				$item = json_decode( (string) wp_json_encode( $item ), true );
+			}
 			if ( is_array( $item ) ) {
-				foreach ( array( 'prices', 'price_html', 'on_sale' ) as $field ) {
+				foreach ( $fields as $field ) {
 					unset( $item[ $field ] );
 				}
 			}
 			return $item;
 		};
 		$data = $response->get_data();
-		if ( is_array( $data ) && array_key_exists( 'id', $data ) ) {
-			$data = $strip( $data );
+		if ( is_object( $data ) ) {
+			$data = json_decode( (string) wp_json_encode( $data ), true );
+		}
+		if ( is_array( $data ) && ( array_key_exists( 'id', $data ) || array_key_exists( 'price_range', $data ) || array_key_exists( 'attribute_counts', $data ) ) ) {
+			$data = $strip( $data ); // One product, or collection-data (price_range).
 		} elseif ( is_array( $data ) ) {
 			$data = array_map( $strip, $data );
 		}
@@ -782,6 +806,32 @@ if ( theme2exsel_core_enabled( 'pricing' ) && ! function_exists( 'theme2exsel_co
 		return $response;
 	}
 	add_filter( 'rest_request_after_callbacks', 'theme2exsel_core_pricing_store_api_prices', 99, 3 );
+
+	/**
+	 * While prices are hidden, price-based filtering and sorting on the Store API product endpoints is switched
+	 * off too, so prices cannot be inferred by bisecting min_price / max_price or ordering by price.
+	 *
+	 * @param mixed           $response Response so far.
+	 * @param array           $handler  Handler.
+	 * @param WP_REST_Request $request  Request.
+	 * @return mixed
+	 */
+	function theme2exsel_core_pricing_store_api_filters( $response, $handler, $request ) {
+		if ( ! $request instanceof WP_REST_Request || theme2exsel_core_pricing_visible()
+			|| ! preg_match( '#^/wc/store/(?:(?:v[0-9]+|__experimental)/)?products(?:/|$)#i', $request->get_route() ) ) {
+			return $response;
+		}
+		foreach ( array( 'min_price', 'max_price', 'calculate_price_range' ) as $param ) {
+			if ( null !== $request->get_param( $param ) ) {
+				$request->set_param( $param, null );
+			}
+		}
+		if ( in_array( strtolower( (string) $request->get_param( 'orderby' ) ), array( 'price', 'price-desc' ), true ) ) {
+			$request->set_param( 'orderby', 'date' );
+		}
+		return $response;
+	}
+	add_filter( 'rest_request_before_callbacks', 'theme2exsel_core_pricing_store_api_filters', 1, 3 );
 
 	/*
 	 * Guest buying for priced items. The theme asks through its theme2exsel_guest_can_buy filter; its function is
