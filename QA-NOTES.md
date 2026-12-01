@@ -15,7 +15,7 @@
 | 8 | 3fed649 | REJECT | 3 P2 probe; no plugin findings |
 | 9 | a7cc87e | REJECT | 4 P2 probe; no plugin findings |
 | 10 | e79cded | REJECT | 3 P2 probe; no plugin findings |
-| 11 | f53370a | pending | split verdicts (below) |
+| 11 | c63c5ac (code = f53370a) | plugin ACCEPT, probe ACCEPT | 1 P3 probe (follow-up list) |
 
 ## Controller ruling, 1 December 2026 — split verdicts from round 11
 
@@ -32,4 +32,6 @@ three straight rounds (8, 9, 10) and every finding since round 8 was on the test
 
 ## Probe follow-up list (P3)
 
-(filled from round 11 onward)
+- Y1 (round 11, P3): exponent notation glued to a currency code (`GBP7.3147e2`, `7.3147e2GBP`) is not matched; Codex
+  identified no WordPress / WooCommerce / plugin / theme code path that emits it. Fix: currency-aware boundaries on the
+  exponent matcher plus combined fixtures.
