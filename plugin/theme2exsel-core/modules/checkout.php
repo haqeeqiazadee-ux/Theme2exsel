@@ -79,10 +79,12 @@ if ( ! function_exists( 'theme2exsel_core_paying_real_order' ) ) {
 			'#^' . preg_quote( untrailingslashit( $checkout_path ), '#' ) . '/' . preg_quote( $endpoint, '#' ) . '/' . $order_id . '/?$#',
 			$path
 		);
-		// Plain permalinks: the checkout page by id with the endpoint query variable naming this order.
+		// Plain permalinks: the checkout page by id with the endpoint query variable naming this order, on the
+		// install's own front controller (the site may live in a subdirectory: /shop/ or /shop/index.php).
 		if ( ! $on_route && isset( $_GET['page_id'], $_GET[ $endpoint ] ) ) {
-			$on_route = (int) $_GET['page_id'] === $checkout_id && (int) $_GET[ $endpoint ] === $order_id
-				&& (bool) preg_match( '#^/(?:index\.php)?$#', $path );
+			$home_path = trailingslashit( (string) wp_parse_url( home_url( '/' ), PHP_URL_PATH ) );
+			$on_route  = (int) $_GET['page_id'] === $checkout_id && (int) $_GET[ $endpoint ] === $order_id
+				&& ( $path === $home_path || $path === $home_path . 'index.php' );
 		}
 		// phpcs:enable
 		if ( ! $on_route ) {
@@ -868,6 +870,66 @@ if ( theme2exsel_core_enabled( 'pricing' ) && ! function_exists( 'theme2exsel_co
 		return $data;
 	}
 	add_filter( 'woocommerce_available_variation', 'theme2exsel_core_pricing_variation_data', 99 );
+
+	/*
+	 * Theme-independent hiding (Codex T1). Whatever theme is active, WooCommerce's own price HTML (product pages,
+	 * archives, widgets, blocks that use it) and the Product structured-data offers carry no price while the
+	 * buying model hides prices. theme2exsel renders its own price component, so these filters never change it.
+	 */
+
+	/**
+	 * The text shown where WooCommerce would print a hidden price.
+	 *
+	 * @return string HTML.
+	 */
+	function theme2exsel_core_pricing_hidden_label() {
+		$text = ( 'login' === theme2exsel_core_pricing_model() && ! is_user_logged_in() )
+			? __( 'Sign in to see prices', 'theme2exsel-core' )
+			: __( 'Price on enquiry', 'theme2exsel-core' );
+		return '<span class="t2xc-price-hidden">' . esc_html( (string) apply_filters( 'theme2exsel_core_hidden_price_text', $text ) ) . '</span>';
+	}
+
+	/**
+	 * WooCommerce price HTML while prices are hidden.
+	 *
+	 * @param string $html Price HTML.
+	 * @return string
+	 */
+	function theme2exsel_core_pricing_price_html( $html ) {
+		if ( theme2exsel_core_pricing_visible() || ( is_admin() && ! wp_doing_ajax() ) ) {
+			return $html;
+		}
+		return theme2exsel_core_pricing_hidden_label();
+	}
+	add_filter( 'woocommerce_get_price_html', 'theme2exsel_core_pricing_price_html', 999 );
+	add_filter( 'woocommerce_get_variation_price_html', 'theme2exsel_core_pricing_price_html', 999 );
+
+	/**
+	 * Product structured data while prices are hidden: no offers (and so no price, priceSpecification or
+	 * aggregate offer range) reach the page.
+	 *
+	 * @param array $markup Product markup.
+	 * @return array
+	 */
+	function theme2exsel_core_pricing_structured_data( $markup ) {
+		if ( ! is_array( $markup ) || theme2exsel_core_pricing_visible() ) {
+			return $markup;
+		}
+		unset( $markup['offers'] );
+		return $markup;
+	}
+	add_filter( 'woocommerce_structured_data_product', 'theme2exsel_core_pricing_structured_data', 999 );
+
+	/**
+	 * Same for the single-offer hook, in case another plugin assembles offers on its own.
+	 *
+	 * @param array $offer Offer markup.
+	 * @return array
+	 */
+	function theme2exsel_core_pricing_structured_offer( $offer ) {
+		return theme2exsel_core_pricing_visible() ? $offer : array();
+	}
+	add_filter( 'woocommerce_structured_data_product_offer', 'theme2exsel_core_pricing_structured_offer', 999 );
 
 	/*
 	 * Guest buying for priced items. The theme asks through its theme2exsel_guest_can_buy filter; its function is

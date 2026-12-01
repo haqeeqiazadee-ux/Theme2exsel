@@ -1,0 +1,275 @@
+"""Regression probes for the buying-model guards (Codex Q2/Q3, R1/R2, S1/S2, T1/T2), run against real WooCommerce.
+
+Needs the site e2e_fresh_site.py built (default S:/q/t2x-envato-work/e2e). For each theme (theme2exsel child, and a
+plain non-theme2exsel probe theme that uses WooCommerce's own templates) and each hidden-price state (price on
+enquiry; prices after sign-in, signed out) it checks that no price leaks and no basket write gets through, then
+checks the public-mode control shows prices. A copy of the site served from a subdirectory with plain permalinks
+checks the order-pay route (T2). Writes <work>/probe_report.json; one receipt line; exit 1 on any failure.
+"""
+from __future__ import annotations
+
+import argparse
+import http.cookiejar
+import json
+import os
+import re
+import shutil
+import socket
+import subprocess
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PHP = "C:/Users/PC/AppData/Local/Microsoft/WinGet/Packages/PHP.PHP.8.3_Microsoft.Winget.Source_8wekyb3d8bbwe/php.exe"
+WPCLI = "S:/q/t2x-envato-work/wp/wp-cli.phar"
+PRICE = "8.50"          # demo product T2X-DEMO-001 regular price
+VAR_PRICE = "19.99"     # probe variation price
+PROBE_THEME = {
+    "style.css": "/*\nTheme Name: t2x probe plain\nVersion: 1.0\nText Domain: t2x-probe-plain\n*/\n",
+    "functions.php": "<?php\nadd_action( 'after_setup_theme', function () { add_theme_support( 'woocommerce' ); add_theme_support( 'title-tag' ); } );\n",
+    "index.php": "<?php\n?><!doctype html><html><head><?php wp_head(); ?></head><body <?php body_class(); ?>>\n"
+                 "<?php if ( function_exists( 'is_woocommerce' ) && is_woocommerce() ) { woocommerce_content(); } else { while ( have_posts() ) { the_post(); the_content(); } } ?>\n"
+                 "<?php wp_footer(); ?></body></html>\n",
+}
+
+
+class Site:
+    def __init__(self, root: Path, url: str, port: int, home_path: str = ""):
+        self.root, self.url, self.port, self.home_path = root, url, port, home_path
+        self.ini = root / "php.ini"
+        self.env = dict(os.environ, WP_CLI_PHP=PHP, WP_CLI_PHP_ARGS=f"-c {self.ini.as_posix()}")
+        self.server = None
+
+    def wp(self, *args: str) -> str:
+        r = subprocess.run([PHP, "-c", str(self.ini), WPCLI, f"--path={(self.root / 'site').as_posix()}", *args],
+                           capture_output=True, env=self.env, timeout=600)
+        return (r.stdout + r.stderr).decode("utf-8", "replace").strip()
+
+    def php_eval(self, code: str) -> str:
+        out = self.wp("eval", code)
+        return out.splitlines()[-1] if out else ""
+
+    def start(self, docroot: Path, router: Path) -> None:
+        self.server = subprocess.Popen([PHP, "-c", str(self.ini), "-S", f"127.0.0.1:{self.port}", "-t", str(docroot), str(router)],
+                                       stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        end = time.time() + 30
+        while time.time() < end:
+            with socket.socket() as s:
+                if s.connect_ex(("127.0.0.1", self.port)) == 0:
+                    return
+            time.sleep(0.5)
+        raise SystemExit(f"server on {self.port} did not start")
+
+    def stop(self) -> None:
+        if self.server:
+            self.server.terminate()
+            self.server.wait(timeout=20)
+
+
+def fetch(url: str, data: dict | None = None, jar=None) -> tuple[int, str]:
+    op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar if jar is not None else http.cookiejar.CookieJar()))
+    body = urllib.parse.urlencode(data).encode() if data is not None else None
+    try:
+        with op.open(urllib.request.Request(url, data=body, headers={"User-Agent": "t2x-probe"}), timeout=120) as r:
+            return r.status, r.read().decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        return e.code, e.read().decode("utf-8", "replace")
+
+
+def ld_offers(html: str) -> bool:
+    for block in re.findall(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', html, re.S):
+        if '"offers"' in block or '"price"' in block or '"lowPrice"' in block:
+            return True
+    return False
+
+
+def setup(site: Site) -> dict:
+    theme_dir = site.root / "site" / "wp-content" / "themes" / "t2x-probe-plain"
+    theme_dir.mkdir(parents=True, exist_ok=True)
+    for name, body in PROBE_THEME.items():
+        (theme_dir / name).write_text(body, encoding="utf-8", newline="\n")
+    ids = json.loads(site.php_eval(r'''
+$vp = get_page_by_path( "t2x-probe-tee", OBJECT, "product" );
+if ( ! $vp ) {
+	$p = new WC_Product_Variable(); $p->set_name( "Probe Tee" ); $p->set_slug( "t2x-probe-tee" ); $p->set_status( "publish" );
+	$a = new WC_Product_Attribute(); $a->set_name( "Size" ); $a->set_options( array( "S", "M" ) ); $a->set_visible( true ); $a->set_variation( true );
+	$p->set_attributes( array( $a ) ); $pid = $p->save();
+	$v = new WC_Product_Variation(); $v->set_parent_id( $pid ); $v->set_attributes( array( "size" => "S" ) ); $v->set_regular_price( "19.99" ); $v->set_status( "publish" ); $v->save();
+	$vp = get_post( $pid );
+}
+$s = wc_get_product_id_by_sku( "T2X-DEMO-001" );
+$o = wc_create_order(); $o->add_product( wc_get_product( $s ), 1 ); $o->calculate_totals(); $o->set_status( "pending" ); $o->save();
+echo wp_json_encode( array( "var" => $vp->ID, "pid" => $s, "oid" => $o->get_id(), "key" => $o->get_order_key(),
+	"plink" => wp_make_link_relative( get_permalink( $s ) ), "checkout" => wc_get_page_id( "checkout" ) ) );
+'''))
+    return ids
+
+
+def set_state(site: Site, theme: str, model: str) -> None:
+    site.wp("theme", "activate", theme)
+    site.php_eval(f'$o = get_option( "t2xc_pricing", array() ); $o["model"] = "{model}"; update_option( "t2xc_pricing", $o ); echo 1;')
+
+
+def basket_has(site_url: str, jar) -> bool:
+    _, html = fetch(site_url + "/?wc-ajax=get_refreshed_fragments", {}, jar)
+    return "Stoneware Mug" in html or "T2X-DEMO-001" in html
+
+
+def probe_hidden(base: str, ids: dict, checks: list, label: str) -> None:
+    def add(name, ok, detail=""):
+        checks.append({"case": f"{label}:{name}", "ok": bool(ok), "detail": detail})
+
+    _, body = fetch(f"{base}/wp-json/wc/store/v1/products?per_page=50")
+    add("storeapi_products_no_prices", '"prices"' not in body and PRICE.replace(".", "") not in body and VAR_PRICE.replace(".", "") not in body)
+    _, body = fetch(f"{base}/wp-json/wc/store/v1/products/collection-data?calculate_price_range=true")
+    add("storeapi_collection_no_range", "price_range" not in body or '"price_range":null' in body)
+    _, a = fetch(f"{base}/wp-json/wc/store/v1/products?per_page=50&min_price=200000")
+    _, b = fetch(f"{base}/wp-json/wc/store/v1/products?per_page=50")
+    add("storeapi_min_price_ignored", a.count('"id":') == b.count('"id":'))
+    _, body = fetch(f"{base}/wp-json/wc/store/v1/products/{ids['var']}")
+    add("storeapi_single_no_prices", '"prices"' not in body)
+    for ajax in (f"{base}/?wc-ajax=get_variation", f"{base}/wp-admin/admin-ajax.php"):
+        data = {"product_id": ids["var"], "attribute_size": "S"}
+        if "admin-ajax" in ajax:
+            data["action"] = "woocommerce_get_variation"
+        _, body = fetch(ajax, data)
+        add(f"variation_no_price[{ 'admin' if 'admin' in ajax else 'wc' }]", '"variation_id"' in body and "display_price" not in body and VAR_PRICE not in body, body[:120])
+    _, html = fetch(base + ids["plink"])
+    add("product_page_no_price", PRICE not in html, "")
+    add("product_page_no_ld_offers", not ld_offers(html))
+    _, html = fetch(f"{base}/shop/" if "?" not in base else base)
+    add("shop_no_price", PRICE not in html)
+    jar = http.cookiejar.CookieJar()
+    fetch(f"{base}/?add-to-cart={ids['pid']}", None, jar)
+    add("add_to_cart_refused", not basket_has(base, jar))
+    jar = http.cookiejar.CookieJar()
+    fetch(f"{base}/?add-to-cart={ids['pid']}&pay_for_order=1&key={ids['key']}&order-pay={ids['oid']}", None, jar)
+    add("order_pay_param_on_other_url_refused", not basket_has(base, jar))
+    jar = http.cookiejar.CookieJar()
+    fetch(f"{base}/wp-admin/admin-ajax.php?pay_for_order=1&key={ids['key']}&order-pay={ids['oid']}",
+          {"action": "woocommerce_add_to_cart", "product_id": ids["pid"], "quantity": 1}, jar)
+    add("admin_ajax_order_pay_refused", not basket_has(base, jar))
+
+
+def probe_public(base: str, ids: dict, checks: list, label: str, theme: str) -> None:
+    def add(name, ok, detail=""):
+        checks.append({"case": f"{label}:{name}", "ok": bool(ok), "detail": detail})
+
+    _, body = fetch(f"{base}/wp-json/wc/store/v1/products?per_page=50")
+    add("control_storeapi_has_prices", '"prices"' in body)
+    _, body = fetch(f"{base}/?wc-ajax=get_variation", {"product_id": ids["var"], "attribute_size": "S"})
+    add("control_variation_has_price", "display_price" in body)
+    _, html = fetch(base + ids["plink"])
+    if theme == "t2x-probe-plain":
+        add("control_product_page_has_price", PRICE in html)
+        add("control_product_page_has_ld_offers", ld_offers(html))
+
+
+def order_pay_ok(url: str) -> bool:
+    _, html = fetch(url)
+    return 'id="order_review"' in html and "woocommerce-error" not in html
+
+
+def make_subdir(src: Path, dst_root: Path, port: int) -> Site:
+    if dst_root.exists():
+        shutil.rmtree(dst_root)
+    shop = dst_root / "doc" / "shop"
+    shutil.copytree(src / "site", shop)
+    (dst_root / "site").symlink_to(shop, target_is_directory=True) if False else None
+    cfg = (shop / "wp-config.php").read_text(encoding="utf-8")
+    cfg = cfg.replace((src / "site" / "wp-content" / "database").as_posix(), (shop / "wp-content" / "database").as_posix())
+    cfg = cfg.replace((src / "debug.log").as_posix(), (dst_root / "debug.log").as_posix())
+    (shop / "wp-config.php").write_text(cfg, encoding="utf-8", newline="\n")
+    shutil.copy2(src / "php.ini", dst_root / "php.ini")
+    router = dst_root / "router.php"
+    router.write_text(
+        "<?php\n$doc = '" + (dst_root / "doc").as_posix() + "';\n"
+        "$path = parse_url( $_SERVER['REQUEST_URI'], PHP_URL_PATH );\n"
+        "if ( is_file( $doc . $path ) && substr( $path, -4 ) !== '.php' ) { return false; }\n"
+        "if ( is_file( $doc . $path ) ) { $_SERVER['SCRIPT_NAME'] = $path; $_SERVER['SCRIPT_FILENAME'] = $doc . $path; chdir( dirname( $doc . $path ) ); require $doc . $path; return; }\n"
+        "$_SERVER['SCRIPT_NAME'] = '/shop/index.php'; $_SERVER['SCRIPT_FILENAME'] = $doc . '/shop/index.php'; chdir( $doc . '/shop' ); require $doc . '/shop/index.php';\n",
+        encoding="utf-8", newline="\n")
+    site = Site(dst_root, f"http://127.0.0.1:{port}/shop", port, "/shop")
+    (dst_root / "site").mkdir(exist_ok=True) if False else None
+    return site
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--work", type=Path, default=Path("S:/q/t2x-envato-work/e2e"))
+    ap.add_argument("--port", type=int, default=8782)
+    ap.add_argument("--subdir-port", type=int, default=8783)
+    a = ap.parse_args()
+    checks: list = []
+
+    # Sync the plugin under test into the E2E site.
+    dst = a.work / "site" / "wp-content" / "plugins" / "theme2exsel-core"
+    shutil.rmtree(dst, ignore_errors=True)
+    shutil.copytree(ROOT / "plugin" / "theme2exsel-core", dst)
+
+    site = Site(a.work, f"http://127.0.0.1:{a.port}", a.port)
+    ids = setup(site)
+    log = a.work / "debug.log"
+    log.write_text("", encoding="utf-8")
+    site.start(a.work / "site", a.work / "router.php")
+    try:
+        for theme in ("theme2exsel-child", "t2x-probe-plain"):
+            for model in ("enquiry", "login"):
+                set_state(site, theme, model)
+                probe_hidden(site.url, ids, checks, f"{theme}/{model}")
+            pay = f"{site.url}/checkout/order-pay/{ids['oid']}/?pay_for_order=true&key={ids['key']}"
+            set_state(site, theme, "enquiry")
+            checks.append({"case": f"{theme}/enquiry:order_pay_page_works", "ok": order_pay_ok(pay)})
+            set_state(site, theme, "public")
+            probe_public(site.url, ids, checks, f"{theme}/public", theme)
+        set_state(site, "theme2exsel-child", "public")
+    finally:
+        site.stop()
+
+    # T2: the same site served from /shop/ with plain permalinks.
+    sub = make_subdir(a.work, a.work.parent / "e2e-subdir", a.subdir_port)
+    sub_root_site = sub.root / "doc" / "shop"
+    sub_env_site = Site(sub.root, sub.url, sub.port)
+    sub_env_site.wp = lambda *args: subprocess.run([PHP, "-c", str(sub.root / "php.ini"), WPCLI, f"--path={sub_root_site.as_posix()}", *args],  # type: ignore[assignment]
+                                                    capture_output=True, env=sub.env, timeout=600).stdout.decode("utf-8", "replace").strip()
+    sub_env_site.wp("option", "update", "home", sub.url)
+    sub_env_site.wp("option", "update", "siteurl", sub.url)
+    sub_env_site.wp("rewrite", "structure", "")
+    sub_env_site.wp("theme", "activate", "t2x-probe-plain")
+    sub_env_site.wp("eval", '$o = get_option( "t2xc_pricing", array() ); $o["model"] = "enquiry"; update_option( "t2xc_pricing", $o );')
+    sub.start(sub.root / "doc", sub.root / "router.php")
+    try:
+        plain = f"{sub.url}/?page_id={ids['checkout']}&order-pay={ids['oid']}&pay_for_order=true&key={ids['key']}"
+        checks.append({"case": "subdir-plain:order_pay_page_works", "ok": order_pay_ok(plain)})
+        checks.append({"case": "subdir-plain:order_pay_index_php_works", "ok": order_pay_ok(
+            f"{sub.url}/index.php?page_id={ids['checkout']}&order-pay={ids['oid']}&pay_for_order=true&key={ids['key']}")})
+        jar = http.cookiejar.CookieJar()
+        fetch(f"{sub.url}/?add-to-cart={ids['pid']}&page_id={ids['checkout']}&order-pay={ids['oid']}&pay_for_order=1&key={ids['key']}", None, jar)
+        checks.append({"case": "subdir-plain:add_to_cart_with_order_pay_refused", "ok": not basket_has(sub.url, jar)})
+        jar = http.cookiejar.CookieJar()
+        fetch(f"{sub.url}/wp-admin/admin-ajax.php?page_id={ids['checkout']}&order-pay={ids['oid']}&pay_for_order=1&key={ids['key']}",
+              {"action": "woocommerce_add_to_cart", "product_id": ids["pid"], "quantity": 1}, jar)
+        checks.append({"case": "subdir-plain:admin_ajax_refused", "ok": not basket_has(sub.url, jar)})
+        _, html = fetch(f"{sub.url}/?p={ids['pid']}&post_type=product")
+        checks.append({"case": "subdir-plain:product_no_price", "ok": PRICE not in html and not ld_offers(html)})
+    finally:
+        sub.stop()
+
+    logs = []
+    for lf in (log, sub.root / "debug.log"):
+        if lf.exists():
+            logs += [ln for ln in lf.read_text(encoding="utf-8", errors="replace").splitlines() if re.search(r"PHP (Notice|Warning|Fatal|Parse)", ln)]
+    checks.append({"case": "php_log_clean", "ok": not logs, "detail": logs[:5]})
+    failed = [c for c in checks if not c["ok"]]
+    (a.work / "probe_report.json").write_text(json.dumps({"checks": checks, "failed": failed}, indent=1), encoding="utf-8")
+    print(json.dumps({"status": "FAIL" if failed else "PASS", "checks": len(checks), "failed": [c["case"] for c in failed],
+                      "report": str(a.work / "probe_report.json")}))
+    return 1 if failed else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

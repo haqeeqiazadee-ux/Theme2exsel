@@ -30,4 +30,5 @@ Round-3 fixes S1/S2 held (no finding against them). Open:
 - **T2 (P2)** same file ~85: the plain-permalink order-pay check accepts only `/` or `/index.php`, so a store
   installed in a subdirectory with plain permalinks loses the legitimate order-pay exception. Fix: compare with the
   install-relative checkout path.
-Not fixed: the Master Controller (rule 10 delegation) said to stop after round 4 and hand open P1s to the founder.
+Founder (via Master Controller, 2026-12-01 ~10:45 UTC): "do more reviews until it passes". T1 and T2 fixed in the
+next commit; regression probes in build/probe_hidden_prices.py (62 checks, PASS).
