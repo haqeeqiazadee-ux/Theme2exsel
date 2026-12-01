@@ -406,11 +406,11 @@ function theme2exsel_core_default_privacy_content() {
 }
 
 /**
- * Is this WordPress's own untouched privacy-policy draft, the one the installer (or Settings > Privacy > Create)
- * writes? Every condition must hold, so a draft a person wrote or changed is never replaced (Codex r12 Z23):
- * it is the site's privacy page, a draft not made by this setup, never saved again (modified = created, no
- * revisions), titled with WordPress's default title, and its text is byte-for-byte WordPress's default privacy
- * template for this site and locale (compared by hash).
+ * Is this WordPress's own untouched privacy-policy draft, the one the installer writes? Every condition must hold,
+ * so a draft a person made, wrote or changed is never replaced (Codex r12 Z23): it is the site's privacy page, a
+ * draft not made by this setup, never saved again (modified = created, no revisions), titled with WordPress's
+ * default title, written by the installer (first administrator, created at that account's registration time),
+ * and its text is byte-for-byte WordPress's default privacy template for this site and locale (compared by hash).
  *
  * @param WP_Post|null $post Candidate page.
  * @return bool
@@ -425,8 +425,21 @@ function theme2exsel_core_is_untouched_privacy_stub( $post ) {
 	if ( $post->post_modified_gmt !== $post->post_date_gmt || wp_get_post_revisions( $post->ID, array( 'fields' => 'ids' ) ) ) {
 		return false;
 	}
-	// The installer and Settings > Privacy both use WordPress's own translated title.
+	// The installer uses WordPress's own translated title.
 	if ( $post->post_title !== __( 'Privacy Policy' ) ) { // phpcs:ignore WordPress.WP.I18n.MissingArgDomain -- WordPress core's own string.
+		return false;
+	}
+	// Provenance: WordPress's installer writes this draft in the same request that creates the site's first
+	// administrator, so its creation time is that account's registration time (within a minute) and its author
+	// is that account. A draft made later, even one holding the default text (Settings > Privacy > Create, or a
+	// person pasting it), fails this and is kept (Codex r12 Z23 closure).
+	$first = get_users( array( 'orderby' => 'ID', 'order' => 'ASC', 'number' => 1, 'fields' => array( 'ID', 'user_registered' ) ) );
+	if ( ! $first || (int) $first[0]->ID !== (int) $post->post_author ) {
+		return false;
+	}
+	$registered = strtotime( $first[0]->user_registered . ' UTC' );
+	$created    = strtotime( $post->post_date_gmt . ' UTC' );
+	if ( ! $registered || ! $created || abs( $created - $registered ) > MINUTE_IN_SECONDS ) {
 		return false;
 	}
 	$default = theme2exsel_core_default_privacy_content();

@@ -109,14 +109,20 @@ row: 7bc21ef.
 - Z23: `theme2exsel_core_is_untouched_privacy_stub()` replaces only WordPress's own default draft. It must be the
   site's privacy page and a draft not made by setup, never saved again (modified = created, no revisions), with
   WordPress's default title and a SHA-256 match to WordPress's default privacy template for the site and locale.
-  E2E fixture `def:1,0,0,0`: the default draft is replaced; a draft with the user's own text, the default draft
-  edited afterwards and the default text under a user's own title are all kept. A fresh install's draft is replaced.
+  It must also have installer provenance: written by the first administrator within a minute of that account's
+  registration, which is the same request as the install.
+  E2E fixture `def:1,0,0,0,0`: the installer's draft is replaced. Four drafts are kept: the user's own text, the
+  installer draft edited later, the default text under a user's own title, and the default title and text made two
+  hours after install. A real fresh install's draft is replaced.
+  The first Codex closure pass returned OPEN for the missing provenance and for the `"\\$x"` escape case, and both
+  were fixed.
 - Z37: the escaping gate now judges every concatenated part of an echo:
   - flagged: variables, unlisted calls, and double-quoted strings that interpolate;
   - for a parenthesised ternary, only its branches;
-  - a `;` inside a string no longer ends the statement.
+  - a `;` inside a string no longer ends the statement;
+  - backslash escapes are read left to right, so `"\\$x"` interpolates.
 
-  Its 17 fixtures run on every packaging run (`--self-test` runs them alone). They must flag `echo "$x"` and
+  Its 20 fixtures run on every packaging run (`--self-test` runs them alone). They must flag `echo "$x"` and
   `echo "a" . $x`, and must not flag `echo 'literal'` or `echo esc_html($x)`.
 
 ## Superseded: controller ruling, 1 December 2026 — split verdicts from round 11

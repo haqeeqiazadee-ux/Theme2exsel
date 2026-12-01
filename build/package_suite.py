@@ -178,6 +178,23 @@ def split_concat(expr: str) -> list:
     return [p for _, p in split_top(expr, ".")]
 
 
+def interpolates(body: str) -> bool:
+    """True when the body of a PHP double-quoted string interpolates a variable. Escapes are read left to right, so
+    "\\$x" is a literal dollar but "\\\\$x" is an escaped backslash followed by $x, which interpolates."""
+    i = 0
+    while i < len(body):
+        c = body[i]
+        if c == "\\":
+            i += 2
+            continue
+        if c == "$" and i + 1 < len(body) and (body[i + 1].isalpha() or body[i + 1] in "_{"):
+            return True
+        if c == "{" and body[i + 1:i + 2] == "$":
+            return True
+        i += 1
+    return False
+
+
 def unescaped_echo(expr: str) -> bool:
     """True when any concatenated part of an echo/print argument can carry unescaped data (Codex r12 Z37 closure):
     a variable, an unlisted call, or a double-quoted string that interpolates a variable. In a parenthesised
@@ -195,7 +212,7 @@ def unescaped_echo(expr: str) -> bool:
         if part.startswith("'") and part.endswith("'") and len(part) > 1:
             continue
         if part.startswith('"') and part.endswith('"') and len(part) > 1:
-            if re.search(r"(?<!\\)\$[A-Za-z_{]", part[1:-1]):
+            if interpolates(part[1:-1]):
                 return True
             continue
         if SAFE_CALL.match(part) or re.fullmatch(r"\d+(?:\.\d+)?|PHP_EOL", part):
@@ -214,6 +231,8 @@ ECHO_FIXTURES = {
     # in a parenthesised ternary only the branches are output
     "echo '<a class=\"t' . ( $a === $b ? ' on' : '' ) . '\">';": False, "echo ( $a ? $raw : '' );": True,
     "echo '<option' . selected( $v, $k, false ) . '>';": False,
+    # escapes read left to right: an escaped backslash before $x still interpolates (Codex closure check)
+    'echo "\\\\$x";': True, 'echo "a\\\\\\$x";': False, 'echo "\\\\\\\\$x";': True,
 }
 
 

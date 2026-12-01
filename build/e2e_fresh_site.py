@@ -245,23 +245,31 @@ def main() -> int:
                 if not re.fullmatch(r"[1-9]\d*,[1-9]\d*", counts):
                     rep["fail"].append(f"demo product videos/documents not built by the theme: {counts}")
                 # Privacy page (Codex r12 Z23): setup may replace only WordPress's own untouched default draft.
-                # Cases: (1) WordPress's default draft -> replaced; (2) a draft with the user's own text, (3) the
-                # default draft edited afterwards, (4) the default text under the user's own title -> all kept.
+                # Each page below is the first administrator's, timestamped as stated. Cases: (1) the installer's
+                # draft (default title and text, written at the admin's registration time) -> replaced; kept:
+                # (2) the user's own text, (3) the installer's draft edited later, (4) the default text under the
+                # user's own title, (5) the default title and text in a draft made two hours after install (a
+                # person, or Settings > Privacy > Create) - the ambiguous case Codex's closure check raised.
                 # The site's own privacy setting is restored and the test pages deleted afterwards.
                 rc, out = wp("eval", '$keep = get_option( "wp_page_for_privacy_policy" ); $def = theme2exsel_core_default_privacy_content();'
-                             ' $mk = function ( $title, $content ) { return wp_insert_post( array( "post_type" => "page", "post_status" => "draft",'
-                             ' "post_title" => $title, "post_content" => $content ) ); };'
-                             ' $ids = array( $mk( __( "Privacy Policy" ), $def ), $mk( __( "Privacy Policy" ), "Our own privacy text, written by the shop." ),'
-                             ' $mk( __( "Privacy Policy" ), $def ), $mk( "Our privacy promise", $def ) );'
-                             ' global $wpdb; $wpdb->update( $wpdb->posts, array( "post_modified_gmt" => gmdate( "Y-m-d H:i:s", time() + 3600 ) ), array( "ID" => $ids[2] ) ); clean_post_cache( $ids[2] );'
+                             ' $admin = get_users( array( "orderby" => "ID", "order" => "ASC", "number" => 1 ) )[0];'
+                             ' $t0 = strtotime( $admin->user_registered . " UTC" ); global $wpdb;'
+                             ' $mk = function ( $title, $content, $created, $modified ) use ( $admin, $wpdb ) {'
+                             ' $id = wp_insert_post( array( "post_type" => "page", "post_status" => "draft", "post_author" => $admin->ID,'
+                             ' "post_title" => $title, "post_content" => $content ) );'
+                             ' $wpdb->update( $wpdb->posts, array( "post_date_gmt" => gmdate( "Y-m-d H:i:s", $created ), "post_modified_gmt" => gmdate( "Y-m-d H:i:s", $modified ) ), array( "ID" => $id ) );'
+                             ' clean_post_cache( $id ); return $id; };'
+                             ' $pp = __( "Privacy Policy" );'
+                             ' $ids = array( $mk( $pp, $def, $t0, $t0 ), $mk( $pp, "Our own privacy text, written by the shop.", $t0, $t0 ),'
+                             ' $mk( $pp, $def, $t0, $t0 + 3600 ), $mk( "Our privacy promise", $def, $t0, $t0 ), $mk( $pp, $def, $t0 + 7200, $t0 + 7200 ) );'
                              ' $r = array(); foreach ( $ids as $id ) { update_option( "wp_page_for_privacy_policy", $id );'
                              ' $r[] = theme2exsel_core_is_untouched_privacy_stub( get_post( $id ) ) ? 1 : 0; }'
                              ' update_option( "wp_page_for_privacy_policy", $keep ); foreach ( $ids as $id ) { wp_delete_post( $id, true ); }'
                              ' echo ( "" !== $def ? "def" : "nodef" ) . ":" . implode( ",", $r );')
                 verdicts = out.strip().splitlines()[-1] if out.strip() else ""
                 rep["privacy_stub_cases"] = verdicts
-                if verdicts != "def:1,0,0,0":
-                    rep["fail"].append(f"privacy stub test (expect def:1,0,0,0): {verdicts}")
+                if verdicts != "def:1,0,0,0,0":
+                    rep["fail"].append(f"privacy stub test (expect def:1,0,0,0,0): {verdicts}")
                 rc, out = wp("eval", '$p = get_post( (int) get_option( "wp_page_for_privacy_policy" ) );'
                              ' echo ( $p && "publish" === $p->post_status && get_post_meta( $p->ID, "_t2xc_setup", true ) ) ? "replaced" : "kept";')
                 installer = out.strip().splitlines()[-1] if out.strip() else ""
