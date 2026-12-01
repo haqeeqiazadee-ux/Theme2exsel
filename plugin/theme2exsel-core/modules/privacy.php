@@ -432,7 +432,13 @@ if ( theme2exsel_core_enabled( 'pixels' ) && class_exists( 'WooCommerce' ) ) {
 	 * @return bool
 	 */
 	function theme2exsel_core_pixels_price_ok(): bool {
-		return function_exists( 'theme2exsel_show_prices' ) ? (bool) theme2exsel_show_prices() : true;
+		// The plugin's own buying model decides first, under any theme; theme2exsel's own price switch can only
+		// narrow it further. With neither present the store shows prices normally.
+		$ok = function_exists( 'theme2exsel_core_pricing_visible' ) ? (bool) theme2exsel_core_pricing_visible() : true;
+		if ( $ok && function_exists( 'theme2exsel_show_prices' ) ) {
+			$ok = (bool) theme2exsel_show_prices();
+		}
+		return (bool) apply_filters( 'theme2exsel_core_pixels_price_ok', $ok );
 	}
 
 	/**

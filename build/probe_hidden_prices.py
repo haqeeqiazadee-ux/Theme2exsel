@@ -70,11 +70,18 @@ class Site:
             self.server.wait(timeout=20)
 
 
-def fetch(url: str, data: dict | None = None, jar=None) -> tuple[int, str]:
+CONSENT_ALL = f"t2xc_consent=v1.1.{int(time.time())}"   # marketing consent granted (pixels may fire)
+PIXEL_VALUE = re.compile(r'"value"\s*:\s*8\.5(?![0-9])|"amount"\s*:\s*850(?![0-9])|"price"\s*:\s*"?8\.5(?![0-9])')
+
+
+def fetch(url: str, data: dict | None = None, jar=None, cookie: str = "") -> tuple[int, str]:
     op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar if jar is not None else http.cookiejar.CookieJar()))
     body = urllib.parse.urlencode(data).encode() if data is not None else None
+    headers = {"User-Agent": "t2x-probe"}
+    if cookie:
+        headers["Cookie"] = cookie
     try:
-        with op.open(urllib.request.Request(url, data=body, headers={"User-Agent": "t2x-probe"}), timeout=120) as r:
+        with op.open(urllib.request.Request(url, data=body, headers=headers), timeout=120) as r:
             return r.status, r.read().decode("utf-8", "replace")
     except urllib.error.HTTPError as e:
         return e.code, e.read().decode("utf-8", "replace")
@@ -143,6 +150,9 @@ def probe_hidden(base: str, ids: dict, checks: list, label: str) -> None:
     add("product_page_no_ld_offers", not ld_offers(html))
     _, html = fetch(f"{base}/shop/" if "?" not in base else base)
     add("shop_no_price", PRICE not in html)
+    _, html = fetch(base + ids["plink"], cookie=CONSENT_ALL)
+    add("pixel_consented_has_pixel", "fbq(" in html, "control: the Meta pixel is configured and consent granted")
+    add("pixel_and_datalayer_no_value", not PIXEL_VALUE.search(html) and PRICE not in html)
     jar = http.cookiejar.CookieJar()
     fetch(f"{base}/?add-to-cart={ids['pid']}", None, jar)
     add("add_to_cart_refused", not basket_has(base, jar))
@@ -163,6 +173,8 @@ def probe_public(base: str, ids: dict, checks: list, label: str, theme: str) -> 
     add("control_storeapi_has_prices", '"prices"' in body)
     _, body = fetch(f"{base}/?wc-ajax=get_variation", {"product_id": ids["var"], "attribute_size": "S"})
     add("control_variation_has_price", "display_price" in body)
+    _, html = fetch(base + ids["plink"], cookie=CONSENT_ALL)
+    add("control_pixel_has_value", bool(PIXEL_VALUE.search(html)))
     _, html = fetch(base + ids["plink"])
     if theme == "t2x-probe-plain":
         add("control_product_page_has_price", PRICE in html)
@@ -213,6 +225,9 @@ def main() -> int:
 
     site = Site(a.work, f"http://127.0.0.1:{a.port}", a.port)
     ids = setup(site)
+    # Marketing pixels on with a placeholder ID (local site only), so the consent-gated event code runs.
+    site.php_eval('$m = get_option( "t2xc_modules", array() ); $m["pixels"] = 1; $m["consent"] = 1; update_option( "t2xc_modules", $m );'
+                  ' $x = get_option( "t2xc_pixels", array() ); $x["meta_pixel_id"] = "100000000000001"; update_option( "t2xc_pixels", $x ); echo 1;')
     log = a.work / "debug.log"
     log.write_text("", encoding="utf-8")
     site.start(a.work / "site", a.work / "router.php")
@@ -229,6 +244,21 @@ def main() -> int:
         set_state(site, "theme2exsel-child", "public")
     finally:
         site.stop()
+
+    # Uninstall removes the plugin's own options and user meta (then the plugin is put back).
+    site.php_eval('update_user_meta( 1, "_t2xc_sl_last", "google probe" ); update_user_meta( 1, "_t2xc_sl_sub_google", "probe-sub" ); echo 1;')
+    site.wp("plugin", "deactivate", "theme2exsel-core")
+    site.wp("plugin", "uninstall", "theme2exsel-core", "--skip-delete")
+    left = site.php_eval(
+        'global $wpdb;'
+        ' $m = array_filter( $wpdb->get_col( "SELECT meta_key FROM {$wpdb->usermeta}" ), function ( $k ) { return 0 === strpos( $k, "_t2xc_" ); } );'
+        ' $o = array_filter( $wpdb->get_col( "SELECT option_name FROM {$wpdb->options}" ), function ( $k ) { return 0 === strpos( $k, "t2xc_" ); } );'
+        ' echo count( $m ) . "," . count( $o );')
+    checks.append({"case": "uninstall_removes_options_and_user_meta", "ok": left == "0,0", "detail": left})
+    shutil.rmtree(dst, ignore_errors=True)
+    shutil.copytree(ROOT / "plugin" / "theme2exsel-core", dst)
+    site.wp("plugin", "activate", "theme2exsel-core")
+    site.wp("theme2exsel", "setup", f"--config={(ROOT / 'demo' / 'site.json').as_posix()}", "--no-install-woo")
 
     # T2: the same site served from /shop/ with plain permalinks.
     sub = make_subdir(a.work, a.work.parent / "e2e-subdir", a.subdir_port)
