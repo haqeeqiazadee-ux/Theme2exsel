@@ -254,13 +254,20 @@ def safe_part(part: str) -> bool:
         return safe_part(part[1:-1])
     # Assignment binds looser than everything below it. "$a = expr" prints expr; an arithmetic compound assignment
     # (+= -= *= /= %= **= <<= >>=) prints a number; .= ??= &= |= ^= can print a string held in the variable: not safe.
+    # An assignment target is the nearest variable, so the assignment is read first only when its operator comes
+    # BEFORE the first ? ("$s .= $c ? 'a' : 'b'" assigns the ternary); a ? that comes first makes the assignment
+    # part of a branch ("$c ? $raw : $n += 1" is "$c ? $raw : ($n += 1)"), so the ternary is read first.
     flat0 = masked(part)
-    if UNSAFE_COMPOUND_ASSIGN.search(flat0):
-        return False
-    if NUMERIC_COMPOUND_ASSIGN.search(flat0):
-        return True
+    unsafe_assign = UNSAFE_COMPOUND_ASSIGN.search(flat0)
+    numeric_assign = NUMERIC_COMPOUND_ASSIGN.search(flat0)
     plain = PLAIN_ASSIGN.search(flat0)
-    if plain:
+    found = [m.start() for m in (unsafe_assign, numeric_assign, plain) if m]
+    question = flat0.find("?")
+    if found and (question < 0 or min(found) < question):
+        if unsafe_assign and unsafe_assign.start() == min(found):
+            return False
+        if numeric_assign and numeric_assign.start() == min(found):
+            return True
         return safe_part(part[plain.end():])
     # A ternary, ?: or ??: a plain "c ? a : b" prints a or b only; every other form can print any piece.
     pieces = split_top(part, "?:")
@@ -565,6 +572,11 @@ ECHO_FIXTURES = {
     "\\var_dump( $x );": True, "\\readfile( $x );": True, "\\passthru( $x );": True, "\\vprintf( '%s', array( $x ) );": True,
     "$debug = print_r( $x, true );": False, "$debug = var_export( $x, true );": False,
     "echo esc_html( print_r( $x, true ) );": False, "$d = print_r( $x, $return );": True, "$d = print_r( $x, false );": True,
+    # Codex pass 19: an assignment inside a ternary branch is a branch; judged by position of ? and the operator
+    "echo $ok ? $raw : $n += 1;": True, "echo $ok ? $n += 1 : $raw;": True, "echo $ok ? $raw : $label = 'safe';": True,
+    "echo $ok ? $raw : $label = esc_html( $title );": True, "echo $ok ? 'a' : $n += 1;": False,
+    "echo $ok ? $n += 1 : 'b';": False, "echo $s .= $ok ? 'a' : 'b';": True, "echo $s = $ok ? 'a' : 'b';": False,
+    "echo $ok ?? $n += 1;": True, "echo $x = $y ?? 'a';": True, "echo $x = $n ?? 1;": True,
     # Codex pass 18: assignment binds loosest; .= ??= &= |= ^= can print a held string
     "echo $x .= $n > 0;": True, "echo $x .= $a && $b;": True, "echo $x .= $ok ? 'yes' : 'no';": True,
     "echo $x ??= 'a';": True, "echo $x |= 1;": True, "echo $x = $raw;": True, "echo $label = esc_html( $title );": False,

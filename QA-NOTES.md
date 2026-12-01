@@ -141,7 +141,9 @@ row: 7bc21ef.
     piece. Operators are read loosest first as PHP binds them: comparisons and logic give a boolean and arithmetic
     and shifts a number (safe); bitwise `| & ^` can give strings (never safe).
   - Assignment binds loosest and is read first: `$a = expr` prints `expr`; `+= -= *= /= %= **= <<= >>=` print numbers; `.=`,
-    `??=`, `&=`, `|=` and `^=` can print a string held in the variable, so they are never safe (Codex pass 18).
+    `??=`, `&=`, `|=` and `^=` can print a string held in the variable, so they are never safe (Codex pass 18). An assignment is read first
+    only when its operator comes before the first `?` (`$s .= $c ? 'a' : 'b'` assigns the ternary); a `?` that comes
+    first makes the assignment part of a branch (`$c ? $raw : $n += 1`), so the ternary is read first (pass 19).
   - Safe output is: a literal, an explicit list of output escapers (`esc_html`, `esc_attr`, `esc_url`, `esc_js`,
     `wp_kses*`, `htmlspecialchars`, ... but not `esc_sql`, `esc_like`, `esc_url_raw`, `wp_json_encode`,
     `do_shortcode`), core numeric and boolean calls listed one by one (`count`, `strlen`, `current_user_can`,
@@ -159,7 +161,7 @@ row: 7bc21ef.
     and always counts as interpolating (Codex pass 15).
   - Helper calls judged by their arguments are never safe with PHP 8 named arguments or a `...` spread, because
     position decides what is printed. Also flagged on purpose: `match`, indexing a call result, `b'...'` literals.
-  - Its 300 fixtures run on every packaging run (`--self-test` runs them alone); a misjudged fixture fails the
+  - Its 310 fixtures run on every packaging run (`--self-test` runs them alone); a misjudged fixture fails the
     package. They include `echo "$x"`, `echo "a" . $x`, `echo esc_html($a), "$x"` (flagged) and `echo 'literal'`,
     `echo esc_html($x)` (not flagged), and every case Codex listed in passes 5 to 13. A planted file with three bad
     echoes (`ECHO "<p>$x</p>"`, a multi-line `echo(`, a comma-separated pair) is flagged by `envato_gates`.
