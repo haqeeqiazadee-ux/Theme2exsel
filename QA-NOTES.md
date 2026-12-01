@@ -137,10 +137,13 @@ row: 7bc21ef.
     case (`ECHO`), `echo(`, `print`, `<?=`, multi-line statements and comments are read as PHP reads them, while
     `print_r`, `->echo()` and the text "Print / save" in HTML are not statements. The gate fails if the tokenizer
     cannot run.
+  - core boolean checks are listed one by one (`is_user_logged_in`, `is_numeric`, ...); a wildcard `is_*` would
+    accept a plugin's own `is_x()` that returns markup (a Codex pass-12 bypass);
   - ordinary safe forms are accepted: literals and constants, numeric-returning calls (`count`, `strlen`, `round`,
     `get_the_ID`, ...), `htmlspecialchars`/`htmlentities`, `trim`/`strtoupper`/`nl2br` of safe output, numeric and
     boolean casts, `(string)` of safe output, arithmetic, comparisons and unary operators, `max`/`min` of safe
-    operands, `sprintf` with a literal format and safe arguments, `implode` with a literal glue over
+    operands, `date`/`wp_date` with a literal format, PHP 8 named arguments, `sprintf` with a literal format and
+    safe arguments (numeric conversions such as `%d` take any argument), `implode` with a literal glue over
     `array_map('esc_html', ...)`. `number_format()` is safe only when its separator arguments are literals (they
     are printed: a Codex pass-11 bypass). Left flagged on purpose (the gate fails safe; annotate or rewrite if real
     code ever needs them): `match`, indexing a call result, `b'...'` literals, and `??` conditions inside an
@@ -151,7 +154,7 @@ row: 7bc21ef.
     `esc_sql`, `esc_like`, `esc_url_raw`, `wp_json_encode` and `do_shortcode` are not, so the two plain-text email lines
     that print `esc_url_raw()` carry a justified `phpcs:ignore` (text/plain body, no HTML context).
 
-  Its 132 fixtures run on every packaging run (`--self-test` runs them alone). They must flag `echo "$x"`,
+  Its 149 fixtures run on every packaging run (`--self-test` runs them alone). They must flag `echo "$x"`,
   `echo "a" . $x` and `echo esc_html($a), "$x"`, and must not flag `echo 'literal'` or `echo esc_html($x)`.
 - Closure passes: pass 1 and pass 2 each returned OPEN on a narrower case (no installer provenance and the `"\$x"`
   escape; then the time-window provenance and comma-separated echo arguments). Each was fixed in the code above.

@@ -112,8 +112,13 @@ SAFE_CALL = re.compile(r"^\\?(?:esc_html|esc_attr|esc_url|esc_js|esc_textarea|es
                        r"|wc_price|theme2exsel_core_render_field|get_submit_button|submit_button|wp_nonce_field"
                        r"|settings_fields|checked|selected|disabled|htmlspecialchars|htmlentities"
                        # calls that return a number or boolean, never markup
-                       r"|count|sizeof|strlen|mb_strlen|round|ceil|floor|abs|is_[a-z_]+|empty|isset|get_the_id"
-                       r"|get_current_user_id|get_current_blog_id|time)"
+                       r"|count|sizeof|strlen|mb_strlen|round|ceil|floor|abs|empty|isset|get_the_id"
+                       r"|get_current_user_id|get_current_blog_id|time"
+                       # core boolean checks, listed one by one: a wildcard would accept a plugin's own is_x() that
+                       # returns markup
+                       r"|is_numeric|is_array|is_string|is_null|is_int|is_bool|is_float|is_user_logged_in|is_admin"
+                       r"|is_rtl|is_ssl|is_multisite|is_singular|is_front_page|is_home|is_page|is_single|is_archive"
+                       r"|is_search|is_404|is_shop|is_product|is_cart|is_checkout|is_account_page|is_wp_error)"
                        r"\s*(?=\()", re.I)  # PHP function names are case-insensitive
 # Calls that only reshape their FIRST argument (trim, case, <br>): safe when that argument is safe.
 WRAPPER_CALL = re.compile(r"^\\?(?:nl2br|trim|ltrim|rtrim|strtoupper|strtolower|ucfirst|ucwords|mb_strtoupper"
@@ -127,7 +132,13 @@ NUMBER_FORMAT = re.compile(r"^\\?number_format\s*(?=\()", re.I)
 # real output escaper.
 FORMAT_CALL = re.compile(r"^\\?sprintf\s*(?=\()", re.I)
 JOIN_CALL = re.compile(r"^\\?(?:implode|join)\s*(?=\()", re.I)
-ESCAPER_NAME = re.compile(r"""^(?:'|")(?:esc_html|esc_attr|esc_url|esc_js|esc_textarea|absint|intval)(?:'|")$""", re.I)
+ESCAPER_NAME = re.compile(r"""^(?:'|")\\{0,2}(?:esc_html|esc_attr|esc_url|esc_js|esc_textarea|absint|intval)(?:'|")$""", re.I)
+# date( 'Y-m-d' ): digits and localised month/day names from a literal format; only the format must be literal.
+DATE_CALL = re.compile(r"^\\?(?:date|gmdate|wp_date|date_i18n)\s*(?=\()", re.I)
+# printf-style conversions that print only numbers (%d %u %f %e %b %o %x %c are not markup).
+NUMERIC_SPEC = re.compile(r"%(?:\d+\$)?[-+ 0]*(?:\d+)?(?:\.\d+)?[dufFeEgGboxX]")
+FORMAT_SPEC = re.compile(r"%(?:\d+\$)?[-+ 0']*(?:\d+)?(?:\.\d+)?[a-zA-Z]")
+NAMED_ARG = re.compile(r"^[A-Za-z_]\w*\s*:(?!:)\s*")
 CAST_NUM = re.compile(r"^\(\s*(?:int|integer|float|double|bool|boolean)\s*\)\s*", re.I)
 CAST_STR = re.compile(r"^\(\s*string\s*\)\s*", re.I)
 NUMBER = re.compile(r"[+-]?(?:\d[\d_]*(?:\.\d[\d_]*)?(?:[eE][+-]?\d+)?|0[xX][0-9a-fA-F_]+|0[bB][01_]+|0[oO][0-7_]+)")
@@ -169,7 +180,8 @@ def call_args(part: str, m) -> list:
     args = part[m.end():]
     if not wrapped(args):
         return None
-    return [a for _, a in split_top(args[1:-1], ",")]
+    # PHP 8 named arguments (trim( string: $x )): judged by their value
+    return [NAMED_ARG.sub("", a, count=1) for _, a in split_top(args[1:-1], ",")]
 
 
 def literal(part: str) -> bool:
@@ -209,7 +221,11 @@ def safe_part(part: str) -> bool:
     m = NUMBER_FORMAT.match(part)
     if m:
         args = call_args(part, m)
-        return args is not None and len(args) >= 1 and all(literal(a) for a in args[1:])
+        return args is not None and len(args) >= 1 and all(safe_part(a) for a in args[1:])
+    m = DATE_CALL.match(part)
+    if m:
+        args = call_args(part, m)
+        return args is not None and len(args) >= 1 and literal(args[0])
     m = WRAPPER_CALL.match(part)
     if m:
         args = call_args(part, m)
@@ -221,7 +237,16 @@ def safe_part(part: str) -> bool:
     m = FORMAT_CALL.match(part)
     if m:
         args = call_args(part, m)
-        return args is not None and len(args) >= 1 and literal(args[0]) and all(safe_part(a) for a in args[1:])
+        if args is None or len(args) < 1 or not literal(args[0]):
+            return False
+        # Arguments that feed a numeric conversion (%d, %.2f, ...) cannot print markup; the rest must be safe. Matched
+        # in order when the format uses plain specifiers; positional ones (%1$s) need every argument safe.
+        fmt = args[0].strip()[1:-1]
+        specs = [x for x in FORMAT_SPEC.findall(fmt.replace("%%", ""))]
+        if specs and "$" not in "".join(specs):
+            return all(NUMERIC_SPEC.fullmatch(sp) is not None or (i + 1 < len(args) and safe_part(args[i + 1]))
+                       for i, sp in enumerate(specs)) and len(args) - 1 >= len(specs)
+        return all(safe_part(a) for a in args[1:])
     m = JOIN_CALL.match(part)
     if m:
         args = call_args(part, m)
@@ -433,6 +458,15 @@ ECHO_FIXTURES = {
     "echo implode( ', ', array_map( 'esc_html', $items ) );": False, "echo implode( ', ', $items );": True,
     "echo implode( $glue, array_map( 'esc_html', $items ) );": True, "echo implode( ', ', array_map( 'trim', $items ) );": True,
     "echo $a === $b ? $raw : 'x';": True, "echo $a . ( $b < $c );": True,
+    # Codex pass 12: a plugin's own is_x() is not a boolean check (bypass); named arguments, numeric sprintf,
+    # escaped number_format separators, date() with a literal format, fully qualified escaper callbacks
+    "echo is_custom_label( $x );": True, "echo is_numeric( $x );": False, "echo is_user_logged_in();": False,
+    "echo trim( string: esc_html( $x ) );": False, "echo number_format( num: $n, decimals: 2 );": False,
+    "echo trim( string: $x );": True, "echo sprintf( '%d', $count );": False, "echo sprintf( '%s %d', esc_html( $a ), $n );": False,
+    "echo sprintf( '%d %s', $n, $raw );": True, "echo sprintf( '%s' );": True, "echo sprintf( '%d' );": True,
+    "echo implode( ', ', array_map( '\\esc_html', $items ) );": False,
+    "echo number_format( $n, 2, esc_html( $d ), esc_html( $t ) );": False, "echo number_format( $n, 2, $d, ',' );": True,
+    "echo date( 'Y' );": False, "echo wp_date( 'Y-m-d' );": False, "echo date( $fmt );": True,
     # function names are case-insensitive and may be fully qualified (Codex pass 8)
     "echo NL2BR( esc_html( $x ) );": False, "echo \\nl2br( esc_html( $x ) );": False, "echo (INT) $n;": False,
     "echo ESC_HTML( $x );": False, "echo \\esc_html( $x );": False, "echo Esc_Sql( $x );": True,
