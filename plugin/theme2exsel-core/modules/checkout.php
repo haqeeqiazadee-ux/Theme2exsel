@@ -707,6 +707,110 @@ if ( theme2exsel_core_enabled( 'pricing' ) && ! function_exists( 'theme2exsel_co
 		return 'public' === $model || ( 'login' === $model && is_user_logged_in() );
 	}
 
+	/*
+	 * FAIL-CLOSED DATA LAYER (design change after Codex round 6). Rather than chasing every place WooCommerce or
+	 * a block, widget, feed, pixel or API prints a price, the price itself is withheld at the source: while the
+	 * buying model hides prices from this viewer, WooCommerce's product and variation price getters return no
+	 * price and nothing is "on sale". Every consumer that reads prices through WooCommerce inherits "no price".
+	 * Only an explicit allowlist sees real prices: admin screens, staff (edit_products / manage_woocommerce, which
+	 * also covers their admin-ajax and authenticated REST calls), cron and WP-CLI, and the verified order-pay
+	 * request for an authorised order. Data stores read in 'edit' context, which these filters never touch, so
+	 * saving and syncing products is unaffected. The output-level guards below stay as defence in depth.
+	 */
+
+	/**
+	 * Whether this request may read real prices even though the buying model hides them from shoppers.
+	 *
+	 * @return bool
+	 */
+	function theme2exsel_core_pricing_allowlisted() {
+		// Not memoised: the current user can change within a request (sign-in), and every test here is cheap
+		// (the order-pay check only queries when pay_for_order and key are both present).
+		$ok = ( is_admin() && ! wp_doing_ajax() )
+			|| wp_doing_cron()
+			|| ( defined( 'WP_CLI' ) && WP_CLI )
+			|| ( did_action( 'set_current_user' ) && ( current_user_can( 'edit_products' ) || current_user_can( 'manage_woocommerce' ) ) )
+			|| theme2exsel_core_paying_real_order();
+		return (bool) apply_filters( 'theme2exsel_core_pricing_allowlisted', $ok );
+	}
+
+	/**
+	 * True when prices must be withheld from this request at the data layer.
+	 *
+	 * @return bool
+	 */
+	function theme2exsel_core_pricing_withheld() {
+		return ! theme2exsel_core_pricing_visible() && ! theme2exsel_core_pricing_allowlisted();
+	}
+
+	/**
+	 * Price getters: no price while withheld.
+	 *
+	 * @param mixed $value Price.
+	 * @return mixed
+	 */
+	function theme2exsel_core_pricing_withhold_value( $value ) {
+		return theme2exsel_core_pricing_withheld() ? '' : $value;
+	}
+	foreach ( array(
+		'woocommerce_product_get_price',
+		'woocommerce_product_get_regular_price',
+		'woocommerce_product_get_sale_price',
+		'woocommerce_product_variation_get_price',
+		'woocommerce_product_variation_get_regular_price',
+		'woocommerce_product_variation_get_sale_price',
+		'woocommerce_variation_prices_price',
+		'woocommerce_variation_prices_regular_price',
+		'woocommerce_variation_prices_sale_price',
+	) as $theme2exsel_core_hook ) {
+		add_filter( $theme2exsel_core_hook, 'theme2exsel_core_pricing_withhold_value', PHP_INT_MAX );
+	}
+	unset( $theme2exsel_core_hook );
+
+	/**
+	 * Variable products' cached price ranges: empty while withheld.
+	 *
+	 * @param array $prices Prices array (price, regular_price, sale_price => variation id => price).
+	 * @return array
+	 */
+	function theme2exsel_core_pricing_withhold_variation_prices( $prices ) {
+		if ( ! theme2exsel_core_pricing_withheld() || ! is_array( $prices ) ) {
+			return $prices;
+		}
+		foreach ( array( 'price', 'regular_price', 'sale_price' ) as $key ) {
+			if ( isset( $prices[ $key ] ) && is_array( $prices[ $key ] ) ) {
+				$prices[ $key ] = array_fill_keys( array_keys( $prices[ $key ] ), '' );
+			}
+		}
+		return $prices;
+	}
+	add_filter( 'woocommerce_variation_prices', 'theme2exsel_core_pricing_withhold_variation_prices', PHP_INT_MAX );
+
+	/**
+	 * The variation price cache is keyed by the withheld state, so a withheld request never writes an empty range
+	 * that a priced request then reads (or the other way round).
+	 *
+	 * @param array $hash Hash parts.
+	 * @return array
+	 */
+	function theme2exsel_core_pricing_variation_hash( $hash ) {
+		$hash   = (array) $hash;
+		$hash[] = theme2exsel_core_pricing_withheld() ? 't2xc-withheld' : 't2xc-priced';
+		return $hash;
+	}
+	add_filter( 'woocommerce_get_variation_prices_hash', 'theme2exsel_core_pricing_variation_hash', PHP_INT_MAX );
+
+	/**
+	 * Nothing is on sale while prices are withheld (sale flashes and badges cannot imply a discount).
+	 *
+	 * @param bool $on_sale On sale.
+	 * @return bool
+	 */
+	function theme2exsel_core_pricing_withhold_sale( $on_sale ) {
+		return theme2exsel_core_pricing_withheld() ? false : $on_sale;
+	}
+	add_filter( 'woocommerce_product_is_on_sale', 'theme2exsel_core_pricing_withhold_sale', PHP_INT_MAX );
+
 	/**
 	 * Whether guests may buy priced items (prices for everyone + the guest checkout switch).
 	 *
@@ -1027,6 +1131,63 @@ if ( theme2exsel_core_enabled( 'pricing' ) && ! function_exists( 'theme2exsel_co
 		return $html;
 	}
 	add_filter( 'render_block', 'theme2exsel_core_pricing_hide_price_blocks', 999, 2 );
+
+	/**
+	 * Blocks that read raw prices themselves (not through get_price_html) are not rendered at all while prices
+	 * are hidden: their render callback never runs, so nothing reaches the page HTML or the interactivity state
+	 * (the price-filter blocks register minPrice/maxPrice there before returning markup). Codex round 6.
+	 *
+	 * @param string|null $pre   Short-circuit output.
+	 * @param array       $block Parsed block.
+	 * @return string|null
+	 */
+	function theme2exsel_core_pricing_skip_price_blocks( $pre, $block ) {
+		$name = isset( $block['blockName'] ) ? (string) $block['blockName'] : '';
+		$skip = array(
+			'woocommerce/price-filter',
+			'woocommerce/product-filter-price',
+			'woocommerce/product-filter-price-slider',
+			'woocommerce/product-sale-badge',
+		);
+		if ( null === $pre && in_array( $name, $skip, true ) && ! theme2exsel_core_pricing_visible() ) {
+			return '';
+		}
+		return $pre;
+	}
+	add_filter( 'pre_render_block', 'theme2exsel_core_pricing_skip_price_blocks', 999, 2 );
+
+	/**
+	 * Product-grid blocks print a tracking payload (Store API product objects, prices included) as an inline
+	 * script on wp-hooks for the experimental__woocommerce_blocks-product-list-render event. While prices are
+	 * hidden that payload is removed before the scripts print; the grid's own markup uses get_price_html,
+	 * which is already filtered.
+	 */
+	function theme2exsel_core_pricing_strip_grid_payload() {
+		if ( theme2exsel_core_pricing_visible() || ! function_exists( 'wp_scripts' ) ) {
+			return;
+		}
+		$scripts = wp_scripts();
+		if ( ! isset( $scripts->registered['wp-hooks'] ) ) {
+			return;
+		}
+		$extra = $scripts->registered['wp-hooks']->extra;
+		foreach ( array( 'after', 'before' ) as $position ) {
+			if ( empty( $extra[ $position ] ) || ! is_array( $extra[ $position ] ) ) {
+				continue;
+			}
+			$extra[ $position ] = array_values(
+				array_filter(
+					$extra[ $position ],
+					static function ( $code ) {
+						return false === strpos( (string) $code, 'woocommerce_blocks-product-list-render' );
+					}
+				)
+			);
+		}
+		$scripts->registered['wp-hooks']->extra = $extra;
+	}
+	add_action( 'wp_print_scripts', 'theme2exsel_core_pricing_strip_grid_payload', 0 );
+	add_action( 'wp_print_footer_scripts', 'theme2exsel_core_pricing_strip_grid_payload', 0 );
 
 	/*
 	 * Guest buying for priced items. The theme asks through its theme2exsel_guest_can_buy filter; its function is

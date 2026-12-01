@@ -176,3 +176,14 @@ Deploying to any live site; changing envision-connect.com or exsel.shop; publish
   (old `exsel-surface` class still styled), companion-plugin one-click install from `plugins/theme2exsel-core.zip`,
   priced-only home + department exclusion (Customizer → Home), neutral defaults and a "Show the trade terms" switch,
   policy-page word filter replacing a hard-coded store name, GTIN read through the WooCommerce getter.
+
+## 9. Hidden prices are fail-closed (2026-12-01, after Codex round 6)
+
+While the buying model hides prices from a viewer (price on enquiry; prices after sign-in while signed out), the
+companion plugin withholds the price at WooCommerce's data layer: product, variation and variation-range price
+getters return no price and `is_on_sale` is false, with the variation price cache keyed by that state. Every
+consumer (theme, blocks, widgets, feeds, pixels, Store API, REST, AJAX) therefore inherits "no price". Allowlist:
+admin screens, staff (edit_products / manage_woocommerce), cron, WP-CLI, and the verified order-pay request.
+Output-level guards (Store API stripping, structured data, price filters/ordering, price blocks) remain as defence
+in depth. The regression gate is `build/probe_hidden_prices.py`: a path-agnostic crawl of every front-end response
+type that fails on any known price form, plus behavioural checks for basket/checkout writes and order-pay.

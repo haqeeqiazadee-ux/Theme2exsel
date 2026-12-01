@@ -30,7 +30,10 @@ PRICE = "8.50"          # demo product T2X-DEMO-001 regular price
 VAR_PRICE = "19.99"     # probe variation price
 PROBE_THEME = {
     "style.css": "/*\nTheme Name: t2x probe plain\nVersion: 1.0\nText Domain: t2x-probe-plain\n*/\n",
-    "functions.php": "<?php\nadd_action( 'after_setup_theme', function () { add_theme_support( 'woocommerce' ); add_theme_support( 'title-tag' ); } );\n",
+    "functions.php": "<?php\nadd_action( 'after_setup_theme', function () { add_theme_support( 'woocommerce' ); add_theme_support( 'title-tag' ); } );\n"
+                     "// Load wp-hooks late (footer) so a product-grid block's inline analytics payload, added while the page body\n"
+                     "// renders, is actually printed: the probe can then see it with prices public and its absence when hidden.\n"
+                     "add_action( 'wp_footer', function () { wp_enqueue_script( 'wp-hooks' ); }, 1 );\n",
     "index.php": "<?php\n?><!doctype html><html><head><?php wp_head(); ?></head><body <?php body_class(); ?>>\n"
                  "<?php if ( function_exists( 'is_shop' ) && ( is_shop() || is_product_taxonomy() ) ) { the_widget( 'WC_Widget_Price_Filter' ); woocommerce_catalog_ordering(); } ?>\n"
                  "<?php if ( function_exists( 'is_woocommerce' ) && is_woocommerce() ) { woocommerce_content(); } else { while ( have_posts() ) { the_post(); the_content(); } } ?>\n"
@@ -72,6 +75,11 @@ class Site:
 
 
 CONSENT_ALL = f"t2xc_consent=v1.1.{int(time.time())}"   # marketing consent granted (pixels may fire)
+# Does WordPress skip each raw-price block's render callback? ("skip" = short-circuited to empty, "run" = renders.)
+BLOCK_GATE = ('$o = array(); foreach ( array( "woocommerce/price-filter", "woocommerce/product-filter-price", '
+              '"woocommerce/product-filter-price-slider", "woocommerce/product-sale-badge" ) as $n ) { '
+              '$r = apply_filters( "pre_render_block", null, array( "blockName" => $n, "attrs" => array(), "innerBlocks" => array() ), null ); '
+              '$o[] = null === $r ? "run" : "skip"; } echo implode( ",", $o );')
 PIXEL_VALUE = re.compile(r'"value"\s*:\s*8\.5(?![0-9])|"amount"\s*:\s*850(?![0-9])|"price"\s*:\s*"?8\.5(?![0-9])')
 
 
@@ -132,9 +140,23 @@ if ( ! $vp ) {
 	$vp = get_post( $pid );
 }
 $s = wc_get_product_id_by_sku( "T2X-DEMO-001" );
+$sale = wc_get_product( wc_get_product_id_by_sku( "T2X-DEMO-002" ) );
+if ( $sale && "" === (string) $sale->get_sale_price() ) { $sale->set_sale_price( "7.00" ); $sale->save(); }
+$bp = get_page_by_path( "t2x-probe-blocks" );
+if ( ! $bp ) {
+	$sid = $sale ? $sale->get_id() : 0;
+	$content = "<!-- wp:woocommerce/product-new {\"rows\":1,\"columns\":4} /-->"
+		. "<!-- wp:woocommerce/single-product {\"productId\":" . $sid . "} --><div class=\"wp-block-woocommerce-single-product\">"
+		. "<!-- wp:woocommerce/product-sale-badge {\"badgeContent\":\"amount\"} /--><!-- wp:woocommerce/product-sale-badge {\"badgeContent\":\"percentage\"} /-->"
+		. "</div><!-- /wp:woocommerce/single-product -->";
+	$bpid = wp_insert_post( array( "post_type" => "page", "post_status" => "publish", "post_title" => "Probe blocks", "post_name" => "t2x-probe-blocks", "post_content" => $content ) );
+	$bp = get_post( $bpid );
+}
 $o = wc_create_order(); $o->add_product( wc_get_product( $s ), 1 ); $o->calculate_totals(); $o->set_status( "pending" ); $o->save();
 echo wp_json_encode( array( "var" => $vp->ID, "pid" => $s, "oid" => $o->get_id(), "key" => $o->get_order_key(),
 	"plink" => wp_make_link_relative( get_permalink( $s ) ), "vlink" => wp_make_link_relative( get_permalink( $vp->ID ) ),
+	"blink" => wp_make_link_relative( get_permalink( $bp->ID ) ),
+	"salelink" => $sale ? wp_make_link_relative( get_permalink( $sale->get_id() ) ) : "/", "bid" => $bp->ID,
 	"checkout" => wc_get_page_id( "checkout" ) ) );
 '''))
     return ids
@@ -195,6 +217,12 @@ def probe_hidden(base: str, ids: dict, checks: list, label: str) -> None:
     _, html5 = fetch(shop + "?orderby=price-desc")
     add("classic_price_order_ignored", product_links(html4) == links and product_links(html5) == links)
     add("sort_menu_has_no_price_option", 'value="price"' not in html and 'value="price-desc"' not in html)
+    st, html = fetch(base + ids["blink"])
+    add("blocks_page_renders", st == 200 and "<body" in html, st)
+    add("product_grid_payload_has_no_prices", "woocommerce_blocks-product-list-render" not in html
+        or ("%22prices%22" not in html and '"prices"' not in html))
+    add("product_grid_no_price", PRICE not in html and "8.50" not in html)
+    add("sale_badge_hidden", "wc-block-components-product-sale-badge" not in html and "1.50" not in html and "18%" not in html)
     st, html = fetch(base + ids["plink"], cookie=CONSENT_ALL)
     add("pixel_consented_has_pixel", st == 200 and "fbq(" in html, "control: the Meta pixel is configured and consent granted")
     add("pixel_and_datalayer_no_value", st == 200 and not PIXEL_VALUE.search(html) and PRICE not in html)
@@ -241,6 +269,12 @@ def probe_public(base: str, ids: dict, checks: list, label: str, theme: str) -> 
     add("control_variation_has_price", "display_price" in body)
     _, html = fetch(base + ids["plink"], cookie=CONSENT_ALL)
     add("control_pixel_has_value", bool(PIXEL_VALUE.search(html)))
+    if theme == "t2x-probe-plain":
+        # Block controls on the plain theme only: it loads wp-hooks so the grid payload prints, and it does not
+        # run theme2exsel's claim scrubber over page content (which removes sale-badge markup on its own).
+        _, bhtml = fetch(base + ids["blink"])
+        add("control_product_grid_payload_has_prices", "woocommerce_blocks-product-list-render" in bhtml and ("%22prices%22" in bhtml or '"prices"' in bhtml))
+        add("control_sale_badge_shows", "wc-block-components-product-sale-badge" in bhtml)
     _, html = fetch(base + ids["plink"])
     jar = http.cookiejar.CookieJar()
     st, _, hdrs = fetch_full(f"{base}/wp-json/wc/store/v1/cart", jar=jar)
@@ -256,6 +290,66 @@ def probe_public(base: str, ids: dict, checks: list, label: str, theme: str) -> 
         st, shop = fetch(f"{base}/shop/")
         _, filtered = fetch(f"{base}/shop/?max_price=1")
         add("control_classic_max_price_filters", len(product_links(filtered)) < len(product_links(shop)))
+
+
+def price_pattern(site: Site) -> re.Pattern:
+    """Every real price in the catalogue (read in 'edit' context, never filtered), with its ex-VAT form, as text."""
+    raw = site.php_eval(
+        '$out = array(); foreach ( wc_get_products( array( "limit" => -1, "status" => "publish", "type" => array( "simple", "variable", "variation" ) ) ) as $p ) {'
+        ' foreach ( array( $p->get_regular_price( "edit" ), $p->get_sale_price( "edit" ) ) as $v ) { if ( "" !== (string) $v ) { $out[] = (float) $v; } } '
+        ' if ( $p->is_type( "variable" ) ) { foreach ( $p->get_children() as $c ) { $cp = wc_get_product( $c ); if ( $cp ) { foreach ( array( $cp->get_regular_price( "edit" ), $cp->get_sale_price( "edit" ) ) as $v ) { if ( "" !== (string) $v ) { $out[] = (float) $v; } } } } } }'
+        ' echo wp_json_encode( array_values( array_unique( $out ) ) );')
+    prices = sorted({float(x) for x in json.loads(raw)})
+    forms = set()
+    for p in prices:
+        for v in (p, p / 1.2):           # shown price and its ex-VAT form (store VAT 20%)
+            s = f"{v:.2f}"
+            forms.add(re.escape(s).replace(r"\.", "[.,]"))
+    return re.compile(r"(?<![\d.,])(?:" + "|".join(sorted(forms, key=len, reverse=True)) + r")(?![\d])")
+
+
+def crawl(base: str, ids: dict, pattern: re.Pattern) -> dict:
+    """Fetch every front-end response type and every same-origin link found on the home and shop pages.
+    Returns {url: [matches]} for responses containing any known price form, plus the crawl size."""
+    host = urllib.parse.urlparse(base).netloc
+    targets = [
+        "/", "/shop/", "/?s=mug&post_type=product", ids["plink"], ids["vlink"], ids["blink"], ids["salelink"],
+        "/cart/", "/checkout/", "/my-account/", "/feed/", "/?post_type=product&feed=rss2", "/product/feed/",
+        "/wp-sitemap.xml", "/wp-sitemap-posts-product-1.xml", "/llms.txt", "/robots.txt",
+        "/wp-json/wc/store/v1/products?per_page=100", "/wp-json/wc/store/v1/products?type=variation&per_page=100",
+        "/wp-json/wc/store/v1/products/collection-data?calculate_price_range=true", "/wp-json/wc/store/v1/cart",
+        "/wp-json/wc/store/v1/products/categories", "/wp-json/wp/v2/product?per_page=100",
+        "/wp-json/oembed/1.0/embed?url=" + urllib.parse.quote(base + ids["plink"], safe=""),
+    ]
+    posts = [("/?wc-ajax=get_refreshed_fragments", {}),
+             ("/?wc-ajax=get_variation", {"product_id": ids["var"], "attribute_size": "S"}),
+             ("/wp-admin/admin-ajax.php", {"action": "woocommerce_get_variation", "product_id": ids["var"], "attribute_size": "S"})]
+    seen, hits = set(), {}
+    queue = list(dict.fromkeys(targets))
+    while queue and len(seen) < 90:
+        path = queue.pop(0)
+        url = path if path.startswith("http") else base + path
+        if url in seen:
+            continue
+        seen.add(url)
+        _, body = fetch(url)
+        found = sorted(set(pattern.findall(body)))
+        if found:
+            hits[url] = found[:6]
+        if path in ("/", "/shop/"):
+            for href in re.findall(r'href="([^"#]+)"', body):
+                href = href.replace("&amp;", "&")
+                u = urllib.parse.urlparse(href)
+                if (u.netloc in ("", host)) and not re.search(r"wp-admin|wp-login|logout|add-to-cart|\.css|\.js|\.png|\.jpg|\.woff", href):
+                    queue.append(href if href.startswith("http") else base + href if href.startswith("/") else base + "/" + href)
+    for path, data in posts:
+        url = base + path
+        _, body = fetch(url, data)
+        seen.add(url + " [POST]")
+        found = sorted(set(pattern.findall(body)))
+        if found:
+            hits[url + " [POST]"] = found[:6]
+    return {"responses": len(seen), "hits": hits}
 
 
 def order_pay_ok(url: str) -> bool:
@@ -307,23 +401,39 @@ def main() -> int:
                   ' $x = get_option( "t2xc_pixels", array() ); $x["meta_pixel_id"] = "100000000000001"; update_option( "t2xc_pixels", $x ); echo 1;')
     log = a.work / "debug.log"
     log.write_text("", encoding="utf-8")
+    pattern = price_pattern(site)
+    crawls: dict = {}
     site.start(a.work / "site", a.work / "router.php")
     try:
         for theme in ("theme2exsel-child", "t2x-probe-plain"):
             for model in ("enquiry", "login"):
                 set_state(site, theme, model)
+                # Generic, path-agnostic check: no known price form in ANY crawled response.
+                c = crawl(site.url, ids, pattern)
+                crawls[f"{theme}/{model}"] = c
+                checks.append({"case": f"{theme}/{model}:crawl_no_price_anywhere", "ok": not c["hits"] and c["responses"] >= 25,
+                               "detail": {"responses": c["responses"], "hits": c["hits"]}})
                 probe_hidden(site.url, ids, checks, f"{theme}/{model}")
                 # The price-filter widget gate itself (its HTML needs WooCommerce's price lookup table, so the
                 # page-level check above is backed by asking the gate directly).
                 gate = site.php_eval('echo false === apply_filters( "widget_display_callback", array(), new WC_Widget_Price_Filter(), array() ) ? "hidden" : "shown";')
                 checks.append({"case": f"{theme}/{model}:price_widget_gate_hidden", "ok": gate == "hidden", "detail": gate})
+                bgate = site.php_eval(BLOCK_GATE)
+                checks.append({"case": f"{theme}/{model}:price_blocks_not_rendered", "ok": bgate == "skip,skip,skip,skip", "detail": bgate})
             pay = f"{site.url}/checkout/order-pay/{ids['oid']}/?pay_for_order=true&key={ids['key']}"
             set_state(site, theme, "enquiry")
             checks.append({"case": f"{theme}/enquiry:order_pay_page_works", "ok": order_pay_ok(pay)})
             set_state(site, theme, "public")
+            c = crawl(site.url, ids, pattern)
+            crawls[f"{theme}/public"] = c
+            # Control: with prices public the same crawl must find prices in many responses, so the pattern works.
+            checks.append({"case": f"{theme}/public:control_crawl_finds_prices", "ok": len(c["hits"]) >= 5,
+                           "detail": {"responses": c["responses"], "responses_with_prices": len(c["hits"])}})
             probe_public(site.url, ids, checks, f"{theme}/public", theme)
             gate = site.php_eval('echo false === apply_filters( "widget_display_callback", array(), new WC_Widget_Price_Filter(), array() ) ? "hidden" : "shown";')
             checks.append({"case": f"{theme}/public:control_price_widget_gate_shown", "ok": gate == "shown", "detail": gate})
+            bgate = site.php_eval(BLOCK_GATE)
+            checks.append({"case": f"{theme}/public:control_price_blocks_render", "ok": bgate == "run,run,run,run", "detail": bgate})
         set_state(site, "theme2exsel-child", "public")
     finally:
         site.stop()
@@ -369,6 +479,12 @@ def main() -> int:
         checks.append({"case": "subdir-plain:admin_ajax_refused", "ok": not basket_has(sub.url, jar)})
         _, html = fetch(f"{sub.url}/?p={ids['pid']}&post_type=product")
         checks.append({"case": "subdir-plain:product_no_price", "ok": PRICE not in html and not ld_offers(html)})
+        sub_ids = dict(ids, plink=f"/?p={ids['pid']}&post_type=product", vlink=f"/?p={ids['var']}&post_type=product",
+                       blink=f"/?page_id={ids.get('bid', 0)}", salelink="/?post_type=product")
+        c = crawl(sub.url, sub_ids, pattern)
+        crawls["subdir-plain/enquiry"] = c
+        checks.append({"case": "subdir-plain/enquiry:crawl_no_price_anywhere", "ok": not c["hits"] and c["responses"] >= 15,
+                       "detail": {"responses": c["responses"], "hits": c["hits"]}})
     finally:
         sub.stop()
 
@@ -378,7 +494,8 @@ def main() -> int:
             logs += [ln for ln in lf.read_text(encoding="utf-8", errors="replace").splitlines() if re.search(r"PHP (Notice|Warning|Fatal|Parse)", ln)]
     checks.append({"case": "php_log_clean", "ok": not logs, "detail": logs[:5]})
     failed = [c for c in checks if not c["ok"]]
-    (a.work / "probe_report.json").write_text(json.dumps({"checks": checks, "failed": failed}, indent=1), encoding="utf-8")
+    (a.work / "probe_report.json").write_text(json.dumps({"checks": checks, "failed": failed, "price_pattern": pattern.pattern,
+                                                          "crawls": crawls}, indent=1), encoding="utf-8")
     print(json.dumps({"status": "FAIL" if failed else "PASS", "checks": len(checks), "failed": [c["case"] for c in failed],
                       "report": str(a.work / "probe_report.json")}))
     return 1 if failed else 0
