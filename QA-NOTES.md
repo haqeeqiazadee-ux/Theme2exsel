@@ -104,6 +104,21 @@ row: 7bc21ef.
   merge.
 - A stray form-feed character in an `enquiries.php` comment was removed.
 
+### Round 12 closure follow-up (Master Controller closure check on main 9275895: Z23 and Z37 only partly closed)
+
+- Z23: `theme2exsel_core_is_untouched_privacy_stub()` replaces only WordPress's own default draft. It must be the
+  site's privacy page and a draft not made by setup, never saved again (modified = created, no revisions), with
+  WordPress's default title and a SHA-256 match to WordPress's default privacy template for the site and locale.
+  E2E fixture `def:1,0,0,0`: the default draft is replaced; a draft with the user's own text, the default draft
+  edited afterwards and the default text under a user's own title are all kept. A fresh install's draft is replaced.
+- Z37: the escaping gate now judges every concatenated part of an echo:
+  - flagged: variables, unlisted calls, and double-quoted strings that interpolate;
+  - for a parenthesised ternary, only its branches;
+  - a `;` inside a string no longer ends the statement.
+
+  Its 17 fixtures run on every packaging run (`--self-test` runs them alone). They must flag `echo "$x"` and
+  `echo "a" . $x`, and must not flag `echo 'literal'` or `echo esc_html($x)`.
+
 ## Superseded: controller ruling, 1 December 2026 — split verdicts from round 11
 
 Ruling by the Master Controller session (founder-delegated, CLAUDE.md rule 10), after the plugin had no P1/P2 for

@@ -384,6 +384,56 @@ function theme2exsel_core_setup_page_specs() {
 }
 
 /**
+ * WordPress's default privacy-policy text for this site in its locale, line endings normalised; '' when WordPress
+ * cannot build it.
+ *
+ * @return string
+ */
+function theme2exsel_core_default_privacy_content() {
+	if ( ! class_exists( 'WP_Privacy_Policy_Content' ) ) {
+		$file = ABSPATH . 'wp-admin/includes/class-wp-privacy-policy-content.php';
+		if ( ! is_readable( $file ) ) {
+			return '';
+		}
+		require_once $file;
+	}
+	$switched = function_exists( 'switch_to_locale' ) && switch_to_locale( get_locale() );
+	$content  = (string) WP_Privacy_Policy_Content::get_default_content();
+	if ( $switched ) {
+		restore_previous_locale();
+	}
+	return trim( str_replace( "\r\n", "\n", $content ) );
+}
+
+/**
+ * Is this WordPress's own untouched privacy-policy draft, the one the installer (or Settings > Privacy > Create)
+ * writes? Every condition must hold, so a draft a person wrote or changed is never replaced (Codex r12 Z23):
+ * it is the site's privacy page, a draft not made by this setup, never saved again (modified = created, no
+ * revisions), titled with WordPress's default title, and its text is byte-for-byte WordPress's default privacy
+ * template for this site and locale (compared by hash).
+ *
+ * @param WP_Post|null $post Candidate page.
+ * @return bool
+ */
+function theme2exsel_core_is_untouched_privacy_stub( $post ) {
+	if ( ! $post instanceof WP_Post || 'page' !== $post->post_type || 'draft' !== $post->post_status ) {
+		return false;
+	}
+	if ( (int) get_option( 'wp_page_for_privacy_policy' ) !== (int) $post->ID || get_post_meta( $post->ID, '_t2xc_setup', true ) ) {
+		return false;
+	}
+	if ( $post->post_modified_gmt !== $post->post_date_gmt || wp_get_post_revisions( $post->ID, array( 'fields' => 'ids' ) ) ) {
+		return false;
+	}
+	// The installer and Settings > Privacy both use WordPress's own translated title.
+	if ( $post->post_title !== __( 'Privacy Policy' ) ) { // phpcs:ignore WordPress.WP.I18n.MissingArgDomain -- WordPress core's own string.
+		return false;
+	}
+	$default = theme2exsel_core_default_privacy_content();
+	return '' !== $default && hash_equals( hash( 'sha256', $default ), hash( 'sha256', trim( str_replace( "\r\n", "\n", (string) $post->post_content ) ) ) );
+}
+
+/**
  * Step: create the pages that do not exist yet. Returns [ log row, key => page id ].
  *
  * @param bool $replace_front Make the setup Home page the front page even if the store already has one.
@@ -409,13 +459,9 @@ function theme2exsel_core_setup_pages( $replace_front = false ) {
 		}
 		if ( $existing ) {
 			$ids[ $key ] = (int) $existing->ID;
-			// Only WordPress's own untouched privacy-policy draft (never edited since it was created) is replaced by
-			// the template. A draft or private policy someone has worked on keeps its text and status (Codex r12 Z23).
-			$untouched_stub = 'privacy' === $key && 'draft' === $existing->post_status
-				&& $existing->post_modified_gmt === $existing->post_date_gmt
-				&& empty( get_post_meta( $existing->ID, '_t2xc_setup', true ) )
-				&& (int) get_option( 'wp_page_for_privacy_policy' ) === (int) $existing->ID;
-			if ( $untouched_stub ) {
+			// Only WordPress's own untouched privacy-policy draft is replaced by the template. A draft or private
+			// policy someone has written keeps its text and status (Codex r12 Z23).
+			if ( 'privacy' === $key && theme2exsel_core_is_untouched_privacy_stub( $existing ) ) {
 				wp_update_post( array( 'ID' => $existing->ID, 'post_status' => 'publish', 'post_content' => $spec['content'] ) );
 				update_post_meta( $existing->ID, '_t2xc_setup', 1 );
 				update_post_meta( $existing->ID, '_t2xc_legal_review', 1 );

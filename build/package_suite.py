@@ -100,7 +100,130 @@ def theme_version(style: Path) -> str:
     return m.group(1) if m else "0.0.0"
 
 
-ECHO_RAW = re.compile(r"\b(?:echo|print)\s+(?!esc_|wp_kses|wp_json_encode|absint|intval|\(int\)|\(float\)|number_format_i18n|'|\"|wc_price|theme2exsel_core_render_field|get_submit_button|submit_button|wp_nonce_field|settings_fields|do_shortcode)([^;]+);")
+ECHO_START = re.compile(r"\b(?:echo|print)\s+")
+# Calls whose output is escaped (or is markup WordPress builds safely); a part of an echo that starts with one is safe.
+SAFE_CALL = re.compile(r"^(?:esc_[a-z_]+|wp_kses(?:_post|_data)?|wp_json_encode|absint|intval|floatval|\(int\)|\(float\)"
+                       r"|number_format_i18n|wc_price|theme2exsel_core_render_field|get_submit_button|submit_button"
+                       r"|wp_nonce_field|settings_fields|do_shortcode|checked|selected|disabled"
+                       r"|nl2br\(\s*esc_html)(?![A-Za-z0-9_])")
+
+
+def split_top(expr: str, seps: str) -> list:
+    """Split a PHP expression on the separator characters in `seps` found outside quotes and brackets; each item is
+    (separator that ended it, text). '.' between two digits is a decimal point, not concatenation."""
+    parts, cur, quote, depth, i = [], "", "", 0, 0
+    while i < len(expr):
+        c = expr[i]
+        if quote:
+            cur += c
+            if c == "\\" and i + 1 < len(expr):
+                cur += expr[i + 1]
+                i += 1
+            elif c == quote:
+                quote = ""
+        elif c in "'\"":
+            quote, cur = c, cur + c
+        elif c in "([{":
+            depth, cur = depth + 1, cur + c
+        elif c in ")]}":
+            depth, cur = depth - 1, cur + c
+        elif c in seps and depth == 0 and not (c == "." and cur[-1:].isdigit() and expr[i + 1:i + 2].isdigit()):
+            parts.append((c, cur.strip()))
+            cur = ""
+        else:
+            cur += c
+        i += 1
+    parts.append(("", cur.strip()))
+    return [(s, p) for s, p in parts if p]
+
+
+def echo_statements(line: str) -> list:
+    """The argument of every echo/print on a line, up to its ';' outside quotes (a ';' inside a string literal does
+    not end it). A statement with no ';' on the line (continued on the next) is not judged, as before."""
+    out = []
+    for m in ECHO_START.finditer(line):
+        rest = line[m.end():]
+        items = split_top(rest, ";")
+        if items and items[0][0] == ";":
+            out.append(items[0][1])
+    return out
+
+
+def wrapped(part: str) -> bool:
+    """True when the whole part is one parenthesised group: the '(' at the start closes at the very end."""
+    if not (part.startswith("(") and part.endswith(")")):
+        return False
+    quote, depth, i = "", 0, 0
+    while i < len(part):
+        c = part[i]
+        if quote:
+            if c == "\\":
+                i += 1
+            elif c == quote:
+                quote = ""
+        elif c in "'\"":
+            quote = c
+        elif c == "(":
+            depth += 1
+        elif c == ")":
+            depth -= 1
+            if depth == 0 and i != len(part) - 1:
+                return False
+        i += 1
+    return depth == 0
+
+
+def split_concat(expr: str) -> list:
+    """Split a PHP expression on top-level '.' (outside quotes and brackets)."""
+    return [p for _, p in split_top(expr, ".")]
+
+
+def unescaped_echo(expr: str) -> bool:
+    """True when any concatenated part of an echo/print argument can carry unescaped data (Codex r12 Z37 closure):
+    a variable, an unlisted call, or a double-quoted string that interpolates a variable. In a parenthesised
+    ternary only the two branches are output, so only they are judged."""
+    for part in split_concat(expr.strip()):
+        if wrapped(part):
+            inner = split_top(part[1:-1], "?:")
+            if len(inner) == 3 and inner[0][0] == "?" and inner[1][0] == ":":
+                if unescaped_echo(inner[1][1]) or unescaped_echo(inner[2][1]):
+                    return True
+                continue
+            if unescaped_echo(part[1:-1]):
+                return True
+            continue
+        if part.startswith("'") and part.endswith("'") and len(part) > 1:
+            continue
+        if part.startswith('"') and part.endswith('"') and len(part) > 1:
+            if re.search(r"(?<!\\)\$[A-Za-z_{]", part[1:-1]):
+                return True
+            continue
+        if SAFE_CALL.match(part) or re.fullmatch(r"\d+(?:\.\d+)?|PHP_EOL", part):
+            continue
+        return True
+    return False
+
+
+ECHO_FIXTURES = {
+    'echo "$x";': True, 'echo "a" . $x;': True, 'echo "a {$x[1]}";': True, 'echo $x;': True,
+    "echo 'a' . get_the_title();": True, "echo 'literal';": False, "echo esc_html($x);": False,
+    'echo "plain text";': False, "echo esc_attr( $a ) . '\"' . esc_url( $b );": False, 'echo "cost \\$5";': False,
+    "echo (int) $n . ' items';": False, "echo 1.5;": False,
+    # a ';' inside a string does not end the statement; the variable after it is still judged
+    "echo '<a onclick=\"x();\">' . $label;": True, "echo '<a onclick=\"x();\">' . esc_html( $label );": False,
+    # in a parenthesised ternary only the branches are output
+    "echo '<a class=\"t' . ( $a === $b ? ' on' : '' ) . '\">';": False, "echo ( $a ? $raw : '' );": True,
+    "echo '<option' . selected( $v, $k, false ) . '>';": False,
+}
+
+
+def echo_self_test() -> list:
+    """The escaping gate's fixtures; returns the statements it judges wrongly."""
+    wrong = []
+    for stmt, flagged in ECHO_FIXTURES.items():
+        if any(unescaped_echo(e) for e in echo_statements(stmt)) != flagged:
+            wrong.append(stmt)
+    return wrong
 REMOTE_CALL = re.compile(r"\b(?:wp_remote_(?:get|post|request|head)|wp_safe_remote_(?:get|post|request|head)|curl_exec|file_get_contents\(\s*['\"]https?:)")
 STATE_HOOK = re.compile(r"add_action\(\s*['\"](admin_post_[a-z0-9_]+|wp_ajax_(nopriv_)?[a-z0-9_]+)['\"]\s*,\s*(?:['\"]([a-z0-9_]+)['\"]|(static\s+)?function)", re.I)
 
@@ -127,9 +250,11 @@ def envato_gates(folder: Path, label: str, fn_prefixes: tuple, class_prefixes: t
             if not line.startswith((" ", "\t")) and REMOTE_CALL.search(line):
                 errs.append(f"remote call at file scope (runs on load): {rel}:{n}")
             if escaping and "phpcs:ignore WordPress.Security.EscapeOutput" not in line:
-                for em in ECHO_RAW.finditer(line):
+                for expr in echo_statements(line):
+                    if not unescaped_echo(expr):
+                        continue
                     if n == 1 or "phpcs:ignore" not in lines[n - 2]:
-                        errs.append(f"unescaped echo: {rel}:{n}: {em.group(0)[:80]}")
+                        errs.append(f"unescaped echo: {rel}:{n}: echo {expr[:80]}")
         public_actions = set(re.findall(r"['\"](?:admin_post|wp_ajax)_nopriv_([a-z0-9_]+)['\"]", text, re.I))
         for m in STATE_HOOK.finditer(text):
             hook, nopriv, named = m.group(1), m.group(2), m.group(3)
@@ -190,9 +315,17 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--theme", type=Path, default=DEFAULT_THEME)
     ap.add_argument("--out", type=Path, default=ROOT / "dist")
+    ap.add_argument("--self-test", action="store_true", help="run the escaping gate's fixtures only")
     a = ap.parse_args()
 
-    report: dict = {"errors": [], "warnings": [], "relocated": [], "excluded": sorted(EXCLUDE_FROM_THEME)}
+    # The escaping gate proves itself on its fixtures on every run; a gate that misjudges one fails the package.
+    wrong = echo_self_test()
+    if a.self_test:
+        print(json.dumps({"echo_fixtures": len(ECHO_FIXTURES), "wrong": wrong}))
+        return 1 if wrong else 0
+
+    report: dict = {"errors": [f"escaping gate fixture misjudged: {w}" for w in wrong], "warnings": [], "relocated": [],
+                    "excluded": sorted(EXCLUDE_FROM_THEME)}
     out = a.out
     if out.exists():
         shutil.rmtree(out)
