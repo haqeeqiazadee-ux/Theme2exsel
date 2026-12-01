@@ -112,7 +112,7 @@ SAFE_CALL = re.compile(r"^(?:esc_html|esc_attr|esc_url|esc_js|esc_textarea|esc_x
                        r"|wc_price|theme2exsel_core_render_field|get_submit_button|submit_button|wp_nonce_field"
                        r"|settings_fields|checked|selected|disabled)\s*(?=\()")
 CAST = re.compile(r"^\(\s*(?:int|integer|float|double|bool|boolean)\s*\)\s*")
-OPERAND = re.compile(r"\$[A-Za-z_]\w*(?:\[[^\[\]]*\]|->[A-Za-z_]\w*)*")
+OPERAND = re.compile(r"\$[A-Za-z_\x7f-\U0010ffff][\w\x7f-\U0010ffff]*(?:\[[^\[\]]*\]|->[A-Za-z_\x7f-\U0010ffff][\w\x7f-\U0010ffff]*)*")
 
 
 def safe_part(part: str) -> bool:
@@ -219,6 +219,12 @@ def literal_string(part: str, quote: str) -> bool:
     return False
 
 
+def is_name_start(c: str) -> bool:
+    """PHP identifiers start with a letter, an underscore or any byte from 0x7f up, so "$" + a non-ASCII character
+    is a variable."""
+    return c == "_" or ("a" <= c <= "z") or ("A" <= c <= "Z") or ord(c) >= 0x7F
+
+
 def interpolates(body: str) -> bool:
     """True when the body of a PHP double-quoted string interpolates a variable. Escapes are read left to right, so
     "\\$x" is a literal dollar but "\\\\$x" is an escaped backslash followed by $x, which interpolates."""
@@ -228,7 +234,7 @@ def interpolates(body: str) -> bool:
         if c == "\\":
             i += 2
             continue
-        if c == "$" and i + 1 < len(body) and (body[i + 1].isalpha() or body[i + 1] in "_{"):
+        if c == "$" and i + 1 < len(body) and (is_name_start(body[i + 1]) or body[i + 1] == "{"):
             return True
         if c == "{" and body[i + 1:i + 2] == "$":
             return True
@@ -301,6 +307,11 @@ ECHO_FIXTURES = {
     # only real output escapers are safe: esc_sql / esc_like / esc_url_raw leave HTML intact (Codex pass 6)
     "echo esc_sql( $x );": True, "echo esc_like( $x );": True, "echo esc_url_raw( $x );": True,
     "echo wp_json_encode( $x );": True, "echo do_shortcode( $x );": True, "echo esc_html__( 'a', 'b' );": False,
+    # PHP's tokenizer decides what a string interpolates: heredocs, ${x}, backticks (Codex pass 7)
+    "echo <<<EOT\nHello $name\nEOT;": True, "echo <<<EOT\nplain text\nEOT;": False, 'echo "a ${x} b";': True,
+    "echo `ls $d`;": True, "echo <<<'EOT'\nHello $name\nEOT;": False,
+    # PHP names may start with a byte from 0x7f up (Codex pass 7)
+    'echo "$©";': True, 'echo "a {$é}";': True, 'echo "cost $5";': False, "echo (int) $©;": False,
     "echo 'it\\'s' . esc_html( $x );": False, "echo \"a\" ? 'x' : 'y';": False,
 }
 
