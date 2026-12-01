@@ -116,6 +116,8 @@ SAFE_CALL = re.compile(r"^\\?(?:esc_html|esc_attr|esc_url|esc_js|esc_textarea|es
                        r"|get_current_user_id|get_current_blog_id|time|boolval|intdiv|array_sum|array_product|str_word_count"
                        r"|current_user_can|has_action|has_filter|get_queried_object_id|get_num_queries"
                        r"|is_object|is_scalar|is_callable|is_iterable|is_countable|is_resource"
+                       # encoders whose output is only hex, base64 or percent-encoded characters
+                       r"|md5|sha1|hash|bin2hex|urlencode|rawurlencode|base64_encode"
                        # string and array predicates that return an integer or a boolean
                        r"|in_array|array_key_exists|str_contains|str_starts_with|str_ends_with|strpos|stripos|strcmp"
                        r"|strcasecmp|version_compare|preg_match|crc32|ord|hexdec|wp_next_scheduled|get_post_thumbnail_id"
@@ -143,7 +145,7 @@ DATE_CALL = re.compile(r"^\\?(?:date|gmdate|wp_date|date_i18n)\s*(?=\()", re.I)
 NAMED_ARG = re.compile(r"^[A-Za-z_]\w*\s*:(?!:)\s*")
 CAST_NUM = re.compile(r"^\(\s*(?:int|integer|float|double|bool|boolean)\s*\)\s*", re.I)
 CAST_STR = re.compile(r"^\(\s*string\s*\)\s*", re.I)
-NUMBER = re.compile(r"[+-]?(?:\d[\d_]*(?:\.\d[\d_]*)?(?:[eE][+-]?\d+)?|0[xX][0-9a-fA-F_]+|0[bB][01_]+|0[oO][0-7_]+)")
+NUMBER = re.compile(r"[+-]?(?:(?:\d[\d_]*\.?[\d_]*|\.\d[\d_]*)(?:[eE][+-]?\d+)?|0[xX][0-9a-fA-F_]+|0[bB][01_]+|0[oO][0-7_]+)")
 CONSTANT = re.compile(r"(?:true|false|null)|PHP_EOL|PHP_INT_MAX|PHP_INT_MIN|PHP_VERSION_ID|PHP_VERSION", re.I)
 # Operators whose result is a boolean or an integer, whatever the operands: comparison, logical and shift.
 
@@ -198,9 +200,10 @@ def literal(part: str) -> bool:
 # Top-level operators, from the loosest binding down (PHP 8): ?: ?? ; || && and or xor and the comparisons (a boolean
 # whatever the operands, but only the comparisons, not bitwise | & ^ which can yield strings); . ; + - * / % ** << >> (a
 # number). Looked for with quotes and brackets masked out.
-LOGICAL_OPERATOR = re.compile(r"===|!==|==|!=|<>|<=>|<=|>=|&&|\|\||(?<![-=<])<(?![<=])|(?<![-=>])>(?![>=])"
-                              # the keyword operators, but not a variable, property or constant of that name ($or, ->or)
-                              r"|(?<![\w$>:\\])(?:and|or|xor|instanceof)(?![\w(])", re.I)
+#
+# The keyword operators (and, or, xor, instanceof) are deliberately NOT counted: print binds tighter than and/or/xor, so
+# "print $x and true" prints $x, and a variable, property or constant can be spelled like a keyword ($or, ->  or).
+LOGICAL_OPERATOR = re.compile(r"===|!==|==|!=|<>|<=>|<=|>=|&&|\|\||(?<![-=<])<(?![<=])|(?<![-=>])>(?![>=])")
 BITWISE_OPERATOR = re.compile(r"(?<![&|])[&|^](?![&|])")
 NUMERIC_OPERATOR = re.compile(r"\*\*|<<|>>|[*/%]|(?<!\+)\+(?![+=])|(?<!-)-(?![->=-])")
 
@@ -220,6 +223,11 @@ def sprintf_safe(args: list) -> bool:
         if not pos:
             nxt += 1
         if conv in "dufFeEgGhHboxX":
+            continue
+        if conv == "c":
+            # %c turns a number into a character (60 -> "<"): only a literal argument is safe
+            if idx < 1 or idx >= len(args) or not literal(args[idx]):
+                return False
             continue
         if idx < 1 or idx >= len(args) or not safe_part(args[idx]):
             return False
@@ -493,7 +501,7 @@ ECHO_FIXTURES = {
     # Codex pass 14: a variable or property named like an operator keyword is a variable; ++/-- keep strings; a
     # comparison binds looser than '.', so the whole expression is a boolean or an integer
     "echo $or;": True, "echo $and;": True, "echo $xor;": True, "echo $instanceof;": True, "echo $obj->or;": True,
-    "echo $a and $b;": False, "echo $a or $b;": False, "echo --$x;": True, "echo ++$x;": True, "echo $x++;": True,
+    "echo $a and $b;": True, "echo $a or $b;": True, "echo --$x;": True, "echo ++$x;": True, "echo $x++;": True,
     "echo $x--;": True, "echo -$x;": False,
     "echo $a . $b === 'ab';": False, "echo $a . $b == $c;": False, "echo $a . $b > $c;": False,
     "echo $a . $b <=> $c;": False, "echo $a . $b && $c;": False, "echo ( $a . $b === 'ab' );": False,
@@ -502,6 +510,15 @@ ECHO_FIXTURES = {
     "echo str_contains( $x, 'a' );": False, "echo strpos( $x, 'a' );": False, "echo version_compare( $a, $b );": False,
     "echo preg_match( '/a/', $x );": False, "echo crc32( $x );": False, "echo ord( $x );": False,
     "echo wp_next_scheduled( 'hook' );": False, "echo get_post_thumbnail_id( $id );": False,
+    # Codex pass 15: keyword operators (print binds tighter than and/or/xor), `-> or` with whitespace, %c, backticks,
+    # numeric literal spellings, ordinary encoders
+    "print $x and true;": True, "echo $x or false;": True, "echo $x xor false;": True, "echo $obj-> or;": True,
+    "echo $obj->\n and;": True, "echo $x instanceof Foo;": True,
+    "echo sprintf( '%cimg src=x onerror=alert(1)>', intval( $x ) );": True, "echo sprintf( '%c', 60 );": False,
+    "echo sprintf( '%c', $x );": True, "echo `cat /tmp/t2x-label`;": True, "echo `hostname -f`;": True,
+    "echo .5;": False, "echo 5.;": False, "echo 1.e3;": False, "echo 0o17;": False,
+    "echo md5( $x );": False, "echo sha1( $x );": False, "echo hash( 'sha256', $x );": False,
+    "echo bin2hex( $x );": False, "echo urlencode( $x );": False, "echo rawurlencode( $x );": False,
     # function names are case-insensitive and may be fully qualified (Codex pass 8)
     "echo NL2BR( esc_html( $x ) );": False, "echo \\nl2br( esc_html( $x ) );": False, "echo (INT) $n;": False,
     "echo ESC_HTML( $x );": False, "echo \\esc_html( $x );": False, "echo Esc_Sql( $x );": True,

@@ -42,7 +42,8 @@ for ( $i = 0; $i < $count; $i++ ) {
 					break;
 				}
 			}
-			$expr .= $has_var ? '"{$__interpolated__}"' : ( 'heredoc' === $open ? '""' : $text );
+			// A backtick string runs a shell command whatever it contains, so it always counts as interpolating.
+			$expr .= ( $has_var || '`' === $open ) ? '"{$__interpolated__}"' : ( 'heredoc' === $open ? '""' : $text );
 			$j     = $k;
 			continue;
 		}
