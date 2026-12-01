@@ -196,6 +196,25 @@ def call_args(part: str, m) -> list:
     return out
 
 
+SAFE_PROTOCOLS = {"http", "https", "mailto", "tel", "sms", "ftp", "ftps", "news", "irc", "ircs", "gopher", "nntp",
+                  "feed", "telnet", "webcal", "xmpp", "sftp", "skype", "viber", "whatsapp", "geo"}
+
+
+def protocols_ok(arg: str) -> bool:
+    """null, or a literal array of harmless URL schemes (never javascript:, data:, vbscript:)."""
+    arg = arg.strip()
+    if arg.lower() == "null":
+        return True
+    if not literal_array(arg):
+        return False
+    return all(v.lower() in SAFE_PROTOCOLS for v in re.findall(r"""['"]([^'"]*)['"]""", arg))
+
+
+def allowed_html_ok(arg: str) -> bool:
+    """A static allowed-HTML policy must not allow an on* event-handler attribute or a javascript: scheme."""
+    return not re.search(r"""['"]on[a-z]+['"]|javascript:""", arg, re.I)
+
+
 def literal_array(part: str) -> bool:
     """array( 'k' => 'v', ... ) or [ 'k' => 'v', ... ] whose keys and values are all literals."""
     part = part.strip()
@@ -332,10 +351,23 @@ def safe_part(part: str) -> bool:
         if not wrapped(part[m.end():]):
             return False
         name = m.group(0).strip().lstrip("\\").lower()
+        if name in ("htmlspecialchars", "htmlentities"):
+            # Quotes are escaped only with ENT_QUOTES (the default is ENT_COMPAT before PHP 8.1, which leaves ' alone,
+            # and WordPress still runs on older PHP): require it explicitly.
+            args = call_args(part, m)
+            if args is None or len(args) < 2 or "ENT_QUOTES" not in args[1].upper() or "ENT_NOQUOTES" in args[1].upper():
+                return False
         if name == "wc_price":
             # wc_price( $price, $args ): the options array (price_format, separators, currency) is printed unescaped
             args = call_args(part, m)
             if args is None or (len(args) >= 2 and not literal_array(args[1])):
+                return False
+        if name == "wp_kses":
+            # wp_kses( $html, $allowed_html, $protocols ): a static policy that allows an on* event-handler attribute, or
+            # a protocol list that is not a literal list of harmless schemes, defeats it. A policy built elsewhere
+            # (self::svg_tags(), a variable) is the developer's own and is not analysed.
+            args = call_args(part, m)
+            if args is None or (len(args) >= 2 and not allowed_html_ok(args[1])) or (len(args) >= 3 and not protocols_ok(args[2])):
                 return False
         if name in ("esc_url", "get_submit_button", "submit_button"):
             args = call_args(part, m)
@@ -344,6 +376,9 @@ def safe_part(part: str) -> bool:
             # esc_url( $url, $protocols, 'db' ) keeps apostrophes (it is for storage, not HTML); only 'display' is safe.
             # WordPress compares the context exactly, so 'DISPLAY' is not 'display'.
             if name == "esc_url" and len(args) >= 3 and args[2].strip() not in ("'display'", '"display"'):
+                return False
+            # The protocols list must be null or a literal list of harmless schemes (array( 'javascript' ) is not).
+            if name == "esc_url" and len(args) >= 2 and not protocols_ok(args[1]):
                 return False
             # get_submit_button / submit_button print their fifth argument (other attributes) verbatim: only a literal
             # or an array of literals is safe.
@@ -624,6 +659,21 @@ ECHO_FIXTURES = {
     "\\var_dump( $x );": True, "\\readfile( $x );": True, "\\passthru( $x );": True, "\\vprintf( '%s', array( $x ) );": True,
     "$debug = print_r( $x, true );": False, "$debug = var_export( $x, true );": False,
     "echo esc_html( print_r( $x, true ) );": False, "$d = print_r( $x, $return );": True, "$d = print_r( $x, false );": True,
+    # htmlspecialchars / htmlentities escape quotes only with ENT_QUOTES
+    "echo htmlspecialchars( $x );": True, "echo htmlspecialchars( $x, ENT_NOQUOTES );": True,
+    "echo htmlspecialchars( $x, ENT_COMPAT );": True, "echo htmlspecialchars( $x, $flags );": True,
+    "echo htmlspecialchars( $x, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8' );": False, "echo htmlentities( $x );": True,
+    # Codex pass 23: wp_kses and esc_url policy arguments are checked when they are static
+    "echo wp_kses( $raw, array( 'img' => array( 'src' => true, 'onerror' => true ) ) );": True,
+    "echo wp_kses( $raw, array( 'a' => array( 'href' => true ) ), array( 'javascript' ) );": True,
+    "echo wp_kses( $raw, array( 'a' => array( 'href' => true ) ), array( 'https' ) );": False,
+    "echo wp_kses( $raw, array( 'a' => array( 'href' => true ) ) );": False, "echo wp_kses( $raw, self::svg_tags() );": False,
+    "echo wp_kses( $raw, $allowed );": False, "echo wp_kses( $raw, $allowed, $protocols );": True,
+    "echo wp_kses( $raw, array( 'a' => array( 'onclick' => true ) ) );": True,
+    "echo '<a href=\"' . esc_url( $raw, array( 'javascript' ) ) . '\">';": True,
+    "echo '<a href=\"' . esc_url( $raw, array( 'tel' ) ) . '\">';": False,
+    "echo '<a href=\"' . esc_url( $raw, null ) . '\">';": False, "echo esc_url( $raw, $protocols );": True,
+    "echo esc_url( $raw, array( 'mailto', 'tel' ) );": False, "echo esc_url( $raw, array( 'data' ) );": True,
     # Codex pass 22: wc_price prints its options array; static double-quoted sprintf format; explicit binary = false
     "echo wc_price( 1, [ 'price_format' => $raw ] );": True, "echo wc_price( 1234.5, [ 'decimal_separator' => $raw ] );": True,
     "echo wc_price( 1234.5, [ 'thousand_separator' => $raw ] );": True, "echo wc_price( $p );": False,

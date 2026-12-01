@@ -148,6 +148,11 @@ row: 7bc21ef.
     `wc_price( $p, $args )` prints its options array (price format, separators, currency) unescaped, so the second argument
     must be a literal array; `md5`/`sha1`/`hash` accept only an explicit `false` binary flag; `sprintf` accepts a static
     single- or double-quoted format (Codex pass 22).
+    `esc_url()`'s protocol list must be `null` or a literal list of harmless schemes (never `javascript`, `data`,
+    `vbscript`); a static `wp_kses()` policy must not allow an `on*` attribute or a `javascript:` scheme, and its protocol
+    list follows the same rule; a policy built elsewhere (`self::svg_tags()`, a variable) is the developer's own and is
+    not analysed (scoped, Codex pass 23). `htmlspecialchars`/`htmlentities` need an explicit `ENT_QUOTES` (the default
+    leaves `'` alone before PHP 8.1).
   - Assignment binds loosest and is read first: `$a = expr` prints `expr`; `+= -= *= /= %= **= <<= >>=` print numbers; `.=`,
     `??=`, `&=`, `|=` and `^=` can print a string held in the variable, so they are never safe (Codex pass 18). An assignment is read first
     only when its operator comes before the first `?` (`$s .= $c ? 'a' : 'b'` assigns the ternary); a `?` that comes
@@ -169,7 +174,7 @@ row: 7bc21ef.
     and always counts as interpolating (Codex pass 15).
   - Helper calls judged by their arguments are never safe with PHP 8 named arguments or a `...` spread, because
     position decides what is printed. Also flagged on purpose: `match`, indexing a call result, `b'...'` literals.
-  - Its 360 fixtures run on every packaging run (`--self-test` runs them alone); a misjudged fixture fails the
+  - Its 380 fixtures run on every packaging run (`--self-test` runs them alone); a misjudged fixture fails the
     package. They include `echo "$x"`, `echo "a" . $x`, `echo esc_html($a), "$x"` (flagged) and `echo 'literal'`,
     `echo esc_html($x)` (not flagged), and every case Codex listed in passes 5 to 13. A planted file with three bad
     echoes (`ECHO "<p>$x</p>"`, a multi-line `echo(`, a comma-separated pair) is flagged by `envato_gates`.
