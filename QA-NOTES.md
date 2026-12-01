@@ -143,7 +143,7 @@ row: 7bc21ef.
     `esc_sql`, `esc_like`, `esc_url_raw`, `wp_json_encode` and `do_shortcode` are not, so the two plain-text email lines
     that print `esc_url_raw()` carry a justified `phpcs:ignore` (text/plain body, no HTML context).
 
-  Its 71 fixtures run on every packaging run (`--self-test` runs them alone). They must flag `echo "$x"`,
+  Its 74 fixtures run on every packaging run (`--self-test` runs them alone). They must flag `echo "$x"`,
   `echo "a" . $x` and `echo esc_html($a), "$x"`, and must not flag `echo 'literal'` or `echo esc_html($x)`.
 - Closure passes: pass 1 and pass 2 each returned OPEN on a narrower case (no installer provenance and the `"\$x"`
   escape; then the time-window provenance and comma-separated echo arguments). Each was fixed in the code above.
