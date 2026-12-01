@@ -106,24 +106,29 @@ row: 7bc21ef.
 
 ### Round 12 closure follow-up (Master Controller closure check on main 9275895: Z23 and Z37 only partly closed)
 
-- Z23: `theme2exsel_core_is_untouched_privacy_stub()` replaces only WordPress's own default draft. It must be the
-  site's privacy page and a draft not made by setup, never saved again (modified = created, no revisions), with
-  WordPress's default title and a SHA-256 match to WordPress's default privacy template for the site and locale.
-  It must also have installer provenance: written by the first administrator within a minute of that account's
-  registration, which is the same request as the install.
-  E2E fixture `def:1,0,0,0,0`: the installer's draft is replaced. Four drafts are kept: the user's own text, the
-  installer draft edited later, the default text under a user's own title, and the default title and text made two
-  hours after install. A real fresh install's draft is replaced.
-  The first Codex closure pass returned OPEN for the missing provenance and for the `"\\$x"` escape case, and both
-  were fixed.
-- Z37: the escaping gate now judges every concatenated part of an echo:
-  - flagged: variables, unlisted calls, and double-quoted strings that interpolate;
+- Z23: `theme2exsel_core_is_untouched_privacy_stub()` replaces only the exact draft row WordPress's installer writes.
+  WordPress core (`wp_install_defaults()`, wp-admin/includes/upgrade.php) inserts it directly into the posts table as
+  page ID 3 with guid `<home>/?page_id=3`, the translated title and slug, a real GMT date equal to its modified date,
+  and the default privacy text. A draft made through any WordPress API (editor, REST, Settings > Privacy > Create,
+  `wp_insert_post`) gets an empty slug and the floating GMT date `0000-00-00 00:00:00`, so it can never match, even
+  with the same text. `theme2exsel_core_privacy_installer_fingerprint()` checks that row (and a SHA-256 match to the
+  default template for the site and locale); the wrapper adds: the site's privacy page, not made by setup, no
+  revisions, template meta `default`.
+  E2E fixture `def:1,0,0,0,0,0,0:floating`: the installer row is replaced. Six rows are kept: the same draft made
+  through an API, the installer row with the user's own text, edited later or under the user's own title, an explicitly
+  dated draft with the installer's slug and text under another id, and a real `wp_insert_post` draft (its GMT date
+  is checked to be the floating zero date). A real fresh install's draft is replaced.
+- Z37: the escaping gate judges every comma-separated argument of an echo and every concatenated part of it:
+  - flagged: variables, unlisted calls, and double-quoted strings that interpolate (escapes read left to right, so
+    `"\$x"` interpolates);
+  - a safe call counts only when it is the whole part (`esc_html($a) + $b` is flagged);
   - for a parenthesised ternary, only its branches;
-  - a `;` inside a string no longer ends the statement;
-  - backslash escapes are read left to right, so `"\\$x"` interpolates.
+  - a `;` inside a string no longer ends the statement.
 
-  Its 20 fixtures run on every packaging run (`--self-test` runs them alone). They must flag `echo "$x"` and
-  `echo "a" . $x`, and must not flag `echo 'literal'` or `echo esc_html($x)`.
+  Its 28 fixtures run on every packaging run (`--self-test` runs them alone). They must flag `echo "$x"`,
+  `echo "a" . $x` and `echo esc_html($a), "$x"`, and must not flag `echo 'literal'` or `echo esc_html($x)`.
+- Closure passes: pass 1 and pass 2 each returned OPEN on a narrower case (no installer provenance and the `"\$x"`
+  escape; then the time-window provenance and comma-separated echo arguments). Each was fixed in the code above.
 
 ## Superseded: controller ruling, 1 December 2026 — split verdicts from round 11
 

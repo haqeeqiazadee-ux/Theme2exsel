@@ -102,10 +102,29 @@ def theme_version(style: Path) -> str:
 
 ECHO_START = re.compile(r"\b(?:echo|print)\s+")
 # Calls whose output is escaped (or is markup WordPress builds safely); a part of an echo that starts with one is safe.
-SAFE_CALL = re.compile(r"^(?:esc_[a-z_]+|wp_kses(?:_post|_data)?|wp_json_encode|absint|intval|floatval|\(int\)|\(float\)"
+SAFE_CALL = re.compile(r"^(?:esc_[a-z_]+|wp_kses(?:_post|_data)?|wp_json_encode|absint|intval|floatval"
                        r"|number_format_i18n|wc_price|theme2exsel_core_render_field|get_submit_button|submit_button"
-                       r"|wp_nonce_field|settings_fields|do_shortcode|checked|selected|disabled"
-                       r"|nl2br\(\s*esc_html)(?![A-Za-z0-9_])")
+                       r"|wp_nonce_field|settings_fields|do_shortcode|checked|selected|disabled)\s*(?=\()")
+CAST = re.compile(r"^\(\s*(?:int|integer|float|double|bool|boolean)\s*\)\s*")
+OPERAND = re.compile(r"\$[A-Za-z_]\w*(?:\[[^\[\]]*\]|->[A-Za-z_]\w*)*")
+
+
+def safe_part(part: str) -> bool:
+    """A part is safe only when the WHOLE part is a safe call (its argument list runs to the end of the part), a
+    numeric cast of one operand, nl2br() of a safe call, a number or PHP_EOL. 'esc_html($a) . $b' is two parts;
+    'esc_html($a) + $b' or 'esc_html($a) ?? $b' is one part that is not a whole call, so it is not safe."""
+    m = SAFE_CALL.match(part)
+    if m:
+        return wrapped(part[m.end():])
+    m = re.match(r"^nl2br\s*(?=\()", part)
+    if m:
+        args = part[m.end():]
+        return wrapped(args) and safe_part(args[1:-1].strip())
+    m = CAST.match(part)
+    if m:
+        rest = part[m.end():].strip()
+        return bool(OPERAND.fullmatch(rest)) or wrapped(rest) or safe_part(rest)
+    return bool(re.fullmatch(r"\d+(?:\.\d+)?|PHP_EOL", part))
 
 
 def split_top(expr: str, seps: str) -> list:
@@ -198,7 +217,11 @@ def interpolates(body: str) -> bool:
 def unescaped_echo(expr: str) -> bool:
     """True when any concatenated part of an echo/print argument can carry unescaped data (Codex r12 Z37 closure):
     a variable, an unlisted call, or a double-quoted string that interpolates a variable. In a parenthesised
-    ternary only the two branches are output, so only they are judged."""
+    ternary only the two branches are output, so only they are judged. echo takes several comma-separated
+    arguments: every one is judged."""
+    args = [a for _, a in split_top(expr.strip(), ",")]
+    if len(args) > 1:
+        return any(unescaped_echo(a) for a in args)
     for part in split_concat(expr.strip()):
         if wrapped(part):
             inner = split_top(part[1:-1], "?:")
@@ -215,7 +238,7 @@ def unescaped_echo(expr: str) -> bool:
             if interpolates(part[1:-1]):
                 return True
             continue
-        if SAFE_CALL.match(part) or re.fullmatch(r"\d+(?:\.\d+)?|PHP_EOL", part):
+        if safe_part(part):
             continue
         return True
     return False
@@ -233,6 +256,10 @@ ECHO_FIXTURES = {
     "echo '<option' . selected( $v, $k, false ) . '>';": False,
     # escapes read left to right: an escaped backslash before $x still interpolates (Codex closure check)
     'echo "\\\\$x";': True, 'echo "a\\\\\\$x";': False, 'echo "\\\\\\\\$x";': True,
+    # every comma-separated echo argument is judged; a safe call must be the whole part (Codex closure pass 2)
+    'echo esc_html($safe), "$x";': True, "echo esc_html( $a ), ' ', esc_attr( $b );": False,
+    "echo esc_html( $a ) + $b;": True, "echo esc_html( $a ) ?? $b;": True, "echo nl2br( esc_html( $t ) );": False,
+    "echo nl2br( $t );": True, "echo (int) $n;": False, "echo (int) $n ?? $raw;": True,
 }
 
 

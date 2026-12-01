@@ -407,10 +407,9 @@ function theme2exsel_core_default_privacy_content() {
 
 /**
  * Is this WordPress's own untouched privacy-policy draft, the one the installer writes? Every condition must hold,
- * so a draft a person made, wrote or changed is never replaced (Codex r12 Z23): it is the site's privacy page, a
- * draft not made by this setup, never saved again (modified = created, no revisions), titled with WordPress's
- * default title, written by the installer (first administrator, created at that account's registration time),
- * and its text is byte-for-byte WordPress's default privacy template for this site and locale (compared by hash).
+ * so a draft a person made, wrote or changed is never replaced (Codex r12 Z23): it is the site's privacy page, not
+ * made by this setup, has no revisions, keeps the installer's template meta, and carries the installer's exact row
+ * (see theme2exsel_core_privacy_installer_fingerprint()).
  *
  * @param WP_Post|null $post Candidate page.
  * @return bool
@@ -422,27 +421,40 @@ function theme2exsel_core_is_untouched_privacy_stub( $post ) {
 	if ( (int) get_option( 'wp_page_for_privacy_policy' ) !== (int) $post->ID || get_post_meta( $post->ID, '_t2xc_setup', true ) ) {
 		return false;
 	}
-	if ( $post->post_modified_gmt !== $post->post_date_gmt || wp_get_post_revisions( $post->ID, array( 'fields' => 'ids' ) ) ) {
+	if ( wp_get_post_revisions( $post->ID, array( 'fields' => 'ids' ) ) || 'default' !== get_post_meta( $post->ID, '_wp_page_template', true ) ) {
 		return false;
 	}
-	// The installer uses WordPress's own translated title.
-	if ( $post->post_title !== __( 'Privacy Policy' ) ) { // phpcs:ignore WordPress.WP.I18n.MissingArgDomain -- WordPress core's own string.
+	return theme2exsel_core_privacy_installer_fingerprint( $post, theme2exsel_core_default_privacy_content() );
+}
+
+/**
+ * Does this post carry the exact row WordPress's installer writes for the privacy page (wp_install_defaults() in
+ * wp-admin/includes/upgrade.php)? The installer inserts it directly into the posts table as page ID 3 with guid
+ * "<home>/?page_id=3", WordPress's translated title and slug ("Privacy Policy", "privacy-policy"), a real GMT
+ * creation date equal to its modified date, and WordPress's default privacy text. A draft made through any
+ * WordPress API (the editor, REST, Settings > Privacy > Create, wp_insert_post) gets an empty slug and a floating
+ * GMT date of 0000-00-00 00:00:00 instead, so it can never match, whatever its text (Codex r12 Z23 closure). Pure:
+ * reads only the post and the given default text, so fixtures can test it directly.
+ *
+ * @param WP_Post|null $post    Candidate page.
+ * @param string       $default WordPress's default privacy text for this site ('' = unknown: never matches).
+ * @return bool
+ */
+function theme2exsel_core_privacy_installer_fingerprint( $post, $default ) {
+	if ( ! $post instanceof WP_Post || 'page' !== $post->post_type || 'draft' !== $post->post_status || 3 !== (int) $post->ID ) {
 		return false;
 	}
-	// Provenance: WordPress's installer writes this draft in the same request that creates the site's first
-	// administrator, so its creation time is that account's registration time (within a minute) and its author
-	// is that account. A draft made later, even one holding the default text (Settings > Privacy > Create, or a
-	// person pasting it), fails this and is kept (Codex r12 Z23 closure).
-	$first = get_users( array( 'orderby' => 'ID', 'order' => 'ASC', 'number' => 1, 'fields' => array( 'ID', 'user_registered' ) ) );
-	if ( ! $first || (int) $first[0]->ID !== (int) $post->post_author ) {
+	if ( '/?page_id=3' !== substr( (string) $post->guid, -11 ) ) {
 		return false;
 	}
-	$registered = strtotime( $first[0]->user_registered . ' UTC' );
-	$created    = strtotime( $post->post_date_gmt . ' UTC' );
-	if ( ! $registered || ! $created || abs( $created - $registered ) > MINUTE_IN_SECONDS ) {
+	// phpcs:ignore WordPress.WP.I18n.MissingArgDomain -- WordPress core's own strings, as the installer wrote them.
+	if ( __( 'Privacy Policy' ) !== $post->post_title || __( 'privacy-policy' ) !== $post->post_name ) {
 		return false;
 	}
-	$default = theme2exsel_core_default_privacy_content();
+	if ( '0000-00-00 00:00:00' === $post->post_date_gmt || '' === (string) $post->post_date_gmt || $post->post_modified_gmt !== $post->post_date_gmt ) {
+		return false;
+	}
+	$default = (string) $default;
 	return '' !== $default && hash_equals( hash( 'sha256', $default ), hash( 'sha256', trim( str_replace( "\r\n", "\n", (string) $post->post_content ) ) ) );
 }
 
