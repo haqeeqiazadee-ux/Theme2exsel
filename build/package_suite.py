@@ -197,6 +197,22 @@ def split_concat(expr: str) -> list:
     return [p for _, p in split_top(expr, ".")]
 
 
+def literal_string(part: str, quote: str) -> bool:
+    """True when the whole part is exactly ONE quoted string literal: the opening quote closes at the very end, so
+    "'a' ? $x : 'b'" (which starts and ends with a quote but is not one literal) does not count."""
+    if len(part) < 2 or part[0] != quote:
+        return False
+    i = 1
+    while i < len(part):
+        if part[i] == "\\":
+            i += 2
+            continue
+        if part[i] == quote:
+            return i == len(part) - 1
+        i += 1
+    return False
+
+
 def interpolates(body: str) -> bool:
     """True when the body of a PHP double-quoted string interpolates a variable. Escapes are read left to right, so
     "\\$x" is a literal dollar but "\\\\$x" is an escaped backslash followed by $x, which interpolates."""
@@ -222,6 +238,13 @@ def unescaped_echo(expr: str) -> bool:
     args = [a for _, a in split_top(expr.strip(), ",")]
     if len(args) > 1:
         return any(unescaped_echo(a) for a in args)
+    # An unparenthesised ternary at the top level, judged BEFORE splitting on '.': concatenation binds tighter than
+    # ?:, so in "c ? 'a' . $x : ''" the branches are the concatenations. In a plain "cond ? a : b" only a and b are
+    # output; for ?:, ?? and nested forms every piece can be output, so every piece is judged.
+    pieces = split_top(expr.strip(), "?:")
+    if len(pieces) > 1:
+        plain = len(pieces) == 3 and pieces[0][0] == "?" and pieces[1][0] == ":"
+        return any(unescaped_echo(piece) for _, piece in (pieces[1:] if plain else pieces))
     for part in split_concat(expr.strip()):
         if wrapped(part):
             inner = split_top(part[1:-1], "?:")
@@ -232,9 +255,9 @@ def unescaped_echo(expr: str) -> bool:
             if unescaped_echo(part[1:-1]):
                 return True
             continue
-        if part.startswith("'") and part.endswith("'") and len(part) > 1:
+        if literal_string(part, "'"):
             continue
-        if part.startswith('"') and part.endswith('"') and len(part) > 1:
+        if literal_string(part, '"'):
             if interpolates(part[1:-1]):
                 return True
             continue
@@ -260,6 +283,10 @@ ECHO_FIXTURES = {
     'echo esc_html($safe), "$x";': True, "echo esc_html( $a ), ' ', esc_attr( $b );": False,
     "echo esc_html( $a ) + $b;": True, "echo esc_html( $a ) ?? $b;": True, "echo nl2br( esc_html( $t ) );": False,
     "echo nl2br( $t );": True, "echo (int) $n;": False, "echo (int) $n ?? $raw;": True,
+    # a part that starts and ends with a quote is not necessarily one literal; top-level ternary pieces are judged
+    "echo 'a' ? $x : 'b';": True, "echo 'a' ?: $x;": True, "echo 'a' ?? $x;": True, "echo $ok ? 'yes' : 'no';": False, "echo $ok ? $raw : 'no';": True,
+    "echo '' !== $e ? '<a href=\"' . esc_url( $e ) . '\">' : '';": False, "echo $a ? 'x' : ( $b ? $raw : '' );": True,
+    "echo 'it\\'s' . esc_html( $x );": False, "echo \"a\" ? 'x' : 'y';": False,
 }
 
 

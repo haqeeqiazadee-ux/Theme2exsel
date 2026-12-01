@@ -118,14 +118,23 @@ row: 7bc21ef.
   through an API, the installer row with the user's own text, edited later or under the user's own title, an explicitly
   dated draft with the installer's slug and text under another id, and a real `wp_insert_post` draft (its GMT date
   is checked to be the floating zero date). A real fresh install's draft is replaced.
+  Scoped residual (pass 3): a person who deliberately forges the installer's row byte for byte (`wp_insert_post` with
+  `import_id` 3, the installer's slug, GMT date, guid and template meta, and WordPress's default text) and then
+  never saves it would still be replaced. Two reasons it is accepted: it needs deliberate forgery, since no draft
+  made through the editor, REST, Settings > Privacy or `wp_insert_post` without those fields matches; and the text
+  replaced is by construction identical to WordPress's own default template, so no text anyone wrote is lost.
+  A content-based test cannot tell a byte-identical forged row from the real one.
 - Z37: the escaping gate judges every comma-separated argument of an echo and every concatenated part of it:
   - flagged: variables, unlisted calls, and double-quoted strings that interpolate (escapes read left to right, so
     `"\$x"` interpolates);
   - a safe call counts only when it is the whole part (`esc_html($a) + $b` is flagged);
-  - for a parenthesised ternary, only its branches;
+  - a part that starts and ends with a quote counts as a literal only when it is exactly one string
+    (`'a' ? $x : 'b'` is flagged);
+  - for a plain ternary (parenthesised or not), only its two branches, judged before concatenation is split because
+    `.` binds tighter than `?:`; `?:`, `??` and nested forms judge every piece;
   - a `;` inside a string no longer ends the statement.
 
-  Its 28 fixtures run on every packaging run (`--self-test` runs them alone). They must flag `echo "$x"`,
+  Its 37 fixtures run on every packaging run (`--self-test` runs them alone). They must flag `echo "$x"`,
   `echo "a" . $x` and `echo esc_html($a), "$x"`, and must not flag `echo 'literal'` or `echo esc_html($x)`.
 - Closure passes: pass 1 and pass 2 each returned OPEN on a narrower case (no installer provenance and the `"\$x"`
   escape; then the time-window provenance and comma-separated echo arguments). Each was fixed in the code above.
