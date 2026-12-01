@@ -145,6 +145,9 @@ row: 7bc21ef.
     default or `'display'` context (`'db'` keeps apostrophes), and `get_submit_button()`'s attributes argument is printed
     verbatim, so it must be a literal or an array of literals. WordPress compares the `esc_url()` context exactly, so only
     `'display'` (not `'DISPLAY'`) is safe (Codex passes 20 and 21).
+    `wc_price( $p, $args )` prints its options array (price format, separators, currency) unescaped, so the second argument
+    must be a literal array; `md5`/`sha1`/`hash` accept only an explicit `false` binary flag; `sprintf` accepts a static
+    single- or double-quoted format (Codex pass 22).
   - Assignment binds loosest and is read first: `$a = expr` prints `expr`; `+= -= *= /= %= **= <<= >>=` print numbers; `.=`,
     `??=`, `&=`, `|=` and `^=` can print a string held in the variable, so they are never safe (Codex pass 18). An assignment is read first
     only when its operator comes before the first `?` (`$s .= $c ? 'a' : 'b'` assigns the ternary); a `?` that comes
@@ -166,7 +169,7 @@ row: 7bc21ef.
     and always counts as interpolating (Codex pass 15).
   - Helper calls judged by their arguments are never safe with PHP 8 named arguments or a `...` spread, because
     position decides what is printed. Also flagged on purpose: `match`, indexing a call result, `b'...'` literals.
-  - Its 343 fixtures run on every packaging run (`--self-test` runs them alone); a misjudged fixture fails the
+  - Its 360 fixtures run on every packaging run (`--self-test` runs them alone); a misjudged fixture fails the
     package. They include `echo "$x"`, `echo "a" . $x`, `echo esc_html($a), "$x"` (flagged) and `echo 'literal'`,
     `echo esc_html($x)` (not flagged), and every case Codex listed in passes 5 to 13. A planted file with three bad
     echoes (`ECHO "<p>$x</p>"`, a multi-line `echo(`, a comma-separated pair) is flagged by `envato_gates`.

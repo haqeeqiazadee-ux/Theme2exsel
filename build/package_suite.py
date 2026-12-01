@@ -243,7 +243,9 @@ def sprintf_safe(args: list) -> bool:
     """sprintf( format, ... ) is safe when the format is a plain single-quoted literal (no escapes, no * width) and
     every argument that feeds a non-numeric conversion is safe. Specifiers are mapped to arguments the way PHP maps
     them, positional ones (%2$s) included."""
-    if args is None or not args or not literal_string(args[0].strip(), "'") or "\\" in args[0]:
+    fmt0 = args[0].strip() if args else ""
+    plain = literal_string(fmt0, "'") or (literal_string(fmt0, '"') and not interpolates(fmt0[1:-1]))
+    if args is None or not args or not plain or "\\" in args[0]:
         return False
     fmt = args[0].strip()[1:-1].replace("%%", "")
     if re.search(r"%[^a-zA-Z%]*\*", fmt):
@@ -330,6 +332,11 @@ def safe_part(part: str) -> bool:
         if not wrapped(part[m.end():]):
             return False
         name = m.group(0).strip().lstrip("\\").lower()
+        if name == "wc_price":
+            # wc_price( $price, $args ): the options array (price_format, separators, currency) is printed unescaped
+            args = call_args(part, m)
+            if args is None or (len(args) >= 2 and not literal_array(args[1])):
+                return False
         if name in ("esc_url", "get_submit_button", "submit_button"):
             args = call_args(part, m)
             if args is None:
@@ -366,7 +373,11 @@ def safe_part(part: str) -> bool:
     if m:
         args = call_args(part, m)
         # md5( $s ), sha1( $s ) and hash( $algo, $s ) print hex; an extra argument is the binary-output flag
-        return args is not None and len(args) == (2 if m.group(0).lstrip("\\").lower().startswith("hash") else 1)  # noqa
+        if args is None:
+            return False
+        need = 2 if m.group(0).strip().lstrip("\\").lower().startswith("hash") else 1
+        # one extra argument is allowed only as an explicit binary = false
+        return len(args) == need or (len(args) == need + 1 and args[need].strip().lower() == "false")
     m = JOIN_CALL.match(part)
     if m:
         args = call_args(part, m)
@@ -613,6 +624,15 @@ ECHO_FIXTURES = {
     "\\var_dump( $x );": True, "\\readfile( $x );": True, "\\passthru( $x );": True, "\\vprintf( '%s', array( $x ) );": True,
     "$debug = print_r( $x, true );": False, "$debug = var_export( $x, true );": False,
     "echo esc_html( print_r( $x, true ) );": False, "$d = print_r( $x, $return );": True, "$d = print_r( $x, false );": True,
+    # Codex pass 22: wc_price prints its options array; static double-quoted sprintf format; explicit binary = false
+    "echo wc_price( 1, [ 'price_format' => $raw ] );": True, "echo wc_price( 1234.5, [ 'decimal_separator' => $raw ] );": True,
+    "echo wc_price( 1234.5, [ 'thousand_separator' => $raw ] );": True, "echo wc_price( $p );": False,
+    "echo wc_price( $p, array( 'currency' => 'GBP' ) );": False, "echo wc_price( $p, $args );": True,
+    "echo wc_price( $p, array( 'currency' => $c ) );": True, "echo wc_price( price: $p, args: $a );": True,
+    "echo sprintf( \"%s\", esc_html( $title ) );": False, "echo sprintf( \"%s $x\", esc_html( $title ) );": True,
+    "echo sprintf( \"%s\", $title );": True,
+    "echo md5( $x, false );": False, "echo sha1( $x, false );": False, "echo hash( 'sha256', $x, false );": False,
+    "echo md5( $x, FALSE );": False, "echo md5( $x, $bin );": True, "echo hash( 'sha256', $x, false, [] );": True,
     # Codex pass 21: the esc_url context is compared exactly; a literal array of attributes is static markup
     "echo esc_url( $url, null, 'DISPLAY' );": True, "echo esc_url( $url, null, $ctx );": True,
     "echo esc_url( $url, null, \"display\" );": False,
