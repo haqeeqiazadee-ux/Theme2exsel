@@ -932,6 +932,103 @@ if ( theme2exsel_core_enabled( 'pricing' ) && ! function_exists( 'theme2exsel_co
 	add_filter( 'woocommerce_structured_data_product_offer', 'theme2exsel_core_pricing_structured_offer', 999 );
 
 	/*
+	 * Classic catalogue (Codex round 5): while prices are hidden, price filtering (?min_price / ?max_price),
+	 * price ordering and the price-filter widget / blocks are off, so a hidden price cannot be inferred by
+	 * filtering or sorting, nor read off the slider's numeric range.
+	 */
+
+	/**
+	 * Drop price filter and price-order arguments from a front-end request before WooCommerce reads them.
+	 */
+	function theme2exsel_core_pricing_strip_price_args( $wp = null ) {
+		if ( ( is_admin() && ! wp_doing_ajax() ) || theme2exsel_core_pricing_visible() ) {
+			return;
+		}
+		// phpcs:disable WordPress.Security.NonceVerification.Recommended -- removing query arguments only.
+		foreach ( array( 'min_price', 'max_price' ) as $arg ) {
+			unset( $_GET[ $arg ], $_REQUEST[ $arg ] );
+		}
+		$price_orders = array( 'price', 'price-desc' );
+		if ( isset( $_GET['orderby'] ) && in_array( strtolower( sanitize_key( wp_unslash( $_GET['orderby'] ) ) ), $price_orders, true ) ) {
+			unset( $_GET['orderby'], $_REQUEST['orderby'] );
+		}
+		// phpcs:enable
+		// orderby is a public query var: WordPress has already copied it into the request's query vars.
+		if ( $wp instanceof WP && isset( $wp->query_vars['orderby'] ) && is_string( $wp->query_vars['orderby'] )
+			&& in_array( strtolower( $wp->query_vars['orderby'] ), $price_orders, true ) ) {
+			unset( $wp->query_vars['orderby'] );
+		}
+	}
+	add_action( 'parse_request', 'theme2exsel_core_pricing_strip_price_args', 0 );
+
+	/**
+	 * Price ordering options leave the catalogue sort menu, and a price order falls back to the default.
+	 *
+	 * @param array $options Sort options.
+	 * @return array
+	 */
+	function theme2exsel_core_pricing_sort_options( $options ) {
+		if ( theme2exsel_core_pricing_visible() ) {
+			return $options;
+		}
+		unset( $options['price'], $options['price-desc'] );
+		return $options;
+	}
+	add_filter( 'woocommerce_catalog_orderby', 'theme2exsel_core_pricing_sort_options', 999 );
+	add_filter( 'woocommerce_default_catalog_orderby_options', 'theme2exsel_core_pricing_sort_options', 999 );
+
+	/**
+	 * Price ordering arguments while hidden: fall back to the newest first.
+	 *
+	 * @param array $args Ordering args.
+	 * @return array
+	 */
+	function theme2exsel_core_pricing_ordering_args( $args ) {
+		if ( theme2exsel_core_pricing_visible() || ! is_array( $args ) ) {
+			return $args;
+		}
+		if ( isset( $args['orderby'] ) && false !== strpos( (string) ( is_array( $args['orderby'] ) ? implode( ' ', array_keys( $args['orderby'] ) ) : $args['orderby'] ), 'price' ) ) {
+			$args['orderby']  = 'date ID';
+			$args['order']    = 'DESC';
+			$args['meta_key'] = ''; // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_key -- clearing a key, not querying.
+		}
+		return $args;
+	}
+	add_filter( 'woocommerce_get_catalog_ordering_args', 'theme2exsel_core_pricing_ordering_args', 999 );
+
+	/**
+	 * The classic price-filter widget prints nothing while prices are hidden.
+	 *
+	 * @param array|false $instance Widget settings.
+	 * @param WP_Widget   $widget   Widget.
+	 * @return array|false
+	 */
+	function theme2exsel_core_pricing_hide_price_widget( $instance, $widget ) {
+		if ( $widget instanceof WC_Widget_Price_Filter && ! theme2exsel_core_pricing_visible() ) {
+			return false;
+		}
+		return $instance;
+	}
+	add_filter( 'widget_display_callback', 'theme2exsel_core_pricing_hide_price_widget', 999, 2 );
+
+	/**
+	 * Price-filter blocks render nothing while prices are hidden.
+	 *
+	 * @param string $html  Block HTML.
+	 * @param array  $block Block.
+	 * @return string
+	 */
+	function theme2exsel_core_pricing_hide_price_blocks( $html, $block ) {
+		$name = isset( $block['blockName'] ) ? (string) $block['blockName'] : '';
+		if ( in_array( $name, array( 'woocommerce/price-filter', 'woocommerce/product-filter-price', 'woocommerce/product-filter-price-slider' ), true )
+			&& ! theme2exsel_core_pricing_visible() ) {
+			return '';
+		}
+		return $html;
+	}
+	add_filter( 'render_block', 'theme2exsel_core_pricing_hide_price_blocks', 999, 2 );
+
+	/*
 	 * Guest buying for priced items. The theme asks through its theme2exsel_guest_can_buy filter; its function is
 	 * provided here only when the active theme does not define it (checked after the theme has loaded).
 	 */

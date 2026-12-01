@@ -32,6 +32,7 @@ PROBE_THEME = {
     "style.css": "/*\nTheme Name: t2x probe plain\nVersion: 1.0\nText Domain: t2x-probe-plain\n*/\n",
     "functions.php": "<?php\nadd_action( 'after_setup_theme', function () { add_theme_support( 'woocommerce' ); add_theme_support( 'title-tag' ); } );\n",
     "index.php": "<?php\n?><!doctype html><html><head><?php wp_head(); ?></head><body <?php body_class(); ?>>\n"
+                 "<?php if ( function_exists( 'is_shop' ) && ( is_shop() || is_product_taxonomy() ) ) { the_widget( 'WC_Widget_Price_Filter' ); woocommerce_catalog_ordering(); } ?>\n"
                  "<?php if ( function_exists( 'is_woocommerce' ) && is_woocommerce() ) { woocommerce_content(); } else { while ( have_posts() ) { the_post(); the_content(); } } ?>\n"
                  "<?php wp_footer(); ?></body></html>\n",
 }
@@ -74,17 +75,39 @@ CONSENT_ALL = f"t2xc_consent=v1.1.{int(time.time())}"   # marketing consent gran
 PIXEL_VALUE = re.compile(r'"value"\s*:\s*8\.5(?![0-9])|"amount"\s*:\s*850(?![0-9])|"price"\s*:\s*"?8\.5(?![0-9])')
 
 
-def fetch(url: str, data: dict | None = None, jar=None, cookie: str = "") -> tuple[int, str]:
+def fetch_full(url: str, data=None, jar=None, cookie: str = "", headers: dict | None = None, as_json: bool = False):
+    """Request; returns (status, body, response headers). data: form dict, or any JSON value when as_json."""
     op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar if jar is not None else http.cookiejar.CookieJar()))
-    body = urllib.parse.urlencode(data).encode() if data is not None else None
-    headers = {"User-Agent": "t2x-probe"}
+    hdrs = {"User-Agent": "t2x-probe"}
     if cookie:
-        headers["Cookie"] = cookie
+        hdrs["Cookie"] = cookie
+    hdrs.update(headers or {})
+    if data is None:
+        body = None
+    elif as_json:
+        body = json.dumps(data).encode()
+        hdrs["Content-Type"] = "application/json"
+    else:
+        body = urllib.parse.urlencode(data).encode()
     try:
-        with op.open(urllib.request.Request(url, data=body, headers=headers), timeout=120) as r:
-            return r.status, r.read().decode("utf-8", "replace")
+        with op.open(urllib.request.Request(url, data=body, headers=hdrs), timeout=120) as r:
+            return r.status, r.read().decode("utf-8", "replace"), dict(r.headers)
     except urllib.error.HTTPError as e:
-        return e.code, e.read().decode("utf-8", "replace")
+        return e.code, e.read().decode("utf-8", "replace"), dict(e.headers)
+
+
+def fetch(url: str, data: dict | None = None, jar=None, cookie: str = "") -> tuple[int, str]:
+    status, body, _ = fetch_full(url, data, jar, cookie)
+    return status, body
+
+
+def product_links(html: str) -> list[str]:
+    seen, out = set(), []
+    for href in re.findall(r'href="([^"]*/product/[^"#?]+/?)"', html):
+        if href not in seen:
+            seen.add(href)
+            out.append(href)
+    return out
 
 
 def ld_offers(html: str) -> bool:
@@ -111,7 +134,8 @@ if ( ! $vp ) {
 $s = wc_get_product_id_by_sku( "T2X-DEMO-001" );
 $o = wc_create_order(); $o->add_product( wc_get_product( $s ), 1 ); $o->calculate_totals(); $o->set_status( "pending" ); $o->save();
 echo wp_json_encode( array( "var" => $vp->ID, "pid" => $s, "oid" => $o->get_id(), "key" => $o->get_order_key(),
-	"plink" => wp_make_link_relative( get_permalink( $s ) ), "checkout" => wc_get_page_id( "checkout" ) ) );
+	"plink" => wp_make_link_relative( get_permalink( $s ) ), "vlink" => wp_make_link_relative( get_permalink( $vp->ID ) ),
+	"checkout" => wc_get_page_id( "checkout" ) ) );
 '''))
     return ids
 
@@ -130,29 +154,69 @@ def probe_hidden(base: str, ids: dict, checks: list, label: str) -> None:
     def add(name, ok, detail=""):
         checks.append({"case": f"{label}:{name}", "ok": bool(ok), "detail": detail})
 
-    _, body = fetch(f"{base}/wp-json/wc/store/v1/products?per_page=50")
-    add("storeapi_products_no_prices", '"prices"' not in body and PRICE.replace(".", "") not in body and VAR_PRICE.replace(".", "") not in body)
-    _, body = fetch(f"{base}/wp-json/wc/store/v1/products/collection-data?calculate_price_range=true")
-    add("storeapi_collection_no_range", "price_range" not in body or '"price_range":null' in body)
-    _, a = fetch(f"{base}/wp-json/wc/store/v1/products?per_page=50&min_price=200000")
-    _, b = fetch(f"{base}/wp-json/wc/store/v1/products?per_page=50")
-    add("storeapi_min_price_ignored", a.count('"id":') == b.count('"id":'))
-    _, body = fetch(f"{base}/wp-json/wc/store/v1/products/{ids['var']}")
-    add("storeapi_single_no_prices", '"prices"' not in body)
+    sa = f"{base}/wp-json/wc/store/v1"
+    # Reads: every "no price" assertion also asserts a 200 and the expected response shape.
+    st, body = fetch(f"{sa}/products?per_page=50")
+    add("storeapi_products_no_prices", st == 200 and '"id":' in body and '"prices"' not in body
+        and PRICE.replace(".", "") not in body and VAR_PRICE.replace(".", "") not in body, st)
+    st, body = fetch(f"{sa}/products/collection-data?calculate_price_range=true")
+    add("storeapi_collection_no_range", st == 200 and ('"price_range"' not in body or '"price_range":null' in body), st)
+    st_a, a = fetch(f"{sa}/products?per_page=50&min_price=200000")
+    st_b, b = fetch(f"{sa}/products?per_page=50")
+    add("storeapi_min_price_ignored", st_a == st_b == 200 and a.count('"id":') == b.count('"id":') > 0)
+    st, body = fetch(f"{sa}/products/{ids['var']}")
+    add("storeapi_single_no_prices", st == 200 and f'"id":{ids["var"]}' in body and '"prices"' not in body, st)
+    st, body = fetch(f"{sa}/products?type=variation&per_page=50")
+    add("storeapi_variations_no_prices", st == 200 and '"prices"' not in body and VAR_PRICE.replace(".", "") not in body, st)
+    st, body = fetch(f"{base}/wp-json/wc/v3/products")
+    add("rest_v3_products_needs_auth", st in (401, 403), st)
     for ajax in (f"{base}/?wc-ajax=get_variation", f"{base}/wp-admin/admin-ajax.php"):
         data = {"product_id": ids["var"], "attribute_size": "S"}
         if "admin-ajax" in ajax:
             data["action"] = "woocommerce_get_variation"
-        _, body = fetch(ajax, data)
-        add(f"variation_no_price[{ 'admin' if 'admin' in ajax else 'wc' }]", '"variation_id"' in body and "display_price" not in body and VAR_PRICE not in body, body[:120])
-    _, html = fetch(base + ids["plink"])
-    add("product_page_no_price", PRICE not in html, "")
-    add("product_page_no_ld_offers", not ld_offers(html))
-    _, html = fetch(f"{base}/shop/" if "?" not in base else base)
-    add("shop_no_price", PRICE not in html)
-    _, html = fetch(base + ids["plink"], cookie=CONSENT_ALL)
-    add("pixel_consented_has_pixel", "fbq(" in html, "control: the Meta pixel is configured and consent granted")
-    add("pixel_and_datalayer_no_value", not PIXEL_VALUE.search(html) and PRICE not in html)
+        st, body = fetch(ajax, data)
+        add(f"variation_no_price[{ 'admin' if 'admin' in ajax else 'wc' }]", st == 200 and '"variation_id"' in body
+            and "display_price" not in body and VAR_PRICE not in body, body[:120])
+    st, html = fetch(base + ids["plink"])
+    add("product_page_no_price", st == 200 and "<body" in html and PRICE not in html, st)
+    add("product_page_no_ld_offers", st == 200 and not ld_offers(html))
+    st, html = fetch(base + ids["vlink"])
+    add("variable_product_form_json_no_price", st == 200 and "<body" in html and "display_price" not in html and VAR_PRICE not in html, st)
+    shop = f"{base}/shop/"
+    st, html = fetch(shop)
+    links = product_links(html)
+    add("shop_no_price", st == 200 and len(links) > 0 and PRICE not in html, (st, len(links)))
+    add("price_filter_widget_hidden", "price_slider" not in html and 'data-min="' not in html and "wc-block-price-filter" not in html)
+    st2, html2 = fetch(shop + "?max_price=1")
+    add("classic_max_price_ignored", st2 == 200 and product_links(html2) == links, (st2, len(product_links(html2)), len(links)))
+    st3, html3 = fetch(shop + "?min_price=100000")
+    add("classic_min_price_ignored", st3 == 200 and product_links(html3) == links)
+    _, html4 = fetch(shop + "?orderby=price")
+    _, html5 = fetch(shop + "?orderby=price-desc")
+    add("classic_price_order_ignored", product_links(html4) == links and product_links(html5) == links)
+    add("sort_menu_has_no_price_option", 'value="price"' not in html and 'value="price-desc"' not in html)
+    st, html = fetch(base + ids["plink"], cookie=CONSENT_ALL)
+    add("pixel_consented_has_pixel", st == 200 and "fbq(" in html, "control: the Meta pixel is configured and consent granted")
+    add("pixel_and_datalayer_no_value", st == 200 and not PIXEL_VALUE.search(html) and PRICE not in html)
+    # Store API writes: refused with the plugin's error code, and the basket stays empty.
+    jar = http.cookiejar.CookieJar()
+    st, _, hdrs = fetch_full(f"{sa}/cart", jar=jar)
+    nonce = {k.lower(): v for k, v in hdrs.items()}.get("nonce", "")
+    add("storeapi_cart_read_ok", st == 200 and bool(nonce), st)
+    st, body, _ = fetch_full(f"{sa}/cart/add-item", {"id": ids["pid"], "quantity": 1}, jar, headers={"Nonce": nonce}, as_json=True)
+    add("storeapi_add_item_refused", st in (401, 403) and "t2xc_buying_not_allowed" in body, st)
+    st, body, _ = fetch_full(f"{sa}/batch", {"requests": [{"path": "/wc/store/v1/cart/add-item", "method": "POST",
+                                                           "body": {"id": ids["pid"], "quantity": 1}}]}, jar, headers={"Nonce": nonce}, as_json=True)
+    add("storeapi_batch_refused", "t2xc_buying_not_allowed" in body and '"items_count":1' not in body, st)
+    st, body, _ = fetch_full(f"{sa}/checkout", {"billing_address": {}, "payment_method": "bacs"}, jar, headers={"Nonce": nonce}, as_json=True)
+    add("storeapi_checkout_refused", st in (401, 403) and "t2xc_buying_not_allowed" in body, st)
+    st, body, _ = fetch_full(f"{sa}/cart", jar=jar)
+    add("storeapi_cart_still_empty", st == 200 and '"items_count":0' in body, st)
+    # Classic checkout paths: no order is created and the basket stays empty.
+    jar = http.cookiejar.CookieJar()
+    fetch(f"{base}/?wc-ajax=update_order_review", {"security": "x", "payment_method": "bacs"}, jar)
+    fetch(f"{base}/?wc-ajax=checkout", {"billing_email": "probe@example.test", "payment_method": "bacs", "terms": "1"}, jar)
+    add("wc_ajax_checkout_no_basket", not basket_has(base, jar))
     jar = http.cookiejar.CookieJar()
     fetch(f"{base}/?add-to-cart={ids['pid']}", None, jar)
     add("add_to_cart_refused", not basket_has(base, jar))
@@ -169,16 +233,29 @@ def probe_public(base: str, ids: dict, checks: list, label: str, theme: str) -> 
     def add(name, ok, detail=""):
         checks.append({"case": f"{label}:{name}", "ok": bool(ok), "detail": detail})
 
-    _, body = fetch(f"{base}/wp-json/wc/store/v1/products?per_page=50")
-    add("control_storeapi_has_prices", '"prices"' in body)
+    st, body = fetch(f"{base}/wp-json/wc/store/v1/products?per_page=50")
+    add("control_storeapi_has_prices", st == 200 and '"prices"' in body)
+    st, body = fetch(f"{base}/wp-json/wc/store/v1/products/collection-data?calculate_price_range=true")
+    add("control_storeapi_has_range", st == 200 and '"min_price"' in body)
     _, body = fetch(f"{base}/?wc-ajax=get_variation", {"product_id": ids["var"], "attribute_size": "S"})
     add("control_variation_has_price", "display_price" in body)
     _, html = fetch(base + ids["plink"], cookie=CONSENT_ALL)
     add("control_pixel_has_value", bool(PIXEL_VALUE.search(html)))
     _, html = fetch(base + ids["plink"])
+    jar = http.cookiejar.CookieJar()
+    st, _, hdrs = fetch_full(f"{base}/wp-json/wc/store/v1/cart", jar=jar)
+    nonce = {k.lower(): v for k, v in hdrs.items()}.get("nonce", "")
+    st, body, _ = fetch_full(f"{base}/wp-json/wc/store/v1/cart/add-item", {"id": ids["pid"], "quantity": 1}, jar,
+                             headers={"Nonce": nonce}, as_json=True)
+    add("control_storeapi_add_item_works", st in (200, 201) and '"items_count":1' in body, st)
     if theme == "t2x-probe-plain":
         add("control_product_page_has_price", PRICE in html)
         add("control_product_page_has_ld_offers", ld_offers(html))
+        _, vhtml = fetch(base + ids["vlink"])
+        add("control_variable_form_json_has_price", "display_price" in vhtml)
+        st, shop = fetch(f"{base}/shop/")
+        _, filtered = fetch(f"{base}/shop/?max_price=1")
+        add("control_classic_max_price_filters", len(product_links(filtered)) < len(product_links(shop)))
 
 
 def order_pay_ok(url: str) -> bool:
@@ -236,11 +313,17 @@ def main() -> int:
             for model in ("enquiry", "login"):
                 set_state(site, theme, model)
                 probe_hidden(site.url, ids, checks, f"{theme}/{model}")
+                # The price-filter widget gate itself (its HTML needs WooCommerce's price lookup table, so the
+                # page-level check above is backed by asking the gate directly).
+                gate = site.php_eval('echo false === apply_filters( "widget_display_callback", array(), new WC_Widget_Price_Filter(), array() ) ? "hidden" : "shown";')
+                checks.append({"case": f"{theme}/{model}:price_widget_gate_hidden", "ok": gate == "hidden", "detail": gate})
             pay = f"{site.url}/checkout/order-pay/{ids['oid']}/?pay_for_order=true&key={ids['key']}"
             set_state(site, theme, "enquiry")
             checks.append({"case": f"{theme}/enquiry:order_pay_page_works", "ok": order_pay_ok(pay)})
             set_state(site, theme, "public")
             probe_public(site.url, ids, checks, f"{theme}/public", theme)
+            gate = site.php_eval('echo false === apply_filters( "widget_display_callback", array(), new WC_Widget_Price_Filter(), array() ) ? "hidden" : "shown";')
+            checks.append({"case": f"{theme}/public:control_price_widget_gate_shown", "ok": gate == "shown", "detail": gate})
         set_state(site, "theme2exsel-child", "public")
     finally:
         site.stop()
