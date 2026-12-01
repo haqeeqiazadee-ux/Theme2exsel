@@ -98,10 +98,12 @@ def fetch_full(url: str, data=None, jar=None, cookie: str = "", headers: dict | 
     else:
         body = urllib.parse.urlencode(data).encode()
     try:
-        with op.open(urllib.request.Request(url, data=body, headers=hdrs), timeout=120) as r:
+        with op.open(urllib.request.Request(url, data=body, headers=hdrs), timeout=45) as r:
             return r.status, r.read().decode("utf-8", "replace"), dict(r.headers)
     except urllib.error.HTTPError as e:
         return e.code, e.read().decode("utf-8", "replace"), dict(e.headers)
+    except (urllib.error.URLError, TimeoutError, OSError) as e:
+        return 599, f"probe transport error: {type(e).__name__}", {}   # counted as a server error by the crawl
 
 
 def fetch(url: str, data: dict | None = None, jar=None, cookie: str = "") -> tuple[int, str]:
@@ -215,7 +217,8 @@ def probe_hidden(base: str, ids: dict, checks: list, label: str) -> None:
     add("classic_min_price_ignored", st3 == 200 and product_links(html3) == links)
     _, html4 = fetch(shop + "?orderby=price")
     _, html5 = fetch(shop + "?orderby=price-desc")
-    add("classic_price_order_ignored", product_links(html4) == links and product_links(html5) == links)
+    _, html6 = fetch(shop + "?orderby=price-asc")
+    add("classic_price_order_ignored", product_links(html4) == links and product_links(html5) == links and product_links(html6) == links)
     add("sort_menu_has_no_price_option", 'value="price"' not in html and 'value="price-desc"' not in html)
     st, html = fetch(base + ids["blink"])
     add("blocks_page_renders", st == 200 and "<body" in html, st)
@@ -292,30 +295,95 @@ def probe_public(base: str, ids: dict, checks: list, label: str, theme: str) -> 
         add("control_classic_max_price_filters", len(product_links(filtered)) < len(product_links(shop)))
 
 
-def price_pattern(site: Site) -> re.Pattern:
-    """Every real price in the catalogue (read in 'edit' context, never filtered), with its ex-VAT form, as text."""
+class PriceMatcher:
+    """Finds a known catalogue price in any serialisation (Codex round 7, V2).
+
+    Free text: the price with 2 decimals (8.50 / 8,50), with trailing zeros trimmed (8.5), and its ex-VAT form.
+    Inside a monetary JSON/attribute field ("price", "amount", "value", "display_price", "min_price", ...): also
+    the bare number (18 for 18.00), the number as a string, and the currency minor unit ("850", 850).
+    """
+
+    MONEY_KEYS = ("price", "regular_price", "sale_price", "amount", "value", "display_price", "display_regular_price",
+                  "min_price", "max_price", "lowPrice", "highPrice", "price_html", "minPrice", "maxPrice", "total",
+                  "line_total", "subtotal", "unitAmount", "price_amount")
+
+    def __init__(self, prices: list[float]):
+        # Free text: only the 2-decimal form, which is how a store prints money (wc_price, feeds, emails). Shorter
+        # forms (8.4, 10.5, 12) are everyday numbers in SVG paths, CSS and form fields, so they are matched only
+        # inside a monetary JSON field or a data-price/amount attribute, where they mean money.
+        text_forms, key_forms = set(), set()
+        for p in prices:
+            for v in (p, round(p / 1.2, 4)):
+                two = f"{v:.2f}"
+                text_forms.add(two)
+                trimmed = two.rstrip("0").rstrip(".")
+                key_forms.update({two, trimmed, str(int(round(v * 100)))})
+        def alt(forms):
+            return "|".join(re.escape(f).replace(r"\.", "[.,]") for f in sorted(forms, key=len, reverse=True))
+        self.text = re.compile(r"(?<![\d.,])(?:" + alt(text_forms) + r")(?![\d])")
+        keys = "|".join(re.escape(k) for k in self.MONEY_KEYS)
+        self.keyed = re.compile(
+            r'(?i)(?:["\'](?:' + keys + r')["\']\s*:\s*|data-(?:price|amount|regular-price|sale-price|value)\s*=\s*)'
+            r'["\']?(?:' + alt(key_forms) + r')(?![\d])')
+        self.prices = prices
+
+    def find(self, body: str) -> list[str]:
+        return sorted(set(self.text.findall(body)) | set(self.keyed.findall(body)))[:8]
+
+    def self_test(self) -> list[tuple[str, bool]]:
+        """Negative controls: every supported serialisation of a known price must be detected; noise must not."""
+        p = self.prices[0]
+        two = f"{p:.2f}"
+        trimmed = two.rstrip("0").rstrip(".")
+        minor = str(int(round(p * 100)))
+        integer = next((f"{q:.0f}" for q in self.prices if abs(q - round(q)) < 1e-9), None)
+        must = {
+            "two_decimals": f"<span>£{two}</span>",
+            "comma_decimals": f"{two.replace('.', ',')} €",
+            "json_number_trimmed": f'{{"price":{trimmed}}}',
+            "json_minor_unit_string": f'{{"price":"{minor}"}}',
+            "json_minor_unit_number": f'{{"amount":{minor}}}',
+            "pixel_value": f'{{"value":{trimmed},"currency":"GBP"}}',
+            "ex_vat": f"<b>{p / 1.2:.2f}</b>",
+            "attribute": f'data-price="{two}"',
+        }
+        if integer:
+            must["json_integer_value"] = f'{{"value":{integer}}}'
+        mustnot = {"unrelated_number": '{"id":123456,"width":"800"}', "css": "line-height:1.45;margin:0",
+                   "svg_path": f'<path d="M{trimmed} 10.5L4.5 5.4z"/>', "form_input_value": '<input type="number" value="12">'}
+        must["data_attribute_trimmed"] = f'<span data-price="{trimmed}">'
+        out = [(f"matcher_detects_{k}", bool(self.find(v))) for k, v in must.items()]
+        out += [(f"matcher_ignores_{k}", not self.find(v)) for k, v in mustnot.items()]
+        return out
+
+
+def price_matcher(site: Site) -> PriceMatcher:
+    """Every real price in the catalogue, read in 'edit' context (never filtered)."""
     raw = site.php_eval(
         '$out = array(); foreach ( wc_get_products( array( "limit" => -1, "status" => "publish", "type" => array( "simple", "variable", "variation" ) ) ) as $p ) {'
         ' foreach ( array( $p->get_regular_price( "edit" ), $p->get_sale_price( "edit" ) ) as $v ) { if ( "" !== (string) $v ) { $out[] = (float) $v; } } '
         ' if ( $p->is_type( "variable" ) ) { foreach ( $p->get_children() as $c ) { $cp = wc_get_product( $c ); if ( $cp ) { foreach ( array( $cp->get_regular_price( "edit" ), $cp->get_sale_price( "edit" ) ) as $v ) { if ( "" !== (string) $v ) { $out[] = (float) $v; } } } } } }'
         ' echo wp_json_encode( array_values( array_unique( $out ) ) );')
-    prices = sorted({float(x) for x in json.loads(raw)})
-    forms = set()
-    for p in prices:
-        for v in (p, p / 1.2):           # shown price and its ex-VAT form (store VAT 20%)
-            s = f"{v:.2f}"
-            forms.add(re.escape(s).replace(r"\.", "[.,]"))
-    return re.compile(r"(?<![\d.,])(?:" + "|".join(sorted(forms, key=len, reverse=True)) + r")(?![\d])")
+    return PriceMatcher(sorted({float(x) for x in json.loads(raw)}))
 
 
-def crawl(base: str, ids: dict, pattern: re.Pattern) -> dict:
-    """Fetch every front-end response type and every same-origin link found on the home and shop pages.
-    Returns {url: [matches]} for responses containing any known price form, plus the crawl size."""
+CRAWL_SKIP = re.compile(r"wp-admin|wp-login|logout|add-to-cart|remove_item|undo_item|_wpnonce|\.(?:css|js|png|jpe?g|gif|webp|svg|woff2?|ico)(?:\?|$)")
+
+
+IGNORED_QUERY = {"orderby", "order", "min_price", "max_price", "rating_filter", "ver", "v", "_", "replytocom",
+                 "add-to-cart", "removed_item", "product-page", "s_type"}
+
+
+def crawl(base: str, ids: dict, matcher: PriceMatcher, product_urls: list[str], limit: int = 160,
+          budget_s: int = 900) -> dict:
+    """Path-agnostic crawl (Codex round 7, V3): breadth-first over every same-origin link found in ANY fetched
+    HTML page, plus every <loc> in fetched sitemaps, plus the fixed API / feed / AJAX targets. Records statuses,
+    fails coverage if truncated, and reports which product pages were reached."""
     host = urllib.parse.urlparse(base).netloc
-    targets = [
+    seeds = [
         "/", "/shop/", "/?s=mug&post_type=product", ids["plink"], ids["vlink"], ids["blink"], ids["salelink"],
         "/cart/", "/checkout/", "/my-account/", "/feed/", "/?post_type=product&feed=rss2", "/product/feed/",
-        "/wp-sitemap.xml", "/wp-sitemap-posts-product-1.xml", "/llms.txt", "/robots.txt",
+        "/wp-sitemap.xml", "/llms.txt", "/robots.txt",
         "/wp-json/wc/store/v1/products?per_page=100", "/wp-json/wc/store/v1/products?type=variation&per_page=100",
         "/wp-json/wc/store/v1/products/collection-data?calculate_price_range=true", "/wp-json/wc/store/v1/cart",
         "/wp-json/wc/store/v1/products/categories", "/wp-json/wp/v2/product?per_page=100",
@@ -324,32 +392,112 @@ def crawl(base: str, ids: dict, pattern: re.Pattern) -> dict:
     posts = [("/?wc-ajax=get_refreshed_fragments", {}),
              ("/?wc-ajax=get_variation", {"product_id": ids["var"], "attribute_size": "S"}),
              ("/wp-admin/admin-ajax.php", {"action": "woocommerce_get_variation", "product_id": ids["var"], "attribute_size": "S"})]
-    seen, hits = set(), {}
-    queue = list(dict.fromkeys(targets))
-    while queue and len(seen) < 90:
-        path = queue.pop(0)
-        url = path if path.startswith("http") else base + path
+
+    def norm(href: str) -> str | None:
+        href = href.replace("&amp;", "&").replace("&#038;", "&").strip()
+        if not href or href.startswith(("mailto:", "tel:", "javascript:", "#", "data:")):
+            return None
+        absu = urllib.parse.urljoin(base + "/", href)
+        u = urllib.parse.urlparse(absu)
+        if u.netloc != host or CRAWL_SKIP.search(absu):
+            return None
+        # Sort / filter / cache-buster variants of a listing show the same products: one representative each
+        # (price-order inference is covered by its own behavioural checks). Pagination and real routes are kept.
+        q = [(k, v) for k, v in urllib.parse.parse_qsl(u.query, keep_blank_values=True)
+             if k not in IGNORED_QUERY and not k.startswith(("filter_", "query_type_"))]
+        return urllib.parse.urlunparse(u._replace(fragment="", query=urllib.parse.urlencode(sorted(q))))
+
+    queue, seen, hits, statuses = [], set(), {}, {}
+    # Required coverage = every URL the site's own sitemaps list (read first, recursively) plus every product page.
+    # Those are crawled before anything else; the size cap only fails the crawl if a required URL is left unvisited.
+    # Core sitemaps live at /wp-sitemap.xml with pretty permalinks and at /?sitemap=index with plain permalinks.
+    required, sitemaps, xml_seen = [], [norm("/wp-sitemap.xml"), norm("/?sitemap=index")], set()
+    while sitemaps:
+        sm = sitemaps.pop(0)
+        if not sm or sm in xml_seen:
+            continue
+        xml_seen.add(sm)
+        st, body, _ = fetch_full(sm)
+        statuses[sm] = st
+        if matcher.find(body):
+            hits[sm] = matcher.find(body)
+        for loc in re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", body):
+            n = norm(loc)
+            if not n:
+                continue
+            (sitemaps if n.endswith(".xml") or "sitemap" in n else required).append(n)
+    seen.update(xml_seen)
+    for p in product_urls:
+        n = norm(p)
+        if n and n not in required:
+            required.append(n)
+    for s in required + seeds:
+        n = s if s.startswith("http") else norm(s)
+        if n and n not in queue:
+            queue.append(n)
+    truncated = False
+    started = time.time()
+    progress = Path(os.environ.get("T2X_PROBE_PROGRESS", "S:/q/t2x-envato-work/probe_progress.txt"))
+    while queue:
+        url = queue.pop(0)
         if url in seen:
             continue
+        if len(seen) >= limit or time.time() - started > budget_s:
+            truncated = True       # recorded; a failure only if required coverage is incomplete (below)
+            break
         seen.add(url)
-        _, body = fetch(url)
-        found = sorted(set(pattern.findall(body)))
+        if len(seen) % 10 == 0:
+            progress.write_text(f"{base} {len(seen)} fetched, {len(queue)} queued, {int(time.time() - started)} s\n", encoding="utf-8")
+        st, body, hdrs = fetch_full(url)
+        statuses[url] = st
+        found = matcher.find(body)
         if found:
-            hits[url] = found[:6]
-        if path in ("/", "/shop/"):
-            for href in re.findall(r'href="([^"#]+)"', body):
-                href = href.replace("&amp;", "&")
-                u = urllib.parse.urlparse(href)
-                if (u.netloc in ("", host)) and not re.search(r"wp-admin|wp-login|logout|add-to-cart|\.css|\.js|\.png|\.jpg|\.woff", href):
-                    queue.append(href if href.startswith("http") else base + href if href.startswith("/") else base + "/" + href)
+            hits[url] = found
+        ctype = {k.lower(): v for k, v in hdrs.items()}.get("content-type", "")
+        if "html" in ctype:
+            for href in re.findall(r'(?:href|action)\s*=\s*["\']([^"\']+)["\']', body):
+                n = norm(href)
+                if n and n not in seen:
+                    queue.append(n)
+        if "xml" in ctype or url.endswith(".xml"):
+            for loc in re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", body):
+                n = norm(loc)
+                if n and n not in seen:
+                    queue.append(n)
     for path, data in posts:
         url = base + path
-        _, body = fetch(url, data)
+        st, body, _ = fetch_full(url, data)
+        statuses[url + " [POST]"] = st
         seen.add(url + " [POST]")
-        found = sorted(set(pattern.findall(body)))
+        found = matcher.find(body)
         if found:
-            hits[url + " [POST]"] = found[:6]
-    return {"responses": len(seen), "hits": hits}
+            hits[url + " [POST]"] = found
+    reached = {u.rstrip("/") for u in seen}
+    missing_products = [p for p in product_urls if p.rstrip("/") not in reached and (norm(p) or "").rstrip("/") not in reached]
+    unvisited_required = [r for r in required if r.rstrip("/") not in reached]
+    bad_status = {u: s for u, s in statuses.items() if s >= 500}
+    return {"responses": len(seen), "required": len(required), "unvisited_required": unvisited_required[:20],
+            "hits": hits, "truncated": truncated, "missing_products": missing_products,
+            "server_errors": bad_status, "status_counts": {str(k): list(statuses.values()).count(k) for k in sorted(set(statuses.values()))}}
+
+
+def crawl_ok(c: dict) -> bool:
+    """Pass: every sitemap URL and product page visited, no server/transport errors, no price anywhere. Hitting
+    the size or time cap after that is recorded but is not a failure."""
+    return not c["hits"] and not c["unvisited_required"] and not c["missing_products"] and not c["server_errors"] and c["required"] > 0
+
+
+def default_price_order_ignored(site: "Site", hidden: bool) -> tuple[bool, str]:
+    """A store whose DEFAULT catalogue sort is by price: hidden -> the shop lists in the normal order (no
+    price-derived order); public control -> the order changes."""
+    base_links = product_links(fetch(site.url + "/shop/")[1])
+    site.wp("option", "update", "woocommerce_default_catalog_orderby", "price")
+    try:
+        price_links = product_links(fetch(site.url + "/shop/")[1])
+    finally:
+        site.wp("option", "update", "woocommerce_default_catalog_orderby", "menu_order")
+    same = price_links == base_links and len(base_links) > 0
+    return (same if hidden else not same), f"{len(base_links)} links, same order: {same}"
 
 
 def order_pay_ok(url: str) -> bool:
@@ -401,7 +549,12 @@ def main() -> int:
                   ' $x = get_option( "t2xc_pixels", array() ); $x["meta_pixel_id"] = "100000000000001"; update_option( "t2xc_pixels", $x ); echo 1;')
     log = a.work / "debug.log"
     log.write_text("", encoding="utf-8")
-    pattern = price_pattern(site)
+    matcher = price_matcher(site)
+    for name, ok in matcher.self_test():
+        checks.append({"case": f"self_test:{name}", "ok": ok})
+    product_paths = json.loads(site.php_eval(
+        'echo wp_json_encode( array_values( array_map( function ( $id ) { return untrailingslashit( get_permalink( $id ) ); },'
+        ' wc_get_products( array( "limit" => -1, "status" => "publish", "visibility" => "visible", "return" => "ids" ) ) ) ) );'))
     crawls: dict = {}
     site.start(a.work / "site", a.work / "router.php")
     try:
@@ -409,10 +562,10 @@ def main() -> int:
             for model in ("enquiry", "login"):
                 set_state(site, theme, model)
                 # Generic, path-agnostic check: no known price form in ANY crawled response.
-                c = crawl(site.url, ids, pattern)
+                c = crawl(site.url, ids, matcher, product_paths)
                 crawls[f"{theme}/{model}"] = c
-                checks.append({"case": f"{theme}/{model}:crawl_no_price_anywhere", "ok": not c["hits"] and c["responses"] >= 25,
-                               "detail": {"responses": c["responses"], "hits": c["hits"]}})
+                checks.append({"case": f"{theme}/{model}:crawl_no_price_anywhere", "ok": crawl_ok(c),
+                               "detail": {k: c[k] for k in ("responses", "required", "unvisited_required", "hits", "truncated", "missing_products", "server_errors")}})
                 probe_hidden(site.url, ids, checks, f"{theme}/{model}")
                 # The price-filter widget gate itself (its HTML needs WooCommerce's price lookup table, so the
                 # page-level check above is backed by asking the gate directly).
@@ -420,20 +573,25 @@ def main() -> int:
                 checks.append({"case": f"{theme}/{model}:price_widget_gate_hidden", "ok": gate == "hidden", "detail": gate})
                 bgate = site.php_eval(BLOCK_GATE)
                 checks.append({"case": f"{theme}/{model}:price_blocks_not_rendered", "ok": bgate == "skip,skip,skip,skip", "detail": bgate})
+                ok, detail = default_price_order_ignored(site, hidden=True)
+                checks.append({"case": f"{theme}/{model}:default_price_order_ignored", "ok": ok, "detail": detail})
             pay = f"{site.url}/checkout/order-pay/{ids['oid']}/?pay_for_order=true&key={ids['key']}"
             set_state(site, theme, "enquiry")
             checks.append({"case": f"{theme}/enquiry:order_pay_page_works", "ok": order_pay_ok(pay)})
             set_state(site, theme, "public")
-            c = crawl(site.url, ids, pattern)
+            c = crawl(site.url, ids, matcher, product_paths)
             crawls[f"{theme}/public"] = c
             # Control: with prices public the same crawl must find prices in many responses, so the pattern works.
-            checks.append({"case": f"{theme}/public:control_crawl_finds_prices", "ok": len(c["hits"]) >= 5,
+            checks.append({"case": f"{theme}/public:control_crawl_finds_prices", "ok": len(c["hits"]) >= 5 and not c["missing_products"] and not c["unvisited_required"],
                            "detail": {"responses": c["responses"], "responses_with_prices": len(c["hits"])}})
             probe_public(site.url, ids, checks, f"{theme}/public", theme)
             gate = site.php_eval('echo false === apply_filters( "widget_display_callback", array(), new WC_Widget_Price_Filter(), array() ) ? "hidden" : "shown";')
             checks.append({"case": f"{theme}/public:control_price_widget_gate_shown", "ok": gate == "shown", "detail": gate})
             bgate = site.php_eval(BLOCK_GATE)
             checks.append({"case": f"{theme}/public:control_price_blocks_render", "ok": bgate == "run,run,run,run", "detail": bgate})
+            if theme == "t2x-probe-plain":
+                ok, detail = default_price_order_ignored(site, hidden=False)
+                checks.append({"case": f"{theme}/public:control_default_price_order_applies", "ok": ok, "detail": detail})
         set_state(site, "theme2exsel-child", "public")
     finally:
         site.stop()
@@ -481,10 +639,10 @@ def main() -> int:
         checks.append({"case": "subdir-plain:product_no_price", "ok": PRICE not in html and not ld_offers(html)})
         sub_ids = dict(ids, plink=f"/?p={ids['pid']}&post_type=product", vlink=f"/?p={ids['var']}&post_type=product",
                        blink=f"/?page_id={ids.get('bid', 0)}", salelink="/?post_type=product")
-        c = crawl(sub.url, sub_ids, pattern)
+        c = crawl(sub.url, sub_ids, matcher, [])
         crawls["subdir-plain/enquiry"] = c
-        checks.append({"case": "subdir-plain/enquiry:crawl_no_price_anywhere", "ok": not c["hits"] and c["responses"] >= 15,
-                       "detail": {"responses": c["responses"], "hits": c["hits"]}})
+        checks.append({"case": "subdir-plain/enquiry:crawl_no_price_anywhere", "ok": crawl_ok(c) and c["responses"] >= 15,
+                       "detail": {k: c[k] for k in ("responses", "required", "unvisited_required", "hits", "truncated", "server_errors")}})
     finally:
         sub.stop()
 
@@ -494,7 +652,7 @@ def main() -> int:
             logs += [ln for ln in lf.read_text(encoding="utf-8", errors="replace").splitlines() if re.search(r"PHP (Notice|Warning|Fatal|Parse)", ln)]
     checks.append({"case": "php_log_clean", "ok": not logs, "detail": logs[:5]})
     failed = [c for c in checks if not c["ok"]]
-    (a.work / "probe_report.json").write_text(json.dumps({"checks": checks, "failed": failed, "price_pattern": pattern.pattern,
+    (a.work / "probe_report.json").write_text(json.dumps({"checks": checks, "failed": failed, "price_patterns": [matcher.text.pattern, matcher.keyed.pattern],
                                                           "crawls": crawls}, indent=1), encoding="utf-8")
     print(json.dumps({"status": "FAIL" if failed else "PASS", "checks": len(checks), "failed": [c["case"] for c in failed],
                       "report": str(a.work / "probe_report.json")}))

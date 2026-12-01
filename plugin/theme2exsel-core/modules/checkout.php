@@ -1052,14 +1052,17 @@ if ( theme2exsel_core_enabled( 'pricing' ) && ! function_exists( 'theme2exsel_co
 		foreach ( array( 'min_price', 'max_price' ) as $arg ) {
 			unset( $_GET[ $arg ], $_REQUEST[ $arg ] );
 		}
-		$price_orders = array( 'price', 'price-desc' );
-		if ( isset( $_GET['orderby'] ) && in_array( strtolower( sanitize_key( wp_unslash( $_GET['orderby'] ) ) ), $price_orders, true ) ) {
+		// Any price sort: price, price-asc, price-desc, or an array form.
+		$is_price = static function ( $value ) {
+			$value = is_array( $value ) ? implode( ' ', array_merge( array_keys( $value ), array_map( 'strval', $value ) ) ) : (string) $value;
+			return 0 === strpos( strtolower( trim( $value ) ), 'price' );
+		};
+		if ( isset( $_GET['orderby'] ) && $is_price( wp_unslash( $_GET['orderby'] ) ) ) { // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- compared, then removed.
 			unset( $_GET['orderby'], $_REQUEST['orderby'] );
 		}
 		// phpcs:enable
 		// orderby is a public query var: WordPress has already copied it into the request's query vars.
-		if ( $wp instanceof WP && isset( $wp->query_vars['orderby'] ) && is_string( $wp->query_vars['orderby'] )
-			&& in_array( strtolower( $wp->query_vars['orderby'] ), $price_orders, true ) ) {
+		if ( $wp instanceof WP && isset( $wp->query_vars['orderby'] ) && $is_price( $wp->query_vars['orderby'] ) ) {
 			unset( $wp->query_vars['orderby'] );
 		}
 	}
@@ -1087,18 +1090,39 @@ if ( theme2exsel_core_enabled( 'pricing' ) && ! function_exists( 'theme2exsel_co
 	 * @param array $args Ordering args.
 	 * @return array
 	 */
-	function theme2exsel_core_pricing_ordering_args( $args ) {
+	function theme2exsel_core_pricing_ordering_args( $args, $orderby = '' ) {
 		if ( theme2exsel_core_pricing_visible() || ! is_array( $args ) ) {
 			return $args;
 		}
-		if ( isset( $args['orderby'] ) && false !== strpos( (string) ( is_array( $args['orderby'] ) ? implode( ' ', array_keys( $args['orderby'] ) ) : $args['orderby'] ), 'price' ) ) {
+		$args_orderby = isset( $args['orderby'] ) ? (string) ( is_array( $args['orderby'] ) ? implode( ' ', array_keys( $args['orderby'] ) ) : $args['orderby'] ) : '';
+		if ( 'price' === strtolower( (string) $orderby ) || false !== strpos( $args_orderby, 'price' ) ) {
+			// WooCommerce registered its price-sorting SQL callback before this filter ran (any price-* value, a
+			// shortcode/block orderby, or a store whose default sort is by price): take both callbacks off again.
+			if ( function_exists( 'WC' ) && WC()->query ) {
+				remove_filter( 'posts_clauses', array( WC()->query, 'order_by_price_asc_post_clauses' ) );
+				remove_filter( 'posts_clauses', array( WC()->query, 'order_by_price_desc_post_clauses' ) );
+			}
 			$args['orderby']  = 'date ID';
 			$args['order']    = 'DESC';
 			$args['meta_key'] = ''; // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_key -- clearing a key, not querying.
 		}
 		return $args;
 	}
-	add_filter( 'woocommerce_get_catalog_ordering_args', 'theme2exsel_core_pricing_ordering_args', 999 );
+	add_filter( 'woocommerce_get_catalog_ordering_args', 'theme2exsel_core_pricing_ordering_args', 999, 2 );
+
+	/**
+	 * A store whose default catalogue sort is by price falls back to the default order while prices are hidden.
+	 *
+	 * @param string $orderby Default orderby.
+	 * @return string
+	 */
+	function theme2exsel_core_pricing_default_orderby( $orderby ) {
+		if ( ! theme2exsel_core_pricing_visible() && 0 === strpos( strtolower( (string) $orderby ), 'price' ) ) {
+			return 'menu_order';
+		}
+		return $orderby;
+	}
+	add_filter( 'woocommerce_default_catalog_orderby', 'theme2exsel_core_pricing_default_orderby', 999 );
 
 	/**
 	 * The classic price-filter widget prints nothing while prices are hidden.
