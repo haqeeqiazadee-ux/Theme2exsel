@@ -114,10 +114,11 @@ SAFE_CALL = re.compile(r"^\\?(?:esc_html|esc_attr|esc_url|esc_js|esc_textarea|es
                        # calls that return a number or boolean, never markup
                        r"|count|sizeof|strlen|mb_strlen|round|ceil|floor|abs|empty|isset|get_the_id"
                        r"|get_current_user_id|get_current_blog_id|time|boolval|intdiv|array_sum|array_product|str_word_count"
-                       r"|current_user_can|has_action|has_filter|get_queried_object_id|get_num_queries"
+                       r"|current_user_can|has_action|has_filter|get_queried_object_id|get_num_queries|rand|mt_rand|wp_rand"
+                       r"|get_comments_number"
                        r"|is_object|is_scalar|is_callable|is_iterable|is_countable|is_resource"
                        # encoders whose output is only hex, base64 or percent-encoded characters
-                       r"|md5|sha1|hash|bin2hex|urlencode|rawurlencode|base64_encode"
+                       r"|bin2hex|urlencode|rawurlencode|base64_encode"
                        # string and array predicates that return an integer or a boolean
                        r"|in_array|array_key_exists|str_contains|str_starts_with|str_ends_with|strpos|stripos|strcmp"
                        r"|strcasecmp|version_compare|preg_match|crc32|ord|hexdec|wp_next_scheduled|get_post_thumbnail_id"
@@ -138,6 +139,7 @@ NUMBER_FORMAT = re.compile(r"^\\?number_format\s*(?=\()", re.I)
 # sprintf / printf-style: a literal format and safe arguments; implode / join: a literal glue and an array_map of a
 # real output escaper.
 FORMAT_CALL = re.compile(r"^\\?sprintf\s*(?=\()", re.I)
+HASH_CALL = re.compile(r"^\\?(?:md5|sha1|hash)\s*(?=\()", re.I)
 JOIN_CALL = re.compile(r"^\\?(?:implode|join)\s*(?=\()", re.I)
 ESCAPER_NAME = re.compile(r"""^(?:'|")\\{0,2}(?:esc_html|esc_attr|esc_url|esc_js|esc_textarea|absint|intval)(?:'|")$""", re.I)
 # date( 'Y-m-d' ): digits and localised month/day names from a literal format; only the format must be literal.
@@ -146,7 +148,7 @@ NAMED_ARG = re.compile(r"^[A-Za-z_]\w*\s*:(?!:)\s*")
 CAST_NUM = re.compile(r"^\(\s*(?:int|integer|float|double|bool|boolean)\s*\)\s*", re.I)
 CAST_STR = re.compile(r"^\(\s*string\s*\)\s*", re.I)
 NUMBER = re.compile(r"[+-]?(?:(?:\d[\d_]*\.?[\d_]*|\.\d[\d_]*)(?:[eE][+-]?\d+)?|0[xX][0-9a-fA-F_]+|0[bB][01_]+|0[oO][0-7_]+)")
-CONSTANT = re.compile(r"(?:true|false|null)|PHP_EOL|PHP_INT_MAX|PHP_INT_MIN|PHP_VERSION_ID|PHP_VERSION", re.I)
+CONSTANT = re.compile(r"(?:true|false|null)|PHP_EOL|PHP_INT_MAX|PHP_INT_MIN|PHP_VERSION_ID|PHP_VERSION|PHP_INT_SIZE", re.I)
 # Operators whose result is a boolean or an integer, whatever the operands: comparison, logical and shift.
 
 
@@ -204,6 +206,7 @@ def literal(part: str) -> bool:
 # The keyword operators (and, or, xor, instanceof) are deliberately NOT counted: print binds tighter than and/or/xor, so
 # "print $x and true" prints $x, and a variable, property or constant can be spelled like a keyword ($or, ->  or).
 LOGICAL_OPERATOR = re.compile(r"===|!==|==|!=|<>|<=>|<=|>=|&&|\|\||(?<![-=<])<(?![<=])|(?<![-=>])>(?![>=])")
+KEYWORD_OPERATOR = re.compile(r"(?<![\w$])(?:and|or|xor|instanceof)(?![\w(])", re.I)
 BITWISE_OPERATOR = re.compile(r"(?<![&|])[&|^](?![&|])")
 NUMERIC_OPERATOR = re.compile(r"\*\*|<<|>>|[*/%]|(?<!\+)\+(?![+=])|(?<!-)-(?![->=-])")
 
@@ -252,6 +255,10 @@ def safe_part(part: str) -> bool:
     # Bitwise | & ^ can return strings: not understood, so not safe.
     if BITWISE_OPERATOR.search(flat):
         return False
+    # A bare and / or / xor / instanceof is not understood (print binds tighter than they do, so
+    # "print $x and 1 + 1" prints $x): not safe.
+    if KEYWORD_OPERATOR.search(flat):
+        return False
     # Comparison and logical operators yield a boolean whatever their operands.
     if LOGICAL_OPERATOR.search(flat):
         return True
@@ -291,6 +298,11 @@ def safe_part(part: str) -> bool:
     m = FORMAT_CALL.match(part)
     if m:
         return sprintf_safe(call_args(part, m))
+    m = HASH_CALL.match(part)
+    if m:
+        args = call_args(part, m)
+        # md5( $s ), sha1( $s ) and hash( $algo, $s ) print hex; an extra argument is the binary-output flag
+        return args is not None and len(args) == (2 if m.group(0).lstrip("\\").lower().startswith("hash") else 1)  # noqa
     m = JOIN_CALL.match(part)
     if m:
         args = call_args(part, m)
@@ -437,7 +449,7 @@ ECHO_FIXTURES = {
     # a part that starts and ends with a quote is not necessarily one literal; top-level ternary pieces are judged
     "echo 'a' ? $x : 'b';": True, "echo 'a' ?: $x;": True, "echo 'a' ?? $x;": True, "echo $ok ? 'yes' : 'no';": False, "echo $ok ? $raw : 'no';": True,
     "echo '' !== $e ? '<a href=\"' . esc_url( $e ) . '\">' : '';": False, "echo $a ? 'x' : ( $b ? $raw : '' );": True,
-    'echo("a" . $x);': True, "echo( esc_html( $x ) );": False, "print(\"$x\");": True, "print_r( $x );": False,
+    'echo("a" . $x);': True, "echo( esc_html( $x ) );": False, "print(\"$x\");": True, "print_r( $x );": True,
     "$this->echo( $x );": False, '<button onclick="window.print()">': False, "<?= $x ?>": True, "<?= esc_html( $x ) ?>": False, "echo $x ?>": True,
     # the tokenizer reads PHP as PHP does: keyword case, multi-line statements, comments, inline HTML (Codex pass 5)
     'ECHO "$x";': True, 'Echo("a" . $x);': True, 'PRINT $x;': True, "echo 'a' .\n    $x;": True,
@@ -519,6 +531,19 @@ ECHO_FIXTURES = {
     "echo .5;": False, "echo 5.;": False, "echo 1.e3;": False, "echo 0o17;": False,
     "echo md5( $x );": False, "echo sha1( $x );": False, "echo hash( 'sha256', $x );": False,
     "echo bin2hex( $x );": False, "echo urlencode( $x );": False, "echo rawurlencode( $x );": False,
+    # Codex pass 16: print binds tighter than and/or/xor, so a later operator never makes its operand safe; the
+    # optional binary flag of md5/sha1/hash prints raw bytes; a few more numeric calls
+    "print $x and 1 + 1;": True, "print $x or $n > 0;": True, "print strlen( $x ) and true;": True,
+    "echo md5( $x, true );": True, "echo sha1( $x, true );": True, "echo hash( 'sha256', $x, true );": True,
+    "echo md5( $x );": False, "echo hash( 'sha256', $x );": False, "echo hash( $x );": True, "echo md5( algo: $x );": True,
+    "echo $x instanceof WP_Post;": True, "echo PHP_INT_SIZE;": False, "echo wp_rand();": False, "echo mt_rand( 1, 9 );": False,
+    "echo get_comments_number();": False,
+    # other statements that print: printf is judged as sprintf, exit/die print a string argument, the rest are never safe
+    "printf( '%s', $x );": True, "printf( '%s', esc_html( $x ) );": False, "printf( '%d items', $n );": False,
+    "PRINTF( '%s', $x );": True, "exit;": False, "exit( 0 );": False, "exit( 'bye' );": False, "exit( $msg );": True,
+    "die( '<b>' . $x );": True, "die( esc_html( $x ) );": False, "var_dump( $x );": True, "readfile( $path );": True,
+    "vprintf( '%s', array( $x ) );": True, "$this->printf( $x );": False, "Foo::exit( $x );": False,
+    "function printf( $x ) {}": False,
     # function names are case-insensitive and may be fully qualified (Codex pass 8)
     "echo NL2BR( esc_html( $x ) );": False, "echo \\nl2br( esc_html( $x ) );": False, "echo (INT) $n;": False,
     "echo ESC_HTML( $x );": False, "echo \\esc_html( $x );": False, "echo Esc_Sql( $x );": True,

@@ -1,32 +1,36 @@
 <?php
 /**
- * Lists every echo / print / <?= statement of the PHP source read from STDIN, as JSON [{"line": n, "expr": "..."}].
+ * Lists every statement of the PHP source read from STDIN that prints something, as JSON
+ * [{"line": n, "expr": "..."}], for build/package_suite.py's escaping gate.
  *
- * Used by build/package_suite.py's escaping gate. PHP's own tokenizer finds the statements, so keyword case
- * (ECHO), strings, comments, inline HTML and multi-line statements are all handled exactly as PHP reads them:
- * "print_r", "->echo()" and the text "Print / save" in HTML are not statements. Each expression is the source text
- * between the keyword and the ';' at bracket depth 0 (or the closing tag), comments removed.
+ * PHP's own tokenizer finds them, so keyword case (ECHO), strings, comments, inline HTML and multi-line statements
+ * are all read exactly as PHP reads them: "print_r", "->echo()" and the text "Print / save" in HTML are not
+ * statements. Statements covered:
+ *   echo / print / <?=          the expression up to the ';' at bracket depth 0 (or the closing tag)
+ *   printf( ... )               reported as sprintf( ... ), so it is judged like sprintf
+ *   exit( ... ) / die( ... )    a string argument is printed: the argument is reported (exit; and exit( 0 ) are safe)
+ *   vprintf, print_r, var_dump, var_export, readfile, fpassthru, passthru
+ *                               reported as __direct_output__( ... ), which is never safe
  *
- * A double-quoted, backtick or heredoc string that interpolates anything (a variable of any spelling, {$...},
- * ${...}) is written out as "{$__interpolated__}", so the Python side never has to guess what PHP would interpolate.
- * A string with no interpolation is written out as it appears.
+ * A double-quoted string that interpolates anything (a variable of any spelling, {$...}, ${...}), a heredoc that does,
+ * and every backtick string (it runs a shell command) is written out as "{$__interpolated__}", so the Python side
+ * never has to guess what PHP would interpolate. A string with no interpolation is written out as it appears.
  */
 $src    = stream_get_contents( STDIN );
 $tokens = token_get_all( $src );
 $count  = count( $tokens );
-$out    = array();
 $interp = array( T_VARIABLE, T_CURLY_OPEN, T_DOLLAR_OPEN_CURLY_BRACES, T_STRING_VARNAME );
-for ( $i = 0; $i < $count; $i++ ) {
-	$tok = $tokens[ $i ];
-	if ( ! is_array( $tok ) || ! in_array( $tok[0], array( T_ECHO, T_PRINT, T_OPEN_TAG_WITH_ECHO ), true ) ) {
-		continue;
-	}
-	$line  = $tok[2];
+
+/**
+ * Renders tokens from $from until $stop( $depth, $token ) says to stop; returns [ text, index of the stop token ].
+ * Comments are dropped and interpolating strings are replaced by the marker.
+ */
+function t2x_render( $tokens, $count, $from, $stop_at_semicolon, $call_mode ) {
+	global $interp;
 	$expr  = '';
 	$depth = 0;
-	for ( $j = $i + 1; $j < $count; $j++ ) {
-		$x = $tokens[ $j ];
-		// An interpolating-capable string: '"' ... '"', `...`, or <<<ID ... ID.
+	for ( $j = $from; $j < $count; $j++ ) {
+		$x    = $tokens[ $j ];
 		$open = is_array( $x ) ? ( T_START_HEREDOC === $x[0] ? 'heredoc' : '' ) : ( '"' === $x ? '"' : ( '`' === $x ? '`' : '' ) );
 		if ( '' !== $open ) {
 			$k       = $j + 1;
@@ -48,11 +52,14 @@ for ( $i = 0; $i < $count; $i++ ) {
 			continue;
 		}
 		if ( is_array( $x ) ) {
-			if ( T_CLOSE_TAG === $x[0] ) {
-				break;
+			if ( T_CLOSE_TAG === $x[0] && $stop_at_semicolon ) {
+				return array( $expr, $j );
 			}
 			if ( T_COMMENT === $x[0] || T_DOC_COMMENT === $x[0] ) {
 				continue;
+			}
+			if ( T_CURLY_OPEN === $x[0] || T_DOLLAR_OPEN_CURLY_BRACES === $x[0] ) {
+				$depth++;
 			}
 			$expr .= $x[1];
 			continue;
@@ -61,11 +68,79 @@ for ( $i = 0; $i < $count; $i++ ) {
 			$depth++;
 		} elseif ( ')' === $x || ']' === $x || '}' === $x ) {
 			$depth--;
-		} elseif ( ';' === $x && $depth <= 0 ) {
-			break;
+			if ( $call_mode && 0 === $depth ) {
+				return array( $expr . $x, $j );
+			}
+		} elseif ( ';' === $x && $depth <= 0 && $stop_at_semicolon ) {
+			return array( $expr, $j );
 		}
 		$expr .= $x;
 	}
-	$out[] = array( 'line' => $line, 'expr' => trim( $expr ) );
+	return array( $expr, $count );
+}
+
+/** Index of the next token that is not whitespace or a comment. */
+function t2x_next( $tokens, $count, $i ) {
+	for ( $j = $i + 1; $j < $count; $j++ ) {
+		$x = $tokens[ $j ];
+		if ( is_array( $x ) && in_array( $x[0], array( T_WHITESPACE, T_COMMENT, T_DOC_COMMENT ), true ) ) {
+			continue;
+		}
+		return $j;
+	}
+	return $count;
+}
+
+/** Index of the previous token that is not whitespace or a comment, or -1. */
+function t2x_prev( $tokens, $i ) {
+	for ( $j = $i - 1; $j >= 0; $j-- ) {
+		$x = $tokens[ $j ];
+		if ( is_array( $x ) && in_array( $x[0], array( T_WHITESPACE, T_COMMENT, T_DOC_COMMENT ), true ) ) {
+			continue;
+		}
+		return $j;
+	}
+	return -1;
+}
+
+$direct = array( 'vprintf', 'print_r', 'var_dump', 'var_export', 'readfile', 'fpassthru', 'passthru' );
+$out    = array();
+for ( $i = 0; $i < $count; $i++ ) {
+	$tok = $tokens[ $i ];
+	if ( ! is_array( $tok ) ) {
+		continue;
+	}
+	$line = $tok[2];
+	if ( in_array( $tok[0], array( T_ECHO, T_PRINT, T_OPEN_TAG_WITH_ECHO ), true ) ) {
+		list( $expr ) = t2x_render( $tokens, $count, $i + 1, true, false );
+		$out[]        = array( 'line' => $line, 'expr' => trim( $expr ) );
+		continue;
+	}
+	if ( T_EXIT === $tok[0] || T_STRING === $tok[0] ) {
+		$name = strtolower( $tok[1] );
+		if ( T_STRING === $tok[0] && 'printf' !== $name && ! in_array( $name, $direct, true ) ) {
+			continue;
+		}
+		// Not a method, a static call, a declaration or a "new": ->printf(), ::printf(), function printf, new printf.
+		$p = t2x_prev( $tokens, $i );
+		if ( $p >= 0 && is_array( $tokens[ $p ] ) && in_array( $tokens[ $p ][0], array( T_OBJECT_OPERATOR, T_NULLSAFE_OBJECT_OPERATOR, T_DOUBLE_COLON, T_FUNCTION, T_NEW ), true ) ) {
+			continue;
+		}
+		$n = t2x_next( $tokens, $count, $i );
+		if ( $n >= $count || '(' !== $tokens[ $n ] ) {
+			continue; // exit; or a constant called like the function
+		}
+		list( $call ) = t2x_render( $tokens, $count, $n, false, true );
+		if ( T_EXIT === $tok[0] ) {
+			$inner = trim( substr( $call, 1, -1 ) );
+			if ( '' !== $inner ) {
+				$out[] = array( 'line' => $line, 'expr' => $inner );
+			}
+		} elseif ( 'printf' === $name ) {
+			$out[] = array( 'line' => $line, 'expr' => 'sprintf' . $call );
+		} else {
+			$out[] = array( 'line' => $line, 'expr' => '__direct_output__' . $call );
+		}
+	}
 }
 echo json_encode( $out );
