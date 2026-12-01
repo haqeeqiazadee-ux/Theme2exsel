@@ -22,6 +22,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -310,14 +311,22 @@ class PriceMatcher:
     def __init__(self, prices: list[float]):
         self.prices = prices
         parts = set()
+        self.targets = []                  # (value, tolerance) for exponent-notation numbers
         for p in prices:
             whole, cents = f"{p:.2f}".split(".")
-            parts.add(re.escape(whole) + r"[.,]?" + cents + r"(?:0{1,6})?")
+            parts.add(re.escape(whole) + r"[.,]?" + cents + r"0*")          # any precision / scale (Codex r10 X2)
             v = p / 1.2
             for two in {f"{v:.2f}", f"{int(v * 100) / 100:.2f}"}:
                 w2, c2 = two.split(".")
-                parts.add(re.escape(w2) + r"[.,]?" + c2 + r"\d{0,6}")
-        self.rx = re.compile(r"(?<![\w.,])(?:" + "|".join(sorted(parts, key=len, reverse=True)) + r")(?![\w])")
+                parts.add(re.escape(w2) + r"[.,]?" + c2 + r"\d*")          # ex-VAT at any precision / scale
+            self.targets += [(p, 0.0005), (v, 0.006)]
+        # Boundaries: not glued to other digits or letters (hashes, nonces, ids) - except a currency code, which is
+        # how money is written (GBP731.47, 731.47GBP; Codex r10 X1).
+        cur = ("GBP", "EUR", "USD", "CHF", "SEK", "NOK", "DKK", "PLN", "CZK", "AUD", "CAD", "JPY")
+        before = "(?:(?<![\\w.,])" + "".join(f"|(?<={c})|(?<={c.lower()})" for c in cur) + ")"
+        after = "(?:(?![\\w])" + "".join(f"|(?={c})|(?={c.lower()})" for c in cur) + ")"
+        self.rx = re.compile(before + "(?:" + "|".join(sorted(parts, key=len, reverse=True)) + ")" + after)
+        self.exp = re.compile(r"(?<![\w.])[-+]?\d+(?:\.\d+)?[eE][-+]?\d+(?![\w.])")
         self.text = self.rx  # report compatibility
 
     @staticmethod
@@ -334,7 +343,18 @@ class PriceMatcher:
         return "\n".join(dict.fromkeys([body, un, pct, uni]))
 
     def find(self, body: str) -> list[str]:
-        return sorted(set(self.rx.findall(self.decoded(body))))[:8]
+        text = self.decoded(body)
+        found = set(self.rx.findall(text))
+        for m in self.exp.finditer(text):             # 7.3147e2 and other exponent notation (Codex r10 X1)
+            try:
+                num = float(m.group(0))
+            except ValueError:
+                continue
+            for value, tol in self.targets:
+                for scale in (1, 100, 10 ** 4, 10 ** 6):
+                    if abs(num - value * scale) <= tol * scale:
+                        found.add(m.group(0))
+        return sorted(found)[:8]
 
     def self_test(self) -> list[tuple[str, bool]]:
         """Every channel and serialisation named in Codex rounds 7-9 must be caught; ordinary numbers must not."""
@@ -366,6 +386,12 @@ class PriceMatcher:
             "price_input": f'<input name="price" value="{two}">',
             "url_parameter": f"/collect?value={two}&currency=GBP",
             "percent_encoded": f"/collect?ev=%7B%22value%22%3A{two}%7D",
+            "currency_prefix_glued": f"<span>GBP{two}</span>",
+            "currency_suffix_glued": f"<span>{two}GBP</span>",
+            "scientific_notation": f'{{"price":{p / 100:.6f}e2}}',
+            "ex_vat_twelve_decimals": f'{{"price":{ex:.12f}}}',
+            "ex_vat_scaled_high_precision": f'{{"raw":"{int(ex * 10 ** 12)}"}}',
+            "price_scaled_high_precision": f'{{"raw":"{minor}0000000000"}}',
         }
         mustnot = {
             "unrelated_ids": '{"id":123456,"width":"800","menu_order":3}',
@@ -498,18 +524,34 @@ def crawl(base: str, ids: dict, matcher: PriceMatcher, product_urls: list[str], 
     # one must parse. Every child sitemap the accepted index lists must then answer 200 and parse (round 9, W4).
     required, sitemaps, xml_done, sitemap_ok, sitemap_errors = [], [], set(), 0, {}
 
-    def take_locs(doc: str, body: str) -> None:
-        for loc in re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", body):
-            n = norm(loc, doc)
+    def parse_sitemap(doc: str, body: str) -> bool:
+        """Parse as XML (Codex r10 X3). A <sitemapindex> lists child sitemaps in <sitemap><loc>; a <urlset> lists
+        pages in <url><loc>. Anything else, or malformed XML, is not a sitemap."""
+        try:
+            root_el = ET.fromstring(body.encode("utf-8"))
+        except ET.ParseError:
+            return False
+        local = lambda tag: tag.rsplit("}", 1)[-1]  # noqa: E731 - namespace-agnostic
+        kind = local(root_el.tag)
+        if kind not in ("sitemapindex", "urlset"):
+            return False
+        entry = "sitemap" if kind == "sitemapindex" else "url"
+        found = 0
+        for el in root_el:
+            if local(el.tag) != entry:
+                continue
+            loc = next((c.text for c in el if local(c.tag) == "loc" and c.text), None)
+            n = norm(loc.strip(), doc) if loc else None
             if n:
-                (sitemaps if n.endswith(".xml") or "sitemap=" in n or "sitemap-" in n else required).append(n)
+                (sitemaps if kind == "sitemapindex" else required).append(n)
+                found += 1
+        return found > 0
 
     for root in (base + "/wp-sitemap.xml", base + "/?sitemap=index"):
         xml_done.add(key(root))
         st, body, _ = inspect(root)
-        if st == 200 and "<loc>" in body:
+        if st == 200 and parse_sitemap(root, body):
             sitemap_ok += 1
-            take_locs(root, body)
             break
     while sitemaps:
         sm = sitemaps.pop(0)
@@ -517,11 +559,10 @@ def crawl(base: str, ids: dict, matcher: PriceMatcher, product_urls: list[str], 
             continue
         xml_done.add(key(sm))
         st, body, _ = inspect(sm)
-        if st != 200 or "<loc>" not in body:
+        if st != 200 or not parse_sitemap(sm, body):
             sitemap_errors[sm] = st
             continue
         sitemap_ok += 1
-        take_locs(sm, body)
     for p in product_urls:
         n = norm(p, base + "/")
         if n and key(n) not in {key(r) for r in required}:
@@ -580,6 +621,50 @@ def crawl_ok(c: dict) -> bool:
     server/transport error anywhere; no price in any inspected response."""
     return (not c["hits"] and not c["unvisited_required"] and not c["missing_products"] and not c["server_errors"]
             and not c["required_errors"] and not c["sitemap_errors"] and c["required"] > 0 and c["sitemaps_parsed"] > 0)
+
+
+
+def crawl_self_test(matcher: "PriceMatcher") -> list[tuple[str, bool]]:
+    """Offline proof that the coverage rules fire (Codex rounds 9-10): the crawl runs against mocked responses."""
+    B = "http://fixture.test"
+    X = 'xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"'
+    P = matcher.prices[0]
+    ids = {"plink": "/p/", "vlink": "/v/", "blink": "/b/", "salelink": "/s/", "var": 1}
+    html_ok = (200, "<html><body>ok</body></html>", {"Content-Type": "text/html"})
+
+    def canon(url: str) -> str:            # a server does not care about query-parameter order
+        u = urllib.parse.urlparse(url)
+        q = urllib.parse.urlencode(sorted(urllib.parse.parse_qsl(u.query, keep_blank_values=True)))
+        return urllib.parse.urlunparse(u._replace(path=u.path.rstrip("/") or "/", query=q, fragment=""))
+
+    def site(pages: dict):
+        table = {canon(B + k): v for k, v in pages.items()}
+
+        def fake(url, data=None, jar=None, cookie="", headers=None, as_json=False):
+            return table.get(canon(url), (404, "", {"Content-Type": "text/html"}))
+        return fake
+
+    index = (200, f'<sitemapindex {X}><sitemap><loc>{B}/?sitemap=products&amp;page=1</loc></sitemap></sitemapindex>', {"Content-Type": "application/xml"})
+    child = (200, f'<urlset {X}><url><loc>{B}/p/</loc></url></urlset>', {"Content-Type": "application/xml"})
+    cases = {
+        "valid_index_and_extensionless_child": ({"/wp-sitemap.xml": index, "/?sitemap=products&page=1": child, "/p": html_ok}, True),
+        "loc_only_root_rejected": ({"/wp-sitemap.xml": (200, f"<loc>{B}/p/</loc>", {"Content-Type": "application/xml"}), "/p": html_ok}, False),
+        "malformed_xml_rejected": ({"/wp-sitemap.xml": (200, f"<urlset {X}><url><loc>{B}/p/</loc></url>", {"Content-Type": "application/xml"}), "/p": html_ok}, False),
+        "child_404_fails": ({"/wp-sitemap.xml": index, "/p": html_ok}, False),
+        "required_201_fails": ({"/wp-sitemap.xml": index, "/?sitemap=products&page=1": child, "/p": (201, "<html></html>", {"Content-Type": "text/html"})}, False),
+        "price_on_required_page_fails": ({"/wp-sitemap.xml": index, "/?sitemap=products&page=1": child,
+                                          "/p": (200, f"<html><span>£{P:.2f}</span></html>", {"Content-Type": "text/html"})}, False),
+    }
+    out = []
+    real = globals()["fetch_full"]
+    try:
+        for name, (pages, expect) in cases.items():
+            globals()["fetch_full"] = site(pages)
+            c = crawl(B, ids, matcher, [B + "/p/"], limit=40, budget_s=60)
+            out.append((f"crawl_self_test_{name}", crawl_ok(c) is expect))
+    finally:
+        globals()["fetch_full"] = real
+    return out
 
 
 def default_price_order_ignored(site: "Site", hidden: bool) -> tuple[bool, str]:
@@ -647,6 +732,8 @@ def main() -> int:
     log.write_text("", encoding="utf-8")
     matcher = price_matcher(site)
     for name, ok in matcher.self_test():
+        checks.append({"case": f"self_test:{name}", "ok": ok})
+    for name, ok in crawl_self_test(matcher):
         checks.append({"case": f"self_test:{name}", "ok": ok})
     product_paths = json.loads(site.php_eval(
         'echo wp_json_encode( array_values( array_map( function ( $id ) { return untrailingslashit( get_permalink( $id ) ); },'
