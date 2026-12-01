@@ -321,10 +321,13 @@ if ( theme2exsel_core_enabled( 'pixels' ) && class_exists( 'WooCommerce' ) ) {
 			return $mode;
 		}
 		$consent_on = theme2exsel_core_enabled( 'consent' ) && function_exists( 'theme2exsel_core_consent_gated_handles' );
-		if ( theme2exsel_core_marketing_allowed() ) {
-			$mode = $consent_on ? 'parked' : 'direct';
-		} elseif ( $consent_on && '' === theme2exsel_core_consent_level() ) {
-			$mode = 'parked';   // no choice yet: only a deferred loader that waits for the consent event
+		if ( $consent_on ) {
+			// With consent on, every visitor gets the same parked (inert) scripts and the browser alone decides whether
+			// to start them, so a page cached from an "Essential only" visit still works for a later "Accept all"
+			// visitor and no server-side consent state ever varies cached HTML (Codex r12 Z15).
+			$mode = 'parked';
+		} elseif ( theme2exsel_core_marketing_allowed() ) {
+			$mode = 'direct';
 		} else {
 			$mode = 'off';
 		}
@@ -449,9 +452,36 @@ if ( theme2exsel_core_enabled( 'pixels' ) && class_exists( 'WooCommerce' ) ) {
 	 * @return int
 	 */
 	function theme2exsel_core_pixels_minor( $amount, $currency ): int {
-		$zero_decimal = array( 'BIF', 'CLP', 'DJF', 'GNF', 'ISK', 'JPY', 'KMF', 'KRW', 'PYG', 'RWF', 'UGX', 'VND', 'VUV', 'XAF', 'XOF', 'XPF' );
-		$factor       = in_array( strtoupper( (string) $currency ), $zero_decimal, true ) ? 1 : 100;
-		return (int) round( (float) $amount * $factor );
+		return (int) round( (float) $amount * ( 10 ** theme2exsel_core_pixels_precision( $currency ) ) );
+	}
+
+	/**
+	 * ISO 4217 minor-unit digits of a currency: 0 (JPY, KRW ...), 3 (BHD, KWD, OMR ...) or 2 (Codex r12 Z16).
+	 *
+	 * @param string $currency ISO currency code.
+	 * @return int
+	 */
+	function theme2exsel_core_pixels_precision( $currency ): int {
+		$code = strtoupper( (string) $currency );
+		if ( in_array( $code, array( 'BIF', 'CLP', 'DJF', 'GNF', 'ISK', 'JPY', 'KMF', 'KRW', 'PYG', 'RWF', 'UGX', 'VND', 'VUV', 'XAF', 'XOF', 'XPF' ), true ) ) {
+			return 0;
+		}
+		if ( in_array( $code, array( 'BHD', 'IQD', 'JOD', 'KWD', 'LYD', 'OMR', 'TND' ), true ) ) {
+			return 3;
+		}
+		return 2;
+	}
+
+	/**
+	 * An event value rounded to the currency's own precision.
+	 *
+	 * @param float  $amount   Amount.
+	 * @param string $currency ISO currency code (store currency when empty).
+	 * @return float
+	 */
+	function theme2exsel_core_pixels_money( $amount, $currency = '' ): float {
+		$currency = '' !== (string) $currency ? $currency : ( function_exists( 'get_woocommerce_currency' ) ? get_woocommerce_currency() : 'GBP' );
+		return round( (float) $amount, theme2exsel_core_pixels_precision( $currency ) );
 	}
 
 	/**
@@ -481,24 +511,34 @@ if ( theme2exsel_core_enabled( 'pixels' ) && class_exists( 'WooCommerce' ) ) {
 		if ( headers_sent() || '' === theme2exsel_core_pixels_meta_id() || theme2exsel_core_pixels_fb_plugin_tracks() || ! theme2exsel_core_marketing_allowed() ) {
 			return;
 		}
-		$raw     = isset( $_COOKIE[ THEME2EXSEL_CORE_PIXELS_QUEUE ] ) ? sanitize_text_field( wp_unslash( $_COOKIE[ THEME2EXSEL_CORE_PIXELS_QUEUE ] ) ) : '';
-		$queue   = json_decode( '' !== $raw ? rawurldecode( $raw ) : '[]', true );
-		$queue   = is_array( $queue ) ? array_slice( $queue, -9 ) : array();
+		// One encoding contract (Codex r12 Z14): the cookie carries JSON percent-encoded exactly once (setrawcookie +
+		// rawurlencode); PHP decodes it once into $_COOKIE and the browser once with decodeURIComponent.
+		$raw   = isset( $_COOKIE[ THEME2EXSEL_CORE_PIXELS_QUEUE ] ) ? (string) wp_unslash( $_COOKIE[ THEME2EXSEL_CORE_PIXELS_QUEUE ] ) : ''; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- decoded and structurally validated below.
+		$queue = json_decode( '' !== $raw ? $raw : '[]', true );
+		$queue = is_array( $queue ) ? array_values(
+			array_filter(
+				$queue,
+				static function ( $ev ) {
+					return is_array( $ev ) && isset( $ev['e'] ) && is_string( $ev['e'] ) && preg_match( '/^[A-Za-z][A-Za-z0-9_]{0,39}$/', $ev['e'] );
+				}
+			)
+		) : array();
+		$queue = array_slice( $queue, -9 );
 		$queue[] = array(
 			'e'  => (string) $event,
 			'c'  => (bool) $custom,
 			'p'  => $params,
 			'id' => wp_generate_uuid4(),
 		);
-		$value   = rawurlencode( (string) wp_json_encode( $queue ) ); // Cookie-safe: JSON, percent-encoded.
-		if ( strlen( $value ) > 3500 ) {
+		$json = (string) wp_json_encode( $queue );
+		if ( strlen( rawurlencode( $json ) ) > 3500 ) {
 			return;
 		}
-		$_COOKIE[ THEME2EXSEL_CORE_PIXELS_QUEUE ] = $value;
+		$_COOKIE[ THEME2EXSEL_CORE_PIXELS_QUEUE ] = $json;
 		// Path "/" exactly as the browser clears it, so a queued event can never outlive its one firing.
-		setcookie(
+		setrawcookie(
 			THEME2EXSEL_CORE_PIXELS_QUEUE,
-			$value,
+			rawurlencode( $json ),
 			array(
 				'expires'  => time() + 600,
 				'path'     => '/',
@@ -547,7 +587,7 @@ if ( theme2exsel_core_enabled( 'pixels' ) && class_exists( 'WooCommerce' ) ) {
 			);
 			if ( theme2exsel_core_pixels_price_ok() && '' !== (string) $product->get_price() ) {
 				$params += array(
-					'value'    => round( (float) $product->get_price() * (int) $quantity, 2 ),
+					'value'    => theme2exsel_core_pixels_money( (float) $product->get_price() * (int) $quantity ),
 					'currency' => get_woocommerce_currency(),
 				);
 			}
@@ -584,7 +624,7 @@ if ( theme2exsel_core_enabled( 'pixels' ) && class_exists( 'WooCommerce' ) ) {
 				);
 				if ( theme2exsel_core_pixels_price_ok() && '' !== (string) $product->get_price() ) {
 					$p += array(
-						'value'    => round( (float) $product->get_price(), 2 ),
+						'value'    => theme2exsel_core_pixels_money( (float) $product->get_price() ),
 						'currency' => get_woocommerce_currency(),
 					);
 				}
@@ -627,7 +667,7 @@ if ( theme2exsel_core_enabled( 'pixels' ) && class_exists( 'WooCommerce' ) ) {
 					'content_ids'  => array_values( array_filter( $ids ) ),
 					'content_type' => 'product',
 					'num_items'    => $qty,
-					'value'        => round( (float) WC()->cart->get_total( 'edit' ), 2 ),
+					'value'        => theme2exsel_core_pixels_money( (float) WC()->cart->get_total( 'edit' ) ),
 					'currency'     => get_woocommerce_currency(),
 				),
 				false,
@@ -683,7 +723,7 @@ if ( theme2exsel_core_enabled( 'pixels' ) && class_exists( 'WooCommerce' ) ) {
 				'contents'     => $contents,
 				'content_type' => 'product',
 				'num_items'    => array_sum( wp_list_pluck( $contents, 'quantity' ) ),
-				'value'        => round( (float) $order->get_total(), 2 ),
+				'value'        => theme2exsel_core_pixels_money( (float) $order->get_total(), $order->get_currency() ),
 				'currency'     => $order->get_currency(),
 			),
 			false,

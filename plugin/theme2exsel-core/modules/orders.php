@@ -71,6 +71,7 @@ if ( theme2exsel_core_enabled( 'invoices' ) && ! class_exists( 'Theme2exsel_Core
 
 		const META_NUMBER  = '_t2xc_invoice_number';
 		const META_DATE    = '_t2xc_invoice_date';
+		const META_COPY    = '_t2xc_invoice_issued_html';
 		const COUNTER      = 't2xc_invoice_counter';
 		const QUERY_VAR    = 't2xc_invoice';
 		const LOCK_SECONDS = 10;
@@ -152,10 +153,30 @@ if ( theme2exsel_core_enabled( 'invoices' ) && ! class_exists( 'Theme2exsel_Core
 			}
 			global $wpdb;
 			$lock = substr( 't2xc_inv_' . $wpdb->prefix . DB_NAME, 0, 64 );
-			// GET_LOCK answers 1 (held), 0 (busy) or NULL (not supported, e.g. SQLite, which serialises writers anyway).
-			$got = $wpdb->get_var( $wpdb->prepare( 'SELECT GET_LOCK(%s, %d)', $lock, self::LOCK_SECONDS ) );
-			if ( null !== $got && 1 !== (int) $got ) {
+			// One request numbers an order: a real named lock where the database has one, and in every case an atomic
+			// per-order claim (INSERT on the unique option name), which also covers SQLite (Codex r12 Z8).
+			$got = theme2exsel_core_db_has_locks() ? theme2exsel_core_db_lock( $lock, self::LOCK_SECONDS ) : true;
+			if ( ! $got ) {
 				$order->add_order_note( __( 'Invoice number not assigned: the numbering lock was busy. It is assigned when the invoice is next opened.', 'theme2exsel-core' ) );
+				return '';
+			}
+			$claim = 't2xc_inv_claim_' . $order->get_id();
+			if ( ! add_option( $claim, (string) time(), '', false ) ) {
+				// Another request is numbering this order right now (or a stale claim from a crash, cleared after 60 s).
+				$since = (int) get_option( $claim, 0 );
+				if ( $since && time() - $since > 60 ) {
+					delete_option( $claim );
+				}
+				if ( theme2exsel_core_db_has_locks() ) {
+					theme2exsel_core_db_unlock( $lock );
+				}
+				for ( $i = 0; $i < 20; $i++ ) {
+					usleep( 100000 );
+					$stored = self::stored_number( $order->get_id() );
+					if ( '' !== $stored ) {
+						return $stored;
+					}
+				}
 				return '';
 			}
 			try {
@@ -173,12 +194,18 @@ if ( theme2exsel_core_enabled( 'invoices' ) && ! class_exists( 'Theme2exsel_Core
 				$order->update_meta_data( self::META_NUMBER, $number );
 				$order->update_meta_data( self::META_DATE, gmdate( 'Y-m-d\TH:i:s\Z' ) );
 				$order->save();
+				// The issued document is frozen as issued (Codex r12 Z11): later copies show exactly this, even if the
+				// store identity, the order's address or its lines change afterwards. Corrections are a credit note /
+				// refund in WooCommerce, never a silent rewrite of an issued invoice.
+				$order->update_meta_data( self::META_COPY, self::render( $order, true ) );
+				$order->save();
 				/* translators: %s: invoice number */
 				$order->add_order_note( sprintf( __( 'Invoice %s issued.', 'theme2exsel-core' ), $number ) );
 				return $number;
 			} finally {
-				if ( null !== $got ) {
-					$wpdb->query( $wpdb->prepare( 'SELECT RELEASE_LOCK(%s)', $lock ) );
+				delete_option( $claim );
+				if ( theme2exsel_core_db_has_locks() ) {
+					theme2exsel_core_db_unlock( $lock );
 				}
 			}
 		}
@@ -430,7 +457,24 @@ if ( theme2exsel_core_enabled( 'invoices' ) && ! class_exists( 'Theme2exsel_Core
 		}
 
 		/**
-		 * The non-zero rate ids on one item's taxes.
+		 * The non-zero tax amounts on one item, by rate id.
+		 *
+		 * @param WC_Order_Item $item Item.
+		 * @return array<int,float>
+		 */
+		private static function item_rate_amounts( $item ) {
+			$out   = array();
+			$taxes = method_exists( $item, 'get_taxes' ) ? $item->get_taxes() : array();
+			foreach ( (array) ( $taxes['total'] ?? array() ) as $rate_id => $amount ) {
+				if ( '' !== $amount && 0.0 !== (float) $amount ) {
+					$out[ (int) $rate_id ] = (float) $amount;
+				}
+			}
+			return $out;
+		}
+
+		/**
+		 * The rate ids charged on an item.
 		 *
 		 * @param WC_Order_Item $item Item.
 		 * @return int[]
@@ -494,8 +538,9 @@ if ( theme2exsel_core_enabled( 'invoices' ) && ! class_exists( 'Theme2exsel_Core
 					'unit' => $qty > 0 ? $net / $qty : $net,
 					'rate' => self::rate_text( $ids, $rates ),
 					'ids'  => $ids,
-					'net'  => $net,
-					'vat'  => (float) $item->get_total_tax(),
+					'net'   => $net,
+					'vat'   => (float) $item->get_total_tax(),
+					'taxes' => self::item_rate_amounts( $item ),
 				);
 			}
 			return $rows;
@@ -515,14 +560,28 @@ if ( theme2exsel_core_enabled( 'invoices' ) && ! class_exists( 'Theme2exsel_Core
 				$summary[ $id ] = array( 'label' => $rate['label'], 'percent' => $rate['percent'], 'net' => 0.0, 'vat' => 0.0 );
 			}
 			$zero = array( 'label' => __( 'Zero-rated / no VAT', 'theme2exsel-core' ), 'percent' => 0.0, 'net' => 0.0, 'vat' => 0.0 );
+			// Which rates are compound (charged on net + the line's other taxes), from the order's own tax lines.
+			$compound = array();
+			foreach ( $order->get_items( 'tax' ) as $tax ) {
+				$compound[ (int) $tax->get_rate_id() ] = (bool) $tax->is_compound();
+			}
 			foreach ( $rows as $row ) {
 				if ( ! $row['ids'] ) {
 					$zero['net'] += $row['net'];
 					continue;
 				}
-				$id = $row['ids'][0]; // Compound rates: the net is counted once, under the first rate.
-				if ( isset( $summary[ $id ] ) ) {
-					$summary[ $id ]['net'] += $row['net'];
+				// Each rate's real taxable base (Codex r12 Z12): the line net for an ordinary rate; the net plus the
+				// line's ordinary taxes for a compound rate.
+				$ordinary = 0.0;
+				foreach ( (array) ( $row['taxes'] ?? array() ) as $rid => $amount ) {
+					if ( empty( $compound[ $rid ] ) ) {
+						$ordinary += (float) $amount;
+					}
+				}
+				foreach ( $row['ids'] as $id ) {
+					if ( isset( $summary[ $id ] ) ) {
+						$summary[ $id ]['net'] += $row['net'] + ( empty( $compound[ $id ] ) ? 0.0 : $ordinary );
+					}
 				}
 			}
 			foreach ( $order->get_items( 'tax' ) as $tax ) {
@@ -645,9 +704,15 @@ if ( theme2exsel_core_enabled( 'invoices' ) && ! class_exists( 'Theme2exsel_Core
 		 * @param WC_Order $order Order.
 		 * @return string
 		 */
-		public static function render( $order ) {
+		public static function render( $order, $fresh = false ) {
 			if ( ! $order instanceof WC_Order ) {
 				return '';
+			}
+			if ( ! $fresh && self::is_numbered( $order ) ) {
+				$issued = (string) $order->get_meta( self::META_COPY, true );
+				if ( '' !== $issued ) {
+					return $issued;
+				}
 			}
 			$d = self::document_data( $order );
 			ob_start();
@@ -1157,6 +1222,23 @@ if ( theme2exsel_core_enabled( 'tracking' ) && ! function_exists( 'theme2exsel_c
 	}
 
 	/**
+	 * One stable id per tracking row, used both to display its Remove box and to remove it (Codex r12 Z13): the
+	 * stored tracking_id, or for an imported row without one, a hash of its carrier and number.
+	 *
+	 * @param array $item Stored tracking item.
+	 * @return string
+	 */
+	function theme2exsel_core_tracking_item_id( $item ) {
+		$id = trim( (string) ( $item['tracking_id'] ?? '' ) );
+		if ( '' !== $id ) {
+			return $id;
+		}
+		$carrier = trim( (string) ( $item['custom_tracking_provider'] ?? '' ) );
+		$carrier = '' !== $carrier ? $carrier : trim( (string) ( $item['tracking_provider'] ?? '' ) );
+		return md5( $carrier . '|' . strtoupper( trim( (string) ( $item['tracking_number'] ?? '' ) ) ) );
+	}
+
+	/**
 	 * Splits what staff typed into clean, unique numbers (upper case letters, digits and dashes, 6-40 long,
 	 * at most 10). Returns array( numbers, rejected ). Anything else is rejected, never stored.
 	 *
@@ -1222,7 +1304,7 @@ if ( theme2exsel_core_enabled( 'tracking' ) && ! function_exists( 'theme2exsel_c
 				'carrier' => $carrier,
 				'number'  => $number,
 				'url'     => theme2exsel_core_tracking_url_ok( $url ) ? $url : '',
-				'id'      => (string) ( $item['tracking_id'] ?? md5( $carrier . '|' . $number ) ),
+				'id'      => theme2exsel_core_tracking_item_id( $item ),
 			);
 		}
 		return $rows;
@@ -1336,8 +1418,8 @@ if ( theme2exsel_core_enabled( 'tracking' ) && ! function_exists( 'theme2exsel_c
 				continue;
 			}
 			$number = strtoupper( trim( (string) ( $item['tracking_number'] ?? '' ) ) );
-			$id     = (string) ( $item['tracking_id'] ?? '' );
-			if ( '' !== $id && in_array( $id, $remove, true ) ) {
+			$id     = theme2exsel_core_tracking_item_id( $item );
+			if ( in_array( $id, $remove, true ) ) {
 				continue;
 			}
 			$items[] = $item;

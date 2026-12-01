@@ -631,7 +631,7 @@ if ( theme2exsel_core_enabled( 'enquiries' ) && ! function_exists( 'theme2exsel_
 			'input'  => array( 'type' => true, 'name' => true, 'value' => true, 'id' => true, 'class' => true, 'tabindex' => true, 'autocomplete' => true, 'aria-hidden' => true ),
 			'label'  => array( 'for' => true, 'class' => true ),
 			'div'    => array( 'class' => true, 'id' => true, 'aria-hidden' => true, 'data-sitekey' => true, 'data-action' => true, 'hidden' => true ),
-			'span'   => array( 'class' => true ),
+			'span'   => array( 'class' => true, 'aria-hidden' => true ),
 			'script' => array( 'src' => true, 'async' => true, 'defer' => true ),
 		);
 		return wp_kses( $html, $allowed );
@@ -919,15 +919,17 @@ if ( theme2exsel_core_enabled( 'enquiries' ) && ! function_exists( 'theme2exsel_
 			array(
 				'post_type'   => 't2xc_enquiry',
 				'post_status' => 'private',
-				'post_title'  => $ref . ' · ' . $labels[ $intent ] . ( $f['product'] ? ' · ' . $f['product']['name'] : '' ),
+				// wp_insert_post() and the meta API unslash what they store: slash once here so literal backslashes in
+				// the request (backslashes in paths, part numbers) survive storage unchanged (Codex r12 Z20).
+				'post_title'  => wp_slash( $ref . ' · ' . $labels[ $intent ] . ( $f['product'] ? ' · ' . $f['product']['name'] : '' ) ),
 				'post_author' => get_current_user_id(),
-				'meta_input'  => array(
+				'meta_input'  => wp_slash( array(
 					'_t2xc_ref'        => $ref,
 					'_t2xc_intent'     => $intent,
 					'_t2xc_email'      => $f['email'],
 					'_t2xc_product_id' => $f['product'] ? (int) $f['product']['id'] : 0,
 					'_t2xc_body'       => $body,
-				),
+				) ),
 			),
 			true
 		);
@@ -1080,7 +1082,7 @@ if ( theme2exsel_core_enabled( 'enquiries' ) && ! function_exists( 'theme2exsel_
 				static function ( $post ) {
 					$body  = (string) get_post_meta( $post->ID, '_t2xc_body', true );
 					$email = (string) get_post_meta( $post->ID, '_t2xc_email', true );
-					echo '<pre class="t2xc-enquiryuiry-body">' . esc_html( $body ) . '</pre>';
+					echo '<pre class="t2xc-enquiry-body">' . esc_html( $body ) . '</pre>';
 					if ( '' !== $email ) {
 						$ref = (string) get_post_meta( $post->ID, '_t2xc_ref', true );
 						echo '<p><a class="button button-primary" href="' . esc_url( 'mailto:' . $email . '?subject=' . rawurlencode( $ref ), array( 'mailto' ) ) . '">' . esc_html__( 'Reply by email', 'theme2exsel-core' ) . '</a></p>';

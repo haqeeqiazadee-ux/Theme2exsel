@@ -1657,7 +1657,12 @@ function theme2exsel_core_as_strings() {
 function theme2exsel_core_as_config() {
 	$enquiry = function_exists( 'theme2exsel_contact_page_url' ) ? (string) theme2exsel_contact_page_url() : '';
 	return array(
-		'base'      => untrailingslashit( (string) wp_parse_url( rest_url( 't2xc-assistant/v1' ), PHP_URL_PATH ) ),
+		// The full REST URL, not just its path: with plain permalinks the route lives in ?rest_route= and the script
+		// appends /session, /turn ... to it (Codex r12 Z17).
+		'base'      => untrailingslashit( (string) rest_url( 't2xc-assistant/v1' ) ),
+		// Storage and broadcast namespace: this site and this signed-in identity. A transcript or session from another
+		// store on the same origin, or from before a sign-in / sign-out, is never restored or shared (Codex r12 Z18).
+		'ctx'       => substr( hash_hmac( 'sha256', home_url( '/' ) . '|' . get_current_user_id(), wp_salt( 'auth' ) ), 0, 16 ),
 		'nonce_url' => admin_url( 'admin-ajax.php?action=rest-nonce' ),
 		'enquiry'   => (string) apply_filters( 'theme2exsel_core_assistant_enquiry_url', $enquiry ),
 		'search'    => add_query_arg( 'post_type', 'product', home_url( '/' ) ) . '&s=',

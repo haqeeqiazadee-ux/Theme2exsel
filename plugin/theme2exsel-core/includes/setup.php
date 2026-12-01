@@ -39,6 +39,7 @@ function theme2exsel_core_setup_defaults() {
 		'install_woo' => true,
 		'pages'       => true,
 		'menus'       => true,
+		'replace_front_page' => false,
 	);
 }
 
@@ -87,7 +88,7 @@ function theme2exsel_core_setup_run( array $cfg ) {
 	$log[] = theme2exsel_core_setup_permalinks();
 	$pages = array();
 	if ( $cfg['pages'] ) {
-		list( $row, $pages ) = theme2exsel_core_setup_pages();
+		list( $row, $pages ) = theme2exsel_core_setup_pages( ! empty( $cfg['replace_front_page'] ) );
 		$log[]               = $row;
 	}
 	if ( $cfg['demo'] && class_exists( 'WooCommerce' ) ) {
@@ -98,7 +99,19 @@ function theme2exsel_core_setup_run( array $cfg ) {
 	}
 	$log[] = theme2exsel_core_setup_theme_mods( (array) $cfg['theme'], (array) $cfg['store'], (array) $cfg['pricing'], $pages );
 
-	update_option( 't2xc_setup_done', gmdate( 'c' ) );
+	// Setup counts as done only when no step failed (Codex r12 Z25): a failed step leaves the reminder in place and
+	// the wizard shows "Setup incomplete", so the store owner can fix the cause and run it again.
+	$failed = array_filter(
+		$log,
+		static function ( $row ) {
+			return is_array( $row ) && 'error' === ( $row[0] ?? '' );
+		}
+	);
+	if ( $failed ) {
+		delete_option( 't2xc_setup_done' );
+	} else {
+		update_option( 't2xc_setup_done', gmdate( 'c' ) );
+	}
 	flush_rewrite_rules( false );
 	do_action( 'theme2exsel_core_setup_complete', $cfg, $log );
 	return $log;
@@ -373,9 +386,10 @@ function theme2exsel_core_setup_page_specs() {
 /**
  * Step: create the pages that do not exist yet. Returns [ log row, key => page id ].
  *
+ * @param bool $replace_front Make the setup Home page the front page even if the store already has one.
  * @return array
  */
-function theme2exsel_core_setup_pages() {
+function theme2exsel_core_setup_pages( $replace_front = false ) {
 	$ids     = get_option( 't2xc_pages', array() );
 	$ids     = is_array( $ids ) ? $ids : array();
 	$made    = 0;
@@ -395,8 +409,15 @@ function theme2exsel_core_setup_pages() {
 		}
 		if ( $existing ) {
 			$ids[ $key ] = (int) $existing->ID;
-			if ( 'privacy' === $key && 'publish' !== $existing->post_status && empty( get_post_meta( $existing->ID, '_t2xc_setup', true ) ) ) {
+			// Only WordPress's own untouched privacy-policy draft (never edited since it was created) is replaced by
+			// the template. A draft or private policy someone has worked on keeps its text and status (Codex r12 Z23).
+			$untouched_stub = 'privacy' === $key && 'draft' === $existing->post_status
+				&& $existing->post_modified_gmt === $existing->post_date_gmt
+				&& empty( get_post_meta( $existing->ID, '_t2xc_setup', true ) )
+				&& (int) get_option( 'wp_page_for_privacy_policy' ) === (int) $existing->ID;
+			if ( $untouched_stub ) {
 				wp_update_post( array( 'ID' => $existing->ID, 'post_status' => 'publish', 'post_content' => $spec['content'] ) );
+				update_post_meta( $existing->ID, '_t2xc_setup', 1 );
 				update_post_meta( $existing->ID, '_t2xc_legal_review', 1 );
 			}
 			continue;
@@ -441,9 +462,17 @@ function theme2exsel_core_setup_pages() {
 		}
 	}
 	if ( $home ) {
-		update_option( 'show_on_front', 'page' );
-		update_option( 'page_on_front', (int) $home->ID );
 		$ids['home'] = (int) $home->ID;
+		// Set the front page only on a fresh store (latest-posts front page with at most WordPress's sample post) or
+		// when the current setting is broken, or when the config asks for it; an existing choice is kept (Codex r12 Z24).
+		$front    = (int) get_option( 'page_on_front' );
+		$broken   = 'page' === get_option( 'show_on_front' ) && ( ! $front || 'publish' !== get_post_status( $front ) );
+		$counts   = wp_count_posts( 'post' );
+		$is_fresh = 'posts' === get_option( 'show_on_front' ) && (int) ( $counts->publish ?? 0 ) <= 1;
+		if ( $replace_front || $broken || $is_fresh ) {
+			update_option( 'show_on_front', 'page' );
+			update_option( 'page_on_front', (int) $home->ID );
+		}
 	}
 	/* translators: %d: number of pages */
 	return array( array( 'ok', sprintf( _n( '%d page created; the rest already existed.', '%d pages created; the rest already existed.', $made, 'theme2exsel-core' ), $made ) ), $ids );
@@ -582,7 +611,33 @@ function theme2exsel_core_demo_data() {
 }
 
 /**
- * Import one packaged image into the media library (once; reused on later runs).
+ * Demo structured data with every {"asset": "<packaged file>"} replaced by that file's URL on this site (documents
+ * become "href", videos "src"); every other scalar is sanitised as text.
+ *
+ * @param mixed  $value Value.
+ * @param string $title Title for uploaded media.
+ * @return mixed
+ */
+function theme2exsel_core_demo_resolve_assets( $value, $title ) {
+	if ( ! is_array( $value ) ) {
+		return is_scalar( $value ) ? sanitize_text_field( (string) $value ) : '';
+	}
+	$out = array();
+	foreach ( $value as $k => $v ) {
+		if ( 'asset' === $k && is_string( $v ) ) {
+			$att = theme2exsel_core_demo_image( $v, $title );
+			$url = $att ? (string) wp_get_attachment_url( $att ) : '';
+			$is_video = (bool) preg_match( '/\.mp4$/i', $v );
+			$out[ $is_video ? 'src' : 'href' ] = $url;
+			continue;
+		}
+		$out[ $k ] = theme2exsel_core_demo_resolve_assets( $v, $title );
+	}
+	return $out;
+}
+
+/**
+ * Import one packaged file (image, PDF or MP4) into the media library (once; reused on later runs).
  *
  * @param string $rel   Path relative to demo/.
  * @param string $title Alt text and title.
@@ -715,6 +770,22 @@ function theme2exsel_core_demo_import() {
 		$product->set_gallery_image_ids( $gallery );
 		foreach ( (array) ( $row['meta'] ?? array() ) as $key => $value ) {
 			$product->update_meta_data( sanitize_key( $key ), sanitize_text_field( (string) $value ) );
+		}
+		if ( ! empty( $row['gtin'] ) && method_exists( $product, 'set_global_unique_id' ) ) {
+			$product->set_global_unique_id( preg_replace( '/\D/', '', (string) $row['gtin'] ) );
+		}
+		// Structured product data the theme reads as JSON (ff_specs, ff_faq, ff_documents, ff_videos, ff_m360 ...),
+		// stored with its own schema - never through the scalar text sanitiser (Codex r12 Z26). Packaged documents
+		// and videos are uploaded to the media library and referenced by their own URL on this site.
+		foreach ( (array) ( $row['meta_json'] ?? array() ) as $key => $value ) {
+			$key = sanitize_key( $key );
+			if ( 0 !== strpos( $key, 'ff_' ) || ! is_array( $value ) ) {
+				continue;
+			}
+			$value = theme2exsel_core_demo_resolve_assets( $value, $product->get_name() );
+			// WooCommerce's data store slashes meta itself when it saves; slashing here as well would store literal
+			// backslashes and break the JSON.
+			$product->update_meta_data( $key, (string) wp_json_encode( $value, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE ) );
 		}
 		$product->update_meta_data( '_t2xc_demo', 1 );
 		$pid = $product->save();
@@ -902,7 +973,17 @@ function theme2exsel_core_render_wizard() {
 	$log = get_transient( 't2xc_setup_log_' . get_current_user_id() );
 	if ( isset( $_GET['done'] ) && is_array( $log ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- display only.
 		delete_transient( 't2xc_setup_log_' . get_current_user_id() );
-		echo '<div class="notice notice-success"><p><strong>' . esc_html__( 'Setup finished.', 'theme2exsel-core' ) . '</strong> <a href="' . esc_url( home_url( '/' ) ) . '" target="_blank" rel="noopener">' . esc_html__( 'View your store', 'theme2exsel-core' ) . '</a></p><ul class="t2xc-log">';
+		$failed = array_filter(
+			$log,
+			static function ( $row ) {
+				return is_array( $row ) && 'error' === ( $row[0] ?? '' );
+			}
+		);
+		if ( $failed ) {
+			echo '<div class="notice notice-error"><p><strong>' . esc_html__( 'Setup incomplete: a step failed. Fix the cause shown below and run setup again.', 'theme2exsel-core' ) . '</strong></p><ul class="t2xc-log">';
+		} else {
+			echo '<div class="notice notice-success"><p><strong>' . esc_html__( 'Setup finished.', 'theme2exsel-core' ) . '</strong> <a href="' . esc_url( home_url( '/' ) ) . '" target="_blank" rel="noopener">' . esc_html__( 'View your store', 'theme2exsel-core' ) . '</a></p><ul class="t2xc-log">';
+		}
 		foreach ( $log as $row ) {
 			echo '<li class="t2xc-log--' . esc_attr( $row[0] ) . '">' . esc_html( $row[1] ) . '</li>';
 		}

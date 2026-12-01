@@ -35,7 +35,19 @@ HARNESS = Path("S:/q/t2x-envato-work/wp")
 BRAND = re.compile(r"(?<![0-9a-z_])(?:envision|fairfields?)(?![0-9a-z_])", re.I)
 # Product page structure v2: the sections every product page must render (ids/classes from
 # woocommerce/content-single-product.php). Kept as plain substrings.
-PDP_V2_MARKERS = ['id="col-head"', 'id="col-gallery"', 'id="col-center"', 'id="col-buybox"', 'id="below"', 'class="pdp__bb']
+# Product page structure v2 (BUILD-SPEC §3.7, Codex r12 Z36): the layout columns, and on the fully populated demo
+# product T2X-DEMO-001 every block the demo gives data for. Videos and documents only render from https URLs (the
+# theme refuses plain http), so on this http test site they are verified through the theme's own builders below.
+PDP_V2_MARKERS = {
+    "layout": ['id="col-head"', 'id="col-gallery"', 'id="col-center"', 'id="col-buybox"', 'id="below"', 'class="pdp__bb'],
+    "key_facts": ['class="v2facts'],
+    "spec_tables": ['class="v2spec'],
+    "questions": ['class="qa'],
+    "version_chips": ['class="v2chip'],
+    "similar_and_brand": ['class="v2card', 'class="v2tile'],
+    "box_contents_and_lines": ['class="v2lines', 'class="v2line'],
+}
+HTTPS_ONLY_BLOCKS = ("theme2exsel_pdp_videos", "theme2exsel_pdp_documents")
 SKIP_CORE = {"wp-content"}
 
 
@@ -80,6 +92,11 @@ def build_site(core: Path, work: Path, port: int) -> tuple[Path, Path, Path]:
     router = work / "router.php"
     router.write_text((HARNESS / "router.php").read_text(encoding="utf-8").replace(str(HARNESS / "site").replace("\\", "/"), site.as_posix()), encoding="utf-8", newline="\n")
     return site, php_ini, log
+
+
+def port_free(port: int) -> bool:
+    with socket.socket() as s:
+        return s.connect_ex(("127.0.0.1", port)) != 0
 
 
 def wait_port(port: int, secs: int = 30) -> bool:
@@ -168,12 +185,15 @@ def main() -> int:
     rep["blank_to_store_seconds"] = round(time.time() - t_blank, 1)
 
     server = None
+    if not rep["fail"] and not port_free(a.port):
+        # Never test whatever old process listens there (Codex r12 Z38).
+        rep["fail"].append(f"port {a.port} already in use by another process")
     if not rep["fail"]:
         server = subprocess.Popen([PHP, "-c", str(ini), "-S", f"127.0.0.1:{a.port}", "-t", str(site), str(a.work / "router.php")],
                                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         try:
-            if not wait_port(a.port):
-                rep["fail"].append("server did not start")
+            if not wait_port(a.port) or server.poll() is not None:
+                rep["fail"].append("server did not start (or exited)")
             else:
                 jar = http.cookiejar.CookieJar()
                 op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
@@ -200,15 +220,30 @@ def main() -> int:
                     if m:
                         rep["fail"].append(f"{name}: brand string {m.group(0)!r} in HTML")
                     if name == "product":
-                        missing = [k for k in PDP_V2_MARKERS if k not in body]
+                        missing = [blk for blk, alts in PDP_V2_MARKERS.items()
+                                   if not (all(a in body for a in alts) if blk == "layout" else any(a in body for a in alts))]
                         row["pdp_v2_missing"] = missing
                         if missing:
-                            rep["fail"].append(f"product page lacks structure v2 markers {missing}")
+                            rep["fail"].append(f"demo product page lacks structure v2 blocks {missing}")
                     if name == "cart":
                         row["has_item"] = "T2X-DEMO-001" in body or "Stoneware Mug" in body
                         if not row["has_item"]:
                             rep["fail"].append("cart does not show the added product")
                     rep["pages"][name] = row
+                # Videos and documents: the theme renders them from https URLs only; on this http site the theme's
+                # own builders are asked directly, with attachment URLs served as https (Codex r12 Z36).
+                # The builders read post meta by id, so the https copies are served through a read-only
+                # get_post_metadata filter for this one request; nothing is written to the store.
+                rc, out = wp("eval", '$p = wc_get_product( wc_get_product_id_by_sku( "T2X-DEMO-001" ) ); $id = $p->get_id(); $https = array();'
+                             ' foreach ( array( "ff_videos", "ff_documents" ) as $k ) { $rows = json_decode( (string) get_post_meta( $id, $k, true ), true );'
+                             ' foreach ( (array) $rows as $i => $r ) { foreach ( array( "src", "href" ) as $f ) { if ( ! empty( $r[ $f ] ) ) { $rows[ $i ][ $f ] = set_url_scheme( $r[ $f ], "https" ); } } }'
+                             ' $https[ $k ] = wp_json_encode( $rows, JSON_UNESCAPED_SLASHES ); }'
+                             ' add_filter( "get_post_metadata", function ( $v, $oid, $k, $single ) use ( $id, $https ) { return ( (int) $oid === $id && isset( $https[ $k ] ) ) ? ( $single ? $https[ $k ] : array( $https[ $k ] ) ) : $v; }, 10, 4 );'
+                             ' echo count( theme2exsel_pdp_videos( $p ) ) . "," . count( theme2exsel_pdp_documents( $p ) );')
+                counts = out.strip().splitlines()[-1] if out.strip() else ""
+                rep["https_only_blocks"] = counts
+                if not re.fullmatch(r"[1-9]\d*,[1-9]\d*", counts):
+                    rep["fail"].append(f"demo product videos/documents not built by the theme: {counts}")
                 if not a.no_shots:
                     shots = a.work / "shots"
                     shots.mkdir(exist_ok=True)

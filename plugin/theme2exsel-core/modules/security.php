@@ -1273,10 +1273,25 @@ if ( theme2exsel_core_enabled( 'shield' ) && ! ( defined( 'THEME2EXSEL_CORE_SHIE
 			theme2exsel_core_shield_flood_gate();
 		}
 		$uri = isset( $_SERVER['REQUEST_URI'] ) ? (string) wp_unslash( $_SERVER['REQUEST_URI'] ) : ''; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- inspected for attack strings only, never output.
-		if ( theme2exsel_core_shield_user_list_path( $uri ) && ! theme2exsel_core_shield_has_login_cookie() ) {
-			status_header( 404 );
-			header( 'Content-Type: text/plain; charset=utf-8' );
-			exit( esc_html__( 'Not found.', 'theme2exsel-core' ) );
+		if ( theme2exsel_core_shield_user_list_path( $uri ) ) {
+			if ( ! theme2exsel_core_shield_has_login_cookie() ) {
+				status_header( 404 );
+				header( 'Content-Type: text/plain; charset=utf-8' );
+				exit( esc_html__( 'Not found.', 'theme2exsel-core' ) );
+			}
+			// A login cookie is only a claim here (anyone can send a cookie named wordpress_logged_in_x): once WordPress
+			// has authenticated the request, the user list is served only to a real user who may list users (Codex r12 Z19).
+			add_action(
+				'init',
+				static function () {
+					if ( ! is_user_logged_in() || ! current_user_can( 'list_users' ) ) {
+						status_header( 404 );
+						header( 'Content-Type: text/plain; charset=utf-8' );
+						exit( esc_html__( 'Not found.', 'theme2exsel-core' ) );
+					}
+				},
+				0
+			);
 		}
 		// Exploit strings in path or query, for every request. The one exception is a real wp-admin screen with a login
 		// cookie: the file PHP is actually executing must sit in this install's wp-admin folder (script identity, not a

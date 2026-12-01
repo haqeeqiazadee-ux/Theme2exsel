@@ -24,6 +24,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -33,7 +34,9 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_THEME = Path("S:/q/t2x-envato/roadmap/phase2/amazon_own/theme2exsel")
+# The theme's canonical source is roadmap/phase2/amazon_own/theme2exsel in the Amazon-B2B repository. Export it with
+# git archive (never from a working tree) and pass --theme, or set T2X_THEME_SRC.
+DEFAULT_THEME = Path(os.environ.get("T2X_THEME_SRC", "S:/q/t2x-theme-src/roadmap/phase2/amazon_own/theme2exsel"))
 PHP = Path("C:/Users/PC/AppData/Local/Microsoft/WinGet/Packages/PHP.PHP.8.3_Microsoft.Winget.Source_8wekyb3d8bbwe/php.exe")
 
 EXCLUDE_DIRS = {"tests", "docs", "node_modules", ".git", "__pycache__", ".github"}
@@ -97,6 +100,53 @@ def theme_version(style: Path) -> str:
     return m.group(1) if m else "0.0.0"
 
 
+ECHO_RAW = re.compile(r"\b(?:echo|print)\s+(?!esc_|wp_kses|wp_json_encode|absint|intval|\(int\)|\(float\)|number_format_i18n|'|\"|wc_price|theme2exsel_core_render_field|get_submit_button|submit_button|wp_nonce_field|settings_fields|do_shortcode)([^;]+);")
+REMOTE_CALL = re.compile(r"\b(?:wp_remote_(?:get|post|request|head)|wp_safe_remote_(?:get|post|request|head)|curl_exec|file_get_contents\(\s*['\"]https?:)")
+STATE_HOOK = re.compile(r"add_action\(\s*['\"](admin_post_[a-z0-9_]+|wp_ajax_(nopriv_)?[a-z0-9_]+)['\"]\s*,\s*(?:['\"]([a-z0-9_]+)['\"]|(static\s+)?function)", re.I)
+
+
+def envato_gates(folder: Path, label: str, fn_prefixes: tuple, class_prefixes: tuple, report: dict, escaping: bool) -> None:
+    """Static Envato gates (Codex r12 Z37): prefixes, no remote call at file scope (load), nonce + capability on
+    state-changing handlers, and (plugin/child) every echo escaped or annotated."""
+    errs = report["errors"]
+    for p in sorted(folder.rglob("*.php")):
+        rel = f"{label}/{p.relative_to(folder).as_posix()}"
+        if "/languages/" in rel:
+            continue
+        text = p.read_text(encoding="utf-8", errors="replace")
+        lines = text.splitlines()
+        for n, line in enumerate(lines, 1):
+            m = re.match(r"^function\s+([A-Za-z_][A-Za-z0-9_]*)\s*\(", line)
+            # The theme's relocated files (includes/theme-*.php) keep the theme's own theme2exsel_ API names.
+            allowed = fn_prefixes + (("theme2exsel_",) if "/includes/theme-" in rel else ())
+            if m and not m.group(1).startswith(allowed):
+                errs.append(f"unprefixed function {m.group(1)}: {rel}:{n}")
+            m = re.match(r"^(?:final\s+|abstract\s+)?class\s+([A-Za-z_][A-Za-z0-9_]*)", line)
+            if m and not m.group(1).startswith(class_prefixes):
+                errs.append(f"unprefixed class {m.group(1)}: {rel}:{n}")
+            if not line.startswith((" ", "\t")) and REMOTE_CALL.search(line):
+                errs.append(f"remote call at file scope (runs on load): {rel}:{n}")
+            if escaping and "phpcs:ignore WordPress.Security.EscapeOutput" not in line:
+                for em in ECHO_RAW.finditer(line):
+                    if n == 1 or "phpcs:ignore" not in lines[n - 2]:
+                        errs.append(f"unescaped echo: {rel}:{n}: {em.group(0)[:80]}")
+        public_actions = set(re.findall(r"['\"](?:admin_post|wp_ajax)_nopriv_([a-z0-9_]+)['\"]", text, re.I))
+        for m in STATE_HOOK.finditer(text):
+            hook, nopriv, named = m.group(1), m.group(2), m.group(3)
+            action = re.sub(r"^(?:admin_post_|wp_ajax_)(?:nopriv_)?", "", hook)
+            public = bool(nopriv) or hook.startswith(("admin_post_nopriv_", "wp_ajax_nopriv_")) or action in public_actions
+            if named:
+                fm = re.search(r"function\s+" + re.escape(named) + r"\s*\([^)]*\)\s*\{(.*?)\n\}", text, re.S)
+                body = fm.group(1) if fm else ""
+            else:
+                body = text[m.end(): m.end() + 4000]
+            if not re.search(r"check_admin_referer|wp_verify_nonce|check_ajax_referer", body):
+                errs.append(f"state-changing handler without nonce check ({hook}): {rel}")
+            # A form open to signed-out visitors (registered for nopriv too) needs a nonce, not a capability.
+            if not public and "current_user_can" not in body and "theme2exsel_core_cap" not in body:
+                errs.append(f"state-changing handler without capability check ({hook}): {rel}")
+
+
 def checks(folder: Path, domain: str, label: str, report: dict) -> None:
     errs, warns = report["errors"], report["warnings"]
     for p in sorted(folder.rglob("*")):
@@ -121,7 +171,7 @@ def checks(folder: Path, domain: str, label: str, report: dict) -> None:
             for m in TEXTDOMAIN_CALL.finditer(text):
                 args = m.group(1)
                 doms = re.findall(r"['\"]([a-z0-9-]+)['\"]\s*$", args.strip())
-                if doms and doms[-1] not in {domain, "woocommerce", "default"} and "theme2exsel" in doms[-1]:
+                if doms and doms[-1] not in {domain, "woocommerce", "default"}:   # any wrong domain (Codex r12 Z37)
                     errs.append(f"text domain {doms[-1]!r} in {rel}")
         if p.name in BRAND_ALLOWED_FILES or ext in {"md", "txt"} and p.name != "readme.txt":
             continue
@@ -181,6 +231,16 @@ def main() -> int:
         checks(theme_dst, "theme2exsel", "theme", report)
         checks(plugin_dst, "theme2exsel-core", "plugin", report)
         checks(child_dst, "theme2exsel-child", "child", report)
+        envato_gates(plugin_dst, "plugin", ("theme2exsel_core_", "t2xc_"), ("Theme2exsel_Core", "T2xc"), report, escaping=True)
+        envato_gates(child_dst, "child", ("theme2exsel_child_",), ("Theme2exsel_Child",), report, escaping=True)
+        # The theme's escaping is gated by its own builder (prototype/scripts/package_theme.py); here: the rest.
+        envato_gates(theme_dst, "theme", ("theme2exsel_",), ("Theme2exsel",), report, escaping=False)
+        for rel, label in (("theme2exsel-core.php", "plugin"), ("readme.txt", "plugin")):
+            if not re.search(r"(?im)^\s*\*?\s*License:\s*(?:GPL|GNU General Public License)", (plugin_dst / rel).read_text(encoding="utf-8", errors="replace")):
+                report["errors"].append(f"licence header missing: {label}/{rel}")
+        for folder, label in ((theme_dst, "theme"), (child_dst, "child")):
+            if not re.search(r"(?im)^\s*License:\s*(?:GPL|GNU General Public License)", (folder / "style.css").read_text(encoding="utf-8", errors="replace")):
+                report["errors"].append(f"licence header missing: {label}/style.css")
 
         hashes = {}
         hashes["theme2exsel-core.zip"] = zip_dir(plugin_dst, out / "theme2exsel-core.zip", "theme2exsel-core")

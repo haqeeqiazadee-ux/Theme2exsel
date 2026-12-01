@@ -57,7 +57,101 @@
    "images": [
     "images/t2x-demo-001-1.jpg",
     "images/t2x-demo-001-2.jpg"
-   ]
+   ],
+   "gtin": "2000000000015",
+   "meta_json": {
+    "ff_reasons": [
+     "Glazed inside and out for easy cleaning.",
+     "Thick stoneware walls keep drinks warm for longer.",
+     "Dishwasher and microwave safe."
+    ],
+    "ff_specs": [
+     {
+      "group": "Dimensions",
+      "specs": [
+       {
+        "name": "Height",
+        "value": "9.5 cm"
+       },
+       {
+        "name": "Diameter",
+        "value": "8.5 cm"
+       },
+       {
+        "name": "Capacity",
+        "value": "350 ml"
+       }
+      ]
+     },
+     {
+      "group": "Material and care",
+      "specs": [
+       {
+        "name": "Material",
+        "value": "Stoneware"
+       },
+       {
+        "name": "Finish",
+        "value": "Gloss glaze"
+       },
+       {
+        "name": "Dishwasher safe",
+        "value": "Yes"
+       }
+      ]
+     }
+    ],
+    "ff_box_contents": [
+     "1 x Stoneware mug",
+     "1 x Care leaflet"
+    ],
+    "ff_faq": [
+     {
+      "q": "Is the mug microwave safe?",
+      "a": "Yes, the glaze and body are microwave safe."
+     },
+     {
+      "q": "Does the colour vary between batches?",
+      "a": "Slightly, as each piece is glazed by hand."
+     }
+    ],
+    "ff_similar": [
+     {
+      "ean": "2000000000046",
+      "why": "Same department"
+     },
+     {
+      "ean": "2000000000084",
+      "why": "Same department"
+     },
+     {
+      "ean": "2000000000244",
+      "why": "Same department"
+     }
+    ],
+    "ff_m360": {
+     "variants": [
+      {
+       "mpn": "T2X-DEMO-004",
+       "attribute": "Cream enamel version"
+      }
+     ]
+    },
+    "ff_documents": [
+     {
+      "label": "Product datasheet",
+      "asset": "documents/t2x-demo-001-datasheet.pdf",
+      "meta": "PDF"
+     }
+    ],
+    "ff_videos": [
+     {
+      "asset": "video/t2x-demo-001.mp4",
+      "title": "Product overview",
+      "lang": "EN"
+     }
+    ]
+   }
   },
   {
    "sku": "T2X-DEMO-002",
@@ -76,7 +170,8 @@
    "images": [
     "images/t2x-demo-002-1.jpg",
     "images/t2x-demo-002-2.jpg"
-   ]
+   ],
+   "gtin": "2000000000022"
   },
   {
    "sku": "T2X-DEMO-003",
@@ -95,7 +190,8 @@
    "images": [
     "images/t2x-demo-003-1.jpg",
     "images/t2x-demo-003-2.jpg"
-   ]
+   ],
+   "gtin": "2000000000039"
   },
   {
    "sku": "T2X-DEMO-004",
@@ -114,7 +210,8 @@
    "images": [
     "images/t2x-demo-004-1.jpg",
     "images/t2x-demo-004-2.jpg"
-   ]
+   ],
+   "gtin": "2000000000046"
   },
   {
    "sku": "T2X-DEMO-005",
@@ -133,7 +230,8 @@
    "images": [
     "images/t2x-demo-005-1.jpg",
     "images/t2x-demo-005-2.jpg"
-   ]
+   ],
+   "gtin": "2000000000053"
   },
   {
    "sku": "T2X-DEMO-006",
@@ -152,7 +250,8 @@
    "images": [
     "images/t2x-demo-006-1.jpg",
     "images/t2x-demo-006-2.jpg"
-   ]
+   ],
+   "gtin": "2000000000060"
   },
   {
    "sku": "T2X-DEMO-007",
@@ -171,7 +270,8 @@
    "images": [
     "images/t2x-demo-007-1.jpg",
     "images/t2x-demo-007-2.jpg"
-   ]
+   ],
+   "gtin": "2000000000077"
   },
   {
    "sku": "T2X-DEMO-008",
@@ -190,7 +290,8 @@
    "images": [
     "images/t2x-demo-008-1.jpg",
     "images/t2x-demo-008-2.jpg"
-   ]
+   ],
+   "gtin": "2000000000084"
   },
   {
    "sku": "T2X-DEMO-009",
@@ -209,7 +310,8 @@
    "images": [
     "images/t2x-demo-009-1.jpg",
     "images/t2x-demo-009-2.jpg"
-   ]
+   ],
+   "gtin": "2000000000091"
   },
   {
    "sku": "T2X-DEMO-010",
@@ -228,7 +330,8 @@
    "images": [
     "images/t2x-demo-010-1.jpg",
     "images/t2x-demo-010-2.jpg"
-   ]
+   ],
+   "gtin": "2000000000107"
   },
   {
    "sku": "T2X-DEMO-011",
@@ -247,7 +350,8 @@
    "images": [
     "images/t2x-demo-011-1.jpg",
     "images/t2x-demo-011-2.jpg"
-   ]
+   ],
+   "gtin": "2000000000114"
   },
   {
    "sku": "T2X-DEMO-012",
@@ -266,7 +370,8 @@
    "images": [
     "images/t2x-demo-012-1.jpg",
     "images/t2x-demo-012-2.jpg"
-   ]
+   ],
+   "gtin": "2000000000121"
   },
   {
    "sku": "T2X-DEMO-013",
@@ -285,7 +390,8 @@
    "images": [
     "images/t2x-demo-013-1.jpg",
     "images/t2x-demo-013-2.jpg"
-   ]
+   ],
+   "gtin": "2000000000138"
   },
   {
    "sku": "T2X-DEMO-014",
@@ -304,7 +410,8 @@
    "images": [
     "images/t2x-demo-014-1.jpg",
     "images/t2x-demo-014-2.jpg"
-   ]
+   ],
+   "gtin": "2000000000145"
   },
   {
    "sku": "T2X-DEMO-015",
@@ -323,7 +430,8 @@
    "images": [
     "images/t2x-demo-015-1.jpg",
     "images/t2x-demo-015-2.jpg"
-   ]
+   ],
+   "gtin": "2000000000152"
   },
   {
    "sku": "T2X-DEMO-016",
@@ -342,7 +450,8 @@
    "images": [
     "images/t2x-demo-016-1.jpg",
     "images/t2x-demo-016-2.jpg"
-   ]
+   ],
+   "gtin": "2000000000169"
   },
   {
    "sku": "T2X-DEMO-017",
@@ -361,7 +470,8 @@
    "images": [
     "images/t2x-demo-017-1.jpg",
     "images/t2x-demo-017-2.jpg"
-   ]
+   ],
+   "gtin": "2000000000176"
   },
   {
    "sku": "T2X-DEMO-018",
@@ -380,7 +490,8 @@
    "images": [
     "images/t2x-demo-018-1.jpg",
     "images/t2x-demo-018-2.jpg"
-   ]
+   ],
+   "gtin": "2000000000183"
   },
   {
    "sku": "T2X-DEMO-019",
@@ -399,7 +510,8 @@
    "images": [
     "images/t2x-demo-019-1.jpg",
     "images/t2x-demo-019-2.jpg"
-   ]
+   ],
+   "gtin": "2000000000190"
   },
   {
    "sku": "T2X-DEMO-020",
@@ -418,7 +530,8 @@
    "images": [
     "images/t2x-demo-020-1.jpg",
     "images/t2x-demo-020-2.jpg"
-   ]
+   ],
+   "gtin": "2000000000206"
   },
   {
    "sku": "T2X-DEMO-021",
@@ -437,7 +550,8 @@
    "images": [
     "images/t2x-demo-021-1.jpg",
     "images/t2x-demo-021-2.jpg"
-   ]
+   ],
+   "gtin": "2000000000213"
   },
   {
    "sku": "T2X-DEMO-022",
@@ -456,7 +570,8 @@
    "images": [
     "images/t2x-demo-022-1.jpg",
     "images/t2x-demo-022-2.jpg"
-   ]
+   ],
+   "gtin": "2000000000220"
   },
   {
    "sku": "T2X-DEMO-023",
@@ -475,7 +590,8 @@
    "images": [
     "images/t2x-demo-023-1.jpg",
     "images/t2x-demo-023-2.jpg"
-   ]
+   ],
+   "gtin": "2000000000237"
   },
   {
    "sku": "T2X-DEMO-024",
@@ -494,7 +610,8 @@
    "images": [
     "images/t2x-demo-024-1.jpg",
     "images/t2x-demo-024-2.jpg"
-   ]
+   ],
+   "gtin": "2000000000244"
   }
  ]
 }

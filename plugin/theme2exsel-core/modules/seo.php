@@ -864,16 +864,25 @@ function theme2exsel_core_seo_serve( $wp ) {
 	if ( 'GET' !== $method && 'HEAD' !== $method ) {
 		return;
 	}
+	// A matched route that is switched off or does not carry the stored key is an explicit 404 - not a fall-through
+	// that WordPress might render as the home page with 200 (Codex r12 Z22).
+	$not_found = static function () {
+		status_header( 404 );
+		nocache_headers();
+		header( 'Content-Type: text/plain; charset=utf-8' );
+		header( 'X-Robots-Tag: noindex' );
+		exit( esc_html__( 'Not found.', 'theme2exsel-core' ) );
+	};
 	if ( $llms ) {
 		if ( ! theme2exsel_core_get( 'seo', 'llms', true ) ) {
-			return; // Switched off: WordPress answers 404.
+			$not_found();
 		}
 		$body = theme2exsel_core_seo_llms_text();
 		$age  = HOUR_IN_SECONDS;
 	} else {
 		$stored = (string) get_option( 't2xc_indexnow_key', '' );
 		if ( ! theme2exsel_core_get( 'seo', 'indexnow', false ) || ! preg_match( '/^[a-f0-9]{32}$/', $stored ) || ! hash_equals( $stored, $key ) ) {
-			return;
+			$not_found();
 		}
 		$body = $stored;
 		$age  = DAY_IN_SECONDS;

@@ -7,6 +7,8 @@ Prints one receipt line.
 from __future__ import annotations
 
 import json
+import shutil
+import subprocess
 import math
 from pathlib import Path
 
@@ -129,6 +131,39 @@ def draw_shape(shape: str, colour: str, seed: int) -> Image.Image:
     return im
 
 
+def ean13(base12: str) -> str:
+    """EAN-13 from 12 digits (prefix 20-29 is reserved for in-store use, so these never collide with a real product)."""
+    digits = [int(c) for c in base12[:12]]
+    check = (10 - sum(d * (3 if i % 2 else 1) for i, d in enumerate(digits)) % 10) % 10
+    return base12[:12] + str(check)
+
+
+def make_assets() -> None:
+    """A one-page datasheet PDF and a 4-second MP4, both drawn from the demo's own product drawing."""
+    (OUT / "documents").mkdir(parents=True, exist_ok=True)
+    (OUT / "video").mkdir(parents=True, exist_ok=True)
+    img = Image.open(OUT / "images" / "t2x-demo-001-1.jpg").convert("RGB")
+    page = Image.new("RGB", (1240, 1754), "white")
+    page.paste(img.resize((600, 600)), (320, 260))
+    d = ImageDraw.Draw(page)
+    d.text((120, 120), "Demo product datasheet - Stoneware Mug 350 ml (fictional brand)", fill="black")
+    d.text((120, 960), "Capacity 350 ml | Height 9.5 cm | Diameter 8.5 cm | Dishwasher and microwave safe", fill="black")
+    page.save(OUT / "documents" / "t2x-demo-001-datasheet.pdf", "PDF", resolution=150.0)
+    frame = OUT / "video" / "_frame.png"
+    img.resize((640, 640)).save(frame)
+    try:
+        import imageio_ffmpeg  # bundled ffmpeg; installed in the build environment
+        ff = imageio_ffmpeg.get_ffmpeg_exe()
+    except Exception:  # noqa: BLE001
+        ff = shutil.which("ffmpeg") or ""
+    if not ff:
+        raise SystemExit("make_demo: ffmpeg not available (pip install imageio-ffmpeg)")
+    subprocess.run([ff, "-y", "-loglevel", "error", "-loop", "1", "-i", str(frame), "-t", "4", "-r", "12",
+                    "-vf", "scale=640:640,format=yuv420p", "-c:v", "libx264", "-movflags", "+faststart",
+                    str(OUT / "video" / "t2x-demo-001.mp4")], check=True)
+    frame.unlink()
+
+
 def main() -> None:
     (OUT / "images").mkdir(parents=True, exist_ok=True)
     depts = []
@@ -167,7 +202,31 @@ def main() -> None:
                            f"and the brand is fictional.</p><ul>{rows}</ul>",
             "attributes": attrs,
             "images": imgs,
+            "gtin": ean13(f"20{i:010d}"),
         })
+
+    # One complete product (T2X-DEMO-001) carries data for EVERY structure-v2 block (BUILD-SPEC §3.7, Codex r12
+    # Z26): maker reasons, two spec groups, box contents, questions, similar products (by EAN), a version chip,
+    # a datasheet PDF and a demo video - all made here from the demo's own drawing, nothing downloaded.
+    make_assets()
+    first = products[0]
+    first["meta_json"] = {
+        "ff_reasons": ["Glazed inside and out for easy cleaning.", "Thick stoneware walls keep drinks warm for longer.",
+                       "Dishwasher and microwave safe."],
+        "ff_specs": [
+            {"group": "Dimensions", "specs": [{"name": "Height", "value": "9.5 cm"}, {"name": "Diameter", "value": "8.5 cm"},
+                                              {"name": "Capacity", "value": "350 ml"}]},
+            {"group": "Material and care", "specs": [{"name": "Material", "value": "Stoneware"}, {"name": "Finish", "value": "Gloss glaze"},
+                                                     {"name": "Dishwasher safe", "value": "Yes"}]},
+        ],
+        "ff_box_contents": ["1 x Stoneware mug", "1 x Care leaflet"],
+        "ff_faq": [{"q": "Is the mug microwave safe?", "a": "Yes, the glaze and body are microwave safe."},
+                   {"q": "Does the colour vary between batches?", "a": "Slightly, as each piece is glazed by hand."}],
+        "ff_similar": [{"ean": products[k]["gtin"], "why": "Same department"} for k in (3, 7, 23)],
+        "ff_m360": {"variants": [{"mpn": products[3]["sku"], "attribute": "Cream enamel version"}]},
+        "ff_documents": [{"label": "Product datasheet", "asset": "documents/t2x-demo-001-datasheet.pdf", "meta": "PDF"}],
+        "ff_videos": [{"asset": "video/t2x-demo-001.mp4", "title": "Product overview", "lang": "EN"}],
+    }
 
     data = {"version": 1, "departments": depts, "products": products}
     (OUT / "demo.json").write_text(json.dumps(data, indent=1, ensure_ascii=False), encoding="utf-8", newline="\n")

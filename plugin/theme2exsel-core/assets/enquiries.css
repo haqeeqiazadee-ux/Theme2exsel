@@ -51,3 +51,6 @@
 .t2xc-person__h{margin:0 32px 6px 0;font-size:1.25rem}
 .t2xc-person__lead{margin:0 0 14px}
 .t2xc-person__alt{margin:14px 0 0;font-size:.875rem}
+/* The shield's honeypot: off-screen for people, present for bots. Its inline style is removed by the form's markup
+   filter, so the rule lives here (Codex r12 Z28). */
+.t2xc-hp{position:absolute!important;left:-9999px!important;top:auto!important;width:1px!important;height:1px!important;overflow:hidden!important}

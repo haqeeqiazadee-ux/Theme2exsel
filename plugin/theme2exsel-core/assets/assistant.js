@@ -157,7 +157,19 @@
   var doc = root.document, CFG = (root.t2xc && root.t2xc.assistant) || {};
   if (!CFG.base || !root.fetch || !root.Promise || !root.JSON || !root.URL) return;
   var ORIGIN = root.location.origin, MAX_CARDS = 5, MAX_ENTRIES = 24, MAX_Q = 500;
-  var K_CSRF = 't2xc_as_csrf', K_LOG = 't2xc_as_log', K_OPEN = 't2xc_as_open', K_TAB = 't2xc_as_tab', K_SA = 't2xc_as_sa', K_QUOTE = String(CFG.quote_key || '');
+  /* Keys and the broadcast channel are namespaced by site + signed-in identity (CFG.ctx): another store on the same
+     origin, or this store before a sign-in / sign-out, never restores or receives this conversation. Leftovers of
+     other contexts are cleared on load. */
+  var CTX = /^[0-9a-f]{16}$/.test(String(CFG.ctx || '')) ? String(CFG.ctx) : 'none';
+  var NS = 't2xc_as_' + CTX + '_';
+  var K_CSRF = NS + 'csrf', K_LOG = NS + 'log', K_OPEN = NS + 'open', K_TAB = NS + 'tab', K_SA = NS + 'sa', K_QUOTE = String(CFG.quote_key || '');
+  ['localStorage', 'sessionStorage'].forEach(function (area) {
+    try {
+      var st = root[area], drop = [];
+      for (var i = 0; i < st.length; i++) { var k = st.key(i); if (k && k.indexOf('t2xc_as_') === 0 && k.indexOf(NS) !== 0) drop.push(k); }
+      drop.forEach(function (k) { st.removeItem(k); });
+    } catch (e) { /* storage unavailable: nothing stored to clear */ }
+  });
   var T = CFG.text || {};
   var COPY = {};
   try { COPY = (JSON.parse((doc.getElementById('t2x-data') || {}).textContent || '{}') || {}).copy || {}; } catch (e) { COPY = {}; }
@@ -376,7 +388,7 @@
 
   /* Tabs of this browser share the session; each tells the others what it asked, so every open panel shows the same conversation. */
   var bc = null;
-  try { bc = root.BroadcastChannel ? new root.BroadcastChannel('t2xc_as') : null; } catch (e) { bc = null; }
+  try { bc = root.BroadcastChannel ? new root.BroadcastChannel('t2xc_as_' + CTX) : null; } catch (e) { bc = null; }
   function tell(msg) { if (bc) { try { bc.postMessage(assign(msg, { tab: pageId })); } catch (e) { /* a closed channel: nothing to tell */ } } }
   var saReset = null;   /* puts the search page's answer card back to its offer (set by the card, when there is one) */
   function forgetView() { gen++; lastSeq = null; entries = []; sset('sessionStorage', K_LOG, null); log.textContent = ''; if (saReset) saReset(); }
