@@ -187,6 +187,25 @@ row: 7bc21ef.
 - Closure passes: passes 1 to 13 each returned Z23 OPEN or CLOSED and Z37 OPEN on a narrower case; each was fixed and
   recorded here. Z23 has been CLOSED since pass 4. Passes 5 to 13 were each one more edge of the same gate.
 
+### Z37 closed to the stated bar by controller ruling (1 December 2026)
+
+Codex closure passes 1 to 28 each returned Z23 CLOSED (from pass 4) and Z37 OPEN on one more narrow case. On pass 28 the
+Master Controller (founder-delegated, CLAUDE.md rule 10) stopped the loop: the packager check is a home-grown regex lint,
+no pattern reading will satisfy an adversarial reviewer on every PHP output form, and the founder's ruling was one final
+round with a closure check limited to Z23 and Z37. Closure bar, all met on the merge commit:
+1. Z23 fixed with both test cases (the installer's draft is replaced; every user-made draft is kept; Codex CLOSED).
+2. The Z37 lint flags `echo "$x"`, `echo "a" . $x` and the other forms in its 416 fixtures, does not flag the listed
+   negatives, and all 416 fixtures pass.
+3. The property that matters holds: the gate (`envato_gates`, escaping on) over `plugin/theme2exsel-core` judges 157
+   printing statements and reports 0 unescaped dynamic output; `child/theme2exsel-child` has 0 printing statements, so 0.
+   An independent line grep (`echo|print|printf` lines holding a variable and no escaper or annotation) finds 1 line, a
+   multi-line ternary whose two branches are both escaped (`orders.php` 1330), so 0 real findings.
+4. `php -l` on all 14 PHP files, the fixtures, the packager, the fresh-site E2E and the full canary probe pass.
+
+Known limits of the lint (the bypass classes Codex named in passes 1 to 28, each fixed with a fixture, plus the classes
+that no reading of PHP by pattern can cover) and the follow-up (replace the lint with WPCS
+`WordPress.Security.EscapeOutput`) are in BACKLOG.md.
+
 ## Superseded: controller ruling, 1 December 2026 — split verdicts from round 11
 
 Ruling by the Master Controller session (founder-delegated, CLAUDE.md rule 10), after the plugin had no P1/P2 for
