@@ -282,7 +282,8 @@ def sprintf_safe(args: list) -> bool:
     them, positional ones (%2$s) included."""
     fmt0 = args[0].strip() if args else ""
     plain = literal_string(fmt0, "'") or (literal_string(fmt0, '"') and not interpolates(fmt0[1:-1]))
-    if args is None or not args or not plain or "\\" in args[0]:
+    # An escaped quote (\" or \') cannot create a conversion; any other escape could (\x25, \045, \u{25} are "%").
+    if args is None or not args or not plain or "\\" in re.sub(r"\\[\"']", "", args[0]):
         return False
     fmt = args[0].strip()[1:-1].replace("%%", "")
     if re.search(r"%[^a-zA-Z%]*\*", fmt):
@@ -679,6 +680,13 @@ ECHO_FIXTURES = {
     "\\var_dump( $x );": True, "\\readfile( $x );": True, "\\passthru( $x );": True, "\\vprintf( '%s', array( $x ) );": True,
     "$debug = print_r( $x, true );": False, "$debug = var_export( $x, true );": False,
     "echo esc_html( print_r( $x, true ) );": False, "$d = print_r( $x, $return );": True, "$d = print_r( $x, false );": True,
+    # Codex pass 26: an escaped quote in a sprintf format cannot create a conversion; other escapes still can
+    "echo sprintf( \"<a href=\\\"%s\\\">link</a>\", esc_url( $url ) );": False,
+    "echo sprintf( \"<a href=\\\"%s\\\">link</a>\", $url );": True,
+    "echo sprintf( '<a href=\\'%s\\'>link</a>', esc_url( $url ) );": False,
+    "echo sprintf( \"<a href=\\\"%d\\\">\\\\x25s</a>\", $n );": True,
+    "echo sprintf( <<<'FMT'\nIt's %s\nFMT, esc_html( $x ) );": False, "echo sprintf( <<<'FMT'\nIt's %s\nFMT, $x );": True,
+    "echo sprintf( \"%d \\x25s\", 1, $x );": True,
     # Codex pass 25: a parenthesised static policy is still static; a heredoc / nowdoc sprintf format is read
     "echo wp_kses( $x, ( [ 'a' => [ 'onclick' => true ] ] ) );": True, "echo wp_kses( $x, ( [ 'a' => [ 'href' => true ] ] ) );": False,
     "echo wp_kses( $x, $policy['a'] );": True, "echo wp_kses( $x, self::policy() );": False,
