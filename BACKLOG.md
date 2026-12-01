@@ -19,3 +19,15 @@ price-presentation and identity-gate checks. They need their owning lanes.
 - Run the WordPress Theme Check plugin and Lighthouse on the demo site (BUILD-SPEC gates 4 and 6).
 - Visual check of the consent bar and docs at 375 px (no browser was available to this session).
 - Preview hosting, item page, ThemeForest account: founder.
+
+## Codex round 4 (FINAL, 2026-12-01, suite at 0a9868b): REJECT, held for the founder
+Round-3 fixes S1/S2 held (no finding against them). Open:
+- **T1 (P1)** `plugin/theme2exsel-core/modules/checkout.php` ~733: hidden-price mode relies on the theme's
+  `theme2exsel_show_prices` hook. With a different WooCommerce theme active, WooCommerce's own price HTML and
+  Product structured-data offers still show. With theme2exsel active (the sold configuration) the theme
+  suppresses them. Fix: plugin-owned filters on `woocommerce_get_price_html` and
+  `woocommerce_structured_data_product_offer` when prices are hidden.
+- **T2 (P2)** same file ~85: the plain-permalink order-pay check accepts only `/` or `/index.php`, so a store
+  installed in a subdirectory with plain permalinks loses the legitimate order-pay exception. Fix: compare with the
+  install-relative checkout path.
+Not fixed: the Master Controller (rule 10 delegation) said to stop after round 4 and hand open P1s to the founder.
