@@ -285,11 +285,15 @@ def sprintf_safe(args: list) -> bool:
     # An escaped quote (\" or \') cannot create a conversion; any other escape could (\x25, \045, \u{25} are "%").
     if args is None or not args or not plain or "\\" in re.sub(r"\\[\"']", "", args[0]):
         return False
-    fmt = args[0].strip()[1:-1].replace("%%", "")
+    # Decode the allowed escapes first, as PHP does: %\'-10s is "%'-10s" (custom padding, width, conversion s).
+    fmt = re.sub(r"\\([\"'])", r"\1", args[0].strip()[1:-1]).replace("%%", "")
     if re.search(r"%[^a-zA-Z%]*\*", fmt):
         return False
+    specs = re.findall(r"%(?:(\d+)\$)?(?:[-+ 0]|'.)*\d*(?:\.\d+)?([a-zA-Z])", fmt)
+    if fmt.count("%") != len(specs):
+        return False  # a % that does not parse as a conversion: not understood, so not safe
     nxt = 1
-    for pos, conv in re.findall(r"%(?:(\d+)\$)?(?:[-+ 0]|'.)*\d*(?:\.\d+)?([a-zA-Z])", fmt):
+    for pos, conv in specs:
         idx = int(pos) if pos else nxt
         if not pos:
             nxt += 1
@@ -680,6 +684,10 @@ ECHO_FIXTURES = {
     "\\var_dump( $x );": True, "\\readfile( $x );": True, "\\passthru( $x );": True, "\\vprintf( '%s', array( $x ) );": True,
     "$debug = print_r( $x, true );": False, "$debug = var_export( $x, true );": False,
     "echo esc_html( print_r( $x, true ) );": False, "$d = print_r( $x, $return );": True, "$d = print_r( $x, false );": True,
+    # Codex pass 27: an escaped quote inside a conversion (custom padding) is decoded before the format is read
+    "echo sprintf( '%\\'-10s', $raw );": True, "printf( '%\\'-10s', $raw );": True,
+    "echo sprintf( '%\\'-10s', esc_html( $raw ) );": False, "echo sprintf( \"%\\\"-10s\", $raw );": True,
+    "echo sprintf( '%\\'x10d', $n );": False, "echo sprintf( '%\\'-10s %d', esc_html( $a ), $n );": False,
     # Codex pass 26: an escaped quote in a sprintf format cannot create a conversion; other escapes still can
     "echo sprintf( \"<a href=\\\"%s\\\">link</a>\", esc_url( $url ) );": False,
     "echo sprintf( \"<a href=\\\"%s\\\">link</a>\", $url );": True,
