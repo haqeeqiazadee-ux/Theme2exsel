@@ -115,7 +115,8 @@ SAFE_CALL = re.compile(r"^\\?(?:esc_html|esc_attr|esc_url|esc_js|esc_textarea|es
                        r"|count|sizeof|strlen|mb_strlen|round|ceil|floor|abs|empty|isset|get_the_id"
                        r"|get_current_user_id|get_current_blog_id|time|boolval|intdiv|array_sum|array_product|str_word_count"
                        r"|current_user_can|has_action|has_filter|get_queried_object_id|get_num_queries|rand|mt_rand|wp_rand"
-                       r"|get_comments_number"
+                       r"|get_comments_number|dechex|decoct|decbin|strspn|strcspn|mb_strpos|is_file|is_dir|file_exists"
+                       r"|wp_verify_nonce"
                        r"|is_object|is_scalar|is_callable|is_iterable|is_countable|is_resource"
                        # encoders whose output is only hex, base64 or percent-encoded characters
                        r"|bin2hex|urlencode|rawurlencode|base64_encode"
@@ -148,7 +149,7 @@ NAMED_ARG = re.compile(r"^[A-Za-z_]\w*\s*:(?!:)\s*")
 CAST_NUM = re.compile(r"^\(\s*(?:int|integer|float|double|bool|boolean)\s*\)\s*", re.I)
 CAST_STR = re.compile(r"^\(\s*string\s*\)\s*", re.I)
 NUMBER = re.compile(r"[+-]?(?:(?:\d[\d_]*\.?[\d_]*|\.\d[\d_]*)(?:[eE][+-]?\d+)?|0[xX][0-9a-fA-F_]+|0[bB][01_]+|0[oO][0-7_]+)")
-CONSTANT = re.compile(r"(?:true|false|null)|PHP_EOL|PHP_INT_MAX|PHP_INT_MIN|PHP_VERSION_ID|PHP_VERSION|PHP_INT_SIZE", re.I)
+CONSTANT = re.compile(r"(?:true|false|null)|PHP_EOL|PHP_INT_MAX|PHP_INT_MIN|PHP_VERSION_ID|PHP_VERSION|PHP_INT_SIZE|DIRECTORY_SEPARATOR|PHP_OS|PHP_OS_FAMILY", re.I)
 # Operators whose result is a boolean or an integer, whatever the operands: comparison, logical and shift.
 
 
@@ -208,6 +209,11 @@ def literal(part: str) -> bool:
 LOGICAL_OPERATOR = re.compile(r"===|!==|==|!=|<>|<=>|<=|>=|&&|\|\||(?<![-=<])<(?![<=])|(?<![-=>])>(?![>=])")
 KEYWORD_OPERATOR = re.compile(r"(?<![\w$])(?:and|or|xor|instanceof)(?![\w(])", re.I)
 BITWISE_OPERATOR = re.compile(r"(?<![&|])[&|^](?![&|])")
+# Assignments, found on the masked part: .= ??= &= |= ^= keep or build strings; += -= *= /= %= **= <<= >>= give numbers;
+# a plain = (not == === != <= >= <=> =>) gives its right-hand side.
+UNSAFE_COMPOUND_ASSIGN = re.compile(r"\?\?=|(?<![.])\.=|(?<![&])&=|(?<![|])\|=|\^=")
+NUMERIC_COMPOUND_ASSIGN = re.compile(r"\*\*=|<<=|>>=|(?<![-+*/%.&|^<>?!=])[-+*/%]=")
+PLAIN_ASSIGN = re.compile(r"(?<![=!<>.&|^?*/%+\-])=(?![=>])")
 NUMERIC_OPERATOR = re.compile(r"\*\*|<<|>>|[*/%]|(?<!\+)\+(?![+=])|(?<!-)-(?![->=-])")
 
 
@@ -246,6 +252,16 @@ def safe_part(part: str) -> bool:
         return True
     if wrapped(part):
         return safe_part(part[1:-1])
+    # Assignment binds looser than everything below it. "$a = expr" prints expr; an arithmetic compound assignment
+    # (+= -= *= /= %= **= <<= >>=) prints a number; .= ??= &= |= ^= can print a string held in the variable: not safe.
+    flat0 = masked(part)
+    if UNSAFE_COMPOUND_ASSIGN.search(flat0):
+        return False
+    if NUMERIC_COMPOUND_ASSIGN.search(flat0):
+        return True
+    plain = PLAIN_ASSIGN.search(flat0)
+    if plain:
+        return safe_part(part[plain.end():])
     # A ternary, ?: or ??: a plain "c ? a : b" prints a or b only; every other form can print any piece.
     pieces = split_top(part, "?:")
     if len(pieces) > 1:
@@ -549,6 +565,14 @@ ECHO_FIXTURES = {
     "\\var_dump( $x );": True, "\\readfile( $x );": True, "\\passthru( $x );": True, "\\vprintf( '%s', array( $x ) );": True,
     "$debug = print_r( $x, true );": False, "$debug = var_export( $x, true );": False,
     "echo esc_html( print_r( $x, true ) );": False, "$d = print_r( $x, $return );": True, "$d = print_r( $x, false );": True,
+    # Codex pass 18: assignment binds loosest; .= ??= &= |= ^= can print a held string
+    "echo $x .= $n > 0;": True, "echo $x .= $a && $b;": True, "echo $x .= $ok ? 'yes' : 'no';": True,
+    "echo $x ??= 'a';": True, "echo $x |= 1;": True, "echo $x = $raw;": True, "echo $label = esc_html( $title );": False,
+    "echo $count = 1;": False, "echo $n += 1;": False, "echo $n -= 1;": False, "echo $n *= $m;": False,
+    "echo $s = $ok ? 'a' : 'b';": False, "echo $s = $ok ? $raw : 'b';": True, "echo $a <= $b;": False, "echo $a == $b;": False,
+    "echo $ok ? $x = 'a' : 'b';": False, "echo $ok ? $x = $raw : 'b';": True,
+    "echo DIRECTORY_SEPARATOR;": False, "echo PHP_OS;": False, "echo dechex( $n );": False, "echo strspn( $x, 'abc' );": False,
+    "echo is_file( $path );": False, "echo file_exists( $path );": False, "echo wp_verify_nonce( $n, 'action' );": False,
     # function names are case-insensitive and may be fully qualified (Codex pass 8)
     "echo NL2BR( esc_html( $x ) );": False, "echo \\nl2br( esc_html( $x ) );": False, "echo (INT) $n;": False,
     "echo ESC_HTML( $x );": False, "echo \\esc_html( $x );": False, "echo Esc_Sql( $x );": True,
