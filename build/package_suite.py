@@ -100,7 +100,9 @@ def theme_version(style: Path) -> str:
     return m.group(1) if m else "0.0.0"
 
 
-ECHO_START = re.compile(r"\b(?:echo|print)\s+")
+# echo/print followed by whitespace or "(" (echo("a" . $x); is valid PHP), not as part of a name ($echo, ->print(),
+# Foo::echo(), print_r), plus the short tag <?= .
+ECHO_START = re.compile(r"(?<![\w$>:.])(?:echo|print)(?:\s+|(?=\())|<\?=\s*")
 # Calls whose output is escaped (or is markup WordPress builds safely); a part of an echo that starts with one is safe.
 SAFE_CALL = re.compile(r"^(?:esc_[a-z_]+|wp_kses(?:_post|_data)?|wp_json_encode|absint|intval|floatval"
                        r"|number_format_i18n|wc_price|theme2exsel_core_render_field|get_submit_button|submit_button"
@@ -165,6 +167,9 @@ def echo_statements(line: str) -> list:
         items = split_top(rest, ";")
         if items and items[0][0] == ";":
             out.append(items[0][1])
+        elif "?>" in rest:
+            # "<?= $x ?>" and "echo $x ?>": the closing tag ends the statement.
+            out.append(rest.split("?>", 1)[0])
     return out
 
 
@@ -286,6 +291,8 @@ ECHO_FIXTURES = {
     # a part that starts and ends with a quote is not necessarily one literal; top-level ternary pieces are judged
     "echo 'a' ? $x : 'b';": True, "echo 'a' ?: $x;": True, "echo 'a' ?? $x;": True, "echo $ok ? 'yes' : 'no';": False, "echo $ok ? $raw : 'no';": True,
     "echo '' !== $e ? '<a href=\"' . esc_url( $e ) . '\">' : '';": False, "echo $a ? 'x' : ( $b ? $raw : '' );": True,
+    'echo("a" . $x);': True, "echo( esc_html( $x ) );": False, "print(\"$x\");": True, "print_r( $x );": False,
+    "$this->echo( $x );": False, '<button onclick="window.print()">': False, "<?= $x ?>": True, "<?= esc_html( $x ) ?>": False, "echo $x ?>": True,
     "echo 'it\\'s' . esc_html( $x );": False, "echo \"a\" ? 'x' : 'y';": False,
 }
 

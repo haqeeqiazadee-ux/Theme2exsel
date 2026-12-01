@@ -132,9 +132,11 @@ row: 7bc21ef.
     (`'a' ? $x : 'b'` is flagged);
   - for a plain ternary (parenthesised or not), only its two branches, judged before concatenation is split because
     `.` binds tighter than `?:`; `?:`, `??` and nested forms judge every piece;
-  - a `;` inside a string no longer ends the statement.
+  - a `;` inside a string no longer ends the statement;
+  - statements are found for `echo`/`print` with or without a space (`echo("a" . $x);`) and for `<?= ... ?>`; names
+    such as `print_r`, `->echo()` and `window.print()` are not echoes, and `?>` ends a statement without `;`.
 
-  Its 37 fixtures run on every packaging run (`--self-test` runs them alone). They must flag `echo "$x"`,
+  Its 46 fixtures run on every packaging run (`--self-test` runs them alone). They must flag `echo "$x"`,
   `echo "a" . $x` and `echo esc_html($a), "$x"`, and must not flag `echo 'literal'` or `echo esc_html($x)`.
 - Closure passes: pass 1 and pass 2 each returned OPEN on a narrower case (no installer provenance and the `"\$x"`
   escape; then the time-window provenance and comma-separated echo arguments). Each was fixed in the code above.
