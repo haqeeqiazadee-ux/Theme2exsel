@@ -100,9 +100,9 @@ def theme_version(style: Path) -> str:
     return m.group(1) if m else "0.0.0"
 
 
-# echo/print followed by whitespace or "(" (echo("a" . $x); is valid PHP), not as part of a name ($echo, ->print(),
-# Foo::echo(), print_r), plus the short tag <?= .
-ECHO_START = re.compile(r"(?<![\w$>:.])(?:echo|print)(?:\s+|(?=\())|<\?=\s*")
+# Echo statements are found by PHP's own tokenizer (build/php_echo_statements.php), never by pattern: keyword case,
+# strings, comments, inline HTML and multi-line statements are read exactly as PHP reads them.
+ECHO_HELPER = Path(__file__).resolve().parent / "php_echo_statements.php"
 # Calls whose output is escaped (or is markup WordPress builds safely); a part of an echo that starts with one is safe.
 SAFE_CALL = re.compile(r"^(?:esc_[a-z_]+|wp_kses(?:_post|_data)?|wp_json_encode|absint|intval|floatval"
                        r"|number_format_i18n|wc_price|theme2exsel_core_render_field|get_submit_button|submit_button"
@@ -158,19 +158,16 @@ def split_top(expr: str, seps: str) -> list:
     return [(s, p) for s, p in parts if p]
 
 
-def echo_statements(line: str) -> list:
-    """The argument of every echo/print on a line, up to its ';' outside quotes (a ';' inside a string literal does
-    not end it). A statement with no ';' on the line (continued on the next) is not judged, as before."""
-    out = []
-    for m in ECHO_START.finditer(line):
-        rest = line[m.end():]
-        items = split_top(rest, ";")
-        if items and items[0][0] == ";":
-            out.append(items[0][1])
-        elif "?>" in rest:
-            # "<?= $x ?>" and "echo $x ?>": the closing tag ends the statement.
-            out.append(rest.split("?>", 1)[0])
-    return out
+def echo_statements(source: str) -> list:
+    """(line, expression) of every echo / print / <?= statement in PHP source, from PHP's own tokenizer. A source
+    without an opening tag is read as PHP code. Raises when the tokenizer cannot run, so the gate never silently
+    passes everything."""
+    if "<?" not in source:
+        source = "<?php " + source
+    r = subprocess.run([str(PHP), str(ECHO_HELPER)], input=source.encode("utf-8"), capture_output=True)
+    if r.returncode != 0:
+        raise RuntimeError(f"echo tokenizer failed: {r.stderr.decode('utf-8', 'replace')[:200]}")
+    return [(int(row["line"]), row["expr"]) for row in json.loads(r.stdout.decode("utf-8"))]
 
 
 def wrapped(part: str) -> bool:
@@ -293,6 +290,10 @@ ECHO_FIXTURES = {
     "echo '' !== $e ? '<a href=\"' . esc_url( $e ) . '\">' : '';": False, "echo $a ? 'x' : ( $b ? $raw : '' );": True,
     'echo("a" . $x);': True, "echo( esc_html( $x ) );": False, "print(\"$x\");": True, "print_r( $x );": False,
     "$this->echo( $x );": False, '<button onclick="window.print()">': False, "<?= $x ?>": True, "<?= esc_html( $x ) ?>": False, "echo $x ?>": True,
+    # the tokenizer reads PHP as PHP does: keyword case, multi-line statements, comments, inline HTML (Codex pass 5)
+    'ECHO "$x";': True, 'Echo("a" . $x);': True, 'PRINT $x;': True, "echo 'a' .\n    $x;": True,
+    "echo 'a' . /* note: $x */ esc_html( $y );": False, "echo esc_html(\n    $x\n);": False,
+    "<?php esc_html_e( 'Print / save' ); ?> Print $x; echo: $y <?php": False,
     "echo 'it\\'s' . esc_html( $x );": False, "echo \"a\" ? 'x' : 'y';": False,
 }
 
@@ -301,7 +302,7 @@ def echo_self_test() -> list:
     """The escaping gate's fixtures; returns the statements it judges wrongly."""
     wrong = []
     for stmt, flagged in ECHO_FIXTURES.items():
-        if any(unescaped_echo(e) for e in echo_statements(stmt)) != flagged:
+        if any(unescaped_echo(e) for _, e in echo_statements(stmt)) != flagged:
             wrong.append(stmt)
     return wrong
 REMOTE_CALL = re.compile(r"\b(?:wp_remote_(?:get|post|request|head)|wp_safe_remote_(?:get|post|request|head)|curl_exec|file_get_contents\(\s*['\"]https?:)")
@@ -329,12 +330,13 @@ def envato_gates(folder: Path, label: str, fn_prefixes: tuple, class_prefixes: t
                 errs.append(f"unprefixed class {m.group(1)}: {rel}:{n}")
             if not line.startswith((" ", "\t")) and REMOTE_CALL.search(line):
                 errs.append(f"remote call at file scope (runs on load): {rel}:{n}")
-            if escaping and "phpcs:ignore WordPress.Security.EscapeOutput" not in line:
-                for expr in echo_statements(line):
-                    if not unescaped_echo(expr):
-                        continue
-                    if n == 1 or "phpcs:ignore" not in lines[n - 2]:
-                        errs.append(f"unescaped echo: {rel}:{n}: echo {expr[:80]}")
+        if escaping:
+            for n, expr in echo_statements(text):
+                if not unescaped_echo(expr):
+                    continue
+                if "phpcs:ignore WordPress.Security.EscapeOutput" in lines[n - 1] or (n > 1 and "phpcs:ignore" in lines[n - 2]):
+                    continue
+                errs.append(f"unescaped echo: {rel}:{n}: echo {expr[:80]}")
         public_actions = set(re.findall(r"['\"](?:admin_post|wp_ajax)_nopriv_([a-z0-9_]+)['\"]", text, re.I))
         for m in STATE_HOOK.finditer(text):
             hook, nopriv, named = m.group(1), m.group(2), m.group(3)
