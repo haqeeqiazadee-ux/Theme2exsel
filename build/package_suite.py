@@ -110,8 +110,17 @@ ECHO_HELPER = Path(__file__).resolve().parent / "php_echo_statements.php"
 SAFE_CALL = re.compile(r"^\\?(?:esc_html|esc_attr|esc_url|esc_js|esc_textarea|esc_xml|esc_html__|esc_attr__|esc_html_x"
                        r"|esc_attr_x|wp_kses|wp_kses_post|wp_kses_data|absint|intval|floatval|number_format_i18n"
                        r"|wc_price|theme2exsel_core_render_field|get_submit_button|submit_button|wp_nonce_field"
-                       r"|settings_fields|checked|selected|disabled)\s*(?=\()", re.I)  # PHP function names are case-insensitive
-CAST = re.compile(r"^\(\s*(?:int|integer|float|double|bool|boolean)\s*\)\s*", re.I)
+                       r"|settings_fields|checked|selected|disabled|htmlspecialchars|htmlentities"
+                       # calls that return a number or boolean, never markup
+                       r"|count|sizeof|strlen|mb_strlen|round|ceil|floor|abs|number_format|is_[a-z_]+|empty|isset)"
+                       r"\s*(?=\()", re.I)  # PHP function names are case-insensitive
+# Calls that only reshape their FIRST argument (trim, case, <br>): safe when that argument is safe.
+WRAPPER_CALL = re.compile(r"^\\?(?:nl2br|trim|ltrim|rtrim|strtoupper|strtolower|ucfirst|ucwords|mb_strtoupper"
+                          r"|mb_strtolower)\s*(?=\()", re.I)
+CAST_NUM = re.compile(r"^\(\s*(?:int|integer|float|double|bool|boolean)\s*\)\s*", re.I)
+CAST_STR = re.compile(r"^\(\s*string\s*\)\s*", re.I)
+NUMBER = re.compile(r"[+-]?(?:\d[\d_]*(?:\.\d[\d_]*)?(?:[eE][+-]?\d+)?|0[xX][0-9a-fA-F_]+|0[bB][01_]+)")
+CONSTANT = re.compile(r"(?:true|false|null)|PHP_EOL|PHP_INT_MAX|PHP_INT_MIN|PHP_VERSION_ID", re.I)
 OPERAND = re.compile(r"\$[A-Za-z_\x7f-\U0010ffff][\w\x7f-\U0010ffff]*(?:\[[^\[\]]*\]|->[A-Za-z_\x7f-\U0010ffff][\w\x7f-\U0010ffff]*)*")
 
 
@@ -122,15 +131,27 @@ def safe_part(part: str) -> bool:
     m = SAFE_CALL.match(part)
     if m:
         return wrapped(part[m.end():])
-    m = re.match(r"^\\?nl2br\s*(?=\()", part, re.I)  # names are case-insensitive, may be fully qualified
+    m = WRAPPER_CALL.match(part)  # names are case-insensitive and may be fully qualified
     if m:
         args = part[m.end():]
-        return wrapped(args) and safe_part(args[1:-1].strip())
-    m = CAST.match(part)
+        if not wrapped(args):
+            return False
+        first = split_top(args[1:-1], ",")
+        return bool(first) and safe_part(first[0][1])
+    if NUMBER.fullmatch(part) or CONSTANT.fullmatch(part):
+        return True
+    # Arithmetic on safe operands, e.g. (int) $n + 1 or 1 + 2: a cast binds tighter than + - * / %, so split first.
+    pieces = split_top(part, "+-*/%")
+    if len(pieces) > 1:
+        return all(safe_part(piece) for _, piece in pieces)
+    m = CAST_NUM.match(part)
     if m:
         rest = part[m.end():].strip()
         return bool(OPERAND.fullmatch(rest)) or wrapped(rest) or safe_part(rest)
-    return bool(re.fullmatch(r"\d+(?:\.\d+)?|PHP_EOL", part))
+    m = CAST_STR.match(part)
+    if m:
+        return safe_part(part[m.end():].strip())
+    return False
 
 
 def split_top(expr: str, seps: str) -> list:
@@ -310,6 +331,15 @@ ECHO_FIXTURES = {
     # PHP's tokenizer decides what a string interpolates: heredocs, ${x}, backticks (Codex pass 7)
     "echo <<<EOT\nHello $name\nEOT;": True, "echo <<<EOT\nplain text\nEOT;": False, 'echo "a ${x} b";': True,
     "echo `ls $d`;": True, "echo <<<'EOT'\nHello $name\nEOT;": False,
+    # ordinary safe forms the gate must accept (Codex pass 10): numbers, booleans, numeric-returning calls, native
+    # escapers, wrappers of safe output, string casts, arithmetic on safe operands, nl2br's optional argument
+    "echo -1;": False, "echo 1e3;": False, "echo 0xFF;": False, "echo 1_000;": False, "echo true;": False,
+    "echo PHP_INT_MAX;": False, "echo count( $items );": False, "echo strlen( $x );": False, "echo round( $n );": False,
+    "echo number_format( $n );": False, "echo (int) $n + 1;": False, "echo 1 + 2;": False,
+    "echo (string) esc_html( $x );": False, "echo (string) 123;": False, "echo nl2br( esc_html( $x ), false );": False,
+    "echo trim( esc_html( $x ) );": False, "echo strtoupper( esc_html( $x ) );": False,
+    "echo htmlspecialchars( $x, ENT_QUOTES, 'UTF-8' );": False, "echo (string) $x;": True, "echo trim( $x );": True,
+    "echo strtoupper( $x );": True, "echo $a + 1;": True, "echo strlen( $x ) . $y;": True, "echo sprintf( '%s', $x );": True,
     # function names are case-insensitive and may be fully qualified (Codex pass 8)
     "echo NL2BR( esc_html( $x ) );": False, "echo \\nl2br( esc_html( $x ) );": False, "echo (INT) $n;": False,
     "echo ESC_HTML( $x );": False, "echo \\esc_html( $x );": False, "echo Esc_Sql( $x );": True,
