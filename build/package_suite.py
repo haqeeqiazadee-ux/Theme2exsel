@@ -196,6 +196,26 @@ def call_args(part: str, m) -> list:
     return out
 
 
+def literal_array(part: str) -> bool:
+    """array( 'k' => 'v', ... ) or [ 'k' => 'v', ... ] whose keys and values are all literals."""
+    part = part.strip()
+    m = re.match(r"^(?:\\?array\s*)?([(\[])", part, re.I)
+    if not m:
+        return False
+    if m.group(1) == "(":
+        if not wrapped(part[m.end() - 1:]):
+            return False
+    elif not part.endswith("]"):
+        return False
+    inner = part[m.end():-1]
+    items = [i for _, i in split_top(inner, ",")]
+    for item in items:
+        pair = item.split("=>")
+        if len(pair) > 2 or not all(literal(piece.strip()) for piece in pair):
+            return False
+    return True
+
+
 def literal(part: str) -> bool:
     """A quoted string with nothing interpolated, or a number or constant."""
     return (literal_string(part, "'") or (literal_string(part, '"') and not interpolates(part[1:-1]))
@@ -315,10 +335,12 @@ def safe_part(part: str) -> bool:
             if args is None:
                 return False  # named arguments or a spread: what is printed depends on position
             # esc_url( $url, $protocols, 'db' ) keeps apostrophes (it is for storage, not HTML); only 'display' is safe.
-            if name == "esc_url" and len(args) >= 3 and args[2].strip().strip("'\"").lower() != "display":
+            # WordPress compares the context exactly, so 'DISPLAY' is not 'display'.
+            if name == "esc_url" and len(args) >= 3 and args[2].strip() not in ("'display'", '"display"'):
                 return False
-            # get_submit_button / submit_button print their fifth argument (other attributes) verbatim.
-            if name != "esc_url" and len(args) >= 5 and not literal(args[4]):
+            # get_submit_button / submit_button print their fifth argument (other attributes) verbatim: only a literal
+            # or an array of literals is safe.
+            if name != "esc_url" and len(args) >= 5 and not (literal(args[4]) or literal_array(args[4])):
                 return False
         return True
     m = NUMBER_FORMAT.match(part)
@@ -591,6 +613,14 @@ ECHO_FIXTURES = {
     "\\var_dump( $x );": True, "\\readfile( $x );": True, "\\passthru( $x );": True, "\\vprintf( '%s', array( $x ) );": True,
     "$debug = print_r( $x, true );": False, "$debug = var_export( $x, true );": False,
     "echo esc_html( print_r( $x, true ) );": False, "$d = print_r( $x, $return );": True, "$d = print_r( $x, false );": True,
+    # Codex pass 21: the esc_url context is compared exactly; a literal array of attributes is static markup
+    "echo esc_url( $url, null, 'DISPLAY' );": True, "echo esc_url( $url, null, $ctx );": True,
+    "echo esc_url( $url, null, \"display\" );": False,
+    "echo get_submit_button( 'Save', 'primary', 'submit', true, array( 'id' => 'save' ) );": False,
+    "echo get_submit_button( 'Save', 'primary', 'submit', true, [ 'id' => 'save', 'class' => 'x' ] );": False,
+    "echo get_submit_button( 'Save', 'primary', 'submit', true, array( 'id' => $id ) );": True,
+    "echo get_submit_button( 'Save', 'primary', 'submit', true, array( $k => 'x' ) );": True,
+    "echo get_submit_button( 'Save', 'primary', 'submit', true, array( 'id' => 'x' ) . $raw );": True,
     # Codex pass 20: keyword operators are rejected before assignment and ternary handling; a comment separates tokens;
     # esc_url's 'db' context and get_submit_button's attributes argument are not safe; sanitizers and counts are
     "print $x and $n += 1;": True, "print $x or $label = 'safe';": True, "print $x xor $n = 1;": True,
@@ -601,7 +631,7 @@ ECHO_FIXTURES = {
     "echo esc_url( url: $u, protocols: null, _context: 'db' );": True,
     "echo get_submit_button( 'Save', 'primary', 'submit', true, $raw );": True,
     "echo get_submit_button( 'Save', 'primary', 'submit', true );": False,
-    "echo get_submit_button( 'Save', 'primary', 'submit', true, array( 'id' => 'x' ) );": True,
+    "echo get_submit_button( 'Save', 'primary', 'submit', true, array( 'id' => 'x' ) );": False,
     "echo sanitize_key( $x );": False, "echo sanitize_html_class( $x );": False, "echo sanitize_hex_color( $c );": False,
     "echo sanitize_hex_color_no_hash( $c );": False, "echo get_user_count();": False, "echo get_blog_count();": False,
     "echo PHP_SAPI;": False, "echo \\PHP_INT_MAX;": False,
