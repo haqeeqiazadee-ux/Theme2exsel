@@ -116,9 +116,11 @@ for ( $i = 0; $i < $count; $i++ ) {
 		$out[]        = array( 'line' => $line, 'expr' => trim( $expr ) );
 		continue;
 	}
-	if ( T_EXIT === $tok[0] || T_STRING === $tok[0] ) {
-		$name = strtolower( $tok[1] );
-		if ( T_STRING === $tok[0] && 'printf' !== $name && ! in_array( $name, $direct, true ) ) {
+	// A function name is T_STRING (printf) or, fully qualified, T_NAME_FULLY_QUALIFIED (\printf).
+	$is_name = T_STRING === $tok[0] || ( defined( 'T_NAME_FULLY_QUALIFIED' ) && T_NAME_FULLY_QUALIFIED === $tok[0] );
+	if ( T_EXIT === $tok[0] || $is_name ) {
+		$name = strtolower( ltrim( $tok[1], '\\' ) );
+		if ( $is_name && 'printf' !== $name && ! in_array( $name, $direct, true ) ) {
 			continue;
 		}
 		// Not a method, a static call, a declaration or a "new": ->printf(), ::printf(), function printf, new printf.
@@ -138,6 +140,8 @@ for ( $i = 0; $i < $count; $i++ ) {
 			}
 		} elseif ( 'printf' === $name ) {
 			$out[] = array( 'line' => $line, 'expr' => 'sprintf' . $call );
+		} elseif ( in_array( $name, array( 'print_r', 'var_export' ), true ) && preg_match( '/,\s*true\s*\)$/i', $call ) ) {
+			continue; // print_r( $x, true ) and var_export( $x, true ) return a string and print nothing
 		} else {
 			$out[] = array( 'line' => $line, 'expr' => '__direct_output__' . $call );
 		}

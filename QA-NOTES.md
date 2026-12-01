@@ -133,7 +133,9 @@ row: 7bc21ef.
     spelling, `${x}`, `{$a[1]}`, heredocs, backticks). The gate fails if the tokenizer cannot run.
   - Other statements that print are judged too: `printf` as `sprintf`, `exit( ... )`/`die( ... )` by their string argument
     (`exit;` and `exit( 0 )` are safe), and `vprintf`, `print_r`, `var_dump`, `var_export`, `readfile`, `fpassthru` and
-    `passthru` are never safe.
+    `passthru` are never safe (a fully qualified `\printf` is read too; `print_r( $x, true )` and `var_export( $x, true )`
+    only return a string and are not statements that print). `exit $x;` without parentheses is a PHP syntax error, so a
+    file containing it fails `php -l` and cannot ship (Codex pass 17 raised it; not changed).
   - Every comma-separated argument and every concatenated part is judged. A plain ternary prints only its two
     branches (split before concatenation, as `.` binds tighter than `?:`); `?:`, `??` and nested forms judge every
     piece. Operators are read loosest first as PHP binds them: comparisons and logic give a boolean and arithmetic
@@ -155,7 +157,7 @@ row: 7bc21ef.
     and always counts as interpolating (Codex pass 15).
   - Helper calls judged by their arguments are never safe with PHP 8 named arguments or a `...` spread, because
     position decides what is printed. Also flagged on purpose: `match`, indexing a call result, `b'...'` literals.
-  - Its 264 fixtures run on every packaging run (`--self-test` runs them alone); a misjudged fixture fails the
+  - Its 276 fixtures run on every packaging run (`--self-test` runs them alone); a misjudged fixture fails the
     package. They include `echo "$x"`, `echo "a" . $x`, `echo esc_html($a), "$x"` (flagged) and `echo 'literal'`,
     `echo esc_html($x)` (not flagged), and every case Codex listed in passes 5 to 13. A planted file with three bad
     echoes (`ECHO "<p>$x</p>"`, a multi-line `echo(`, a comma-separated pair) is flagged by `envato_gates`.

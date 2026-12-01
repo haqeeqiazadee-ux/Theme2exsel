@@ -544,6 +544,11 @@ ECHO_FIXTURES = {
     "die( '<b>' . $x );": True, "die( esc_html( $x ) );": False, "var_dump( $x );": True, "readfile( $path );": True,
     "vprintf( '%s', array( $x ) );": True, "$this->printf( $x );": False, "Foo::exit( $x );": False,
     "function printf( $x ) {}": False,
+    # Codex pass 17: fully qualified names are a different token; print_r / var_export with true only return a string
+    "\\printf( '%s', $x );": True, "\\printf( '%s', esc_html( $x ) );": False, "\\print_r( $x );": True,
+    "\\var_dump( $x );": True, "\\readfile( $x );": True, "\\passthru( $x );": True, "\\vprintf( '%s', array( $x ) );": True,
+    "$debug = print_r( $x, true );": False, "$debug = var_export( $x, true );": False,
+    "echo esc_html( print_r( $x, true ) );": False, "$d = print_r( $x, $return );": True, "$d = print_r( $x, false );": True,
     # function names are case-insensitive and may be fully qualified (Codex pass 8)
     "echo NL2BR( esc_html( $x ) );": False, "echo \\nl2br( esc_html( $x ) );": False, "echo (INT) $n;": False,
     "echo ESC_HTML( $x );": False, "echo \\esc_html( $x );": False, "echo Esc_Sql( $x );": True,
