@@ -27,8 +27,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 PHP = "C:/Users/PC/AppData/Local/Microsoft/WinGet/Packages/PHP.PHP.8.3_Microsoft.Winget.Source_8wekyb3d8bbwe/php.exe"
 WPCLI = "S:/q/t2x-envato-work/wp/wp-cli.phar"
-PRICE = "8.50"          # demo product T2X-DEMO-001 regular price
-VAR_PRICE = "19.99"     # probe variation price
+PRICE = "731.47"        # canary price of T2X-DEMO-001 (set by apply_canaries)
+VAR_PRICE = "742.93"    # canary price of the probe variation
 PROBE_THEME = {
     "style.css": "/*\nTheme Name: t2x probe plain\nVersion: 1.0\nText Domain: t2x-probe-plain\n*/\n",
     "functions.php": "<?php\nadd_action( 'after_setup_theme', function () { add_theme_support( 'woocommerce' ); add_theme_support( 'title-tag' ); } );\n"
@@ -81,7 +81,7 @@ BLOCK_GATE = ('$o = array(); foreach ( array( "woocommerce/price-filter", "wooco
               '"woocommerce/product-filter-price-slider", "woocommerce/product-sale-badge" ) as $n ) { '
               '$r = apply_filters( "pre_render_block", null, array( "blockName" => $n, "attrs" => array(), "innerBlocks" => array() ), null ); '
               '$o[] = null === $r ? "run" : "skip"; } echo implode( ",", $o );')
-PIXEL_VALUE = re.compile(r'"value"\s*:\s*8\.5(?![0-9])|"amount"\s*:\s*850(?![0-9])|"price"\s*:\s*"?8\.5(?![0-9])')
+PIXEL_VALUE = re.compile(r'"value"\s*:\s*731\.47(?![0-9])|"amount"\s*:\s*73147(?![0-9])|"price"\s*:\s*"?731\.47(?![0-9])')
 
 
 def fetch_full(url: str, data=None, jar=None, cookie: str = "", headers: dict | None = None, as_json: bool = False):
@@ -226,7 +226,7 @@ def probe_hidden(base: str, ids: dict, checks: list, label: str) -> None:
     add("product_grid_payload_has_no_prices", "woocommerce_blocks-product-list-render" not in html
         or ("%22prices%22" not in html and '"prices"' not in html))
     add("product_grid_no_price", PRICE not in html and "8.50" not in html)
-    add("sale_badge_hidden", "wc-block-components-product-sale-badge" not in html and "1.50" not in html and "18%" not in html)
+    add("sale_badge_hidden", "wc-block-components-product-sale-badge" not in html and "35.18" not in html and "5%" not in html)
     st, html = fetch(base + ids["plink"], cookie=CONSENT_ALL)
     add("pixel_consented_has_pixel", st == 200 and "fbq(" in html, "control: the Meta pixel is configured and consent granted")
     add("pixel_and_datalayer_no_value", st == 200 and not PIXEL_VALUE.search(html) and PRICE not in html)
@@ -297,36 +297,28 @@ def probe_public(base: str, ids: dict, checks: list, label: str, theme: str) -> 
 
 
 class PriceMatcher:
-    """Finds a known catalogue price in any serialisation, in any channel (Codex rounds 7-8: V2, W1).
+    """Finds a known catalogue price in ANY serialisation, channel-agnostic (Codex rounds 7-9).
 
-    The body is inspected as served AND decoded (HTML entities, percent-encoding), so entity-encoded JSON
-    attributes and URL parameters are covered. Two rules:
-    1. Anywhere: the 2-decimal money form (8.50 / 8,50), shown and ex-VAT. A store prints money this way.
-    2. In a money context: any number token equal to a price, its ex-VAT form, or the price scaled to an integer
-       at precision 2..6 (minor units 850, Store API raw prices 8500000). A money context is a money word, a
-       currency symbol/code, a price-bearing markup name, or a JS/JSON "value:" key within the 64 characters
-       before the number (inline JS assignments, dataLayer/GA pushes, aria-labels, microdata content=,
-       RDFa/Open Graph, XML feed tags, REST/Store API fields, input name="price" values, URL value=/price=).
-    Numbers outside a money context (SVG paths, CSS, quantity inputs, ids, pagination) are not prices.
+    The probe gives every product a CANARY price (3-digit pounds, 2 non-zero pence digits, e.g. 731.47) whose
+    digits do not occur in ordinary markup. A price is then matched by its digits alone, wherever they are:
+    with or without a decimal separator (731.47, 731,47, 73147 minor units), with any trailing precision zeros
+    (7314700, 731470000 = Store API raw prices at precision 4-6; 731.4700), and its ex-VAT value at any precision
+    (609.56 / 609.558333 / 609558333). No key, attribute, order, whitespace, currency position or encoding
+    assumption is needed. Digits glued to letters or other digits (hashes, nonces, ids) are not a match.
     """
-
-    MONEY_CONTEXT = re.compile(
-        r"(?i)(?:price|amount|cost|total|subtotal|offer|tariff|fee|raw_prices|currency|precision"
-        r"|[£€$¥]|\b(?:gbp|eur|usd|chf|sek|nok|dkk|pln|czk|aud|cad|jpy)\b"
-        r"|[\"']?value[\"']?\s*:|[?&]value=|og:price|product:price|itemprop=[\"']?(?:price|lowprice|highprice))")
-    NUMBER = re.compile(r"(?<![\w.,])(\d{1,9}(?:[.,]\d{1,6})?)(?![\w]|[.,]\d)")
 
     def __init__(self, prices: list[float]):
         self.prices = prices
-        two_forms, self.values, self.scaled = set(), set(), set()
+        parts = set()
         for p in prices:
-            for v in (p, round(p / 1.2, 6)):
-                two_forms.add(f"{v:.2f}")
-                self.values.add(round(v, 2))
-                for k in range(2, 7):
-                    self.scaled.add(int(round(v * 10 ** k)))
-        alt = "|".join(re.escape(f).replace(r"\.", "[.,]") for f in sorted(two_forms, key=len, reverse=True))
-        self.text = re.compile(r"(?<![\d.,])(?:" + alt + r")(?![\d])")
+            whole, cents = f"{p:.2f}".split(".")
+            parts.add(re.escape(whole) + r"[.,]?" + cents + r"(?:0{1,6})?")
+            v = p / 1.2
+            for two in {f"{v:.2f}", f"{int(v * 100) / 100:.2f}"}:
+                w2, c2 = two.split(".")
+                parts.add(re.escape(w2) + r"[.,]?" + c2 + r"\d{0,6}")
+        self.rx = re.compile(r"(?<![\w.,])(?:" + "|".join(sorted(parts, key=len, reverse=True)) + r")(?![\w])")
+        self.text = self.rx  # report compatibility
 
     @staticmethod
     def decoded(body: str) -> str:
@@ -335,69 +327,92 @@ class PriceMatcher:
             pct = urllib.parse.unquote(un)
         except Exception:  # noqa: BLE001
             pct = un
-        return body if pct == body else body + "\n" + pct
-
-    def _is_price(self, token: str) -> bool:
-        t = token.replace(",", ".")
         try:
-            num = float(t)
-        except ValueError:
-            return False
-        if "." in t:
-            return round(num, 2) in self.values and len(t.split(".")[1]) <= 2 or (
-                abs(num * 100 - round(num * 100)) < 1e-6 and round(num, 2) in self.values)
-        return int(num) in self.scaled or float(int(num)) in self.values
+            uni = pct.encode("utf-8", "surrogatepass").decode("unicode_escape") if "\\u" in pct else pct
+        except Exception:  # noqa: BLE001
+            uni = pct
+        return "\n".join(dict.fromkeys([body, un, pct, uni]))
 
     def find(self, body: str) -> list[str]:
-        text = self.decoded(body)
-        found = set(self.text.findall(text))
-        for m in self.NUMBER.finditer(text):
-            if self._is_price(m.group(1)) and self.MONEY_CONTEXT.search(text[max(0, m.start() - 64):m.start()]):
-                found.add(text[max(0, m.start() - 24):m.end()].replace("\n", " ").strip())
-        return sorted(found)[:8]
+        return sorted(set(self.rx.findall(self.decoded(body))))[:8]
 
     def self_test(self) -> list[tuple[str, bool]]:
-        """Every channel Codex named must be caught; everyday numbers must not."""
+        """Every channel and serialisation named in Codex rounds 7-9 must be caught; ordinary numbers must not."""
         p = self.prices[0]
         two = f"{p:.2f}"
-        t = two.rstrip("0").rstrip(".")
-        minor = str(int(round(p * 100)))
-        whole = next((q for q in self.prices if abs(q - round(q)) < 1e-9), None)
-        w = f"{whole:.0f}" if whole is not None else t
+        whole, cents = two.split(".")
+        minor = whole + cents
+        ex = p / 1.2
         must = {
             "two_decimals": f"<span>£{two}</span>",
-            "comma_decimals": f"{two.replace('.', ',')} €",
-            "ex_vat": f"<b>{p / 1.2:.2f}</b>",
-            "json_trimmed": f'{{"price":{t}}}',
+            "comma_decimals": f"{whole},{cents} €",
+            "trailing_currency": f"<span>{two} GBP</span>",
+            "ex_vat_2dp": f"<b>{ex:.2f}</b>",
+            "ex_vat_fraction": f'{{"price":{ex:.6f}}}',
+            "json_number": f'{{"price":{two}}}',
             "json_minor_string": f'{{"price":"{minor}"}}',
             "json_minor_number": f'{{"amount":{minor}}}',
-            "pixel_value": f'{{"value":{t},"currency":"GBP"}}',
-            "json_integer": f'{{"value":{w}}}',
-            "data_attribute": f'<span data-price="{t}">',
-            "inline_js_assignment": f"<script>var price = {minor};</script>",
-            "datalayer_unquoted": f"dataLayer.push({{value:{t},currency:'GBP'}});",
-            "aria_label": f'<a aria-label="Price £{t}">',
-            "microdata": f'<meta itemprop="price" content="{t}">',
-            "open_graph": f'<meta property="product:price:amount" content="{w}">',
-            "visible_currency_integer": f"<span>£{w}</span>",
-            "xml_feed": f"<g:price>{t} GBP</g:price>",
-            "entity_encoded_json": f'data-product="{{&quot;price&quot;:{t}}}"',
-            "store_api_raw_precision": f'{{"raw_prices":{{"price":"{int(round(p * 10 ** 6))}","precision":6}}}}',
-            "other_money_keys": f'{{"unit_price":{t},"item_price":{w}}}',
-            "price_input": f'<input name="price" value="{t}">',
-            "url_parameter": f"/collect?value={t}&currency=GBP",
+            "raw_precision_6": f'{{"raw_prices":{{"price":"{minor}0000","precision":6}}}}',
+            "inline_js": f"<script>var price = {minor};</script>",
+            "datalayer_unquoted": f"dataLayer.push({{value:{two},currency:'GBP'}});",
+            "aria_label": f'<a aria-label="Price {two} pounds">',
+            "microdata": f'<meta itemprop="price" content="{two}">',
+            "microdata_reversed": f'<meta content="{two}" itemprop="price">',
+            "open_graph": f'<meta property="product:price:amount" content="{two}">',
+            "xml_feed": f"<g:price>{two} GBP</g:price>",
+            "entity_encoded_json": f'data-product="{{&quot;price&quot;:{two}}}"',
+            "unicode_escaped_key": f'{{"pr\\u0069ce":{two}}}',
+            "wide_whitespace": '"price":' + " " * 80 + two,
+            "price_input": f'<input name="price" value="{two}">',
+            "url_parameter": f"/collect?value={two}&currency=GBP",
+            "percent_encoded": f"/collect?ev=%7B%22value%22%3A{two}%7D",
         }
         mustnot = {
             "unrelated_ids": '{"id":123456,"width":"800","menu_order":3}',
             "css": "line-height:1.45;margin:0 12px",
-            "svg_path": f'<path d="M{t} 10.5L4.5 5.4z"/>',
-            "quantity_input": f'<input type="number" name="quantity" value="{w}" min="1">',
-            "pagination": f"Showing 1–{w} of 25 results",
-            "dates_versions": "?ver=9.4.2 2026-11-30",
+            "svg_path": '<path d="M8.4 10.5L4.5 5.4z"/>',
+            "quantity_input": '<input type="number" name="quantity" value="12" min="1">',
+            "pagination": "Showing 1–12 of 25 results",
+            "nonce_with_digits": f'"nonce":"a{minor}bf"',
+            "longer_number": f'"post_id":1{minor}2',
         }
         out = [(f"matcher_detects_{k}", bool(self.find(v))) for k, v in must.items()]
         out += [(f"matcher_ignores_{k}", not self.find(v)) for k, v in mustnot.items()]
         return out
+
+
+CANARY_DEMO_001, CANARY_VARIATION, CANARY_SALE_REGULAR, CANARY_SALE_PRICE = "731.47", "742.93", "688.39", "653.21"
+
+
+def apply_canaries(site: "Site") -> None:
+    """Give every product a distinctive canary price (local probe site only): DEMO-001, the probe variation and
+    DEMO-002 (on sale) get fixed values the explicit checks name; the rest get generated ones."""
+    site.php_eval(r'''
+$fixed = array( "T2X-DEMO-001" => array( "731.47", "" ), "T2X-DEMO-002" => array( "688.39", "653.21" ) );
+$i = 0;
+foreach ( wc_get_products( array( "limit" => -1, "status" => "publish", "type" => array( "simple", "variable" ), "orderby" => "ID", "order" => "ASC" ) ) as $p ) {
+	if ( $p->is_type( "variable" ) ) {
+		foreach ( $p->get_children() as $c ) {
+			$v = wc_get_product( $c );
+			if ( $v ) { $v->set_regular_price( "742.93" ); $v->set_sale_price( "" ); $v->save(); }
+		}
+		WC_Product_Variable::sync( $p->get_id() );
+		continue;
+	}
+	$sku = $p->get_sku();
+	if ( isset( $fixed[ $sku ] ) ) {
+		list( $r, $s ) = $fixed[ $sku ];
+	} else {
+		++$i;
+		$r = sprintf( "%d.%02d", 113 + ( $i * 37 ) % 850, 11 + ( $i * 23 ) % 87 );
+		if ( "0" === substr( $r, -1 ) ) { $r = substr( $r, 0, -1 ) . "7"; }
+		$s = "";
+	}
+	$p->set_regular_price( $r ); $p->set_sale_price( $s ); $p->save();
+}
+wc_delete_product_transients();
+echo 1;
+''')
 
 
 def price_matcher(site: Site) -> PriceMatcher:
@@ -472,28 +487,41 @@ def crawl(base: str, ids: dict, matcher: PriceMatcher, product_urls: list[str], 
         st, body, hdrs = fetch_full(url, data)
         label = url + (" [POST]" if data is not None else "")
         statuses[label] = st
-        if 200 <= st < 300:
+        if st == 200:                      # coverage means a real page: exactly 200 (Codex round 9, W3)
             inspected.add(key(label))
         found = matcher.find(body)
         if found:
             hits[label] = found
         return st, body, hdrs
 
-    # 1. Sitemaps (required discovery).
-    required, sitemaps, xml_done, sitemap_ok = [], [base + "/wp-sitemap.xml", base + "/?sitemap=index"], set(), 0
+    # 1. Sitemaps (required discovery). Root: pretty (/wp-sitemap.xml) and plain (/?sitemap=index) are alternates,
+    # one must parse. Every child sitemap the accepted index lists must then answer 200 and parse (round 9, W4).
+    required, sitemaps, xml_done, sitemap_ok, sitemap_errors = [], [], set(), 0, {}
+
+    def take_locs(doc: str, body: str) -> None:
+        for loc in re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", body):
+            n = norm(loc, doc)
+            if n:
+                (sitemaps if n.endswith(".xml") or "sitemap=" in n or "sitemap-" in n else required).append(n)
+
+    for root in (base + "/wp-sitemap.xml", base + "/?sitemap=index"):
+        xml_done.add(key(root))
+        st, body, _ = inspect(root)
+        if st == 200 and "<loc>" in body:
+            sitemap_ok += 1
+            take_locs(root, body)
+            break
     while sitemaps:
         sm = sitemaps.pop(0)
         if key(sm) in xml_done:
             continue
         xml_done.add(key(sm))
         st, body, _ = inspect(sm)
-        locs = re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", body) if st == 200 else []
-        if locs:
-            sitemap_ok += 1
-        for loc in locs:
-            n = norm(loc, sm)
-            if n:
-                (sitemaps if n.endswith(".xml") or "sitemap=" in n or "sitemap-" in n else required).append(n)
+        if st != 200 or "<loc>" not in body:
+            sitemap_errors[sm] = st
+            continue
+        sitemap_ok += 1
+        take_locs(sm, body)
     for p in product_urls:
         n = norm(p, base + "/")
         if n and key(n) not in {key(r) for r in required}:
@@ -541,7 +569,7 @@ def crawl(base: str, ids: dict, matcher: PriceMatcher, product_urls: list[str], 
     missing_products = [p for p in product_urls if key(norm(p, base + "/") or p) not in inspected]
     bad = {u: s for u, s in statuses.items() if s >= 500 or (s >= 400 and not any(o in u for o in OPTIONAL_PATHS)
                                                                  and key(u) in {key(r) for r in required})}
-    return {"responses": len(statuses), "required": len(required), "sitemaps_parsed": sitemap_ok,
+    return {"responses": len(statuses), "required": len(required), "sitemaps_parsed": sitemap_ok, "sitemap_errors": sitemap_errors,
             "unvisited_required": failed_required[:20], "hits": hits, "truncated": truncated,
             "missing_products": missing_products, "server_errors": {u: s for u, s in statuses.items() if s >= 500},
             "required_errors": bad, "status_counts": {str(k): list(statuses.values()).count(k) for k in sorted(set(statuses.values()))}}
@@ -551,7 +579,7 @@ def crawl_ok(c: dict) -> bool:
     """Pass: at least one sitemap parsed; every sitemap URL and product page answered 200 and was inspected; no
     server/transport error anywhere; no price in any inspected response."""
     return (not c["hits"] and not c["unvisited_required"] and not c["missing_products"] and not c["server_errors"]
-            and not c["required_errors"] and c["required"] > 0 and c["sitemaps_parsed"] > 0)
+            and not c["required_errors"] and not c["sitemap_errors"] and c["required"] > 0 and c["sitemaps_parsed"] > 0)
 
 
 def default_price_order_ignored(site: "Site", hidden: bool) -> tuple[bool, str]:
@@ -611,6 +639,7 @@ def main() -> int:
 
     site = Site(a.work, f"http://127.0.0.1:{a.port}", a.port)
     ids = setup(site)
+    apply_canaries(site)
     # Marketing pixels on with a placeholder ID (local site only), so the consent-gated event code runs.
     site.php_eval('$m = get_option( "t2xc_modules", array() ); $m["pixels"] = 1; $m["consent"] = 1; update_option( "t2xc_modules", $m );'
                   ' $x = get_option( "t2xc_pixels", array() ); $x["meta_pixel_id"] = "100000000000001"; update_option( "t2xc_pixels", $x ); echo 1;')
@@ -632,7 +661,7 @@ def main() -> int:
                 c = crawl(site.url, ids, matcher, product_paths)
                 crawls[f"{theme}/{model}"] = c
                 checks.append({"case": f"{theme}/{model}:crawl_no_price_anywhere", "ok": crawl_ok(c),
-                               "detail": {k: c[k] for k in ("responses", "required", "sitemaps_parsed", "unvisited_required", "hits", "truncated", "missing_products", "server_errors", "required_errors")}})
+                               "detail": {k: c[k] for k in ("responses", "required", "sitemaps_parsed", "unvisited_required", "hits", "truncated", "missing_products", "server_errors", "required_errors", "sitemap_errors")}})
                 probe_hidden(site.url, ids, checks, f"{theme}/{model}")
                 # The price-filter widget gate itself (its HTML needs WooCommerce's price lookup table, so the
                 # page-level check above is backed by asking the gate directly).
@@ -709,7 +738,7 @@ def main() -> int:
         c = crawl(sub.url, sub_ids, matcher, [])
         crawls["subdir-plain/enquiry"] = c
         checks.append({"case": "subdir-plain/enquiry:crawl_no_price_anywhere", "ok": crawl_ok(c) and c["responses"] >= 15,
-                       "detail": {k: c[k] for k in ("responses", "required", "sitemaps_parsed", "unvisited_required", "hits", "truncated", "server_errors", "required_errors")}})
+                       "detail": {k: c[k] for k in ("responses", "required", "sitemaps_parsed", "unvisited_required", "hits", "truncated", "server_errors", "required_errors", "sitemap_errors")}})
     finally:
         sub.stop()
 
@@ -719,7 +748,7 @@ def main() -> int:
             logs += [ln for ln in lf.read_text(encoding="utf-8", errors="replace").splitlines() if re.search(r"PHP (Notice|Warning|Fatal|Parse)", ln)]
     checks.append({"case": "php_log_clean", "ok": not logs, "detail": logs[:5]})
     failed = [c for c in checks if not c["ok"]]
-    (a.work / "probe_report.json").write_text(json.dumps({"checks": checks, "failed": failed, "price_patterns": [matcher.text.pattern, matcher.MONEY_CONTEXT.pattern],
+    (a.work / "probe_report.json").write_text(json.dumps({"checks": checks, "failed": failed, "price_pattern": matcher.rx.pattern,
                                                           "crawls": crawls}, indent=1), encoding="utf-8")
     print(json.dumps({"status": "FAIL" if failed else "PASS", "checks": len(checks), "failed": [c["case"] for c in failed],
                       "report": str(a.work / "probe_report.json")}))
