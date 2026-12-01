@@ -32,3 +32,20 @@ Round-3 fixes S1/S2 held (no finding against them). Open:
   install-relative checkout path.
 Founder (via Master Controller, 2026-12-01 ~10:45 UTC): "do more reviews until it passes". T1 and T2 fixed in the
 next commit; regression probes in build/probe_hidden_prices.py (62 checks, PASS).
+
+## Round 12 closure, Z37 (2026-12-01): closed to the stated bar by controller ruling
+The packager's escaping check (`echo_statements` / `safe_part` in `build/package_suite.py`) is a home-grown lint. The
+Master Controller ruled on 1 December 2026 that it is closed to this bar: Z23 fixed with both test cases; the lint
+flags `echo "$x"`, `echo "a" . $x` and the other forms in its 416 fixtures and passes the listed negatives; a search
+of the plugin and the child theme finds 0 unescaped dynamic output; `php -l`, the self-tests and the packager pass.
+- **Known limits of the lint** (bypass classes Codex named in closure passes 1 to 28, all recorded in QA-NOTES.md):
+  - a static `wp_kses()` policy built elsewhere (`self::svg_tags()`, a variable) is not analysed;
+  - helper calls judged by their arguments (`trim`, `number_format`, `date`, `sprintf`, `implode`, `max`, `wc_price`,
+    `esc_url`, `get_submit_button`, `htmlspecialchars`) follow the rules written in QA-NOTES.md; each pass found one
+    more way to make such a call print something it does not appear to, and further ones may exist;
+  - `match` expressions, indexing a call result, `b'...'` literals and compound assignments are flagged on purpose;
+  - anything a regex-style reading of PHP cannot see (dynamic function names, `$f( $x )`, `call_user_func`, output
+    buffering and `include` of generated code) is outside the lint.
+- **Follow-up (next build change):** replace this regex lint with PHP_CodeSniffer's `WordPress.Security.EscapeOutput`
+  sniff (WPCS) in the build. It is the standard tool ThemeForest reviewers use, and it removes the need to maintain a
+  parser of PHP output forms. Keep `build/php_echo_statements.php` and the fixtures only until WPCS is wired in.

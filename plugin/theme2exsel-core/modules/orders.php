@@ -1113,6 +1113,7 @@ footer{margin-top:24px;padding-top:10px;border-top:1px solid var(--line);font-si
 			$label = self::label( $order );
 			$url   = self::url( $order );
 			if ( $plain_text ) {
+				// phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- text/plain email body: no HTML context, and esc_url_raw() strips unsafe protocols.
 				echo "\n" . esc_html( $label ) . ': ' . esc_url_raw( $url ) . "\n";
 				return;
 			}
@@ -1521,6 +1522,7 @@ if ( theme2exsel_core_enabled( 'tracking' ) && ! function_exists( 'theme2exsel_c
 		if ( $plain_text ) {
 			echo "\n" . esc_html__( 'Shipment tracking', 'theme2exsel-core' ) . "\n";
 			foreach ( $rows as $row ) {
+				// phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- text/plain email body: no HTML context, and esc_url_raw() strips unsafe protocols.
 				echo esc_html( ( '' !== $row['carrier'] ? $row['carrier'] . ': ' : '' ) . $row['number'] ) . ( '' !== $row['url'] ? ' - ' . esc_url_raw( $row['url'] ) : '' ) . "\n";
 			}
 			return;

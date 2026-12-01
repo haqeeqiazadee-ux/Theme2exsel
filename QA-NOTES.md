@@ -104,6 +104,108 @@ row: 7bc21ef.
   merge.
 - A stray form-feed character in an `enquiries.php` comment was removed.
 
+### Round 12 closure follow-up (Master Controller closure check on main 9275895: Z23 and Z37 only partly closed)
+
+- Z23: `theme2exsel_core_is_untouched_privacy_stub()` replaces only the exact draft row WordPress's installer writes.
+  WordPress core (`wp_install_defaults()`, wp-admin/includes/upgrade.php) inserts it directly into the posts table as
+  page ID 3 with guid `<home>/?page_id=3`, the translated title and slug, a real GMT date equal to its modified date,
+  and the default privacy text. A draft made through any WordPress API (editor, REST, Settings > Privacy > Create,
+  `wp_insert_post`) gets an empty slug and the floating GMT date `0000-00-00 00:00:00`, so it can never match, even
+  with the same text. `theme2exsel_core_privacy_installer_fingerprint()` checks that row (and a SHA-256 match to the
+  default template for the site and locale); the wrapper adds: the site's privacy page, not made by setup, no
+  revisions, template meta `default`.
+  E2E fixture `def:1,0,0,0,0,0,0:floating`: the installer row is replaced. Six rows are kept: the same draft made
+  through an API, the installer row with the user's own text, edited later or under the user's own title, an explicitly
+  dated draft with the installer's slug and text under another id, and a real `wp_insert_post` draft (its GMT date
+  is checked to be the floating zero date). A real fresh install's draft is replaced.
+  Scoped residual (pass 3): a person who deliberately forges the installer's row byte for byte (`wp_insert_post` with
+  `import_id` 3, the installer's slug, GMT date, guid and template meta, and WordPress's default text) and then
+  never saves it would still be replaced. Two reasons it is accepted: it needs deliberate forgery, since no draft
+  made through the editor, REST, Settings > Privacy or `wp_insert_post` without those fields matches; and the text
+  replaced is by construction identical to WordPress's own default template, so no text anyone wrote is lost.
+  A content-based test cannot tell a byte-identical forged row from the real one.
+- Z37: the packager's escaping gate (`echo_statements`, `unescaped_echo`, `safe_part` in `build/package_suite.py`) now
+  works as follows. It is built to fail safe: anything it does not understand is flagged, and a flagged line needs an
+  escaper or a justified `phpcs:ignore`.
+  - Statements are found by PHP's own tokenizer (`build/php_echo_statements.php`): `ECHO`, `echo(`, `print`, `<?=`,
+    multi-line statements, comments and inline HTML are read as PHP reads them, and `print_r`, `->echo()` and the text
+    "Print / save" in HTML are not statements. The tokenizer also decides what a string interpolates (variables of any
+    spelling, `${x}`, `{$a[1]}`, heredocs, backticks). The gate fails if the tokenizer cannot run.
+  - Other statements that print are judged too: `printf` as `sprintf`, `exit( ... )`/`die( ... )` by their string argument
+    (`exit;` and `exit( 0 )` are safe), and `vprintf`, `print_r`, `var_dump`, `var_export`, `readfile`, `fpassthru` and
+    `passthru` are never safe (a fully qualified `\printf` is read too; `print_r( $x, true )` and `var_export( $x, true )`
+    only return a string and are not statements that print). `exit $x;` without parentheses is a PHP syntax error, so a
+    file containing it fails `php -l` and cannot ship (Codex pass 17 raised it; not changed).
+  - Every comma-separated argument and every concatenated part is judged. A plain ternary prints only its two
+    branches (split before concatenation, as `.` binds tighter than `?:`); `?:`, `??` and nested forms judge every
+    piece. Operators are read loosest first as PHP binds them: comparisons and logic give a boolean and arithmetic
+    and shifts a number (safe); bitwise `| & ^` can give strings (never safe).
+  - A bare keyword operator is rejected before anything else is read (so `print $x and $n += 1` and `print $x or $ok ? 'a' : 'b'` are
+    flagged), and a comment between tokens leaves a space (`$x/**/or/**/1` is `$x or 1`). `esc_url()` is safe only in the
+    default or `'display'` context (`'db'` keeps apostrophes), and `get_submit_button()`'s attributes argument is printed
+    verbatim, so it must be a literal or an array of literals. WordPress compares the `esc_url()` context exactly, so only
+    `'display'` (not `'DISPLAY'`) is safe (Codex passes 20 and 21).
+    `wc_price( $p, $args )` prints its options array (price format, separators, currency) unescaped, so the second argument
+    must be a literal array; `md5`/`sha1`/`hash` accept only an explicit `false` binary flag; `sprintf` accepts a static
+    single- or double-quoted format (Codex pass 22).
+    `esc_url()`'s protocol list must be `null` or a literal list of harmless schemes (never `javascript`, `data`,
+    `vbscript`); a static `wp_kses()` policy must not allow an `on*` attribute or a `javascript:` scheme, and its protocol
+    list follows the same rule; a policy built elsewhere (`self::svg_tags()`, a variable) is the developer's own and is
+    not analysed (scoped, Codex pass 23). `htmlspecialchars`/`htmlentities` need an explicit `ENT_QUOTES` (the default
+    leaves `'` alone before PHP 8.1), written as `ENT_` constants joined only by `|` (so `ENT_QUOTES & 0` is flagged). A
+    static `wp_kses()` policy must be plain literals: no concatenation (`'on' . 'click'`), no escape sequence, no computed
+    key (Codex pass 24). `max`/`min`/`implode` accept a literal array.
+    A policy containing an array literal anywhere (parenthesised, indexed) gets the same strict check; a heredoc or nowdoc
+    without interpolation is reported to the gate as a single-quoted literal of its text, so a `%s` in a `sprintf`
+    format is still seen (Codex pass 25).
+  - Assignment binds loosest and is read first: `$a = expr` prints `expr`; `+= -= *= /= %= **= <<= >>=` print numbers; `.=`,
+    `??=`, `&=`, `|=` and `^=` can print a string held in the variable, so they are never safe (Codex pass 18). An assignment is read first
+    only when its operator comes before the first `?` (`$s .= $c ? 'a' : 'b'` assigns the ternary); a `?` that comes
+    first makes the assignment part of a branch (`$c ? $raw : $n += 1`), so the ternary is read first (pass 19).
+  - Safe output is: a literal, an explicit list of output escapers (`esc_html`, `esc_attr`, `esc_url`, `esc_js`,
+    `wp_kses*`, `htmlspecialchars`, ... but not `esc_sql`, `esc_like`, `esc_url_raw`, `wp_json_encode`,
+    `do_shortcode`), core numeric and boolean calls listed one by one (`count`, `strlen`, `current_user_can`,
+    `is_user_logged_in`, ... but no `is_*` wildcard), numeric/boolean casts, and a few helpers judged by their
+    arguments: `trim`/`nl2br`/case wrappers of safe output, `number_format` with safe separators (they are printed),
+    `date`/`wp_date` with a literal format, `max`/`min` of safe operands, `implode` with a literal glue over
+    `array_map('esc_html', ...)`, and `sprintf` with a plain single-quoted format (no escapes, no `*`) whose
+    specifiers are mapped to their arguments the way PHP maps them.
+  - One evaluator judges everything: `unescaped_echo` only splits the comma-separated arguments and asks `safe_part` about
+    each, so ternary, comparison and concatenation precedence live in one place. A variable, property or constant
+    named `or`, `and`, `xor` or `instanceof` is a variable, and `++`/`--` keep strings (Codex pass 14).
+  - The keyword operators `and`, `or`, `xor` and `instanceof` are NOT treated as boolean results: `print` binds tighter than
+    they do (`print $x and true` prints `$x`) and a property can be spelled like one (`$o-> or`). `sprintf('%c', $n)`
+    turns a number into a character, so only a literal argument is safe there. A backtick string runs a shell command
+    and always counts as interpolating (Codex pass 15).
+  - Helper calls judged by their arguments are never safe with PHP 8 named arguments or a `...` spread, because
+    position decides what is printed. Also flagged on purpose: `match`, indexing a call result, `b'...'` literals.
+  - Its 404 fixtures run on every packaging run (`--self-test` runs them alone); a misjudged fixture fails the
+    package. They include `echo "$x"`, `echo "a" . $x`, `echo esc_html($a), "$x"` (flagged) and `echo 'literal'`,
+    `echo esc_html($x)` (not flagged), and every case Codex listed in passes 5 to 13. A planted file with three bad
+    echoes (`ECHO "<p>$x</p>"`, a multi-line `echo(`, a comma-separated pair) is flagged by `envato_gates`.
+  - The two plain-text email lines that print `esc_url_raw()` carry a justified `phpcs:ignore` (text/plain body).
+- Closure passes: passes 1 to 13 each returned Z23 OPEN or CLOSED and Z37 OPEN on a narrower case; each was fixed and
+  recorded here. Z23 has been CLOSED since pass 4. Passes 5 to 13 were each one more edge of the same gate.
+
+### Z37 closed to the stated bar by controller ruling (1 December 2026)
+
+Codex closure passes 1 to 28 each returned Z23 CLOSED (from pass 4) and Z37 OPEN on one more narrow case. On pass 28 the
+Master Controller (founder-delegated, CLAUDE.md rule 10) stopped the loop: the packager check is a home-grown regex lint,
+no pattern reading will satisfy an adversarial reviewer on every PHP output form, and the founder's ruling was one final
+round with a closure check limited to Z23 and Z37. Closure bar, all met on the merge commit:
+1. Z23 fixed with both test cases (the installer's draft is replaced; every user-made draft is kept; Codex CLOSED).
+2. The Z37 lint flags `echo "$x"`, `echo "a" . $x` and the other forms in its 416 fixtures, does not flag the listed
+   negatives, and all 416 fixtures pass.
+3. The property that matters holds: the gate (`envato_gates`, escaping on) over `plugin/theme2exsel-core` judges 157
+   printing statements and reports 0 unescaped dynamic output; `child/theme2exsel-child` has 0 printing statements, so 0.
+   An independent line grep (`echo|print|printf` lines holding a variable and no escaper or annotation) finds 1 line, a
+   multi-line ternary whose two branches are both escaped (`orders.php` 1330), so 0 real findings.
+4. `php -l` on all 14 PHP files, the fixtures, the packager, the fresh-site E2E and the full canary probe pass.
+
+Known limits of the lint (the bypass classes Codex named in passes 1 to 28, each fixed with a fixture, plus the classes
+that no reading of PHP by pattern can cover) and the follow-up (replace the lint with WPCS
+`WordPress.Security.EscapeOutput`) are in BACKLOG.md.
+
 ## Superseded: controller ruling, 1 December 2026 — split verdicts from round 11
 
 Ruling by the Master Controller session (founder-delegated, CLAUDE.md rule 10), after the plugin had no P1/P2 for

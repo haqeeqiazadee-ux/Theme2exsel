@@ -244,6 +244,36 @@ def main() -> int:
                 rep["https_only_blocks"] = counts
                 if not re.fullmatch(r"[1-9]\d*,[1-9]\d*", counts):
                     rep["fail"].append(f"demo product videos/documents not built by the theme: {counts}")
+                # Privacy page (Codex r12 Z23): setup may replace only the exact draft row WordPress's installer
+                # writes. Synthetic rows test theme2exsel_core_privacy_installer_fingerprint(): (1) the installer's
+                # row -> 1; kept (0): (2) the same draft made through a WordPress API (empty slug, floating GMT date),
+                # (3) installer row with the user's own text, (4) installer row edited later, (5) installer row under
+                # the user's own title, (6) an explicitly dated draft with the installer's slug, title and text but a
+                # different id. (7) A real draft made with wp_insert_post (default title and text, by the admin) is
+                # checked too, and its GMT date must be the floating zero date the fingerprint relies on.
+                rc, out = wp("eval", '$def = theme2exsel_core_default_privacy_content(); $home = untrailingslashit( get_option( "home" ) );'
+                             ' $base = array( "ID" => 3, "post_type" => "page", "post_status" => "draft", "guid" => $home . "/?page_id=3",'
+                             ' "post_title" => __( "Privacy Policy" ), "post_name" => __( "privacy-policy" ), "post_date_gmt" => "2026-01-05 10:00:00",'
+                             ' "post_modified_gmt" => "2026-01-05 10:00:00", "post_content" => $def );'
+                             ' $cases = array( array(), array( "post_name" => "", "post_date_gmt" => "0000-00-00 00:00:00" ),'
+                             ' array( "post_content" => "Our own privacy text, written by the shop." ), array( "post_modified_gmt" => "2026-01-05 11:00:00" ),'
+                             ' array( "post_title" => "Our privacy promise" ), array( "ID" => 58, "guid" => $home . "/?page_id=58" ) );'
+                             ' $r = array(); foreach ( $cases as $c ) { $r[] = theme2exsel_core_privacy_installer_fingerprint( new WP_Post( (object) array_merge( $base, $c ) ), $def ) ? 1 : 0; }'
+                             ' $admin = get_users( array( "orderby" => "ID", "order" => "ASC", "number" => 1 ) )[0];'
+                             ' $id = wp_insert_post( array( "post_type" => "page", "post_status" => "draft", "post_author" => $admin->ID, "post_title" => __( "Privacy Policy" ), "post_content" => $def ) );'
+                             ' $real = get_post( $id ); $r[] = theme2exsel_core_privacy_installer_fingerprint( $real, $def ) ? 1 : 0;'
+                             ' $floating = "0000-00-00 00:00:00" === $real->post_date_gmt ? "floating" : "dated"; wp_delete_post( $id, true );'
+                             ' echo ( "" !== $def ? "def" : "nodef" ) . ":" . implode( ",", $r ) . ":" . $floating;')
+                verdicts = out.strip().splitlines()[-1] if out.strip() else ""
+                rep["privacy_stub_cases"] = verdicts
+                if verdicts != "def:1,0,0,0,0,0,0:floating":
+                    rep["fail"].append(f"privacy stub test (expect def:1,0,0,0,0,0,0:floating): {verdicts}")
+                rc, out = wp("eval", '$p = get_post( (int) get_option( "wp_page_for_privacy_policy" ) );'
+                             ' echo ( $p && "publish" === $p->post_status && get_post_meta( $p->ID, "_t2xc_setup", true ) ) ? "replaced" : "kept";')
+                installer = out.strip().splitlines()[-1] if out.strip() else ""
+                rep["privacy_installer_draft"] = installer
+                if installer != "replaced":
+                    rep["fail"].append(f"fresh install: WordPress's own privacy draft was not replaced by setup: {installer}")
                 if not a.no_shots:
                     shots = a.work / "shots"
                     shots.mkdir(exist_ok=True)
