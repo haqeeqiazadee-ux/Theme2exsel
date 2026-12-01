@@ -1,0 +1,19 @@
+{
+  "identity": {
+    "store_name": "Demo Store",
+    "legal_name": "Demo Store Ltd",
+    "address": "1 Example Street\nExample Town\nEX1 2MP",
+    "country": "United Kingdom",
+    "company_no": "",
+    "vat_no": "",
+    "email": "hello@example.test",
+    "phone": "+44 20 0000 0000",
+    "whatsapp": "",
+    "support_hours": "Monday to Friday, 9:00 to 17:00"
+  },
+  "pricing": { "model": "public", "guest_checkout": true, "vat_field": true },
+  "store": { "country": "GB", "currency": "GBP", "tax": true, "tax_rate": 20, "tax_name": "VAT", "prices_include_tax": true },
+  "modules": { "consent": true, "shield": true, "seo": true, "invoices": true, "tracking": true, "enquiries": true, "pixels": false, "social_login": false, "assistant": false },
+  "theme": { "t2x_answer_kicker": "Everyday essentials" },
+  "demo": true
+}

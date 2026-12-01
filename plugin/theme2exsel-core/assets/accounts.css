@@ -1,0 +1,133 @@
+/* theme2exsel Core: social sign-in buttons and the account-page sign-in options panel. */
+
+.t2xc-sl {
+	display: grid;
+	gap: 10px;
+	margin: 18px 0 4px;
+}
+
+.t2xc-sl__or {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 0 0 4px;
+	color: #4b5563;
+	font-size: 13px;
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+}
+
+.t2xc-sl__or::before,
+.t2xc-sl__or::after {
+	content: "";
+	flex: 1;
+	height: 1px;
+	background: #e5e7eb;
+}
+
+.t2xc-sl__btn {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+	min-height: 44px;
+	padding: 0 16px;
+	border: 1px solid #d1d5db;
+	border-radius: 999px;
+	background: #ffffff;
+	color: #1f1f1f !important;
+	font-size: 15px;
+	font-weight: 600;
+	text-decoration: none !important;
+	transition: background-color 0.15s, box-shadow 0.15s;
+}
+
+.t2xc-sl__btn svg {
+	flex: 0 0 20px;
+	width: 20px;
+	height: 20px;
+}
+
+.t2xc-sl__btn:hover {
+	background: #f9fafb;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.t2xc-sl__btn:focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: 3px;
+}
+
+.t2xc-sl__btn--facebook {
+	border-color: #1877f2;
+	background: #1877f2;
+	color: #ffffff !important;
+}
+
+.t2xc-sl__btn--facebook:hover {
+	background: #166fe5;
+}
+
+.t2xc-sl__btn--amazon {
+	border-color: #fcd200;
+	background: #ffd814;
+	color: #0f1111 !important;
+}
+
+.t2xc-sl__btn--amazon:hover {
+	background: #f7ca00;
+}
+
+.t2xc-sl-panel {
+	margin: 24px 0;
+	padding: 16px 18px;
+	border: 1px solid #e5e7eb;
+	border-radius: 10px;
+}
+
+.t2xc-sl-panel h2 {
+	margin: 0 0 6px;
+	font-size: 18px;
+}
+
+.t2xc-sl-panel p {
+	margin: 0 0 10px;
+	color: #4b5563;
+	font-size: 14px;
+}
+
+.t2xc-sl-panel ul {
+	display: grid;
+	gap: 8px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.t2xc-sl-panel li {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px;
+	min-height: 40px;
+}
+
+.t2xc-sl-panel li svg {
+	flex: 0 0 20px;
+	width: 20px;
+	height: 20px;
+}
+
+.t2xc-sl-panel li span {
+	flex: 1;
+}
+
+.t2xc-sl-panel__facebook svg path {
+	fill: #1877f2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.t2xc-sl__btn {
+		transition: none;
+	}
+}

@@ -1,0 +1,500 @@
+{
+ "version": 1,
+ "departments": [
+  {
+   "slug": "kitchen-dining",
+   "name": "Kitchen & dining",
+   "description": "Cookware, tableware and storage for busy kitchens.",
+   "image": "images/dept-kitchen-dining.jpg"
+  },
+  {
+   "slug": "home-office",
+   "name": "Home office",
+   "description": "Desk, paper and lighting essentials for productive work.",
+   "image": "images/dept-home-office.jpg"
+  },
+  {
+   "slug": "garden-outdoor",
+   "name": "Garden & outdoor",
+   "description": "Planters, tools and outdoor living.",
+   "image": "images/dept-garden-outdoor.jpg"
+  },
+  {
+   "slug": "tools-hardware",
+   "name": "Tools & hardware",
+   "description": "Hand tools and fixings for trade and DIY.",
+   "image": "images/dept-tools-hardware.jpg"
+  },
+  {
+   "slug": "health-beauty",
+   "name": "Health & beauty",
+   "description": "Bathroom and personal care for every day.",
+   "image": "images/dept-health-beauty.jpg"
+  },
+  {
+   "slug": "sports-travel",
+   "name": "Sports & travel",
+   "description": "Bottles, bags and kit for active days.",
+   "image": "images/dept-sports-travel.jpg"
+  }
+ ],
+ "products": [
+  {
+   "sku": "T2X-DEMO-001",
+   "name": "Oakmere Stoneware Mug 350 ml, Slate Grey",
+   "brand": "Oakmere",
+   "department": "kitchen-dining",
+   "regular_price": "8.50",
+   "stock": 47,
+   "weight": "0.35",
+   "short": "<p>Stoneware Mug 350 ml, Slate Grey. Demo product: replace it with your own catalogue.</p>",
+   "description": "<p>Oakmere Stoneware Mug 350 ml, Slate Grey is part of the theme2exsel demo catalogue. Its picture is a drawing made for the demo, and the brand is fictional.</p><ul><li><strong>Material:</strong> Stoneware</li><li><strong>Capacity:</strong> 350 ml</li><li><strong>Colour:</strong> Slate grey</li></ul>",
+   "attributes": {
+    "Material": "Stoneware",
+    "Capacity": "350 ml",
+    "Colour": "Slate grey"
+   },
+   "images": [
+    "images/t2x-demo-001-1.jpg",
+    "images/t2x-demo-001-2.jpg"
+   ]
+  },
+  {
+   "sku": "T2X-DEMO-002",
+   "name": "Oakmere Glass Oil Bottle 500 ml with Pourer",
+   "brand": "Oakmere",
+   "department": "kitchen-dining",
+   "regular_price": "11.00",
+   "stock": 54,
+   "weight": "0.50",
+   "short": "<p>Glass Oil Bottle 500 ml with Pourer. Demo product: replace it with your own catalogue.</p>",
+   "description": "<p>Oakmere Glass Oil Bottle 500 ml with Pourer is part of the theme2exsel demo catalogue. Its picture is a drawing made for the demo, and the brand is fictional.</p><ul><li><strong>Material:</strong> Glass, stainless steel</li><li><strong>Capacity:</strong> 500 ml</li></ul>",
+   "attributes": {
+    "Material": "Glass, stainless steel",
+    "Capacity": "500 ml"
+   },
+   "images": [
+    "images/t2x-demo-002-1.jpg",
+    "images/t2x-demo-002-2.jpg"
+   ]
+  },
+  {
+   "sku": "T2X-DEMO-003",
+   "name": "Harbour & Pine Bamboo Storage Box with Lid, Medium",
+   "brand": "Harbour & Pine",
+   "department": "kitchen-dining",
+   "regular_price": "14.95",
+   "stock": 61,
+   "weight": "0.65",
+   "short": "<p>Bamboo Storage Box with Lid, Medium. Demo product: replace it with your own catalogue.</p>",
+   "description": "<p>Harbour & Pine Bamboo Storage Box with Lid, Medium is part of the theme2exsel demo catalogue. Its picture is a drawing made for the demo, and the brand is fictional.</p><ul><li><strong>Material:</strong> Bamboo</li><li><strong>Size:</strong> 24 x 16 x 10 cm</li></ul>",
+   "attributes": {
+    "Material": "Bamboo",
+    "Size": "24 x 16 x 10 cm"
+   },
+   "images": [
+    "images/t2x-demo-003-1.jpg",
+    "images/t2x-demo-003-2.jpg"
+   ]
+  },
+  {
+   "sku": "T2X-DEMO-004",
+   "name": "Harbour & Pine Enamel Saucepan 18 cm, Cream",
+   "brand": "Harbour & Pine",
+   "department": "kitchen-dining",
+   "regular_price": "24.00",
+   "stock": 68,
+   "weight": "0.80",
+   "short": "<p>Enamel Saucepan 18 cm, Cream. Demo product: replace it with your own catalogue.</p>",
+   "description": "<p>Harbour & Pine Enamel Saucepan 18 cm, Cream is part of the theme2exsel demo catalogue. Its picture is a drawing made for the demo, and the brand is fictional.</p><ul><li><strong>Material:</strong> Enamelled steel</li><li><strong>Diameter:</strong> 18 cm</li></ul>",
+   "attributes": {
+    "Material": "Enamelled steel",
+    "Diameter": "18 cm"
+   },
+   "images": [
+    "images/t2x-demo-004-1.jpg",
+    "images/t2x-demo-004-2.jpg"
+   ]
+  },
+  {
+   "sku": "T2X-DEMO-005",
+   "name": "Brightfold LED Desk Lamp with Dimmer, Matt Black",
+   "brand": "Brightfold",
+   "department": "home-office",
+   "regular_price": "32.00",
+   "stock": 75,
+   "weight": "0.20",
+   "short": "<p>LED Desk Lamp with Dimmer, Matt Black. Demo product: replace it with your own catalogue.</p>",
+   "description": "<p>Brightfold LED Desk Lamp with Dimmer, Matt Black is part of the theme2exsel demo catalogue. Its picture is a drawing made for the demo, and the brand is fictional.</p><ul><li><strong>Power:</strong> 8 W LED</li><li><strong>Colour:</strong> Matt black</li></ul>",
+   "attributes": {
+    "Power": "8 W LED",
+    "Colour": "Matt black"
+   },
+   "images": [
+    "images/t2x-demo-005-1.jpg",
+    "images/t2x-demo-005-2.jpg"
+   ]
+  },
+  {
+   "sku": "T2X-DEMO-006",
+   "name": "Brightfold A5 Hardback Notebook, Dot Grid, Navy",
+   "brand": "Brightfold",
+   "department": "home-office",
+   "regular_price": "9.25",
+   "stock": 82,
+   "weight": "0.35",
+   "short": "<p>A5 Hardback Notebook, Dot Grid, Navy. Demo product: replace it with your own catalogue.</p>",
+   "description": "<p>Brightfold A5 Hardback Notebook, Dot Grid, Navy is part of the theme2exsel demo catalogue. Its picture is a drawing made for the demo, and the brand is fictional.</p><ul><li><strong>Pages:</strong> 192</li><li><strong>Paper:</strong> 100 gsm</li></ul>",
+   "attributes": {
+    "Pages": "192",
+    "Paper": "100 gsm"
+   },
+   "images": [
+    "images/t2x-demo-006-1.jpg",
+    "images/t2x-demo-006-2.jpg"
+   ]
+  },
+  {
+   "sku": "T2X-DEMO-007",
+   "name": "Kestrel Works Desk Organiser with Five Compartments",
+   "brand": "Kestrel Works",
+   "department": "home-office",
+   "regular_price": "18.50",
+   "stock": 89,
+   "weight": "0.50",
+   "short": "<p>Desk Organiser with Five Compartments. Demo product: replace it with your own catalogue.</p>",
+   "description": "<p>Kestrel Works Desk Organiser with Five Compartments is part of the theme2exsel demo catalogue. Its picture is a drawing made for the demo, and the brand is fictional.</p><ul><li><strong>Material:</strong> Recycled plastic</li><li><strong>Colour:</strong> Light grey</li></ul>",
+   "attributes": {
+    "Material": "Recycled plastic",
+    "Colour": "Light grey"
+   },
+   "images": [
+    "images/t2x-demo-007-1.jpg",
+    "images/t2x-demo-007-2.jpg"
+   ]
+  },
+  {
+   "sku": "T2X-DEMO-008",
+   "name": "Kestrel Works Ceramic Pen Pot, Sage",
+   "brand": "Kestrel Works",
+   "department": "home-office",
+   "regular_price": "7.80",
+   "stock": 96,
+   "weight": "0.65",
+   "short": "<p>Ceramic Pen Pot, Sage. Demo product: replace it with your own catalogue.</p>",
+   "description": "<p>Kestrel Works Ceramic Pen Pot, Sage is part of the theme2exsel demo catalogue. Its picture is a drawing made for the demo, and the brand is fictional.</p><ul><li><strong>Material:</strong> Ceramic</li><li><strong>Height:</strong> 10 cm</li></ul>",
+   "attributes": {
+    "Material": "Ceramic",
+    "Height": "10 cm"
+   },
+   "images": [
+    "images/t2x-demo-008-1.jpg",
+    "images/t2x-demo-008-2.jpg"
+   ]
+  },
+  {
+   "sku": "T2X-DEMO-009",
+   "name": "Greenhollow Terracotta Plant Pot 20 cm",
+   "brand": "Greenhollow",
+   "department": "garden-outdoor",
+   "regular_price": "12.00",
+   "stock": 43,
+   "weight": "0.80",
+   "short": "<p>Terracotta Plant Pot 20 cm. Demo product: replace it with your own catalogue.</p>",
+   "description": "<p>Greenhollow Terracotta Plant Pot 20 cm is part of the theme2exsel demo catalogue. Its picture is a drawing made for the demo, and the brand is fictional.</p><ul><li><strong>Material:</strong> Terracotta</li><li><strong>Diameter:</strong> 20 cm</li></ul>",
+   "attributes": {
+    "Material": "Terracotta",
+    "Diameter": "20 cm"
+   },
+   "images": [
+    "images/t2x-demo-009-1.jpg",
+    "images/t2x-demo-009-2.jpg"
+   ]
+  },
+  {
+   "sku": "T2X-DEMO-010",
+   "name": "Greenhollow Galvanised Watering Can 5 L",
+   "brand": "Greenhollow",
+   "department": "garden-outdoor",
+   "regular_price": "27.50",
+   "stock": 50,
+   "weight": "0.20",
+   "short": "<p>Galvanised Watering Can 5 L. Demo product: replace it with your own catalogue.</p>",
+   "description": "<p>Greenhollow Galvanised Watering Can 5 L is part of the theme2exsel demo catalogue. Its picture is a drawing made for the demo, and the brand is fictional.</p><ul><li><strong>Material:</strong> Galvanised steel</li><li><strong>Capacity:</strong> 5 litres</li></ul>",
+   "attributes": {
+    "Material": "Galvanised steel",
+    "Capacity": "5 litres"
+   },
+   "images": [
+    "images/t2x-demo-010-1.jpg",
+    "images/t2x-demo-010-2.jpg"
+   ]
+  },
+  {
+   "sku": "T2X-DEMO-011",
+   "name": "Greenhollow Solar Garden Lantern, Warm White",
+   "brand": "Greenhollow",
+   "department": "garden-outdoor",
+   "regular_price": "19.95",
+   "stock": 57,
+   "weight": "0.35",
+   "short": "<p>Solar Garden Lantern, Warm White. Demo product: replace it with your own catalogue.</p>",
+   "description": "<p>Greenhollow Solar Garden Lantern, Warm White is part of the theme2exsel demo catalogue. Its picture is a drawing made for the demo, and the brand is fictional.</p><ul><li><strong>Power:</strong> Solar, 600 mAh</li><li><strong>Light:</strong> Warm white</li></ul>",
+   "attributes": {
+    "Power": "Solar, 600 mAh",
+    "Light": "Warm white"
+   },
+   "images": [
+    "images/t2x-demo-011-1.jpg",
+    "images/t2x-demo-011-2.jpg"
+   ]
+  },
+  {
+   "sku": "T2X-DEMO-012",
+   "name": "Greenhollow Reusable Garden Waste Bag 120 L",
+   "brand": "Greenhollow",
+   "department": "garden-outdoor",
+   "regular_price": "9.99",
+   "stock": 64,
+   "weight": "0.50",
+   "short": "<p>Reusable Garden Waste Bag 120 L. Demo product: replace it with your own catalogue.</p>",
+   "description": "<p>Greenhollow Reusable Garden Waste Bag 120 L is part of the theme2exsel demo catalogue. Its picture is a drawing made for the demo, and the brand is fictional.</p><ul><li><strong>Material:</strong> Woven polypropylene</li><li><strong>Capacity:</strong> 120 litres</li></ul>",
+   "attributes": {
+    "Material": "Woven polypropylene",
+    "Capacity": "120 litres"
+   },
+   "images": [
+    "images/t2x-demo-012-1.jpg",
+    "images/t2x-demo-012-2.jpg"
+   ]
+  },
+  {
+   "sku": "T2X-DEMO-013",
+   "name": "Kestrel Works Claw Hammer 16 oz with Fibreglass Handle",
+   "brand": "Kestrel Works",
+   "department": "tools-hardware",
+   "regular_price": "15.50",
+   "stock": 71,
+   "weight": "0.65",
+   "short": "<p>Claw Hammer 16 oz with Fibreglass Handle. Demo product: replace it with your own catalogue.</p>",
+   "description": "<p>Kestrel Works Claw Hammer 16 oz with Fibreglass Handle is part of the theme2exsel demo catalogue. Its picture is a drawing made for the demo, and the brand is fictional.</p><ul><li><strong>Head weight:</strong> 16 oz</li><li><strong>Handle:</strong> Fibreglass</li></ul>",
+   "attributes": {
+    "Head weight": "16 oz",
+    "Handle": "Fibreglass"
+   },
+   "images": [
+    "images/t2x-demo-013-1.jpg",
+    "images/t2x-demo-013-2.jpg"
+   ]
+  },
+  {
+   "sku": "T2X-DEMO-014",
+   "name": "Kestrel Works Assorted Wood Screws, 200 Pieces",
+   "brand": "Kestrel Works",
+   "department": "tools-hardware",
+   "regular_price": "8.40",
+   "stock": 78,
+   "weight": "0.80",
+   "short": "<p>Assorted Wood Screws, 200 Pieces. Demo product: replace it with your own catalogue.</p>",
+   "description": "<p>Kestrel Works Assorted Wood Screws, 200 Pieces is part of the theme2exsel demo catalogue. Its picture is a drawing made for the demo, and the brand is fictional.</p><ul><li><strong>Material:</strong> Zinc-plated steel</li><li><strong>Pieces:</strong> 200</li></ul>",
+   "attributes": {
+    "Material": "Zinc-plated steel",
+    "Pieces": "200"
+   },
+   "images": [
+    "images/t2x-demo-014-1.jpg",
+    "images/t2x-demo-014-2.jpg"
+   ]
+  },
+  {
+   "sku": "T2X-DEMO-015",
+   "name": "Kestrel Works Steel Tape Measure 5 m",
+   "brand": "Kestrel Works",
+   "department": "tools-hardware",
+   "regular_price": "7.25",
+   "stock": 85,
+   "weight": "0.20",
+   "short": "<p>Steel Tape Measure 5 m. Demo product: replace it with your own catalogue.</p>",
+   "description": "<p>Kestrel Works Steel Tape Measure 5 m is part of the theme2exsel demo catalogue. Its picture is a drawing made for the demo, and the brand is fictional.</p><ul><li><strong>Length:</strong> 5 m</li><li><strong>Blade:</strong> 19 mm</li></ul>",
+   "attributes": {
+    "Length": "5 m",
+    "Blade": "19 mm"
+   },
+   "images": [
+    "images/t2x-demo-015-1.jpg",
+    "images/t2x-demo-015-2.jpg"
+   ]
+  },
+  {
+   "sku": "T2X-DEMO-016",
+   "name": "Kestrel Works Canvas Tool Bag 16 in",
+   "brand": "Kestrel Works",
+   "department": "tools-hardware",
+   "regular_price": "29.00",
+   "stock": 92,
+   "weight": "0.35",
+   "short": "<p>Canvas Tool Bag 16 in. Demo product: replace it with your own catalogue.</p>",
+   "description": "<p>Kestrel Works Canvas Tool Bag 16 in is part of the theme2exsel demo catalogue. Its picture is a drawing made for the demo, and the brand is fictional.</p><ul><li><strong>Material:</strong> Waxed canvas</li><li><strong>Pockets:</strong> 12</li></ul>",
+   "attributes": {
+    "Material": "Waxed canvas",
+    "Pockets": "12"
+   },
+   "images": [
+    "images/t2x-demo-016-1.jpg",
+    "images/t2x-demo-016-2.jpg"
+   ]
+  },
+  {
+   "sku": "T2X-DEMO-017",
+   "name": "Lumen & Co Hand Wash 500 ml, Cedar and Bergamot",
+   "brand": "Lumen & Co",
+   "department": "health-beauty",
+   "regular_price": "6.95",
+   "stock": 99,
+   "weight": "0.50",
+   "short": "<p>Hand Wash 500 ml, Cedar and Bergamot. Demo product: replace it with your own catalogue.</p>",
+   "description": "<p>Lumen & Co Hand Wash 500 ml, Cedar and Bergamot is part of the theme2exsel demo catalogue. Its picture is a drawing made for the demo, and the brand is fictional.</p><ul><li><strong>Volume:</strong> 500 ml</li><li><strong>Scent:</strong> Cedar and bergamot</li></ul>",
+   "attributes": {
+    "Volume": "500 ml",
+    "Scent": "Cedar and bergamot"
+   },
+   "images": [
+    "images/t2x-demo-017-1.jpg",
+    "images/t2x-demo-017-2.jpg"
+   ]
+  },
+  {
+   "sku": "T2X-DEMO-018",
+   "name": "Lumen & Co Body Lotion 300 ml, Unscented",
+   "brand": "Lumen & Co",
+   "department": "health-beauty",
+   "regular_price": "8.90",
+   "stock": 46,
+   "weight": "0.65",
+   "short": "<p>Body Lotion 300 ml, Unscented. Demo product: replace it with your own catalogue.</p>",
+   "description": "<p>Lumen & Co Body Lotion 300 ml, Unscented is part of the theme2exsel demo catalogue. Its picture is a drawing made for the demo, and the brand is fictional.</p><ul><li><strong>Volume:</strong> 300 ml</li><li><strong>Skin type:</strong> All</li></ul>",
+   "attributes": {
+    "Volume": "300 ml",
+    "Skin type": "All"
+   },
+   "images": [
+    "images/t2x-demo-018-1.jpg",
+    "images/t2x-demo-018-2.jpg"
+   ]
+  },
+  {
+   "sku": "T2X-DEMO-019",
+   "name": "Lumen & Co Cotton Face Cloths, Set of Three",
+   "brand": "Lumen & Co",
+   "department": "health-beauty",
+   "regular_price": "10.50",
+   "stock": 53,
+   "weight": "0.80",
+   "short": "<p>Cotton Face Cloths, Set of Three. Demo product: replace it with your own catalogue.</p>",
+   "description": "<p>Lumen & Co Cotton Face Cloths, Set of Three is part of the theme2exsel demo catalogue. Its picture is a drawing made for the demo, and the brand is fictional.</p><ul><li><strong>Material:</strong> Organic cotton</li><li><strong>Size:</strong> 30 x 30 cm</li></ul>",
+   "attributes": {
+    "Material": "Organic cotton",
+    "Size": "30 x 30 cm"
+   },
+   "images": [
+    "images/t2x-demo-019-1.jpg",
+    "images/t2x-demo-019-2.jpg"
+   ]
+  },
+  {
+   "sku": "T2X-DEMO-020",
+   "name": "Lumen & Co Bamboo Toothbrush Holder",
+   "brand": "Lumen & Co",
+   "department": "health-beauty",
+   "regular_price": "5.40",
+   "stock": 60,
+   "weight": "0.20",
+   "short": "<p>Bamboo Toothbrush Holder. Demo product: replace it with your own catalogue.</p>",
+   "description": "<p>Lumen & Co Bamboo Toothbrush Holder is part of the theme2exsel demo catalogue. Its picture is a drawing made for the demo, and the brand is fictional.</p><ul><li><strong>Material:</strong> Bamboo</li><li><strong>Height:</strong> 11 cm</li></ul>",
+   "attributes": {
+    "Material": "Bamboo",
+    "Height": "11 cm"
+   },
+   "images": [
+    "images/t2x-demo-020-1.jpg",
+    "images/t2x-demo-020-2.jpg"
+   ]
+  },
+  {
+   "sku": "T2X-DEMO-021",
+   "name": "Northwake Insulated Water Bottle 750 ml, Teal",
+   "brand": "Northwake",
+   "department": "sports-travel",
+   "regular_price": "18.00",
+   "stock": 67,
+   "weight": "0.35",
+   "short": "<p>Insulated Water Bottle 750 ml, Teal. Demo product: replace it with your own catalogue.</p>",
+   "description": "<p>Northwake Insulated Water Bottle 750 ml, Teal is part of the theme2exsel demo catalogue. Its picture is a drawing made for the demo, and the brand is fictional.</p><ul><li><strong>Capacity:</strong> 750 ml</li><li><strong>Keeps cold:</strong> 24 hours</li></ul>",
+   "attributes": {
+    "Capacity": "750 ml",
+    "Keeps cold": "24 hours"
+   },
+   "images": [
+    "images/t2x-demo-021-1.jpg",
+    "images/t2x-demo-021-2.jpg"
+   ]
+  },
+  {
+   "sku": "T2X-DEMO-022",
+   "name": "Northwake Packable Daypack 20 L, Charcoal",
+   "brand": "Northwake",
+   "department": "sports-travel",
+   "regular_price": "26.00",
+   "stock": 74,
+   "weight": "0.50",
+   "short": "<p>Packable Daypack 20 L, Charcoal. Demo product: replace it with your own catalogue.</p>",
+   "description": "<p>Northwake Packable Daypack 20 L, Charcoal is part of the theme2exsel demo catalogue. Its picture is a drawing made for the demo, and the brand is fictional.</p><ul><li><strong>Capacity:</strong> 20 litres</li><li><strong>Weight:</strong> 220 g</li></ul>",
+   "attributes": {
+    "Capacity": "20 litres",
+    "Weight": "220 g"
+   },
+   "images": [
+    "images/t2x-demo-022-1.jpg",
+    "images/t2x-demo-022-2.jpg"
+   ]
+  },
+  {
+   "sku": "T2X-DEMO-023",
+   "name": "Northwake Travel Packing Cubes, Set of Three",
+   "brand": "Northwake",
+   "department": "sports-travel",
+   "regular_price": "21.50",
+   "stock": 81,
+   "weight": "0.65",
+   "short": "<p>Travel Packing Cubes, Set of Three. Demo product: replace it with your own catalogue.</p>",
+   "description": "<p>Northwake Travel Packing Cubes, Set of Three is part of the theme2exsel demo catalogue. Its picture is a drawing made for the demo, and the brand is fictional.</p><ul><li><strong>Material:</strong> Recycled polyester</li><li><strong>Pieces:</strong> 3</li></ul>",
+   "attributes": {
+    "Material": "Recycled polyester",
+    "Pieces": "3"
+   },
+   "images": [
+    "images/t2x-demo-023-1.jpg",
+    "images/t2x-demo-023-2.jpg"
+   ]
+  },
+  {
+   "sku": "T2X-DEMO-024",
+   "name": "Northwake Enamel Camping Mug 300 ml",
+   "brand": "Northwake",
+   "department": "sports-travel",
+   "regular_price": "9.00",
+   "stock": 88,
+   "weight": "0.80",
+   "short": "<p>Enamel Camping Mug 300 ml. Demo product: replace it with your own catalogue.</p>",
+   "description": "<p>Northwake Enamel Camping Mug 300 ml is part of the theme2exsel demo catalogue. Its picture is a drawing made for the demo, and the brand is fictional.</p><ul><li><strong>Material:</strong> Enamelled steel</li><li><strong>Capacity:</strong> 300 ml</li></ul>",
+   "attributes": {
+    "Material": "Enamelled steel",
+    "Capacity": "300 ml"
+   },
+   "images": [
+    "images/t2x-demo-024-1.jpg",
+    "images/t2x-demo-024-2.jpg"
+   ]
+  }
+ ]
+}

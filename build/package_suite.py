@@ -1,0 +1,217 @@
+"""Package the theme2exsel suite for sale (ThemeForest) and for install on any WordPress site.
+
+Inputs
+  --theme   canonical theme folder (default: the amazon-dropship-scoring worktree copy)
+  plugin/theme2exsel-core, child/theme2exsel-child, docs/documentation, licensing/ in this repo
+Outputs (dist/, git-ignored)
+  theme2exsel.zip, theme2exsel-child.zip, theme2exsel-core.zip   installable zips
+  theme2exsel-envato-<version>.zip                                   the ThemeForest main file
+  package_report.json                                                static checks + file lists
+
+Packaging rules
+  * Theme: drops tests/, docs/, build leftovers, *.bak*, and the files that only serve the founder's own
+    stores (EXCLUDE_FROM_THEME). Relocates inc/seo.php and inc/checkout-fields.php into the plugin
+    (includes/theme-seo.php, includes/theme-checkout-fields.php) when the theme loads them conditionally,
+    which keeps search/structured data and VAT-number capture in plugin territory as Envato requires.
+  * The plugin zip is bundled inside the theme at plugins/theme2exsel-core.zip for one-click install.
+  * Static checks fail the build (exit 1) on: php -l errors, brand strings outside comments, wrong
+    text domain, forbidden functions, missing licence headers. Warnings are listed, not fatal.
+
+Prints one receipt line.
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import zipfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DEFAULT_THEME = Path("S:/q/t2x-envato/roadmap/phase2/amazon_own/theme2exsel")
+PHP = Path("C:/Users/PC/AppData/Local/Microsoft/WinGet/Packages/PHP.PHP.8.3_Microsoft.Winget.Source_8wekyb3d8bbwe/php.exe")
+
+EXCLUDE_DIRS = {"tests", "docs", "node_modules", ".git", "__pycache__", ".github"}
+EXCLUDE_FROM_THEME = {
+    "inc/legal-review-notices.php",   # founder-store legal notices (named company); not loaded by the theme
+    "inc/locale-registry.php",        # founder-store locale registry (loaded only if present)
+    "inc/dmcc-tests.php",             # self-tests
+    "page-uk.php",                    # founder-store locale landing page
+    "manifest.json",                  # internal build manifest (hashes go stale after packaging)
+    "assets/img/exsel-site-icon.png",  # founder-store icon, unused by the theme
+}
+RELOCATE = {
+    "inc/seo.php": "includes/theme-seo.php",
+    "inc/checkout-fields.php": "includes/theme-checkout-fields.php",
+}
+BRAND = re.compile(r"(?<![0-9a-z_])(?:exsel(?!\.ai/)|envision|fairfields?)(?![0-9a-z_])", re.I)
+BRAND_ALLOWED_FILES = {"style.css", "readme.txt", "theme2exsel-core.php", "LICENSE", "CHANGELOG.md"}
+FORBIDDEN = re.compile(r"\b(eval|base64_decode|create_function|assert)\s*\(|\bextract\s*\(\s*\$_")
+TEXTDOMAIN_CALL = re.compile(r"\b(?:__|_e|esc_html__|esc_html_e|esc_attr__|esc_attr_e|_x|_ex|_n|_nx|esc_html_x|esc_attr_x)\s*\((.*?)\)\s*[;,).]", re.S)
+
+
+def strip_comments(src: str, kind: str) -> str:
+    """Remove comments so brand checks look at code and strings only."""
+    if kind in {"css", "js", "php"}:
+        src = re.sub(r"/\*.*?\*/", lambda m: "\n" * m.group(0).count("\n"), src, flags=re.S)
+    if kind in {"js", "php"}:
+        src = re.sub(r"(?m)(?<![:\"'])//[^\n]*", " ", src)
+    if kind == "php":
+        src = re.sub(r"(?m)^\s*#[^\n]*", " ", src)
+    return src
+
+
+def copy_tree(src: Path, dst: Path, exclude_rel: set[str] | None = None) -> list[str]:
+    files = []
+    for p in sorted(src.rglob("*")):
+        rel = p.relative_to(src).as_posix()
+        parts = set(rel.split("/"))
+        if parts & EXCLUDE_DIRS or ".bak" in p.name or p.name.endswith((".disabled", ".orig", ".log")):
+            continue
+        if exclude_rel and rel in exclude_rel:
+            continue
+        if p.is_dir():
+            continue
+        out = dst / rel
+        out.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(p, out)
+        files.append(rel)
+    return files
+
+
+def zip_dir(folder: Path, zpath: Path, top: str) -> str:
+    with zipfile.ZipFile(zpath, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
+        for p in sorted(folder.rglob("*")):
+            if p.is_file():
+                z.write(p, f"{top}/{p.relative_to(folder).as_posix()}")
+    return hashlib.sha256(zpath.read_bytes()).hexdigest()
+
+
+def theme_version(style: Path) -> str:
+    m = re.search(r"(?m)^\s*Version:\s*(\S+)", style.read_text(encoding="utf-8", errors="replace"))
+    return m.group(1) if m else "0.0.0"
+
+
+def checks(folder: Path, domain: str, label: str, report: dict) -> None:
+    errs, warns = report["errors"], report["warnings"]
+    for p in sorted(folder.rglob("*")):
+        if not p.is_file():
+            continue
+        rel = f"{label}/{p.relative_to(folder).as_posix()}"
+        ext = p.suffix.lower().lstrip(".")
+        if ext not in {"php", "css", "js", "txt", "json", "html", "md"}:
+            continue
+        text = p.read_text(encoding="utf-8", errors="replace")
+        if ext == "php":
+            r = subprocess.run([str(PHP), "-l", str(p)], capture_output=True)
+            if r.returncode != 0:
+                errs.append(f"php -l: {rel}: {r.stdout.decode('utf-8', 'replace').strip()[:200]}")
+            if not text.lstrip().startswith("<?php"):
+                warns.append(f"no opening <?php tag first: {rel}")
+            if "defined( 'ABSPATH' )" not in text and "WP_UNINSTALL_PLUGIN" not in text and p.parent.name not in {"woocommerce", "template-parts", "languages"} and p.name not in {"index.php"}:
+                if not re.search(r"get_header\(|get_footer\(|get_template_part\(", text):
+                    warns.append(f"no ABSPATH guard: {rel}")
+            if FORBIDDEN.search(strip_comments(text, "php")):
+                errs.append(f"forbidden function: {rel}")
+            for m in TEXTDOMAIN_CALL.finditer(text):
+                args = m.group(1)
+                doms = re.findall(r"['\"]([a-z0-9-]+)['\"]\s*$", args.strip())
+                if doms and doms[-1] not in {domain, "woocommerce", "default"} and "theme2exsel" in doms[-1]:
+                    errs.append(f"text domain {doms[-1]!r} in {rel}")
+        if p.name in BRAND_ALLOWED_FILES or ext in {"md", "txt"} and p.name != "readme.txt":
+            continue
+        code = strip_comments(text, ext if ext in {"php", "css", "js"} else "none")
+        # Legacy CSS class kept styled so content saved by theme 1.x keeps its look (renamed t2x-surface in 2.0).
+        code = code.replace("is-style-exsel-surface", "is-style-legacy-surface")
+        for m in BRAND.finditer(code):
+            line = code[: m.start()].count("\n") + 1
+            errs.append(f"brand string {m.group(0)!r}: {rel}:{line}")
+            break
+        if BRAND.search(text) and not BRAND.search(code):
+            warns.append(f"brand word in comments only: {rel}")
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("--theme", type=Path, default=DEFAULT_THEME)
+    ap.add_argument("--out", type=Path, default=ROOT / "dist")
+    a = ap.parse_args()
+
+    report: dict = {"errors": [], "warnings": [], "relocated": [], "excluded": sorted(EXCLUDE_FROM_THEME)}
+    out = a.out
+    if out.exists():
+        shutil.rmtree(out)
+    out.mkdir(parents=True)
+    work = Path(tempfile.mkdtemp(prefix="t2x-pkg-"))
+    try:
+        theme_dst = work / "theme2exsel"
+        plugin_dst = work / "theme2exsel-core"
+        child_dst = work / "theme2exsel-child"
+        report["theme_files"] = len(copy_tree(a.theme, theme_dst, EXCLUDE_FROM_THEME))
+        report["plugin_files"] = len(copy_tree(ROOT / "plugin" / "theme2exsel-core", plugin_dst))
+        report["child_files"] = len(copy_tree(ROOT / "child" / "theme2exsel-child", child_dst))
+
+        # Sale-package overrides (e.g. screenshot.png rendered from the demo store by build/shots.py).
+        overrides = ROOT / "theme-overrides"
+        if overrides.exists():
+            report["overrides"] = copy_tree(overrides, theme_dst)
+        functions = (theme_dst / "functions.php").read_text(encoding="utf-8")
+        for src_rel, dst_rel in RELOCATE.items():
+            src = theme_dst / src_rel
+            # The theme must load the file only when present and not already loaded by the plugin: the file is
+            # listed in functions.php's sentinel map, which is guarded by function_exists() and file_exists().
+            conditional = (f"'{src_rel}'" in functions and "function_exists( $theme2exsel_sentinel )" in functions
+                           and "file_exists( THEME2EXSEL_DIR . '/' . $theme2exsel_file )" in functions)
+            if src.exists() and conditional:
+                (plugin_dst / dst_rel).parent.mkdir(parents=True, exist_ok=True)
+                body = src.read_text(encoding="utf-8").replace("'theme2exsel'", "'theme2exsel-core'")
+                (plugin_dst / dst_rel).write_text(body, encoding="utf-8", newline="\n")
+                src.unlink()
+                report["relocated"].append(f"{src_rel} -> plugin/{dst_rel}")
+            elif src.exists():
+                report["warnings"].append(f"not relocated (theme loads {src_rel} unconditionally): stays in theme")
+
+        version = theme_version(theme_dst / "style.css")
+        report["version"] = version
+        checks(theme_dst, "theme2exsel", "theme", report)
+        checks(plugin_dst, "theme2exsel-core", "plugin", report)
+        checks(child_dst, "theme2exsel-child", "child", report)
+
+        hashes = {}
+        hashes["theme2exsel-core.zip"] = zip_dir(plugin_dst, out / "theme2exsel-core.zip", "theme2exsel-core")
+        (theme_dst / "plugins").mkdir(exist_ok=True)
+        shutil.copy2(out / "theme2exsel-core.zip", theme_dst / "plugins" / "theme2exsel-core.zip")
+        hashes["theme2exsel.zip"] = zip_dir(theme_dst, out / "theme2exsel.zip", "theme2exsel")
+        hashes["theme2exsel-child.zip"] = zip_dir(child_dst, out / "theme2exsel-child.zip", "theme2exsel-child")
+
+        bundle = out / f"theme2exsel-envato-{version}.zip"
+        with zipfile.ZipFile(bundle, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
+            z.write(out / "theme2exsel.zip", "theme2exsel/Theme/theme2exsel.zip")
+            z.write(out / "theme2exsel-child.zip", "theme2exsel/Theme/theme2exsel-child.zip")
+            z.write(out / "theme2exsel-core.zip", "theme2exsel/Plugins/theme2exsel-core.zip")
+            for sub, arc in (("docs/documentation", "Documentation"), ("licensing", "Licensing"), ("demo", "Demo")):
+                base = ROOT / sub
+                if base.exists():
+                    for p in sorted(base.rglob("*")):
+                        if p.is_file():
+                            z.write(p, f"theme2exsel/{arc}/{p.relative_to(base).as_posix()}")
+                else:
+                    report["warnings"].append(f"missing {sub}/ (bundle has no {arc} folder)")
+        hashes[bundle.name] = hashlib.sha256(bundle.read_bytes()).hexdigest()
+        report["zips"] = {k: {"sha256": v, "bytes": (out / k).stat().st_size} for k, v in hashes.items()}
+    finally:
+        shutil.rmtree(work, ignore_errors=True)
+
+    (out / "package_report.json").write_text(json.dumps(report, indent=1), encoding="utf-8", newline="\n")
+    status = "FAIL" if report["errors"] else "PASS"
+    print(json.dumps({"status": status, "version": report.get("version"), "errors": len(report["errors"]), "warnings": len(report["warnings"]), "relocated": len(report["relocated"]), "report": str(out / "package_report.json")}))
+    return 1 if report["errors"] else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

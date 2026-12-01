@@ -1,0 +1,56 @@
+/*
+ * theme2exsel Core: external shopping assistant. Additions to the theme's help panel (.as) and its search form,
+ * built on the theme's custom properties.
+ */
+.t2xc-ans { white-space: pre-wrap; }
+.t2xc-ref,
+.t2xc-src { margin-left: 4px; font-size: var(--fs-0); }
+.t2xc-wait { font-style: italic; }
+.t2xc-cards { list-style: none; margin: 0 0 var(--s-2); padding: 0; }
+.t2xc-cards li { border-top: 1px solid var(--div); padding: 8px 0; }
+.as a.t2xc-card { display: flex; gap: 10px; align-items: center; color: var(--ink); text-decoration: none; }
+.t2xc-card img { flex: 0 0 56px; width: 56px; height: 56px; object-fit: contain; background: #fff; border: 1px solid var(--div); border-radius: var(--r-s); }
+.t2xc-card__t { min-width: 0; }
+.t2xc-card__t b { display: block; overflow-wrap: anywhere; }
+.t2xc-card__t small { display: block; color: var(--muted-aa); }
+.t2xc-acts { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 6px; }
+.t2xc-acts input { width: 72px; min-height: 40px; border: 1.5px solid var(--line-strong); border-radius: var(--r-s); padding: 0 8px; font: inherit; font-size: 16px; color: var(--ink); background: var(--surface); }
+.t2xc-as .btn,
+.as__row .t2xc-cam { width: auto; min-height: 40px; padding: 0 12px; }
+.as__row .t2xc-cam,
+.as__row .t2xc-mic { flex: 0 0 auto; width: auto; min-height: var(--tap); padding: 0 12px; }
+.as__row .t2xc-mic[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+.t2xc-clear { margin-left: 12px; padding: 0; border: 0; background: none; color: var(--link); font: inherit; text-decoration: underline; cursor: pointer; }
+.hd__search button.t2xc-ask { flex: 0 0 auto; width: auto; padding: 0 12px; border-left: 1px solid var(--line); background: #fff; color: var(--link); font: 700 var(--fs-0)/1 var(--body); white-space: nowrap; }
+.hd__search button.t2xc-ask:hover { background: #fff; text-decoration: underline; }
+
+/* With Photo and Speak beside Ask, the question box keeps the full width of the panel and the buttons sit under it. */
+.as.t2xc-on .as__row { flex-wrap: wrap; }
+.as.t2xc-on .as__row input { flex: 1 1 100%; }
+.as.t2xc-on .as__row .btn { flex: 1 1 auto; }
+
+/* The search page's answer card. */
+.t2xc-sa { margin: 0 0 var(--s-4); padding: var(--s-3) var(--s-4); border: 1px solid var(--line); border-left: 4px solid var(--link); border-radius: var(--r); background: var(--surface); }
+.t2xc-sa p { margin: 0 0 var(--s-2); }
+.t2xc-sa .btn { width: auto; min-height: 40px; padding: 0 12px; }
+.t2xc-sa__l { list-style: none; margin: 0 0 var(--s-2); padding: 0; }
+.t2xc-sa__l li { padding: 2px 0; }
+
+/*
+ * The panel with the assistant in it: every part keeps its height, the answers get the room, and the panel itself
+ * scrolls when the window is too short. Never taller than the room above its bottom offset, so the head and its close
+ * button stay on screen; the phone bottom sheet keeps the theme's 85vh.
+ */
+.as.t2xc-on { max-height: min(78vh, 680px, calc(100vh - 88px)); overflow-y: auto; overscroll-behavior: contain; }
+@media (max-width: 1099px) {
+	body:has(.sticky) .as.t2xc-on { max-height: min(78vh, 680px, calc(100vh - var(--bar-h) - 88px)); }
+}
+@media (max-width: 767px) {
+	.as.t2xc-on,
+	body:has(.sticky) .as.t2xc-on { max-height: 85vh; }
+}
+.as.t2xc-on > * { flex-shrink: 0; }
+.as.t2xc-on .as__head { position: sticky; top: 0; z-index: 1; background: var(--surface); }
+.as.t2xc-on .as__disc:not(.t2xc-disc) { display: none; } /* this line replaces the theme's; "Ask a person" stays in the foot */
+.as.t2xc-talk .as__intents { display: none; }          /* the shortcut chips make way once a conversation is on */
+.as.t2xc-talk .as__log { flex: 1 1 auto; min-height: min(38vh, 260px); }

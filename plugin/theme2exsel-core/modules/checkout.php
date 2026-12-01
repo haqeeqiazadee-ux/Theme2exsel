@@ -1,0 +1,912 @@
+<?php
+/**
+ * Checkout: safeguards (`checkout_guards`) and the buying model (`pricing`).
+ *
+ * checkout_guards: basket-session merge, unpriced-item guard, express-pay guard and minimum-order enforcement.
+ * pricing: who sees prices (price on enquiry / prices after sign-in / prices for everyone), who may buy, the
+ * destination and price-presentation contract the theme reads, and the checkout VAT-number field.
+ *
+ * @package theme2exsel-core
+ */
+
+defined( 'ABSPATH' ) || exit;
+
+/* ================================================================================================
+ * Shared helpers
+ * ============================================================================================= */
+
+if ( ! function_exists( 'theme2exsel_core_storefront_request' ) ) {
+	/**
+	 * True on a shopper-facing request. WP-CLI, cron and admin screens (but not AJAX) keep WooCommerce's own answers,
+	 * so imports, scheduled tasks and staff order editing never meet the storefront rules. The order-pay page is
+	 * excluded too: a customer paying an order staff created from a quote must not be blocked.
+	 *
+	 * @return bool
+	 */
+	function theme2exsel_core_storefront_request() {
+		if ( ( defined( 'WP_CLI' ) && WP_CLI ) || wp_doing_cron() || ( is_admin() && ! wp_doing_ajax() ) ) {
+			return false;
+		}
+		if ( theme2exsel_core_paying_real_order() ) {
+			return false;
+		}
+		return true;
+	}
+}
+
+if ( ! function_exists( 'theme2exsel_core_paying_real_order' ) ) {
+	/**
+	 * True only on WooCommerce's order-pay page for an existing order whose key matches and that still needs paying.
+	 * A bare ?pay_for_order=1 on any other URL is not enough.
+	 *
+	 * @return bool
+	 */
+	function theme2exsel_core_paying_real_order() {
+		// phpcs:disable WordPress.Security.NonceVerification.Recommended -- read-only check against the order key.
+		if ( ! isset( $_GET['pay_for_order'], $_GET['key'] ) || ! function_exists( 'wc_get_order_id_by_order_key' ) ) {
+			return false;
+		}
+		$key = sanitize_text_field( wp_unslash( $_GET['key'] ) );
+		// phpcs:enable
+		$order_id = (int) wc_get_order_id_by_order_key( $key );
+		$order    = $order_id ? wc_get_order( $order_id ) : false;
+		if ( ! $order || ! hash_equals( (string) $order->get_order_key(), $key ) || ! $order->needs_payment() ) {
+			return false;
+		}
+		return ! did_action( 'wp' ) || ! function_exists( 'is_wc_endpoint_url' ) || is_wc_endpoint_url( 'order-pay' );
+	}
+}
+
+if ( ! function_exists( 'theme2exsel_core_min_order' ) ) {
+	/**
+	 * A product's minimum order: the theme's MOQ field (ff_moq) or the Min/Max Quantities rule, whichever is larger.
+	 *
+	 * @param int|WC_Product $product Product or id.
+	 * @return int 0 when there is none.
+	 */
+	function theme2exsel_core_min_order( $product ) {
+		if ( ! $product instanceof WC_Product ) {
+			$product = function_exists( 'wc_get_product' ) ? wc_get_product( absint( $product ) ) : null;
+		}
+		if ( ! $product instanceof WC_Product ) {
+			return 0;
+		}
+		$moq = absint( $product->get_meta( 'ff_moq', true ) );
+		$mmq = 'yes' === (string) $product->get_meta( 'min_max_rules', true ) ? absint( $product->get_meta( 'minimum_allowed_quantity', true ) ) : 0;
+		if ( function_exists( 'wcmmq_get_product_limits' ) && ! ( function_exists( 'wcmmq_is_product_excluded' ) && wcmmq_is_product_excluded( $product->get_id() ) ) ) {
+			$limits = wcmmq_get_product_limits( $product->get_id() );
+			$mmq    = max( $mmq, absint( is_array( $limits ) ? ( $limits['min_qty'] ?? 0 ) : 0 ) );
+		}
+		$min = max( $moq, $mmq );
+		return $min > 1 ? $min : 0;
+	}
+}
+
+if ( ! function_exists( 'theme2exsel_core_has_sellable_price' ) ) {
+	/**
+	 * A product is sellable only when WooCommerce holds a real, positive numeric price. Variable and grouped parents
+	 * carry no price of their own: their children are judged one by one.
+	 *
+	 * @param WC_Product|null $product Product.
+	 * @return bool
+	 */
+	function theme2exsel_core_has_sellable_price( $product ) {
+		if ( ! $product instanceof WC_Product ) {
+			return false;
+		}
+		if ( $product->is_type( array( 'variable', 'grouped' ) ) ) {
+			return true;
+		}
+		$price = $product->get_price( 'edit' );
+		return is_numeric( $price ) && (float) $price > 0;
+	}
+}
+
+/* ================================================================================================
+ * Checkout safeguards
+ * ============================================================================================= */
+
+if ( theme2exsel_core_enabled( 'checkout_guards' ) && ! function_exists( 'theme2exsel_core_cart_session_merge' ) ) {
+
+	/* ---------------------------------------------------------------- basket-session merge --- */
+
+	/*
+	 * WooCommerce reads the basket when a request starts and writes the whole session back when it ends, so a slow
+	 * page that started before an add-to-basket and finished after it wiped the added item. The merging handler
+	 * re-reads the stored basket just before writing and merges item changes three ways.
+	 */
+
+	/**
+	 * A basket as item key => "product|variation|quantity", for comparing baskets.
+	 *
+	 * @param array $cart Cart contents.
+	 * @return array
+	 */
+	function theme2exsel_core_cart_session_signature( $cart ) {
+		$sig = array();
+		foreach ( (array) $cart as $key => $item ) {
+			if ( is_array( $item ) && isset( $item['product_id'] ) ) {
+				$sig[ (string) $key ] = (int) $item['product_id'] . '|' . (int) ( $item['variation_id'] ?? 0 ) . '|' . (float) ( $item['quantity'] ?? 0 );
+			}
+		}
+		ksort( $sig );
+		return $sig;
+	}
+
+	/**
+	 * Three-way merge. Start from the stored basket ($theirs) and re-apply only what this request changed compared
+	 * with the basket it loaded ($base): items it removed, and quantity changes.
+	 *
+	 * An add-to-basket request ($adds true), and any line this request created, applies its change as a delta, so two
+	 * requests that each add one of the same item end with both (stored 2 + this request's +1 = 3, not 2).
+	 *
+	 * Any other request sets a line's quantity: a basket update, or the Store API, which raises a line below its
+	 * minimum order on every read. Adding those as deltas counted one correction once per overlapping read (three
+	 * reads that each raised a line from 16 to its minimum of 17 stored 19), so a set is applied as a value instead.
+	 * If another request changed the same line since this one loaded it, the larger quantity is kept, so a concurrent
+	 * add is never undone; if another request removed the line, the removal stands.
+	 *
+	 * @param array $base   Basket this request loaded.
+	 * @param array $mine   Basket this request wants to write.
+	 * @param array $theirs Basket stored now.
+	 * @param bool  $adds   Whether this request added to the basket.
+	 * @return array
+	 */
+	function theme2exsel_core_cart_session_merge( array $base, array $mine, array $theirs, $adds = true ) {
+		$base_sig = theme2exsel_core_cart_session_signature( $base );
+		$mine_sig = theme2exsel_core_cart_session_signature( $mine );
+		$merged   = $theirs;
+		foreach ( $mine_sig as $key => $sig ) {
+			if ( isset( $base_sig[ $key ] ) && $base_sig[ $key ] === $sig ) {
+				continue;
+			}
+			if ( ! $adds && isset( $base_sig[ $key ] ) ) {
+				if ( ! isset( $theirs[ $key ]['quantity'] ) ) {
+					continue;
+				}
+				$theirs_qty = (float) $theirs[ $key ]['quantity'];
+				$mine_qty   = (float) ( $mine[ $key ]['quantity'] ?? 0 );
+				$qty        = (float) ( $base[ $key ]['quantity'] ?? 0 ) === $theirs_qty ? $mine_qty : max( $theirs_qty, $mine_qty );
+				if ( $qty <= 0 ) {
+					unset( $merged[ $key ] );
+				} elseif ( $qty !== $theirs_qty ) {
+					$merged[ $key ]             = $mine[ $key ];
+					$merged[ $key ]['quantity'] = $qty;
+				}
+				continue;
+			}
+			$delta = (float) ( $mine[ $key ]['quantity'] ?? 0 ) - (float) ( $base[ $key ]['quantity'] ?? 0 );
+			if ( isset( $theirs[ $key ]['quantity'] ) ) {
+				$qty = (float) $theirs[ $key ]['quantity'] + $delta;
+				if ( $qty > 0 ) {
+					$merged[ $key ]             = $mine[ $key ];
+					$merged[ $key ]['quantity'] = $qty;
+				} else {
+					unset( $merged[ $key ] );
+				}
+			} else {
+				$merged[ $key ] = $mine[ $key ];
+			}
+		}
+		foreach ( $base_sig as $key => $unused ) {
+			if ( ! isset( $mine_sig[ $key ] ) ) {
+				unset( $merged[ $key ] );
+			}
+		}
+		return $merged;
+	}
+
+	/**
+	 * Swap in the merging handler only where WooCommerce would use its own default handler. Priority 30: after the
+	 * Store API (0) and WooPay (20) handlers, which are left untouched.
+	 *
+	 * @param string $class Handler class.
+	 * @return string
+	 */
+	function theme2exsel_core_cart_session_handler_class( $class ) {
+		if ( ! theme2exsel_core_get( 'checkout_guards', 'basket_merge', true ) || 'WC_Session_Handler' !== $class || ! class_exists( 'WC_Session_Handler' ) ) {
+			return $class;
+		}
+		theme2exsel_core_cart_session_declare();
+		return 'Theme2exsel_Core_Cart_Session_Handler';
+	}
+	add_filter( 'woocommerce_session_handler', 'theme2exsel_core_cart_session_handler_class', 30 );
+
+	/** Declared lazily: WooCommerce's session class may not be loaded when this file runs. */
+	function theme2exsel_core_cart_session_declare() {
+		if ( class_exists( 'Theme2exsel_Core_Cart_Session_Handler', false ) ) {
+			return;
+		}
+
+		/**
+		 * WooCommerce session handler that merges concurrent basket writes instead of overwriting them.
+		 */
+		class Theme2exsel_Core_Cart_Session_Handler extends WC_Session_Handler { // phpcs:ignore Generic.Files.OneObjectStructurePerFile.MultipleFound,Generic.Classes.OpeningBraceSameLine.ContentAfterBrace
+
+			/** Session keys that belong to the basket and move together. */
+			const CART_KEYS = array( 'cart', 'cart_totals', 'applied_coupons', 'coupon_discount_totals', 'coupon_discount_tax_totals', 'removed_cart_contents' );
+
+			/** Coupon keys: they live beside the cart items, so they are merged on their own. */
+			const COUPON_KEYS = array( 'applied_coupons', 'coupon_discount_totals', 'coupon_discount_tax_totals' );
+
+			/**
+			 * Basket as this request loaded it (or last wrote it).
+			 *
+			 * @var array
+			 */
+			private $t2xc_base = array();
+
+			/**
+			 * Coupons as this request loaded them (raw stored values).
+			 *
+			 * @var array
+			 */
+			private $t2xc_base_coupons = array();
+
+			/**
+			 * True once this request has added to the basket; its quantity changes then merge as deltas.
+			 *
+			 * @var bool
+			 */
+			private $t2xc_adds = false;
+
+			/** Start the session and remember the basket as loaded. */
+			public function init() {
+				parent::init();
+				$this->remember_base();
+				// Classic add-to-basket (new and existing lines) and the Store API's add-item route.
+				add_action( 'woocommerce_add_to_cart', array( $this, 'note_basket_add' ), 10, 0 );
+				add_action( 'woocommerce_store_api_validate_add_to_cart', array( $this, 'note_basket_add' ), 10, 0 );
+			}
+
+			/** Marks this request as an add-to-basket request. */
+			public function note_basket_add() {
+				$this->t2xc_adds = true;
+			}
+
+			/** Snapshot the basket and coupons. */
+			private function remember_base() {
+				$this->t2xc_base         = self::cart_of( $this->_data );
+				$this->t2xc_base_coupons = self::coupons_of( $this->_data );
+			}
+
+			/**
+			 * Coupon values of a session.
+			 *
+			 * @param mixed $data Session data.
+			 * @return array
+			 */
+			private static function coupons_of( $data ) {
+				$out = array();
+				foreach ( self::COUPON_KEYS as $key ) {
+					$out[ $key ] = is_array( $data ) && array_key_exists( $key, $data ) ? $data[ $key ] : null;
+				}
+				return $out;
+			}
+
+			/**
+			 * Save with a lock where the database offers one, else with compare-and-swap.
+			 *
+			 * @param string $old_session_key Previous key (guest-to-customer migration).
+			 */
+			public function save_data( $old_session_key = '' ) {
+				// Guest-to-customer migration passes the old key; WooCommerce's own merge handles that path.
+				if ( '' !== (string) $old_session_key || ! $this->_dirty || ! $this->has_session() ) {
+					parent::save_data( $old_session_key );
+					$this->remember_base();
+					return;
+				}
+				global $wpdb;
+				$lock   = 't2xc_wcs_' . md5( (string) $this->get_customer_id() );
+				$locked = null;
+				// Wait up to 2 x 5 s for the other writer. A held lock means a save is in progress, which takes milliseconds.
+				// NULL means the database has no named locks (SQLite): go straight to compare-and-swap.
+				for ( $try = 0; $try < 2; $try++ ) {
+					$locked = $wpdb->get_var( $wpdb->prepare( 'SELECT GET_LOCK(%s, 5)', $lock ) );
+					if ( null === $locked || 1 === (int) $locked ) {
+						break;
+					}
+				}
+				if ( null === $locked || 1 !== (int) $locked ) {
+					// No lock: never write blind. Compare-and-swap instead, so a newer stored session is never overwritten.
+					$this->save_data_compare_and_swap();
+					$this->remember_base();
+					return;
+				}
+				try {
+					$this->merge_stored_cart( $this->read_stored_raw() );
+					parent::save_data();
+				} finally {
+					$wpdb->query( $wpdb->prepare( 'SELECT RELEASE_LOCK(%s)', $lock ) );
+				}
+				$this->remember_base();
+			}
+
+			/**
+			 * The stored session row as written, bypassing the object cache; null when there is none.
+			 *
+			 * @return string|null
+			 */
+			private function read_stored_raw() {
+				global $wpdb;
+				return $wpdb->get_var( $wpdb->prepare( 'SELECT session_value FROM %i WHERE session_key = %s', $this->_table, (string) $this->get_customer_id() ) );
+			}
+
+			/**
+			 * Lock-free save: merge against the row as read, then update only if the row is still exactly that value.
+			 * If another request wrote in between, re-read and merge again. After five lost races this request's
+			 * change is dropped and logged rather than written over a newer basket.
+			 */
+			private function save_data_compare_and_swap() {
+				global $wpdb;
+				$mine = $this->_data;
+				for ( $try = 0; $try < 5; $try++ ) {
+					$this->_data = $mine;
+					$raw         = $this->read_stored_raw();
+					if ( null === $raw ) {
+						parent::save_data(); // No row to race against: WooCommerce's own insert.
+						return;
+					}
+					$this->merge_stored_cart( $raw );
+					$done = $wpdb->query(
+						$wpdb->prepare(
+							'UPDATE %i SET session_value = %s, session_expiry = %d WHERE session_key = %s AND session_value = %s',
+							$this->_table,
+							maybe_serialize( $this->_data ),
+							$this->_session_expiration,
+							(string) $this->get_customer_id(),
+							$raw
+						)
+					);
+					if ( false !== $done && ( $done > 0 || maybe_serialize( $this->_data ) === $raw ) ) {
+						wp_cache_delete( WC_Cache_Helper::get_cache_prefix( WC_SESSION_CACHE_GROUP ) . $this->get_customer_id(), WC_SESSION_CACHE_GROUP );
+						$this->_dirty = false;
+						return;
+					}
+					usleep( 100000 );
+				}
+				$this->_data = $mine;
+				if ( function_exists( 'wc_get_logger' ) ) {
+					wc_get_logger()->error( 'Basket session not saved: lock unavailable and five compare-and-swap attempts lost.', array( 'source' => 'theme2exsel-core' ) );
+				}
+			}
+
+			/**
+			 * Fold into this request's data any basket or coupon change another request stored since this one loaded.
+			 *
+			 * @param string|null $raw Stored session value.
+			 */
+			private function merge_stored_cart( $raw ) {
+				if ( null === $raw ) {
+					return; // Nothing stored: write exactly as WooCommerce would.
+				}
+				$stored     = maybe_unserialize( $raw );
+				$stored     = is_array( $stored ) ? $stored : array();
+				$theirs     = self::cart_of( $stored );
+				$theirs_sig = theme2exsel_core_cart_session_signature( $theirs );
+				if ( theme2exsel_core_cart_session_signature( $this->t2xc_base ) === $theirs_sig && self::coupons_of( $stored ) === $this->t2xc_base_coupons ) {
+					return; // No other request changed the basket or its coupons since this one loaded it.
+				}
+				$merged          = theme2exsel_core_cart_session_merge( $this->t2xc_base, self::cart_of( $this->_data ), $theirs, $this->t2xc_adds );
+				$coupons_changed = self::coupons_of( $this->_data ) !== $this->t2xc_base_coupons;
+				if ( $coupons_changed ) {
+					// This request applied or removed a coupon: keep its coupons, take the merged items, recalculate totals.
+					$this->_data['cart']        = empty( $merged ) ? null : maybe_serialize( $merged );
+					$this->_data['cart_totals'] = null;
+				} elseif ( theme2exsel_core_cart_session_signature( $merged ) === $theirs_sig ) {
+					// This request changed nothing in the basket: keep the newer stored basket and its totals as they are.
+					foreach ( self::CART_KEYS as $key ) {
+						if ( array_key_exists( $key, $stored ) ) {
+							$this->_data[ $key ] = $stored[ $key ];
+						} else {
+							unset( $this->_data[ $key ] );
+						}
+					}
+				} else {
+					$this->_data['cart']        = empty( $merged ) ? null : maybe_serialize( $merged );
+					$this->_data['cart_totals'] = null; // Forces WooCommerce to recalculate totals on the next load.
+					// This request left coupons alone: keep whatever the newer stored session holds.
+					foreach ( self::COUPON_KEYS as $key ) {
+						if ( array_key_exists( $key, $stored ) ) {
+							$this->_data[ $key ] = $stored[ $key ];
+						} else {
+							unset( $this->_data[ $key ] );
+						}
+					}
+				}
+				$this->sync_saved_cart( $merged );
+			}
+
+			/**
+			 * Keep a signed-in customer's saved (persistent) basket equal to the merged session basket.
+			 *
+			 * @param array $merged Merged basket.
+			 */
+			private function sync_saved_cart( array $merged ) {
+				$user_id = get_current_user_id();
+				if ( ! $user_id || (string) $user_id !== (string) $this->get_customer_id() || ! apply_filters( 'woocommerce_persistent_cart_enabled', true ) ) { // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- WooCommerce's own filter.
+					return;
+				}
+				$meta_key = '_woocommerce_persistent_cart_' . get_current_blog_id();
+				if ( empty( $merged ) ) {
+					delete_user_meta( $user_id, $meta_key );
+				} else {
+					update_user_meta( $user_id, $meta_key, array( 'cart' => $merged ) );
+				}
+			}
+
+			/**
+			 * The cart array of a session.
+			 *
+			 * @param mixed $data Session data.
+			 * @return array
+			 */
+			private static function cart_of( $data ) {
+				$cart = is_array( $data ) ? maybe_unserialize( $data['cart'] ?? null ) : null;
+				return is_array( $cart ) ? $cart : array();
+			}
+		}
+	}
+
+	/* ---------------------------------------------------------------- unpriced-item guard --- */
+
+	if ( theme2exsel_core_get( 'checkout_guards', 'unpriced_guard', true ) ) {
+		/**
+		 * Products without a positive price cannot be bought (a quote stays available on all of them).
+		 *
+		 * @param bool       $purchasable Purchasable.
+		 * @param WC_Product $product     Product.
+		 * @return bool
+		 */
+		function theme2exsel_core_require_price( $purchasable, $product ) {
+			if ( ! theme2exsel_core_storefront_request() ) {
+				return $purchasable;
+			}
+			return (bool) $purchasable && theme2exsel_core_has_sellable_price( $product );
+		}
+		add_filter( 'woocommerce_is_purchasable', 'theme2exsel_core_require_price', 30, 2 );
+		add_filter( 'woocommerce_variation_is_purchasable', 'theme2exsel_core_require_price', 30, 2 );
+
+		/**
+		 * Repair baskets saved before a price was removed, so totals and quantity plugins never see bad prices.
+		 *
+		 * @param WC_Cart|null $cart Cart.
+		 */
+		function theme2exsel_core_remove_unpriced( $cart = null ) {
+			if ( ! $cart instanceof WC_Cart && function_exists( 'WC' ) && WC() ) {
+				$cart = WC()->cart;
+			}
+			if ( ! $cart instanceof WC_Cart ) {
+				return;
+			}
+			foreach ( $cart->get_cart() as $key => $item ) {
+				if ( ! theme2exsel_core_has_sellable_price( $item['data'] ?? null ) ) {
+					$cart->remove_cart_item( $key );
+				}
+			}
+		}
+		add_action( 'woocommerce_cart_loaded_from_session', 'theme2exsel_core_remove_unpriced', 20 );
+		add_action( 'woocommerce_check_cart_items', 'theme2exsel_core_remove_unpriced', 0 );
+	}
+
+	/* ---------------------------------------------------------------- express-pay guard --- */
+
+	if ( theme2exsel_core_get( 'checkout_guards', 'express_guard', true ) ) {
+		/**
+		 * The product shown on the current single-product page, or null on any other page.
+		 *
+		 * @param WP_Post|null $post Post.
+		 * @return WC_Product|null
+		 */
+		function theme2exsel_core_guard_page_product( $post = null ) {
+			if ( ! function_exists( 'is_product' ) || ! is_product() ) {
+				return null;
+			}
+			$product = wc_get_product( $post instanceof WP_Post ? $post->ID : get_queried_object_id() );
+			return $product instanceof WC_Product ? $product : null;
+		}
+
+		/**
+		 * Stripe's switch for express checkout (Apple Pay, Google Pay, Link) on product pages. With no price it
+		 * started at an amount of 0, which Stripe rejects with a script error; with a minimum order or a quote it
+		 * would skip those rules. When this returns true Stripe neither prints the button nor loads its script.
+		 *
+		 * @param bool         $hide Hide.
+		 * @param WP_Post|null $post Post.
+		 * @return bool
+		 */
+		function theme2exsel_core_hide_express_checkout( $hide, $post = null ) {
+			if ( $hide ) {
+				return $hide;
+			}
+			$product = theme2exsel_core_guard_page_product( $post );
+			if ( ! $product ) {
+				return $hide;
+			}
+			$price = $product->get_price();
+			return ! $product->is_purchasable() || ! is_numeric( $price ) || (float) $price <= 0 || theme2exsel_core_min_order( $product ) > 1;
+		}
+		add_filter( 'wc_stripe_hide_payment_request_on_product_page', 'theme2exsel_core_hide_express_checkout', 20, 2 );
+	}
+
+	/* ---------------------------------------------------------------- minimum order --- */
+
+	/**
+	 * The quantity box starts at the product's minimum order, so a buyer sees it before adding to the basket.
+	 * Last priority: quantity plugins and other late filters reset the box to 1.
+	 *
+	 * @param array      $args    Input args.
+	 * @param WC_Product $product Product.
+	 * @return array
+	 */
+	function theme2exsel_core_min_order_input( $args, $product ) {
+		$min = theme2exsel_core_min_order( $product );
+		if ( $min > 1 && is_array( $args ) ) {
+			$args['min_value'] = max( $min, (int) ( $args['min_value'] ?? 0 ) );
+			if ( (int) ( $args['input_value'] ?? 0 ) < $min ) {
+				$args['input_value'] = $min;
+			}
+		}
+		return $args;
+	}
+	add_filter( 'woocommerce_quantity_input_args', 'theme2exsel_core_min_order_input', PHP_INT_MAX, 2 );
+
+	/** The minimum order above the add-to-basket quantity. */
+	function theme2exsel_core_min_order_note() {
+		global $product;
+		$min = theme2exsel_core_min_order( $product instanceof WC_Product ? $product : null );
+		if ( $min > 1 ) {
+			/* translators: %s: minimum order quantity */
+			echo '<p class="bb__note t2xc-moq-note">' . esc_html( sprintf( __( 'Minimum order: %s', 'theme2exsel-core' ), number_format_i18n( $min ) ) ) . '</p>';
+		}
+	}
+	add_action( 'woocommerce_before_add_to_cart_quantity', 'theme2exsel_core_min_order_note' );
+
+	/**
+	 * The minimum counts every line of the product, as the Min/Max plugins' basket checks do.
+	 *
+	 * @param int    $product_id Product id.
+	 * @param float  $quantity   Quantity of the line being changed or added.
+	 * @param string $skip_key   Cart key not to count (the line being updated).
+	 * @return float
+	 */
+	function theme2exsel_core_min_order_total( $product_id, $quantity, $skip_key = '' ) {
+		$total = (float) $quantity;
+		if ( function_exists( 'WC' ) && WC() && WC()->cart ) {
+			foreach ( WC()->cart->get_cart() as $key => $item ) {
+				if ( $key !== $skip_key && (int) ( $item['product_id'] ?? 0 ) === (int) $product_id ) {
+					$total += (float) $item['quantity'];
+				}
+			}
+		}
+		return $total;
+	}
+
+	/**
+	 * The minimum-order error, once.
+	 *
+	 * @param int $product_id Product id.
+	 * @param int $minimum    Minimum.
+	 */
+	function theme2exsel_core_min_order_notice( $product_id, $minimum ) {
+		$product = wc_get_product( $product_id );
+		$name    = $product ? $product->get_name() : get_the_title( $product_id );
+		/* translators: 1: product name, 2: minimum order quantity */
+		$message = sprintf( __( 'The minimum order for %1$s is %2$s.', 'theme2exsel-core' ), esc_html( wp_strip_all_tags( $name ) ), number_format_i18n( $minimum ) );
+		if ( ! wc_has_notice( $message, 'error' ) ) {
+			wc_add_notice( $message, 'error' );
+		}
+	}
+
+	/**
+	 * A basket update below the minimum is refused with the minimum-order message, instead of being saved below
+	 * the minimum and raised again by the next basket read. 0 still removes the line.
+	 *
+	 * @param bool   $passed        Passed.
+	 * @param string $cart_item_key Cart key.
+	 * @param array  $values        Cart item.
+	 * @param float  $quantity      New quantity.
+	 * @return bool
+	 */
+	function theme2exsel_core_update_below_min( $passed, $cart_item_key, $values, $quantity ) {
+		if ( ! $passed || (float) $quantity <= 0 || ! is_array( $values ) ) {
+			return $passed;
+		}
+		$product_id = (int) ( $values['product_id'] ?? 0 );
+		$minimum    = $product_id ? theme2exsel_core_min_order( $product_id ) : 0;
+		if ( $minimum < 2 || theme2exsel_core_min_order_total( $product_id, $quantity, $cart_item_key ) >= $minimum ) {
+			return $passed;
+		}
+		theme2exsel_core_min_order_notice( $product_id, $minimum );
+		return false;
+	}
+	add_filter( 'woocommerce_update_cart_validation', 'theme2exsel_core_update_below_min', 20, 4 );
+
+	/**
+	 * An add below the minimum (counting what is already in the basket) is refused.
+	 *
+	 * @param bool  $passed     Passed.
+	 * @param int   $product_id Product id.
+	 * @param float $quantity   Quantity.
+	 * @return bool
+	 */
+	function theme2exsel_core_add_below_min( $passed, $product_id, $quantity ) {
+		if ( ! $passed ) {
+			return $passed;
+		}
+		$minimum = theme2exsel_core_min_order( (int) $product_id );
+		if ( $minimum < 2 || theme2exsel_core_min_order_total( (int) $product_id, $quantity ) >= $minimum ) {
+			return $passed;
+		}
+		theme2exsel_core_min_order_notice( (int) $product_id, $minimum );
+		return false;
+	}
+	add_filter( 'woocommerce_add_to_cart_validation', 'theme2exsel_core_add_below_min', 20, 3 );
+}
+
+/* ================================================================================================
+ * Buying model
+ * ============================================================================================= */
+
+if ( theme2exsel_core_enabled( 'pricing' ) && ! function_exists( 'theme2exsel_core_pricing_model' ) ) {
+
+	/**
+	 * The buying model: enquiry | login | public.
+	 *
+	 * @return string
+	 */
+	function theme2exsel_core_pricing_model() {
+		$model = (string) theme2exsel_core_get( 'pricing', 'model', 'enquiry' );
+		return in_array( $model, array( 'enquiry', 'login', 'public' ), true ) ? $model : 'enquiry';
+	}
+
+	/**
+	 * Whether the current visitor sees prices under the buying model.
+	 *
+	 * @return bool
+	 */
+	function theme2exsel_core_pricing_visible() {
+		$model = theme2exsel_core_pricing_model();
+		return 'public' === $model || ( 'login' === $model && is_user_logged_in() );
+	}
+
+	/**
+	 * Whether guests may buy priced items (prices for everyone + the guest checkout switch).
+	 *
+	 * @return bool
+	 */
+	function theme2exsel_core_pricing_guests_buy() {
+		return 'public' === theme2exsel_core_pricing_model() && (bool) theme2exsel_core_get( 'pricing', 'guest_checkout', false );
+	}
+
+	/**
+	 * Whether the current visitor may buy at all.
+	 *
+	 * @return bool
+	 */
+	function theme2exsel_core_pricing_can_buy() {
+		if ( ! theme2exsel_core_pricing_visible() ) {
+			return false;
+		}
+		return is_user_logged_in() || theme2exsel_core_pricing_guests_buy();
+	}
+
+	/*
+	 * The theme's master switch ("Show prices"). With this module on, the buying model decides; the theme still
+	 * shows prices only while WooCommerce calculates tax and a destination presentation exists.
+	 */
+	add_filter(
+		'theme2exsel_show_prices',
+		static function () {
+			return theme2exsel_core_pricing_visible();
+		},
+		10,
+		1
+	);
+
+	/**
+	 * Products are purchasable only for visitors the buying model lets buy.
+	 *
+	 * @param bool       $purchasable Purchasable.
+	 * @param WC_Product $product     Product.
+	 * @return bool
+	 */
+	function theme2exsel_core_pricing_purchasable( $purchasable, $product = null ) {
+		if ( ! theme2exsel_core_storefront_request() ) {
+			return $purchasable;
+		}
+		return (bool) $purchasable && theme2exsel_core_pricing_can_buy();
+	}
+	add_filter( 'woocommerce_is_purchasable', 'theme2exsel_core_pricing_purchasable', 20, 2 );
+	add_filter( 'woocommerce_variation_is_purchasable', 'theme2exsel_core_pricing_purchasable', 20, 2 );
+
+	/**
+	 * Guests the model does not let buy cannot change a basket or check out through the Store API either.
+	 * Reading (an empty basket for the mini-cart) stays open.
+	 *
+	 * @param mixed           $result  Result.
+	 * @param WP_REST_Server  $server  Server.
+	 * @param WP_REST_Request $request Request.
+	 * @return mixed
+	 */
+	function theme2exsel_core_pricing_store_api( $result, $server, $request ) {
+		if ( ! $request instanceof WP_REST_Request || in_array( $request->get_method(), array( 'GET', 'HEAD', 'OPTIONS' ), true )
+			|| ! preg_match( '#^/wc/store/(?:(?:v[0-9]+|__experimental)/)?(?:cart|checkout|batch)(?:/|$)#i', $request->get_route() ) ) {
+			return $result;
+		}
+		if ( theme2exsel_core_pricing_can_buy() || is_wp_error( $result ) ) {
+			return $result;
+		}
+		nocache_headers();
+		return new WP_Error(
+			't2xc_buying_not_allowed',
+			( is_user_logged_in() || 'enquiry' === theme2exsel_core_pricing_model() )
+				? __( 'Online buying is not available. Ask for a quote instead.', 'theme2exsel-core' )
+				: __( 'Sign in to your account to buy.', 'theme2exsel-core' ),
+			array( 'status' => is_user_logged_in() ? 403 : 401 )
+		);
+	}
+	add_filter( 'rest_pre_dispatch', 'theme2exsel_core_pricing_store_api', 99, 3 );
+
+	/**
+	 * When the buying model hides prices from this visitor, the public Store API product endpoints must not
+	 * publish them either: price fields are removed from every product (and variation) in the response.
+	 *
+	 * @param WP_HTTP_Response|WP_Error $response Response.
+	 * @param array                     $handler  Handler.
+	 * @param WP_REST_Request           $request  Request.
+	 * @return mixed
+	 */
+	function theme2exsel_core_pricing_store_api_prices( $response, $handler, $request ) {
+		if ( ! $response instanceof WP_REST_Response || ! $request instanceof WP_REST_Request
+			|| ! preg_match( '#^/wc/store/(?:(?:v[0-9]+|__experimental)/)?products(?:/|$)#i', $request->get_route() )
+			|| theme2exsel_core_pricing_visible() ) {
+			return $response;
+		}
+		$strip = static function ( $item ) {
+			if ( is_array( $item ) ) {
+				foreach ( array( 'prices', 'price_html', 'on_sale' ) as $field ) {
+					unset( $item[ $field ] );
+				}
+			}
+			return $item;
+		};
+		$data = $response->get_data();
+		if ( is_array( $data ) && array_key_exists( 'id', $data ) ) {
+			$data = $strip( $data );
+		} elseif ( is_array( $data ) ) {
+			$data = array_map( $strip, $data );
+		}
+		$response->set_data( $data );
+		$response->header( 'Cache-Control', 'private, no-store' );
+		return $response;
+	}
+	add_filter( 'rest_request_after_callbacks', 'theme2exsel_core_pricing_store_api_prices', 99, 3 );
+
+	/*
+	 * Guest buying for priced items. The theme asks through its theme2exsel_guest_can_buy filter; its function is
+	 * provided here only when the active theme does not define it (checked after the theme has loaded).
+	 */
+	add_filter(
+		'theme2exsel_guest_can_buy',
+		static function ( $can, $product = null ) {
+			if ( ! theme2exsel_core_pricing_guests_buy() ) {
+				return (bool) $can;
+			}
+			return $product instanceof WC_Product && $product->is_purchasable() && theme2exsel_core_has_sellable_price( $product );
+		},
+		10,
+		2
+	);
+	add_action(
+		'after_setup_theme',
+		static function () {
+			if ( function_exists( 'theme2exsel_guest_can_buy' ) ) {
+				return;
+			}
+			/**
+			 * Whether a signed-out visitor may buy this product (fallback when the theme does not define it).
+			 *
+			 * @param WC_Product $product Product.
+			 * @return bool
+			 */
+			function theme2exsel_guest_can_buy( $product ) { // phpcs:ignore Squiz.PHP.InnerFunctions.NotAllowed,WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedFunctionFound -- the theme's own contract name, defined only when the theme lacks it.
+				if ( is_user_logged_in() || ! $product || ! $product->is_purchasable() ) {
+					return false;
+				}
+				return (bool) apply_filters( 'theme2exsel_guest_can_buy', false, $product ); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- the theme's hook.
+			}
+		},
+		100
+	);
+
+	/*
+	 * The region contract the theme reads to show prices: the destination of the request and the price presentation
+	 * for that destination. The presentation comes from the theme's own rule table, so the theme's cross-check of
+	 * rule id and presentation always passes. Defined only when no region layer is installed.
+	 */
+
+	/**
+	 * The current destination: the customer's delivery country, else billing country, else the shop base country.
+	 *
+	 * @return string Two-letter code ('' when unknown).
+	 */
+	function theme2exsel_core_pricing_destination() {
+		$dest = '';
+		if ( function_exists( 'WC' ) && WC() && isset( WC()->customer ) && WC()->customer ) {
+			$dest = (string) WC()->customer->get_shipping_country();
+			$dest = '' !== $dest ? $dest : (string) WC()->customer->get_billing_country();
+		}
+		if ( ! preg_match( '/^[A-Z]{2}$/', $dest ) && function_exists( 'wc_get_base_location' ) ) {
+			$base = wc_get_base_location();
+			$dest = isset( $base['country'] ) ? (string) $base['country'] : '';
+		}
+		return preg_match( '/^[A-Z]{2}$/', $dest ) ? $dest : '';
+	}
+
+	if ( ! function_exists( 'ff_region_price_presentation' ) ) {
+		/**
+		 * Price presentation for a destination, from the theme's rule table ('*' for every other destination).
+		 *
+		 * @param string $destination Two-letter country code.
+		 * @return array{price_presentation:string,presentation_rule_id:string}
+		 */
+		function ff_region_price_presentation( $destination ) { // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedFunctionFound -- the theme's region contract name.
+			$rule  = function_exists( 'theme2exsel_presentation_rule' ) ? theme2exsel_presentation_rule() : array();
+			$table = is_array( $rule['table'] ?? null ) ? $rule['table'] : array( '*' => 'all_inclusive' );
+			$code  = strtoupper( (string) $destination );
+			return array(
+				'price_presentation'   => (string) ( $table[ $code ] ?? ( $table['*'] ?? 'all_inclusive' ) ),
+				'presentation_rule_id' => (string) ( $rule['rule_id'] ?? '' ),
+			);
+		}
+	}
+
+	if ( ! function_exists( 'ff_region_destination' ) ) {
+		/**
+		 * The current request's destination.
+		 *
+		 * @return array{destination:string}
+		 */
+		function ff_region_destination() { // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedFunctionFound -- the theme's region contract name.
+			return array( 'destination' => theme2exsel_core_pricing_destination() );
+		}
+	}
+
+	if ( ! function_exists( 'ff_region_locale_default_destination' ) ) {
+		/**
+		 * Default destination for crawlers and visitors without a session: the shop base.
+		 *
+		 * @param string $slug Locale slug (unused: one destination per store).
+		 * @return string
+		 */
+		function ff_region_locale_default_destination( $slug = '' ) { // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedFunctionFound,Generic.CodeAnalysis.UnusedFunctionParameter.Found -- the theme's region contract.
+			return theme2exsel_core_pricing_destination();
+		}
+	}
+
+	if ( ! function_exists( 'ff_region_locale_from_request' ) ) {
+		/**
+		 * No language routing here; the theme falls back to its default locale.
+		 *
+		 * @return string
+		 */
+		function ff_region_locale_from_request() { // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedFunctionFound -- the theme's region contract name.
+			return '';
+		}
+	}
+
+	/**
+	 * The checkout VAT-number field stays only while "Ask business buyers for a VAT number" is on.
+	 *
+	 * @param array $fields Checkout fields.
+	 * @return array
+	 */
+	function theme2exsel_core_pricing_vat_field( $fields ) {
+		if ( ! theme2exsel_core_get( 'pricing', 'vat_field', true ) && isset( $fields['billing']['billing_vat_number'] ) ) {
+			unset( $fields['billing']['billing_vat_number'] );
+		}
+		return $fields;
+	}
+	add_filter( 'woocommerce_checkout_fields', 'theme2exsel_core_pricing_vat_field', 20 );
+}

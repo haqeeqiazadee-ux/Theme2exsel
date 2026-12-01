@@ -1,0 +1,12 @@
+/* theme2exsel Core - catalogue tools: store fixes and the show-password button. */
+
+/* The account grid's single automatic column grew to fit the tab list, so the page scrolled sideways on phones. */
+.woocommerce-account main .woocommerce{grid-template-columns:minmax(0,1fr)}
+
+/* WooCommerce's "Show password" button (the theme does not load WooCommerce's stylesheet). */
+.t2xc-eye .password-input{position:relative;display:block}
+.t2xc-eye .password-input input[type=password],.t2xc-eye .password-input input[type=text]{padding-right:48px!important}
+.t2xc-eye .password-input .show-password-input{position:absolute!important;top:0;bottom:0;right:4px;width:40px!important;height:auto!important;min-height:0!important;margin:0!important;padding:0!important;border:0!important;border-radius:6px;box-shadow:none!important;cursor:pointer;background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%234a5568' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E") no-repeat center/20px 20px!important}
+.t2xc-eye .password-input .show-password-input.display-password{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%234a5568' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24'/%3E%3Cline x1='1' y1='1' x2='23' y2='23'/%3E%3C/svg%3E")!important}
+.t2xc-eye .password-input .show-password-input:hover{background-color:rgba(0,0,0,.05)!important}
+.t2xc-eye .password-input .show-password-input:focus-visible{outline:2px solid var(--link,#087a78);outline-offset:-4px}

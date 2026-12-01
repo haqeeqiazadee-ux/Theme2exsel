@@ -1,0 +1,25 @@
+/* theme2exsel Core - admin styles (settings screen, order screen, enquiries) and shared front styles. */
+
+/* Settings screen (WooCommerce > theme2exsel) */
+.t2xc-wrap .nav-tab-wrapper{margin-bottom:12px}
+.t2xc-wrap .form-table th{width:260px}
+.t2xc-wrap .form-table textarea.large-text{font-family:Consolas,Monaco,monospace;font-size:13px}
+.t2xc-wrap .description{max-width:720px}
+
+/* Order screen: invoice line and shipment tracking box */
+.t2xc-invoice-admin{clear:both}
+.t2xc-tracking-admin{clear:both;padding-top:8px}
+.t2xc-tracking-admin h3{margin:0 0 6px}
+.t2xc-tracking-admin label{display:block;margin:6px 0 2px}
+.t2xc-tracking-admin__row label{display:inline;margin:0 8px 0 0}
+.t2xc-tracking-admin select,.t2xc-tracking-admin textarea{width:100%}
+
+/* Enquiries: read-only detail box */
+.t2xc-enquiry-body{white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 12px;padding:12px;background:#f6f7f7;border:1px solid #dcdcde;font-size:13px;line-height:1.5}
+
+/* Front: invoice link, tracking list and minimum-order note */
+.t2xc-invoice-link{margin:16px 0}
+.t2xc-invoice-link .btn{display:inline-flex;width:auto;padding:0 18px}
+.t2xc-tracking{margin:20px 0}
+.t2xc-tracking ul{margin:6px 0 0;padding-left:20px}
+.t2xc-tracking a{overflow-wrap:anywhere}
