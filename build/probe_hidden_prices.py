@@ -60,10 +60,17 @@ class Site:
         return out.splitlines()[-1] if out else ""
 
     def start(self, docroot: Path, router: Path) -> None:
+        # The port must be free before this server starts, and this server must be the one answering - never an
+        # older process that happens to listen there (Codex r12 Z38).
+        with socket.socket() as s:
+            if s.connect_ex(("127.0.0.1", self.port)) == 0:
+                raise SystemExit(f"port {self.port} is already in use by another process: stop it first")
         self.server = subprocess.Popen([PHP, "-c", str(self.ini), "-S", f"127.0.0.1:{self.port}", "-t", str(docroot), str(router)],
                                        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         end = time.time() + 30
         while time.time() < end:
+            if self.server.poll() is not None:
+                raise SystemExit(f"PHP server on {self.port} exited at start (code {self.server.returncode})")
             with socket.socket() as s:
                 if s.connect_ex(("127.0.0.1", self.port)) == 0:
                     return
@@ -147,13 +154,15 @@ $s = wc_get_product_id_by_sku( "T2X-DEMO-001" );
 $sale = wc_get_product( wc_get_product_id_by_sku( "T2X-DEMO-002" ) );
 if ( $sale && "" === (string) $sale->get_sale_price() ) { $sale->set_sale_price( "7.00" ); $sale->save(); }
 $bp = get_page_by_path( "t2x-probe-blocks" );
-if ( ! $bp ) {
+{
 	$sid = $sale ? $sale->get_id() : 0;
 	$content = "<!-- wp:woocommerce/product-new {\"rows\":1,\"columns\":4} /-->"
+		. "<!-- wp:woocommerce/product-collection {\"queryId\":7,\"query\":{\"perPage\":30,\"pages\":0,\"offset\":0,\"postType\":\"product\",\"order\":\"asc\",\"orderBy\":\"title\",\"search\":\"\",\"exclude\":[],\"inherit\":false,\"taxQuery\":[],\"isProductCollectionBlock\":true,\"woocommerceOnSale\":false,\"woocommerceStockStatus\":[\"instock\",\"outofstock\",\"onbackorder\"],\"woocommerceAttributes\":[],\"woocommerceHandPickedProducts\":[]},\"collection\":\"woocommerce/product-collection/product-catalog\"} --><div class=\"wp-block-woocommerce-product-collection\"><!-- wp:woocommerce/product-template --><!-- wp:post-title {\"isLink\":true} /--><!-- /wp:woocommerce/product-template --></div><!-- /wp:woocommerce/product-collection -->"
 		. "<!-- wp:woocommerce/single-product {\"productId\":" . $sid . "} --><div class=\"wp-block-woocommerce-single-product\">"
 		. "<!-- wp:woocommerce/product-sale-badge {\"badgeContent\":\"amount\"} /--><!-- wp:woocommerce/product-sale-badge {\"badgeContent\":\"percentage\"} /-->"
 		. "</div><!-- /wp:woocommerce/single-product -->";
-	$bpid = wp_insert_post( array( "post_type" => "page", "post_status" => "publish", "post_title" => "Probe blocks", "post_name" => "t2x-probe-blocks", "post_content" => $content ) );
+	$bpid = $bp ? wp_update_post( array( "ID" => $bp->ID, "post_content" => wp_slash( $content ) ) )
+		: wp_insert_post( array( "post_type" => "page", "post_status" => "publish", "post_title" => "Probe blocks", "post_name" => "t2x-probe-blocks", "post_content" => wp_slash( $content ) ) );
 	$bp = get_post( $bpid );
 }
 $o = wc_create_order(); $o->add_product( wc_get_product( $s ), 1 ); $o->calculate_totals(); $o->set_status( "pending" ); $o->save();
@@ -180,21 +189,20 @@ def probe_hidden(base: str, ids: dict, checks: list, label: str) -> None:
     def add(name, ok, detail=""):
         checks.append({"case": f"{label}:{name}", "ok": bool(ok), "detail": detail})
 
-    sa = f"{base}/wp-json/wc/store/v1"
     # Reads: every "no price" assertion also asserts a 200 and the expected response shape.
-    st, body = fetch(f"{sa}/products?per_page=50")
+    st, body = fetch(api_url(base, f"/wc/store/v1/products?per_page=50", ids))
     add("storeapi_products_no_prices", st == 200 and '"id":' in body and '"prices"' not in body
         and PRICE.replace(".", "") not in body and VAR_PRICE.replace(".", "") not in body, st)
-    st, body = fetch(f"{sa}/products/collection-data?calculate_price_range=true")
+    st, body = fetch(api_url(base, f"/wc/store/v1/products/collection-data?calculate_price_range=true", ids))
     add("storeapi_collection_no_range", st == 200 and ('"price_range"' not in body or '"price_range":null' in body), st)
-    st_a, a = fetch(f"{sa}/products?per_page=50&min_price=200000")
-    st_b, b = fetch(f"{sa}/products?per_page=50")
+    st_a, a = fetch(api_url(base, f"/wc/store/v1/products?per_page=50&min_price=200000", ids))
+    st_b, b = fetch(api_url(base, f"/wc/store/v1/products?per_page=50", ids))
     add("storeapi_min_price_ignored", st_a == st_b == 200 and a.count('"id":') == b.count('"id":') > 0)
-    st, body = fetch(f"{sa}/products/{ids['var']}")
+    st, body = fetch(api_url(base, f"/wc/store/v1/products/{ids['var']}", ids))
     add("storeapi_single_no_prices", st == 200 and f'"id":{ids["var"]}' in body and '"prices"' not in body, st)
-    st, body = fetch(f"{sa}/products?type=variation&per_page=50")
+    st, body = fetch(api_url(base, f"/wc/store/v1/products?type=variation&per_page=50", ids))
     add("storeapi_variations_no_prices", st == 200 and '"prices"' not in body and VAR_PRICE.replace(".", "") not in body, st)
-    st, body = fetch(f"{base}/wp-json/wc/v3/products")
+    st, body = fetch(api_url(base, f"/wc/v3/products", ids))
     add("rest_v3_products_needs_auth", st in (401, 403), st)
     for ajax in (f"{base}/?wc-ajax=get_variation", f"{base}/wp-admin/admin-ajax.php"):
         data = {"product_id": ids["var"], "attribute_size": "S"}
@@ -213,6 +221,17 @@ def probe_hidden(base: str, ids: dict, checks: list, label: str) -> None:
     links = product_links(html)
     add("shop_no_price", st == 200 and len(links) > 0 and PRICE not in html, (st, len(links)))
     add("price_filter_widget_hidden", "price_slider" not in html and 'data-min="' not in html and "wc-block-price-filter" not in html)
+    # Price-range oracles (Codex r12 Z2, Z3, Z32): a Product Collection page with ?max_price, and the WordPress
+    # wp/v2/product REST route with a Product Collection priceRange, must list the same products as without.
+    stc, coll = fetch(base + ids["blink"])
+    _, coll_max = fetch(base + ids["blink"] + ("&" if "?" in ids["blink"] else "?") + "max_price=1")
+    add("product_collection_max_price_ignored", stc == 200 and len(product_links(coll)) > 0 and product_links(coll_max) == product_links(coll),
+        (len(product_links(coll)), len(product_links(coll_max))))
+    rest_all = rest_ids(base, ids, "")
+    rest_rng = rest_ids(base, ids, "&isProductCollectionBlock=1&priceRange%5Bmax%5D=1&priceRange%5Bmin%5D=0")
+    add("wp_rest_price_range_ignored", len(rest_all) > 0 and rest_rng == rest_all, (len(rest_all), len(rest_rng)))
+    rest_on_sale = rest_ids(base, ids, "&isProductCollectionBlock=1&woocommerceOnSale=true")
+    add("wp_rest_on_sale_not_observable", rest_on_sale in ([], rest_all), len(rest_on_sale))
     st2, html2 = fetch(shop + "?max_price=1")
     add("classic_max_price_ignored", st2 == 200 and product_links(html2) == links, (st2, len(product_links(html2)), len(links)))
     st3, html3 = fetch(shop + "?min_price=100000")
@@ -227,23 +246,27 @@ def probe_hidden(base: str, ids: dict, checks: list, label: str) -> None:
     add("product_grid_payload_has_no_prices", "woocommerce_blocks-product-list-render" not in html
         or ("%22prices%22" not in html and '"prices"' not in html))
     add("product_grid_no_price", PRICE not in html and "8.50" not in html)
-    add("sale_badge_hidden", "wc-block-components-product-sale-badge" not in html and "35.18" not in html and "5%" not in html)
+    # The percentage badge text is "5%"; WooCommerce's Product Collection CSS contains widths such as "25%", so
+    # stylesheets are stripped and the percentage must stand alone.
+    text = re.sub(r"(?is)<style\b.*?</style>|\sstyle=(\"[^\"]*\"|'[^']*')", " ", html)
+    add("sale_badge_hidden", "wc-block-components-product-sale-badge" not in html and "35.18" not in html
+        and not re.search(r"(?<![\d.,])5\s*%", text))
     st, html = fetch(base + ids["plink"], cookie=CONSENT_ALL)
     add("pixel_consented_has_pixel", st == 200 and "fbq(" in html, "control: the Meta pixel is configured and consent granted")
     add("pixel_and_datalayer_no_value", st == 200 and not PIXEL_VALUE.search(html) and PRICE not in html)
     # Store API writes: refused with the plugin's error code, and the basket stays empty.
     jar = http.cookiejar.CookieJar()
-    st, _, hdrs = fetch_full(f"{sa}/cart", jar=jar)
+    st, _, hdrs = fetch_full(api_url(base, f"/wc/store/v1/cart", ids), jar=jar)
     nonce = {k.lower(): v for k, v in hdrs.items()}.get("nonce", "")
     add("storeapi_cart_read_ok", st == 200 and bool(nonce), st)
-    st, body, _ = fetch_full(f"{sa}/cart/add-item", {"id": ids["pid"], "quantity": 1}, jar, headers={"Nonce": nonce}, as_json=True)
+    st, body, _ = fetch_full(api_url(base, f"/wc/store/v1/cart/add-item", ids), {"id": ids["pid"], "quantity": 1}, jar, headers={"Nonce": nonce}, as_json=True)
     add("storeapi_add_item_refused", st in (401, 403) and "t2xc_buying_not_allowed" in body, st)
-    st, body, _ = fetch_full(f"{sa}/batch", {"requests": [{"path": "/wc/store/v1/cart/add-item", "method": "POST",
+    st, body, _ = fetch_full(api_url(base, f"/wc/store/v1/batch", ids), {"requests": [{"path": "/wc/store/v1/cart/add-item", "method": "POST",
                                                            "body": {"id": ids["pid"], "quantity": 1}}]}, jar, headers={"Nonce": nonce}, as_json=True)
     add("storeapi_batch_refused", "t2xc_buying_not_allowed" in body and '"items_count":1' not in body, st)
-    st, body, _ = fetch_full(f"{sa}/checkout", {"billing_address": {}, "payment_method": "bacs"}, jar, headers={"Nonce": nonce}, as_json=True)
+    st, body, _ = fetch_full(api_url(base, f"/wc/store/v1/checkout", ids), {"billing_address": {}, "payment_method": "bacs"}, jar, headers={"Nonce": nonce}, as_json=True)
     add("storeapi_checkout_refused", st in (401, 403) and "t2xc_buying_not_allowed" in body, st)
-    st, body, _ = fetch_full(f"{sa}/cart", jar=jar)
+    st, body, _ = fetch_full(api_url(base, f"/wc/store/v1/cart", ids), jar=jar)
     add("storeapi_cart_still_empty", st == 200 and '"items_count":0' in body, st)
     # Classic checkout paths: no order is created and the basket stays empty.
     jar = http.cookiejar.CookieJar()
@@ -266,14 +289,17 @@ def probe_public(base: str, ids: dict, checks: list, label: str, theme: str) -> 
     def add(name, ok, detail=""):
         checks.append({"case": f"{label}:{name}", "ok": bool(ok), "detail": detail})
 
-    st, body = fetch(f"{base}/wp-json/wc/store/v1/products?per_page=50")
+    st, body = fetch(api_url(base, f"/wc/store/v1/products?per_page=50", ids))
     add("control_storeapi_has_prices", st == 200 and '"prices"' in body)
-    st, body = fetch(f"{base}/wp-json/wc/store/v1/products/collection-data?calculate_price_range=true")
+    st, body = fetch(api_url(base, f"/wc/store/v1/products/collection-data?calculate_price_range=true", ids))
     add("control_storeapi_has_range", st == 200 and '"min_price"' in body)
     _, body = fetch(f"{base}/?wc-ajax=get_variation", {"product_id": ids["var"], "attribute_size": "S"})
     add("control_variation_has_price", "display_price" in body)
     _, html = fetch(base + ids["plink"], cookie=CONSENT_ALL)
     add("control_pixel_has_value", bool(PIXEL_VALUE.search(html)))
+    rest_all = rest_ids(base, ids, "")
+    rest_rng = rest_ids(base, ids, "&isProductCollectionBlock=1&priceRange%5Bmax%5D=1&priceRange%5Bmin%5D=0")
+    add("control_wp_rest_price_range_filters", len(rest_all) > 0 and len(rest_rng) < len(rest_all), (len(rest_all), len(rest_rng)))
     if theme == "t2x-probe-plain":
         # Block controls on the plain theme only: it loads wp-hooks so the grid payload prints, and it does not
         # run theme2exsel's claim scrubber over page content (which removes sale-badge markup on its own).
@@ -282,9 +308,9 @@ def probe_public(base: str, ids: dict, checks: list, label: str, theme: str) -> 
         add("control_sale_badge_shows", "wc-block-components-product-sale-badge" in bhtml)
     _, html = fetch(base + ids["plink"])
     jar = http.cookiejar.CookieJar()
-    st, _, hdrs = fetch_full(f"{base}/wp-json/wc/store/v1/cart", jar=jar)
+    st, _, hdrs = fetch_full(api_url(base, f"/wc/store/v1/cart", ids), jar=jar)
     nonce = {k.lower(): v for k, v in hdrs.items()}.get("nonce", "")
-    st, body, _ = fetch_full(f"{base}/wp-json/wc/store/v1/cart/add-item", {"id": ids["pid"], "quantity": 1}, jar,
+    st, body, _ = fetch_full(api_url(base, f"/wc/store/v1/cart/add-item", ids), {"id": ids["pid"], "quantity": 1}, jar,
                              headers={"Nonce": nonce}, as_json=True)
     add("control_storeapi_add_item_works", st in (200, 201) and '"items_count":1' in body, st)
     if theme == "t2x-probe-plain":
@@ -326,7 +352,10 @@ class PriceMatcher:
         before = "(?:(?<![\\w.,])" + "".join(f"|(?<={c})|(?<={c.lower()})" for c in cur) + ")"
         after = "(?:(?![\\w])" + "".join(f"|(?={c})|(?={c.lower()})" for c in cur) + ")"
         self.rx = re.compile(before + "(?:" + "|".join(sorted(parts, key=len, reverse=True)) + ")" + after)
-        self.exp = re.compile(r"(?<![\w.])[-+]?\d+(?:\.\d+)?[eE][-+]?\d+(?![\w.])")
+        # Exponent notation, with the same currency-aware boundaries (GBP7.3147e2; Codex r12 Z35).
+        exp_before = "(?:(?<![\\w.])" + "".join(f"|(?<={c})|(?<={c.lower()})" for c in cur) + ")"
+        exp_after = "(?:(?![\\w.])" + "".join(f"|(?={c})|(?={c.lower()})" for c in cur) + ")"
+        self.exp = re.compile(exp_before + r"[-+]?\d+(?:\.\d+)?[eE][-+]?\d+" + exp_after)
         self.text = self.rx  # report compatibility
 
     @staticmethod
@@ -389,6 +418,8 @@ class PriceMatcher:
             "currency_prefix_glued": f"<span>GBP{two}</span>",
             "currency_suffix_glued": f"<span>{two}GBP</span>",
             "scientific_notation": f'{{"price":{p / 100:.6f}e2}}',
+            "scientific_currency_prefix": f"<span>GBP{p / 100:.6f}e2</span>",
+            "scientific_currency_suffix": f"<span>{p / 100:.6f}e2GBP</span>",
             "ex_vat_twelve_decimals": f'{{"price":{ex:.12f}}}',
             "ex_vat_scaled_high_precision": f'{{"raw":"{int(ex * 10 ** 12)}"}}',
             "price_scaled_high_precision": f'{{"raw":"{minor}0000000000"}}',
@@ -458,7 +489,7 @@ IGNORED_QUERY = {"orderby", "order", "min_price", "max_price", "rating_filter", 
                  "add-to-cart", "removed_item", "product-page", "s_type"}
 
 # Endpoints whose non-200 answer is expected for a signed-out visitor and is not a coverage failure.
-OPTIONAL_PATHS = ("/wp-json/", "/?wc-ajax", "/wp-admin/admin-ajax.php", "/my-account", "/checkout", "/cart",
+OPTIONAL_PATHS = ("/wp-json/", "rest_route=", "/?wc-ajax", "/wp-admin/admin-ajax.php", "/my-account", "/checkout", "/cart",
                   "/feed", "/product/feed", "/llms.txt", "/robots.txt", "/?post_type=product&feed")
 
 
@@ -477,6 +508,8 @@ def crawl(base: str, ids: dict, matcher: PriceMatcher, product_urls: list[str], 
     prefix = urllib.parse.urlparse(base).path.rstrip("/")
 
     def under_prefix(path: str) -> str:
+        if path.startswith("/wp-json/"):
+            return api_url(base, path[len("/wp-json"):], ids)   # plain permalinks: ?rest_route= (Codex r12 Z33)
         return base + path if path.startswith("/") else path
 
     seeds = [under_prefix(s) for s in (
@@ -667,6 +700,112 @@ def crawl_self_test(matcher: "PriceMatcher") -> list[tuple[str, bool]]:
     return out
 
 
+def probe_api(base: str, ids: dict, checks: list, label: str) -> None:
+    """Every API assertion, through api_url(), so it also runs on a plain-permalink install (Codex r12 Z33)."""
+    def add(name, ok, detail=""):
+        checks.append({"case": f"{label}:api_{name}", "ok": bool(ok), "detail": detail})
+
+    st, body = fetch(api_url(base, "/wc/store/v1/products?per_page=50", ids))
+    add("storeapi_products_reached_no_prices", st == 200 and '"id":' in body and '"prices"' not in body, st)
+    st, body = fetch(api_url(base, "/wc/store/v1/products/collection-data?calculate_price_range=true", ids))
+    add("storeapi_collection_no_range", st == 200 and ('"price_range"' not in body or '"price_range":null' in body), st)
+    st, body = fetch(api_url(base, f"/wc/store/v1/products/{ids['var']}", ids))
+    add("storeapi_single_no_prices", st == 200 and '"prices"' not in body, st)
+    st, _ = fetch(api_url(base, "/wc/v3/products", ids))
+    add("rest_v3_needs_auth", st in (401, 403), st)
+    rest_all = rest_ids(base, ids, "")
+    rest_rng = rest_ids(base, ids, "&isProductCollectionBlock=1&priceRange%5Bmax%5D=1&priceRange%5Bmin%5D=0")
+    add("wp_rest_price_range_ignored", len(rest_all) > 0 and rest_all != [-1] and rest_rng == rest_all, (len(rest_all), len(rest_rng)))
+    jar = http.cookiejar.CookieJar()
+    st, _, hdrs = fetch_full(api_url(base, "/wc/store/v1/cart", ids), jar=jar)
+    nonce = {k.lower(): v for k, v in hdrs.items()}.get("nonce", "")
+    add("storeapi_cart_reached", st == 200 and bool(nonce), st)
+    st, body, _ = fetch_full(api_url(base, "/wc/store/v1/cart/add-item", ids), {"id": ids["pid"], "quantity": 1}, jar,
+                             headers={"Nonce": nonce}, as_json=True)
+    add("storeapi_add_item_refused", st in (401, 403) and "t2xc_buying_not_allowed" in body, st)
+
+
+def api_url(base: str, route: str, ids: dict) -> str:
+    """A REST URL that works with pretty (/wp-json/...) and plain (?rest_route=...) permalinks (Codex r12 Z33)."""
+    path, _, query = route.partition("?")
+    if ids.get("plain"):
+        return base + "/?rest_route=" + path + (("&" + query) if query else "")
+    return base + "/wp-json" + path + (("?" + query) if query else "")
+
+
+def rest_ids(base: str, ids: dict, extra: str) -> list:
+    st, body = fetch(api_url(base, "/wp/v2/product?per_page=100&_fields=id&orderby=id&order=asc" + extra, ids))
+    try:
+        return [int(x["id"]) for x in json.loads(body)] if st == 200 else [-1]
+    except (ValueError, KeyError, TypeError):
+        return [-1]
+
+
+def install_packaged_plugin(dst: Path, zip_path: Path) -> None:
+    """Replace the site's plugin folder with the packaged zip's contents."""
+    import zipfile
+    if not zip_path.exists():
+        raise SystemExit(f"packaged plugin not found: {zip_path} (run build/package_suite.py first)")
+    shutil.rmtree(dst, ignore_errors=True)
+    with zipfile.ZipFile(zip_path) as z:
+        z.extractall(dst.parent)
+    for rel in ("includes/theme-seo.php", "includes/theme-checkout-fields.php"):
+        if not (dst / rel).exists():
+            raise SystemExit(f"packaged plugin lacks {rel}: the probe would not test what ships")
+
+
+def classic_checkout_bypass(site: "Site", ids: dict, checks: list, label: str) -> None:
+    """A real classic checkout attempt (Codex r12 Z34): a guest fills a priced basket while prices are public and holds
+    a valid checkout nonce; the store then switches to price on enquiry; the guest posts the checkout with the nonce
+    field, with WooCommerce's _wpnonce fallback, and through a valid order-pay URL. No order may be created. Control:
+    the same post while prices are public DOES create an order (so the test can see success)."""
+    def add(name, ok, detail=""):
+        checks.append({"case": f"{label}:checkout_{name}", "ok": bool(ok), "detail": detail})
+
+    site.php_eval(
+        '$p = get_page_by_path( "t2x-probe-classic-checkout" );'
+        ' if ( ! $p ) { wp_insert_post( array( "post_type" => "page", "post_status" => "publish", "post_title" => "Probe classic checkout",'
+        ' "post_name" => "t2x-probe-classic-checkout", "post_content" => "[woocommerce_checkout]" ) ); }'
+        ' $c = get_option( "woocommerce_cod_settings", array() ); $c = is_array( $c ) ? $c : array(); $c["enabled"] = "yes";'
+        ' update_option( "woocommerce_cod_settings", $c );'
+        ' $o = get_option( "t2xc_pricing", array() ); $o["guest_checkout"] = 1; update_option( "t2xc_pricing", $o ); echo 1;')
+    count = lambda: int(site.php_eval('echo count( wc_get_orders( array( "limit" => -1, "return" => "ids", "status" => array_keys( wc_get_order_statuses() ) ) ) );') or -1)  # noqa: E731
+    fields = {"billing_first_name": "Probe", "billing_last_name": "Buyer", "billing_country": "GB", "billing_address_1": "1 Test Street",
+              "billing_city": "London", "billing_postcode": "SW1A 1AA", "billing_phone": "02000000000",
+              "billing_email": "probe@example.test", "payment_method": "cod", "terms": "1", "woocommerce_checkout_place_order": "1"}
+
+    def primed_basket():
+        jar = http.cookiejar.CookieJar()
+        fetch(site.url + f"/?add-to-cart={ids['pid']}", None, jar)
+        _, html = fetch(site.url + "/t2x-probe-classic-checkout/", None, jar)
+        m = re.search(r'name="woocommerce-process-checkout-nonce"\s+value="([0-9a-f]+)"', html) or             re.search(r'value="([0-9a-f]+)"\s+name="woocommerce-process-checkout-nonce"', html)
+        return jar, (m.group(1) if m else "")
+
+    # Control: public prices, the post places an order.
+    set_state(site, "t2x-probe-plain", "public")
+    jar, nonce = primed_basket()
+    before = count()
+    fetch(site.url + "/?wc-ajax=checkout", dict(fields, **{"woocommerce-process-checkout-nonce": nonce}), jar)
+    after = count()
+    add("control_public_checkout_creates_order", bool(nonce) and after == before + 1, (bool(nonce), before, after))
+
+    attempts = {
+        "nonce_field": lambda n: dict(fields, **{"woocommerce-process-checkout-nonce": n}),
+        "wpnonce_fallback": lambda n: dict(fields, **{"_wpnonce": n}),
+    }
+    for name, body in attempts.items():
+        set_state(site, "t2x-probe-plain", "public")
+        jar, nonce = primed_basket()
+        set_state(site, "t2x-probe-plain", "enquiry")
+        before = count()
+        fetch(site.url + "/?wc-ajax=checkout", body(nonce), jar)
+        fetch(site.url + "/t2x-probe-classic-checkout/", body(nonce), jar)
+        fetch(site.url + f"/checkout/order-pay/{ids['oid']}/?pay_for_order=true&key={ids['key']}", body(nonce), jar)
+        after = count()
+        add(f"enquiry_blocks_{name}", bool(nonce) and after == before, (bool(nonce), before, after))
+    set_state(site, "t2x-probe-plain", "public")
+
+
 def default_price_order_ignored(site: "Site", hidden: bool) -> tuple[bool, str]:
     """A store whose DEFAULT catalogue sort is by price: hidden -> the shop lists in the normal order (no
     price-derived order); public control -> the order changes."""
@@ -714,13 +853,15 @@ def main() -> int:
     ap.add_argument("--work", type=Path, default=Path("S:/q/t2x-envato-work/e2e"))
     ap.add_argument("--port", type=int, default=8782)
     ap.add_argument("--subdir-port", type=int, default=8783)
+    ap.add_argument("--plugin-zip", type=Path, default=ROOT / "dist" / "theme2exsel-core.zip",
+                    help="the packaged plugin to test (build it with build/package_suite.py)")
     a = ap.parse_args()
     checks: list = []
 
-    # Sync the plugin under test into the E2E site.
+    # Install the PACKAGED plugin (dist/theme2exsel-core.zip), which is what ships: it contains the theme's
+    # relocated search and checkout-field files that the source folder does not (Codex r12 Z31).
     dst = a.work / "site" / "wp-content" / "plugins" / "theme2exsel-core"
-    shutil.rmtree(dst, ignore_errors=True)
-    shutil.copytree(ROOT / "plugin" / "theme2exsel-core", dst)
+    install_packaged_plugin(dst, a.plugin_zip)
 
     site = Site(a.work, f"http://127.0.0.1:{a.port}", a.port)
     ids = setup(site)
@@ -779,18 +920,32 @@ def main() -> int:
     finally:
         site.stop()
 
-    # Uninstall removes the plugin's own options and user meta (then the plugin is put back).
-    site.php_eval('update_user_meta( 1, "_t2xc_sl_last", "google probe" ); update_user_meta( 1, "_t2xc_sl_sub_google", "probe-sub" ); echo 1;')
+    site.start(a.work / "site", a.work / "router.php")
+    try:
+        classic_checkout_bypass(site, ids, checks, "t2x-probe-plain")
+    finally:
+        site.stop()
+
+    # Uninstall removes the plugin's own options, transients and user meta, and KEEPS the invoice and enquiry number
+    # counters, so numbers already issued are never reused after a reinstall (Codex r12 Z9, Z30). Then the plugin is
+    # put back.
+    site.php_eval('update_user_meta( 1, "_t2xc_sl_last", "google probe" ); update_user_meta( 1, "_t2xc_sl_sub_google", "probe-sub" );'
+                  ' if ( ! get_option( "t2xc_invoice_counter" ) ) { update_option( "t2xc_invoice_counter", 7 ); }'
+                  ' if ( ! get_option( "t2xc_enquiry_counter" ) ) { update_option( "t2xc_enquiry_counter", 3 ); }'
+                  ' set_transient( "t2xc_probe_cache", 1, 3600 ); echo 1;')
     site.wp("plugin", "deactivate", "theme2exsel-core")
     site.wp("plugin", "uninstall", "theme2exsel-core", "--skip-delete")
     left = site.php_eval(
-        'global $wpdb;'
+        'global $wpdb; $kept = array( "t2xc_invoice_counter", "t2xc_enquiry_counter" );'
+        ' $names = $wpdb->get_col( "SELECT option_name FROM {$wpdb->options}" );'
         ' $m = array_filter( $wpdb->get_col( "SELECT meta_key FROM {$wpdb->usermeta}" ), function ( $k ) { return 0 === strpos( $k, "_t2xc_" ); } );'
-        ' $o = array_filter( $wpdb->get_col( "SELECT option_name FROM {$wpdb->options}" ), function ( $k ) { return 0 === strpos( $k, "t2xc_" ); } );'
-        ' echo count( $m ) . "," . count( $o );')
-    checks.append({"case": "uninstall_removes_options_and_user_meta", "ok": left == "0,0", "detail": left})
-    shutil.rmtree(dst, ignore_errors=True)
-    shutil.copytree(ROOT / "plugin" / "theme2exsel-core", dst)
+        ' $o = array_filter( $names, function ( $k ) use ( $kept ) { return 0 === strpos( $k, "t2xc_" ) && ! in_array( $k, $kept, true ); } );'
+        ' $c = array_intersect( $names, $kept );'
+        ' $t = array_filter( $names, function ( $k ) { return 1 === preg_match( "/^_(site_)?transient_(timeout_)?t2xc_/", $k ); } );'
+        ' echo count( $m ) . "," . count( $o ) . "," . count( $c ) . "," . count( $t );')
+    checks.append({"case": "uninstall_removes_options_and_user_meta", "ok": left == "0,0,2,0",
+                   "detail": f"{left} (user meta, other options, kept counters, transients)"})
+    install_packaged_plugin(dst, a.plugin_zip)
     site.wp("plugin", "activate", "theme2exsel-core")
     site.wp("theme2exsel", "setup", f"--config={(ROOT / 'demo' / 'site.json').as_posix()}", "--no-install-woo")
 
@@ -821,7 +976,8 @@ def main() -> int:
         _, html = fetch(f"{sub.url}/?p={ids['pid']}&post_type=product")
         checks.append({"case": "subdir-plain:product_no_price", "ok": PRICE not in html and not ld_offers(html)})
         sub_ids = dict(ids, plink=f"/?p={ids['pid']}&post_type=product", vlink=f"/?p={ids['var']}&post_type=product",
-                       blink=f"/?page_id={ids.get('bid', 0)}", salelink="/?post_type=product")
+                       blink=f"/?page_id={ids.get('bid', 0)}", salelink="/?post_type=product", plain=True)
+        probe_api(sub.url, sub_ids, checks, "subdir-plain/enquiry")
         c = crawl(sub.url, sub_ids, matcher, [])
         crawls["subdir-plain/enquiry"] = c
         checks.append({"case": "subdir-plain/enquiry:crawl_no_price_anywhere", "ok": crawl_ok(c) and c["responses"] >= 15,

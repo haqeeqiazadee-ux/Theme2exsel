@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-30T17:51:05+00:00\n"
+"POT-Creation-Date: 2026-12-01T16:55:40+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: theme2exsel-core\n"
@@ -39,437 +39,446 @@ msgstr ""
 msgid "https://exsel.ai/"
 msgstr ""
 
-#: includes/setup.php:85
+#: includes/setup.php:86
 msgid "WooCommerce is not active, so store settings, shop pages and demo products were skipped."
 msgstr ""
 
-#: includes/setup.php:126
+#: includes/setup.php:139
 msgid "Store identity saved."
 msgstr ""
 
 #. translators: %s: buying model key
-#: includes/setup.php:153
+#: includes/setup.php:166
 #, php-format
 msgid "Modules saved; buying model: %s."
 msgstr ""
 
-#: includes/setup.php:163
+#: includes/setup.php:176
 msgid "WooCommerce is already active."
 msgstr ""
 
-#: includes/setup.php:166
+#: includes/setup.php:179
 msgid "You may not install plugins. Ask an administrator to install WooCommerce."
 msgstr ""
 
-#: includes/setup.php:176
+#: includes/setup.php:189
 msgid "Could not reach wordpress.org to download WooCommerce: "
 msgstr ""
 
-#: includes/setup.php:181
+#: includes/setup.php:194
 msgid "WooCommerce could not be installed. Install it from Plugins → Add New, then run setup again."
 msgstr ""
 
-#: includes/setup.php:186
+#: includes/setup.php:199
 msgid "WooCommerce could not be activated: "
 msgstr ""
 
-#: includes/setup.php:199
+#: includes/setup.php:212
 msgid "WooCommerce installed and activated."
 msgstr ""
 
+#: includes/setup.php:256
+#: modules/orders.php:931
+msgid "VAT"
+msgstr ""
+
 #. translators: 1: country code, 2: currency code
-#: includes/setup.php:235
+#: includes/setup.php:267
 #, php-format
 msgid "Store set to %1$s, %2$s; WooCommerce pages in place."
 msgstr ""
 
-#: includes/setup.php:245
+#: includes/setup.php:277
 msgid "Permalinks already set."
 msgstr ""
 
-#: includes/setup.php:249
+#: includes/setup.php:281
 msgid "Permalinks set to post name."
 msgstr ""
 
-#: includes/setup.php:270
+#: includes/setup.php:302
 msgid "Company number:"
 msgstr ""
 
-#: includes/setup.php:271
-#: modules/orders.php:837
+#: includes/setup.php:303
+#: modules/orders.php:902
 msgid "VAT number:"
 msgstr ""
 
-#: includes/setup.php:272
+#: includes/setup.php:304
 msgid "Email:"
 msgstr ""
 
-#: includes/setup.php:273
+#: includes/setup.php:305
 msgid "Phone:"
 msgstr ""
 
-#: includes/setup.php:274
+#: includes/setup.php:306
 msgid "Hours:"
 msgstr ""
 
-#: includes/setup.php:287
+#: includes/setup.php:319
 msgid "About us"
 msgstr ""
 
-#: includes/setup.php:290
+#: includes/setup.php:322
 msgid "Tell your customers who you are, what you sell and why they can rely on you. Replace this text from Pages → About us."
 msgstr ""
 
-#: includes/setup.php:293
+#: includes/setup.php:325
 msgid "Contact us"
 msgstr ""
 
-#: includes/setup.php:296
+#: includes/setup.php:328
 msgid "We reply to every message within one working day."
 msgstr ""
 
-#: includes/setup.php:299
+#: includes/setup.php:331
 #: modules/enquiries.php:566
 msgid "Trade enquiry"
 msgstr ""
 
-#: includes/setup.php:305
+#: includes/setup.php:337
 msgid "Delivery"
 msgstr ""
 
-#: includes/setup.php:309
+#: includes/setup.php:341
 msgid "Where we deliver"
 msgstr ""
 
-#: includes/setup.php:309
+#: includes/setup.php:341
 msgid "State the countries you deliver to, the carriers you use and any areas you exclude."
 msgstr ""
 
-#: includes/setup.php:310
+#: includes/setup.php:342
 msgid "Delivery times and costs"
 msgstr ""
 
-#: includes/setup.php:310
+#: includes/setup.php:342
 msgid "State when orders are dispatched, how long delivery takes and how delivery is charged."
 msgstr ""
 
-#: includes/setup.php:311
+#: includes/setup.php:343
 msgid "Tracking"
 msgstr ""
 
-#: includes/setup.php:311
+#: includes/setup.php:343
 msgid "Tracking numbers appear in your account and in the dispatch email as soon as your order ships."
 msgstr ""
 
-#: includes/setup.php:314
+#: includes/setup.php:346
 msgid "Returns and refunds"
 msgstr ""
 
-#: includes/setup.php:318
+#: includes/setup.php:350
 msgid "How to return an item"
 msgstr ""
 
-#: includes/setup.php:318
+#: includes/setup.php:350
 msgid "Explain how a customer starts a return, the time limit, the condition items must be in and who pays for return postage."
 msgstr ""
 
-#: includes/setup.php:319
+#: includes/setup.php:351
 msgid "Faulty or damaged items"
 msgstr ""
 
-#: includes/setup.php:319
+#: includes/setup.php:351
 msgid "Explain how to report a fault or damage and what you will do about it."
 msgstr ""
 
-#: includes/setup.php:320
+#: includes/setup.php:352
 msgid "Refunds"
 msgstr ""
 
-#: includes/setup.php:320
+#: includes/setup.php:352
 msgid "Explain when and how refunds are paid."
 msgstr ""
 
-#: includes/setup.php:323
+#: includes/setup.php:355
 msgid "Terms and conditions"
 msgstr ""
 
-#: includes/setup.php:327
+#: includes/setup.php:359
 msgid "Who we are"
 msgstr ""
 
-#: includes/setup.php:328
+#: includes/setup.php:360
 msgid "Orders and contract"
 msgstr ""
 
-#: includes/setup.php:328
+#: includes/setup.php:360
 msgid "Set out when a contract is formed, how prices and taxes are shown and how payment is taken."
 msgstr ""
 
-#: includes/setup.php:329
+#: includes/setup.php:361
 msgid "Delivery, risk and ownership"
 msgstr ""
 
-#: includes/setup.php:329
+#: includes/setup.php:361
 msgid "Set out when risk and ownership pass to the customer."
 msgstr ""
 
-#: includes/setup.php:330
+#: includes/setup.php:362
 msgid "Cancellation and returns"
 msgstr ""
 
-#: includes/setup.php:330
+#: includes/setup.php:362
 msgid "Set out the cancellation rights that apply to your customers and link to your returns page."
 msgstr ""
 
-#: includes/setup.php:331
+#: includes/setup.php:363
 msgid "Liability and governing law"
 msgstr ""
 
-#: includes/setup.php:331
+#: includes/setup.php:363
 msgid "Set out your liability terms and the law and courts that apply."
 msgstr ""
 
-#: includes/setup.php:334
+#: includes/setup.php:366
 msgid "Privacy policy"
 msgstr ""
 
-#: includes/setup.php:338
+#: includes/setup.php:370
 msgid "Who is responsible for your data"
 msgstr ""
 
-#: includes/setup.php:339
+#: includes/setup.php:371
 msgid "What we collect and why"
 msgstr ""
 
-#: includes/setup.php:339
+#: includes/setup.php:371
 msgid "List the personal data you collect (orders, accounts, enquiries, analytics), the purpose and legal basis for each, and how long you keep it."
 msgstr ""
 
-#: includes/setup.php:340
+#: includes/setup.php:372
 msgid "Who we share it with"
 msgstr ""
 
-#: includes/setup.php:340
+#: includes/setup.php:372
 msgid "List your processors: payment providers, carriers, email and hosting services, and any advertising partners."
 msgstr ""
 
-#: includes/setup.php:341
+#: includes/setup.php:373
 msgid "Your rights"
 msgstr ""
 
-#: includes/setup.php:341
+#: includes/setup.php:373
 msgid "Explain how customers can access, correct, delete or export their data and how to complain to the regulator."
 msgstr ""
 
-#: includes/setup.php:344
+#: includes/setup.php:376
 #: modules/privacy.php:270
 msgid "Cookie policy"
 msgstr ""
 
-#: includes/setup.php:348
+#: includes/setup.php:380
 msgid "Essential cookies"
 msgstr ""
 
-#: includes/setup.php:348
+#: includes/setup.php:380
 msgid "The basket, checkout, sign-in and your cookie choice use essential cookies. They are always on."
 msgstr ""
 
-#: includes/setup.php:349
+#: includes/setup.php:381
 msgid "Analytics and marketing cookies"
 msgstr ""
 
-#: includes/setup.php:349
+#: includes/setup.php:381
 msgid "With your consent we use analytics and advertising cookies. List each provider here. You can change your choice at any time from the cookie settings link in the footer."
 msgstr ""
 
-#: includes/setup.php:418
+#: includes/setup.php:458
 msgid "Home"
 msgstr ""
 
 #. translators: %d: number of pages
-#: includes/setup.php:430
+#: includes/setup.php:478
 #, php-format
 msgid "%d page created; the rest already existed."
 msgid_plural "%d pages created; the rest already existed."
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/setup.php:494
-#: modules/seo.php:1063
+#: includes/setup.php:542
+#: modules/seo.php:1072
 msgid "Departments"
 msgstr ""
 
-#: includes/setup.php:495
+#: includes/setup.php:543
 msgid "Footer: about"
 msgstr ""
 
-#: includes/setup.php:496
+#: includes/setup.php:544
 msgid "Footer: trade"
 msgstr ""
 
-#: includes/setup.php:497
+#: includes/setup.php:545
 msgid "Footer: departments"
 msgstr ""
 
-#: includes/setup.php:498
+#: includes/setup.php:546
 msgid "Footer: help"
 msgstr ""
 
 #. translators: %d: number of menus
-#: includes/setup.php:500
+#: includes/setup.php:548
 #, php-format
 msgid "%d menu created and assigned."
 msgid_plural "%d menus created and assigned."
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/setup.php:514
+#: includes/setup.php:562
 msgid "The active theme is not theme2exsel, so theme options were left alone."
 msgstr ""
 
-#: includes/setup.php:544
+#: includes/setup.php:592
 msgid "Theme options set."
 msgstr ""
 
-#: includes/setup.php:611
+#: includes/setup.php:685
 msgid "The demo data file is missing from the plugin."
 msgstr ""
 
 #. translators: 1: departments, 2: products created, 3: products already present
-#: includes/setup.php:713
+#: includes/setup.php:801
 #, php-format
 msgid "Demo: %1$d departments, %2$d products created, %3$d already present."
 msgstr ""
 
 #. translators: %d: number of products
-#: includes/setup.php:742
+#: includes/setup.php:830
 #, php-format
 msgid "Demo content removed (%d products)."
 msgstr ""
 
-#: includes/setup.php:755
+#: includes/setup.php:843
 msgid "Only you can see this: this page started from a neutral template. Have it reviewed for your business and country, then tick \"Reviewed\" in the page editor sidebar."
 msgstr ""
 
-#: includes/setup.php:767
+#: includes/setup.php:855
 msgid "Legal review"
 msgstr ""
 
-#: includes/setup.php:770
+#: includes/setup.php:858
 msgid "Reviewed: this text is right for my business."
 msgstr ""
 
-#: includes/setup.php:800
+#: includes/setup.php:888
 msgid "theme2exsel Setup"
 msgstr ""
 
-#: includes/setup.php:829
+#: includes/setup.php:917
 msgid "Your store is not set up yet."
 msgstr ""
 
-#: includes/setup.php:829
+#: includes/setup.php:917
 msgid "Run the theme2exsel setup"
 msgstr ""
 
-#: includes/setup.php:837
+#: includes/setup.php:925
 msgid "You are not allowed to run setup."
 msgstr ""
 
-#: includes/setup.php:881
+#: includes/setup.php:969
 msgid "Set up your store"
 msgstr ""
 
-#: includes/setup.php:886
+#: includes/setup.php:981
+msgid "Setup incomplete: a step failed. Fix the cause shown below and run setup again."
+msgstr ""
+
+#: includes/setup.php:983
 msgid "Setup finished."
 msgstr ""
 
-#: includes/setup.php:886
+#: includes/setup.php:983
 msgid "View your store"
 msgstr ""
 
-#: includes/setup.php:897
+#: includes/setup.php:995
 msgid "1. Your business"
 msgstr ""
 
-#: includes/setup.php:907
+#: includes/setup.php:1005
 msgid "2. How customers buy"
 msgstr ""
 
-#: includes/setup.php:912
+#: includes/setup.php:1010
 #: theme2exsel-core.php:342
 #: theme2exsel-core.php:349
 msgid "Buying model"
 msgstr ""
 
-#: includes/setup.php:915
+#: includes/setup.php:1013
 msgid "Prices for everyone, buy online"
 msgstr ""
 
-#: includes/setup.php:916
+#: includes/setup.php:1014
 msgid "Prices after sign-in (trade accounts)"
 msgstr ""
 
-#: includes/setup.php:917
+#: includes/setup.php:1015
 msgid "Price on enquiry (quote list, no online payment)"
 msgstr ""
 
-#: includes/setup.php:922
+#: includes/setup.php:1020
 msgid "Guests may buy without an account"
 msgstr ""
 
-#: includes/setup.php:923
+#: includes/setup.php:1021
 msgid "Store country (code, e.g. GB, US, DE)"
 msgstr ""
 
-#: includes/setup.php:924
+#: includes/setup.php:1022
 msgid "Currency (code, e.g. GBP, USD, EUR)"
 msgstr ""
 
-#: includes/setup.php:925
+#: includes/setup.php:1023
 msgid "Charge tax (VAT / sales tax)"
 msgstr ""
 
-#: includes/setup.php:926
+#: includes/setup.php:1024
 msgid "Prices I enter include tax"
 msgstr ""
 
-#: includes/setup.php:929
+#: includes/setup.php:1027
 msgid "3. Content"
 msgstr ""
 
-#: includes/setup.php:931
+#: includes/setup.php:1029
 msgid "Install and activate WooCommerce"
 msgstr ""
 
-#: includes/setup.php:931
+#: includes/setup.php:1029
 msgid "Downloads WooCommerce from wordpress.org. The store needs it."
 msgstr ""
 
-#: includes/setup.php:937
+#: includes/setup.php:1035
 msgid "Start with"
 msgstr ""
 
-#: includes/setup.php:940
+#: includes/setup.php:1038
 msgid "Demo products (24 products in 6 departments; remove them later in one click)"
 msgstr ""
 
-#: includes/setup.php:941
+#: includes/setup.php:1039
 msgid "An empty store (pages and menus only)"
 msgstr ""
 
-#: includes/setup.php:947
+#: includes/setup.php:1045
 msgid "Setup also sets permalinks, creates the shop, legal and contact pages (from neutral templates you should have reviewed), builds the menus and sets the theme options. Running it again only fills in what is missing."
 msgstr ""
 
-#: includes/setup.php:948
+#: includes/setup.php:1046
 msgid "Set up my store"
 msgstr ""
 
-#: includes/setup.php:950
+#: includes/setup.php:1048
 msgid "Delete every demo product, department and image?"
 msgstr ""
 
-#: includes/setup.php:950
+#: includes/setup.php:1048
 msgid "Remove demo content"
 msgstr ""
 
@@ -709,6 +718,7 @@ msgid "See all results"
 msgstr ""
 
 #: modules/assistant.php:1617
+#: modules/checkout.php:1071
 msgid "Price on enquiry"
 msgstr ""
 
@@ -827,23 +837,30 @@ msgid "This browser no longer shows the chat. The session had already ended, so 
 msgstr ""
 
 #. translators: %s: minimum order quantity
-#: modules/checkout.php:537
+#: modules/checkout.php:620
 #, php-format
 msgid "Minimum order: %s"
 msgstr ""
 
 #. translators: 1: product name, 2: minimum order quantity
-#: modules/checkout.php:572
+#: modules/checkout.php:655
+#: modules/checkout.php:756
 #, php-format
 msgid "The minimum order for %1$s is %2$s."
 msgstr ""
 
-#: modules/checkout.php:721
+#: modules/checkout.php:964
+#: modules/checkout.php:1249
 msgid "Online buying is not available. Ask for a quote instead."
 msgstr ""
 
-#: modules/checkout.php:722
+#: modules/checkout.php:965
+#: modules/checkout.php:1250
 msgid "Sign in to your account to buy."
+msgstr ""
+
+#: modules/checkout.php:1070
+msgid "Sign in to see prices"
 msgstr ""
 
 #: modules/content.php:234
@@ -862,7 +879,7 @@ msgstr ""
 
 #: modules/enquiries.php:38
 #: modules/enquiries.php:41
-#: modules/enquiries.php:1052
+#: modules/enquiries.php:1054
 msgid "Enquiry"
 msgstr ""
 
@@ -932,7 +949,7 @@ msgid "Send us a message"
 msgstr ""
 
 #: modules/enquiries.php:566
-#: modules/enquiries.php:1129
+#: modules/enquiries.php:1131
 msgid "Talk to our team"
 msgstr ""
 
@@ -1042,7 +1059,7 @@ msgstr ""
 
 #: modules/enquiries.php:697
 #: modules/enquiries.php:864
-#: modules/seo.php:1064
+#: modules/seo.php:1073
 msgid "Company"
 msgstr ""
 
@@ -1114,12 +1131,12 @@ msgid "Talk to a person now"
 msgstr ""
 
 #: modules/enquiries.php:758
-#: modules/enquiries.php:1131
+#: modules/enquiries.php:1133
 msgid "Chat on WhatsApp"
 msgstr ""
 
 #: modules/enquiries.php:761
-#: modules/enquiries.php:1133
+#: modules/enquiries.php:1135
 msgid "Call us"
 msgstr ""
 
@@ -1204,480 +1221,476 @@ msgid "Message:"
 msgstr ""
 
 #. translators: 1: enquiry type, 2: store name
-#: modules/enquiries.php:1027
+#: modules/enquiries.php:1029
 #, php-format
 msgid "Thank you. We received your %1$s at %2$s."
 msgstr ""
 
 #. translators: %s: reference
-#: modules/enquiries.php:1029
+#: modules/enquiries.php:1031
 #, php-format
 msgid "Your reference: %s"
 msgstr ""
 
 #. translators: 1: quantity, 2: product name
-#: modules/enquiries.php:1033
+#: modules/enquiries.php:1035
 #, php-format
 msgid "Product: %1$d x %2$s"
 msgstr ""
 
-#: modules/enquiries.php:1036
+#: modules/enquiries.php:1038
 msgid "A person will reply to this address. If you did not send this request, you can ignore this email."
 msgstr ""
 
 #. translators: 1: store name, 2: reference
-#: modules/enquiries.php:1038
+#: modules/enquiries.php:1040
 #, php-format
 msgid "%1$s: we received your enquiry %2$s"
 msgstr ""
 
-#: modules/enquiries.php:1053
+#: modules/enquiries.php:1055
 #: theme2exsel-core.php:138
 msgid "Customer email"
 msgstr ""
 
-#: modules/enquiries.php:1054
+#: modules/enquiries.php:1056
 msgid "Type"
 msgstr ""
 
-#: modules/enquiries.php:1055
+#: modules/enquiries.php:1057
 msgid "Date"
 msgstr ""
 
-#: modules/enquiries.php:1079
+#: modules/enquiries.php:1081
 msgid "Enquiry details"
 msgstr ""
 
-#: modules/enquiries.php:1086
+#: modules/enquiries.php:1088
 msgid "Reply by email"
 msgstr ""
 
-#: modules/enquiries.php:1130
+#: modules/enquiries.php:1132
 msgid "Choose how you want to reach us."
 msgstr ""
 
-#: modules/enquiries.php:1132
+#: modules/enquiries.php:1134
 msgid "Message our team"
 msgstr ""
 
-#: modules/enquiries.php:1134
+#: modules/enquiries.php:1136
 msgid "Prefer to write?"
 msgstr ""
 
-#: modules/enquiries.php:1135
+#: modules/enquiries.php:1137
 msgid "Send an enquiry"
 msgstr ""
 
-#: modules/enquiries.php:1136
+#: modules/enquiries.php:1138
 msgid "Close"
 msgstr ""
 
 #. translators: 1: store name, 2: page title, 3: page address
-#: modules/enquiries.php:1138
+#: modules/enquiries.php:1140
 #, php-format
 msgid "Hello %1$s, I have a question about %2$s (%3$s)"
 msgstr ""
 
-#: modules/enquiries.php:1139
+#: modules/enquiries.php:1141
 msgid "this page"
 msgstr ""
 
-#: modules/orders.php:158
+#: modules/orders.php:160
 msgid "Invoice number not assigned: the numbering lock was busy. It is assigned when the invoice is next opened."
 msgstr ""
 
-#: modules/orders.php:169
+#: modules/orders.php:190
 msgid "Invoice number not assigned: the invoice counter could not be incremented."
 msgstr ""
 
 #. translators: %s: invoice number
-#: modules/orders.php:177
+#: modules/orders.php:203
 #, php-format
 msgid "Invoice %s issued."
 msgstr ""
 
-#: modules/orders.php:349
+#: modules/orders.php:376
 msgid "VAT invoice"
 msgstr ""
 
-#: modules/orders.php:349
+#: modules/orders.php:376
 msgid "Invoice"
 msgstr ""
 
-#: modules/orders.php:359
+#: modules/orders.php:386
 msgid "Pro forma invoice"
 msgstr ""
 
-#: modules/orders.php:388
+#: modules/orders.php:415
 msgid "Invoice not found"
 msgstr ""
 
-#: modules/orders.php:388
+#: modules/orders.php:415
 msgid "Invoice not found."
 msgstr ""
 
 #. translators: %s: shipping method name
-#: modules/orders.php:488
+#: modules/orders.php:532
 #, php-format
 msgid "Delivery: %s"
 msgstr ""
 
-#: modules/orders.php:517
+#: modules/orders.php:562
 msgid "Zero-rated / no VAT"
 msgstr ""
 
-#: modules/orders.php:631
-#: modules/orders.php:1613
+#: modules/orders.php:690
+#: modules/orders.php:1695
 msgid "Account name"
 msgstr ""
 
-#: modules/orders.php:632
-#: modules/orders.php:1614
+#: modules/orders.php:691
+#: modules/orders.php:1696
 msgid "Bank"
 msgstr ""
 
-#: modules/orders.php:633
-#: modules/orders.php:1615
+#: modules/orders.php:692
+#: modules/orders.php:1697
 msgid "Account number"
 msgstr ""
 
-#: modules/orders.php:634
-#: modules/orders.php:1616
+#: modules/orders.php:693
+#: modules/orders.php:1698
 msgid "Sort code"
 msgstr ""
 
-#: modules/orders.php:635
-#: modules/orders.php:1617
+#: modules/orders.php:694
+#: modules/orders.php:1699
 msgid "IBAN"
 msgstr ""
 
-#: modules/orders.php:636
-#: modules/orders.php:1618
+#: modules/orders.php:695
+#: modules/orders.php:1700
 msgid "BIC"
 msgstr ""
 
 #. translators: %s: invoice label such as "VAT invoice"
-#: modules/orders.php:687
+#: modules/orders.php:752
 #, php-format
 msgid "Pro forma invoice – not a %s"
 msgstr ""
 
 #. translators: %s: order number
-#: modules/orders.php:701
+#: modules/orders.php:766
 #, php-format
 msgid "Pro forma %s"
 msgstr ""
 
-#: modules/orders.php:755
+#: modules/orders.php:820
 msgid "Back to shop"
 msgstr ""
 
-#: modules/orders.php:755
+#: modules/orders.php:820
 msgid "Print / save as PDF"
 msgstr ""
 
 #. translators: %s: VAT number
-#: modules/orders.php:780
-#: modules/orders.php:974
-#: modules/orders.php:1761
+#: modules/orders.php:845
+#: modules/orders.php:1039
+#: modules/orders.php:1843
 #, php-format
 msgid "VAT %s"
 msgstr ""
 
 #. translators: %s: company registration number
 #. translators: %s: company number
-#: modules/orders.php:784
-#: modules/orders.php:973
-#: modules/orders.php:1757
+#: modules/orders.php:849
+#: modules/orders.php:1038
+#: modules/orders.php:1839
 #, php-format
 msgid "Company no. %s"
 msgstr ""
 
-#: modules/orders.php:795
+#: modules/orders.php:860
 msgid "Invoice number"
 msgstr ""
 
-#: modules/orders.php:796
+#: modules/orders.php:861
 msgid "Invoice date"
 msgstr ""
 
-#: modules/orders.php:797
+#: modules/orders.php:862
 msgid "Time of supply"
 msgstr ""
 
-#: modules/orders.php:799
+#: modules/orders.php:864
 msgid "Status"
 msgstr ""
 
-#: modules/orders.php:801
+#: modules/orders.php:866
 msgid "Order number"
 msgstr ""
 
-#: modules/orders.php:802
+#: modules/orders.php:867
 msgid "Order date"
 msgstr ""
 
-#: modules/orders.php:804
+#: modules/orders.php:869
 msgid "PO number"
 msgstr ""
 
-#: modules/orders.php:807
+#: modules/orders.php:872
 msgid "Supplier VAT no."
 msgstr ""
 
-#: modules/orders.php:809
+#: modules/orders.php:874
 msgid "Currency"
 msgstr ""
 
 #. translators: %s: invoice label such as "VAT invoice"
-#: modules/orders.php:817
+#: modules/orders.php:882
 #, php-format
 msgid "This is a pro forma invoice, not a %1$s, and cannot be used to reclaim VAT. Your %1$s is issued when payment is received."
 msgstr ""
 
-#: modules/orders.php:834
+#: modules/orders.php:899
 msgid "Invoice to"
 msgstr ""
 
-#: modules/orders.php:841
+#: modules/orders.php:906
 msgid "Deliver to"
 msgstr ""
 
-#: modules/orders.php:845
+#: modules/orders.php:910
 msgid "Customer"
 msgstr ""
 
-#: modules/orders.php:866
+#: modules/orders.php:931
 msgid "Description"
 msgstr ""
 
-#: modules/orders.php:866
+#: modules/orders.php:931
 msgid "SKU"
 msgstr ""
 
-#: modules/orders.php:866
+#: modules/orders.php:931
 msgid "Qty"
 msgstr ""
 
-#: modules/orders.php:866
+#: modules/orders.php:931
 msgid "Unit price excl. VAT"
 msgstr ""
 
-#: modules/orders.php:866
+#: modules/orders.php:931
 msgid "VAT rate"
 msgstr ""
 
-#: modules/orders.php:866
+#: modules/orders.php:931
 msgid "Net"
 msgstr ""
 
-#: modules/orders.php:866
-msgid "VAT"
-msgstr ""
-
 #. translators: %s: discount amount
-#: modules/orders.php:886
+#: modules/orders.php:951
 #, php-format
 msgid "Prices above are after a discount of %s excl. VAT."
 msgstr ""
 
-#: modules/orders.php:891
+#: modules/orders.php:956
 msgid "Total excl. VAT"
 msgstr ""
 
 #. translators: 1: tax rate percent, 2: net amount taxed at that rate
-#: modules/orders.php:896
+#: modules/orders.php:961
 #, php-format
 msgid "VAT %1$s%% on %2$s"
 msgstr ""
 
-#: modules/orders.php:903
+#: modules/orders.php:968
 msgid "Total VAT"
 msgstr ""
 
 #. translators: %s: currency code
-#: modules/orders.php:907
+#: modules/orders.php:972
 #, php-format
 msgid "Total incl. VAT (%s)"
 msgstr ""
 
-#: modules/orders.php:911
+#: modules/orders.php:976
 msgid "Refunded (see credit note)"
 msgstr ""
 
-#: modules/orders.php:915
+#: modules/orders.php:980
 msgid "No VAT has been charged on this order. Where the reverse-charge rules apply, the customer accounts for the VAT."
 msgstr ""
 
 #. translators: %s: payment date
-#: modules/orders.php:930
+#: modules/orders.php:995
 #, php-format
 msgid "Paid on %s."
 msgstr ""
 
-#: modules/orders.php:931
+#: modules/orders.php:996
 msgid "Paid."
 msgstr ""
 
 #. translators: %s: payment method
-#: modules/orders.php:934
+#: modules/orders.php:999
 #, php-format
 msgid "Payment method: %s."
 msgstr ""
 
-#: modules/orders.php:936
+#: modules/orders.php:1001
 msgid "Thank you for your order."
 msgstr ""
 
 #. translators: %s: order status
-#: modules/orders.php:941
+#: modules/orders.php:1006
 #, php-format
 msgid "Order status: %s. No payment is due on this document."
 msgstr ""
 
-#: modules/orders.php:944
+#: modules/orders.php:1009
 msgid "How to pay"
 msgstr ""
 
 #. translators: 1: order total, 2: order number
-#: modules/orders.php:955
+#: modules/orders.php:1020
 #, php-format
 msgid "Pay %1$s and quote your order number %2$s as the payment reference. We dispatch once the payment has cleared."
 msgstr ""
 
 #. translators: %s: document label such as "pro forma invoice"
-#: modules/orders.php:1024
+#: modules/orders.php:1089
 #, php-format
 msgid "View / print %s"
 msgstr ""
 
 #. translators: %s: document label such as "VAT invoice"
-#: modules/orders.php:1058
+#: modules/orders.php:1123
 #, php-format
 msgid "View or print your %s"
 msgstr ""
 
 #. translators: %s: invoice label
-#: modules/orders.php:1089
+#: modules/orders.php:1154
 #, php-format
 msgid "%s (number assigned when opened)"
 msgstr ""
 
 #. translators: %s: invoice label
-#: modules/orders.php:1092
+#: modules/orders.php:1157
 #, php-format
 msgid "Pro forma invoice (%s issued when paid)"
 msgstr ""
 
-#: modules/orders.php:1096
+#: modules/orders.php:1161
 msgid "Invoice:"
 msgstr ""
 
-#: modules/orders.php:1242
-#: modules/orders.php:1402
-#: modules/orders.php:1440
+#: modules/orders.php:1324
+#: modules/orders.php:1484
+#: modules/orders.php:1522
 #: theme2exsel-core.php:287
 msgid "Shipment tracking"
 msgstr ""
 
-#: modules/orders.php:1245
+#: modules/orders.php:1327
 msgid "Remove"
 msgstr ""
 
-#: modules/orders.php:1253
+#: modules/orders.php:1335
 msgid "Add carriers under WooCommerce > theme2exsel > Shipment tracking to record tracking numbers."
 msgstr ""
 
-#: modules/orders.php:1256
+#: modules/orders.php:1338
 msgid "Carrier"
 msgstr ""
 
-#: modules/orders.php:1261
+#: modules/orders.php:1343
 msgid "New tracking numbers (one per line)"
 msgstr ""
 
-#: modules/orders.php:1264
+#: modules/orders.php:1346
 msgid "Email new tracking numbers to the customer"
 msgstr ""
 
 #. translators: %s: list of rejected tracking numbers
-#: modules/orders.php:1310
+#: modules/orders.php:1392
 #, php-format
 msgid "Tracking not saved (needs a carrier and 6-40 letters, digits or dashes, at most 10 numbers): %s"
 msgstr ""
 
 #. translators: %s: carrier name
-#: modules/orders.php:1383
+#: modules/orders.php:1465
 #, php-format
 msgid "Your order is on its way with %s. Tracking number:"
 msgstr ""
 
 #. translators: 1: carrier name, 2: number of parcels
-#: modules/orders.php:1385
+#: modules/orders.php:1467
 #, php-format
 msgid "Your order is on its way with %1$s in %2$d parcels. Tracking numbers:"
 msgstr ""
 
 #. translators: %s: quantity
-#: modules/orders.php:1497
+#: modules/orders.php:1579
 #, php-format
 msgid "Minimum order: %s units."
 msgstr ""
 
-#: modules/orders.php:1501
+#: modules/orders.php:1583
 msgid "Delivery is priced by quote. We will confirm the delivered price before dispatch."
 msgstr ""
 
-#: modules/orders.php:1582
+#: modules/orders.php:1664
 msgid "Order placed"
 msgstr ""
 
-#: modules/orders.php:1582
+#: modules/orders.php:1664
 msgid "Payment received"
 msgstr ""
 
-#: modules/orders.php:1582
+#: modules/orders.php:1664
 msgid "Dispatched"
 msgstr ""
 
-#: modules/orders.php:1582
+#: modules/orders.php:1664
 msgid "Delivered"
 msgstr ""
 
-#: modules/orders.php:1646
+#: modules/orders.php:1728
 msgid "Amount to pay"
 msgstr ""
 
-#: modules/orders.php:1647
+#: modules/orders.php:1729
 msgid "Payment reference"
 msgstr ""
 
 #. translators: %d: account number in the list
-#: modules/orders.php:1653
+#: modules/orders.php:1735
 #, php-format
 msgid "Account %d"
 msgstr ""
 
-#: modules/orders.php:1658
+#: modules/orders.php:1740
 msgid "Pay by bank transfer"
 msgstr ""
 
-#: modules/orders.php:1659
+#: modules/orders.php:1741
 msgid "Please quote the payment reference so we can match your payment to this order."
 msgstr ""
 
-#: modules/orders.php:1691
+#: modules/orders.php:1773
 msgid "Note on this order"
 msgstr ""
 
 #. translators: %s: document label such as "VAT invoice"
-#: modules/orders.php:1724
+#: modules/orders.php:1806
 #, php-format
 msgid "Download your %s"
 msgstr ""
 
 #. translators: %s: order number
-#: modules/orders.php:1868
+#: modules/orders.php:1950
 #, php-format
 msgid "Partial refund issued for your order #%s"
 msgstr ""
@@ -1753,46 +1766,48 @@ msgstr ""
 msgid "XML-RPC is disabled on this site."
 msgstr ""
 
-#: modules/security.php:1279
+#: modules/security.php:1280
+#: modules/security.php:1290
+#: modules/seo.php:874
 msgid "Not found."
 msgstr ""
 
-#: modules/security.php:1297
+#: modules/security.php:1312
 msgid "Request blocked."
 msgstr ""
 
-#: modules/security.php:1452
-#: modules/security.php:1457
-#: modules/security.php:1460
+#: modules/security.php:1467
+#: modules/security.php:1472
+#: modules/security.php:1475
 msgid "Error:"
 msgstr ""
 
-#: modules/security.php:1452
+#: modules/security.php:1467
 msgid "We could not check this sign-in. Please reload the page and try again."
 msgstr ""
 
-#: modules/security.php:1457
-#: modules/security.php:1479
+#: modules/security.php:1472
+#: modules/security.php:1494
 msgid "Too many failed sign-in attempts. Please try again in 15 minutes."
 msgstr ""
 
-#: modules/security.php:1460
+#: modules/security.php:1475
 msgid "The sign-in details are not correct."
 msgstr ""
 
-#: modules/security.php:1516
+#: modules/security.php:1531
 msgid "We could not check this form just now. Please wait a moment and send it again."
 msgstr ""
 
-#: modules/security.php:1599
+#: modules/security.php:1614
 msgid "Sorry, you are not allowed to do that."
 msgstr ""
 
-#: modules/security.php:1603
+#: modules/security.php:1618
 msgid "Checkout is paused for a few minutes for maintenance. Please try again shortly."
 msgstr ""
 
-#: modules/security.php:1615
+#: modules/security.php:1630
 msgid "Sign in required."
 msgstr ""
 
@@ -1815,39 +1830,39 @@ msgstr ""
 msgid "units"
 msgstr ""
 
-#: modules/seo.php:988
+#: modules/seo.php:997
 msgid "All products"
 msgstr ""
 
 #. translators: %s: company registration number
-#: modules/seo.php:1043
+#: modules/seo.php:1052
 #, php-format
 msgid "Company number %s."
 msgstr ""
 
 #. translators: %s: legal name, address and company number
-#: modules/seo.php:1046
+#: modules/seo.php:1055
 #, php-format
 msgid "Seller: %s"
 msgstr ""
 
 #. translators: %s: email address
-#: modules/seo.php:1050
+#: modules/seo.php:1059
 #, php-format
 msgid "Email: %s"
 msgstr ""
 
 #. translators: %s: phone number
-#: modules/seo.php:1054
+#: modules/seo.php:1063
 #, php-format
 msgid "Phone: %s"
 msgstr ""
 
-#: modules/seo.php:1057
+#: modules/seo.php:1066
 msgid "Facts:"
 msgstr ""
 
-#: modules/seo.php:1062
+#: modules/seo.php:1071
 msgid "Buying"
 msgstr ""
 
@@ -2192,36 +2207,36 @@ msgstr ""
 msgid "Allow voice input"
 msgstr ""
 
-#: theme2exsel-core.php:471
-#: theme2exsel-core.php:636
+#: theme2exsel-core.php:572
+#: theme2exsel-core.php:737
 msgid "theme2exsel"
 msgstr ""
 
-#: theme2exsel-core.php:560
+#: theme2exsel-core.php:661
 msgid "Saved. Type a new value to replace it."
 msgstr ""
 
-#: theme2exsel-core.php:577
+#: theme2exsel-core.php:678
 msgid "You are not allowed to change these settings."
 msgstr ""
 
-#: theme2exsel-core.php:624
+#: theme2exsel-core.php:725
 msgid "Store identity"
 msgstr ""
 
-#: theme2exsel-core.php:625
+#: theme2exsel-core.php:726
 msgid "Modules"
 msgstr ""
 
-#: theme2exsel-core.php:637
+#: theme2exsel-core.php:738
 msgid "Run the setup wizard"
 msgstr ""
 
-#: theme2exsel-core.php:639
+#: theme2exsel-core.php:740
 msgid "Settings saved."
 msgstr ""
 
-#: theme2exsel-core.php:658
+#: theme2exsel-core.php:759
 msgid "(Needs WooCommerce.)"
 msgstr ""
 

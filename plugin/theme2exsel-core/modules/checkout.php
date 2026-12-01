@@ -64,6 +64,19 @@ if ( ! function_exists( 'theme2exsel_core_paying_real_order' ) ) {
 			|| isset( $_REQUEST['add-to-cart'] ) || isset( $_POST['woocommerce-process-checkout-nonce'] ) ) {
 			return false;
 		}
+		// A POST is only ever the order-pay form itself (woocommerce_pay + its own nonce). Any classic basket or
+		// checkout trigger, or the _wpnonce checkout fallback, means another action is riding along (Codex r12 Z1).
+		if ( isset( $_SERVER['REQUEST_METHOD'] ) && 'POST' === strtoupper( sanitize_key( wp_unslash( $_SERVER['REQUEST_METHOD'] ) ) ) ) {
+			if ( ! isset( $_POST['woocommerce_pay'], $_POST['woocommerce-pay-nonce'] ) ) {
+				return false;
+			}
+			foreach ( array( 'woocommerce_checkout_place_order', '_wpnonce', 'woocommerce-cart-nonce', 'update_cart', 'apply_coupon',
+				'remove_coupon', 'proceed', 'woocommerce_checkout_update_totals', 'cart', 'quantity', 'product_id', 'variation_id' ) as $theme2exsel_core_field ) {
+				if ( isset( $_POST[ $theme2exsel_core_field ] ) ) {
+					return false;
+				}
+			}
+		}
 		$path = (string) wp_parse_url( isset( $_SERVER['REQUEST_URI'] ) ? esc_url_raw( wp_unslash( $_SERVER['REQUEST_URI'] ) ) : '', PHP_URL_PATH );
 		if ( function_exists( 'rest_get_url_prefix' ) && false !== strpos( $path, '/' . rest_get_url_prefix() . '/' ) ) {
 			return false;
@@ -333,18 +346,11 @@ if ( theme2exsel_core_enabled( 'checkout_guards' ) && ! function_exists( 'theme2
 					$this->remember_base();
 					return;
 				}
-				global $wpdb;
-				$lock   = 't2xc_wcs_' . md5( (string) $this->get_customer_id() );
-				$locked = null;
-				// Wait up to 2 x 5 s for the other writer. A held lock means a save is in progress, which takes milliseconds.
-				// NULL means the database has no named locks (SQLite): go straight to compare-and-swap.
-				for ( $try = 0; $try < 2; $try++ ) {
-					$locked = $wpdb->get_var( $wpdb->prepare( 'SELECT GET_LOCK(%s, 5)', $lock ) );
-					if ( null === $locked || 1 === (int) $locked ) {
-						break;
-					}
-				}
-				if ( null === $locked || 1 !== (int) $locked ) {
+				$lock = 't2xc_wcs_' . md5( (string) $this->get_customer_id() );
+				// A real named lock only (MySQL/MariaDB answering exactly 1). SQLite's emulation answers a dummy
+				// value that must never count as held (Codex r12 Z8): compare-and-swap instead.
+				$locked = theme2exsel_core_db_lock( $lock, 5 ) || theme2exsel_core_db_lock( $lock, 5 );
+				if ( ! $locked ) {
 					// No lock: never write blind. Compare-and-swap instead, so a newer stored session is never overwritten.
 					$this->save_data_compare_and_swap();
 					$this->remember_base();
@@ -354,7 +360,7 @@ if ( theme2exsel_core_enabled( 'checkout_guards' ) && ! function_exists( 'theme2
 					$this->merge_stored_cart( $this->read_stored_raw() );
 					parent::save_data();
 				} finally {
-					$wpdb->query( $wpdb->prepare( 'SELECT RELEASE_LOCK(%s)', $lock ) );
+					theme2exsel_core_db_unlock( $lock );
 				}
 				$this->remember_base();
 			}
@@ -381,8 +387,25 @@ if ( theme2exsel_core_enabled( 'checkout_guards' ) && ! function_exists( 'theme2
 					$this->_data = $mine;
 					$raw         = $this->read_stored_raw();
 					if ( null === $raw ) {
-						parent::save_data(); // No row to race against: WooCommerce's own insert.
-						return;
+						// No row yet: an atomic INSERT on the unique session key. If another request inserted
+						// first, the insert fails and the loop merges against that row instead (Codex r12 Z8).
+						$suppress = $wpdb->suppress_errors( true );
+						$inserted = $wpdb->query(
+							$wpdb->prepare(
+								'INSERT INTO %i (session_key, session_value, session_expiry) VALUES (%s, %s, %d)',
+								$this->_table,
+								(string) $this->get_customer_id(),
+								maybe_serialize( $this->_data ),
+								$this->_session_expiration
+							)
+						);
+						$wpdb->suppress_errors( $suppress );
+						if ( false !== $inserted && $inserted > 0 ) {
+							wp_cache_delete( WC_Cache_Helper::get_cache_prefix( WC_SESSION_CACHE_GROUP ) . $this->get_customer_id(), WC_SESSION_CACHE_GROUP );
+							$this->_dirty = false;
+							return;
+						}
+						continue;
 					}
 					$this->merge_stored_cart( $raw );
 					$done = $wpdb->query(
@@ -679,6 +702,62 @@ if ( theme2exsel_core_enabled( 'checkout_guards' ) && ! function_exists( 'theme2
 		return false;
 	}
 	add_filter( 'woocommerce_add_to_cart_validation', 'theme2exsel_core_add_below_min', 20, 3 );
+
+	/**
+	 * Final check of the whole basket (Codex r12 Z7): every product's lines together (a variable product's
+	 * variations count towards the parent's minimum) must meet its minimum, whatever happened before - a line
+	 * removed, a quantity set to 0, a Store API update. Returns [ product_id => [ total, minimum ] ] below minimum.
+	 *
+	 * @return array
+	 */
+	function theme2exsel_core_min_order_shortfalls() {
+		$totals = array();
+		if ( function_exists( 'WC' ) && WC() && WC()->cart ) {
+			foreach ( WC()->cart->get_cart() as $item ) {
+				$pid = (int) ( $item['product_id'] ?? 0 );
+				if ( $pid ) {
+					$totals[ $pid ] = ( $totals[ $pid ] ?? 0 ) + (float) ( $item['quantity'] ?? 0 );
+				}
+			}
+		}
+		$short = array();
+		foreach ( $totals as $pid => $qty ) {
+			$minimum = theme2exsel_core_min_order( $pid );
+			if ( $minimum > 1 && $qty > 0 && $qty < $minimum ) {
+				$short[ $pid ] = array( $qty, $minimum );
+			}
+		}
+		return $short;
+	}
+
+	/** Classic basket and checkout: a shortfall is an error, which blocks checkout. */
+	function theme2exsel_core_min_order_check_cart() {
+		foreach ( theme2exsel_core_min_order_shortfalls() as $pid => $row ) {
+			theme2exsel_core_min_order_notice( $pid, (int) $row[1] );
+		}
+	}
+	add_action( 'woocommerce_check_cart_items', 'theme2exsel_core_min_order_check_cart', 20 );
+	add_action( 'woocommerce_after_checkout_validation', 'theme2exsel_core_min_order_check_cart', 20 );
+
+	/**
+	 * Store API basket and checkout: the same shortfall is a cart error.
+	 *
+	 * @param WP_Error $errors Errors.
+	 */
+	function theme2exsel_core_min_order_store_api( $errors ) {
+		if ( ! $errors instanceof WP_Error ) {
+			return;
+		}
+		foreach ( theme2exsel_core_min_order_shortfalls() as $pid => $row ) {
+			$product = wc_get_product( $pid );
+			$errors->add(
+				't2xc_below_minimum_order',
+				/* translators: 1: product name, 2: minimum order quantity */
+				sprintf( __( 'The minimum order for %1$s is %2$s.', 'theme2exsel-core' ), $product ? wp_strip_all_tags( $product->get_name() ) : '#' . $pid, number_format_i18n( (int) $row[1] ) )
+			);
+		}
+	}
+	add_action( 'woocommerce_store_api_cart_errors', 'theme2exsel_core_min_order_store_api', 20 );
 }
 
 /* ================================================================================================
@@ -1061,12 +1140,119 @@ if ( theme2exsel_core_enabled( 'pricing' ) && ! function_exists( 'theme2exsel_co
 			unset( $_GET['orderby'], $_REQUEST['orderby'] );
 		}
 		// phpcs:enable
-		// orderby is a public query var: WordPress has already copied it into the request's query vars.
-		if ( $wp instanceof WP && isset( $wp->query_vars['orderby'] ) && $is_price( $wp->query_vars['orderby'] ) ) {
-			unset( $wp->query_vars['orderby'] );
+		// orderby, min_price and max_price are public query vars: WordPress has already copied them into the
+		// request's query vars, where Product Collection reads them (Codex r12 Z2).
+		if ( $wp instanceof WP ) {
+			unset( $wp->query_vars['min_price'], $wp->query_vars['max_price'] );
+			if ( isset( $wp->query_vars['orderby'] ) && $is_price( $wp->query_vars['orderby'] ) ) {
+				unset( $wp->query_vars['orderby'] );
+			}
 		}
 	}
 	add_action( 'parse_request', 'theme2exsel_core_pricing_strip_price_args', 0 );
+
+	/**
+	 * Every product query, whatever built it (classic catalogue, Product Collection block, Store API, the WordPress
+	 * wp/v2/product REST route, shortcodes): no price range, no min/max price and no price ordering while prices
+	 * are withheld (Codex r12 Z2, Z3).
+	 *
+	 * @param array $vars Query vars or REST/block query args.
+	 * @return array
+	 */
+	function theme2exsel_core_pricing_strip_query_vars( $vars ) {
+		if ( ! is_array( $vars ) || ! theme2exsel_core_pricing_withheld() ) {
+			return $vars;
+		}
+		unset( $vars['priceRange'], $vars['price_range'], $vars['min_price'], $vars['max_price'] );
+		$orderby = isset( $vars['orderby'] ) ? $vars['orderby'] : '';
+		$orderby = is_array( $orderby ) ? implode( ' ', array_keys( $orderby ) ) : (string) $orderby;
+		if ( false !== stripos( $orderby, 'price' ) ) {
+			$vars['orderby'] = 'date';
+			$vars['order']   = 'DESC';
+		}
+		return $vars;
+	}
+	add_filter( 'query_loop_block_query_vars', 'theme2exsel_core_pricing_strip_query_vars', PHP_INT_MAX );
+	add_filter( 'rest_product_query', 'theme2exsel_core_pricing_strip_query_vars', PHP_INT_MAX );
+	add_filter( 'woocommerce_shortcode_products_query', 'theme2exsel_core_pricing_strip_query_vars', PHP_INT_MAX );
+
+	/**
+	 * The same for every WP_Query right before it builds SQL (blocks and REST set their vars before this runs).
+	 *
+	 * @param WP_Query $query Query.
+	 */
+	function theme2exsel_core_pricing_strip_wp_query( $query ) {
+		if ( $query instanceof WP_Query && theme2exsel_core_pricing_withheld() ) {
+			$query->query_vars = theme2exsel_core_pricing_strip_query_vars( $query->query_vars );
+		}
+	}
+	add_action( 'pre_get_posts', 'theme2exsel_core_pricing_strip_wp_query', PHP_INT_MAX );
+
+	/**
+	 * Fail-closed safety net: any product SQL that still filters or orders on WooCommerce's price lookup columns
+	 * while prices are withheld (a builder this plugin does not know) returns nothing and is ordered by date, so it
+	 * can never act as a price oracle.
+	 *
+	 * @param array    $clauses Clauses.
+	 * @param WP_Query $query   Query.
+	 * @return array
+	 */
+	function theme2exsel_core_pricing_price_sql_guard( $clauses, $query ) {
+		if ( ! is_array( $clauses ) || ! theme2exsel_core_pricing_withheld() ) {
+			return $clauses;
+		}
+		global $wpdb;
+		$price_col = '/wc_product_meta_lookup\.(?:min_price|max_price)/i';
+		if ( isset( $clauses['orderby'] ) && preg_match( $price_col, (string) $clauses['orderby'] ) ) {
+			$clauses['orderby'] = "{$wpdb->posts}.post_date DESC, {$wpdb->posts}.ID DESC";
+		}
+		if ( isset( $clauses['where'] ) && preg_match( $price_col, (string) $clauses['where'] ) ) {
+			$clauses['where'] .= ' AND 1=0 ';
+		}
+		return $clauses;
+	}
+	add_filter( 'posts_clauses', 'theme2exsel_core_pricing_price_sql_guard', PHP_INT_MAX, 2 );
+
+	/**
+	 * Sale status cannot be observed through selection either (on-sale Store API filter, on-sale shortcode,
+	 * Product Collection "on sale"): WooCommerce's on-sale id list is empty while prices are withheld. The real
+	 * list is never overwritten; the cached transient is simply not read for this request (Codex r12 Z5).
+	 *
+	 * @param mixed $pre Short-circuit value.
+	 * @return mixed
+	 */
+	function theme2exsel_core_pricing_on_sale_ids( $pre ) {
+		return theme2exsel_core_pricing_withheld() ? array() : $pre;
+	}
+	add_filter( 'pre_transient_wc_products_onsale', 'theme2exsel_core_pricing_on_sale_ids', PHP_INT_MAX );
+
+	/**
+	 * WooCommerce's guest checkout follows the buying model (Codex r12 Z6): guests may check out only when prices
+	 * are public and the "Guests may buy priced items" switch is on.
+	 *
+	 * @param mixed $pre Short-circuit value.
+	 * @return string
+	 */
+	function theme2exsel_core_pricing_guest_checkout_option( $pre ) {
+		return ( 'public' === theme2exsel_core_pricing_model() && theme2exsel_core_pricing_guests_buy() ) ? 'yes' : 'no';
+	}
+	add_filter( 'pre_option_woocommerce_enable_guest_checkout', 'theme2exsel_core_pricing_guest_checkout_option', PHP_INT_MAX );
+
+	/**
+	 * Classic checkout enforces the buying model on its own, independent of the order-pay exception (Codex r12 Z1):
+	 * placing a new order needs a viewer who may buy.
+	 */
+	function theme2exsel_core_pricing_checkout_guard() {
+		if ( ! theme2exsel_core_pricing_can_buy() ) {
+			wc_add_notice(
+				( is_user_logged_in() || 'enquiry' === theme2exsel_core_pricing_model() )
+					? __( 'Online buying is not available. Ask for a quote instead.', 'theme2exsel-core' )
+					: __( 'Sign in to your account to buy.', 'theme2exsel-core' ),
+				'error'
+			);
+		}
+	}
+	add_action( 'woocommerce_checkout_process', 'theme2exsel_core_pricing_checkout_guard', 0 );
 
 	/**
 	 * Price ordering options leave the catalogue sort menu, and a price order falls back to the default.

@@ -431,17 +431,116 @@ add_action(
  */
 // Not in a request where the theme has already loaded (e.g. the plugin-activation request itself): the theme then
 // runs its own copies for that one request, and from the next request on the plugin's copies load first.
+/**
+ * A module's on/off switch read straight from the stored option, usable at plugin load (before the module registry
+ * exists). Unset switches take the bundled default.
+ *
+ * @param string $id      Module id.
+ * @param bool   $default Default when unset.
+ * @return bool
+ */
+function theme2exsel_core_switch_raw( $id, $default ) {
+	$saved = get_option( 't2xc_modules', array() );
+	return is_array( $saved ) && isset( $saved[ $id ] ) ? (bool) $saved[ $id ] : (bool) $default;
+}
+
 if ( 'theme2exsel' === get_option( 'template' ) && ! did_action( 'after_setup_theme' ) && ! function_exists( 'theme2exsel_canonical' ) ) {
-	foreach ( array(
-		'theme2exsel_head_tags'          => 'includes/theme-seo.php',
-		'theme2exsel_vat_number_formats' => 'includes/theme-checkout-fields.php',
-	) as $theme2exsel_core_sentinel => $theme2exsel_core_file ) {
+	// The relocated search/structured-data layer belongs to the SEO module and loads only while it is on; with it
+	// off, the theme falls back to its own minimal canonical URL (Codex r12 Z21). VAT-number capture is part of the
+	// buying model's checkout fields.
+	$theme2exsel_core_relocated = array();
+	if ( theme2exsel_core_switch_raw( 'seo', true ) ) {
+		$theme2exsel_core_relocated['theme2exsel_head_tags'] = 'includes/theme-seo.php';
+	}
+	if ( theme2exsel_core_switch_raw( 'pricing', true ) ) {
+		$theme2exsel_core_relocated['theme2exsel_vat_number_formats'] = 'includes/theme-checkout-fields.php';
+	}
+	foreach ( $theme2exsel_core_relocated as $theme2exsel_core_sentinel => $theme2exsel_core_file ) {
 		if ( ! function_exists( $theme2exsel_core_sentinel ) && is_readable( THEME2EXSEL_CORE_DIR . $theme2exsel_core_file ) ) {
 			require_once THEME2EXSEL_CORE_DIR . $theme2exsel_core_file;
 		}
 	}
-	unset( $theme2exsel_core_sentinel, $theme2exsel_core_file );
+	unset( $theme2exsel_core_relocated, $theme2exsel_core_sentinel, $theme2exsel_core_file );
 }
+
+/*
+ * When a setting changes what visitors may see (buying model, module switches, SEO routes), stored copies of pages
+ * must not keep serving the old answer (Codex r12 Z4, Z22): supported page caches are purged, the theme's fragment
+ * cache is bumped, and rewrite rules are refreshed on the next request. Sites behind an external cache (CDN,
+ * Varnish, host cache) are told through the theme2exsel_core_visibility_changed action and the documentation.
+ */
+
+/**
+ * Purge every page cache this plugin knows how to purge, then announce the change.
+ *
+ * @param string $reason Why.
+ */
+function theme2exsel_core_purge_page_caches( $reason = 'settings' ) {
+	if ( function_exists( 'theme2exsel_cache_bump' ) ) {
+		theme2exsel_cache_bump();
+	}
+	if ( function_exists( 'wp_cache_clear_cache' ) ) {
+		wp_cache_clear_cache();                       // WP Super Cache.
+	}
+	if ( function_exists( 'w3tc_flush_all' ) ) {
+		w3tc_flush_all();                             // W3 Total Cache.
+	}
+	if ( function_exists( 'rocket_clean_domain' ) ) {
+		rocket_clean_domain();                        // WP Rocket.
+	}
+	if ( function_exists( 'sg_cachepress_purge_cache' ) ) {
+		sg_cachepress_purge_cache();                  // SiteGround Optimizer.
+	}
+	if ( class_exists( 'WpFastestCache' ) && isset( $GLOBALS['wp_fastest_cache'] ) && method_exists( $GLOBALS['wp_fastest_cache'], 'deleteCache' ) ) {
+		$GLOBALS['wp_fastest_cache']->deleteCache( true ); // WP Fastest Cache.
+	}
+	do_action( 'litespeed_purge_all' );               // LiteSpeed Cache.
+	do_action( 'wphb_clear_page_cache' );             // Hummingbird.
+	do_action( 'breeze_clear_all_cache' );            // Breeze.
+	wp_cache_flush();
+	do_action( 'theme2exsel_core_visibility_changed', $reason );
+}
+
+/**
+ * Settings that change visibility: purge caches; settings that change routes: refresh rewrite rules.
+ *
+ * @param mixed  $old    Old value.
+ * @param mixed  $value  New value.
+ * @param string $option Option name.
+ */
+function theme2exsel_core_on_settings_change( $old, $value, $option ) {
+	if ( $old === $value ) {
+		return;
+	}
+	theme2exsel_core_purge_page_caches( (string) $option );
+	if ( in_array( $option, array( 't2xc_modules', 't2xc_seo' ), true ) ) {
+		update_option( 't2xc_flush_rewrites', 1, false );
+	}
+}
+foreach ( array( 't2xc_pricing', 't2xc_modules', 't2xc_seo', 't2xc_checkout_guards' ) as $theme2exsel_core_opt ) {
+	add_action( 'update_option_' . $theme2exsel_core_opt, 'theme2exsel_core_on_settings_change', 10, 3 );
+	add_action(
+		'add_option_' . $theme2exsel_core_opt,
+		static function ( $option, $value ) {
+			theme2exsel_core_on_settings_change( null, $value, $option );
+		},
+		10,
+		2
+	);
+}
+unset( $theme2exsel_core_opt );
+
+add_action(
+	'init',
+	static function () {
+		if ( get_option( 't2xc_flush_rewrites' ) ) {
+			delete_option( 't2xc_flush_rewrites' );
+			delete_option( 't2xc_seo_rewrite' );
+			flush_rewrite_rules( false );
+		}
+	},
+	PHP_INT_MAX
+);
 
 add_action(
 	'before_woocommerce_init',
@@ -677,6 +776,48 @@ function theme2exsel_core_render_settings() {
 /* ------------------------------------------------------------------------------------------------
  * Small shared helpers
  * --------------------------------------------------------------------------------------------- */
+
+/**
+ * Whether the database offers real named locks (MySQL / MariaDB). The SQLite integration emulates GET_LOCK with a
+ * dummy answer that must never be taken as a held lock.
+ *
+ * @return bool
+ */
+function theme2exsel_core_db_has_locks() {
+	global $wpdb;
+	if ( ( defined( 'DB_ENGINE' ) && 'sqlite' === strtolower( (string) DB_ENGINE ) ) || ( class_exists( 'WP_SQLite_DB' ) && $wpdb instanceof WP_SQLite_DB ) ) {
+		return false;
+	}
+	return (bool) apply_filters( 'theme2exsel_core_db_has_locks', true );
+}
+
+/**
+ * Take a named database lock. True only when the database really holds it for this connection.
+ *
+ * @param string $name    Lock name (64 chars max).
+ * @param int    $timeout Seconds to wait.
+ * @return bool
+ */
+function theme2exsel_core_db_lock( $name, $timeout = 5 ) {
+	if ( ! theme2exsel_core_db_has_locks() ) {
+		return false;
+	}
+	global $wpdb;
+	$got = $wpdb->get_var( $wpdb->prepare( 'SELECT GET_LOCK(%s, %d)', substr( (string) $name, 0, 64 ), (int) $timeout ) );
+	return '1' === (string) $got;
+}
+
+/**
+ * Release a named database lock taken with theme2exsel_core_db_lock().
+ *
+ * @param string $name Lock name.
+ */
+function theme2exsel_core_db_unlock( $name ) {
+	if ( theme2exsel_core_db_has_locks() ) {
+		global $wpdb;
+		$wpdb->query( $wpdb->prepare( 'SELECT RELEASE_LOCK(%s)', substr( (string) $name, 0, 64 ) ) );
+	}
+}
 
 /**
  * Base64url-encode bytes (OAuth state, PKCE, signed tokens). Uses libsodium, which WordPress always provides
