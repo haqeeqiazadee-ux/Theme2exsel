@@ -200,6 +200,15 @@ SAFE_PROTOCOLS = {"http", "https", "mailto", "tel", "sms", "ftp", "ftps", "news"
                   "feed", "telnet", "webcal", "xmpp", "sftp", "skype", "viber", "whatsapp", "geo"}
 
 
+def ent_flags_ok(arg: str) -> bool:
+    """ENT_ constants joined only by |, including ENT_QUOTES (ENT_QUOTES & 0 would switch quote escaping off)."""
+    arg = arg.strip()
+    if not re.fullmatch(r"\\?ENT_[A-Z0-9_]+(?:\s*\|\s*\\?ENT_[A-Z0-9_]+)*", arg):
+        return False
+    names = [x.lstrip("\\") for x in re.split(r"\s*\|\s*", arg)]
+    return "ENT_QUOTES" in names and "ENT_NOQUOTES" not in names
+
+
 def protocols_ok(arg: str) -> bool:
     """null, or a literal array of harmless URL schemes (never javascript:, data:, vbscript:)."""
     arg = arg.strip()
@@ -211,8 +220,17 @@ def protocols_ok(arg: str) -> bool:
 
 
 def allowed_html_ok(arg: str) -> bool:
-    """A static allowed-HTML policy must not allow an on* event-handler attribute or a javascript: scheme."""
-    return not re.search(r"""['"]on[a-z]+['"]|javascript:""", arg, re.I)
+    """A static allowed-HTML policy (written out as array( ... ) or [ ... ]) must be plain literals only, with no
+    concatenation, escape sequence or computed key (so no 'on' . 'click'), and must not allow an on* event-handler
+    attribute or a javascript: scheme. A policy that is not written out (self::svg_tags(), a variable) is the
+    developer's own and is not analysed."""
+    arg = arg.strip()
+    if not re.match(r"^(?:\\?array\s*\(|\[)", arg, re.I):
+        return True
+    if re.search(r"""['"]on[a-z]+['"]|javascript:""", arg, re.I) or "\\" in arg:
+        return False
+    skeleton = re.sub(r"'[^']*'|\"[^\"$]*\"", "S", arg)
+    return bool(re.fullmatch(r"(?:\s|,|=>|\(|\)|\[|\]|\\?array|true|false|null|\d+|S)*", skeleton, re.I))
 
 
 def literal_array(part: str) -> bool:
@@ -355,7 +373,7 @@ def safe_part(part: str) -> bool:
             # Quotes are escaped only with ENT_QUOTES (the default is ENT_COMPAT before PHP 8.1, which leaves ' alone,
             # and WordPress still runs on older PHP): require it explicitly.
             args = call_args(part, m)
-            if args is None or len(args) < 2 or "ENT_QUOTES" not in args[1].upper() or "ENT_NOQUOTES" in args[1].upper():
+            if args is None or len(args) < 2 or not ent_flags_ok(args[1]):
                 return False
         if name == "wc_price":
             # wc_price( $price, $args ): the options array (price_format, separators, currency) is printed unescaped
@@ -400,7 +418,7 @@ def safe_part(part: str) -> bool:
     m = ALL_ARGS_CALL.match(part)
     if m:
         args = call_args(part, m)
-        return args is not None and len(args) >= 1 and all(safe_part(a) for a in args)
+        return args is not None and len(args) >= 1 and all(safe_part(a) or literal_array(a) for a in args)
     m = FORMAT_CALL.match(part)
     if m:
         return sprintf_safe(call_args(part, m))
@@ -418,6 +436,8 @@ def safe_part(part: str) -> bool:
         args = call_args(part, m)
         if args is None or len(args) != 2 or not literal(args[0]):
             return False
+        if literal_array(args[1]):
+            return True  # static text: implode( ', ', array( 'a', 'b' ) )
         inner = re.match(r"^\\?array_map\s*(?=\()", args[1], re.I)
         mapped = call_args(args[1], inner) if inner else None
         return bool(mapped) and len(mapped) == 2 and bool(ESCAPER_NAME.fullmatch(mapped[0]))
@@ -659,6 +679,17 @@ ECHO_FIXTURES = {
     "\\var_dump( $x );": True, "\\readfile( $x );": True, "\\passthru( $x );": True, "\\vprintf( '%s', array( $x ) );": True,
     "$debug = print_r( $x, true );": False, "$debug = var_export( $x, true );": False,
     "echo esc_html( print_r( $x, true ) );": False, "$d = print_r( $x, $return );": True, "$d = print_r( $x, false );": True,
+    # Codex pass 24: flags and static policies are read strictly
+    "echo htmlspecialchars( $x, ENT_QUOTES & 0 );": True, "echo htmlentities( $x, ENT_QUOTES ^ ENT_QUOTES );": True,
+    "echo htmlspecialchars( $x, ENT_QUOTES | ENT_HTML5, 'UTF-8' );": False, "echo htmlspecialchars( $x, \\ENT_QUOTES );": False,
+    "echo htmlspecialchars( $x, ENT_QUOTES | ENT_NOQUOTES );": True,
+    "echo wp_kses( $x, array( 'a' => array( 'on' . 'click' => true ) ) );": True,
+    "echo wp_kses( $x, array( 'a' => array( \"on\\x63lick\" => true ) ) );": True,
+    "echo wp_kses( $x, array( 'a' => array( $k => true ) ) );": True,
+    "echo wp_kses( $x, array( 'a' => array( 'href' => true, 'title' => true ), 'b' => array() ) );": False,
+    "echo wp_kses( $x, [ 'a' => [ 'href' => true ] ] );": False,
+    "echo max( array( 1, 2 ) );": False, "echo min( [ 1, 2 ] );": False, "echo max( array( $a, 2 ) );": True,
+    "echo implode( ', ', array( 'a', 'b' ) );": False, "echo implode( ', ', array( 'a', $b ) );": True,
     # htmlspecialchars / htmlentities escape quotes only with ENT_QUOTES
     "echo htmlspecialchars( $x );": True, "echo htmlspecialchars( $x, ENT_NOQUOTES );": True,
     "echo htmlspecialchars( $x, ENT_COMPAT );": True, "echo htmlspecialchars( $x, $flags );": True,
