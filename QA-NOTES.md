@@ -143,9 +143,12 @@ row: 7bc21ef.
     `date`/`wp_date` with a literal format, `max`/`min` of safe operands, `implode` with a literal glue over
     `array_map('esc_html', ...)`, and `sprintf` with a plain single-quoted format (no escapes, no `*`) whose
     specifiers are mapped to their arguments the way PHP maps them.
+  - One evaluator judges everything: `unescaped_echo` only splits the comma-separated arguments and asks `safe_part` about
+    each, so ternary, comparison and concatenation precedence live in one place. A variable, property or constant
+    named `or`, `and`, `xor` or `instanceof` is a variable, and `++`/`--` keep strings (Codex pass 14).
   - Helper calls judged by their arguments are never safe with PHP 8 named arguments or a `...` spread, because
     position decides what is printed. Also flagged on purpose: `match`, indexing a call result, `b'...'` literals.
-  - Its 184 fixtures run on every packaging run (`--self-test` runs them alone); a misjudged fixture fails the
+  - Its 214 fixtures run on every packaging run (`--self-test` runs them alone); a misjudged fixture fails the
     package. They include `echo "$x"`, `echo "a" . $x`, `echo esc_html($a), "$x"` (flagged) and `echo 'literal'`,
     `echo esc_html($x)` (not flagged), and every case Codex listed in passes 5 to 13. A planted file with three bad
     echoes (`ECHO "<p>$x</p>"`, a multi-line `echo(`, a comma-separated pair) is flagged by `envato_gates`.

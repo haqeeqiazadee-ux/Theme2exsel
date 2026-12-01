@@ -116,6 +116,9 @@ SAFE_CALL = re.compile(r"^\\?(?:esc_html|esc_attr|esc_url|esc_js|esc_textarea|es
                        r"|get_current_user_id|get_current_blog_id|time|boolval|intdiv|array_sum|array_product|str_word_count"
                        r"|current_user_can|has_action|has_filter|get_queried_object_id|get_num_queries"
                        r"|is_object|is_scalar|is_callable|is_iterable|is_countable|is_resource"
+                       # string and array predicates that return an integer or a boolean
+                       r"|in_array|array_key_exists|str_contains|str_starts_with|str_ends_with|strpos|stripos|strcmp"
+                       r"|strcasecmp|version_compare|preg_match|crc32|ord|hexdec|wp_next_scheduled|get_post_thumbnail_id"
                        # core boolean checks, listed one by one: a wildcard would accept a plugin's own is_x() that
                        # returns markup
                        r"|is_numeric|is_array|is_string|is_null|is_int|is_bool|is_float|is_user_logged_in|is_admin"
@@ -196,7 +199,8 @@ def literal(part: str) -> bool:
 # whatever the operands, but only the comparisons, not bitwise | & ^ which can yield strings); . ; + - * / % ** << >> (a
 # number). Looked for with quotes and brackets masked out.
 LOGICAL_OPERATOR = re.compile(r"===|!==|==|!=|<>|<=>|<=|>=|&&|\|\||(?<![-=<])<(?![<=])|(?<![-=>])>(?![>=])"
-                              r"|\b(?:and|or|xor|instanceof)\b", re.I)
+                              # the keyword operators, but not a variable, property or constant of that name ($or, ->or)
+                              r"|(?<![\w$>:\\])(?:and|or|xor|instanceof)(?![\w(])", re.I)
 BITWISE_OPERATOR = re.compile(r"(?<![&|])[&|^](?![&|])")
 NUMERIC_OPERATOR = re.compile(r"\*\*|<<|>>|[*/%]|(?<!\+)\+(?![+=])|(?<!-)-(?![->=-])")
 
@@ -215,7 +219,7 @@ def sprintf_safe(args: list) -> bool:
         idx = int(pos) if pos else nxt
         if not pos:
             nxt += 1
-        if conv in "dufFeEgGboxX":
+        if conv in "dufFeEgGhHboxX":
             continue
         if idx < 1 or idx >= len(args) or not safe_part(args[idx]):
             return False
@@ -250,7 +254,7 @@ def safe_part(part: str) -> bool:
     # Arithmetic and shifts give numbers (or the word "Array" for array union), never markup.
     if NUMERIC_OPERATOR.search(flat):
         return True
-    if part[:1] in "!-+" and len(part) > 1:
+    if part[:1] in "!-+" and len(part) > 1 and part[:2] not in ("--", "++"):
         return True  # unary ! gives a boolean and unary - / + a number, whatever the operand
     if CAST_NUM.match(part):
         return True  # (int) / (float) / (bool) of anything is a number or a boolean
@@ -400,40 +404,10 @@ def interpolates(body: str) -> bool:
 
 
 def unescaped_echo(expr: str) -> bool:
-    """True when any concatenated part of an echo/print argument can carry unescaped data (Codex r12 Z37 closure):
-    a variable, an unlisted call, or a double-quoted string that interpolates a variable. In a parenthesised
-    ternary only the two branches are output, so only they are judged. echo takes several comma-separated
-    arguments: every one is judged."""
-    args = [a for _, a in split_top(expr.strip(), ",")]
-    if len(args) > 1:
-        return any(unescaped_echo(a) for a in args)
-    # An unparenthesised ternary at the top level, judged BEFORE splitting on '.': concatenation binds tighter than
-    # ?:, so in "c ? 'a' . $x : ''" the branches are the concatenations. In a plain "cond ? a : b" only a and b are
-    # output; for ?:, ?? and nested forms every piece can be output, so every piece is judged.
-    pieces = split_top(expr.strip(), "?:")
-    if len(pieces) > 1:
-        plain = len(pieces) == 3 and pieces[0][0] == "?" and pieces[1][0] == ":"
-        return any(unescaped_echo(piece) for _, piece in (pieces[1:] if plain else pieces))
-    for part in split_concat(expr.strip()):
-        if wrapped(part):
-            inner = split_top(part[1:-1], "?:")
-            if len(inner) == 3 and inner[0][0] == "?" and inner[1][0] == ":":
-                if unescaped_echo(inner[1][1]) or unescaped_echo(inner[2][1]):
-                    return True
-                continue
-            if unescaped_echo(part[1:-1]):
-                return True
-            continue
-        if literal_string(part, "'"):
-            continue
-        if literal_string(part, '"'):
-            if interpolates(part[1:-1]):
-                return True
-            continue
-        if safe_part(part):
-            continue
-        return True
-    return False
+    """True when an echo/print statement can print unescaped data (Codex r12 Z37 closure). echo takes several
+    comma-separated arguments: every one must be safe. Each argument is judged by safe_part(), which reads operators
+    the way PHP binds them and treats anything it does not understand as unsafe."""
+    return any(not safe_part(a) for _, a in split_top(expr.strip(), ",")) or not expr.strip()
 
 
 ECHO_FIXTURES = {
@@ -516,6 +490,18 @@ ECHO_FIXTURES = {
     "echo is_object( $x );": False, "echo boolval( $x );": False, "echo intdiv( $x, 2 );": False,
     "echo array_sum( $items );": False, "echo current_user_can( 'manage_options' );": False, "echo get_num_queries();": False,
     "echo $obj->name;": True, "echo $a['k'];": True, "echo $a->b - 1;": False,
+    # Codex pass 14: a variable or property named like an operator keyword is a variable; ++/-- keep strings; a
+    # comparison binds looser than '.', so the whole expression is a boolean or an integer
+    "echo $or;": True, "echo $and;": True, "echo $xor;": True, "echo $instanceof;": True, "echo $obj->or;": True,
+    "echo $a and $b;": False, "echo $a or $b;": False, "echo --$x;": True, "echo ++$x;": True, "echo $x++;": True,
+    "echo $x--;": True, "echo -$x;": False,
+    "echo $a . $b === 'ab';": False, "echo $a . $b == $c;": False, "echo $a . $b > $c;": False,
+    "echo $a . $b <=> $c;": False, "echo $a . $b && $c;": False, "echo ( $a . $b === 'ab' );": False,
+    "echo sprintf( '%h', $n );": False, "echo sprintf( '%H', $n );": False,
+    "echo in_array( $x, $items, true );": False, "echo array_key_exists( $key, $items );": False,
+    "echo str_contains( $x, 'a' );": False, "echo strpos( $x, 'a' );": False, "echo version_compare( $a, $b );": False,
+    "echo preg_match( '/a/', $x );": False, "echo crc32( $x );": False, "echo ord( $x );": False,
+    "echo wp_next_scheduled( 'hook' );": False, "echo get_post_thumbnail_id( $id );": False,
     # function names are case-insensitive and may be fully qualified (Codex pass 8)
     "echo NL2BR( esc_html( $x ) );": False, "echo \\nl2br( esc_html( $x ) );": False, "echo (INT) $n;": False,
     "echo ESC_HTML( $x );": False, "echo \\esc_html( $x );": False, "echo Esc_Sql( $x );": True,
