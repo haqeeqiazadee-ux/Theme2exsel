@@ -113,7 +113,9 @@ SAFE_CALL = re.compile(r"^\\?(?:esc_html|esc_attr|esc_url|esc_js|esc_textarea|es
                        r"|settings_fields|checked|selected|disabled|htmlspecialchars|htmlentities"
                        # calls that return a number or boolean, never markup
                        r"|count|sizeof|strlen|mb_strlen|round|ceil|floor|abs|empty|isset|get_the_id"
-                       r"|get_current_user_id|get_current_blog_id|time"
+                       r"|get_current_user_id|get_current_blog_id|time|boolval|intdiv|array_sum|array_product|str_word_count"
+                       r"|current_user_can|has_action|has_filter|get_queried_object_id|get_num_queries"
+                       r"|is_object|is_scalar|is_callable|is_iterable|is_countable|is_resource"
                        # core boolean checks, listed one by one: a wildcard would accept a plugin's own is_x() that
                        # returns markup
                        r"|is_numeric|is_array|is_string|is_null|is_int|is_bool|is_float|is_user_logged_in|is_admin"
@@ -135,16 +137,12 @@ JOIN_CALL = re.compile(r"^\\?(?:implode|join)\s*(?=\()", re.I)
 ESCAPER_NAME = re.compile(r"""^(?:'|")\\{0,2}(?:esc_html|esc_attr|esc_url|esc_js|esc_textarea|absint|intval)(?:'|")$""", re.I)
 # date( 'Y-m-d' ): digits and localised month/day names from a literal format; only the format must be literal.
 DATE_CALL = re.compile(r"^\\?(?:date|gmdate|wp_date|date_i18n)\s*(?=\()", re.I)
-# printf-style conversions that print only numbers (%d %u %f %e %b %o %x %c are not markup).
-NUMERIC_SPEC = re.compile(r"%(?:\d+\$)?[-+ 0]*(?:\d+)?(?:\.\d+)?[dufFeEgGboxX]")
-FORMAT_SPEC = re.compile(r"%(?:\d+\$)?[-+ 0']*(?:\d+)?(?:\.\d+)?[a-zA-Z]")
 NAMED_ARG = re.compile(r"^[A-Za-z_]\w*\s*:(?!:)\s*")
 CAST_NUM = re.compile(r"^\(\s*(?:int|integer|float|double|bool|boolean)\s*\)\s*", re.I)
 CAST_STR = re.compile(r"^\(\s*string\s*\)\s*", re.I)
 NUMBER = re.compile(r"[+-]?(?:\d[\d_]*(?:\.\d[\d_]*)?(?:[eE][+-]?\d+)?|0[xX][0-9a-fA-F_]+|0[bB][01_]+|0[oO][0-7_]+)")
 CONSTANT = re.compile(r"(?:true|false|null)|PHP_EOL|PHP_INT_MAX|PHP_INT_MIN|PHP_VERSION_ID|PHP_VERSION", re.I)
 # Operators whose result is a boolean or an integer, whatever the operands: comparison, logical and shift.
-VALUE_OPERATOR = re.compile(r"===|!==|==|!=|<>|<=>|<=|>=|<<|>>|&&|\|\||(?<![-=])<(?![<=])|(?<![-=>])>(?![>=])|\b(?:and|or|xor|instanceof)\b", re.I)
 
 
 def masked(part: str) -> str:
@@ -176,12 +174,16 @@ def masked(part: str) -> str:
 
 
 def call_args(part: str, m) -> list:
-    """The top-level arguments of the call matched by m, or None when the argument list does not run to the end."""
+    """The top-level arguments of the call matched by m, or None when the argument list does not run to the end or
+    uses a PHP 8 named argument or a spread (...): what such an argument does depends on its name, so the call is
+    never judged safe."""
     args = part[m.end():]
     if not wrapped(args):
         return None
-    # PHP 8 named arguments (trim( string: $x )): judged by their value
-    return [NAMED_ARG.sub("", a, count=1) for _, a in split_top(args[1:-1], ",")]
+    out = [a for _, a in split_top(args[1:-1], ",")]
+    if any(NAMED_ARG.match(a) or a.startswith("...") for a in out):
+        return None
+    return out
 
 
 def literal(part: str) -> bool:
@@ -190,27 +192,67 @@ def literal(part: str) -> bool:
             or bool(NUMBER.fullmatch(part)) or bool(CONSTANT.fullmatch(part)))
 
 
+# Top-level operators, from the loosest binding down (PHP 8): ?: ?? ; || && and or xor and the comparisons (a boolean
+# whatever the operands, but only the comparisons, not bitwise | & ^ which can yield strings); . ; + - * / % ** << >> (a
+# number). Looked for with quotes and brackets masked out.
+LOGICAL_OPERATOR = re.compile(r"===|!==|==|!=|<>|<=>|<=|>=|&&|\|\||(?<![-=<])<(?![<=])|(?<![-=>])>(?![>=])"
+                              r"|\b(?:and|or|xor|instanceof)\b", re.I)
+BITWISE_OPERATOR = re.compile(r"(?<![&|])[&|^](?![&|])")
+NUMERIC_OPERATOR = re.compile(r"\*\*|<<|>>|[*/%]|(?<!\+)\+(?![+=])|(?<!-)-(?![->=-])")
+
+
+def sprintf_safe(args: list) -> bool:
+    """sprintf( format, ... ) is safe when the format is a plain single-quoted literal (no escapes, no * width) and
+    every argument that feeds a non-numeric conversion is safe. Specifiers are mapped to arguments the way PHP maps
+    them, positional ones (%2$s) included."""
+    if args is None or not args or not literal_string(args[0].strip(), "'") or "\\" in args[0]:
+        return False
+    fmt = args[0].strip()[1:-1].replace("%%", "")
+    if re.search(r"%[^a-zA-Z%]*\*", fmt):
+        return False
+    nxt = 1
+    for pos, conv in re.findall(r"%(?:(\d+)\$)?(?:[-+ 0]|'.)*\d*(?:\.\d+)?([a-zA-Z])", fmt):
+        idx = int(pos) if pos else nxt
+        if not pos:
+            nxt += 1
+        if conv in "dufFeEgGboxX":
+            continue
+        if idx < 1 or idx >= len(args) or not safe_part(args[idx]):
+            return False
+    return True
+
+
 def safe_part(part: str) -> bool:
     """True when the WHOLE part can be printed without escaping: a literal, a safe call (its argument list runs to the
-    end of the part), a wrapper of safe output, a numeric cast, arithmetic or a comparison of safe operands.
-    'esc_html($a) . $b' is two parts; 'esc_html($a) ?? $b' or 'esc_html($a)[0]' is one part that is not a whole
-    call, so it is not safe."""
+    end of the part), a wrapper of safe output, a numeric cast, arithmetic or a comparison. Operators are taken
+    loosest first, as PHP binds them, so 'a . $x << 1' is read as 'a' . ($x << 1). Anything not understood is NOT safe."""
     part = part.strip()
     if literal(part):
         return True
     if wrapped(part):
         return safe_part(part[1:-1])
-    # Comparison, logical and shift operators yield a boolean or an integer whatever their operands.
-    if VALUE_OPERATOR.search(masked(part)):
-        return True
-    # Arithmetic: a cast binds tighter than + - * / %, so split first. A leading unary sign or ! is stripped.
-    pieces = split_top(part, "+-*/%")
+    # A ternary, ?: or ??: a plain "c ? a : b" prints a or b only; every other form can print any piece.
+    pieces = split_top(part, "?:")
     if len(pieces) > 1:
-        return all(safe_part(piece) for _, piece in pieces)
+        plain = len(pieces) == 3 and pieces[0][0] == "?" and pieces[1][0] == ":"
+        return all(safe_part(piece) for _, piece in (pieces[1:] if plain else pieces))
+    flat = masked(part)
+    # Bitwise | & ^ can return strings: not understood, so not safe.
+    if BITWISE_OPERATOR.search(flat):
+        return False
+    # Comparison and logical operators yield a boolean whatever their operands.
+    if LOGICAL_OPERATOR.search(flat):
+        return True
+    # Concatenation binds tighter than comparison but looser than arithmetic and shifts.
+    parts = split_concat(part)
+    if len(parts) > 1:
+        return all(safe_part(piece) for piece in parts)
+    # Arithmetic and shifts give numbers (or the word "Array" for array union), never markup.
+    if NUMERIC_OPERATOR.search(flat):
+        return True
     if part[:1] in "!-+" and len(part) > 1:
         return True  # unary ! gives a boolean and unary - / + a number, whatever the operand
-    m = CAST_NUM.match(part)
-    if m:
+    if CAST_NUM.match(part):
         return True  # (int) / (float) / (bool) of anything is a number or a boolean
     m = CAST_STR.match(part)
     if m:
@@ -236,17 +278,7 @@ def safe_part(part: str) -> bool:
         return args is not None and len(args) >= 1 and all(safe_part(a) for a in args)
     m = FORMAT_CALL.match(part)
     if m:
-        args = call_args(part, m)
-        if args is None or len(args) < 1 or not literal(args[0]):
-            return False
-        # Arguments that feed a numeric conversion (%d, %.2f, ...) cannot print markup; the rest must be safe. Matched
-        # in order when the format uses plain specifiers; positional ones (%1$s) need every argument safe.
-        fmt = args[0].strip()[1:-1]
-        specs = [x for x in FORMAT_SPEC.findall(fmt.replace("%%", ""))]
-        if specs and "$" not in "".join(specs):
-            return all(NUMERIC_SPEC.fullmatch(sp) is not None or (i + 1 < len(args) and safe_part(args[i + 1]))
-                       for i, sp in enumerate(specs)) and len(args) - 1 >= len(specs)
-        return all(safe_part(a) for a in args[1:])
+        return sprintf_safe(call_args(part, m))
     m = JOIN_CALL.match(part)
     if m:
         args = call_args(part, m)
@@ -418,7 +450,7 @@ ECHO_FIXTURES = {
     'echo "\\\\$x";': True, 'echo "a\\\\\\$x";': False, 'echo "\\\\\\\\$x";': True,
     # every comma-separated echo argument is judged; a safe call must be the whole part (Codex closure pass 2)
     'echo esc_html($safe), "$x";': True, "echo esc_html( $a ), ' ', esc_attr( $b );": False,
-    "echo esc_html( $a ) + $b;": True, "echo esc_html( $a ) ?? $b;": True, "echo nl2br( esc_html( $t ) );": False,
+    "echo esc_html( $a ) + $b;": False, "echo esc_html( $a ) ?? $b;": True, "echo nl2br( esc_html( $t ) );": False,
     "echo nl2br( $t );": True, "echo (int) $n;": False, "echo (int) $n ?? $raw;": True,
     # a part that starts and ends with a quote is not necessarily one literal; top-level ternary pieces are judged
     "echo 'a' ? $x : 'b';": True, "echo 'a' ?: $x;": True, "echo 'a' ?? $x;": True, "echo $ok ? 'yes' : 'no';": False, "echo $ok ? $raw : 'no';": True,
@@ -443,7 +475,7 @@ ECHO_FIXTURES = {
     "echo (string) esc_html( $x );": False, "echo (string) 123;": False, "echo nl2br( esc_html( $x ), false );": False,
     "echo trim( esc_html( $x ) );": False, "echo strtoupper( esc_html( $x ) );": False,
     "echo htmlspecialchars( $x, ENT_QUOTES, 'UTF-8' );": False, "echo (string) $x;": True, "echo trim( $x );": True,
-    "echo strtoupper( $x );": True, "echo $a + 1;": True, "echo strlen( $x ) . $y;": True, "echo sprintf( '%s', $x );": True,
+    "echo strtoupper( $x );": True, "echo $a + 1;": False, "echo strlen( $x ) . $y;": True, "echo sprintf( '%s', $x );": True,
     # Codex pass 11: number_format prints its separator arguments (a real bypass); the rest are ordinary safe code
     "echo number_format( 1234, 0, '.', $x );": True, "echo number_format( 1.5, 1, $x, '' );": True,
     "echo number_format( $n, 2, '.', ',' );": False, "echo number_format( $n );": False,
@@ -461,12 +493,29 @@ ECHO_FIXTURES = {
     # Codex pass 12: a plugin's own is_x() is not a boolean check (bypass); named arguments, numeric sprintf,
     # escaped number_format separators, date() with a literal format, fully qualified escaper callbacks
     "echo is_custom_label( $x );": True, "echo is_numeric( $x );": False, "echo is_user_logged_in();": False,
-    "echo trim( string: esc_html( $x ) );": False, "echo number_format( num: $n, decimals: 2 );": False,
+    "echo trim( string: esc_html( $x ) );": True, "echo number_format( num: $n, decimals: 2 );": True,
     "echo trim( string: $x );": True, "echo sprintf( '%d', $count );": False, "echo sprintf( '%s %d', esc_html( $a ), $n );": False,
-    "echo sprintf( '%d %s', $n, $raw );": True, "echo sprintf( '%s' );": True, "echo sprintf( '%d' );": True,
+    "echo sprintf( '%d %s', $n, $raw );": True, "echo sprintf( '%s' );": True, "echo sprintf( '%d' );": False,
     "echo implode( ', ', array_map( '\\esc_html', $items ) );": False,
     "echo number_format( $n, 2, esc_html( $d ), esc_html( $t ) );": False, "echo number_format( $n, 2, $d, ',' );": True,
     "echo date( 'Y' );": False, "echo wp_date( 'Y-m-d' );": False, "echo date( $fmt );": True,
+    # Codex pass 13. Named arguments and spreads decide by position, so such helper calls are never judged safe;
+    # sprintf needs a plain single-quoted format; operators are read loosest first as PHP binds them.
+    "echo trim( characters: '', string: $x );": True, "echo number_format( thousands_separator: $x, num: 1234 );": True,
+    "echo number_format( ...[ 1234, 0, '.', $x ] );": True, "echo date( timestamp: 0, format: $x );": True,
+    "echo wp_date( timestamp: 0, format: $x );": True, "echo date( format: 'Y', timestamp: $t );": True,
+    "echo sprintf( \"%d \\x25s\", 1, $x );": True, "echo sprintf( \"%d \\045s\", 1, $x );": True,
+    "echo sprintf( '%*d %s', 3, 1, $x );": True, "echo sprintf( '%.*f %s', 2, 1.0, $x );": True,
+    "echo sprintf( '%1$d', $count );": False, "echo sprintf( '%2$s %1$d', $count, esc_html( $label ) );": False,
+    "echo sprintf( '%2$s %1$d', $count, $label );": True, "echo sprintf( '%s %s', esc_html( $a ) );": True,
+    "echo trim( $ok ? esc_html( $a ) : '' );": False, "echo trim( esc_html( $a ) ?? '' );": False,
+    "echo (string) ( $ok ? 'yes' : 'no' );": False, "echo trim( $ok ? $raw : '' );": True,
+    "echo trim( $a === $b ? $raw : 'x' );": True, "echo trim( $raw . $x << 1 );": True,
+    "echo trim( 'a' . $x << 1 );": False, "echo $count + 1;": False, "echo $price * $quantity;": False,
+    "echo $flags | 0;": True, "echo $flags & 255;": True, "echo $a ^ $b;": True,
+    "echo is_object( $x );": False, "echo boolval( $x );": False, "echo intdiv( $x, 2 );": False,
+    "echo array_sum( $items );": False, "echo current_user_can( 'manage_options' );": False, "echo get_num_queries();": False,
+    "echo $obj->name;": True, "echo $a['k'];": True, "echo $a->b - 1;": False,
     # function names are case-insensitive and may be fully qualified (Codex pass 8)
     "echo NL2BR( esc_html( $x ) );": False, "echo \\nl2br( esc_html( $x ) );": False, "echo (INT) $n;": False,
     "echo ESC_HTML( $x );": False, "echo \\esc_html( $x );": False, "echo Esc_Sql( $x );": True,

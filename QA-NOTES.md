@@ -124,40 +124,34 @@ row: 7bc21ef.
   made through the editor, REST, Settings > Privacy or `wp_insert_post` without those fields matches; and the text
   replaced is by construction identical to WordPress's own default template, so no text anyone wrote is lost.
   A content-based test cannot tell a byte-identical forged row from the real one.
-- Z37: the escaping gate judges every comma-separated argument of an echo and every concatenated part of it:
-  - flagged: variables, unlisted calls, and double-quoted strings that interpolate (escapes read left to right, so
-    `"\$x"` interpolates);
-  - a safe call counts only when it is the whole part (`esc_html($a) + $b` is flagged);
-  - a part that starts and ends with a quote counts as a literal only when it is exactly one string
-    (`'a' ? $x : 'b'` is flagged);
-  - for a plain ternary (parenthesised or not), only its two branches, judged before concatenation is split because
-    `.` binds tighter than `?:`; `?:`, `??` and nested forms judge every piece;
-  - a `;` inside a string no longer ends the statement;
-  - echo statements are found by PHP's own tokenizer (`build/php_echo_statements.php`), not by pattern: keyword
-    case (`ECHO`), `echo(`, `print`, `<?=`, multi-line statements and comments are read as PHP reads them, while
-    `print_r`, `->echo()` and the text "Print / save" in HTML are not statements. The gate fails if the tokenizer
-    cannot run.
-  - core boolean checks are listed one by one (`is_user_logged_in`, `is_numeric`, ...); a wildcard `is_*` would
-    accept a plugin's own `is_x()` that returns markup (a Codex pass-12 bypass);
-  - ordinary safe forms are accepted: literals and constants, numeric-returning calls (`count`, `strlen`, `round`,
-    `get_the_ID`, ...), `htmlspecialchars`/`htmlentities`, `trim`/`strtoupper`/`nl2br` of safe output, numeric and
-    boolean casts, `(string)` of safe output, arithmetic, comparisons and unary operators, `max`/`min` of safe
-    operands, `date`/`wp_date` with a literal format, PHP 8 named arguments, `sprintf` with a literal format and
-    safe arguments (numeric conversions such as `%d` take any argument), `implode` with a literal glue over
-    `array_map('esc_html', ...)`. `number_format()` is safe only when its separator arguments are literals (they
-    are printed: a Codex pass-11 bypass). Left flagged on purpose (the gate fails safe; annotate or rewrite if real
-    code ever needs them): `match`, indexing a call result, `b'...'` literals, and `??` conditions inside an
-    unparenthesised ternary.
-  - what a string interpolates is decided by the tokenizer, not guessed: any double-quoted, backtick or heredoc string
-    holding a variable of any spelling (non-ASCII names, `${x}`, `{$a[1]}`) is passed to the gate as interpolating;
-  - a call counts as an output escaper only from an explicit list (`esc_html`, `esc_attr`, `esc_url`, `esc_js`, ...);
-    `esc_sql`, `esc_like`, `esc_url_raw`, `wp_json_encode` and `do_shortcode` are not, so the two plain-text email lines
-    that print `esc_url_raw()` carry a justified `phpcs:ignore` (text/plain body, no HTML context).
-
-  Its 149 fixtures run on every packaging run (`--self-test` runs them alone). They must flag `echo "$x"`,
-  `echo "a" . $x` and `echo esc_html($a), "$x"`, and must not flag `echo 'literal'` or `echo esc_html($x)`.
-- Closure passes: pass 1 and pass 2 each returned OPEN on a narrower case (no installer provenance and the `"\$x"`
-  escape; then the time-window provenance and comma-separated echo arguments). Each was fixed in the code above.
+- Z37: the packager's escaping gate (`echo_statements`, `unescaped_echo`, `safe_part` in `build/package_suite.py`) now
+  works as follows. It is built to fail safe: anything it does not understand is flagged, and a flagged line needs an
+  escaper or a justified `phpcs:ignore`.
+  - Statements are found by PHP's own tokenizer (`build/php_echo_statements.php`): `ECHO`, `echo(`, `print`, `<?=`,
+    multi-line statements, comments and inline HTML are read as PHP reads them, and `print_r`, `->echo()` and the text
+    "Print / save" in HTML are not statements. The tokenizer also decides what a string interpolates (variables of any
+    spelling, `${x}`, `{$a[1]}`, heredocs, backticks). The gate fails if the tokenizer cannot run.
+  - Every comma-separated argument and every concatenated part is judged. A plain ternary prints only its two
+    branches (split before concatenation, as `.` binds tighter than `?:`); `?:`, `??` and nested forms judge every
+    piece. Operators are read loosest first as PHP binds them: comparisons and logic give a boolean and arithmetic
+    and shifts a number (safe); bitwise `| & ^` can give strings (never safe).
+  - Safe output is: a literal, an explicit list of output escapers (`esc_html`, `esc_attr`, `esc_url`, `esc_js`,
+    `wp_kses*`, `htmlspecialchars`, ... but not `esc_sql`, `esc_like`, `esc_url_raw`, `wp_json_encode`,
+    `do_shortcode`), core numeric and boolean calls listed one by one (`count`, `strlen`, `current_user_can`,
+    `is_user_logged_in`, ... but no `is_*` wildcard), numeric/boolean casts, and a few helpers judged by their
+    arguments: `trim`/`nl2br`/case wrappers of safe output, `number_format` with safe separators (they are printed),
+    `date`/`wp_date` with a literal format, `max`/`min` of safe operands, `implode` with a literal glue over
+    `array_map('esc_html', ...)`, and `sprintf` with a plain single-quoted format (no escapes, no `*`) whose
+    specifiers are mapped to their arguments the way PHP maps them.
+  - Helper calls judged by their arguments are never safe with PHP 8 named arguments or a `...` spread, because
+    position decides what is printed. Also flagged on purpose: `match`, indexing a call result, `b'...'` literals.
+  - Its 184 fixtures run on every packaging run (`--self-test` runs them alone); a misjudged fixture fails the
+    package. They include `echo "$x"`, `echo "a" . $x`, `echo esc_html($a), "$x"` (flagged) and `echo 'literal'`,
+    `echo esc_html($x)` (not flagged), and every case Codex listed in passes 5 to 13. A planted file with three bad
+    echoes (`ECHO "<p>$x</p>"`, a multi-line `echo(`, a comma-separated pair) is flagged by `envato_gates`.
+  - The two plain-text email lines that print `esc_url_raw()` carry a justified `phpcs:ignore` (text/plain body).
+- Closure passes: passes 1 to 13 each returned Z23 OPEN or CLOSED and Z37 OPEN on a narrower case; each was fixed and
+  recorded here. Z23 has been CLOSED since pass 4. Passes 5 to 13 were each one more edge of the same gate.
 
 ## Superseded: controller ruling, 1 December 2026 — split verdicts from round 11
 
