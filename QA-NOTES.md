@@ -16,7 +16,7 @@
 | 9 | a7cc87e | REJECT | 4 P2 probe; no plugin findings |
 | 10 | e79cded | REJECT | 3 P2 probe; no plugin findings |
 | 11 | c63c5ac (code = f53370a) | plugin ACCEPT, probe ACCEPT | 1 P3 probe (follow-up list) |
-| 12 (final, founder ruling) | 9e538d9 | plugin REJECT, probe REJECT | 38 findings, all fixed in FIXCOMMIT (table below) |
+| 12 (final, founder ruling) | 9e538d9 | plugin REJECT, probe REJECT | 38 findings, all fixed in 7bc21ef (table below) |
 
 ## Founder ruling, 1 December 2026 — final exhaustive round 12
 
@@ -33,7 +33,7 @@ them and the n update github". This replaces the split-verdict ruling that follo
 ### Round 12 findings and fixes
 
 Severity counts: plugin P1 ×4, P2 ×22, P3 ×4; probe P2 ×4, P3 ×1; build P2 ×3 (38 in total). Fix commit for every
-row: FIXCOMMIT.
+row: 7bc21ef.
 
 | ID | Scope | Sev | Finding | Fix | Verified by |
 |---|---|---|---|---|---|
