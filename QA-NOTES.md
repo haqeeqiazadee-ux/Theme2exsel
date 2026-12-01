@@ -140,6 +140,10 @@ row: 7bc21ef.
     branches (split before concatenation, as `.` binds tighter than `?:`); `?:`, `??` and nested forms judge every
     piece. Operators are read loosest first as PHP binds them: comparisons and logic give a boolean and arithmetic
     and shifts a number (safe); bitwise `| & ^` can give strings (never safe).
+  - A bare keyword operator is rejected before anything else is read (so `print $x and $n += 1` and `print $x or $ok ? 'a' : 'b'` are
+    flagged), and a comment between tokens leaves a space (`$x/**/or/**/1` is `$x or 1`). `esc_url()` is safe only in the
+    default or `'display'` context (`'db'` keeps apostrophes), and `get_submit_button()`'s attributes argument is printed
+    verbatim, so it must be a literal (Codex pass 20).
   - Assignment binds loosest and is read first: `$a = expr` prints `expr`; `+= -= *= /= %= **= <<= >>=` print numbers; `.=`,
     `??=`, `&=`, `|=` and `^=` can print a string held in the variable, so they are never safe (Codex pass 18). An assignment is read first
     only when its operator comes before the first `?` (`$s .= $c ? 'a' : 'b'` assigns the ternary); a `?` that comes
@@ -161,7 +165,7 @@ row: 7bc21ef.
     and always counts as interpolating (Codex pass 15).
   - Helper calls judged by their arguments are never safe with PHP 8 named arguments or a `...` spread, because
     position decides what is printed. Also flagged on purpose: `match`, indexing a call result, `b'...'` literals.
-  - Its 310 fixtures run on every packaging run (`--self-test` runs them alone); a misjudged fixture fails the
+  - Its 335 fixtures run on every packaging run (`--self-test` runs them alone); a misjudged fixture fails the
     package. They include `echo "$x"`, `echo "a" . $x`, `echo esc_html($a), "$x"` (flagged) and `echo 'literal'`,
     `echo esc_html($x)` (not flagged), and every case Codex listed in passes 5 to 13. A planted file with three bad
     echoes (`ECHO "<p>$x</p>"`, a multi-line `echo(`, a comma-separated pair) is flagged by `envato_gates`.

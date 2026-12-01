@@ -56,6 +56,8 @@ function t2x_render( $tokens, $count, $from, $stop_at_semicolon, $call_mode ) {
 				return array( $expr, $j );
 			}
 			if ( T_COMMENT === $x[0] || T_DOC_COMMENT === $x[0] ) {
+				// A comment separates tokens: "$x/**/or/**/1" is $x or 1, so it leaves a space, never nothing.
+				$expr .= ' ';
 				continue;
 			}
 			if ( T_CURLY_OPEN === $x[0] || T_DOLLAR_OPEN_CURLY_BRACES === $x[0] ) {

@@ -116,7 +116,9 @@ SAFE_CALL = re.compile(r"^\\?(?:esc_html|esc_attr|esc_url|esc_js|esc_textarea|es
                        r"|get_current_user_id|get_current_blog_id|time|boolval|intdiv|array_sum|array_product|str_word_count"
                        r"|current_user_can|has_action|has_filter|get_queried_object_id|get_num_queries|rand|mt_rand|wp_rand"
                        r"|get_comments_number|dechex|decoct|decbin|strspn|strcspn|mb_strpos|is_file|is_dir|file_exists"
-                       r"|wp_verify_nonce"
+                       r"|wp_verify_nonce|get_user_count|get_blog_count"
+                       # sanitizers whose output alphabet cannot carry markup (letters, digits, - _ or a hex colour)
+                       r"|sanitize_key|sanitize_html_class|sanitize_hex_color|sanitize_hex_color_no_hash"
                        r"|is_object|is_scalar|is_callable|is_iterable|is_countable|is_resource"
                        # encoders whose output is only hex, base64 or percent-encoded characters
                        r"|bin2hex|urlencode|rawurlencode|base64_encode"
@@ -149,7 +151,7 @@ NAMED_ARG = re.compile(r"^[A-Za-z_]\w*\s*:(?!:)\s*")
 CAST_NUM = re.compile(r"^\(\s*(?:int|integer|float|double|bool|boolean)\s*\)\s*", re.I)
 CAST_STR = re.compile(r"^\(\s*string\s*\)\s*", re.I)
 NUMBER = re.compile(r"[+-]?(?:(?:\d[\d_]*\.?[\d_]*|\.\d[\d_]*)(?:[eE][+-]?\d+)?|0[xX][0-9a-fA-F_]+|0[bB][01_]+|0[oO][0-7_]+)")
-CONSTANT = re.compile(r"(?:true|false|null)|PHP_EOL|PHP_INT_MAX|PHP_INT_MIN|PHP_VERSION_ID|PHP_VERSION|PHP_INT_SIZE|DIRECTORY_SEPARATOR|PHP_OS|PHP_OS_FAMILY", re.I)
+CONSTANT = re.compile(r"\\?(?:(?:true|false|null)|PHP_EOL|PHP_INT_MAX|PHP_INT_MIN|PHP_VERSION_ID|PHP_VERSION|PHP_INT_SIZE|DIRECTORY_SEPARATOR|PHP_OS|PHP_OS_FAMILY|PHP_SAPI)", re.I)
 # Operators whose result is a boolean or an integer, whatever the operands: comparison, logical and shift.
 
 
@@ -252,6 +254,10 @@ def safe_part(part: str) -> bool:
         return True
     if wrapped(part):
         return safe_part(part[1:-1])
+    # A bare and / or / xor / instanceof anywhere at the top level is not understood (print binds tighter than they
+    # do, so "print $x and $n += 1" prints $x): not safe, before anything else is read.
+    if KEYWORD_OPERATOR.search(masked(part)):
+        return False
     # Assignment binds looser than everything below it. "$a = expr" prints expr; an arithmetic compound assignment
     # (+= -= *= /= %= **= <<= >>=) prints a number; .= ??= &= |= ^= can print a string held in the variable: not safe.
     # An assignment target is the nearest variable, so the assignment is read first only when its operator comes
@@ -301,7 +307,20 @@ def safe_part(part: str) -> bool:
         return safe_part(part[m.end():].strip())
     m = SAFE_CALL.match(part)
     if m:
-        return wrapped(part[m.end():])
+        if not wrapped(part[m.end():]):
+            return False
+        name = m.group(0).strip().lstrip("\\").lower()
+        if name in ("esc_url", "get_submit_button", "submit_button"):
+            args = call_args(part, m)
+            if args is None:
+                return False  # named arguments or a spread: what is printed depends on position
+            # esc_url( $url, $protocols, 'db' ) keeps apostrophes (it is for storage, not HTML); only 'display' is safe.
+            if name == "esc_url" and len(args) >= 3 and args[2].strip().strip("'\"").lower() != "display":
+                return False
+            # get_submit_button / submit_button print their fifth argument (other attributes) verbatim.
+            if name != "esc_url" and len(args) >= 5 and not literal(args[4]):
+                return False
+        return True
     m = NUMBER_FORMAT.match(part)
     if m:
         args = call_args(part, m)
@@ -572,6 +591,20 @@ ECHO_FIXTURES = {
     "\\var_dump( $x );": True, "\\readfile( $x );": True, "\\passthru( $x );": True, "\\vprintf( '%s', array( $x ) );": True,
     "$debug = print_r( $x, true );": False, "$debug = var_export( $x, true );": False,
     "echo esc_html( print_r( $x, true ) );": False, "$d = print_r( $x, $return );": True, "$d = print_r( $x, false );": True,
+    # Codex pass 20: keyword operators are rejected before assignment and ternary handling; a comment separates tokens;
+    # esc_url's 'db' context and get_submit_button's attributes argument are not safe; sanitizers and counts are
+    "print $x and $n += 1;": True, "print $x or $label = 'safe';": True, "print $x xor $n = 1;": True,
+    "print $x and $n -= 1;": True, "print $x or $ok ? 'a' : 'b';": True, "print $x and $ok ? 'a' : 'b';": True,
+    "print $x/**/or/**/1 + 1;": True, "print $x/**/and/**/1;": True, "print $x/**/xor/**/1 > 0;": True,
+    "echo '<a href=\"' . esc_url( $url, null, 'db' ) . '\">';": True, "echo esc_url( $url );": False,
+    "echo esc_url( $url, array( 'https' ) );": False, "echo esc_url( $url, null, 'display' );": False,
+    "echo esc_url( url: $u, protocols: null, _context: 'db' );": True,
+    "echo get_submit_button( 'Save', 'primary', 'submit', true, $raw );": True,
+    "echo get_submit_button( 'Save', 'primary', 'submit', true );": False,
+    "echo get_submit_button( 'Save', 'primary', 'submit', true, array( 'id' => 'x' ) );": True,
+    "echo sanitize_key( $x );": False, "echo sanitize_html_class( $x );": False, "echo sanitize_hex_color( $c );": False,
+    "echo sanitize_hex_color_no_hash( $c );": False, "echo get_user_count();": False, "echo get_blog_count();": False,
+    "echo PHP_SAPI;": False, "echo \\PHP_INT_MAX;": False,
     # Codex pass 19: an assignment inside a ternary branch is a branch; judged by position of ? and the operator
     "echo $ok ? $raw : $n += 1;": True, "echo $ok ? $n += 1 : $raw;": True, "echo $ok ? $raw : $label = 'safe';": True,
     "echo $ok ? $raw : $label = esc_html( $title );": True, "echo $ok ? 'a' : $n += 1;": False,
