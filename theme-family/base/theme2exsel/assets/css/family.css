@@ -1,0 +1,70 @@
+/* theme2exsel family layer (theme-family delta D1). Parent tokens only: no new colours,
+   fonts or radii. Loaded only for family child themes. */
+.fam{display:block}
+.fam--page{padding-block:var(--s-5) var(--s-7)}
+.fam-hero{background:var(--wash);border-bottom:1px solid var(--div);padding:var(--s-6) 0}
+.fam-hero h1,.fam-hero h2{font:800 var(--fs-h1)/1.15 var(--display);letter-spacing:-.02em;color:var(--ink);max-width:28ch;margin:var(--s-2) 0}
+.fam-kicker{font-size:var(--fs-0);font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--link)}
+.fam-lead{font-size:var(--fs-3);color:var(--muted-aa);max-width:70ch}
+.fam-sec{margin-top:var(--s-6)}
+.fam-sec>h2{font:800 var(--fs-5)/1.2 var(--display);color:var(--ink);margin-bottom:var(--s-4)}
+.fam-grid{display:grid;gap:var(--s-4);grid-template-columns:repeat(auto-fill,minmax(240px,1fr));padding:0;list-style:none}
+ol.fam-grid{counter-reset:fam}
+.fam-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:var(--s-5)}
+.fam-card h3{font:800 var(--fs-3)/1.25 var(--display);margin-bottom:var(--s-2)}
+.fam-card p{color:var(--muted-aa)}
+.fam-notice{border-radius:var(--r-s);padding:var(--s-3) var(--s-4);margin-top:var(--s-4);border:1px solid var(--line);background:var(--surface-2)}
+.fam-notice--gate{border-color:var(--cta);background:var(--surface-2)}
+.fam-notice--preview{border-color:var(--link);background:var(--tint)}
+.fam-state{color:var(--muted-aa);margin:var(--s-2) 0}
+.fam-badge{display:inline-block;font-size:var(--fs-0);font-weight:700;border-radius:var(--r-pill);padding:2px 10px;margin-bottom:var(--s-3)}
+.fam-badge--preview{background:var(--tint);color:var(--link-h)}
+.fam-badge--warn{background:var(--surface-2);color:var(--ink)}
+.fam-list{list-style:none;padding:0;display:grid;gap:var(--s-3)}
+.fam-row{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:var(--s-4)}
+.fam-row__head{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s-2)}
+.fam-row__head h3{font:800 var(--fs-3)/1.3 var(--display);margin-right:auto}
+.fam-row__sub{color:var(--muted-aa);margin-top:var(--s-1)}
+.fam-chip{font-size:var(--fs-0);font-weight:700;border-radius:var(--r-pill);padding:2px 10px;border:1px solid var(--line)}
+.fam-chip--ok{color:var(--green);border-color:currentColor}
+.fam-chip--warn{color:var(--ink);background:var(--surface-2);border-color:var(--cta)}
+.fam-chip--bad{color:var(--red);border-color:currentColor}
+.fam-chip--info{color:var(--link-h);background:var(--tint);border-color:transparent}
+.fam-chip--muted{color:var(--muted-aa)}
+.fam-fields{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:var(--s-2) var(--s-4);margin-top:var(--s-3)}
+.fam-fields dt{font-size:var(--fs-0);color:var(--muted-aa)}
+.fam-fields dd{margin:0;font-weight:700;font-feature-settings:var(--num)}
+.fam-actions{display:flex;flex-wrap:wrap;gap:var(--s-2);align-items:center;margin-top:var(--s-3)}
+.fam-actions .btn,.fam-form .btn,.fam-link .btn,.fam-code .btn{width:auto;min-height:var(--tap)}
+.fam-reason{color:var(--muted-aa);font-size:var(--fs-0)}
+.btn[disabled]{opacity:.6;cursor:not-allowed}
+.fam-form fieldset{border:0;padding:0;margin:0;display:grid;gap:var(--s-3);max-width:640px}
+.fam-form fieldset[disabled]{opacity:.7}
+.fam-field label{display:block;font-weight:700;margin-bottom:var(--s-1)}
+.fam-field input:not([type=checkbox]),.fam-field textarea{width:100%;min-height:var(--tap);border:1px solid var(--line-strong);border-radius:var(--r-s);padding:var(--s-2) var(--s-3);font:inherit;background:var(--surface);color:var(--ink)}
+.fam-field--checkbox{display:flex;gap:var(--s-2);align-items:flex-start}
+.fam-field--checkbox input{width:22px;height:22px;margin-top:2px;flex:0 0 auto}
+.fam-field--checkbox label{font-weight:400}
+.fam-field [aria-invalid=true]{border-color:var(--red);box-shadow:0 0 0 1px var(--red)}
+.fam-err{color:var(--red);font-size:var(--fs-1);margin-top:var(--s-1)}
+.fam-status{margin-top:var(--s-3);font-weight:700}
+.fam-filter{display:flex;flex-wrap:wrap;gap:var(--s-2);align-items:center;margin-bottom:var(--s-3)}
+.fam-filter input{min-height:var(--tap);border:1px solid var(--line-strong);border-radius:var(--r-s);padding:0 var(--s-3);font:inherit}
+.fam-count{color:var(--muted-aa);font-size:var(--fs-1)}
+.fam-code{margin:var(--s-4) 0;display:grid;gap:var(--s-2)}
+.fam-code figcaption{font-weight:700}
+.fam-code pre{background:var(--belt);color:var(--on-belt);border-radius:var(--r-s);padding:var(--s-4);overflow:auto;font-size:var(--fs-1)}
+.ft--family .ft__col h2{font:800 var(--fs-2)/1.3 var(--display);color:var(--on-belt);margin-bottom:var(--s-2)}
+.ft--family .ft__col ul{list-style:none;padding:0;display:grid;gap:var(--s-2)}
+.ft--family .ft__col a{color:var(--on-belt-2)}
+.hd--family .hd__search--site{flex:1 1 auto}
+/* RTL (Urdu): mirror the belt and lists without new fonts; the system stack carries Urdu glyphs
+   where the device has them. */
+.t2x-rtl .hd__belt,.t2x-rtl .fam-row__head,.t2x-rtl .fam-actions{direction:rtl}
+.t2x-rtl .fam-row__head h3{margin-right:0;margin-left:auto}
+/* the parent hides the skip link at left:-999px, which is scrollable overflow in an RTL page */
+[dir=rtl] .skip{left:auto;right:-999px}
+.t2x-rtl .hd__logo{direction:ltr;unicode-bidi:isolate}
+[dir=rtl] .skip:focus{right:8px}
+.t2x-rtl body,.t2x-rtl .fam{text-align:right}
+@media (max-width:767px){.fam-hero{padding:var(--s-5) 0}.fam-grid{grid-template-columns:1fr}}

@@ -1,0 +1,5 @@
+Core plugin version: 2.0.0
+theme2exsel_* functions the plugin calls that neither it nor the 1.2.5-dev parent defines: 0
+functions defined by both plugin and parent (fatal redeclare on activation): 0
+theme functions the plugin probes with function_exists that the 1.2.5-dev parent lacks (plugin silently degrades): 0
+verdict: no static conflict found (0 probed theme functions absent); the plugin was built and tested with the held 2.0.0 theme and overlaps parent features (SEO, consent, checkout), so activation still needs a WordPress runtime test

@@ -1,0 +1,2569 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: theme2exsel 1.2.0-dev\n"
+"POT-Creation-Date: 2026-10-10 00:00+0000\n"
+"PO-Revision-Date: 2026-10-27 00:00+0000\n"
+"Last-Translator: Machine drafts, native review pending: RunPod Ollama draft history for rows present before 2026-10-27; agent:claude I008 machine drafts for the 19 rows whose origin comment is agent:claude/machine_draft/native_review_pending/I008/2026-10-27\n"
+"Language-Team: hu_HU native review pending\n"
+"Language: hu_HU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Draft-Provenance: I008 2026-10-27: 19 entries appended by agent:claude as machine_draft; no native, legal, launch or production approval\n"
+"X-Generator: scripts/localisation/locale_pipeline.py\n"
+"X-Owner-Approval: 2026-09-26 machine wording applies only to rows present before 2026-10-27; the 19 agent:claude I008 rows of 2026-10-27 are not owner-approved; native review pending\n"
+"X-Register: formal (Ön)\n"
+"X-Review-State: machine_draft_owner_approved_soft=10_blocked=0\n"
+"X-Soft-Count-Scope: owner_approved_soft counts the offline soft-warning pass mode. It includes 0 new agent:claude I008 entries that carry no owner approval.\n"
+
+# origin: pod_machine_draft
+#: 404.php:15 inc/template-tags.php:370
+msgid "Page not found"
+msgstr "Oldal nem található"
+
+# origin: pod_machine_draft
+#: 404.php:16
+msgid "That address does not lead to a page on this store. Search the catalogue, start from a department, or ask a person."
+msgstr "Ez a cím nem vezet oldalra az üzletben. Kérjük, keresse át a katalógust, kezdje egy részleggel, vagy kérdezzen meg egy személyt."
+
+# origin: pod_machine_draft
+#: 404.php:16
+msgid "That address does not lead to a page on this store. Search the catalogue or start from a department."
+msgstr "Ez a cím nem vezet oldalra az üzletben. Kérjük, keresse át a katalógust vagy kezdje egy részleggel."
+
+# origin: pod_machine_draft
+#: 404.php:19
+msgid "Find what you were looking for"
+msgstr "Keresse meg, amit keresett"
+
+# origin: pod_machine_draft
+#: 404.php:21
+msgid "Search the catalogue"
+msgstr "Keresse át a katalógust"
+
+# origin: pod_machine_draft
+#: 404.php:24 search.php:216
+msgid "Largest departments by item count"
+msgstr "A legnagyobb részlegek a termékek száma alapján"
+
+# origin: pod_machine_draft
+#: 404.php:30 inc/assistant.php:49 inc/home.php:252
+msgid "Question from the website"
+msgstr "Kérdés az weboldalról"
+
+# origin: pod_machine_draft
+#: 404.php:32 404.php:32 inc/assistant.php:41 inc/home.php:254 inc/product.php:196 search.php:170
+msgid "Ask a person"
+msgstr "Kérdezzen meg egy személyt"
+
+# origin: pod_machine_draft
+#: 404.php:32 search.php:170 search.php:228
+msgid "Tell us what you need; a person replies."
+msgstr "Mondja el, mire van szüksége; egy személy válaszol Önnek."
+
+# origin: pod_machine_draft
+#: front-page.php:69
+msgid "Shop by brand"
+msgstr "Vásároljon márkák szerint"
+
+# origin: pod_machine_draft
+#: front-page.php:73
+msgid "See all departments"
+msgstr "Tekintse meg az összes részleget"
+
+# origin: pod_machine_draft
+#: front-page.php:87 inc/customizer.php:118 inc/locale-home.php:21 inc/locale-home.php:37
+msgid "Shop by department"
+msgstr "Vásároljon részlegek szerint"
+
+# origin: existing_pack
+#: header.php:19
+msgid "Skip to product"
+msgstr "Termékre ugrás"
+
+# origin: pod_machine_draft
+#: header.php:19
+msgid "Skip to main content"
+msgstr "Ugrás a fő tartalomhoz"
+
+# origin: existing_pack
+#: inc/assistant.php:146 inc/home.php:222 inc/locale-home.php:13 inc/locale-home.php:49 inc/template-tags.php:253 inc/template-tags.php:786
+msgid "Find a product"
+msgstr "Termék keresése"
+
+# origin: existing_pack
+#: inc/assistant.php:147 inc/customizer.php:39 inc/home.php:223 inc/template-tags.php:456 inc/template-tags.php:779
+msgid "Delivery"
+msgstr "Szállítás"
+
+# origin: existing_pack
+#: inc/assistant.php:148 inc/customizer.php:45 inc/home.php:224 inc/template-tags.php:205 inc/template-tags.php:809
+msgid "Returns"
+msgstr "Visszaküldések"
+
+# origin: pod_machine_draft
+#: inc/assistant.php:149 inc/customizer.php:69 inc/home.php:225
+msgid "Warranty"
+msgstr "Garancia"
+
+# origin: existing_pack
+#: inc/assistant.php:150 inc/home.php:226
+msgid "Getting a price"
+msgstr "Árajánlat kérése"
+
+# origin: existing_pack
+#: inc/assistant.php:151 inc/home.php:227
+msgid "Ordering as a business"
+msgstr "Rendelés vállalkozásként"
+
+# origin: existing_pack
+#: inc/assistant.php:152 inc/home.php:251
+msgid "My quote list"
+msgstr "Ajánlatlistám"
+
+# origin: pod_machine_draft
+#. translators: %s: clause link
+#: inc/assistant.php:193 inc/template-tags.php:1119 inc/template-tags.php:1145 inc/template-tags.php:1154
+#, php-format
+msgid "Source: %s"
+msgstr "Forrás: %s"
+
+# origin: pod_machine_draft
+#: inc/assistant.php:210
+msgid "our contact page"
+msgstr "kapcsolati oldalunk"
+
+# origin: pod_machine_draft
+#. translators: %s: the site name (Settings > General)
+#: inc/assistant.php:25
+#, php-format
+msgid "Help from %s — automated"
+msgstr "Súgó a %s-tól – automatizált"
+
+# origin: pod_machine_draft
+#. translators: %s: the site name (Settings > General)
+#: inc/assistant.php:26
+msgid "This is an automated helper; it answers from this page and our published terms. A person replies to anything it can't:"
+msgstr "Ez egy automatikus segítő; erre az oldalra és a közzétett feltételekre válaszol. Egy személy válaszol mindarra, amire nem tud:"
+
+# origin: pod_machine_draft
+#. translators: %s: the site name (Settings > General)
+#: inc/assistant.php:27
+msgid "Help"
+msgstr "Súgó"
+
+# origin: pod_machine_draft
+#: inc/assistant.php:28
+msgid "Close help"
+msgstr "Súgó bezárása"
+
+# origin: existing_pack
+#: inc/assistant.php:29
+msgid "Common questions"
+msgstr "Gyakori kérdések"
+
+# origin: existing_pack
+#: inc/assistant.php:30
+msgid "Ask a question about this page"
+msgstr "Kérdés feltevése ezzel az oldallal kapcsolatban"
+
+# origin: existing_pack
+#: inc/assistant.php:31
+msgid "Ask"
+msgstr "Kérdezzen"
+
+# origin: existing_pack
+#: inc/assistant.php:32
+msgid "You asked"
+msgstr "Ön kérdezett"
+
+# origin: existing_pack
+#: inc/assistant.php:33
+msgid "Automated answer from this page"
+msgstr "Automatikus válasz erről az oldalról"
+
+# origin: existing_pack
+#: inc/assistant.php:34
+msgid "Automated answer from our published terms"
+msgstr "Automatikus válasz a közzétett feltételeinkből"
+
+# origin: existing_pack
+#: inc/assistant.php:35
+msgid "Automated answer"
+msgstr "Automatikus válasz"
+
+# origin: existing_pack
+#: inc/assistant.php:36
+msgid "Type what you are looking for: a product name, brand, part number or EAN."
+msgstr "Írja be, amit keres: terméknév, márka, cikkszám vagy EAN."
+
+# origin: existing_pack
+#: inc/assistant.php:37
+msgid "Matching products loaded on this page:"
+msgstr "A megfelelő termékek betöltve ezen az oldalon:"
+
+# origin: existing_pack
+#: inc/assistant.php:38
+msgid "Matching departments on this page:"
+msgstr "Ezen az oldalon található megfelelő részlegek:"
+
+# origin: existing_pack
+#: inc/assistant.php:39
+msgid "Nothing loaded on this page matches that."
+msgstr "Semmi sem egyezik meg azzal ezen az oldalon."
+
+# origin: existing_pack
+#: inc/assistant.php:40
+msgid "Search the whole catalogue for it"
+msgstr "Keresse meg az egész katalógusban"
+
+# origin: existing_pack
+#: inc/assistant.php:42
+msgid "Not what you needed? Ask a person"
+msgstr "Nem az, amire szüksége volt? Kérdezzen egy személyt"
+
+# origin: existing_pack
+#: inc/assistant.php:43
+msgid "I can't answer that from this page or our terms, and I won't guess. A person can: send us the question and we reply."
+msgstr "Nem tudok erre az oldalról vagy a feltételeinkből válaszolni, és nem is fogok tippelni. Egy személy tud: küldje el nekünk a kérdést, és mi válaszolunk Önnek."
+
+# origin: existing_pack
+#: inc/assistant.php:44
+msgid "Send your question to a person"
+msgstr "Küldje el kérdését egy személynek"
+
+# origin: existing_pack
+#: inc/assistant.php:45
+msgid "Your quote list holds"
+msgstr "Az Ön ajánlatlistája tartalmazza"
+
+# origin: existing_pack
+#: inc/assistant.php:46
+msgid "Your quote list is empty. Use Add to quote list on any product."
+msgstr "\"Az Ön ajánlatlistája üres. Használja az \"\"Hozzáadás az ajánlatlistához\"\" gombot bármely terméknél.\""
+
+# origin: existing_pack
+#: inc/assistant.php:47
+msgid "It is saved in this browser only."
+msgstr "Ez csak ebben a böngészőben kerül mentésre."
+
+# origin: existing_pack
+#: inc/assistant.php:48
+msgid "Open your quote list"
+msgstr "Nyissa meg az ajánlatlistáját"
+
+# origin: existing_pack
+#: inc/assistant.php:50
+msgid "Ask a person instead"
+msgstr "Kérdezzen inkább egy személyt"
+
+# origin: existing_pack
+#. translators: %s: number of items
+#: inc/catalogue-data.php:552 inc/catalogue-data.php:760
+#, php-format
+msgid "%s items for trade buyers"
+msgstr "%s termék kereskedelmi vásárlók számára"
+
+# origin: existing_pack
+#: inc/catalogue-data.php:555 inc/home.php:34
+msgid "Shop now"
+msgstr "Vásároljon most"
+
+# origin: existing_pack
+#: inc/catalogue-data.php:555 inc/home.php:313 inc/template-tags.php:766
+msgid "Open a trade account"
+msgstr "Kereskedői fiók létrehozása"
+
+# origin: existing_pack
+#. translators: %s: billing country name
+#: inc/checkout-fields.php:100
+#, php-format
+msgid "Enter a VAT number valid for %s: 8 to 15 letters and digits."
+msgstr "Adjon meg egy %s érvényes adószámot: 8-15 betű és szám."
+
+# origin: existing_pack
+#: inc/checkout-fields.php:120
+msgid "Purchase order number"
+msgstr "Beszerzési rendelési szám"
+
+# origin: existing_pack
+#: inc/checkout-fields.php:121
+msgid "Printed on our invoice so your accounts team can match it."
+msgstr "Nyomtatva a számlánkra, hogy Önök számlázó csapata összevethesse."
+
+# origin: existing_pack
+#: inc/checkout-fields.php:130
+msgid "VAT number"
+msgstr "Adószám"
+
+# origin: existing_pack
+#: inc/checkout-fields.php:131
+msgid "With the country prefix, for example NL123456789B01."
+msgstr "Az ország előtagjával, például NL123456789B01."
+
+# origin: existing_pack
+#: inc/checkout-fields.php:163
+msgid "This VAT number could not be confirmed with the EU VAT register (VIES). Check it, or leave the field empty and we will contact you."
+msgstr "Ez az ÁFA-szám nem hitelesíthető meg az EU ÁFA-nyilvántartásában (VIES). Ellenőrizze, vagy hagyja üresen a mezőt, és mi felvesszük Önnel a kapcsolatot."
+
+# origin: existing_pack
+#: inc/checkout-fields.php:169
+msgid "Use letters, numbers, spaces, dots, dashes and slashes only, up to 35 characters."
+msgstr "Csak betűket, számokat, szóközöket, pontokat, kötőjeleket és perjeleket használjon, legfeljebb 35 karaktert."
+
+# origin: existing_pack
+#. translators: 1: billing country name, 2: format example such as NL123456789B01
+#: inc/checkout-fields.php:97
+#, php-format
+msgid "Enter a VAT number valid for %1$s, for example %2$s."
+msgstr "Adjon meg egy %1$s érvényes adószámot, például %2$s."
+
+# origin: existing_pack
+#: inc/customizer.php:109
+msgid "United Kingdom"
+msgstr "Egyesült Királyság"
+
+# origin: existing_pack
+#: inc/customizer.php:110
+msgid "United Kingdom, English"
+msgstr "Egyesült Királyság, angol"
+
+# origin: pod_machine_draft
+#: inc/customizer.php:112
+msgid "Trade supply · UK"
+msgstr "Nagykereskedelmi ellátás · Egyesült Királyság"
+
+# origin: existing_pack
+#: inc/customizer.php:116
+msgid "Get to know us"
+msgstr "Ismerje meg minket"
+
+# origin: existing_pack
+#: inc/customizer.php:117
+msgid "Trade with us"
+msgstr "Vásároljon tőlünk"
+
+# origin: existing_pack
+#: inc/customizer.php:119
+msgid "Let us help you"
+msgstr "Segítsünk Önnek"
+
+# origin: existing_pack
+#: inc/customizer.php:215
+msgid "theme2exsel shows prices only while WooCommerce calculates tax. Switch on WooCommerce > Settings > General > \"Enable tax rates and calculations\", then switch Show prices on. How each price is laid out (excluding VAT with VAT listed separately, one total price, or US sales tax) follows the destination and is set by the theme. Until then every page stays on price on enquiry."
+msgstr "A theme2exsel csak árakat jelenít meg, míg a WooCommerce számolja ki az adót. Kapcsolja be a WooCommerce > Beállítások > Általános > \"Adók és számítások engedélyezése\" lehetőséget, majd kapcsolja be az Árak megjelenítése opciót. Az egyes árak megjelenítése (az ÁFA nélkül, az ÁFA külön feltüntetésével, egy teljes ár, vagy az amerikai forgalmi adó) a célállomástól függ, és a téma határozza meg. Addig minden oldal árajánlat kérésre marad."
+
+# origin: existing_pack
+#: inc/customizer.php:224
+msgid "theme2exsel: prices are switched on, but no destination price presentation is available (the region layer is not active), so every page stays on price on enquiry and the basket, checkout and account pages are closed."
+msgstr "A theme2exsel: az árak be vannak kapcsolva, de nincs elérhető célállomási ár bemutatás (a régióréteg nem aktív), ezért minden oldal árajánlat kérésre marad, és a kosár, a fizetés és a fiókoldalak zárva maradnak."
+
+# origin: existing_pack
+#: inc/customizer.php:266
+msgid "theme2exsel: the basket, checkout and account pages are closed to shoppers (\"Basket unavailable until pricing is configured\"). Switch on WooCommerce > Settings > General > \"Enable tax rates and calculations\"."
+msgstr "A theme2exsel: a kosár, a fizetés és a fiókoldalak zárva vannak a vásárlók számára (\"Kosár nem elérhető, amíg az árazás nincs konfigurálva\"). Kapcsolja be a WooCommerce > Beállítások > Általános > \"Adók és számítások engedélyezése\" lehetőséget."
+
+# origin: existing_pack
+#: inc/customizer.php:27
+msgid "Pricing"
+msgstr "Árazás"
+
+# origin: existing_pack
+#: inc/customizer.php:28
+msgid "This page carries no price: trade terms are quoted per customer. A quoted price is exclusive of VAT, and VAT is charged on our VAT invoice."
+msgstr "Ezen az oldalon nincs ár: a kereskedelmi feltételek egyedi árajánlat alapján kerülnek meghatározásra. Az árajánlat ÁFA-t nem tartalmaz, és az ÁFA a mi ÁFA-számlánkon szerepel."
+
+# origin: existing_pack
+#: inc/customizer.php:29
+msgid "Terms 9.3"
+msgstr "Feltételek 9.3"
+
+# origin: existing_pack
+#. translators: %s: minimum order quantity
+#: inc/customizer.php:33 inc/product.php:356
+msgid "Quantity"
+msgstr "Mennyiség"
+
+# origin: existing_pack
+#: inc/customizer.php:34
+msgid "Single units welcome; any quantity quoted."
+msgstr "Egyes darabok is rendelhetők; bármilyen mennyiségre adunk árajánlatot."
+
+# origin: existing_pack
+#: inc/customizer.php:35
+msgid "Dropshipping page"
+msgstr "Dropshipping oldal"
+
+# origin: existing_pack
+#: inc/customizer.php:40
+msgid "To your address, or direct to your end customer. The contract forms when we email a Dispatch Confirmation - or, for goods sent straight to your customer, a Reservation Confirmation."
+msgstr "Az Ön címére, vagy közvetlenül a végfelhasználójához. A szerződés akkor jön létre, amikor elküldjük Önnek a Feladás megerősítését – vagy, ha az árut közvetlenül az Ön ügyfelének küldjük, egy Foglalás megerősítését."
+
+# origin: existing_pack
+#: inc/customizer.php:41
+msgid "Terms 5.4, 5.5 and 6.1"
+msgstr "Feltételek 5.4, 5.5 és 6.1"
+
+# origin: existing_pack
+#: inc/customizer.php:419 inc/template-tags.php:636 woocommerce/content-single-product.php:303
+msgid "This page carries no price: trade terms are quoted per customer."
+msgstr "Ezen az oldalon nincsen ár: az üzleti feltételek egyedi árajánlat alapján kerülnek meghatározásra."
+
+# origin: existing_pack
+#: inc/customizer.php:420
+msgid "Trade terms are quoted per customer."
+msgstr "Az üzleti feltételek egyedi árajánlat alapján kerülnek meghatározásra."
+
+# origin: existing_pack
+#: inc/customizer.php:46
+msgid "Request a return within 14 days of delivery, by email, quoting the invoice number. Authorised hardware returns must be unused and complete in unopened original packaging, returned at your cost within 28 business days of authorisation."
+msgstr "Kérjük, a szállítás dátumától számított 14 napon belül kérje a visszaküldést e-mailben, a számlaszám feltüntetésével. Az engedélyezett hardveres visszaküldéseknek nem szabad használtnak lenniük, és a bontatlan eredeti csomagolásban kell visszaküldeni őket, a költségeket Ön viseli az engedélyezéstől számított 28 munkanapon belül."
+
+# origin: existing_pack
+#: inc/customizer.php:47
+msgid "Returns policy and Terms 12"
+msgstr "Visszatérési szabályzat és Feltételek 12"
+
+# origin: pod_machine_draft
+#: inc/customizer.php:502
+msgid "theme2exsel"
+msgstr "theme2exsel"
+
+# origin: existing_pack
+#: inc/customizer.php:503
+msgid "Store-wide options. Defaults are the certified theme2exsel values."
+msgstr "Áruházszerte elérhető beállítások. Az alapértelmezett értékek a tanúsított theme2exsel értékek."
+
+# origin: existing_pack
+#: inc/customizer.php:509
+msgid "Store and prices"
+msgstr "Áruház és árak"
+
+# origin: existing_pack
+#: inc/customizer.php:51
+msgid "Cancellation"
+msgstr "Lemondás"
+
+# origin: existing_pack
+#: inc/customizer.php:52
+msgid "An order cancelled after dispatch carries a restocking fee; the amount is set out in the terms."
+msgstr "A feladás után lemondott rendelés után utánpótlási díj kerül felszámításra; az összeg a feltételekben található."
+
+# origin: existing_pack
+#: inc/customizer.php:523
+msgid "Show prices"
+msgstr "Árak megjelenítése"
+
+# origin: existing_pack
+#: inc/customizer.php:524
+msgid "Off (default): every catalogue and product page says \"Price on enquiry\" and offers the quote list. On: the price in the presentation of the destination (excluding VAT with VAT listed separately for the United Kingdom and the Netherlands, one total price elsewhere, US sales tax for the United States), the add-to-basket form, and Product structured data with an offer. Needs WooCommerce tax calculation enabled and a destination price presentation; otherwise it stays off."
+msgstr "Ki (alapértelmezett): minden katalógus és termékoldal \"Árajánlat kérés\" feliratot jelenít meg, és az árajánlati listát kínálja. Be: az ár a célállomás bemutatásában (az ÁFA nélkül, az ÁFA külön feltüntetésével az Egyesült Királyság és Hollandia számára, egy teljes ár máshol, az amerikai forgalmi adó az Egyesült Államok számára), az a kosárba adás gombja, és a termék strukturált adatai ajánlattal. Szükséges a WooCommerce adószámítása engedélyezése és egy célállomási ár bemutatása; különben ki marad."
+
+# origin: existing_pack
+#: inc/customizer.php:529
+msgid "Contact page (a human route for questions when there is no enquiry email; none = no automated helper without an email)"
+msgstr "Kapcsolat oldal (emberi útvonal a kérdésekhez, ha nincs érdeklődési e-mail cím; ha nincs, nincs automatikus segítő e-mail cím nélkül)"
+
+# origin: existing_pack
+#: inc/customizer.php:53
+msgid "Terms 6"
+msgstr "Feltételek 6"
+
+# origin: existing_pack
+#: inc/customizer.php:530
+msgid "Deliver-to label (header)"
+msgstr "Szállítási cím címke (fejléc)"
+
+# origin: existing_pack
+#: inc/customizer.php:531
+msgid "Locale pills (footer, comma-separated)"
+msgstr "Helyi beállítások (lábléc, vesszővel elválasztva)"
+
+# origin: existing_pack
+#: inc/customizer.php:532
+msgid "Automated helper endpoint (same-origin path, empty = answers from the page only)"
+msgstr "Automatikus segítő végpont (ugyanazon az eredeten belüli útvonal, ha üres, csak az oldalról származó válaszok)"
+
+# origin: existing_pack
+#: inc/customizer.php:543
+msgid "Trade terms (nine rows)"
+msgstr "Üzleti feltételek (kilenc sor)"
+
+# origin: existing_pack
+#: inc/customizer.php:545
+msgid "Shown in the footer, the buy box, the trade FAQ and the automated helper. Restate your published terms only; cite the clause."
+msgstr "Megjelenik a láblécben, a vásárlási mezőben, a kereskedelmi GYIK-ban és az automatikus segítőben. Csak a közzétett feltételeit fogalmazza át; hivatkozzon a megfelelő pontra."
+
+# origin: existing_pack
+#. translators: 1: row number, 2: field name
+#: inc/customizer.php:565
+#, php-format
+msgid "Term %1$d: %2$s"
+msgstr "Feltétel %1$d: %2$s"
+
+# origin: existing_pack
+#: inc/customizer.php:57
+msgid "Resold goods"
+msgstr "Továradott áruk"
+
+# origin: existing_pack
+#: inc/customizer.php:575
+msgid "Home hero tiles (six)"
+msgstr "Főoldal hős csempéi (hat)"
+
+# origin: existing_pack
+#: inc/customizer.php:577
+msgid "Leave a field empty to use the default: the six largest product categories that have a thumbnail, their item counts, links and product photos."
+msgstr "Hagyjon üresen egy mezőt a beállítások használatához: a hat legnagyobb termékkategória, amelyek rendelkeznek bélyegképpel, azok darabszáma, hivatkozásai és termékfotói."
+
+# origin: existing_pack
+#: inc/customizer.php:58
+msgid "Once you have resold an item you cannot return it, unless it is found defective within 7 days of delivery."
+msgstr "Miután egy terméket továbbértékesített, azt nem tudja visszaküldeni, kivéve, ha a szállítás dátumától számított 7 napon belül hibásnak találják."
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:586
+#, php-format
+msgid "Tile %d title"
+msgstr "Csempe %d cím"
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:589
+#, php-format
+msgid "Tile %d line"
+msgstr "Csempe %d sor"
+
+# origin: existing_pack
+#: inc/customizer.php:59
+msgid "Terms 12"
+msgstr "Feltételek 12"
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:592
+#, php-format
+msgid "Tile %d ground colour"
+msgstr "Csempe %d háttérszín"
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:595
+#, php-format
+msgid "Tile %d link"
+msgstr "Csempe %d hivatkozás"
+
+# origin: existing_pack
+#. translators: 1: tile number, 2: image number
+#: inc/customizer.php:607
+#, php-format
+msgid "Tile %1$d image %2$d"
+msgstr "Csempe %1$d kép %2$d"
+
+# origin: existing_pack
+#: inc/customizer.php:615
+msgid "Home answer card"
+msgstr "Főoldal válaszkártya"
+
+# origin: existing_pack
+#: inc/customizer.php:617
+msgid "Kicker"
+msgstr "Cím"
+
+# origin: existing_pack
+#: inc/customizer.php:618
+msgid "Heading (H1; empty = site name and tagline)"
+msgstr "Cím (H1; üres = webhely neve és szlogenje)"
+
+# origin: existing_pack
+#: inc/customizer.php:619
+msgid "Answer paragraph (empty = built from your largest departments)"
+msgstr "Válasz bekezdés (üres = a legnagyobb részlegekből áll)"
+
+# origin: existing_pack
+#: inc/customizer.php:620
+msgid "New-in rail length (4 to 24)"
+msgstr "Új termékek listájának hossza (4–24)"
+
+# origin: existing_pack
+#: inc/customizer.php:63
+msgid "Damage"
+msgstr "Kár"
+
+# origin: existing_pack
+#: inc/customizer.php:631
+msgid "Footer link columns"
+msgstr "Lábjegy oszlopok"
+
+# origin: existing_pack
+#: inc/customizer.php:633
+msgid "Each column shows the menu assigned to Footer column N; with no menu it lists the store pages that exist (shop, account, basket, privacy policy, terms)."
+msgstr "Minden oszlop a Lábjegy oszlop N-hez rendelt menüt jelenít meg; menü hiányában a meglévő üzletoldalakat (bolt, fiók, kosár, adatvédelmi szabályzat, feltételek) listázza."
+
+# origin: existing_pack
+#: inc/customizer.php:64
+msgid "Report faulty, damaged or wrong items within 3 working days of receipt."
+msgstr "Jelentse a hibás, sérült vagy helytelen tételeket a kézhezvételtől számított 3 munkanapon belül."
+
+# origin: existing_pack
+#. translators: %d: column number
+#: inc/customizer.php:640
+#, php-format
+msgid "Column %d heading"
+msgstr "%d. oszlop fejléce"
+
+# origin: existing_pack
+#: inc/customizer.php:65 inc/template-tags.php:780 inc/template-tags.php:858
+msgid "Returns policy"
+msgstr "Visszatérési szabályzat"
+
+# origin: existing_pack
+#: inc/customizer.php:70
+msgid "We assign to you whatever guarantee or warranty rights we hold against the manufacturer. That transfers our rights; it does not add to them."
+msgstr "Átadjuk Önnek a gyártóval szemben fennálló jótállási vagy szavatossági jogainkat. Ez átruházza a jogainkat; nem egészíti ki azokat."
+
+# origin: existing_pack
+#: inc/customizer.php:71
+msgid "Terms 10.1"
+msgstr "Feltételek 10.1"
+
+# origin: existing_pack
+#: inc/customizer.php:75
+msgid "Account"
+msgstr "Fiók"
+
+# origin: existing_pack
+#: inc/customizer.php:76
+msgid "You must register an account and pass our credit checks before you can place an order; a credit account can be applied for and may be refused."
+msgstr "Rendelés leadása előtt regisztrálnia kell egy fiókot, és át kell esnie hitelellenőrzésünkön; hitelszámlára lehet jelentkezni, amelyet elutasíthatunk."
+
+# origin: existing_pack
+#: inc/customizer.php:77
+msgid "Terms 4.1 and 9.8"
+msgstr "Feltételek 4.1 és 9.8"
+
+# origin: existing_pack
+#: inc/customizer.php:90
+msgid "Blue (white type)"
+msgstr "Kék (fehér betű)"
+
+# origin: existing_pack
+#: inc/customizer.php:91
+msgid "Orange (ink type)"
+msgstr "Narancs (tintabetű)"
+
+# origin: existing_pack
+#: inc/customizer.php:92
+msgid "Purple (white type)"
+msgstr "Lila (fehér betű)"
+
+# origin: existing_pack
+#: inc/customizer.php:93
+msgid "Lilac (ink type)"
+msgstr "Lila (tintabetű)"
+
+# origin: existing_pack
+#: inc/customizer.php:94
+msgid "Lime (ink type)"
+msgstr "Mészszín (tintabetű)"
+
+# origin: existing_pack
+#: inc/customizer.php:95
+msgid "Ink (white type)"
+msgstr "Tinta (fehér betű)"
+
+# origin: existing_pack
+#: inc/dmcc.php:151
+msgid "excl. VAT"
+msgstr "ÁFA nélkül"
+
+# origin: existing_pack
+#: inc/dmcc.php:157 inc/price-presentation.php:654 inc/price-presentation.php:657
+msgid "plus applicable sales tax"
+msgstr "és a hozzá tartozó forgalmi adó"
+
+# origin: pod_machine_draft
+#: inc/dmcc.php:373
+msgid "Trade catalogue"
+msgstr "Nagykereskedelmi katalógus"
+
+# origin: existing_pack
+#. translators: %d: product ID
+#: inc/dmcc.php:414
+#, php-format
+msgid "Product %d"
+msgstr "Termék %d"
+
+# origin: existing_pack
+#: inc/enqueue.php:100
+msgid "Quantity must be a whole number from 1 to 999."
+msgstr "A mennyiségnek 1 és 999 közötti egész számnak kell lennie."
+
+# origin: existing_pack
+#: inc/enqueue.php:101
+msgid "Could not save in this browser (storage blocked). Use \"Ask a question\" instead."
+msgstr "Nem lehetett menteni ebben a böngészőben (tárolás letiltva). Használja a \"Kérdés feltevése\" lehetőséget."
+
+# origin: existing_pack
+#: inc/enqueue.php:102
+#, php-format
+msgid "Removed %s."
+msgstr "Eltávolítva %s."
+
+# origin: existing_pack
+#: inc/enqueue.php:103
+#, php-format
+msgid "%d items left."
+msgstr "%d elem maradt."
+
+# origin: existing_pack
+#: inc/enqueue.php:104
+#, php-format
+msgid "Quantity for %1$s set to %2$d."
+msgstr "%1$s mennyisége %2$d-re állítva."
+
+# origin: existing_pack
+#: inc/enqueue.php:105
+msgid "Remove"
+msgstr "Eltávolítás"
+
+# origin: existing_pack
+#: inc/enqueue.php:106
+#, php-format
+msgid "Quantity for %s"
+msgstr "%s mennyisége"
+
+# origin: existing_pack
+#: inc/enqueue.php:107
+#, php-format
+msgid "Quote request (%d items)"
+msgstr "Árajánlatkérés (%d elem)"
+
+# origin: existing_pack
+#. translators: %d: number of lines
+#: inc/enqueue.php:108 page-cart.php:56
+msgid "Please quote trade pricing, availability and lead time."
+msgstr "Kérjük, adja meg a kereskedelmi árat, a rendelkezésre állást és a szállítási időt."
+
+# origin: existing_pack
+#. translators: %d: number of lines
+#: inc/enqueue.php:109 page-cart.php:57
+msgid ""
+"Company:\n"
+"Contact name:\n"
+"Delivery postcode:\n"
+"VAT number:\n"
+"Needed by:"
+msgstr ""
+"Cég:\n"
+"Kapcsolattartó neve:\n"
+"Szállítási irányítószám:\n"
+"ÁFA-szám:\n"
+"Szükséges:"
+
+# origin: existing_pack
+#: inc/enqueue.php:110
+#, php-format
+msgid "Loading page %1$d of %2$d..."
+msgstr "Az %1$d. oldal betöltése %2$d oldal közül..."
+
+# origin: existing_pack
+#: inc/enqueue.php:111
+#, php-format
+msgid "Showing page %1$d of %2$d."
+msgstr "Az %1$d. oldal, a %2$d oldal közül látható."
+
+# origin: existing_pack
+#: inc/enqueue.php:112
+msgid "Could not load the next page. Use the button or the page links below."
+msgstr "A következő oldal betöltése nem sikerült. Kérjük, használja a gombot vagy az alábbi oldallinkeket."
+
+# origin: existing_pack
+#: inc/enqueue.php:113 inc/template-tags.php:600
+msgid "You have reached the end of the list."
+msgstr "Elérte a lista végét."
+
+# origin: existing_pack
+#: inc/enqueue.php:114
+#, php-format
+msgid "%1$d of %2$d loaded results match your filters."
+msgstr "A %1$d, a %2$d betöltött eredmény megfelel a szűrőknek."
+
+# origin: existing_pack
+#: inc/enqueue.php:115
+#, php-format
+msgid "%1$d of %2$d rows match"
+msgstr "A %1$d sor a %2$d sor közül egyezik."
+
+# origin: existing_pack
+#: inc/enqueue.php:116
+#, php-format
+msgid "%d answers on this page"
+msgstr "%d válasz ezen az oldalon"
+
+# origin: existing_pack
+#: inc/enqueue.php:117
+msgid "Reference copied."
+msgstr "Hivatkozás másolva."
+
+# origin: existing_pack
+#: inc/enqueue.php:118
+msgid "Reference selected - press Ctrl+C (Cmd+C on a Mac) to copy it."
+msgstr "Hivatkozás kiválasztva - nyomja meg a Ctrl+C (Mac-en Cmd+C) a másoláshoz."
+
+# origin: existing_pack
+#: inc/enqueue.php:120
+msgid "Nothing on this page answers that. The closest facts we hold are below - send us the question and we will answer it."
+msgstr "Ezen az oldalon nincs válasz erre. Az általunk ismert legközelebbi tények az alábbiak - küldje el nekünk a kérdést, és mi válaszolunk rá."
+
+# origin: existing_pack
+#: inc/enqueue.php:120
+msgid "Nothing on this page answers that. The closest facts we hold are below."
+msgstr "Ezen az oldalon nincs válasz erre. Az általunk ismert legközelebbi tények az alábbiak."
+
+# origin: existing_pack
+#: inc/enqueue.php:121
+msgid "Nothing on this page answers that - send it to us below and we will."
+msgstr "Ezen az oldalon nincs válasz erre - küldje el nekünk alább, és mi válaszolunk rá."
+
+# origin: existing_pack
+#: inc/enqueue.php:121
+msgid "Nothing on this page answers that."
+msgstr "Ezen az oldalon nincs válasz erre."
+
+# origin: existing_pack
+#: inc/enqueue.php:122 inc/home.php:45
+msgid "Pause slideshow"
+msgstr "Diavetítés szüneteltetése"
+
+# origin: existing_pack
+#: inc/enqueue.php:123
+msgid "Play slideshow"
+msgstr "Diavetítés lejátszása"
+
+# origin: existing_pack
+#: inc/enqueue.php:124
+msgid "Continue with your quote list"
+msgstr "Folytassa az árajánlati listájával"
+
+# origin: existing_pack
+#: inc/enqueue.php:125
+#, php-format
+msgid "Open your quote list (%d)"
+msgstr "Nyissa meg az árajánlati listáját (%d)"
+
+# origin: existing_pack
+#: inc/enqueue.php:126
+#, php-format
+msgid "Qty %d"
+msgstr "db %d"
+
+# origin: owner_approved_placeholder_repair
+#: inc/enqueue.php:127
+#, php-format
+msgid "%1$d of %2$d loaded results contain those words. Press Refine to search the whole catalogue."
+msgstr "%1$d találat a %2$d betöltött találatból tartalmazza ezeket a szavakat. Nyomja meg a Finomítás gombot a teljes katalógus átkutatásához."
+
+# origin: existing_pack
+#: inc/enqueue.php:97
+msgid "Added to your quote list"
+msgstr "Hozzáadva az árajánlati listájához"
+
+# origin: existing_pack
+#: inc/enqueue.php:98
+#, php-format
+msgid "Added %d to your quote list."
+msgstr "%d hozzáadva az árajánlati listájához."
+
+# origin: existing_pack
+#: inc/enqueue.php:99
+#, php-format
+msgid "Your quote list already holds %d of this item; the maximum per line is 999."
+msgstr "Az árajánlati listája már tartalmaz %d darabot ebből a termékből; a soronkénti maximum 999."
+
+# origin: existing_pack
+#: inc/home.php:143 inc/template-tags.php:805
+msgid "Start a quote list"
+msgstr "Indítson el egy árajánlati listát"
+
+# origin: existing_pack
+#: inc/home.php:147 inc/home.php:245 inc/locale-home.php:16 inc/locale-home.php:22 inc/locale-home.php:50 inc/template-tags.php:254
+msgid "How trade buying works"
+msgstr "A vállalati vásárlás menete"
+
+# origin: existing_pack
+#: inc/home.php:174 inc/home.php:298
+msgid "New in"
+msgstr "Új termékek"
+
+# origin: pod_machine_draft
+#: inc/home.php:175
+msgid "See all new in"
+msgstr "Tekintse meg az összes új terméket"
+
+# origin: existing_pack
+#. translators: 1: number of items, 2: department
+#: inc/home.php:197
+#, php-format
+msgid "%1$s items in %2$s"
+msgstr "%1$s elem a(z) %2$s kategóriában"
+
+# origin: existing_pack
+#. translators: 1: number of items, 2: department
+#: inc/home.php:199
+msgid "and"
+msgstr "és"
+
+# origin: existing_pack
+#: inc/home.php:205
+msgid "Prices excl. VAT; VAT shown separately at checkout. Add to your basket, or build a quote list and we reply with trade terms."
+msgstr "Árak ÁFA nélkül; az ÁFA külön szerepel a fizetéskor. Adja hozzá a kosarához, vagy hozzon létre egy árajánlati listát, és mi kereskedelmi feltételekkel válaszolunk Önnek."
+
+# origin: existing_pack
+#: inc/home.php:208
+msgid "Sales tax calculated at checkout. Add to your basket, or build a quote list and we reply with trade terms."
+msgstr "Az értékesítési adó a pénztárban kerül kiszámításra. Adja hozzá a kosarához, vagy hozzon létre egy árajánlati listát, és mi kereskedelmi feltételekkel válaszolunk Önnek."
+
+# origin: existing_pack
+#: inc/home.php:211
+msgid "Total prices shown. Add to your basket, or build a quote list and we reply with trade terms."
+msgstr "A teljes árak megjelennek. Adja hozzá a kosarához, vagy hozzon létre egy árajánlati listát, és mi kereskedelmi feltételekkel válaszolunk Önnek."
+
+# origin: existing_pack
+#: inc/home.php:214 inc/locale-home.php:48
+msgid "Price on enquiry, single units welcome: build a quote list and we reply with trade pricing."
+msgstr "Ár egyeztetés alapján, egyes darabok is rendelhetők: hozzon létre egy árajánlati listát, és mi kereskedelmi árakkal válaszolunk Önnek."
+
+# origin: existing_pack
+#. translators: 1: site name, 2: department list, 3: closing sentence
+#: inc/home.php:217
+#, php-format
+msgid "%1$s supplies UK trade buyers: %2$s. %3$s"
+msgstr "%1$s ellátja a brit vállalati vásárlókat: %2$s. %3$s"
+
+# origin: pod_machine_draft
+#. translators: %s: department
+#: inc/home.php:241
+#, php-format
+msgid "Browse %s"
+msgstr "Böngéssze a(z) %s termékeket"
+
+# origin: existing_pack
+#: inc/home.php:247 inc/locale-home.php:51
+msgid "How can we help?"
+msgstr "Miben segíthetünk Önnek?"
+
+# origin: existing_pack
+#: inc/home.php:247
+msgid "Answers come from our published terms; a person replies to anything else."
+msgstr "A válaszok a közzétett feltételeinkből származnak; minden másra egy személy válaszol."
+
+# origin: existing_pack
+#: inc/home.php:247
+msgid "Answers come from our published terms."
+msgstr "A válaszok a közzétett feltételeinkből származnak."
+
+# origin: existing_pack
+#. translators: 1: slide number, 2: slide count, 3: title
+#: inc/home.php:25
+#, php-format
+msgid "Show slide %1$d of %2$d: %3$s"
+msgstr "%1$d. dia a(z) %2$d közül: %3$s"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: inc/home.php:252 search.php:166 search.php:224 template-parts/product-listing.php:113
+msgid "Page:"
+msgstr "Oldal:"
+
+# origin: existing_pack
+#: inc/home.php:289 inc/price-presentation.php:699 inc/product.php:350 inc/template-tags.php:477 inc/template-tags.php:805
+msgid "Price on enquiry"
+msgstr "Ár egyeztetés alapján"
+
+# origin: existing_pack
+#: inc/home.php:296
+msgid "Recently added products, newest first."
+msgstr "A legújabb termékek, először a legújabbak."
+
+# origin: existing_pack
+#: inc/home.php:297
+msgid "Recently added products, newest first. Every item is priced on enquiry."
+msgstr "A legújabb termékek, újak elől. Minden termék ára érdeklődésre kérhető."
+
+# origin: existing_pack
+#: inc/home.php:299
+msgid "Scroll left"
+msgstr "Balra görgetés"
+
+# origin: existing_pack
+#: inc/home.php:300
+msgid "Scroll right"
+msgstr "Jobbra görgetés"
+
+# origin: existing_pack
+#: inc/home.php:313 inc/locale-home.php:15 inc/locale-home.php:23 inc/template-tags.php:263 inc/template-tags.php:282 inc/template-tags.php:807
+msgid "Trade account"
+msgstr "Kereskedői fiók"
+
+# origin: existing_pack
+#: inc/home.php:313
+msgid "Sign in for your saved quotes, orders and trade terms"
+msgstr "Jelentkezzen be a mentett ajánlatok, rendelések és kereskedelmi feltételek megtekintéséhez."
+
+# origin: existing_pack
+#: inc/home.php:313 inc/template-tags.php:767
+msgid "Sign in"
+msgstr "Jelentkezés"
+
+# origin: existing_pack
+#: inc/home.php:313
+msgid "New customer?"
+msgstr "Új ügyfél?"
+
+# origin: existing_pack
+#. translators: 1: slide number, 2: slide count, 3: title
+#: inc/home.php:40
+#, php-format
+msgid "%1$d of %2$d: %3$s"
+msgstr "%1$d / %2$d: %3$s"
+
+# origin: existing_pack
+#. translators: 1: slide number, 2: slide count, 3: title
+#: inc/home.php:41
+msgid "slide"
+msgstr "dia"
+
+# origin: existing_pack
+#: inc/home.php:44
+msgid "carousel"
+msgstr "karusszel"
+
+# origin: existing_pack
+#: inc/home.php:44 inc/locale-home.php:28
+msgid "Featured departments"
+msgstr "Kiemelt részlegek"
+
+# origin: existing_pack
+#: inc/home.php:47
+msgid "Choose a slide"
+msgstr "Dia kiválasztása"
+
+# origin: existing_pack
+#: inc/home.php:48
+msgid "Previous slide"
+msgstr "Előző dia"
+
+# origin: existing_pack
+#: inc/home.php:49
+msgid "Next slide"
+msgstr "Következő dia"
+
+# origin: existing_pack
+#. translators: %s: card title
+#: inc/home.php:66 inc/home.php:84 inc/locale-home.php:31
+msgid "See more"
+msgstr "Továbbiak megtekintése"
+
+# origin: existing_pack
+#. translators: %s: number of items
+#: inc/home.php:78
+#, php-format
+msgid "%s items"
+msgstr "%s elem"
+
+# origin: existing_pack
+#. translators: %s: card title
+#: inc/home.php:86
+#, php-format
+msgid "in %s"
+msgstr "%s -ban"
+
+# origin: existing_pack
+#: inc/locale-home.php:14 inc/template-tags.php:768 inc/template-tags.php:806 inc/template-tags.php:901 woocommerce/content-single-product.php:234
+msgid "Request a quote"
+msgstr "Árajánlatkérés"
+
+# origin: existing_pack
+#: inc/locale-home.php:17 inc/locale-home.php:24 inc/locale-home.php:52 inc/template-tags.php:255 inc/template-tags.php:761
+msgid "About us"
+msgstr "Rólunk"
+
+# origin: existing_pack
+#: inc/locale-home.php:18 inc/locale-home.php:53 inc/template-tags.php:256 inc/template-tags.php:762
+msgid "Contact us"
+msgstr "Kapcsolat"
+
+# origin: curated_payment_label
+#: inc/payment-presentation.php:14
+msgid "Payment"
+msgstr "Fizetés"
+
+# origin: pod_machine_draft
+#. translators: 1: lowest price, 2: highest price
+#: inc/price-presentation.php:611
+#, php-format
+msgid "%1$s – %2$s"
+msgstr "%1$s – %2$s"
+
+# origin: existing_pack
+#. translators: label after a single all-inclusive price; localise to the legal wording for the locale (for example "incl. VAT", "inkl. MwSt.", "TTC")
+#: inc/price-presentation.php:622
+msgid "total price"
+msgstr "Teljes ár"
+
+# origin: existing_pack
+#. translators: %s: price excluding VAT
+#: inc/price-presentation.php:638
+#, php-format
+msgid "%s excl. VAT"
+msgstr "%s áfa nélkül"
+
+# origin: existing_pack
+#. translators: %s: VAT amount
+#: inc/price-presentation.php:642
+#, php-format
+msgid "VAT %s"
+msgstr "ÁFA %s"
+
+# origin: existing_pack
+#. translators: %s: price including VAT
+#: inc/price-presentation.php:645
+#, php-format
+msgid "Total incl. VAT %s"
+msgstr "Teljesen áfa-val %s"
+
+# origin: existing_pack
+#. translators: %s: sales tax amount
+#: inc/price-presentation.php:660
+#, php-format
+msgid "Sales tax %s"
+msgstr "Forgalmi adó %s"
+
+# origin: existing_pack
+#. translators: %s: total including sales tax
+#: inc/price-presentation.php:662
+#, php-format
+msgid "Total %s"
+msgstr "Összesen %s"
+
+# origin: existing_pack
+#: inc/price-presentation.php:669
+msgid "Reverse charge: VAT is accounted for by the buyer."
+msgstr "Fordított adózás: az áfát a vevő számolja el."
+
+# origin: existing_pack
+#: inc/price-presentation.php:714
+msgid "Prices are shown excluding VAT, with the VAT amount listed separately."
+msgstr "Az árak áfa nélkül szerepelnek, az áfa összege külön feltüntetésre kerül."
+
+# origin: existing_pack
+#: inc/price-presentation.php:716
+msgid "Each price shown is the total price."
+msgstr "A feltüntetett ár a teljes ár."
+
+# origin: existing_pack
+#: inc/price-presentation.php:718
+msgid "Prices exclude applicable sales tax, which is shown before you pay."
+msgstr "Az árak nem tartalmazzák a vonatkozó forgalmi adót, amely a fizetés előtt megjelenik."
+
+# origin: existing_pack
+#: inc/product.php:116
+msgid "Weight"
+msgstr "Súly"
+
+# origin: existing_pack
+#: inc/product.php:119
+msgid "Dimensions"
+msgstr "Méretek"
+
+# origin: existing_pack
+#: inc/product.php:122
+msgid "Product details"
+msgstr "Termék részletei"
+
+# origin: existing_pack
+#: inc/product.php:188
+msgid "Not answered here? Send us the question with the product reference attached and we will answer it with your quotation."
+msgstr "Itt nem válaszoltak? Küldje el nekünk a kérdést a termék hivatkozásával, és árajánlatunkkal válaszolunk Önnek."
+
+# origin: existing_pack
+#: inc/product.php:189
+msgid "Email this question"
+msgstr "E-mailben küldje el ezt a kérdést"
+
+# origin: owner_approved_placeholder_repair
+#. translators: %s: the product reference (EAN or SKU), shown as copyable code
+#: inc/product.php:193
+#, php-format
+msgid "Ask a person on our contact page - quote the product reference %s in your message."
+msgstr "Kérdezzen meg egy személyt a kapcsolat oldalunkon – kérjük, adja meg a termék %s hivatkozási számát az üzenetében."
+
+# origin: existing_pack
+#. translators: %s: the product reference (EAN or SKU), shown as copyable code
+#: inc/product.php:194
+msgid "Copy reference"
+msgstr "Hivatkozás másolása"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/product.php:214
+msgid "manufacturer specification"
+msgstr "gyártói specifikáció"
+
+# origin: existing_pack
+#. translators: 1: product name, 2: reference
+#: inc/product.php:333
+#, php-format
+msgid "Enquiry: %1$s (%2$s)"
+msgstr "Érdeklődés: %1$s (%2$s)"
+
+# origin: existing_pack
+#: inc/product.php:341
+msgid "Enquire about this product"
+msgstr "Érdeklődjön erről a termékről"
+
+# origin: existing_pack
+#: inc/product.php:344 inc/template-tags.php:480 template-parts/product-listing.php:54
+msgid "In stock"
+msgstr "Raktáron"
+
+# origin: existing_pack
+#: inc/product.php:344 inc/template-tags.php:481
+msgid "Availability on request"
+msgstr "Kérésre elérhetőség"
+
+# origin: existing_pack
+#: inc/product.php:351
+msgid "Availability: confirmed on quotation"
+msgstr "Elérhetőség: árajánlaton megerősítve"
+
+# origin: existing_pack
+#. translators: %s: minimum order quantity
+#: inc/product.php:354
+#, php-format
+msgid "Minimum order: %s"
+msgstr "Minimális rendelési mennyiség: %s"
+
+# origin: existing_pack
+#: inc/product.php:361
+msgid "Ask a question"
+msgstr "Kérdés feltevése"
+
+# origin: existing_pack
+#. translators: %s: EAN or SKU
+#: inc/product.php:366
+#, php-format
+msgid "Enquiry reference: %s"
+msgstr "Érdeklődési hivatkozás: %s"
+
+# origin: existing_pack
+#. translators: %s: EAN or SKU
+#: inc/product.php:368
+msgid "UK business supplier"
+msgstr "Angliai üzleti beszállító"
+
+# origin: existing_pack
+#. translators: %s: EAN or SKU
+#: inc/product.php:368
+msgid "Manufacturer-supplied specifications"
+msgstr "Gyártó által megadott műszaki adatok"
+
+# origin: existing_pack
+#: inc/product.php:370 inc/template-tags.php:828
+msgid "Buying as a business"
+msgstr "Vállalkozásként történő vásárlás"
+
+# origin: existing_pack
+#: inc/product.php:388
+msgid "Quick actions"
+msgstr "Gyors műveletek"
+
+# origin: existing_pack
+#. translators: 1: product name, 2: photo number, 3: photo count
+#: inc/product.php:39
+#, php-format
+msgid "%1$s, photo %2$d of %3$d"
+msgstr "%1$s, fénykép %2$d a %3$d-ból"
+
+# origin: existing_pack
+#: inc/product.php:391
+msgid "Add to quote"
+msgstr "Hozzáadás az árajánlathoz"
+
+# origin: existing_pack
+#: inc/product.php:394
+msgid "Full-size product photo"
+msgstr "Teljes méretű termékfotó"
+
+# origin: existing_pack
+#: inc/product.php:395 inc/template-tags.php:903
+msgid "Close"
+msgstr "Bezárás"
+
+# origin: existing_pack
+#: inc/product.php:397
+msgid "Previous photo"
+msgstr "Előző fénykép"
+
+# origin: existing_pack
+#: inc/product.php:398
+msgid "Next photo"
+msgstr "Következő fénykép"
+
+# origin: existing_pack
+#. translators: %s: image description
+#: inc/product.php:65
+#, php-format
+msgid "Show: %s"
+msgstr "Megjelenítés: %s"
+
+# origin: existing_pack
+#: inc/product.php:70
+msgid "Product photos"
+msgstr "Termékfotók"
+
+# origin: existing_pack
+#: inc/product.php:73
+msgid "Zoom: open full-size photo"
+msgstr "Nagyítás: nyissa meg a teljes méretű képet"
+
+# origin: existing_pack
+#: inc/product.php:73
+msgid "Zoom"
+msgstr "Nagyítás"
+
+# origin: existing_pack
+#: inc/quote.php:49
+msgid "Add to quote list"
+msgstr "Hozzáadás az árajánlati listához"
+
+# origin: existing_pack
+#. translators: 1: product name, 2: SKU suffix
+#: inc/quote.php:61
+#, php-format
+msgid "Quote request: %1$s%2$s"
+msgstr "Árajánlatkérés: %1$s%2$s"
+
+# origin: existing_pack
+#: inc/quote.php:66
+msgid "Ask for a quote"
+msgstr "Kérjen árajánlatot"
+
+# origin: existing_pack
+#. translators: %s: product name
+#: inc/seo.php:117
+#, php-format
+msgid "%s: specifications, documents and trade terms. Pricing on enquiry."
+msgstr "%s: specifikációk, dokumentumok és üzleti feltételek. Árak kérésre."
+
+# origin: existing_pack
+#. translators: 1: department, 2: site name
+#: inc/seo.php:124
+#, php-format
+msgid "%1$s at %2$s: browse by department or brand and build a quote list; we reply with trade pricing, availability and lead time."
+msgstr "%1$s a %2$s-en: böngésszen részlegek vagy márkák szerint, és hozzon létre egy árajánlati listát; kereskedelmi árakkal, raktáron lévő mennyiséggel és szállítási idővel válaszolunk Önnek."
+
+# origin: existing_pack
+#. translators: 1: department, 2: site name
+#: inc/seo.php:124 inc/template-tags.php:336 inc/template-tags.php:1053 template-parts/product-listing.php:15
+msgid "This department"
+msgstr "Ez a részleg"
+
+# origin: existing_pack
+#: inc/setup.php:62
+msgid "Department strip (under the header belt)"
+msgstr "Részleg sáv (a fejléc alatt)"
+
+# origin: existing_pack
+#: inc/setup.php:63
+msgid "Footer column 1"
+msgstr "Lábléc oszlop 1"
+
+# origin: existing_pack
+#: inc/setup.php:64
+msgid "Footer column 2"
+msgstr "Lábléc oszlop 2"
+
+# origin: existing_pack
+#: inc/setup.php:65
+msgid "Footer column 3"
+msgstr "Lábléc oszlop 3"
+
+# origin: existing_pack
+#: inc/setup.php:66
+msgid "Footer column 4"
+msgstr "Lábléc oszlop 4"
+
+# origin: existing_pack
+#: inc/setup.php:79 woocommerce/content-single-product.php:270
+msgid "At a glance"
+msgstr "Rövid áttekintés"
+
+# origin: existing_pack
+#: inc/setup.php:83 inc/setup.php:84 woocommerce/content-single-product.php:135
+msgid "Product information"
+msgstr "Termékinformációk"
+
+# origin: existing_pack
+#: inc/setup.php:92 inc/template-tags.php:871
+msgid "Footer"
+msgstr "Lábléc"
+
+# origin: existing_pack
+#: inc/template-tags.php:1024 inc/template-tags.php:1025 search.php:96 search.php:97
+msgid "Refine results"
+msgstr "Eredmények finomítása"
+
+# origin: existing_pack
+#: inc/template-tags.php:1026 search.php:99
+msgid "Department"
+msgstr "Részleg"
+
+# origin: existing_pack
+#: inc/template-tags.php:1069 search.php:116
+msgid "Availability"
+msgstr "Raktáron"
+
+# origin: existing_pack
+#: inc/template-tags.php:1070 search.php:117
+msgid "In stock now"
+msgstr "Raktáron van most"
+
+# origin: existing_pack
+#: inc/template-tags.php:1073 search.php:119
+msgid "Filters narrow the results already loaded on this page; the links above open the full department lists."
+msgstr "A szűrők már szűkítik az ezen az oldalon betöltött eredményeket; a fenti linkek megnyitják a teljes részleglistákat."
+
+# origin: existing_pack
+#: inc/template-tags.php:1085
+msgid "this product"
+msgstr "ez a termék"
+
+# origin: existing_pack
+#. translators: %s: product or department
+#: inc/template-tags.php:1088
+#, php-format
+msgid "How do I get a price for %s?"
+msgstr "Hogyan kaphatok árat a %s termékre?"
+
+# origin: existing_pack
+#. translators: %s: product or department
+#: inc/template-tags.php:1089
+msgid "Can I order a single unit?"
+msgstr "Rendelhetek egy darabot?"
+
+# origin: existing_pack
+#. translators: %s: product or department
+#: inc/template-tags.php:1090
+msgid "Can you deliver direct to my customer?"
+msgstr "Szállíthat közvetlenül az ügyfelemnek?"
+
+# origin: existing_pack
+#: inc/template-tags.php:1091
+msgid "How do I return an item?"
+msgstr "Hogyan adhatok vissza egy terméket?"
+
+# origin: existing_pack
+#: inc/template-tags.php:1092
+msgid "What warranty applies?"
+msgstr "Milyen garancia vonatkozik?"
+
+# origin: existing_pack
+#: inc/template-tags.php:1093
+msgid "Do I need a trade account to order?"
+msgstr "Szükségem van kereskedői fiókra a rendeléshez?"
+
+# origin: existing_pack
+#: inc/template-tags.php:1133
+msgid "Who you are buying from"
+msgstr "Kitől vásárol"
+
+# origin: existing_pack
+#. translators: 1: store name, 2: email link
+#: inc/template-tags.php:1136
+#, php-format
+msgid "You are buying from %1$s. Questions: %2$s."
+msgstr "Ön %1$s-tól vásárol. Kérdések: %2$s."
+
+# origin: existing_pack
+#. translators: %s: store name
+#: inc/template-tags.php:1138
+#, php-format
+msgid "You are buying from %s."
+msgstr "Ön %s-tól vásárol."
+
+# origin: existing_pack
+#: inc/template-tags.php:1143
+msgid "VAT"
+msgstr "ÁFA"
+
+# origin: existing_pack
+#: inc/template-tags.php:1143
+msgid "VAT is shown on our VAT invoice."
+msgstr "Az ÁFA szerepel az ÁFA-számlánkon."
+
+# origin: existing_pack
+#. translators: %s: clause link
+#: inc/template-tags.php:1156 woocommerce/content-single-product.php:191
+msgid "Buying from us"
+msgstr "Vásárlás tőlünk"
+
+# origin: existing_pack
+#: inc/template-tags.php:1185
+msgid "This page shows no prices until pricing is configured for your destination."
+msgstr "Ezen az oldalon nem jelennek meg árak, amíg az árképzés nincs beállítva az Ön célállomására."
+
+# origin: existing_pack
+#: inc/template-tags.php:1188
+msgid "Basket unavailable until pricing is configured"
+msgstr "Kosár nem elérhető, amíg az árképzés nincs beállítva."
+
+# origin: existing_pack
+#: inc/template-tags.php:1192
+msgid "Prices, VAT and delivery come from the store at the moment this page is shown."
+msgstr "Az árak, az ÁFA és a szállítás az áruházból származnak az oldal megjelenésének pillanatában."
+
+# origin: curated_footer_label
+#: inc/template-tags.php:179
+msgid "Legal information"
+msgstr "Jogi információk"
+
+# origin: existing_pack
+#. translators: %s: customer's display name
+#: inc/template-tags.php:196
+#, php-format
+msgid "Hello, %s"
+msgstr "Üdvözöljük, %s"
+
+# origin: existing_pack
+#. translators: %s: customer's display name
+#: inc/template-tags.php:197
+msgid "Hello, sign in"
+msgstr "Üdvözöljük, jelentkezzen be"
+
+# origin: existing_pack
+#: inc/template-tags.php:202
+msgid "Deliver to"
+msgstr "Szállítás ide:"
+
+# origin: existing_pack
+#: inc/template-tags.php:204
+msgid "Account & Lists"
+msgstr "Fiók és Listák"
+
+# origin: existing_pack
+#: inc/template-tags.php:205
+msgid "& Orders"
+msgstr "és Rendelések"
+
+# origin: existing_pack
+#: inc/template-tags.php:206
+msgid "Your"
+msgstr "Öné"
+
+# origin: existing_pack
+#: inc/template-tags.php:206
+msgid "Quote list"
+msgstr "Árajánlati lista"
+
+# origin: existing_pack
+#: inc/template-tags.php:208 inc/template-tags.php:769
+msgid "Basket"
+msgstr "Kosár"
+
+# origin: existing_pack
+#: inc/template-tags.php:211 template-parts/product-listing.php:52
+msgid "Departments"
+msgstr "Részlegek"
+
+# origin: existing_pack
+#: inc/template-tags.php:249
+msgid "All"
+msgstr "Minden"
+
+# origin: existing_pack
+#: inc/template-tags.php:306 inc/template-tags.php:307
+msgid "In this department"
+msgstr "Ebben a részlegben"
+
+# origin: existing_pack
+#: inc/template-tags.php:316
+msgid "Home"
+msgstr "Kezdőlap"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: inc/template-tags.php:323 search.php:65 search.php:185
+#, php-format
+msgid "Results for “%s”"
+msgstr "Eredmények a „%s” kifejezésre"
+
+# origin: existing_pack
+#: inc/template-tags.php:341 inc/template-tags.php:777 template-parts/product-listing.php:15
+msgid "All departments"
+msgstr "Minden részleg"
+
+# origin: pod_machine_draft
+#: inc/template-tags.php:361
+msgid "Product"
+msgstr "Termék"
+
+# origin: existing_pack
+#: inc/template-tags.php:366 page.php:33 page.php:45
+msgid "Page"
+msgstr "Oldal"
+
+# origin: pod_machine_draft
+#: inc/template-tags.php:373 index.php:19
+msgid "Archive"
+msgstr "Archívum"
+
+# origin: existing_pack
+#: inc/template-tags.php:393
+msgid "Breadcrumb"
+msgstr "Navigációs útvonal"
+
+# origin: existing_pack
+#: inc/template-tags.php:443 inc/template-tags.php:1062 search.php:110
+msgid "Brand"
+msgstr "Márka"
+
+# origin: pod_machine_draft
+#: inc/template-tags.php:446
+msgid "MPN / SKU"
+msgstr "MPN / SKU"
+
+# origin: existing_pack
+#: inc/template-tags.php:449 woocommerce/content-single-product.php:260
+msgid "EAN"
+msgstr "EAN"
+
+# origin: existing_pack
+#: inc/template-tags.php:452
+msgid "Available"
+msgstr "Rendelkezésre áll"
+
+# origin: pod_machine_draft
+#: inc/template-tags.php:460
+msgid "Min. order"
+msgstr "Minimális rendelési mennyiség"
+
+# origin: pod_machine_draft
+#: inc/template-tags.php:477
+msgid "Trade terms quoted per customer"
+msgstr "Az üzleti feltételek egyedi árajánlat alapján kerülnek meghatározásra."
+
+# origin: existing_pack
+#: inc/template-tags.php:484
+msgid "Add to basket"
+msgstr "Hozzáadás a kosárhoz"
+
+# origin: existing_pack
+#: inc/template-tags.php:498
+msgid "Full specification"
+msgstr "Teljes specifikáció"
+
+# origin: existing_pack
+#: inc/template-tags.php:529
+msgid "Featured"
+msgstr "Kiemelt termék"
+
+# origin: existing_pack
+#: inc/template-tags.php:530
+msgid "Newest first"
+msgstr "A legújabbak elöl"
+
+# origin: existing_pack
+#: inc/template-tags.php:531
+msgid "Price: low to high"
+msgstr "Ár: alacsonytól a magasig"
+
+# origin: existing_pack
+#: inc/template-tags.php:532
+msgid "Price: high to low"
+msgstr "Ár: magastól az alacsonyig"
+
+# origin: existing_pack
+#: inc/template-tags.php:536
+msgid "Relevance"
+msgstr "Relevancia"
+
+# origin: existing_pack
+#. translators: 1: first result number, 2: last result number, 3: total, 4: where
+#: inc/template-tags.php:545
+#, php-format
+msgid "%1$s of %2$s %3$s"
+msgstr "%1$s a %2$s %3$s-ból"
+
+# origin: existing_pack
+#: inc/template-tags.php:549
+msgid "Sort by"
+msgstr "Rendezés szerint"
+
+# origin: existing_pack
+#: inc/template-tags.php:557
+msgid "Go"
+msgstr "Menj"
+
+# origin: existing_pack
+#: inc/template-tags.php:576 index.php:62
+msgid "Previous"
+msgstr "Előző"
+
+# origin: existing_pack
+#: inc/template-tags.php:582 index.php:63
+msgid "Next"
+msgstr "Következő"
+
+# origin: existing_pack
+#. translators: 1: page number, 2: page count
+#: inc/template-tags.php:585
+#, php-format
+msgid "Page %1$s of %2$s"
+msgstr "%1$s. oldal a %2$s-ból"
+
+# origin: existing_pack
+#. translators: 1: page number, 2: page count
+#: inc/template-tags.php:586
+msgid "Pagination"
+msgstr "Lapozás"
+
+# origin: existing_pack
+#: inc/template-tags.php:606
+msgid "Load more"
+msgstr "Továbbiak betöltése"
+
+# origin: existing_pack
+#: inc/template-tags.php:606
+msgid "results"
+msgstr "eredmény"
+
+# origin: existing_pack
+#. translators: %s: date
+#: inc/template-tags.php:633 woocommerce/content-single-product.php:298
+#, php-format
+msgid "Page generated %s."
+msgstr "Oldal létrehozva: %s."
+
+# origin: existing_pack
+#. translators: %s: date
+#: inc/template-tags.php:634 woocommerce/content-single-product.php:300
+msgid "No ratings and no reviews of any kind are shown on this page."
+msgstr "Ezen az oldalon nem jelennek meg értékelések vagy vélemények."
+
+# origin: existing_pack
+#: inc/template-tags.php:638 woocommerce/content-single-product.php:292
+msgid "Data provenance."
+msgstr "Adatforrás."
+
+# origin: existing_pack
+#: inc/template-tags.php:666
+msgid "Product data from our catalogue."
+msgstr "Termékadat a katalógusunkból."
+
+# origin: existing_pack
+#. translators: %s: date
+#: inc/template-tags.php:669 woocommerce/content-single-product.php:295
+#, php-format
+msgid "Product data from our catalogue, last updated %s."
+msgstr "Termékadat a katalógusunkból, utoljára frissítve: %s."
+
+# origin: existing_pack
+#: inc/template-tags.php:755
+msgid "Quote request"
+msgstr "Árajánlatkérés"
+
+# origin: existing_pack
+#: inc/template-tags.php:757 inc/template-tags.php:758
+msgid "Automated help"
+msgstr "Automatizált segítség"
+
+# origin: pod_machine_draft
+#: inc/template-tags.php:763 inc/template-tags.php:808
+msgid "Dropshipping"
+msgstr "Dropshipping"
+
+# origin: existing_pack
+#: inc/template-tags.php:781
+msgid "Your orders"
+msgstr "Ön rendelései"
+
+# origin: existing_pack
+#: inc/template-tags.php:782 inc/template-tags.php:893
+msgid "Your quote list"
+msgstr "Az Ön árajánlati listája"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#. translators: %s: number of items in a department
+#: inc/template-tags.php:798
+#, php-format
+msgid "%s item"
+msgid_plural "%s items"
+msgstr[0] "%s termék"
+msgstr[1] "%s termék"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:804
+msgid "Every department"
+msgstr "Minden kategória"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:806
+msgid "Trade pricing by reply"
+msgstr "Kereskedelmi árak válaszüzenetben"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:807
+msgid "Saved quotes and orders"
+msgstr "Mentett ajánlatok és rendelések"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:808
+msgid "Delivered to your customer"
+msgstr "Kiszállítás az Ön ügyfelének"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:809
+msgid "Policy and process"
+msgstr "Szabályzat és folyamat"
+
+# origin: existing_pack
+#: inc/template-tags.php:833
+msgid "Most stocked departments"
+msgstr "A legjobban raktározott részlegek"
+
+# origin: existing_pack
+#: inc/template-tags.php:856
+msgid "Terms & conditions"
+msgstr "Használati feltételek"
+
+# origin: existing_pack
+#: inc/template-tags.php:857
+msgid "Privacy policy"
+msgstr "Adatvédelmi szabályzat"
+
+# origin: existing_pack
+#: inc/template-tags.php:870
+msgid "Back to top"
+msgstr "Vissza a lap tetejére"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:876
+msgid "Legal"
+msgstr "Jogi információk"
+
+# origin: existing_pack
+#: inc/template-tags.php:895
+msgid "Nothing saved yet. Use \"Add to quote list\" on any product."
+msgstr "Még nincs semmi elmentve. Használja a \"Hozzáadás az ajánlatlistához\" gombot bármely terméknél."
+
+# origin: existing_pack
+#: inc/template-tags.php:899
+msgid "Email this quote request"
+msgstr "Ezen az ajánlatkérés elküldése e-mailben"
+
+# origin: existing_pack
+#. translators: %s: enquiry email address
+#: inc/template-tags.php:908
+#, php-format
+msgid "Saved in this browser only. The email goes to %s with your items listed; we reply with trade pricing and availability."
+msgstr "Csak ebben a böngészőben mentve. Az e-mail a %s címre kerül elküldéssel, a tételeivel; mi kereskedelmi árakkal és raktáron válaszolunk Önnek."
+
+# origin: existing_pack
+#. translators: %s: enquiry email address
+#: inc/template-tags.php:910
+msgid "Saved in this browser only."
+msgstr "Csak ebben a böngészőben mentve."
+
+# origin: pod_machine_draft
+#: index.php:17
+msgid "Articles"
+msgstr "Cikkek"
+
+# origin: pod_machine_draft
+#: index.php:21 index.php:45 search.php:135
+msgid "Article"
+msgstr "Cikk"
+
+# origin: existing_pack
+#: index.php:46
+msgid "Published"
+msgstr "Megjelent"
+
+# origin: existing_pack
+#: index.php:68
+msgid "Nothing is published here yet."
+msgstr "Itt még semmi sem jelent meg."
+
+# origin: existing_pack
+#. translators: %s: customer's display name
+#: page-account.php:19
+#, php-format
+msgid "Signed in as %s. Orders, addresses and account details are on the tabs below."
+msgstr "%s-ként jelentkezett be. A rendelések, címek és fiókadatok a lent található lapokon találhatók."
+
+# origin: existing_pack
+#: page-account.php:23
+msgid "Sign in, or register for a trade account, to see your orders, addresses and trade terms."
+msgstr "Jelentkezzen be, vagy regisztráljon kereskedői fiókot a rendelések, címek és kereskedelmi feltételek megtekintéséhez."
+
+# origin: existing_pack
+#: page-account.php:26
+msgid "Your trade account"
+msgstr "Kereskedői fiókja"
+
+# origin: existing_pack
+#. translators: %d: number of items
+#: page-cart.php:18
+#, php-format
+msgid "Your basket holds %d item."
+msgid_plural "Your basket holds %d items."
+msgstr[0] "A kosár %d tételt tartalmaz."
+msgstr[1] "A kosár %d tételt tartalmaz."
+
+# origin: existing_pack
+#: page-cart.php:24
+msgid "Prices excl. VAT; VAT shown separately at checkout, and delivery is shown here before checkout."
+msgstr "Árak ÁFA nélkül; az ÁFA külön szerepel a fizetéskor, a szállítás pedig itt jelenik meg a fizetés előtt."
+
+# origin: existing_pack
+#: page-cart.php:27
+msgid "Sales tax calculated at checkout, and delivery is shown here before checkout."
+msgstr "A forgalmi adó a fizetéskor kerül kiszámításra, a szállítás pedig itt jelenik meg a fizetés előtt."
+
+# origin: existing_pack
+#: page-cart.php:30
+msgid "Total prices shown, and delivery is shown here before checkout."
+msgstr "A teljes árak megjelennek, a szállítás pedig itt jelenik meg a fizetés előtt."
+
+# origin: existing_pack
+#: page-cart.php:33
+msgid "Delivery is shown here before checkout."
+msgstr "A szállítás itt jelenik meg a fizetés előtt."
+
+# origin: existing_pack
+#: page-cart.php:37
+msgid "Your basket is empty. Add products from any department, or build a quote list instead."
+msgstr "A kosara üres. Adjon hozzá termékeket bármelyik részlegből, vagy hozzon létre egy árajánlati listát."
+
+# origin: existing_pack
+#. translators: %d: number of lines
+#: page-cart.php:55
+#, php-format
+msgid "Quote request for basket (%d item)"
+msgid_plural "Quote request for basket (%d items)"
+msgstr[0] "Árajánlatkérés a kosárhoz (%d elem)"
+msgstr[1] "Árajánlatkérés a kosárhoz (%d elem)"
+
+# origin: existing_pack
+#: page-cart.php:59
+msgid "Request a quote for this basket"
+msgstr "Kérjen árajánlatot a kosarához"
+
+# origin: existing_pack
+#: page-cart.php:59
+msgid "We reply by email with trade pricing, availability and lead time."
+msgstr "Válaszolunk e-mailben a kereskedelmi árakkal, a rendelkezésre állással és a szállítási idővel."
+
+# origin: existing_pack
+#: page-cart.php:62
+msgid "Your basket"
+msgstr "Kosara"
+
+# origin: existing_pack
+#: page-checkout.php:20
+msgid "Your details, delivery and payment on one page. Prices excl. VAT; VAT shown separately at checkout, and the order total includes delivery."
+msgstr "Az Ön adatai, a szállítás és a fizetés egy oldalon. Az árak ÁFA nélkül; az ÁFA külön jelenik meg a fizetésnél, és a rendelés teljes ára tartalmazza a szállítást."
+
+# origin: existing_pack
+#: page-checkout.php:23
+msgid "Your details, delivery and payment on one page. Sales tax calculated at checkout, and the order total includes delivery."
+msgstr "Az Ön adatai, a szállítás és a fizetés egy oldalon. A forgalmi adó a fizetésnél kerül kiszámításra, és a rendelés teljes ára tartalmazza a szállítást."
+
+# origin: existing_pack
+#: page-checkout.php:26
+msgid "Your details, delivery and payment on one page. Total prices shown, and the order total includes delivery."
+msgstr "Az Ön adatai, a szállítás és a fizetés egy oldalon. A teljes árak megjelennek, és a rendelés teljes ára tartalmazza a szállítást."
+
+# origin: existing_pack
+#: page-checkout.php:29
+msgid "Your details, delivery and payment on one page. The order total includes delivery."
+msgstr "Az Ön adatai, a szállítás és a fizetés egy oldalon. A rendelés teljes ára tartalmazza a szállítást."
+
+# origin: existing_pack
+#: page-checkout.php:32
+msgid "Checkout"
+msgstr "Fizetés"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:126
+#, php-format
+msgid "results for “%s”"
+msgstr "Eredmények a „%s” kifejezésre"
+
+# origin: existing_pack
+#: search.php:147
+msgid "Didn’t find it?"
+msgstr "Nem találta meg?"
+
+# origin: existing_pack
+#: search.php:148
+msgid "Narrow these results, browse the department, or ask a person."
+msgstr "Szűkítse ezeket az eredményeket, böngéssze a részleget, vagy kérdezzen egy személyt."
+
+# origin: existing_pack
+#: search.php:148
+msgid "Narrow these results or browse the department."
+msgstr "Szűkítse ezeket az eredményeket, vagy böngéssze a részleget."
+
+# origin: existing_pack
+#: search.php:150
+msgid "Refine within these results"
+msgstr "Finomítsa ezeken az eredményeken belül"
+
+# origin: existing_pack
+#: search.php:151
+msgid "Add words to narrow these results"
+msgstr "Adjon hozzá szavakat a szűkítéshez"
+
+# origin: existing_pack
+#: search.php:151
+msgid "Refine"
+msgstr "Finomítás"
+
+# origin: existing_pack
+#: search.php:156
+msgid "Browse the department"
+msgstr "Böngéssze a részleget"
+
+# origin: existing_pack
+#. translators: %s: department
+#: search.php:159
+#, php-format
+msgid "Browse all of %s"
+msgstr "Nézze át az összes %s terméket."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:166
+#, php-format
+msgid "I searched for “%s” and need help finding the right item."
+msgstr "Kerestem a \"%s\" kifejezésre, és segítségre van szükségem a megfelelő termék megtalálásához."
+
+# origin: pod_machine_draft
+#. translators: %s: search query
+#: search.php:174 search.php:232
+#, php-format
+msgid "Ask us about “%s”"
+msgstr "Kérdezzen rólunk a \"%s\" termékkel kapcsolatban."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:176 search.php:234 template-parts/product-listing.php:108
+msgid "Ask the automated helper"
+msgstr "Kérdezze meg az automatizált asszisztenst."
+
+# origin: existing_pack
+#. translators: 1: query, 2: site
+#: search.php:194
+#, php-format
+msgid "No products match “%1$s” at %2$s. Try different words or a department below, or ask a person: we reply."
+msgstr "A \"%1$s\" kifejezésre nem találtunk termékeket a %2$s oldalon. Próbáljon más szavakat, vagy válasszon egy alcsoportot, vagy kérdezzen egy személyt: válaszolunk Önnek."
+
+# origin: existing_pack
+#. translators: 1: query, 2: site
+#: search.php:196
+#, php-format
+msgid "No products match “%1$s” at %2$s. Try different words or a department below."
+msgstr "A \"%1$s\" kifejezésre nem találtunk termékeket a %2$s oldalon. Próbáljon más szavakat, vagy válasszon egy alcsoportot."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:206
+#, php-format
+msgid "Nothing matched “%s”"
+msgstr "A \"%s\" kifejezésre nem találtunk találatot."
+
+# origin: existing_pack
+#: search.php:209
+msgid "Try different words, start from a department, or ask a person."
+msgstr "Próbáljon más szavakat, kezdjen egy alcsoportból, vagy kérdezzen egy személyt."
+
+# origin: existing_pack
+#: search.php:209
+msgid "Try different words or start from a department."
+msgstr "Próbáljon más szavakat, vagy kezdjen egy alcsoportból."
+
+# origin: existing_pack
+#: search.php:211
+msgid "Search again"
+msgstr "Keressen újra."
+
+# origin: existing_pack
+#: search.php:212
+msgid "Try fewer or different words"
+msgstr "Próbáljon kevesebb vagy más szavakat."
+
+# origin: existing_pack
+#: search.php:212 searchform.php:37
+msgid "Search"
+msgstr "Keresés"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:224
+#, php-format
+msgid "I searched for “%s” and could not find what I need."
+msgstr "Kerestem a \"%s\" kifejezésre, és nem találtam meg, amire szükségem van."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:55 template-parts/product-listing.php:111
+#, php-format
+msgid "Product enquiry: %s"
+msgstr "Termékkel kapcsolatos kérdés: %s"
+
+# origin: existing_pack
+#. translators: 1: number of results, 2: query, 3: site
+#: search.php:71
+#, php-format
+msgid "%1$s result for “%2$s” at %3$s"
+msgid_plural "%1$s results for “%2$s” at %3$s"
+msgstr[0] "%1$s találat a \"%2$s\" kifejezésre a %3$s oldalon."
+msgstr[1] "%1$s találat a \"%2$s\" kifejezésre a %3$s oldalon."
+
+# origin: existing_pack
+#. translators: %s: brand names
+#: search.php:74
+#, php-format
+msgid ", led by %s"
+msgstr ", melyet %s vezetett."
+
+# origin: existing_pack
+#: search.php:77
+msgid ". Add to your basket, or build a quote list and we reply with trade terms."
+msgstr ". Adja hozzá a kosarához, vagy hozzon létre egy árajánlati listát, és mi kereskedelmi feltételekkel válaszolunk Önnek."
+
+# origin: existing_pack
+#: search.php:78
+msgid ". Pricing is on enquiry: add items to a quote list and we reply with trade pricing."
+msgstr ". Az árra vonatkozó információkért kérjük, adja hozzá a termékeket egy árajánlati listához, és mi kereskedelmi árakkal válaszolunk Önnek."
+
+# origin: existing_pack
+#: search.php:82 template-parts/product-listing.php:46
+msgid "Key facts"
+msgstr "Kulcsfontosságú tények"
+
+# origin: existing_pack
+#: search.php:83 search.php:123 search.php:201 template-parts/product-listing.php:62
+msgid "Results"
+msgstr "Eredmények"
+
+# origin: existing_pack
+#: search.php:85
+msgid "Brands on this page"
+msgstr "Ezen az oldalon található márkák"
+
+# origin: existing_pack
+#: search.php:88
+msgid "Departments on this page"
+msgstr "Ezen az oldalon található részlegek"
+
+# origin: existing_pack
+#: search.php:91
+msgid "In stock on this page"
+msgstr "Raktáron ezen az oldalon"
+
+# origin: existing_pack
+#. translators: %s: site host or name
+#: searchform.php:18
+#, php-format
+msgid "Search %s"
+msgstr "%s keresése"
+
+# origin: existing_pack
+#: searchform.php:24
+msgid "Search in department"
+msgstr "Keresés részlegben"
+
+# origin: existing_pack
+#: searchform.php:24
+msgid "All Departments"
+msgstr "Összes részleg"
+
+# origin: existing_pack
+#. Description of the theme
+#: style.css
+msgid "A trade-catalogue theme for WordPress and WooCommerce. The proven information architecture of a large marketplace - header belt with department search, department strip, list-row results with a refinement sidebar, a datasheet product page with a sticky buy box, card-row home page - rendered in its own teal and amber design system. Price on enquiry by default with a client-side quote list; prices rendered per destination (excluding VAT with VAT shown separately, one VAT-inclusive total, or plus applicable sales tax, depending on where the buyer is) and the WooCommerce basket when switched on. No sale flashes, was-prices, star ratings, reviews or best-seller badges, ever. A first-party automated helper answers from the page and your published terms. One JSON-LD graph per page, AI search crawlers allowed in robots.txt. Fonts, scripts and styles are all local: no third-party request at page load; manufacturer documents open on demand as plain links."
+msgstr "Egy kereskedelmi katalógus téma a WordPress és a WooCommerce számára. Egy nagy piactér bevált információarchitektúrája – fejlécsáv a részlegkereséssel, részlegcsík, listasoros eredmények finomítással, egy adatlap termékoldal ragadós vásárlási dobozzal, kártyasoros főoldal – a saját türkiz és borostyán dizájnrendszerében renderelve. Árajánlat kérése alapértelmezés szerint, ügyféloldali árajánlati listával; árak a célállomás szerint renderelve (ÁFA nélkül külön ÁFA-számmal, egy ÁFA-val vagy az alkalmazandó forgalmi adóval, a vevő helyétől függően) és a WooCommerce kosár bekapcsolása esetén. Nincsenek akciós villanások, régi árak, csillagos értékelések, vélemények vagy bestsellerek, soha. Egy első fél automatizált segítő válaszol az oldalról és a közzétett feltételekből. Egy JSON-LD grafikon oldalanként, AI keresőrobotok engedélyezve a robots.txt-ben. Betűtípusok, szkriptek és stílusok mind helyiek: nincs harmadik fél kérése az oldal betöltésekor; a gyártó dokumentumai igény szerint nyílnak meg egyszerű hivatkozásként."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:103
+msgid "Open a department in the list on the left to see only that kind of product."
+msgstr "Nyissa meg egy részleget a bal oldali listában, hogy csak az adott típusú termékeket láthassa."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:105
+msgid "Check availability on each row: In stock, or Availability on request, with the delivery time where the store publishes it."
+msgstr "Ellenőrizze a rendelkezésre állást minden sorban: Raktáron, vagy Kérésre elérhető, a szállítási idővel, ha az üzlet közzéteszi azt."
+
+# origin: existing_pack
+#. translators: %s: department
+#: template-parts/product-listing.php:113
+#, php-format
+msgid "I need help choosing from %s."
+msgstr "Segítséget kérek a %s választásában."
+
+# origin: existing_pack
+#. translators: %s: department
+#: template-parts/product-listing.php:129
+#, php-format
+msgid "Buying %s from us"
+msgstr "A %s vásárlása tőlünk"
+
+# origin: existing_pack
+#. translators: 1: department, 2: site, 3: products, 4: brands
+#: template-parts/product-listing.php:25
+#, php-format
+msgid "%1$s at %2$s: %3$s products from %4$s brands"
+msgstr "%1$s a %2$s-en: %3$s termék a %4$s márkától"
+
+# origin: existing_pack
+#. translators: 1: department, 2: site, 3: products
+#: template-parts/product-listing.php:28
+#, php-format
+msgid "%1$s at %2$s: %3$s products"
+msgstr "%1$s a %2$s-en: %3$s termék"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:31
+msgid ". Browse by department or brand, add to your basket, or build a quote list and we reply with trade terms."
+msgstr ". Böngésszen részlegek vagy márkák szerint, adja hozzá a kosarához, vagy hozzon létre egy árajánlati listát, és mi kereskedelmi feltételekkel válaszolunk Önnek."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:32
+msgid ", supplied to trade with pricing on enquiry. Browse by department or brand, add what you need to a quote list, and we reply with trade pricing, availability and lead time."
+msgstr ", kereskedelmi forgalomba, árajánlat kérése alapján. Böngésszen részlegek vagy márkák szerint, adja hozzá a szükséges termékeket egy árajánlati listához, és mi kereskedelmi árakkal, rendelkezésre állással és szállítási idővel válaszolunk Önnek."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:47
+msgid "Products"
+msgstr "Termékek"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:49
+msgid "Brands"
+msgstr "Márkák"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:56
+msgid "List updated"
+msgstr "Lista frissítve"
+
+# origin: existing_pack
+#. translators: %s: department
+#: template-parts/product-listing.php:69
+#, php-format
+msgid "results in %s"
+msgstr "eredmény a %s-ben"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:85
+msgid "No products are listed in this department yet. Ask us: we source trade products on request."
+msgstr "Ebben a kategóriában még nincsenek termékek felsorolva. Kérjük, forduljon hozzánk: egyedi kérésre beszerzünk kereskedelmi termékeket."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:90
+msgid "Need help choosing?"
+msgstr "Szüksége van segítségre a választáshoz?"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:91
+msgid "A short guide built only from the facts listed on this page."
+msgstr "Egy rövid útmutató, amely kizárólag ezen az oldalon található tényekre épül."
+
+# origin: existing_pack
+#. translators: %s: brand names
+#: template-parts/product-listing.php:98
+#, php-format
+msgid "Narrow by brand under Refine results: this page lists %s and others."
+msgstr "Szűkítse a találatokat márkák szerint a „Szűrés” oldalon: ez az oldal a %s termékeket és másokat is tartalmazza."
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:106
+msgid "Your browser cannot play this file."
+msgstr "Az Ön böngészője nem tudja lejátszani ezt a fájlt."
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:106
+msgid "Open the video file directly"
+msgstr "Videofájl közvetlen megnyitása"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:111 woocommerce/content-single-product.php:228
+msgid "Video"
+msgid_plural "Videos"
+msgstr[0] "Videó"
+msgstr[1] "Videók"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:113
+msgid "Played from the manufacturer’s own file, only when you press play. No caption track is supplied with it."
+msgstr "A gyártó saját fájljából játsszuk le, csak akkor, ha Ön megnyomja a lejátszás gombot. Feliratsáv nem tartozik hozzá."
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:115
+#, php-format
+msgid "%s’s own product video"
+msgstr "%s saját termékvideója"
+
+# origin: owner_approved_placeholder_repair
+#. translators: %d: number of facts
+#: woocommerce/content-single-product.php:129
+#, php-format
+msgid "%d fact"
+msgid_plural "%d facts"
+msgstr[0] "%d tény"
+msgstr[1] "%d tény"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:132
+msgid "Filter specifications"
+msgstr "Specifikációk szűrése"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:132
+msgid "e.g. weight, colour, warranty"
+msgstr "pl. súly, szín, garancia"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:137
+msgid "Specifications as listed in our catalogue. Rows naming a price, rating, review or rank are never shown."
+msgstr "Specifikációk a katalógusunkban szereplő adatok alapján. Az árat, értékelést, véleményt vagy rangsort megnevező sorok sosem jelennek meg."
+
+# origin: existing_pack
+#. translators: 1: facts, 2: groups
+#: woocommerce/content-single-product.php:139
+#, php-format
+msgid "%1$d facts in %2$d groups"
+msgstr "%1$d tény %2$d csoportban"
+
+# origin: existing_pack
+#. translators: %s: document name
+#: woocommerce/content-single-product.php:151
+#, php-format
+msgid "Open %s in a new tab"
+msgstr "Nyissa meg a %s új lapon"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:156
+msgid "opens the manufacturer’s site"
+msgstr "megnyitja a gyártó weboldalát"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:161
+msgid "Product guides & documents"
+msgstr "Termékkönyvek és dokumentumok"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:165
+msgid "Manufacturer documents · opens here, loaded only when you open it"
+msgstr "Gyártói dokumentumok · itt nyílik meg, csak a megnyitásakor töltődik be"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:166
+msgid "Manufacturer documents · links to the manufacturer’s site"
+msgstr "Gyártói dokumentumok · hivatkozás a gyártó weboldalára"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:174
+msgid "What’s in the box"
+msgstr "A csomag tartalma"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:174
+msgid "As listed by the manufacturer."
+msgstr "A gyártó által megadott adatok."
+
+# origin: existing_pack
+#. translators: 1: product name, 2: reference
+#: woocommerce/content-single-product.php:180
+#, php-format
+msgid "Question: %1$s (%2$s)"
+msgstr "Kérdés: %1$s (%2$s)"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:186
+msgid "About this product"
+msgstr "A termékről"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:187
+msgid "Ask the automated helper about this product"
+msgstr "Kérdezze meg az automatizált segítőt erről a termékről"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:188
+msgid "e.g. which interfaces, can you deliver to my customer"
+msgstr "pl. melyik felületek, tudok-e szállítani az Ön ügyfelének"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:195
+msgid "Questions and answers"
+msgstr "Kérdések és válaszok"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:198
+msgid "Product answers restate the manufacturer’s specification; trade answers restate our published terms and name the clause. We do not publish other customers’ questions or answers."
+msgstr "A termékre vonatkozó válaszok a gyártó specifikációját ismétlik; a kereskedelmi válaszok közzétett feltételeinket ismétlik, és megnevezik a vonatkozó pontot. Más ügyfelek kérdéseit és válaszait nem tesszük közzé."
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:199
+msgid "Answers restate the manufacturer’s specification shown on this page. We do not publish other customers’ questions or answers."
+msgstr "A válaszok az ezen az oldalon látható gyártói specifikációt ismétlik. Más ügyfelek kérdéseit és válaszait nem tesszük közzé."
+
+# origin: existing_pack
+#. translators: %d: number of questions
+#: woocommerce/content-single-product.php:201
+#, php-format
+msgid "%d question answered"
+msgid_plural "%d questions answered"
+msgstr[0] "%d kérdésre válaszoltunk"
+msgstr[1] "%d kérdésre válaszoltunk"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:215
+msgid "Similar products on this site"
+msgstr "Hasonló termékek ezen a webhelyen"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:217
+msgid "Products with a page of their own here, chosen by category and brand, not matched to this model: compare the specifications before you enquire."
+msgstr "Saját oldallal rendelkező termékek ezen a webhelyen, kategória és márka alapján kiválasztva, nem ehhez a modellhez illesztve: érdeklődés előtt hasonlítsa össze a specifikációkat."
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:223
+msgid "Summary"
+msgstr "Összefoglaló"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:224
+msgid "Key points"
+msgstr "Főbb pontok"
+
+# origin: existing_pack
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:227
+msgid "Description"
+msgstr "Leírás"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:229
+msgid "Specifications"
+msgstr "Műszaki adatok"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:230
+msgid "Documents"
+msgstr "Dokumentumok"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:231
+msgid "In the box"
+msgstr "A csomag tartalma"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:232
+msgid "Questions"
+msgstr "Kérdések"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:233
+msgid "Similar products"
+msgstr "Hasonló termékek"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:234
+msgid "Buy"
+msgstr "Vásárlás"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:248 woocommerce/content-single-product.php:248
+msgid "On this page"
+msgstr "Ezen az oldalon"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:253
+msgid "Only you can see this note: the product title is not shown to shoppers because it fails the theme’s DMCC content gate (a promotion name, a price, rating, rank or urgency claim, or a number that binds to no unit). Shoppers see the SKU as the heading and the product is hidden from listings until the title is edited."
+msgstr "Ön egyedül láthatja ezt a megjegyzést: a termék címe nem jelenik meg a vásárlóknak, mert nem felel meg a téma DMCC tartalomkapujának (egy promóciós név, egy ár, értékelés, rangsor vagy sürgősségi állítás, vagy egy olyan szám, amely nem kapcsolódik egységhez). A vásárlók a SKU-t látják a címsorként, és a termék rejtve marad a listázásokban, amíg a címet nem szerkesztik."
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:256
+msgid "by"
+msgstr "által"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:263
+msgid "SKU"
+msgstr "SKU"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:277
+msgid "About this item"
+msgstr "Erről a termékről"
+
+# origin: existing_pack
+#. translators: 1: product name
+#: woocommerce/content-single-product.php:48
+#, php-format
+msgid "The %1$s"
+msgstr "A %1$s"
+
+# origin: existing_pack
+#. translators: %s: part number
+#: woocommerce/content-single-product.php:53
+#, php-format
+msgid "(part number %s)"
+msgstr "(cikkszám %s)"
+
+# origin: existing_pack
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:57
+#, php-format
+msgid "is made by %s and"
+msgstr "a %s által készül és"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:61
+msgid "is supplied to trade, and quotes are available for larger quantities."
+msgstr "kereskedelmi célra szállítjuk, és nagyobb mennyiségek esetén árajánlat áll rendelkezésre."
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:62
+msgid "is supplied to trade with pricing on enquiry."
+msgstr "kereskedelmi célra szállítjuk, árak érdeklődésre."
+
+# origin: existing_pack
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:87 woocommerce/content-single-product.php:226
+#, php-format
+msgid "In %s’s words"
+msgstr "%s szavai szerint"
+
+# origin: existing_pack
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:90
+#, php-format
+msgid "Manufacturer copy reproduced from %s’s product data. Claims with conditions attached, and any not supported by the specification table, are omitted."
+msgstr "A gyártó szövege a %s termékadatokból származik. Feltételekhez kötött állítások és a specifikációs táblázatban nem alátámasztott állítások elmaradnak."
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:96
+msgid "Product description"
+msgstr "Termékleírás"

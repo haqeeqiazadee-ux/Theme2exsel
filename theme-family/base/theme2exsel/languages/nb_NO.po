@@ -1,0 +1,2569 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: theme2exsel 1.2.0-dev\n"
+"POT-Creation-Date: 2026-10-10 00:00+0000\n"
+"PO-Revision-Date: 2026-10-27 00:00+0000\n"
+"Last-Translator: Machine drafts, native review pending: RunPod Ollama draft history for rows present before 2026-10-27; agent:claude I008 machine drafts for the 19 rows whose origin comment is agent:claude/machine_draft/native_review_pending/I008/2026-10-27\n"
+"Language-Team: nb_NO native review pending\n"
+"Language: nb_NO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Draft-Provenance: I008 2026-10-27: 19 entries appended by agent:claude as machine_draft; no native, legal, launch or production approval\n"
+"X-Generator: scripts/localisation/locale_pipeline.py\n"
+"X-Owner-Approval: 2026-09-26 machine wording applies only to rows present before 2026-10-27; the 19 agent:claude I008 rows of 2026-10-27 are not owner-approved; native review pending\n"
+"X-Register: neutral-professional (dere)\n"
+"X-Review-State: machine_draft_owner_approved_soft=31_blocked=0\n"
+"X-Soft-Count-Scope: owner_approved_soft counts the offline soft-warning pass mode. It includes 0 new agent:claude I008 entries that carry no owner approval.\n"
+
+# origin: existing_pack
+#: 404.php:15 inc/template-tags.php:370
+msgid "Page not found"
+msgstr "Side ikke funnet"
+
+# origin: existing_pack
+#: 404.php:16
+msgid "That address does not lead to a page on this store. Search the catalogue, start from a department, or ask a person."
+msgstr "Denne adressen fører ikke til en side på denne butikken. Søk i katalogen, start fra en avdeling, eller kontakt en person."
+
+# origin: existing_pack
+#: 404.php:16
+msgid "That address does not lead to a page on this store. Search the catalogue or start from a department."
+msgstr "Denne adressen fører ikke til en side på denne butikken. Søk i katalogen eller start fra en avdeling."
+
+# origin: pod_machine_draft
+#: 404.php:19
+msgid "Find what you were looking for"
+msgstr "Finn det dere lette etter"
+
+# origin: existing_pack
+#: 404.php:21
+msgid "Search the catalogue"
+msgstr "Søk i katalogen"
+
+# origin: existing_pack
+#: 404.php:24 search.php:216
+msgid "Largest departments by item count"
+msgstr "Største avdelinger etter antall varer"
+
+# origin: existing_pack
+#: 404.php:30 inc/assistant.php:49 inc/home.php:252
+msgid "Question from the website"
+msgstr "Spørsmål fra nettstedet"
+
+# origin: existing_pack
+#: 404.php:32 404.php:32 inc/assistant.php:41 inc/home.php:254 inc/product.php:196 search.php:170
+msgid "Ask a person"
+msgstr "Kontakt en person"
+
+# origin: pod_machine_draft
+#: 404.php:32 search.php:170 search.php:228
+msgid "Tell us what you need; a person replies."
+msgstr "Fortell oss hva dere trenger; en person svarer."
+
+# origin: existing_pack
+#: front-page.php:69
+msgid "Shop by brand"
+msgstr "Handle etter merke"
+
+# origin: existing_pack
+#: front-page.php:73
+msgid "See all departments"
+msgstr "Se alle avdelinger"
+
+# origin: existing_pack
+#: front-page.php:87 inc/customizer.php:118 inc/locale-home.php:21 inc/locale-home.php:37
+msgid "Shop by department"
+msgstr "Handle etter avdeling"
+
+# origin: existing_pack
+#: header.php:19
+msgid "Skip to product"
+msgstr "Hopp over til produktet"
+
+# origin: existing_pack
+#: header.php:19
+msgid "Skip to main content"
+msgstr "Hopp over til hovedinnhold"
+
+# origin: existing_pack
+#: inc/assistant.php:146 inc/home.php:222 inc/locale-home.php:13 inc/locale-home.php:49 inc/template-tags.php:253 inc/template-tags.php:786
+msgid "Find a product"
+msgstr "Finn et produkt"
+
+# origin: existing_pack
+#: inc/assistant.php:147 inc/customizer.php:39 inc/home.php:223 inc/template-tags.php:456 inc/template-tags.php:779
+msgid "Delivery"
+msgstr "Levering"
+
+# origin: existing_pack
+#: inc/assistant.php:148 inc/customizer.php:45 inc/home.php:224 inc/template-tags.php:205 inc/template-tags.php:809
+msgid "Returns"
+msgstr "Returer"
+
+# origin: existing_pack
+#: inc/assistant.php:149 inc/customizer.php:69 inc/home.php:225
+msgid "Warranty"
+msgstr "Garanti"
+
+# origin: existing_pack
+#: inc/assistant.php:150 inc/home.php:226
+msgid "Getting a price"
+msgstr "Få en pris"
+
+# origin: existing_pack
+#: inc/assistant.php:151 inc/home.php:227
+msgid "Ordering as a business"
+msgstr "Bestilling som bedrift"
+
+# origin: existing_pack
+#: inc/assistant.php:152 inc/home.php:251
+msgid "My quote list"
+msgstr "Min tilbudsliste"
+
+# origin: existing_pack
+#. translators: %s: clause link
+#: inc/assistant.php:193 inc/template-tags.php:1119 inc/template-tags.php:1145 inc/template-tags.php:1154
+#, php-format
+msgid "Source: %s"
+msgstr "Kilde: %s"
+
+# origin: existing_pack
+#: inc/assistant.php:210
+msgid "our contact page"
+msgstr "vår kontaktside"
+
+# origin: existing_pack
+#. translators: %s: the site name (Settings > General)
+#: inc/assistant.php:25
+#, php-format
+msgid "Help from %s — automated"
+msgstr "Hjelp fra %s — automatisert"
+
+# origin: existing_pack
+#. translators: %s: the site name (Settings > General)
+#: inc/assistant.php:26
+msgid "This is an automated helper; it answers from this page and our published terms. A person replies to anything it can't:"
+msgstr "Dette er en automatisert hjelper; den svarer fra denne siden og våre publiserte vilkår. En person svarer på alt den ikke kan:"
+
+# origin: existing_pack
+#. translators: %s: the site name (Settings > General)
+#: inc/assistant.php:27
+msgid "Help"
+msgstr "Hjelp"
+
+# origin: existing_pack
+#: inc/assistant.php:28
+msgid "Close help"
+msgstr "Lukk hjelp"
+
+# origin: existing_pack
+#: inc/assistant.php:29
+msgid "Common questions"
+msgstr "Vanlige spørsmål"
+
+# origin: existing_pack
+#: inc/assistant.php:30
+msgid "Ask a question about this page"
+msgstr "Still et spørsmål om denne siden"
+
+# origin: existing_pack
+#: inc/assistant.php:31
+msgid "Ask"
+msgstr "Spør"
+
+# origin: pod_machine_draft
+#: inc/assistant.php:32
+msgid "You asked"
+msgstr "Dere spurte"
+
+# origin: existing_pack
+#: inc/assistant.php:33
+msgid "Automated answer from this page"
+msgstr "Automatisk svar fra denne siden"
+
+# origin: existing_pack
+#: inc/assistant.php:34
+msgid "Automated answer from our published terms"
+msgstr "Automatisk svar fra våre publiserte vilkår"
+
+# origin: existing_pack
+#: inc/assistant.php:35
+msgid "Automated answer"
+msgstr "Automatisk svar"
+
+# origin: pod_machine_draft
+#: inc/assistant.php:36
+msgid "Type what you are looking for: a product name, brand, part number or EAN."
+msgstr "Skriv hva dere leter etter: et produktnavn, merke, delenummer eller EAN."
+
+# origin: existing_pack
+#: inc/assistant.php:37
+msgid "Matching products loaded on this page:"
+msgstr "Matchende produkter lastet på denne siden:"
+
+# origin: existing_pack
+#: inc/assistant.php:38
+msgid "Matching departments on this page:"
+msgstr "Matchende avdelinger på denne siden:"
+
+# origin: existing_pack
+#: inc/assistant.php:39
+msgid "Nothing loaded on this page matches that."
+msgstr "Ingenting på denne siden samsvarer med det."
+
+# origin: existing_pack
+#: inc/assistant.php:40
+msgid "Search the whole catalogue for it"
+msgstr "Søk i hele katalogen etter det"
+
+# origin: pod_machine_draft
+#: inc/assistant.php:42
+msgid "Not what you needed? Ask a person"
+msgstr "Ikke det dere trengte? Spør en person"
+
+# origin: existing_pack
+#: inc/assistant.php:43
+msgid "I can't answer that from this page or our terms, and I won't guess. A person can: send us the question and we reply."
+msgstr "Jeg kan ikke svare på det fra denne siden eller våre vilkår, og jeg vil ikke gjette. En person kan: send oss spørsmålet og vi svarer."
+
+# origin: existing_pack
+#: inc/assistant.php:44
+msgid "Send your question to a person"
+msgstr "Send spørsmålet deres til en person"
+
+# origin: existing_pack
+#: inc/assistant.php:45
+msgid "Your quote list holds"
+msgstr "Deres tilbudsliste inneholder"
+
+# origin: existing_pack
+#: inc/assistant.php:46
+msgid "Your quote list is empty. Use Add to quote list on any product."
+msgstr "Deres tilbudsliste er tom. Bruk Legg til i tilbudsliste på ethvert produkt."
+
+# origin: existing_pack
+#: inc/assistant.php:47
+msgid "It is saved in this browser only."
+msgstr "Den er kun lagret i denne nettleseren."
+
+# origin: existing_pack
+#: inc/assistant.php:48
+msgid "Open your quote list"
+msgstr "Åpne deres tilbudsliste"
+
+# origin: existing_pack
+#: inc/assistant.php:50
+msgid "Ask a person instead"
+msgstr "Spør en person i stedet"
+
+# origin: existing_pack
+#. translators: %s: number of items
+#: inc/catalogue-data.php:552 inc/catalogue-data.php:760
+#, php-format
+msgid "%s items for trade buyers"
+msgstr "%s varer for bedriftskunder"
+
+# origin: existing_pack
+#: inc/catalogue-data.php:555 inc/home.php:34
+msgid "Shop now"
+msgstr "Handle nå"
+
+# origin: existing_pack
+#: inc/catalogue-data.php:555 inc/home.php:313 inc/template-tags.php:766
+msgid "Open a trade account"
+msgstr "Opprett en bedriftskonto"
+
+# origin: existing_pack
+#. translators: %s: billing country name
+#: inc/checkout-fields.php:100
+#, php-format
+msgid "Enter a VAT number valid for %s: 8 to 15 letters and digits."
+msgstr "Skriv inn et gyldig mva-nummer for %s: 8 til 15 bokstaver og tall."
+
+# origin: existing_pack
+#: inc/checkout-fields.php:120
+msgid "Purchase order number"
+msgstr "Bestillingsnummer"
+
+# origin: pod_machine_draft
+#: inc/checkout-fields.php:121
+msgid "Printed on our invoice so your accounts team can match it."
+msgstr "Trykt på vår faktura slik at regnskapsavdelingen deres kan matche den."
+
+# origin: existing_pack
+#: inc/checkout-fields.php:130
+msgid "VAT number"
+msgstr "Mva-nummer"
+
+# origin: existing_pack
+#: inc/checkout-fields.php:131
+msgid "With the country prefix, for example NL123456789B01."
+msgstr "Med landsprefikset, for eksempel NL123456789B01."
+
+# origin: pod_machine_draft
+#: inc/checkout-fields.php:163
+msgid "This VAT number could not be confirmed with the EU VAT register (VIES). Check it, or leave the field empty and we will contact you."
+msgstr "Dette mva-nummeret kunne ikke bekreftes med EU-mva-registeret (VIES). Kontroller det, eller la feltet stå tomt, så kontakter vi dere."
+
+# origin: existing_pack
+#: inc/checkout-fields.php:169
+msgid "Use letters, numbers, spaces, dots, dashes and slashes only, up to 35 characters."
+msgstr "Bruk kun bokstaver, tall, mellomrom, punktum, bindestreker og skråstreker, opptil 35 tegn."
+
+# origin: existing_pack
+#. translators: 1: billing country name, 2: format example such as NL123456789B01
+#: inc/checkout-fields.php:97
+#, php-format
+msgid "Enter a VAT number valid for %1$s, for example %2$s."
+msgstr "Skriv inn et gyldig mva-nummer for %1$s, for eksempel %2$s."
+
+# origin: existing_pack
+#: inc/customizer.php:109
+msgid "United Kingdom"
+msgstr "Storbritannia"
+
+# origin: existing_pack
+#: inc/customizer.php:110
+msgid "United Kingdom, English"
+msgstr "Storbritannia, engelsk"
+
+# origin: existing_pack
+#: inc/customizer.php:112
+msgid "Trade supply · UK"
+msgstr "Engroshandel · Storbritannia"
+
+# origin: existing_pack
+#: inc/customizer.php:116
+msgid "Get to know us"
+msgstr "Bli kjent med oss"
+
+# origin: existing_pack
+#: inc/customizer.php:117
+msgid "Trade with us"
+msgstr "Handle med oss"
+
+# origin: pod_machine_draft
+#: inc/customizer.php:119
+msgid "Let us help you"
+msgstr "La oss hjelpe dere."
+
+# origin: existing_pack
+#: inc/customizer.php:215
+msgid "theme2exsel shows prices only while WooCommerce calculates tax. Switch on WooCommerce > Settings > General > \"Enable tax rates and calculations\", then switch Show prices on. How each price is laid out (excluding VAT with VAT listed separately, one total price, or US sales tax) follows the destination and is set by the theme. Until then every page stays on price on enquiry."
+msgstr "theme2exsel viser priser kun mens WooCommerce beregner moms. Slå på WooCommerce > Innstillinger > Generelt > \"Aktiver momssatser og beregninger\", og slå deretter på Vis priser. Hvordan hver pris presenteres (ekskl. moms med moms oppført separat, én totalpris eller amerikansk salgsavgift) følger destinasjonen og er satt av temaet. Frem til da forblir alle sider på pris på forespørsel."
+
+# origin: existing_pack
+#: inc/customizer.php:224
+msgid "theme2exsel: prices are switched on, but no destination price presentation is available (the region layer is not active), so every page stays on price on enquiry and the basket, checkout and account pages are closed."
+msgstr "theme2exsel: priser er slått på, men ingen destinasjon for prispresentasjon er tilgjengelig (regionslaget er ikke aktivt), så alle sider forblir på pris på forespørsel, og handlekurv-, kasse- og kontosidene er stengt."
+
+# origin: existing_pack
+#: inc/customizer.php:266
+msgid "theme2exsel: the basket, checkout and account pages are closed to shoppers (\"Basket unavailable until pricing is configured\"). Switch on WooCommerce > Settings > General > \"Enable tax rates and calculations\"."
+msgstr "theme2exsel: handlekurv-, kasse- og kontosidene er stengt for kunder (\"Handlekurv utilgjengelig til prising er konfigurert\"). Slå på WooCommerce > Innstillinger > Generelt > \"Aktiver momssatser og beregninger\"."
+
+# origin: existing_pack
+#: inc/customizer.php:27
+msgid "Pricing"
+msgstr "Prising"
+
+# origin: existing_pack
+#: inc/customizer.php:28
+msgid "This page carries no price: trade terms are quoted per customer. A quoted price is exclusive of VAT, and VAT is charged on our VAT invoice."
+msgstr "Denne siden har ingen pris: handelsbetingelser oppgis per kunde. En oppgitt pris er eksklusive mva, og mva belastes på vår mva-faktura."
+
+# origin: existing_pack
+#: inc/customizer.php:29
+msgid "Terms 9.3"
+msgstr "Vilkår 9.3"
+
+# origin: existing_pack
+#. translators: %s: minimum order quantity
+#: inc/customizer.php:33 inc/product.php:356
+msgid "Quantity"
+msgstr "Antall"
+
+# origin: existing_pack
+#: inc/customizer.php:34
+msgid "Single units welcome; any quantity quoted."
+msgstr "Enkeltenheter er velkomne; alle mengder oppgis."
+
+# origin: existing_pack
+#: inc/customizer.php:35
+msgid "Dropshipping page"
+msgstr "Dropshipping-side"
+
+# origin: existing_pack
+#: inc/customizer.php:40
+msgid "To your address, or direct to your end customer. The contract forms when we email a Dispatch Confirmation - or, for goods sent straight to your customer, a Reservation Confirmation."
+msgstr "Til deres adresse, eller direkte til deres sluttkunde. Kontraktsvilkårene fremgår når vi sender en Forsendelsesbekreftelse – eller, for varer sendt direkte til deres kunde, en Reservasjonsbekreftelse."
+
+# origin: existing_pack
+#: inc/customizer.php:41
+msgid "Terms 5.4, 5.5 and 6.1"
+msgstr "Vilkår 5.4, 5.5 og 6.1"
+
+# origin: existing_pack
+#: inc/customizer.php:419 inc/template-tags.php:636 woocommerce/content-single-product.php:303
+msgid "This page carries no price: trade terms are quoted per customer."
+msgstr "Denne siden har ingen pris: handelsbetingelser oppgis per kunde."
+
+# origin: existing_pack
+#: inc/customizer.php:420
+msgid "Trade terms are quoted per customer."
+msgstr "Handelsbetingelser oppgis per kunde."
+
+# origin: existing_pack
+#: inc/customizer.php:46
+msgid "Request a return within 14 days of delivery, by email, quoting the invoice number. Authorised hardware returns must be unused and complete in unopened original packaging, returned at your cost within 28 business days of authorisation."
+msgstr "Be om retur innen 14 dager etter levering, via e-post, med fakturanummeret. Godkjente returer av maskinvare må være ubrukte og komplette i uåpnet originalemballasje, returnert for deres regning innen 28 virkedager etter godkjenning."
+
+# origin: existing_pack
+#: inc/customizer.php:47
+msgid "Returns policy and Terms 12"
+msgstr "Returpolicy og vilkår 12"
+
+# origin: pod_machine_draft
+#: inc/customizer.php:502
+msgid "theme2exsel"
+msgstr "theme2exsel"
+
+# origin: existing_pack
+#: inc/customizer.php:503
+msgid "Store-wide options. Defaults are the certified theme2exsel values."
+msgstr "Butikkdekkende alternativer. Standardverdiene er de sertifiserte theme2exsel-verdiene."
+
+# origin: existing_pack
+#: inc/customizer.php:509
+msgid "Store and prices"
+msgstr "Butikk og priser"
+
+# origin: existing_pack
+#: inc/customizer.php:51
+msgid "Cancellation"
+msgstr "Avbestilling"
+
+# origin: existing_pack
+#: inc/customizer.php:52
+msgid "An order cancelled after dispatch carries a restocking fee; the amount is set out in the terms."
+msgstr "En ordre kansellert etter forsendelse medfører et gebyr for restlagring; beløpet er spesifisert i vilkårene."
+
+# origin: existing_pack
+#: inc/customizer.php:523
+msgid "Show prices"
+msgstr "Vis priser"
+
+# origin: existing_pack
+#: inc/customizer.php:524
+msgid "Off (default): every catalogue and product page says \"Price on enquiry\" and offers the quote list. On: the price in the presentation of the destination (excluding VAT with VAT listed separately for the United Kingdom and the Netherlands, one total price elsewhere, US sales tax for the United States), the add-to-basket form, and Product structured data with an offer. Needs WooCommerce tax calculation enabled and a destination price presentation; otherwise it stays off."
+msgstr "Av (standard): hver katalog- og produktside sier \"Pris på forespørsel\" og tilbyr prislisten. På: prisen i presentasjonen av destinasjonen (ekskl. moms med moms oppført separat for Storbritannia og Nederland, én totalpris andre steder, amerikansk salgsavgift for USA), legg til i handlekurv-skjemaet og Produkt strukturert data med et tilbud. Krever aktivert WooCommerce momsberegning og en destinasjonsprispresentasjon; ellers forblir den av."
+
+# origin: existing_pack
+#: inc/customizer.php:529
+msgid "Contact page (a human route for questions when there is no enquiry email; none = no automated helper without an email)"
+msgstr "Kontaktside (en menneskelig rute for spørsmål når det ikke er noen forespørsels-e-post; ingen = ingen automatisert hjelper uten e-post)"
+
+# origin: existing_pack
+#: inc/customizer.php:53
+msgid "Terms 6"
+msgstr "Vilkår 6"
+
+# origin: existing_pack
+#: inc/customizer.php:530
+msgid "Deliver-to label (header)"
+msgstr "Leveringsetikett (overskrift)"
+
+# origin: existing_pack
+#: inc/customizer.php:531
+msgid "Locale pills (footer, comma-separated)"
+msgstr "Språk-piller (bunntekst, komma-separert)"
+
+# origin: existing_pack
+#: inc/customizer.php:532
+msgid "Automated helper endpoint (same-origin path, empty = answers from the page only)"
+msgstr "Automatisert hjelpe-endepunkt (samme-opprinnelses-bane, tom = svar fra siden kun)"
+
+# origin: existing_pack
+#: inc/customizer.php:543
+msgid "Trade terms (nine rows)"
+msgstr "Handelsbetingelser (ni rader)"
+
+# origin: existing_pack
+#: inc/customizer.php:545
+msgid "Shown in the footer, the buy box, the trade FAQ and the automated helper. Restate your published terms only; cite the clause."
+msgstr "Vises i bunnteksten, kjøpsboksen, handels FAQ og den automatiserte hjelperen. Gjenta kun dine publiserte vilkår; siter klausulen."
+
+# origin: existing_pack
+#. translators: 1: row number, 2: field name
+#: inc/customizer.php:565
+#, php-format
+msgid "Term %1$d: %2$s"
+msgstr "Vilkor %1$d: %2$s"
+
+# origin: existing_pack
+#: inc/customizer.php:57
+msgid "Resold goods"
+msgstr "Videresolgte varer"
+
+# origin: existing_pack
+#: inc/customizer.php:575
+msgid "Home hero tiles (six)"
+msgstr "Hjemmeheltefliser (seks)"
+
+# origin: existing_pack
+#: inc/customizer.php:577
+msgid "Leave a field empty to use the default: the six largest product categories that have a thumbnail, their item counts, links and product photos."
+msgstr "La et felt stå tomt for å bruke standard: de seks største produktkategoriene som har et miniatyrbilde, deres vareantall, lenker og produktbilder."
+
+# origin: pod_machine_draft
+#: inc/customizer.php:58
+msgid "Once you have resold an item you cannot return it, unless it is found defective within 7 days of delivery."
+msgstr "Når dere har videresolgt en vare kan dere ikke returnere den, med mindre den er funnet defekt innen 7 dager etter levering."
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:586
+#, php-format
+msgid "Tile %d title"
+msgstr "Flis %d tittel"
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:589
+#, php-format
+msgid "Tile %d line"
+msgstr "Flis %d linje"
+
+# origin: existing_pack
+#: inc/customizer.php:59
+msgid "Terms 12"
+msgstr "Vilkår 12"
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:592
+#, php-format
+msgid "Tile %d ground colour"
+msgstr "Flis %d bakgrunnsfarge"
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:595
+#, php-format
+msgid "Tile %d link"
+msgstr "Flis %d lenke"
+
+# origin: existing_pack
+#. translators: 1: tile number, 2: image number
+#: inc/customizer.php:607
+#, php-format
+msgid "Tile %1$d image %2$d"
+msgstr "Flis %1$d bilde %2$d"
+
+# origin: existing_pack
+#: inc/customizer.php:615
+msgid "Home answer card"
+msgstr "Hjemmesvar-kort"
+
+# origin: existing_pack
+#: inc/customizer.php:617
+msgid "Kicker"
+msgstr "Overskrift"
+
+# origin: existing_pack
+#: inc/customizer.php:618
+msgid "Heading (H1; empty = site name and tagline)"
+msgstr "Overskrift (H1; tom = nettstedets navn og slagord)"
+
+# origin: existing_pack
+#: inc/customizer.php:619
+msgid "Answer paragraph (empty = built from your largest departments)"
+msgstr "Avsnitt for svar (tom = bygget fra deres største avdelinger)"
+
+# origin: existing_pack
+#: inc/customizer.php:620
+msgid "New-in rail length (4 to 24)"
+msgstr "Lengde på nyheter (4 til 24)"
+
+# origin: existing_pack
+#: inc/customizer.php:63
+msgid "Damage"
+msgstr "Skade"
+
+# origin: existing_pack
+#: inc/customizer.php:631
+msgid "Footer link columns"
+msgstr "Kolonner for fotlenke"
+
+# origin: existing_pack
+#: inc/customizer.php:633
+msgid "Each column shows the menu assigned to Footer column N; with no menu it lists the store pages that exist (shop, account, basket, privacy policy, terms)."
+msgstr "Hver kolonne viser menyen som er tildelt Fotkolonne N; uten meny viser den butikksidene som finnes (butikk, konto, handlekurv, personvernpolicy, vilkår)."
+
+# origin: existing_pack
+#: inc/customizer.php:64
+msgid "Report faulty, damaged or wrong items within 3 working days of receipt."
+msgstr "Meld om defekte, skadede eller feilaktige varer innen 3 virkedager etter mottak."
+
+# origin: existing_pack
+#. translators: %d: column number
+#: inc/customizer.php:640
+#, php-format
+msgid "Column %d heading"
+msgstr "Overskrift for kolonne %d"
+
+# origin: existing_pack
+#: inc/customizer.php:65 inc/template-tags.php:780 inc/template-tags.php:858
+msgid "Returns policy"
+msgstr "Returpolicy"
+
+# origin: pod_machine_draft
+#: inc/customizer.php:70
+msgid "We assign to you whatever guarantee or warranty rights we hold against the manufacturer. That transfers our rights; it does not add to them."
+msgstr "Vi overfører til dere de garantirettighetene eller garantiene vi har mot produsenten. Det overfører våre rettigheter; det utvider dem ikke."
+
+# origin: existing_pack
+#: inc/customizer.php:71
+msgid "Terms 10.1"
+msgstr "Vilkår 10.1"
+
+# origin: existing_pack
+#: inc/customizer.php:75
+msgid "Account"
+msgstr "Konto"
+
+# origin: pod_machine_draft
+#: inc/customizer.php:76
+msgid "You must register an account and pass our credit checks before you can place an order; a credit account can be applied for and may be refused."
+msgstr "Dere må registrere en konto og bestå våre kredittsjekker før dere kan plassere en bestilling; en kredittkonto kan søkes om og kan avslås."
+
+# origin: existing_pack
+#: inc/customizer.php:77
+msgid "Terms 4.1 and 9.8"
+msgstr "Vilkår 4.1 og 9.8"
+
+# origin: existing_pack
+#: inc/customizer.php:90
+msgid "Blue (white type)"
+msgstr "Blå (hvit skrift)"
+
+# origin: existing_pack
+#: inc/customizer.php:91
+msgid "Orange (ink type)"
+msgstr "Oransje (blekkskrift)"
+
+# origin: existing_pack
+#: inc/customizer.php:92
+msgid "Purple (white type)"
+msgstr "Lilla (hvit skrift)"
+
+# origin: existing_pack
+#: inc/customizer.php:93
+msgid "Lilac (ink type)"
+msgstr "Syren (blekkskrift)"
+
+# origin: existing_pack
+#: inc/customizer.php:94
+msgid "Lime (ink type)"
+msgstr "Lime (blekkskrift)"
+
+# origin: existing_pack
+#: inc/customizer.php:95
+msgid "Ink (white type)"
+msgstr "Blekk (hvit skrift)"
+
+# origin: existing_pack
+#: inc/dmcc.php:151
+msgid "excl. VAT"
+msgstr "eks. MVA"
+
+# origin: existing_pack
+#: inc/dmcc.php:157 inc/price-presentation.php:654 inc/price-presentation.php:657
+msgid "plus applicable sales tax"
+msgstr "pluss gjeldende salgsavgift"
+
+# origin: existing_pack
+#: inc/dmcc.php:373
+msgid "Trade catalogue"
+msgstr "Handelskatalog"
+
+# origin: existing_pack
+#. translators: %d: product ID
+#: inc/dmcc.php:414
+#, php-format
+msgid "Product %d"
+msgstr "Produkt %d"
+
+# origin: existing_pack
+#: inc/enqueue.php:100
+msgid "Quantity must be a whole number from 1 to 999."
+msgstr "Antall må være et helt tall fra 1 til 999."
+
+# origin: existing_pack
+#: inc/enqueue.php:101
+msgid "Could not save in this browser (storage blocked). Use \"Ask a question\" instead."
+msgstr "Kunne ikke lagre i denne nettleseren (lagring blokkert). Bruk «Still et spørsmål» i stedet."
+
+# origin: existing_pack
+#: inc/enqueue.php:102
+#, php-format
+msgid "Removed %s."
+msgstr "Fjernet %s."
+
+# origin: existing_pack
+#: inc/enqueue.php:103
+#, php-format
+msgid "%d items left."
+msgstr "%d varer igjen."
+
+# origin: existing_pack
+#: inc/enqueue.php:104
+#, php-format
+msgid "Quantity for %1$s set to %2$d."
+msgstr "Antall for %1$s satt til %2$d."
+
+# origin: existing_pack
+#: inc/enqueue.php:105
+msgid "Remove"
+msgstr "Fjern"
+
+# origin: existing_pack
+#: inc/enqueue.php:106
+#, php-format
+msgid "Quantity for %s"
+msgstr "Antall for %s"
+
+# origin: existing_pack
+#: inc/enqueue.php:107
+#, php-format
+msgid "Quote request (%d items)"
+msgstr "Prisforespørsel (%d varer)"
+
+# origin: existing_pack
+#. translators: %d: number of lines
+#: inc/enqueue.php:108 page-cart.php:56
+msgid "Please quote trade pricing, availability and lead time."
+msgstr "Vennligst oppgi handelspriser, tilgjengelighet og leveringstid."
+
+# origin: existing_pack
+#. translators: %d: number of lines
+#: inc/enqueue.php:109 page-cart.php:57
+msgid ""
+"Company:\n"
+"Contact name:\n"
+"Delivery postcode:\n"
+"VAT number:\n"
+"Needed by:"
+msgstr ""
+"Firma:\n"
+"Kontaktperson:\n"
+"Leveringspostnummer:\n"
+"MVA-nummer:\n"
+"Behovs innen:"
+
+# origin: existing_pack
+#: inc/enqueue.php:110
+#, php-format
+msgid "Loading page %1$d of %2$d..."
+msgstr "Laster side %1$d av %2$d..."
+
+# origin: existing_pack
+#: inc/enqueue.php:111
+#, php-format
+msgid "Showing page %1$d of %2$d."
+msgstr "Viser side %1$d av %2$d."
+
+# origin: existing_pack
+#: inc/enqueue.php:112
+msgid "Could not load the next page. Use the button or the page links below."
+msgstr "Kunne ikke laste neste side. Bruk knappen eller sidelenkene nedenfor."
+
+# origin: pod_machine_draft
+#: inc/enqueue.php:113 inc/template-tags.php:600
+msgid "You have reached the end of the list."
+msgstr "Dere har nådd slutten av listen."
+
+# origin: existing_pack
+#: inc/enqueue.php:114
+#, php-format
+msgid "%1$d of %2$d loaded results match your filters."
+msgstr "%1$d av %2$d lastede resultater samsvarer med filtrene dine."
+
+# origin: existing_pack
+#: inc/enqueue.php:115
+#, php-format
+msgid "%1$d of %2$d rows match"
+msgstr "%1$d av %2$d rader samsvarer"
+
+# origin: existing_pack
+#: inc/enqueue.php:116
+#, php-format
+msgid "%d answers on this page"
+msgstr "%d svar på denne siden"
+
+# origin: existing_pack
+#: inc/enqueue.php:117
+msgid "Reference copied."
+msgstr "Referanse kopiert."
+
+# origin: existing_pack
+#: inc/enqueue.php:118
+msgid "Reference selected - press Ctrl+C (Cmd+C on a Mac) to copy it."
+msgstr "Referanse valgt – trykk Ctrl+C (Cmd+C på en Mac) for å kopiere den."
+
+# origin: existing_pack
+#: inc/enqueue.php:120
+msgid "Nothing on this page answers that. The closest facts we hold are below - send us the question and we will answer it."
+msgstr "Ingenting på denne siden svarer på det. De nærmeste faktaene vi har er nedenfor – send oss spørsmålet, så vil vi svare på det."
+
+# origin: existing_pack
+#: inc/enqueue.php:120
+msgid "Nothing on this page answers that. The closest facts we hold are below."
+msgstr "Ingenting på denne siden svarer på det. De nærmeste faktaene vi har er nedenfor."
+
+# origin: existing_pack
+#: inc/enqueue.php:121
+msgid "Nothing on this page answers that - send it to us below and we will."
+msgstr "Ingenting på denne siden svarer på det – send det til oss nedenfor, så vil vi."
+
+# origin: existing_pack
+#: inc/enqueue.php:121
+msgid "Nothing on this page answers that."
+msgstr "Ingenting på denne siden svarer på det."
+
+# origin: existing_pack
+#: inc/enqueue.php:122 inc/home.php:45
+msgid "Pause slideshow"
+msgstr "Paus bildeserie"
+
+# origin: existing_pack
+#: inc/enqueue.php:123
+msgid "Play slideshow"
+msgstr "Spill bildeserie"
+
+# origin: existing_pack
+#: inc/enqueue.php:124
+msgid "Continue with your quote list"
+msgstr "Fortsett med deres prisliste"
+
+# origin: existing_pack
+#: inc/enqueue.php:125
+#, php-format
+msgid "Open your quote list (%d)"
+msgstr "Åpne deres prisliste (%d)"
+
+# origin: existing_pack
+#: inc/enqueue.php:126
+#, php-format
+msgid "Qty %d"
+msgstr "Antall %d"
+
+# origin: existing_pack
+#: inc/enqueue.php:127
+#, php-format
+msgid "%1$d of %2$d loaded results contain those words. Press Refine to search the whole catalogue."
+msgstr "%1$d av %2$d lastede resultater inneholder disse ordene. Trykk på Forfin for å søke i hele katalogen."
+
+# origin: existing_pack
+#: inc/enqueue.php:97
+msgid "Added to your quote list"
+msgstr "Lagt til i deres prisliste"
+
+# origin: existing_pack
+#: inc/enqueue.php:98
+#, php-format
+msgid "Added %d to your quote list."
+msgstr "Lagt til %d i deres prisliste."
+
+# origin: existing_pack
+#: inc/enqueue.php:99
+#, php-format
+msgid "Your quote list already holds %d of this item; the maximum per line is 999."
+msgstr "Deres prisliste inneholder allerede %d av denne varen; maksimum per linje er 999."
+
+# origin: existing_pack
+#: inc/home.php:143 inc/template-tags.php:805
+msgid "Start a quote list"
+msgstr "Start en prisliste"
+
+# origin: existing_pack
+#: inc/home.php:147 inc/home.php:245 inc/locale-home.php:16 inc/locale-home.php:22 inc/locale-home.php:50 inc/template-tags.php:254
+msgid "How trade buying works"
+msgstr "Slik fungerer bedriftskjøp"
+
+# origin: existing_pack
+#: inc/home.php:174 inc/home.php:298
+msgid "New in"
+msgstr "Nyheter"
+
+# origin: existing_pack
+#: inc/home.php:175
+msgid "See all new in"
+msgstr "Se alle nyheter"
+
+# origin: existing_pack
+#. translators: 1: number of items, 2: department
+#: inc/home.php:197
+#, php-format
+msgid "%1$s items in %2$s"
+msgstr "%1$s varer i %2$s"
+
+# origin: existing_pack
+#. translators: 1: number of items, 2: department
+#: inc/home.php:199
+msgid "and"
+msgstr "og"
+
+# origin: existing_pack
+#: inc/home.php:205
+msgid "Prices excl. VAT; VAT shown separately at checkout. Add to your basket, or build a quote list and we reply with trade terms."
+msgstr "Priser eks. MVA; MVA vises separat ved utsjekk. Legg til i handlekurven, eller bygg en prisliste og vi svarer med handelsbetingelser."
+
+# origin: existing_pack
+#: inc/home.php:208
+msgid "Sales tax calculated at checkout. Add to your basket, or build a quote list and we reply with trade terms."
+msgstr "Salgsskatt beregnes ved utsjekk. Legg til i handlekurven, eller bygg en prisliste og vi svarer med handelsbetingelser."
+
+# origin: existing_pack
+#: inc/home.php:211
+msgid "Total prices shown. Add to your basket, or build a quote list and we reply with trade terms."
+msgstr "Totale priser vises. Legg til i handlekurven, eller bygg en prisliste og vi svarer med handelsbetingelser."
+
+# origin: existing_pack
+#: inc/home.php:214 inc/locale-home.php:48
+msgid "Price on enquiry, single units welcome: build a quote list and we reply with trade pricing."
+msgstr "Pris på forespørsel, enkeltenheter er velkomne: bygg en prisliste og vi svarer med handelspriser."
+
+# origin: existing_pack
+#. translators: 1: site name, 2: department list, 3: closing sentence
+#: inc/home.php:217
+#, php-format
+msgid "%1$s supplies UK trade buyers: %2$s. %3$s"
+msgstr "%1$s leverer til UK bedriftskjøpere: %2$s. %3$s"
+
+# origin: existing_pack
+#. translators: %s: department
+#: inc/home.php:241
+#, php-format
+msgid "Browse %s"
+msgstr "Bla gjennom %s"
+
+# origin: pod_machine_draft
+#: inc/home.php:247 inc/locale-home.php:51
+msgid "How can we help?"
+msgstr "Hvordan kan vi hjelpe dere?"
+
+# origin: existing_pack
+#: inc/home.php:247
+msgid "Answers come from our published terms; a person replies to anything else."
+msgstr "Svar kommer fra våre publiserte vilkår; en person svarer på alt annet."
+
+# origin: existing_pack
+#: inc/home.php:247
+msgid "Answers come from our published terms."
+msgstr "Svar kommer fra våre publiserte vilkår."
+
+# origin: existing_pack
+#. translators: 1: slide number, 2: slide count, 3: title
+#: inc/home.php:25
+#, php-format
+msgid "Show slide %1$d of %2$d: %3$s"
+msgstr "Vis lysbilde %1$d av %2$d: %3$s"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: inc/home.php:252 search.php:166 search.php:224 template-parts/product-listing.php:113
+msgid "Page:"
+msgstr "Side:"
+
+# origin: existing_pack
+#: inc/home.php:289 inc/price-presentation.php:699 inc/product.php:350 inc/template-tags.php:477 inc/template-tags.php:805
+msgid "Price on enquiry"
+msgstr "Pris på forespørsel"
+
+# origin: existing_pack
+#: inc/home.php:296
+msgid "Recently added products, newest first."
+msgstr "Nylig tilføyde produkter, nyeste først."
+
+# origin: existing_pack
+#: inc/home.php:297
+msgid "Recently added products, newest first. Every item is priced on enquiry."
+msgstr "Nylig tilføyde produkter, nyeste først. Hver vare prises på forespørsel."
+
+# origin: existing_pack
+#: inc/home.php:299
+msgid "Scroll left"
+msgstr "Scroll til venstre"
+
+# origin: existing_pack
+#: inc/home.php:300
+msgid "Scroll right"
+msgstr "Scroll til høyre"
+
+# origin: existing_pack
+#: inc/home.php:313 inc/locale-home.php:15 inc/locale-home.php:23 inc/template-tags.php:263 inc/template-tags.php:282 inc/template-tags.php:807
+msgid "Trade account"
+msgstr "Bedriftskonto"
+
+# origin: existing_pack
+#: inc/home.php:313
+msgid "Sign in for your saved quotes, orders and trade terms"
+msgstr "Logg inn for å se dine lagrede tilbud, bestillinger og handelsbetingelser"
+
+# origin: existing_pack
+#: inc/home.php:313 inc/template-tags.php:767
+msgid "Sign in"
+msgstr "Logg inn"
+
+# origin: existing_pack
+#: inc/home.php:313
+msgid "New customer?"
+msgstr "Ny kunde?"
+
+# origin: existing_pack
+#. translators: 1: slide number, 2: slide count, 3: title
+#: inc/home.php:40
+#, php-format
+msgid "%1$d of %2$d: %3$s"
+msgstr "%1$d av %2$d: %3$s"
+
+# origin: existing_pack
+#. translators: 1: slide number, 2: slide count, 3: title
+#: inc/home.php:41
+msgid "slide"
+msgstr "glide"
+
+# origin: existing_pack
+#: inc/home.php:44
+msgid "carousel"
+msgstr "karusell"
+
+# origin: existing_pack
+#: inc/home.php:44 inc/locale-home.php:28
+msgid "Featured departments"
+msgstr "Utvalgte avdelinger"
+
+# origin: existing_pack
+#: inc/home.php:47
+msgid "Choose a slide"
+msgstr "Velg en slide"
+
+# origin: existing_pack
+#: inc/home.php:48
+msgid "Previous slide"
+msgstr "Forrige slide"
+
+# origin: existing_pack
+#: inc/home.php:49
+msgid "Next slide"
+msgstr "Neste slide"
+
+# origin: existing_pack
+#. translators: %s: card title
+#: inc/home.php:66 inc/home.php:84 inc/locale-home.php:31
+msgid "See more"
+msgstr "Se mer"
+
+# origin: existing_pack
+#. translators: %s: number of items
+#: inc/home.php:78
+#, php-format
+msgid "%s items"
+msgstr "%s varer"
+
+# origin: existing_pack
+#. translators: %s: card title
+#: inc/home.php:86
+#, php-format
+msgid "in %s"
+msgstr "i %s"
+
+# origin: existing_pack
+#: inc/locale-home.php:14 inc/template-tags.php:768 inc/template-tags.php:806 inc/template-tags.php:901 woocommerce/content-single-product.php:234
+msgid "Request a quote"
+msgstr "Be om et tilbud"
+
+# origin: existing_pack
+#: inc/locale-home.php:17 inc/locale-home.php:24 inc/locale-home.php:52 inc/template-tags.php:255 inc/template-tags.php:761
+msgid "About us"
+msgstr "Om oss"
+
+# origin: existing_pack
+#: inc/locale-home.php:18 inc/locale-home.php:53 inc/template-tags.php:256 inc/template-tags.php:762
+msgid "Contact us"
+msgstr "Kontakt oss"
+
+# origin: curated_payment_label
+#: inc/payment-presentation.php:14
+msgid "Payment"
+msgstr "Betaling"
+
+# origin: pod_machine_draft
+#. translators: 1: lowest price, 2: highest price
+#: inc/price-presentation.php:611
+#, php-format
+msgid "%1$s – %2$s"
+msgstr "%1$s – %2$s"
+
+# origin: existing_pack
+#. translators: label after a single all-inclusive price; localise to the legal wording for the locale (for example "incl. VAT", "inkl. MwSt.", "TTC")
+#: inc/price-presentation.php:622
+msgid "total price"
+msgstr "totalpris"
+
+# origin: existing_pack
+#. translators: %s: price excluding VAT
+#: inc/price-presentation.php:638
+#, php-format
+msgid "%s excl. VAT"
+msgstr "%s eks. MVA"
+
+# origin: existing_pack
+#. translators: %s: VAT amount
+#: inc/price-presentation.php:642
+#, php-format
+msgid "VAT %s"
+msgstr "MVA %s"
+
+# origin: existing_pack
+#. translators: %s: price including VAT
+#: inc/price-presentation.php:645
+#, php-format
+msgid "Total incl. VAT %s"
+msgstr "Total inkl. MVA %s"
+
+# origin: existing_pack
+#. translators: %s: sales tax amount
+#: inc/price-presentation.php:660
+#, php-format
+msgid "Sales tax %s"
+msgstr "Salgsavgift %s"
+
+# origin: pod_machine_draft
+#. translators: %s: total including sales tax
+#: inc/price-presentation.php:662
+#, php-format
+msgid "Total %s"
+msgstr "Total %s"
+
+# origin: existing_pack
+#: inc/price-presentation.php:669
+msgid "Reverse charge: VAT is accounted for by the buyer."
+msgstr "Mottakertransportert: MVA håndteres av kjøper."
+
+# origin: existing_pack
+#: inc/price-presentation.php:714
+msgid "Prices are shown excluding VAT, with the VAT amount listed separately."
+msgstr "Prisene vises eksklusive MVA, med MVA-beløpet oppført separat."
+
+# origin: existing_pack
+#: inc/price-presentation.php:716
+msgid "Each price shown is the total price."
+msgstr "Hver pris som vises er totalprisen."
+
+# origin: pod_machine_draft
+#: inc/price-presentation.php:718
+msgid "Prices exclude applicable sales tax, which is shown before you pay."
+msgstr "Priser ekskluderer gjeldende salgsavgift, som vises før dere betaler."
+
+# origin: existing_pack
+#: inc/product.php:116
+msgid "Weight"
+msgstr "Vekt"
+
+# origin: existing_pack
+#: inc/product.php:119
+msgid "Dimensions"
+msgstr "Dimensjoner"
+
+# origin: existing_pack
+#: inc/product.php:122
+msgid "Product details"
+msgstr "Produktdetaljer"
+
+# origin: pod_machine_draft
+#: inc/product.php:188
+msgid "Not answered here? Send us the question with the product reference attached and we will answer it with your quotation."
+msgstr "Fikk dere ikke svar her? Send oss spørsmålet med produktreferansen vedlagt, så vil vi svare med deres tilbud."
+
+# origin: existing_pack
+#: inc/product.php:189
+msgid "Email this question"
+msgstr "E-post dette spørsmålet"
+
+# origin: existing_pack
+#. translators: %s: the product reference (EAN or SKU), shown as copyable code
+#: inc/product.php:193
+#, php-format
+msgid "Ask a person on our contact page - quote the product reference %s in your message."
+msgstr "Spør en person på vår kontaktside – oppgi produktreferansen %s i meldingen deres."
+
+# origin: existing_pack
+#. translators: %s: the product reference (EAN or SKU), shown as copyable code
+#: inc/product.php:194
+msgid "Copy reference"
+msgstr "Kopier referanse"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/product.php:214
+msgid "manufacturer specification"
+msgstr "produsentens spesifikasjon"
+
+# origin: existing_pack
+#. translators: 1: product name, 2: reference
+#: inc/product.php:333
+#, php-format
+msgid "Enquiry: %1$s (%2$s)"
+msgstr "Forespørsel: %1$s (%2$s)"
+
+# origin: existing_pack
+#: inc/product.php:341
+msgid "Enquire about this product"
+msgstr "Forespørsel om dette produktet"
+
+# origin: existing_pack
+#: inc/product.php:344 inc/template-tags.php:480 template-parts/product-listing.php:54
+msgid "In stock"
+msgstr "På lager"
+
+# origin: existing_pack
+#: inc/product.php:344 inc/template-tags.php:481
+msgid "Availability on request"
+msgstr "Tilgjengelighet på forespørsel"
+
+# origin: existing_pack
+#: inc/product.php:351
+msgid "Availability: confirmed on quotation"
+msgstr "Tilgjengelighet: bekreftes i tilbud"
+
+# origin: existing_pack
+#. translators: %s: minimum order quantity
+#: inc/product.php:354
+#, php-format
+msgid "Minimum order: %s"
+msgstr "Minimumsbestilling: %s"
+
+# origin: existing_pack
+#: inc/product.php:361
+msgid "Ask a question"
+msgstr "Still et spørsmål"
+
+# origin: existing_pack
+#. translators: %s: EAN or SKU
+#: inc/product.php:366
+#, php-format
+msgid "Enquiry reference: %s"
+msgstr "Forespørselsreferanse: %s"
+
+# origin: existing_pack
+#. translators: %s: EAN or SKU
+#: inc/product.php:368
+msgid "UK business supplier"
+msgstr "Britisk leverandør"
+
+# origin: existing_pack
+#. translators: %s: EAN or SKU
+#: inc/product.php:368
+msgid "Manufacturer-supplied specifications"
+msgstr "Produsentspesifikasjoner"
+
+# origin: existing_pack
+#: inc/product.php:370 inc/template-tags.php:828
+msgid "Buying as a business"
+msgstr "Kjøp som bedrift"
+
+# origin: existing_pack
+#: inc/product.php:388
+msgid "Quick actions"
+msgstr "Raske handlinger"
+
+# origin: existing_pack
+#. translators: 1: product name, 2: photo number, 3: photo count
+#: inc/product.php:39
+#, php-format
+msgid "%1$s, photo %2$d of %3$d"
+msgstr "%1$s, foto %2$d av %3$d"
+
+# origin: existing_pack
+#: inc/product.php:391
+msgid "Add to quote"
+msgstr "Legg til i tilbud"
+
+# origin: existing_pack
+#: inc/product.php:394
+msgid "Full-size product photo"
+msgstr "Full størrelse produktfoto"
+
+# origin: existing_pack
+#: inc/product.php:395 inc/template-tags.php:903
+msgid "Close"
+msgstr "Lukk"
+
+# origin: existing_pack
+#: inc/product.php:397
+msgid "Previous photo"
+msgstr "Forrige foto"
+
+# origin: existing_pack
+#: inc/product.php:398
+msgid "Next photo"
+msgstr "Neste foto"
+
+# origin: existing_pack
+#. translators: %s: image description
+#: inc/product.php:65
+#, php-format
+msgid "Show: %s"
+msgstr "Vis: %s"
+
+# origin: existing_pack
+#: inc/product.php:70
+msgid "Product photos"
+msgstr "Produktfoto"
+
+# origin: existing_pack
+#: inc/product.php:73
+msgid "Zoom: open full-size photo"
+msgstr "Zoom: åpne full størrelse foto"
+
+# origin: pod_machine_draft
+#: inc/product.php:73
+msgid "Zoom"
+msgstr "Zoom"
+
+# origin: existing_pack
+#: inc/quote.php:49
+msgid "Add to quote list"
+msgstr "Legg til i tilbudsliste"
+
+# origin: existing_pack
+#. translators: 1: product name, 2: SKU suffix
+#: inc/quote.php:61
+#, php-format
+msgid "Quote request: %1$s%2$s"
+msgstr "Prisforespørsel: %1$s%2$s"
+
+# origin: existing_pack
+#: inc/quote.php:66
+msgid "Ask for a quote"
+msgstr "Be om et tilbud"
+
+# origin: existing_pack
+#. translators: %s: product name
+#: inc/seo.php:117
+#, php-format
+msgid "%s: specifications, documents and trade terms. Pricing on enquiry."
+msgstr "%s: spesifikasjoner, dokumenter og handelsbetingelser. Priser på forespørsel."
+
+# origin: existing_pack
+#. translators: 1: department, 2: site name
+#: inc/seo.php:124
+#, php-format
+msgid "%1$s at %2$s: browse by department or brand and build a quote list; we reply with trade pricing, availability and lead time."
+msgstr "%1$s på %2$s: bla etter avdeling eller merke og bygg en prisliste; vi svarer med handelspriser, tilgjengelighet og leveringstid."
+
+# origin: existing_pack
+#. translators: 1: department, 2: site name
+#: inc/seo.php:124 inc/template-tags.php:336 inc/template-tags.php:1053 template-parts/product-listing.php:15
+msgid "This department"
+msgstr "Denne avdelingen"
+
+# origin: existing_pack
+#: inc/setup.php:62
+msgid "Department strip (under the header belt)"
+msgstr "Avdelingsstripe (under headerbåndet)"
+
+# origin: existing_pack
+#: inc/setup.php:63
+msgid "Footer column 1"
+msgstr "Fotkolonne 1"
+
+# origin: existing_pack
+#: inc/setup.php:64
+msgid "Footer column 2"
+msgstr "Fotkolonne 2"
+
+# origin: existing_pack
+#: inc/setup.php:65
+msgid "Footer column 3"
+msgstr "Fotkolonne 3"
+
+# origin: existing_pack
+#: inc/setup.php:66
+msgid "Footer column 4"
+msgstr "Fotkolonne 4"
+
+# origin: existing_pack
+#: inc/setup.php:79 woocommerce/content-single-product.php:270
+msgid "At a glance"
+msgstr "Oversikt"
+
+# origin: existing_pack
+#: inc/setup.php:83 inc/setup.php:84 woocommerce/content-single-product.php:135
+msgid "Product information"
+msgstr "Produktinformasjon"
+
+# origin: existing_pack
+#: inc/setup.php:92 inc/template-tags.php:871
+msgid "Footer"
+msgstr "Bunntekst"
+
+# origin: existing_pack
+#: inc/template-tags.php:1024 inc/template-tags.php:1025 search.php:96 search.php:97
+msgid "Refine results"
+msgstr "Avgrens resultater"
+
+# origin: existing_pack
+#: inc/template-tags.php:1026 search.php:99
+msgid "Department"
+msgstr "Avdeling"
+
+# origin: existing_pack
+#: inc/template-tags.php:1069 search.php:116
+msgid "Availability"
+msgstr "Tilgjengelighet"
+
+# origin: existing_pack
+#: inc/template-tags.php:1070 search.php:117
+msgid "In stock now"
+msgstr "På lager nå"
+
+# origin: existing_pack
+#: inc/template-tags.php:1073 search.php:119
+msgid "Filters narrow the results already loaded on this page; the links above open the full department lists."
+msgstr "Filtre snevrer inn resultatene som allerede er lastet på denne siden; lenkene ovenfor åpner de fullstendige avdelingslistene."
+
+# origin: existing_pack
+#: inc/template-tags.php:1085
+msgid "this product"
+msgstr "dette produktet"
+
+# origin: existing_pack
+#. translators: %s: product or department
+#: inc/template-tags.php:1088
+#, php-format
+msgid "How do I get a price for %s?"
+msgstr "Hvordan får jeg en pris for %s?"
+
+# origin: existing_pack
+#. translators: %s: product or department
+#: inc/template-tags.php:1089
+msgid "Can I order a single unit?"
+msgstr "Kan jeg bestille en enkelt enhet?"
+
+# origin: pod_machine_draft
+#. translators: %s: product or department
+#: inc/template-tags.php:1090
+msgid "Can you deliver direct to my customer?"
+msgstr "Kan dere levere direkte til deres kunde?"
+
+# origin: existing_pack
+#: inc/template-tags.php:1091
+msgid "How do I return an item?"
+msgstr "Hvordan returnerer jeg en vare?"
+
+# origin: existing_pack
+#: inc/template-tags.php:1092
+msgid "What warranty applies?"
+msgstr "Hvilken garanti gjelder?"
+
+# origin: existing_pack
+#: inc/template-tags.php:1093
+msgid "Do I need a trade account to order?"
+msgstr "Trenger jeg en bedriftskonto for å bestille?"
+
+# origin: pod_machine_draft
+#: inc/template-tags.php:1133
+msgid "Who you are buying from"
+msgstr "Hvem dere kjøper fra"
+
+# origin: pod_machine_draft
+#. translators: 1: store name, 2: email link
+#: inc/template-tags.php:1136
+#, php-format
+msgid "You are buying from %1$s. Questions: %2$s."
+msgstr "Dere kjøper fra %1$s. Spørsmål: %2$s."
+
+# origin: pod_machine_draft
+#. translators: %s: store name
+#: inc/template-tags.php:1138
+#, php-format
+msgid "You are buying from %s."
+msgstr "Dere kjøper fra %s."
+
+# origin: existing_pack
+#: inc/template-tags.php:1143
+msgid "VAT"
+msgstr "MVA"
+
+# origin: existing_pack
+#: inc/template-tags.php:1143
+msgid "VAT is shown on our VAT invoice."
+msgstr "MVA vises på vår MVA-faktura."
+
+# origin: existing_pack
+#. translators: %s: clause link
+#: inc/template-tags.php:1156 woocommerce/content-single-product.php:191
+msgid "Buying from us"
+msgstr "Kjøp fra oss"
+
+# origin: existing_pack
+#: inc/template-tags.php:1185
+msgid "This page shows no prices until pricing is configured for your destination."
+msgstr "Denne siden viser ingen priser før prissetting er konfigurert for deres destinasjon."
+
+# origin: existing_pack
+#: inc/template-tags.php:1188
+msgid "Basket unavailable until pricing is configured"
+msgstr "Handlekurv utilgjengelig til prissetting er konfigurert"
+
+# origin: existing_pack
+#: inc/template-tags.php:1192
+msgid "Prices, VAT and delivery come from the store at the moment this page is shown."
+msgstr "Priser, MVA og levering kommer fra butikken i det øyeblikket denne siden vises."
+
+# origin: curated_footer_label
+#: inc/template-tags.php:179
+msgid "Legal information"
+msgstr "Juridisk informasjon"
+
+# origin: existing_pack
+#. translators: %s: customer's display name
+#: inc/template-tags.php:196
+#, php-format
+msgid "Hello, %s"
+msgstr "Hallo, %s"
+
+# origin: existing_pack
+#. translators: %s: customer's display name
+#: inc/template-tags.php:197
+msgid "Hello, sign in"
+msgstr "Hallo, logg inn"
+
+# origin: existing_pack
+#: inc/template-tags.php:202
+msgid "Deliver to"
+msgstr "Lever til"
+
+# origin: existing_pack
+#: inc/template-tags.php:204
+msgid "Account & Lists"
+msgstr "Konto og lister"
+
+# origin: existing_pack
+#: inc/template-tags.php:205
+msgid "& Orders"
+msgstr "& Bestillinger"
+
+# origin: existing_pack
+#: inc/template-tags.php:206
+msgid "Your"
+msgstr "Deres"
+
+# origin: existing_pack
+#: inc/template-tags.php:206
+msgid "Quote list"
+msgstr "Tilbudsliste"
+
+# origin: existing_pack
+#: inc/template-tags.php:208 inc/template-tags.php:769
+msgid "Basket"
+msgstr "Handlekurv"
+
+# origin: existing_pack
+#: inc/template-tags.php:211 template-parts/product-listing.php:52
+msgid "Departments"
+msgstr "Avdelinger"
+
+# origin: existing_pack
+#: inc/template-tags.php:249
+msgid "All"
+msgstr "Alle"
+
+# origin: existing_pack
+#: inc/template-tags.php:306 inc/template-tags.php:307
+msgid "In this department"
+msgstr "I denne avdelingen"
+
+# origin: existing_pack
+#: inc/template-tags.php:316
+msgid "Home"
+msgstr "Hjem"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: inc/template-tags.php:323 search.php:65 search.php:185
+#, php-format
+msgid "Results for “%s”"
+msgstr "Resultater for \"%s\""
+
+# origin: existing_pack
+#: inc/template-tags.php:341 inc/template-tags.php:777 template-parts/product-listing.php:15
+msgid "All departments"
+msgstr "Alle avdelinger"
+
+# origin: existing_pack
+#: inc/template-tags.php:361
+msgid "Product"
+msgstr "Produkt"
+
+# origin: existing_pack
+#: inc/template-tags.php:366 page.php:33 page.php:45
+msgid "Page"
+msgstr "Side"
+
+# origin: existing_pack
+#: inc/template-tags.php:373 index.php:19
+msgid "Archive"
+msgstr "Arkiv"
+
+# origin: existing_pack
+#: inc/template-tags.php:393
+msgid "Breadcrumb"
+msgstr "Brødsmule"
+
+# origin: existing_pack
+#: inc/template-tags.php:443 inc/template-tags.php:1062 search.php:110
+msgid "Brand"
+msgstr "Merke"
+
+# origin: pod_machine_draft
+#: inc/template-tags.php:446
+msgid "MPN / SKU"
+msgstr "MPN / SKU"
+
+# origin: existing_pack
+#: inc/template-tags.php:449 woocommerce/content-single-product.php:260
+msgid "EAN"
+msgstr "EAN"
+
+# origin: existing_pack
+#: inc/template-tags.php:452
+msgid "Available"
+msgstr "Tilgjengelig"
+
+# origin: existing_pack
+#: inc/template-tags.php:460
+msgid "Min. order"
+msgstr "Minimumsbestilling"
+
+# origin: existing_pack
+#: inc/template-tags.php:477
+msgid "Trade terms quoted per customer"
+msgstr "Handelsbetingelser oppgis per kunde"
+
+# origin: existing_pack
+#: inc/template-tags.php:484
+msgid "Add to basket"
+msgstr "Legg til i handlekurven"
+
+# origin: existing_pack
+#: inc/template-tags.php:498
+msgid "Full specification"
+msgstr "Fullstendig spesifikasjon"
+
+# origin: existing_pack
+#: inc/template-tags.php:529
+msgid "Featured"
+msgstr "Utvalgt"
+
+# origin: existing_pack
+#: inc/template-tags.php:530
+msgid "Newest first"
+msgstr "Nyeste først"
+
+# origin: existing_pack
+#: inc/template-tags.php:531
+msgid "Price: low to high"
+msgstr "Pris: lavest til høyest"
+
+# origin: existing_pack
+#: inc/template-tags.php:532
+msgid "Price: high to low"
+msgstr "Pris: høy til lav"
+
+# origin: existing_pack
+#: inc/template-tags.php:536
+msgid "Relevance"
+msgstr "Relevans"
+
+# origin: existing_pack
+#. translators: 1: first result number, 2: last result number, 3: total, 4: where
+#: inc/template-tags.php:545
+#, php-format
+msgid "%1$s of %2$s %3$s"
+msgstr "%1$s av %2$s %3$s"
+
+# origin: existing_pack
+#: inc/template-tags.php:549
+msgid "Sort by"
+msgstr "Sorter etter"
+
+# origin: existing_pack
+#: inc/template-tags.php:557
+msgid "Go"
+msgstr "Gå"
+
+# origin: existing_pack
+#: inc/template-tags.php:576 index.php:62
+msgid "Previous"
+msgstr "Forrige"
+
+# origin: existing_pack
+#: inc/template-tags.php:582 index.php:63
+msgid "Next"
+msgstr "Neste"
+
+# origin: existing_pack
+#. translators: 1: page number, 2: page count
+#: inc/template-tags.php:585
+#, php-format
+msgid "Page %1$s of %2$s"
+msgstr "Side %1$s av %2$s"
+
+# origin: existing_pack
+#. translators: 1: page number, 2: page count
+#: inc/template-tags.php:586
+msgid "Pagination"
+msgstr "Paginering"
+
+# origin: existing_pack
+#: inc/template-tags.php:606
+msgid "Load more"
+msgstr "Last mer"
+
+# origin: existing_pack
+#: inc/template-tags.php:606
+msgid "results"
+msgstr "resultater"
+
+# origin: existing_pack
+#. translators: %s: date
+#: inc/template-tags.php:633 woocommerce/content-single-product.php:298
+#, php-format
+msgid "Page generated %s."
+msgstr "Side generert %s."
+
+# origin: existing_pack
+#. translators: %s: date
+#: inc/template-tags.php:634 woocommerce/content-single-product.php:300
+msgid "No ratings and no reviews of any kind are shown on this page."
+msgstr "Ingen vurderinger eller anmeldelser av noe slag vises på denne siden."
+
+# origin: existing_pack
+#: inc/template-tags.php:638 woocommerce/content-single-product.php:292
+msgid "Data provenance."
+msgstr "Datakilde."
+
+# origin: existing_pack
+#: inc/template-tags.php:666
+msgid "Product data from our catalogue."
+msgstr "Produktdat fra vår katalog."
+
+# origin: existing_pack
+#. translators: %s: date
+#: inc/template-tags.php:669 woocommerce/content-single-product.php:295
+#, php-format
+msgid "Product data from our catalogue, last updated %s."
+msgstr "Produktdat fra vår katalog, sist oppdatert %s."
+
+# origin: existing_pack
+#: inc/template-tags.php:755
+msgid "Quote request"
+msgstr "Prisforespørsel"
+
+# origin: existing_pack
+#: inc/template-tags.php:757 inc/template-tags.php:758
+msgid "Automated help"
+msgstr "Automatisert hjelp"
+
+# origin: pod_machine_draft
+#: inc/template-tags.php:763 inc/template-tags.php:808
+msgid "Dropshipping"
+msgstr "Dropshipping"
+
+# origin: existing_pack
+#: inc/template-tags.php:781
+msgid "Your orders"
+msgstr "Dine bestillinger"
+
+# origin: existing_pack
+#: inc/template-tags.php:782 inc/template-tags.php:893
+msgid "Your quote list"
+msgstr "Deres tilbudsliste"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#. translators: %s: number of items in a department
+#: inc/template-tags.php:798
+#, php-format
+msgid "%s item"
+msgid_plural "%s items"
+msgstr[0] "%s vare"
+msgstr[1] "%s varer"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:804
+msgid "Every department"
+msgstr "Alle kategorier"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:806
+msgid "Trade pricing by reply"
+msgstr "Bedriftspriser i vårt svar"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:807
+msgid "Saved quotes and orders"
+msgstr "Lagrede tilbud og bestillinger"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:808
+msgid "Delivered to your customer"
+msgstr "Levert til Deres kunde"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:809
+msgid "Policy and process"
+msgstr "Retningslinjer og prosess"
+
+# origin: existing_pack
+#: inc/template-tags.php:833
+msgid "Most stocked departments"
+msgstr "Mest populære avdelinger"
+
+# origin: existing_pack
+#: inc/template-tags.php:856
+msgid "Terms & conditions"
+msgstr "Vilkår og betingelser"
+
+# origin: existing_pack
+#: inc/template-tags.php:857
+msgid "Privacy policy"
+msgstr "Personvernpolicy"
+
+# origin: existing_pack
+#: inc/template-tags.php:870
+msgid "Back to top"
+msgstr "Gå tilbake til toppen"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:876
+msgid "Legal"
+msgstr "Juridisk informasjon"
+
+# origin: existing_pack
+#: inc/template-tags.php:895
+msgid "Nothing saved yet. Use \"Add to quote list\" on any product."
+msgstr "Ingenting er lagret ennå. Bruk «Legg til i tilbudsliste» på ethvert produkt."
+
+# origin: existing_pack
+#: inc/template-tags.php:899
+msgid "Email this quote request"
+msgstr "Send denne tilbudsforespørselen på e-post"
+
+# origin: existing_pack
+#. translators: %s: enquiry email address
+#: inc/template-tags.php:908
+#, php-format
+msgid "Saved in this browser only. The email goes to %s with your items listed; we reply with trade pricing and availability."
+msgstr "Lagret i denne nettleseren. E-posten sendes til %s med dine varer oppført; vi svarer med handelspriser og tilgjengelighet."
+
+# origin: existing_pack
+#. translators: %s: enquiry email address
+#: inc/template-tags.php:910
+msgid "Saved in this browser only."
+msgstr "Lagret i denne nettleseren."
+
+# origin: existing_pack
+#: index.php:17
+msgid "Articles"
+msgstr "Artikler"
+
+# origin: existing_pack
+#: index.php:21 index.php:45 search.php:135
+msgid "Article"
+msgstr "Artikkel"
+
+# origin: existing_pack
+#: index.php:46
+msgid "Published"
+msgstr "Publisert"
+
+# origin: existing_pack
+#: index.php:68
+msgid "Nothing is published here yet."
+msgstr "Ingenting er publisert her ennå."
+
+# origin: existing_pack
+#. translators: %s: customer's display name
+#: page-account.php:19
+#, php-format
+msgid "Signed in as %s. Orders, addresses and account details are on the tabs below."
+msgstr "Pålogget som %s. Bestillinger, adresser og kontodetajer finnes på fanene nedenfor."
+
+# origin: pod_machine_draft
+#: page-account.php:23
+msgid "Sign in, or register for a trade account, to see your orders, addresses and trade terms."
+msgstr "Logg inn, eller registrer dere for en bedriftskonto, for å se deres bestillinger, adresser og handelsbetingelser."
+
+# origin: existing_pack
+#: page-account.php:26
+msgid "Your trade account"
+msgstr "Deres bedriftskonto"
+
+# origin: existing_pack
+#. translators: %d: number of items
+#: page-cart.php:18
+#, php-format
+msgid "Your basket holds %d item."
+msgid_plural "Your basket holds %d items."
+msgstr[0] "Deres handlekurv inneholder %d vare."
+msgstr[1] "Deres handlekurv inneholder %d varer."
+
+# origin: existing_pack
+#: page-cart.php:24
+msgid "Prices excl. VAT; VAT shown separately at checkout, and delivery is shown here before checkout."
+msgstr "Priser eks. MVA; MVA vises separat ved utsjekk, og levering vises her før utsjekk."
+
+# origin: existing_pack
+#: page-cart.php:27
+msgid "Sales tax calculated at checkout, and delivery is shown here before checkout."
+msgstr "Salgsskatt beregnes ved utsjekk, og levering vises her før utsjekk."
+
+# origin: existing_pack
+#: page-cart.php:30
+msgid "Total prices shown, and delivery is shown here before checkout."
+msgstr "Totale priser vises, og levering vises her før utsjekk."
+
+# origin: existing_pack
+#: page-cart.php:33
+msgid "Delivery is shown here before checkout."
+msgstr "Levering vises her før utsjekk."
+
+# origin: existing_pack
+#: page-cart.php:37
+msgid "Your basket is empty. Add products from any department, or build a quote list instead."
+msgstr "Deres handlekurv er tom. Legg til produkter fra en hvilken som helst avdeling, eller bygg en prisliste i stedet."
+
+# origin: existing_pack
+#. translators: %d: number of lines
+#: page-cart.php:55
+#, php-format
+msgid "Quote request for basket (%d item)"
+msgid_plural "Quote request for basket (%d items)"
+msgstr[0] "Prisforespørsel for handlekurv (%d vare)"
+msgstr[1] "Prisforespørsel for handlekurv (%d varer)"
+
+# origin: existing_pack
+#: page-cart.php:59
+msgid "Request a quote for this basket"
+msgstr "Be om et tilbud for denne handlekurven"
+
+# origin: existing_pack
+#: page-cart.php:59
+msgid "We reply by email with trade pricing, availability and lead time."
+msgstr "Vi svarer på e-post med handelspriser, tilgjengelighet og leveringstid."
+
+# origin: existing_pack
+#: page-cart.php:62
+msgid "Your basket"
+msgstr "Deres handlekurv"
+
+# origin: existing_pack
+#: page-checkout.php:20
+msgid "Your details, delivery and payment on one page. Prices excl. VAT; VAT shown separately at checkout, and the order total includes delivery."
+msgstr "Dine detaljer, levering og betaling på én side. Priser eks. MVA; MVA vises separat ved utsjekk, og ordrebeløpet inkluderer levering."
+
+# origin: existing_pack
+#: page-checkout.php:23
+msgid "Your details, delivery and payment on one page. Sales tax calculated at checkout, and the order total includes delivery."
+msgstr "Dine detaljer, levering og betaling på én side. Salgsskatt beregnes ved utsjekk, og ordrebeløpet inkluderer levering."
+
+# origin: existing_pack
+#: page-checkout.php:26
+msgid "Your details, delivery and payment on one page. Total prices shown, and the order total includes delivery."
+msgstr "Dine detaljer, levering og betaling på én side. Totale priser vises, og ordrebeløpet inkluderer levering."
+
+# origin: existing_pack
+#: page-checkout.php:29
+msgid "Your details, delivery and payment on one page. The order total includes delivery."
+msgstr "Dine detaljer, levering og betaling på én side. Ordrebeløpet inkluderer levering."
+
+# origin: existing_pack
+#: page-checkout.php:32
+msgid "Checkout"
+msgstr "Utsjekk"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:126
+#, php-format
+msgid "results for “%s”"
+msgstr "resultater for \"%s\""
+
+# origin: pod_machine_draft
+#: search.php:147
+msgid "Didn’t find it?"
+msgstr "Finner dere ikke det dere leter etter?"
+
+# origin: existing_pack
+#: search.php:148
+msgid "Narrow these results, browse the department, or ask a person."
+msgstr "Begrens disse resultatene, bla gjennom avdelingen, eller spør en person."
+
+# origin: existing_pack
+#: search.php:148
+msgid "Narrow these results or browse the department."
+msgstr "Begrens disse resultatene eller bla gjennom avdelingen."
+
+# origin: existing_pack
+#: search.php:150
+msgid "Refine within these results"
+msgstr "Forfin innenfor disse resultatene."
+
+# origin: existing_pack
+#: search.php:151
+msgid "Add words to narrow these results"
+msgstr "Legg til ord for å begrense disse resultatene."
+
+# origin: existing_pack
+#: search.php:151
+msgid "Refine"
+msgstr "Forfin"
+
+# origin: existing_pack
+#: search.php:156
+msgid "Browse the department"
+msgstr "Bla gjennom avdelingen."
+
+# origin: existing_pack
+#. translators: %s: department
+#: search.php:159
+#, php-format
+msgid "Browse all of %s"
+msgstr "Bla gjennom hele %s."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:166
+#, php-format
+msgid "I searched for “%s” and need help finding the right item."
+msgstr "Jeg søkte etter “%s” og trenger hjelp til å finne riktig vare."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:174 search.php:232
+#, php-format
+msgid "Ask us about “%s”"
+msgstr "Spør oss om “%s”."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:176 search.php:234 template-parts/product-listing.php:108
+msgid "Ask the automated helper"
+msgstr "Spør den automatiserte hjelperen."
+
+# origin: existing_pack
+#. translators: 1: query, 2: site
+#: search.php:194
+#, php-format
+msgid "No products match “%1$s” at %2$s. Try different words or a department below, or ask a person: we reply."
+msgstr "Ingen produkter samsvarer med “%1$s” på %2$s. Prøv forskjellige ord eller en avdeling nedenfor, eller spør en person: vi svarer."
+
+# origin: existing_pack
+#. translators: 1: query, 2: site
+#: search.php:196
+#, php-format
+msgid "No products match “%1$s” at %2$s. Try different words or a department below."
+msgstr "Ingen produkter samsvarer med “%1$s” på %2$s. Prøv forskjellige ord eller en avdeling nedenfor."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:206
+#, php-format
+msgid "Nothing matched “%s”"
+msgstr "Ingenting samsvarte med “%s”."
+
+# origin: existing_pack
+#: search.php:209
+msgid "Try different words, start from a department, or ask a person."
+msgstr "Prøv forskjellige ord, start fra en avdeling, eller spør en person."
+
+# origin: existing_pack
+#: search.php:209
+msgid "Try different words or start from a department."
+msgstr "Prøv forskjellige ord eller start fra en avdeling."
+
+# origin: existing_pack
+#: search.php:211
+msgid "Search again"
+msgstr "Søk igjen."
+
+# origin: existing_pack
+#: search.php:212
+msgid "Try fewer or different words"
+msgstr "Prøv færre eller forskjellige ord."
+
+# origin: existing_pack
+#: search.php:212 searchform.php:37
+msgid "Search"
+msgstr "Søk"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:224
+#, php-format
+msgid "I searched for “%s” and could not find what I need."
+msgstr "Jeg søkte etter “%s” og kunne ikke finne det jeg trenger."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:55 template-parts/product-listing.php:111
+#, php-format
+msgid "Product enquiry: %s"
+msgstr "Produkthenvendelse: %s"
+
+# origin: existing_pack
+#. translators: 1: number of results, 2: query, 3: site
+#: search.php:71
+#, php-format
+msgid "%1$s result for “%2$s” at %3$s"
+msgid_plural "%1$s results for “%2$s” at %3$s"
+msgstr[0] "%1$s resultat for “%2$s” på %3$s"
+msgstr[1] "%1$s resultater for “%2$s” på %3$s"
+
+# origin: existing_pack
+#. translators: %s: brand names
+#: search.php:74
+#, php-format
+msgid ", led by %s"
+msgstr ", ledet av %s"
+
+# origin: existing_pack
+#: search.php:77
+msgid ". Add to your basket, or build a quote list and we reply with trade terms."
+msgstr ". Legg til i handlekurven, eller bygg en prisliste og vi svarer med handelsbetingelser."
+
+# origin: existing_pack
+#: search.php:78
+msgid ". Pricing is on enquiry: add items to a quote list and we reply with trade pricing."
+msgstr ". Pris på forespørsel: legg til varer i en prisliste og vi svarer med handelspriser."
+
+# origin: existing_pack
+#: search.php:82 template-parts/product-listing.php:46
+msgid "Key facts"
+msgstr "Nøkkelfakta"
+
+# origin: existing_pack
+#: search.php:83 search.php:123 search.php:201 template-parts/product-listing.php:62
+msgid "Results"
+msgstr "Resultater"
+
+# origin: existing_pack
+#: search.php:85
+msgid "Brands on this page"
+msgstr "Merker på denne siden"
+
+# origin: existing_pack
+#: search.php:88
+msgid "Departments on this page"
+msgstr "Avdelinger på denne siden"
+
+# origin: existing_pack
+#: search.php:91
+msgid "In stock on this page"
+msgstr "På lager på denne siden"
+
+# origin: existing_pack
+#. translators: %s: site host or name
+#: searchform.php:18
+#, php-format
+msgid "Search %s"
+msgstr "Søk etter %s"
+
+# origin: existing_pack
+#: searchform.php:24
+msgid "Search in department"
+msgstr "Søk i avdeling"
+
+# origin: existing_pack
+#: searchform.php:24
+msgid "All Departments"
+msgstr "Alle avdelinger"
+
+# origin: existing_pack
+#. Description of the theme
+#: style.css
+msgid "A trade-catalogue theme for WordPress and WooCommerce. The proven information architecture of a large marketplace - header belt with department search, department strip, list-row results with a refinement sidebar, a datasheet product page with a sticky buy box, card-row home page - rendered in its own teal and amber design system. Price on enquiry by default with a client-side quote list; prices rendered per destination (excluding VAT with VAT shown separately, one VAT-inclusive total, or plus applicable sales tax, depending on where the buyer is) and the WooCommerce basket when switched on. No sale flashes, was-prices, star ratings, reviews or best-seller badges, ever. A first-party automated helper answers from the page and your published terms. One JSON-LD graph per page, AI search crawlers allowed in robots.txt. Fonts, scripts and styles are all local: no third-party request at page load; manufacturer documents open on demand as plain links."
+msgstr "Et handels-katalogtema for WordPress og WooCommerce. Den velprøvde informasjonsarkitekturen til en stor markedsplass – header-belte med avdelingssøk, avdelingsstripe, listevisningsresultater med en foredlingssidepanel, en databladproduktsside med en fastklistret kjøpsboks, kortvisningshjemmeside – gjengitt i sitt eget teal- og amber-designsystem. Pris på forespørsel som standard med en klient-side prisliste; priser gjengitt per destinasjon (ekskl. MVA med MVA vist separat, en MVA-inkluderende total, eller pluss gjeldende salgsavgift, avhengig av hvor kjøperen befinner seg) og WooCommerce-handlekurven når den er aktivert. Ingen salgsblitser, tidligere priser, stjernevurderinger, anmeldelser eller bestselger-merker, noen gang. En første-parts automatisert hjelper svarer fra siden og dine publiserte vilkår. Ett JSON-LD-diagram per side, AI-søkekrypere tillatt i robots.txt. Fonter, skript og stiler er alle lokale: ingen tredjepartsforespørsel ved sideinnlasting; produsentdokumenter åpnes på forespørsel som vanlige lenker."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:103
+msgid "Open a department in the list on the left to see only that kind of product."
+msgstr "Åpne en avdeling i listen til venstre for å kun se den typen produkt."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:105
+msgid "Check availability on each row: In stock, or Availability on request, with the delivery time where the store publishes it."
+msgstr "Sjekk tilgjengelighet på hver rad: På lager, eller Tilgjengelighet på forespørsel, med leveringstiden der butikken publiserer den."
+
+# origin: existing_pack
+#. translators: %s: department
+#: template-parts/product-listing.php:113
+#, php-format
+msgid "I need help choosing from %s."
+msgstr "Jeg trenger hjelp til å velge fra %s."
+
+# origin: existing_pack
+#. translators: %s: department
+#: template-parts/product-listing.php:129
+#, php-format
+msgid "Buying %s from us"
+msgstr "Kjøp av %s fra oss"
+
+# origin: existing_pack
+#. translators: 1: department, 2: site, 3: products, 4: brands
+#: template-parts/product-listing.php:25
+#, php-format
+msgid "%1$s at %2$s: %3$s products from %4$s brands"
+msgstr "%1$s på %2$s: %3$s produkter fra %4$s merker"
+
+# origin: existing_pack
+#. translators: 1: department, 2: site, 3: products
+#: template-parts/product-listing.php:28
+#, php-format
+msgid "%1$s at %2$s: %3$s products"
+msgstr "%1$s på %2$s: %3$s produkter"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:31
+msgid ". Browse by department or brand, add to your basket, or build a quote list and we reply with trade terms."
+msgstr ". Bla etter avdeling eller merke, legg til i handlekurven, eller bygg en prisliste og vi svarer med handelsbetingelser."
+
+# origin: pod_machine_draft
+#: template-parts/product-listing.php:32
+msgid ", supplied to trade with pricing on enquiry. Browse by department or brand, add what you need to a quote list, and we reply with trade pricing, availability and lead time."
+msgstr ", levert til handel med priser på forespørsel. Bla etter avdeling eller merke, legg til det dere trenger i en prisliste, og vi svarer med handelspriser, tilgjengelighet og leveringstid."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:47
+msgid "Products"
+msgstr "Produkter"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:49
+msgid "Brands"
+msgstr "Merker"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:56
+msgid "List updated"
+msgstr "Liste oppdatert"
+
+# origin: existing_pack
+#. translators: %s: department
+#: template-parts/product-listing.php:69
+#, php-format
+msgid "results in %s"
+msgstr "resultater i %s"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:85
+msgid "No products are listed in this department yet. Ask us: we source trade products on request."
+msgstr "Ingen produkter er listet i denne avdelingen ennå. Spør oss: vi skaffer handelsprodukter på forespørsel."
+
+# origin: pod_machine_draft
+#: template-parts/product-listing.php:90
+msgid "Need help choosing?"
+msgstr "Trenger dere hjelp til å velge?"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:91
+msgid "A short guide built only from the facts listed on this page."
+msgstr "En kort guide bygget kun fra faktaene som er oppført på denne siden."
+
+# origin: existing_pack
+#. translators: %s: brand names
+#: template-parts/product-listing.php:98
+#, php-format
+msgid "Narrow by brand under Refine results: this page lists %s and others."
+msgstr "Avgrens etter merke under Raffiner resultater: denne siden viser %s og andre."
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:106
+msgid "Your browser cannot play this file."
+msgstr "Nettleseren kan ikke spille av denne filen."
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:106
+msgid "Open the video file directly"
+msgstr "Åpne videofilen direkte"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:111 woocommerce/content-single-product.php:228
+msgid "Video"
+msgid_plural "Videos"
+msgstr[0] "Videoklipp"
+msgstr[1] "Videoklipp"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:113
+msgid "Played from the manufacturer’s own file, only when you press play. No caption track is supplied with it."
+msgstr "Spilles av fra produsentens egen fil, bare når avspilling startes. Det følger ikke med noe tekstingsspor."
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:115
+#, php-format
+msgid "%s’s own product video"
+msgstr "Egen produktvideo fra %s"
+
+# origin: existing_pack
+#. translators: %d: number of facts
+#: woocommerce/content-single-product.php:129
+#, php-format
+msgid "%d fact"
+msgid_plural "%d facts"
+msgstr[0] "%d faktum"
+msgstr[1] "%d fakta"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:132
+msgid "Filter specifications"
+msgstr "Filtrer spesifikasjoner"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:132
+msgid "e.g. weight, colour, warranty"
+msgstr "f.eks. vekt, farge, garanti"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:137
+msgid "Specifications as listed in our catalogue. Rows naming a price, rating, review or rank are never shown."
+msgstr "Spesifikasjoner som er oppført i vår katalog. Rader som angir en pris, vurdering, anmeldelse eller rangering vises aldri."
+
+# origin: existing_pack
+#. translators: 1: facts, 2: groups
+#: woocommerce/content-single-product.php:139
+#, php-format
+msgid "%1$d facts in %2$d groups"
+msgstr "%1$d fakta i %2$d grupper"
+
+# origin: existing_pack
+#. translators: %s: document name
+#: woocommerce/content-single-product.php:151
+#, php-format
+msgid "Open %s in a new tab"
+msgstr "Åpne %s i en ny fane"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:156
+msgid "opens the manufacturer’s site"
+msgstr "åpner produsentens nettsted"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:161
+msgid "Product guides & documents"
+msgstr "Produktguider og dokumenter"
+
+# origin: pod_machine_draft
+#: woocommerce/content-single-product.php:165
+msgid "Manufacturer documents · opens here, loaded only when you open it"
+msgstr "Dokumenter fra produsenten · åpnes her, lastes kun når dere åpner den"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:166
+msgid "Manufacturer documents · links to the manufacturer’s site"
+msgstr "Produsentdokumenter · lenker til produsentens nettsted"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:174
+msgid "What’s in the box"
+msgstr "Hva er i esken"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:174
+msgid "As listed by the manufacturer."
+msgstr "Som oppgitt av produsenten."
+
+# origin: existing_pack
+#. translators: 1: product name, 2: reference
+#: woocommerce/content-single-product.php:180
+#, php-format
+msgid "Question: %1$s (%2$s)"
+msgstr "Spørsmål: %1$s (%2$s)"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:186
+msgid "About this product"
+msgstr "Om dette produktet"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:187
+msgid "Ask the automated helper about this product"
+msgstr "Spør den automatiserte hjelperen om dette produktet"
+
+# origin: pod_machine_draft
+#: woocommerce/content-single-product.php:188
+msgid "e.g. which interfaces, can you deliver to my customer"
+msgstr "For eksempel hvilke grensesnitt, kan dere levere til deres kunde"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:195
+msgid "Questions and answers"
+msgstr "Spørsmål og svar"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:198
+msgid "Product answers restate the manufacturer’s specification; trade answers restate our published terms and name the clause. We do not publish other customers’ questions or answers."
+msgstr "Svar om produktet gjengir produsentens spesifikasjon; handelssvar gjengir våre publiserte vilkår og oppgir den aktuelle klausulen. Vi publiserer ikke andre kunders spørsmål eller svar."
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:199
+msgid "Answers restate the manufacturer’s specification shown on this page. We do not publish other customers’ questions or answers."
+msgstr "Svarene gjengir produsentens spesifikasjon som vises på denne siden. Vi publiserer ikke andre kunders spørsmål eller svar."
+
+# origin: existing_pack
+#. translators: %d: number of questions
+#: woocommerce/content-single-product.php:201
+#, php-format
+msgid "%d question answered"
+msgid_plural "%d questions answered"
+msgstr[0] "%d spørsmål besvart"
+msgstr[1] "%d spørsmål besvart"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:215
+msgid "Similar products on this site"
+msgstr "Lignende produkter på dette nettstedet"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:217
+msgid "Products with a page of their own here, chosen by category and brand, not matched to this model: compare the specifications before you enquire."
+msgstr "Produkter med egen side her, valgt etter kategori og merke, ikke matchet mot denne modellen: sammenlign spesifikasjonene før en forespørsel sendes."
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:223
+msgid "Summary"
+msgstr "Sammendrag"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:224
+msgid "Key points"
+msgstr "Viktige punkter"
+
+# origin: existing_pack
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:227
+msgid "Description"
+msgstr "Beskrivelse"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:229
+msgid "Specifications"
+msgstr "Spesifikasjoner"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:230
+msgid "Documents"
+msgstr "Dokumenter"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:231
+msgid "In the box"
+msgstr "I esken"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:232
+msgid "Questions"
+msgstr "Spørsmål"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:233
+msgid "Similar products"
+msgstr "Lignende produkter"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:234
+msgid "Buy"
+msgstr "Kjøp"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:248 woocommerce/content-single-product.php:248
+msgid "On this page"
+msgstr "På denne siden"
+
+# origin: pod_machine_draft
+#: woocommerce/content-single-product.php:253
+msgid "Only you can see this note: the product title is not shown to shoppers because it fails the theme’s DMCC content gate (a promotion name, a price, rating, rank or urgency claim, or a number that binds to no unit). Shoppers see the SKU as the heading and the product is hidden from listings until the title is edited."
+msgstr "Kun dere kan se denne notatet: produktets tittel vises ikke til kundene fordi den ikke passerer temaets DMCC-innholdsport (et kampanjenavn, en pris, vurdering, rangering eller krav om hastverk, eller et tall som ikke er knyttet til en enhet). Kundene ser SKU-en som overskrift og produktet er skjult fra listinger til tittelen er redigert."
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:256
+msgid "by"
+msgstr "av"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:263
+msgid "SKU"
+msgstr "SKU"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:277
+msgid "About this item"
+msgstr "Om denne varen"
+
+# origin: existing_pack
+#. translators: 1: product name
+#: woocommerce/content-single-product.php:48
+#, php-format
+msgid "The %1$s"
+msgstr "Den %1$s"
+
+# origin: existing_pack
+#. translators: %s: part number
+#: woocommerce/content-single-product.php:53
+#, php-format
+msgid "(part number %s)"
+msgstr "(delenummer %s)"
+
+# origin: existing_pack
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:57
+#, php-format
+msgid "is made by %s and"
+msgstr "er produsert av %s og"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:61
+msgid "is supplied to trade, and quotes are available for larger quantities."
+msgstr "leveres til forhandlere, og tilbud er tilgjengelige for større kvanta."
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:62
+msgid "is supplied to trade with pricing on enquiry."
+msgstr "leveres til forhandlere med priser på forespørsel."
+
+# origin: existing_pack
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:87 woocommerce/content-single-product.php:226
+#, php-format
+msgid "In %s’s words"
+msgstr "Ifølge %s"
+
+# origin: existing_pack
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:90
+#, php-format
+msgid "Manufacturer copy reproduced from %s’s product data. Claims with conditions attached, and any not supported by the specification table, are omitted."
+msgstr "Produsentens tekst gjengitt fra %s’s produktdatabase. Påstander med betingelser, og de som ikke støttes av spesifikasjonstabellen, er utelatt."
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:96
+msgid "Product description"
+msgstr "Produktbeskrivelse"

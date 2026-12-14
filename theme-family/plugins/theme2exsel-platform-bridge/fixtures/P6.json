@@ -1,0 +1,39 @@
+{
+  "label": "PREVIEW FIXTURE: example records for non-production preview only. Not live data, not real scores, not real customers.",
+  "contracts": {
+    "trend_scores": {
+      "fetched_at": 1765670400,
+      "items": [
+        {
+          "ref": "tr-example-1",
+          "title": "Example trend A",
+          "score": null,
+          "score_version": "example",
+          "confidence": "low",
+          "manipulation_risk": "unknown",
+          "freshness": "example",
+          "channels": {
+            "Search interest": null,
+            "Sales rank": null
+          },
+          "identity_status": "RESOLVED",
+          "provisional": true
+        },
+        {
+          "ref": "tr-example-2",
+          "title": "Example trend B (no product)",
+          "score": null,
+          "score_version": "example",
+          "confidence": "low",
+          "manipulation_risk": "elevated",
+          "freshness": "example",
+          "channels": {
+            "Search interest": null
+          },
+          "identity_status": "UNRESOLVED",
+          "provisional": true
+        }
+      ]
+    }
+  }
+}

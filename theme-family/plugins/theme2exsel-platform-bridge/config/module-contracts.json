@@ -1,0 +1,197 @@
+{
+  "schema": "t2x.contracts.v1",
+  "note": "Theme-facing contracts. Every contract is PROPOSED_NOT_BACKEND_VERIFIED: no evidenced HTTP contract for these services exists in this repository. Endpoints are unconfigured in this kit; production mode fails closed.",
+  "defaults": {
+    "auth": "Server-to-server only. HMAC-SHA256 over the raw JSON body with a per-site secret (constant T2XB_SECRET_<SITE>), headers X-T2X-Site, X-T2X-Timestamp (reject if skew > 300 s), X-T2X-Signature. Never from the browser.",
+    "timeout_s": 5,
+    "retries": 0,
+    "idempotency": "request_id (uuid) per call; the backend must return the same result for a repeated request_id within 24 h",
+    "errors": [
+      "unavailable",
+      "timeout",
+      "bad_signature",
+      "forbidden_site",
+      "schema_mismatch",
+      "invalid_request"
+    ],
+    "response_envelope": {
+      "schema": "t2x.contract.v1",
+      "site": "must equal the requesting site, else the response is discarded",
+      "fetched_at": "unix seconds",
+      "data": "object"
+    }
+  },
+  "contracts": {
+    "identity_resolve": {
+      "status": "PROPOSED_NOT_BACKEND_VERIFIED",
+      "operation": "resolve",
+      "request_fields": [
+        "lines[].gtin",
+        "lines[].asin",
+        "lines[].mpn",
+        "lines[].brand",
+        "marketplace"
+      ],
+      "response_fields": [
+        "status",
+        "attributes",
+        "confidence",
+        "evidence",
+        "upi"
+      ],
+      "public_fields": "site privacy.public_identifier_fields only; upi is server-private and dropped before rendering",
+      "freshness_max_age_s": 86400,
+      "evidence": "P5 §3.4 item 5 / P8 §3 gap 1: Scraper-app upi_match/resolve.py PgResolver exists (not in this repo); M0d /read/resolve HTTP route not built",
+      "owner": "UPI registry owner (DM CRM)"
+    },
+    "catalogue_offers": {
+      "status": "PROPOSED_NOT_BACKEND_VERIFIED",
+      "operation": "offers",
+      "response_fields": [
+        "ref",
+        "title",
+        "gtin",
+        "asin",
+        "mpn",
+        "brand",
+        "currency",
+        "tiers",
+        "fetched_at",
+        "stock",
+        "moq",
+        "demand_band",
+        "lead_time_days",
+        "identity_status"
+      ],
+      "freshness_max_age_s": 93600,
+      "evidence": "P1 §3 set-prices/FMS hourly pushes; pricing engine single-store today",
+      "owner": "pricing/FMS owner"
+    },
+    "trend_scores": {
+      "status": "PROPOSED_NOT_BACKEND_VERIFIED",
+      "operation": "weekly_scores",
+      "response_fields": [
+        "ref",
+        "title",
+        "score",
+        "score_version",
+        "confidence",
+        "manipulation_risk",
+        "freshness",
+        "channels",
+        "identity_status",
+        "provisional"
+      ],
+      "freshness_max_age_s": 691200,
+      "evidence": "P6 §3: R-1/R-2 implemented in E:\\Roshni-pins (not in this repo); roshni_r2 schema not applied",
+      "owner": "P6 owner session"
+    },
+    "forecasts": {
+      "status": "PROPOSED_NOT_BACKEND_VERIFIED",
+      "operation": "forecasts",
+      "response_fields": [
+        "ref",
+        "title",
+        "horizon",
+        "model_version",
+        "generated_at",
+        "mode",
+        "interval"
+      ],
+      "freshness_max_age_s": 604800,
+      "evidence": "P5 §3.1 #23 Intelligence Chain prototype/pilot",
+      "owner": "exsel.ai"
+    },
+    "prescriptive_plans": {
+      "status": "PROPOSED_NOT_BACKEND_VERIFIED",
+      "operation": "plans",
+      "response_fields": [
+        "ref",
+        "title",
+        "actions",
+        "approval_state",
+        "generated_at"
+      ],
+      "freshness_max_age_s": 604800,
+      "evidence": "P5 §6 Later",
+      "owner": "exsel.ai"
+    },
+    "job_receipts": {
+      "status": "PROPOSED_NOT_BACKEND_VERIFIED",
+      "operation": "receipts",
+      "response_fields": [
+        "ref",
+        "job",
+        "state",
+        "started_at",
+        "finished_at",
+        "version"
+      ],
+      "freshness_max_age_s": 86400,
+      "evidence": "P5 §3.1 #14 Spine app.job_run receipts (prototype)",
+      "owner": "Spine owner"
+    },
+    "output_packages": {
+      "status": "PROPOSED_NOT_BACKEND_VERIFIED",
+      "operation": "packages",
+      "response_fields": [
+        "ref",
+        "title",
+        "kind",
+        "generated_at",
+        "download"
+      ],
+      "freshness_max_age_s": 604800,
+      "evidence": "P5 §1 Passport output packages",
+      "owner": "exsel.ai"
+    },
+    "match_offers": {
+      "status": "PROPOSED_NOT_BACKEND_VERIFIED",
+      "operation": "match",
+      "response_fields": [
+        "line",
+        "status",
+        "attributes",
+        "confidence",
+        "offers"
+      ],
+      "offer_fields": [
+        "marketplace",
+        "price",
+        "currency",
+        "stock",
+        "seller_count",
+        "fetched_at"
+      ],
+      "freshness_max_age_s": 604800,
+      "evidence": "P8 §6 Match API v1 design (exsel-io-upi-migration-plan, not in repo)",
+      "owner": "exsel.io / Scraper-app"
+    },
+    "report_delivery": {
+      "status": "PROPOSED_NOT_BACKEND_VERIFIED",
+      "operation": "report_status",
+      "response_fields": [
+        "order",
+        "state",
+        "updated_at"
+      ],
+      "freshness_max_age_s": 3600,
+      "evidence": "P4 §3 order-to-report pipeline (worker on founder PC)",
+      "owner": "P4 owner"
+    },
+    "crm_intake": {
+      "status": "PROPOSED_NOT_BACKEND_VERIFIED",
+      "operation": "intake",
+      "request_fields": [
+        "site",
+        "form",
+        "fields",
+        "consent",
+        "reference"
+      ],
+      "freshness_max_age_s": 0,
+      "evidence": "P7 §6 Next; P1 §3 gap (Chatwoot/CRM intake not built)",
+      "owner": "DM CRM"
+    }
+  }
+}

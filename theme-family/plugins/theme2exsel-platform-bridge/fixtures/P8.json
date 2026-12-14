@@ -1,0 +1,37 @@
+{
+  "label": "PREVIEW FIXTURE: example records for non-production preview only. Not live data, not real scores, not real customers.",
+  "contracts": {
+    "match_offers": {
+      "fetched_at": 1765670400,
+      "lines": [
+        {
+          "line": 2,
+          "status": "RESOLVED",
+          "upi": "fixture-private-key-never-shown",
+          "attributes": {
+            "gtin": "00012345678905",
+            "brand": "Example"
+          },
+          "offers": [
+            {
+              "marketplace": "amazon_us",
+              "price": null,
+              "currency": "USD",
+              "seller_count": null
+            },
+            {
+              "marketplace": "walmart_us",
+              "price": null,
+              "currency": "USD",
+              "seller_count": null
+            }
+          ]
+        },
+        {
+          "line": 3,
+          "status": "UNRESOLVED"
+        }
+      ]
+    }
+  }
+}

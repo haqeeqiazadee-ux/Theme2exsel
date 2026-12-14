@@ -1,0 +1,21 @@
+{
+  "reference": "references/envision-connect/theme2exsel",
+  "reference_version": "1.2.5-dev",
+  "source_commit": "870203585c704a6f8f2f3c59d0ff311a0163723e",
+  "delta_id": "D1 theme-family layer",
+  "rationale": "The 1.2.5-dev parent has no extension hooks for its header belt, footer or page composition and its functions are not function_exists-guarded, so children cannot override them. D1 adds one additive, opt-in layer (inert unless a child declares add_theme_support('theme2exsel-family')) instead of copying the parent eight times.",
+  "modified": {
+    "functions.php": {
+      "insert_after": "\trequire_once THEME2EXSEL_DIR . '/inc/locale-registry.php';\n}\n",
+      "inserted": "\n// theme-family delta D1: the family layer for site child themes; inert unless a child declares\n// add_theme_support( 'theme2exsel-family' ).\nrequire_once THEME2EXSEL_DIR . '/inc/family.php';\n"
+    }
+  },
+  "added": [
+    "inc/family.php",
+    "assets/css/family.css",
+    "assets/js/family.js",
+    "template-parts/family-header.php",
+    "template-parts/family-footer.php"
+  ],
+  "behaviour_without_family_child": "Only function definitions and an after_setup_theme callback that returns immediately; no output, hooks or assets change. Proved by tests/test_tools.py::test_parent_inert_without_family."
+}

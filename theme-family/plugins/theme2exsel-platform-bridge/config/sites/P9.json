@@ -1,0 +1,280 @@
+{
+  "schema_version": "1.0",
+  "id": "P9",
+  "slug": "theme2exsel-exsel-trade",
+  "brief": "P9-exsel-trade.md",
+  "brand": {
+    "name": "exsel.trade",
+    "wordmark": [
+      "exsel",
+      ".trade"
+    ],
+    "domain": "exsel.trade"
+  },
+  "market": {
+    "region": "US",
+    "currency": "USD",
+    "markets": [
+      {
+        "region": "US",
+        "currency": "USD",
+        "gate": null
+      }
+    ],
+    "public_languages": [
+      "en"
+    ],
+    "default_locale": "en_US",
+    "rtl_languages": [],
+    "noindex": true
+  },
+  "seller": {
+    "entity": "Ejobber LLC",
+    "contact_email": "buy@exsel.trade",
+    "contact_note": "Ejobber LLC, Newark, Delaware, USA."
+  },
+  "mode": "wholesale",
+  "purchase_policy": "quote_only",
+  "header": {
+    "deliver_to": "United States",
+    "search": "catalogue",
+    "actions": [
+      "account",
+      "saved_lists",
+      "quote_list"
+    ],
+    "strip_label": "Reseller account"
+  },
+  "nav": [
+    {
+      "label": "Opportunities",
+      "page": "opportunities"
+    },
+    {
+      "label": "Saved lists",
+      "page": "saved-lists"
+    },
+    {
+      "label": "Request a quote",
+      "page": "request-a-quote"
+    },
+    {
+      "label": "How it works",
+      "page": "how-it-works"
+    },
+    {
+      "label": "Contact",
+      "page": "contact"
+    }
+  ],
+  "home": {
+    "template": "family",
+    "sections": [
+      {
+        "type": "notice",
+        "tone": "gate",
+        "gate": "trading_open",
+        "text": "Our legal pages are public-review drafts. Trading opens after they are approved."
+      },
+      {
+        "type": "hero",
+        "kicker": "Wholesale for US resellers",
+        "heading": "Buy here, resell there",
+        "text": "Curated wholesale lots with minimum order quantities and the demand evidence behind each one. Every lot is quoted: you build a list, we reply with a firm quote."
+      },
+      {
+        "type": "module",
+        "module": "opportunity_lots",
+        "heading": "Current opportunities"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "slug": "opportunities",
+      "title": "Opportunities",
+      "sections": [
+        {
+          "type": "module",
+          "module": "opportunity_lots",
+          "heading": "Wholesale lots",
+          "filters": true
+        },
+        {
+          "type": "notice",
+          "tone": "info",
+          "text": "Resale-margin estimates appear only after a US fee model is accepted. Results vary; estimates state their assumptions."
+        }
+      ]
+    },
+    {
+      "slug": "saved-lists",
+      "title": "Saved lists",
+      "sections": [
+        {
+          "type": "module",
+          "module": "saved_lists",
+          "heading": "Saved in this browser"
+        }
+      ]
+    },
+    {
+      "slug": "request-a-quote",
+      "title": "Request a quote",
+      "sections": [
+        {
+          "type": "module",
+          "module": "quote_list",
+          "heading": "Your quote list"
+        },
+        {
+          "type": "form",
+          "form": "quote",
+          "heading": "Send the request"
+        }
+      ]
+    },
+    {
+      "slug": "how-it-works",
+      "title": "How it works",
+      "sections": [
+        {
+          "type": "steps",
+          "heading": "Quote-only wholesale",
+          "items": [
+            {
+              "title": "Find a lot",
+              "text": "Each lot shows its MOQ and demand evidence."
+            },
+            {
+              "title": "Build a list",
+              "text": "Save lots and set quantities at or above the MOQ."
+            },
+            {
+              "title": "Get a firm quote",
+              "text": "We reply by email from buy@exsel.trade."
+            },
+            {
+              "title": "Pay by bank transfer",
+              "text": "Card payments are not offered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "sections": [
+        {
+          "type": "points",
+          "heading": "Contact",
+          "items": [
+            {
+              "title": "Email",
+              "text": "buy@exsel.trade"
+            },
+            {
+              "title": "Seller",
+              "text": "Ejobber LLC, Newark, Delaware, USA"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "required_pages": [
+    "opportunities",
+    "saved-lists",
+    "request-a-quote",
+    "how-it-works",
+    "contact"
+  ],
+  "forms": {
+    "quote": {
+      "gate": "quote_intake",
+      "fields": [
+        "company",
+        "name",
+        "email",
+        "zip",
+        "message"
+      ],
+      "requires": [
+        "trading_open"
+      ]
+    }
+  },
+  "modules": [
+    "opportunity_lots",
+    "saved_lists",
+    "quote_list",
+    "demand_evidence",
+    "resale_margin",
+    "identity",
+    "payments",
+    "consent",
+    "analytics"
+  ],
+  "gates": {
+    "quote_intake": {
+      "open": true,
+      "requires": "Local storage of quote requests; reply from buy@exsel.trade by a person",
+      "approval": {
+        "ref": "P9 §1 founder decisions 2026-12-13 (quote-only)",
+        "approved_by": "founder",
+        "date": "2026-12-13"
+      },
+      "permanent": false
+    },
+    "trading_open": {
+      "open": false,
+      "requires": "Founder and counsel approve legal text and remove the draft banner (P9 §11 item 2)",
+      "approval": null,
+      "permanent": false
+    },
+    "payments": {
+      "open": false,
+      "requires": "Payment gateways stay off (P9 §1)",
+      "approval": null,
+      "permanent": true
+    },
+    "prices_public": {
+      "open": false,
+      "requires": "US quote-pricing model passes its gate; never converted GBP (P9 §11 item 7)",
+      "approval": null,
+      "permanent": false
+    },
+    "resale_margin": {
+      "open": false,
+      "requires": "Accepted US Amazon.com fee model and approved public-safe field (P9 §2, §6)",
+      "approval": null,
+      "permanent": false
+    },
+    "other_languages": {
+      "open": false,
+      "requires": "30 languages parked by founder 2026-12-13 (P9 §11 item 5)",
+      "approval": null,
+      "permanent": false
+    },
+    "marketing": {
+      "open": false,
+      "requires": "Marketing hold",
+      "approval": null,
+      "permanent": false
+    },
+    "trackers": {
+      "open": false,
+      "requires": "Consent-gated tracking approved",
+      "approval": null,
+      "permanent": false
+    }
+  },
+  "privacy": {
+    "public_identifier_fields": [
+      "gtin",
+      "asin",
+      "brand"
+    ]
+  }
+}

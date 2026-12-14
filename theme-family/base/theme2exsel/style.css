@@ -1,0 +1,25 @@
+/*
+Theme Name: theme2exsel
+Theme URI: https://shop.exsel.ai/
+Author: Exsel AI Inc.
+Author URI: https://shop.exsel.ai/
+Description: A trade-catalogue theme for WordPress and WooCommerce. The proven information architecture of a large marketplace - header belt with department search, department strip, list-row results with a refinement sidebar, a datasheet product page with a sticky buy box, card-row home page - rendered in its own teal and amber design system. Price on enquiry by default with a client-side quote list; prices rendered per destination (excluding VAT with VAT shown separately, one VAT-inclusive total, or plus applicable sales tax, depending on where the buyer is) and the WooCommerce basket when switched on. No sale flashes, was-prices, star ratings, reviews or best-seller badges, ever. A first-party automated helper answers from the page and your published terms. One JSON-LD graph per page, AI search crawlers allowed in robots.txt. Fonts, scripts and styles are all local: no third-party request at page load; manufacturer documents open on demand as plain links.
+Version: 1.2.5-dev
+Requires at least: 6.4
+Tested up to: 7.0
+Requires PHP: 8.1
+WC requires at least: 9.0
+WC tested up to: 11.1
+License: GPL-2.0-or-later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: theme2exsel
+Domain Path: /languages
+Tags: e-commerce, wide-blocks, custom-menu
+Copyright: Copyright (C) 2026 Exsel AI Inc.
+*/
+
+/*
+ * The theme's styles are compiled to assets/css/theme.css (and theme.min.css) by the packager
+ * and enqueued by inc/enqueue.php; the header's critical slice is inlined in wp_head. This file
+ * carries the theme header WordPress reads, and nothing else.
+ */

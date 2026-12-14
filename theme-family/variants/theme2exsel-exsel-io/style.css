@@ -1,0 +1,14 @@
+/*
+Theme Name: exsel.io (theme2exsel)
+Theme URI: https://exsel.io/
+Description: exsel.io site theme (P8, data_api). A child of theme2exsel 1.2.5-dev: the parent's design, with this site's navigation, pages, modules and business gates from site-profile.json. Requires the theme2exsel parent theme and the theme2exsel Platform Bridge plugin for module data; without the plugin every module shows its unavailable state.
+Author: Exsel AI Inc.
+Template: theme2exsel
+Version: 1.0.0
+Requires at least: 6.4
+Tested up to: 7.0
+Requires PHP: 8.1
+License: GPL-2.0-or-later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: theme2exsel-exsel-io
+*/

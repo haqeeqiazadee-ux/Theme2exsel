@@ -1,0 +1,50 @@
+{
+  "label": "PREVIEW FIXTURE: example records for non-production preview only. Not live data, not real scores, not real customers.",
+  "contracts": {
+    "job_receipts": {
+      "fetched_at": 1765670400,
+      "items": [
+        {
+          "ref": "job-example-1",
+          "job": "Example catalogue resolution run",
+          "state": "finished",
+          "version": "example-0",
+          "finished_at": "2026-12-13 10:00 UTC"
+        }
+      ]
+    },
+    "forecasts": {
+      "fetched_at": 1765670400,
+      "items": [
+        {
+          "ref": "fc-example-1",
+          "title": "Example product A",
+          "horizon": "4 weeks",
+          "model_version": "example-0",
+          "generated_at": "2026-12-13"
+        }
+      ]
+    },
+    "prescriptive_plans": {
+      "fetched_at": 1765670400,
+      "items": [
+        {
+          "ref": "plan-example-1",
+          "title": "Example: review listing title for product A",
+          "approval_state": "pending"
+        }
+      ]
+    },
+    "output_packages": {
+      "fetched_at": 1765670400,
+      "items": [
+        {
+          "ref": "pkg-example-1",
+          "title": "Example Passport package",
+          "kind": "Passport",
+          "generated_at": "2026-12-13"
+        }
+      ]
+    }
+  }
+}

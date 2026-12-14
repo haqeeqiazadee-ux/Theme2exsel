@@ -1,0 +1,27 @@
+{
+  "site": "P7",
+  "name": "Digital Mindset",
+  "brief": "P7-digitalmindset-co.md",
+  "install_order": [
+    "theme2exsel-parent-1.2.5-dev-family1.zip",
+    "theme2exsel-digitalmindset-1.0.0.zip",
+    "theme2exsel-platform-bridge-1.0.0.zip"
+  ],
+  "files": {
+    "theme2exsel-parent-1.2.5-dev-family1.zip": "08a82cedc28e86196ffdea6ec67138a08a0d9c0d7b88ac7d777c0dc1ec6d0e99",
+    "theme2exsel-digitalmindset-1.0.0.zip": "c4f90532c25a50b5dce4c945d1333fb3a5809de3eb5a14f74007ee84816f8a16",
+    "theme2exsel-platform-bridge-1.0.0.zip": "c32029bd8b352b031e17fc8093ffd89dd52d7c9692dcdf8b701847ea7c082ae5"
+  },
+  "config_example": "wp-config-example.php",
+  "instructions": "theme-family/docs/INSTALL-AND-ROLLBACK.md",
+  "closed_gates": [
+    "agency_pricing",
+    "enquiry_intake",
+    "marketing",
+    "portfolio_public",
+    "prime_links",
+    "trackers"
+  ],
+  "open_gates": [],
+  "not_bundled": "theme2exsel Core 2.0.0 (plugin/theme2exsel-core) is not part of this kit: see docs/IMPLEMENTATION-REPORT.md, Core compatibility audit."
+}

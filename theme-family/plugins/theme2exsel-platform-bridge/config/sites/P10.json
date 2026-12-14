@@ -1,0 +1,256 @@
+{
+  "schema_version": "1.0",
+  "id": "P10",
+  "slug": "theme2exsel-exsel-shop",
+  "brief": "P10-exsel-shop.md",
+  "brand": {
+    "name": "exsel.shop",
+    "wordmark": [
+      "exsel",
+      ".shop"
+    ],
+    "domain": "exsel.shop"
+  },
+  "market": {
+    "region": "US",
+    "currency": "USD",
+    "markets": [
+      {
+        "region": "US",
+        "currency": "USD",
+        "gate": null
+      }
+    ],
+    "public_languages": [
+      "en"
+    ],
+    "default_locale": "en_US",
+    "rtl_languages": [],
+    "noindex": false
+  },
+  "seller": {
+    "entity": "Ejobber LLC",
+    "contact_email": null,
+    "contact_note": "Seller is Ejobber LLC, Newark, Delaware. Legal pages naming the seller need a Gate B legal-text change before card checkout."
+  },
+  "mode": "retail",
+  "purchase_policy": "retail_basket_gated",
+  "header": {
+    "deliver_to": "United States",
+    "search": "catalogue",
+    "actions": [
+      "account",
+      "orders",
+      "basket"
+    ],
+    "strip_label": "Your account"
+  },
+  "nav": [
+    {
+      "label": "Shop all",
+      "route": "shop"
+    },
+    {
+      "label": "Delivery and tax",
+      "page": "delivery-and-tax"
+    },
+    {
+      "label": "Returns",
+      "page": "returns"
+    },
+    {
+      "label": "Help",
+      "page": "help"
+    }
+  ],
+  "home": {
+    "template": "family",
+    "sections": [
+      {
+        "type": "hero",
+        "kicker": "Shipping to US addresses",
+        "heading": "Everyday tech and office essentials, one unit or several",
+        "text": "Every product page is built from checked data. The total price, delivery and estimated sales tax are shown before checkout once checkout opens."
+      },
+      {
+        "type": "notice",
+        "tone": "gate",
+        "gate": "checkout",
+        "text": "Checkout is not open yet. You can browse products and keep a basket; payment opens after the payment, US pricing and sales-tax approvals."
+      },
+      {
+        "type": "module",
+        "module": "catalogue",
+        "heading": "Products"
+      },
+      {
+        "type": "points",
+        "heading": "What you can expect",
+        "items": [
+          {
+            "title": "Total price up front",
+            "text": "Product, delivery and estimated sales tax are listed before you pay."
+          },
+          {
+            "title": "Shipped by our supplier",
+            "text": "Orders ship direct from the supplier. The promised dispatch time comes from the supplier's stated lead time."
+          },
+          {
+            "title": "Returns",
+            "text": "The returns policy is published before checkout opens."
+          }
+        ]
+      }
+    ]
+  },
+  "pages": [
+    {
+      "slug": "delivery-and-tax",
+      "title": "Delivery and sales tax",
+      "sections": [
+        {
+          "type": "points",
+          "heading": "Delivery",
+          "items": [
+            {
+              "title": "US addresses only",
+              "text": "We ship to US addresses in states where sales-tax registration allows."
+            },
+            {
+              "title": "Dispatch time",
+              "text": "Each product states a dispatch window based on the supplier's lead time. If an order cannot ship on time, we ask before continuing or refund promptly."
+            }
+          ]
+        },
+        {
+          "type": "module",
+          "module": "tax_estimate",
+          "heading": "Sales tax estimate"
+        },
+        {
+          "type": "module",
+          "module": "shipping",
+          "heading": "Delivery estimate"
+        }
+      ]
+    },
+    {
+      "slug": "returns",
+      "title": "Returns and refunds",
+      "sections": [
+        {
+          "type": "notice",
+          "tone": "info",
+          "text": "The US returns and refund policy is being reviewed by a US legal adviser. It will be published here before checkout opens."
+        },
+        {
+          "type": "module",
+          "module": "returns_policy",
+          "heading": "Policy status"
+        }
+      ]
+    },
+    {
+      "slug": "help",
+      "title": "Help",
+      "sections": [
+        {
+          "type": "points",
+          "heading": "Common questions",
+          "items": [
+            {
+              "title": "Can I order today?",
+              "text": "Not yet. Checkout is closed until the payment and tax approvals are complete."
+            },
+            {
+              "title": "Who is the seller?",
+              "text": "Ejobber LLC, Newark, Delaware."
+            }
+          ]
+        },
+        {
+          "type": "module",
+          "module": "assistant",
+          "heading": "Shop assistant"
+        }
+      ]
+    }
+  ],
+  "required_pages": [
+    "delivery-and-tax",
+    "returns",
+    "help"
+  ],
+  "forms": {},
+  "modules": [
+    "catalogue",
+    "pdp",
+    "basket",
+    "checkout",
+    "tax_estimate",
+    "shipping",
+    "returns_policy",
+    "assistant",
+    "identity",
+    "payments",
+    "consent",
+    "analytics"
+  ],
+  "gates": {
+    "checkout": {
+      "open": false,
+      "requires": "Payment platform gates GP1-GP10 pass with Gate B; US pricing and tax approvals (P10 §6, §11)",
+      "approval": null,
+      "permanent": false
+    },
+    "card_payments": {
+      "open": false,
+      "requires": "Payment platform gates pass (P10 §6 Next)",
+      "approval": null,
+      "permanent": false
+    },
+    "us_pricing": {
+      "open": false,
+      "requires": "Founder approves landed-cost build and gross-profit thresholds (P10 §11 item 5)",
+      "approval": null,
+      "permanent": false
+    },
+    "us_tax_matrix": {
+      "open": false,
+      "requires": "Adviser-approved state matrix (P10 §11 item 2)",
+      "approval": null,
+      "permanent": false
+    },
+    "returns_policy": {
+      "open": false,
+      "requires": "US legal adviser review (P10 §6)",
+      "approval": null,
+      "permanent": false
+    },
+    "ambition_features": {
+      "open": false,
+      "requires": "Founder accepts the vision addendum (P10 §1)",
+      "approval": null,
+      "permanent": false
+    },
+    "marketing": {
+      "open": false,
+      "requires": "Marketing hold lifted",
+      "approval": null,
+      "permanent": false
+    },
+    "trackers": {
+      "open": false,
+      "requires": "Consent-gated tracking approved (P10 §3: Meta pixel only today)",
+      "approval": null,
+      "permanent": false
+    }
+  },
+  "privacy": {
+    "public_identifier_fields": [
+      "gtin",
+      "mpn",
+      "brand"
+    ]
+  }
+}

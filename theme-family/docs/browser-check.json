@@ -1,0 +1,683 @@
+{
+ "summary": {
+  "pages_checked": 33,
+  "console_errors": 0,
+  "failed_requests": 0,
+  "overflow_pages": [],
+  "focus_not_visible": [],
+  "p1_vs_reference": {
+   "360": {
+    "identical": true,
+    "differing_pixels": 0,
+    "bbox": null
+   },
+   "1366": {
+    "identical": true,
+    "differing_pixels": 0,
+    "bbox": null
+   }
+  }
+ },
+ "results": [
+  {
+   "page": "P1-home",
+   "width": 360,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "example.test",
+    "INPUT",
+    "BUTTON",
+    "Hello, sign inAccount & Lists",
+    "All",
+    "Trade account",
+    "How trade buying works"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P1-home-360.png"
+  },
+  {
+   "page": "P1-home",
+   "width": 768,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "example.test",
+    "INPUT",
+    "BUTTON",
+    "Hello, sign inAccount & Lists",
+    "All",
+    "Trade account",
+    "How trade buying works"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P1-home-768.png"
+  },
+  {
+   "page": "P1-home",
+   "width": 1366,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "example.test",
+    "INPUT",
+    "BUTTON",
+    "Hello, sign inAccount & Lists",
+    "Returns& Orders",
+    "All",
+    "Trade account"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P1-home-1366.png"
+  },
+  {
+   "page": "P1-request-a-quote",
+   "width": 360,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "example.test",
+    "INPUT",
+    "BUTTON",
+    "Hello, sign inAccount & Lists",
+    "All",
+    "Trade account",
+    "INPUT"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P1-request-a-quote-360.png"
+  },
+  {
+   "page": "P10-home",
+   "width": 360,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "exsel.shop",
+    "INPUT",
+    "BUTTON",
+    "Hello, sign inAccount",
+    "Shop all",
+    "Delivery and tax",
+    "Returns"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P10-home-360.png"
+  },
+  {
+   "page": "P10-home",
+   "width": 768,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "exsel.shop",
+    "INPUT",
+    "BUTTON",
+    "Hello, sign inAccount",
+    "Shop all",
+    "Delivery and tax",
+    "Returns"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P10-home-768.png"
+  },
+  {
+   "page": "P10-home",
+   "width": 1366,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "exsel.shop",
+    "INPUT",
+    "BUTTON",
+    "Hello, sign inAccount",
+    "Returns& Orders",
+    "Shop all",
+    "Delivery and tax"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P10-home-1366.png"
+  },
+  {
+   "page": "P10-delivery-and-tax",
+   "width": 360,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "exsel.shop",
+    "INPUT",
+    "BUTTON",
+    "Hello, sign inAccount",
+    "Shop all",
+    "Delivery and tax",
+    "Returns"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P10-delivery-and-tax-360.png"
+  },
+  {
+   "page": "P4-home",
+   "width": 360,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "yousell.online",
+    "INPUT",
+    "BUTTON",
+    "Hello, sign inAccount",
+    "Reports",
+    "How it works",
+    "Send your list"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P4-home-360.png"
+  },
+  {
+   "page": "P4-home",
+   "width": 768,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "yousell.online",
+    "INPUT",
+    "BUTTON",
+    "Hello, sign inAccount",
+    "Reports",
+    "How it works",
+    "Send your list"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P4-home-768.png"
+  },
+  {
+   "page": "P4-home",
+   "width": 1366,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "yousell.online",
+    "INPUT",
+    "BUTTON",
+    "Hello, sign inAccount",
+    "Returns& Orders",
+    "Reports",
+    "How it works"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P4-home-1366.png"
+  },
+  {
+   "page": "P4-reports",
+   "width": 360,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "yousell.online",
+    "INPUT",
+    "BUTTON",
+    "Hello, sign inAccount",
+    "Reports",
+    "How it works",
+    "Send your list"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P4-reports-360.png"
+  },
+  {
+   "page": "P5-home",
+   "width": 360,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "exsel.ai",
+    "INPUT",
+    "BUTTON",
+    "Hello, sign inAccount",
+    "YourWorkspace",
+    "Compound iPaaS",
+    "Predictive AI"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P5-home-360.png"
+  },
+  {
+   "page": "P5-home",
+   "width": 768,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "exsel.ai",
+    "INPUT",
+    "BUTTON",
+    "Hello, sign inAccount",
+    "YourWorkspace",
+    "Compound iPaaS",
+    "Predictive AI"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P5-home-768.png"
+  },
+  {
+   "page": "P5-home",
+   "width": 1366,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "exsel.ai",
+    "INPUT",
+    "BUTTON",
+    "Hello, sign inAccount",
+    "YourWorkspace",
+    "Compound iPaaS",
+    "Predictive AI"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P5-home-1366.png"
+  },
+  {
+   "page": "P5-workspace",
+   "width": 360,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "exsel.ai",
+    "INPUT",
+    "BUTTON",
+    "Hello, sign inAccount",
+    "YourWorkspace",
+    "Compound iPaaS",
+    "Predictive AI"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P5-workspace-360.png"
+  },
+  {
+   "page": "P6-home",
+   "width": 360,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "roshni pins",
+    "INPUT",
+    "BUTTON",
+    "Hello, sign inAccount",
+    "YourSaved research",
+    "Language\u0627\u0631\u062f\u0648",
+    "Trends"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P6-home-360.png"
+  },
+  {
+   "page": "P6-home",
+   "width": 768,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "roshni pins",
+    "INPUT",
+    "BUTTON",
+    "Hello, sign inAccount",
+    "YourSaved research",
+    "Language\u0627\u0631\u062f\u0648",
+    "Trends"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P6-home-768.png"
+  },
+  {
+   "page": "P6-home",
+   "width": 1366,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "roshni pins",
+    "INPUT",
+    "BUTTON",
+    "Hello, sign inAccount",
+    "YourSaved research",
+    "Language\u0627\u0631\u062f\u0648",
+    "Trends"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P6-home-1366.png"
+  },
+  {
+   "page": "P6-trends",
+   "width": 360,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "roshni pins",
+    "INPUT",
+    "BUTTON",
+    "Hello, sign inAccount",
+    "YourSaved research",
+    "Language\u0627\u0631\u062f\u0648",
+    "Trends"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P6-trends-360.png"
+  },
+  {
+   "page": "P7-home",
+   "width": 360,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "digitalmindset",
+    "INPUT",
+    "BUTTON",
+    "AgencyWork with us",
+    "AI projects",
+    "Platform",
+    "Case studies"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P7-home-360.png"
+  },
+  {
+   "page": "P7-home",
+   "width": 768,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "digitalmindset",
+    "INPUT",
+    "BUTTON",
+    "AgencyWork with us",
+    "AI projects",
+    "Platform",
+    "Case studies"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P7-home-768.png"
+  },
+  {
+   "page": "P7-home",
+   "width": 1366,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "digitalmindset",
+    "INPUT",
+    "BUTTON",
+    "AgencyWork with us",
+    "AI projects",
+    "Platform",
+    "Case studies"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P7-home-1366.png"
+  },
+  {
+   "page": "P7-work-with-us",
+   "width": 360,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "digitalmindset",
+    "INPUT",
+    "BUTTON",
+    "AgencyWork with us",
+    "AI projects",
+    "Platform",
+    "Case studies"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P7-work-with-us-360.png"
+  },
+  {
+   "page": "P8-home",
+   "width": 360,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "exsel.io",
+    "INPUT",
+    "BUTTON",
+    "Hello, sign inAccount",
+    "Plan& Usage",
+    "Profit Sheet",
+    "Match API"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P8-home-360.png"
+  },
+  {
+   "page": "P8-home",
+   "width": 768,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "exsel.io",
+    "INPUT",
+    "BUTTON",
+    "Hello, sign inAccount",
+    "Plan& Usage",
+    "Profit Sheet",
+    "Match API"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P8-home-768.png"
+  },
+  {
+   "page": "P8-home",
+   "width": 1366,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "exsel.io",
+    "INPUT",
+    "BUTTON",
+    "Hello, sign inAccount",
+    "Plan& Usage",
+    "Profit Sheet",
+    "Match API"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P8-home-1366.png"
+  },
+  {
+   "page": "P8-profit-sheet",
+   "width": 360,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "exsel.io",
+    "INPUT",
+    "BUTTON",
+    "Hello, sign inAccount",
+    "Plan& Usage",
+    "Profit Sheet",
+    "Match API"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P8-profit-sheet-360.png"
+  },
+  {
+   "page": "P9-home",
+   "width": 360,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "exsel.trade",
+    "INPUT",
+    "BUTTON",
+    "Hello, sign inAccount",
+    "YourSaved lists",
+    "Opportunities",
+    "Saved lists"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P9-home-360.png"
+  },
+  {
+   "page": "P9-home",
+   "width": 768,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "exsel.trade",
+    "INPUT",
+    "BUTTON",
+    "Hello, sign inAccount",
+    "YourSaved lists",
+    "Opportunities",
+    "Saved lists"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P9-home-768.png"
+  },
+  {
+   "page": "P9-home",
+   "width": 1366,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "exsel.trade",
+    "INPUT",
+    "BUTTON",
+    "Hello, sign inAccount",
+    "YourSaved lists",
+    "Opportunities",
+    "Saved lists"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P9-home-1366.png"
+  },
+  {
+   "page": "P9-opportunities",
+   "width": 360,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "exsel.trade",
+    "INPUT",
+    "BUTTON",
+    "Hello, sign inAccount",
+    "YourSaved lists",
+    "Opportunities",
+    "Saved lists"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P9-opportunities-360.png"
+  },
+  {
+   "page": "P6-trends-ur-preview",
+   "width": 360,
+   "console_errors": [],
+   "failed_requests": [],
+   "overflow_px": 0,
+   "focus_visible": true,
+   "focus_sequence": [
+    "Skip to main content",
+    "roshni pins",
+    "INPUT",
+    "BUTTON",
+    "Hello, sign inAccount",
+    "Your\u0645\u062d\u0641\u0648\u0638 \u062a\u062d\u0642\u06cc\u0642",
+    "\u0632\u0628\u0627\u0646English",
+    "\u0631\u062c\u062d\u0627\u0646\u0627\u062a"
+   ],
+   "small_header_targets": [],
+   "screenshot": "docs/screenshots/P6-trends-ur-preview-360.png"
+  }
+ ]
+}

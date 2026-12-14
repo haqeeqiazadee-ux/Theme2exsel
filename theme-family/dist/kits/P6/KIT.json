@@ -1,0 +1,31 @@
+{
+  "site": "P6",
+  "name": "Roshni",
+  "brief": "P6-roshni-pins.md",
+  "install_order": [
+    "theme2exsel-parent-1.2.5-dev-family1.zip",
+    "theme2exsel-roshni-pins-1.0.0.zip",
+    "theme2exsel-platform-bridge-1.0.0.zip"
+  ],
+  "files": {
+    "theme2exsel-parent-1.2.5-dev-family1.zip": "08a82cedc28e86196ffdea6ec67138a08a0d9c0d7b88ac7d777c0dc1ec6d0e99",
+    "theme2exsel-roshni-pins-1.0.0.zip": "36eb24221b06967bbed2830e47f05a355de5a75fedd6e76632e1e23b835a4bc3",
+    "theme2exsel-platform-bridge-1.0.0.zip": "c32029bd8b352b031e17fc8093ffd89dd52d7c9692dcdf8b701847ea7c082ae5"
+  },
+  "config_example": "wp-config-example.php",
+  "instructions": "theme-family/docs/INSTALL-AND-ROLLBACK.md",
+  "closed_gates": [
+    "affiliate_publishing",
+    "pin_generation",
+    "pin_publishing",
+    "public_launch",
+    "social_sharing",
+    "subscriptions",
+    "trackers",
+    "trend_feed_accepted"
+  ],
+  "open_gates": [
+    "urdu_interface"
+  ],
+  "not_bundled": "theme2exsel Core 2.0.0 (plugin/theme2exsel-core) is not part of this kit: see docs/IMPLEMENTATION-REPORT.md, Core compatibility audit."
+}

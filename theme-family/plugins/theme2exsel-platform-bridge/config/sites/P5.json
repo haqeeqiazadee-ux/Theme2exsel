@@ -1,0 +1,366 @@
+{
+  "schema_version": "1.0",
+  "id": "P5",
+  "slug": "theme2exsel-exsel-ai",
+  "brief": "P5-exsel-ai.md",
+  "brand": {
+    "name": "exsel.ai",
+    "wordmark": [
+      "exsel",
+      ".ai"
+    ],
+    "domain": "exsel.ai"
+  },
+  "market": {
+    "region": "US",
+    "currency": "USD",
+    "markets": [
+      {
+        "region": "US",
+        "currency": "USD",
+        "gate": null
+      }
+    ],
+    "public_languages": [
+      "en"
+    ],
+    "default_locale": "en_US",
+    "rtl_languages": [],
+    "noindex": false
+  },
+  "seller": {
+    "entity": null,
+    "contact_email": null,
+    "contact_note": "Contracting entity for SaaS tenants is not decided in the brief."
+  },
+  "mode": "platform",
+  "purchase_policy": "subscription_gated",
+  "header": {
+    "deliver_to": null,
+    "search": "site",
+    "actions": [
+      "account",
+      "workspace"
+    ],
+    "strip_label": "Workspace"
+  },
+  "nav": [
+    {
+      "label": "Compound iPaaS",
+      "page": "compound-ipaas"
+    },
+    {
+      "label": "Predictive AI",
+      "page": "predictive-ai"
+    },
+    {
+      "label": "Prescriptive AI",
+      "page": "prescriptive-ai"
+    },
+    {
+      "label": "Full stack",
+      "page": "full-stack"
+    },
+    {
+      "label": "Workspace",
+      "page": "workspace"
+    },
+    {
+      "label": "Governance",
+      "page": "governance"
+    }
+  ],
+  "home": {
+    "template": "family",
+    "sections": [
+      {
+        "type": "hero",
+        "kicker": "Compound AI platform · US",
+        "heading": "One product, one identity, every channel, one profit number",
+        "text": "Three functional units in one app, sold on their own or together. Outputs are decision packages you display, copy, download and use by hand. The platform never signs in to or changes your merchant accounts."
+      },
+      {
+        "type": "cards",
+        "heading": "Functional units",
+        "items": [
+          {
+            "title": "Compound iPaaS",
+            "text": "Catalogue upload, identity resolution with an unmatched report, margin view and Passport output packages.",
+            "page": "compound-ipaas"
+          },
+          {
+            "title": "Predictive AI",
+            "text": "Forecasts per product shown in shadow, alongside live data, without acting.",
+            "page": "predictive-ai"
+          },
+          {
+            "title": "Prescriptive AI",
+            "text": "Human-approved action plans delivered as output packages that you carry out.",
+            "page": "prescriptive-ai"
+          },
+          {
+            "title": "Full stack",
+            "text": "All three units together.",
+            "page": "full-stack"
+          }
+        ]
+      },
+      {
+        "type": "notice",
+        "tone": "info",
+        "text": "Tenant sign-up and pricing are not open. Unit prices are hypotheses until the founder sets them."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "slug": "compound-ipaas",
+      "title": "Compound iPaaS",
+      "sections": [
+        {
+          "type": "points",
+          "heading": "Connect, ground, deliver",
+          "items": [
+            {
+              "title": "Connect",
+              "text": "Your catalogue and approved provider data come in through governed adapters."
+            },
+            {
+              "title": "Ground",
+              "text": "Each line resolves to one product identity or is listed as unmatched."
+            },
+            {
+              "title": "Deliver",
+              "text": "Passport packages: margin view, evidence and a checklist, as files you download."
+            }
+          ]
+        },
+        {
+          "type": "module",
+          "module": "entitlement_compound",
+          "heading": "Your access"
+        },
+        {
+          "type": "module",
+          "module": "job_receipts",
+          "heading": "Recent jobs"
+        }
+      ]
+    },
+    {
+      "slug": "predictive-ai",
+      "title": "Predictive AI",
+      "sections": [
+        {
+          "type": "points",
+          "heading": "Forecasts in shadow",
+          "items": [
+            {
+              "title": "Shadow mode",
+              "text": "Forecasts run alongside live data and do not act."
+            },
+            {
+              "title": "Provenance",
+              "text": "Each forecast shows its model version, timestamp and freshness."
+            }
+          ]
+        },
+        {
+          "type": "module",
+          "module": "entitlement_predictive",
+          "heading": "Your access"
+        },
+        {
+          "type": "module",
+          "module": "forecasts",
+          "heading": "Forecast outputs"
+        }
+      ]
+    },
+    {
+      "slug": "prescriptive-ai",
+      "title": "Prescriptive AI",
+      "sections": [
+        {
+          "type": "points",
+          "heading": "Plans you carry out",
+          "items": [
+            {
+              "title": "Human approved",
+              "text": "Every recommended action needs a person's approval."
+            },
+            {
+              "title": "Output packages only",
+              "text": "Plans are delivered to display, copy or download. Nothing is written to your merchant accounts."
+            }
+          ]
+        },
+        {
+          "type": "module",
+          "module": "entitlement_prescriptive",
+          "heading": "Your access"
+        },
+        {
+          "type": "module",
+          "module": "prescriptive_plans",
+          "heading": "Action plans"
+        }
+      ]
+    },
+    {
+      "slug": "full-stack",
+      "title": "Full stack bundle",
+      "sections": [
+        {
+          "type": "module",
+          "module": "unit_plans",
+          "heading": "Units and bundle"
+        },
+        {
+          "type": "notice",
+          "tone": "gate",
+          "gate": "billing",
+          "text": "USD billing is not open. Prices shown are proposals, not offers."
+        }
+      ]
+    },
+    {
+      "slug": "workspace",
+      "title": "Workspace",
+      "sections": [
+        {
+          "type": "module",
+          "module": "workspace",
+          "heading": "Workspace"
+        },
+        {
+          "type": "module",
+          "module": "output_packages",
+          "heading": "Output packages"
+        },
+        {
+          "type": "module",
+          "module": "merchant_connection",
+          "heading": "Merchant accounts"
+        }
+      ]
+    },
+    {
+      "slug": "governance",
+      "title": "Governance",
+      "sections": [
+        {
+          "type": "points",
+          "heading": "How the platform is governed",
+          "items": [
+            {
+              "title": "One-way by design",
+              "text": "Client outputs are display, copy, download, manual use and one-way handoff only."
+            },
+            {
+              "title": "Receipts",
+              "text": "Each job records a receipt with its inputs, version and time."
+            },
+            {
+              "title": "Human approval",
+              "text": "Prescriptive actions stay human-approved."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "required_pages": [
+    "compound-ipaas",
+    "predictive-ai",
+    "prescriptive-ai",
+    "full-stack",
+    "workspace",
+    "governance"
+  ],
+  "forms": {},
+  "units": [
+    {
+      "key": "compound",
+      "name": "Compound iPaaS",
+      "entitlement": "unit.compound"
+    },
+    {
+      "key": "predictive",
+      "name": "Predictive AI",
+      "entitlement": "unit.predictive"
+    },
+    {
+      "key": "prescriptive",
+      "name": "Prescriptive AI",
+      "entitlement": "unit.prescriptive"
+    },
+    {
+      "key": "bundle",
+      "name": "Full stack",
+      "entitlement": "unit.bundle"
+    }
+  ],
+  "modules": [
+    "entitlement_compound",
+    "entitlement_predictive",
+    "entitlement_prescriptive",
+    "unit_plans",
+    "workspace",
+    "output_packages",
+    "job_receipts",
+    "forecasts",
+    "prescriptive_plans",
+    "merchant_connection",
+    "identity",
+    "consent",
+    "analytics"
+  ],
+  "gates": {
+    "tenant_signup": {
+      "open": false,
+      "requires": "Founder sequencing decision and G2/G3 (P5 §11 item 1, 3)",
+      "approval": null,
+      "permanent": false
+    },
+    "billing": {
+      "open": false,
+      "requires": "Per-unit USD pricing set by founder; US sales-tax treatment (P5 §11 item 4)",
+      "approval": null,
+      "permanent": false
+    },
+    "merchant_mutation": {
+      "open": false,
+      "requires": "Prohibited for external tenants by doctrine (P5 §1)",
+      "approval": null,
+      "permanent": true
+    },
+    "oauth_attach": {
+      "open": false,
+      "requires": "Prohibited for external tenants by doctrine (P5 §1)",
+      "approval": null,
+      "permanent": true
+    },
+    "own_store_writes": {
+      "open": false,
+      "requires": "Founder-owned stores only, outside this task's authority",
+      "approval": null,
+      "permanent": true
+    },
+    "marketing": {
+      "open": false,
+      "requires": "Marketing hold",
+      "approval": null,
+      "permanent": false
+    },
+    "trackers": {
+      "open": false,
+      "requires": "Consent-gated tracking approved",
+      "approval": null,
+      "permanent": false
+    }
+  },
+  "privacy": {
+    "public_identifier_fields": []
+  }
+}

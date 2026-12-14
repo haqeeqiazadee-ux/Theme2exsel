@@ -1,0 +1,364 @@
+{
+  "schema_version": "1.0",
+  "id": "P8",
+  "slug": "theme2exsel-exsel-io",
+  "brief": "P8-exsel-io.md",
+  "brand": {
+    "name": "exsel.io",
+    "wordmark": [
+      "exsel",
+      ".io"
+    ],
+    "domain": "exsel.io"
+  },
+  "market": {
+    "region": "US",
+    "currency": "USD",
+    "markets": [
+      {
+        "region": "US",
+        "currency": "USD",
+        "gate": null
+      }
+    ],
+    "public_languages": [
+      "en"
+    ],
+    "default_locale": "en_US",
+    "rtl_languages": [],
+    "noindex": false
+  },
+  "seller": {
+    "entity": null,
+    "contact_email": null,
+    "contact_note": "Contracting entity is founder decision C5."
+  },
+  "mode": "data_api",
+  "purchase_policy": "subscription_gated",
+  "header": {
+    "deliver_to": null,
+    "search": "site",
+    "actions": [
+      "account",
+      "usage"
+    ],
+    "strip_label": "Usage"
+  },
+  "nav": [
+    {
+      "label": "Profit Sheet",
+      "page": "profit-sheet"
+    },
+    {
+      "label": "Match API",
+      "page": "match-api"
+    },
+    {
+      "label": "Watch",
+      "page": "watch"
+    },
+    {
+      "label": "Custom feeds",
+      "page": "custom-feeds"
+    },
+    {
+      "label": "Plans",
+      "page": "plans"
+    },
+    {
+      "label": "Usage",
+      "page": "usage"
+    }
+  ],
+  "home": {
+    "template": "family",
+    "sections": [
+      {
+        "type": "hero",
+        "kicker": "Matched US market map",
+        "heading": "One product, every US marketplace that sells it",
+        "text": "Send a price list or a list of UPCs. Get back each US marketplace offer with price, stock and seller count, anchored to one product identity. Margin after fees is shown only where a marketplace fee model has been accepted; elsewhere it says \"not calculated\"."
+      },
+      {
+        "type": "cards",
+        "heading": "Products",
+        "items": [
+          {
+            "title": "Profit Sheet",
+            "text": "Upload a CSV or XLSX price list and get matched offers per line.",
+            "page": "profit-sheet"
+          },
+          {
+            "title": "Match API",
+            "text": "POST /v1/match with GTIN, ASIN plus marketplace, MPN plus brand, or URL.",
+            "page": "match-api"
+          },
+          {
+            "title": "Watch",
+            "text": "Daily refresh and signed webhooks. Not sold until it passes acceptance.",
+            "page": "watch"
+          },
+          {
+            "title": "Custom feeds",
+            "text": "Agreed feeds for brands.",
+            "page": "custom-feeds"
+          }
+        ]
+      }
+    ]
+  },
+  "pages": [
+    {
+      "slug": "profit-sheet",
+      "title": "Profit Sheet",
+      "sections": [
+        {
+          "type": "form",
+          "form": "profit_sheet",
+          "heading": "Upload a price list"
+        },
+        {
+          "type": "module",
+          "module": "profit_sheet_results",
+          "heading": "Results"
+        },
+        {
+          "type": "module",
+          "module": "exports",
+          "heading": "Export"
+        }
+      ]
+    },
+    {
+      "slug": "match-api",
+      "title": "Match API",
+      "sections": [
+        {
+          "type": "module",
+          "module": "api_docs",
+          "heading": "POST /v1/match"
+        },
+        {
+          "type": "notice",
+          "tone": "info",
+          "text": "Responses carry GTIN, ASIN and MPN attributes, a confidence and evidence, or status \"unresolved\". No product id field is returned until the external identifier decision is made."
+        }
+      ]
+    },
+    {
+      "slug": "watch",
+      "title": "Watch",
+      "sections": [
+        {
+          "type": "notice",
+          "tone": "gate",
+          "gate": "watch",
+          "text": "Watch (daily refresh and webhooks) is not sold until it passes acceptance."
+        },
+        {
+          "type": "module",
+          "module": "watch",
+          "heading": "Watch status"
+        }
+      ]
+    },
+    {
+      "slug": "custom-feeds",
+      "title": "Custom feeds",
+      "sections": [
+        {
+          "type": "points",
+          "heading": "Feeds agreed per customer",
+          "items": [
+            {
+              "title": "Scope",
+              "text": "Which products, marketplaces and fields, agreed in writing."
+            },
+            {
+              "title": "Not sold",
+              "text": "Raw upstream records, people or lead data."
+            }
+          ]
+        },
+        {
+          "type": "form",
+          "form": "feed_enquiry",
+          "heading": "Ask about a feed"
+        }
+      ]
+    },
+    {
+      "slug": "plans",
+      "title": "Plans",
+      "sections": [
+        {
+          "type": "module",
+          "module": "plans",
+          "heading": "Plans (proposed)"
+        }
+      ]
+    },
+    {
+      "slug": "usage",
+      "title": "Plan and usage",
+      "sections": [
+        {
+          "type": "module",
+          "module": "entitlements",
+          "heading": "Your plan"
+        },
+        {
+          "type": "module",
+          "module": "usage",
+          "heading": "Usage this month"
+        }
+      ]
+    }
+  ],
+  "required_pages": [
+    "profit-sheet",
+    "match-api",
+    "watch",
+    "custom-feeds",
+    "plans",
+    "usage"
+  ],
+  "forms": {
+    "profit_sheet": {
+      "gate": "profit_sheet_upload",
+      "fields": [
+        "file"
+      ]
+    },
+    "feed_enquiry": {
+      "gate": "feed_enquiry",
+      "fields": [
+        "name",
+        "email",
+        "company",
+        "message"
+      ]
+    }
+  },
+  "plans": [
+    {
+      "name": "Free",
+      "price_usd": 0,
+      "lines": "100, once",
+      "access": "Web"
+    },
+    {
+      "name": "Starter",
+      "price_usd": 59,
+      "lines": "2,000 / month",
+      "access": "Web, exports"
+    },
+    {
+      "name": "Pro",
+      "price_usd": 179,
+      "lines": "10,000 / month",
+      "access": "Web, API (webhooks after Watch acceptance)"
+    },
+    {
+      "name": "Business",
+      "price_usd": 849,
+      "lines": "40,000 / month",
+      "access": "API, 3 seats (webhooks after Watch acceptance)"
+    },
+    {
+      "name": "API pay as you go",
+      "price_usd": 19,
+      "lines": "per 1,000 match lookups",
+      "access": "API"
+    }
+  ],
+  "fee_models_accepted": [],
+  "modules": [
+    "profit_sheet_upload",
+    "profit_sheet_results",
+    "exports",
+    "api_docs",
+    "watch",
+    "plans",
+    "entitlements",
+    "usage",
+    "identity",
+    "fee_models",
+    "consent",
+    "analytics"
+  ],
+  "gates": {
+    "profit_sheet_upload": {
+      "open": true,
+      "requires": "Local parse and validation of an uploaded price list; matching needs the configured backend",
+      "approval": {
+        "ref": "START-CLAUDE.md §6 P8 secure upload/results",
+        "approved_by": "task scope (local only)",
+        "date": "2026-12-14"
+      },
+      "permanent": false
+    },
+    "feed_enquiry": {
+      "open": false,
+      "requires": "Intake endpoint configured",
+      "approval": null,
+      "permanent": false
+    },
+    "signup": {
+      "open": false,
+      "requires": "Gate 0 certification; D5/D6; privacy notice (P8 §6, §10)",
+      "approval": null,
+      "permanent": false
+    },
+    "billing": {
+      "open": false,
+      "requires": "Founder sets final USD prices (C2) and billing (D6)",
+      "approval": null,
+      "permanent": false
+    },
+    "prices_final": {
+      "open": false,
+      "requires": "Founder decision C2: USD prices are hypotheses",
+      "approval": null,
+      "permanent": false
+    },
+    "watch": {
+      "open": false,
+      "requires": "Watch passes Codex QA acceptance (P8 §6 Next)",
+      "approval": null,
+      "permanent": false
+    },
+    "webhooks": {
+      "open": false,
+      "requires": "Watch passes acceptance",
+      "approval": null,
+      "permanent": false
+    },
+    "external_product_id": {
+      "open": false,
+      "requires": "Founder decision D7",
+      "approval": null,
+      "permanent": false
+    },
+    "marketing": {
+      "open": false,
+      "requires": "No paid ads before payback evidence",
+      "approval": null,
+      "permanent": false
+    },
+    "trackers": {
+      "open": false,
+      "requires": "Consent-gated tracking approved",
+      "approval": null,
+      "permanent": false
+    }
+  },
+  "privacy": {
+    "public_identifier_fields": [
+      "gtin",
+      "asin",
+      "mpn",
+      "brand"
+    ]
+  }
+}

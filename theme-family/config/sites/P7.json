@@ -1,0 +1,335 @@
+{
+  "schema_version": "1.0",
+  "id": "P7",
+  "slug": "theme2exsel-digitalmindset",
+  "brief": "P7-digitalmindset-co.md",
+  "brand": {
+    "name": "Digital Mindset",
+    "wordmark": [
+      "digital",
+      "mindset"
+    ],
+    "domain": "digitalmindset.co"
+  },
+  "market": {
+    "region": "GLOBAL",
+    "currency": null,
+    "markets": [],
+    "public_languages": [
+      "en"
+    ],
+    "default_locale": "en_GB",
+    "rtl_languages": [],
+    "noindex": false
+  },
+  "seller": {
+    "entity": null,
+    "contact_email": null,
+    "contact_note": "Digital Mindset's own contact route only; never another business's contacts."
+  },
+  "mode": "showcase",
+  "purchase_policy": "enquiry_only",
+  "header": {
+    "deliver_to": null,
+    "search": "site",
+    "actions": [
+      "enquire"
+    ],
+    "strip_label": "Work with us"
+  },
+  "nav": [
+    {
+      "label": "AI projects",
+      "page": "projects"
+    },
+    {
+      "label": "Platform",
+      "page": "platform"
+    },
+    {
+      "label": "Case studies",
+      "page": "case-studies"
+    },
+    {
+      "label": "About and governance",
+      "page": "about"
+    },
+    {
+      "label": "Work with us",
+      "page": "work-with-us"
+    }
+  ],
+  "home": {
+    "template": "family",
+    "sections": [
+      {
+        "type": "hero",
+        "kicker": "The company behind the AI projects",
+        "heading": "Commercial decisions, built on one product identity",
+        "text": "Digital Mindset builds and runs AI decision workflows for ecommerce. Exsel.ai is its flagship platform."
+      },
+      {
+        "type": "module",
+        "module": "portfolio",
+        "heading": "AI projects"
+      },
+      {
+        "type": "points",
+        "heading": "Seven AI layers",
+        "items": [
+          {
+            "title": "Descriptive and diagnostic",
+            "text": "What happened and why."
+          },
+          {
+            "title": "Agentic",
+            "text": "Governed workflows with human approval."
+          },
+          {
+            "title": "Predictive and causal",
+            "text": "Forecasts and whether a change moves results."
+          },
+          {
+            "title": "Prescriptive",
+            "text": "Recommended actions a person approves."
+          },
+          {
+            "title": "Generative with retrieval",
+            "text": "Answers grounded in approved sources."
+          }
+        ]
+      },
+      {
+        "type": "cards",
+        "heading": "Agency work (secondary)",
+        "items": [
+          {
+            "title": "How we work",
+            "text": "Share the bottleneck, agree deliverables, build and validate, put it to work.",
+            "page": "work-with-us"
+          }
+        ]
+      }
+    ]
+  },
+  "pages": [
+    {
+      "slug": "projects",
+      "title": "AI projects",
+      "sections": [
+        {
+          "type": "notice",
+          "tone": "gate",
+          "gate": "portfolio_public",
+          "text": "Named project cards and links appear here only after the portfolio exception is approved."
+        },
+        {
+          "type": "module",
+          "module": "portfolio",
+          "heading": "Portfolio"
+        }
+      ]
+    },
+    {
+      "slug": "platform",
+      "title": "The platform",
+      "sections": [
+        {
+          "type": "points",
+          "heading": "Exsel.ai iPaaS",
+          "items": [
+            {
+              "title": "One identity",
+              "text": "Every product resolves to one identity across channels."
+            },
+            {
+              "title": "Evidence",
+              "text": "Decisions cite their evidence and its date."
+            },
+            {
+              "title": "Governed",
+              "text": "Human approval gates every action."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "case-studies",
+      "title": "Case studies",
+      "sections": [
+        {
+          "type": "module",
+          "module": "case_studies",
+          "heading": "Case studies"
+        }
+      ]
+    },
+    {
+      "slug": "about",
+      "title": "About and governance",
+      "sections": [
+        {
+          "type": "points",
+          "heading": "How we are governed",
+          "items": [
+            {
+              "title": "Claims register",
+              "text": "Every number on this site needs a recorded source, date and approver before it is shown."
+            },
+            {
+              "title": "Scoped versus proven",
+              "text": "We label what is scoped and what is proven live."
+            },
+            {
+              "title": "Privacy",
+              "text": "No tracking without consent."
+            }
+          ]
+        },
+        {
+          "type": "module",
+          "module": "claims_register",
+          "heading": "Published figures"
+        }
+      ]
+    },
+    {
+      "slug": "work-with-us",
+      "title": "Work with us",
+      "sections": [
+        {
+          "type": "steps",
+          "heading": "How an engagement works",
+          "items": [
+            {
+              "title": "Share the bottleneck",
+              "text": "Tell us the decision that costs you time."
+            },
+            {
+              "title": "Agree deliverables",
+              "text": "A scoped, written deliverable."
+            },
+            {
+              "title": "Build and validate",
+              "text": "Built and checked against your data."
+            },
+            {
+              "title": "Put it to work",
+              "text": "Handed over with its evidence."
+            }
+          ]
+        },
+        {
+          "type": "form",
+          "form": "enquiry",
+          "heading": "Send an enquiry"
+        }
+      ]
+    }
+  ],
+  "required_pages": [
+    "projects",
+    "platform",
+    "case-studies",
+    "about",
+    "work-with-us"
+  ],
+  "forms": {
+    "enquiry": {
+      "gate": "enquiry_intake",
+      "fields": [
+        "name",
+        "email",
+        "company",
+        "message",
+        "consent"
+      ]
+    }
+  },
+  "portfolio": {
+    "public_allowlist": [],
+    "private_preview": [
+      {
+        "name": "Exsel.ai",
+        "market": "US",
+        "role": "Flagship platform"
+      },
+      {
+        "name": "exsel.io",
+        "market": "US",
+        "role": "Data API"
+      },
+      {
+        "name": "exsel.trade",
+        "market": "US",
+        "role": "Wholesale"
+      },
+      {
+        "name": "YouSell.online",
+        "market": "Global",
+        "role": "Seller reports"
+      },
+      {
+        "name": "Envision Connect",
+        "market": "UK and EU",
+        "role": "Trade store"
+      },
+      {
+        "name": "Roshni",
+        "market": "Pakistan",
+        "role": "Trend intelligence"
+      }
+    ]
+  },
+  "modules": [
+    "portfolio",
+    "case_studies",
+    "claims_register",
+    "enquiry_intake",
+    "assistant",
+    "consent",
+    "analytics"
+  ],
+  "gates": {
+    "portfolio_public": {
+      "open": false,
+      "requires": "Founder rules on the cross-business portfolio exception and list (P7 §11 item 1)",
+      "approval": null,
+      "permanent": false
+    },
+    "enquiry_intake": {
+      "open": false,
+      "requires": "Digital Mindset CRM intake endpoint (HMAC, rate limit, consent) configured (P7 §6 Next)",
+      "approval": null,
+      "permanent": false
+    },
+    "trackers": {
+      "open": false,
+      "requires": "Removed until DM-2 or gated behind compliant consent (P7 §6 MVP 2, §11 item 3)",
+      "approval": null,
+      "permanent": false
+    },
+    "prime_links": {
+      "open": false,
+      "requires": "Founder decided removal 2026-12-09",
+      "approval": null,
+      "permanent": true
+    },
+    "agency_pricing": {
+      "open": false,
+      "requires": "Founder decision (P7 §11 item 4)",
+      "approval": null,
+      "permanent": false
+    },
+    "marketing": {
+      "open": false,
+      "requires": "Marketing hold",
+      "approval": null,
+      "permanent": false
+    }
+  },
+  "privacy": {
+    "public_identifier_fields": []
+  }
+}

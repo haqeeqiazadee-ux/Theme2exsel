@@ -1,0 +1,279 @@
+{
+  "schema_version": "1.0",
+  "id": "P6",
+  "slug": "theme2exsel-roshni-pins",
+  "brief": "P6-roshni-pins.md",
+  "brand": {
+    "name": "Roshni",
+    "wordmark": [
+      "roshni",
+      " pins"
+    ],
+    "domain": null
+  },
+  "market": {
+    "region": "PK",
+    "currency": "PKR",
+    "markets": [
+      {
+        "region": "PK",
+        "currency": "PKR",
+        "gate": null
+      }
+    ],
+    "public_languages": [
+      "en",
+      "ur"
+    ],
+    "default_locale": "en_PK",
+    "rtl_languages": [
+      "ur"
+    ],
+    "noindex": true
+  },
+  "seller": {
+    "entity": null,
+    "contact_email": null,
+    "contact_note": "Internal-only MVP. No public entity or contact is published."
+  },
+  "mode": "trends",
+  "purchase_policy": "internal_only",
+  "header": {
+    "deliver_to": null,
+    "search": "site",
+    "actions": [
+      "account",
+      "saved",
+      "language"
+    ],
+    "strip_label": "Saved research"
+  },
+  "nav": [
+    {
+      "label": "Trends",
+      "page": "trends"
+    },
+    {
+      "label": "Unlinked trends",
+      "page": "unlinked-trends"
+    },
+    {
+      "label": "Saved research",
+      "page": "saved-research"
+    },
+    {
+      "label": "Pin preview",
+      "page": "pin-preview"
+    },
+    {
+      "label": "How scores work",
+      "page": "how-scores-work"
+    }
+  ],
+  "home": {
+    "template": "family",
+    "sections": [
+      {
+        "type": "notice",
+        "tone": "preview",
+        "text": "Internal research tool. Not a public service: no subscriptions, sharing or publishing."
+      },
+      {
+        "type": "hero",
+        "kicker": "Trend research · Pakistan",
+        "heading": "Which trends are real, and can they be supplied?",
+        "text": "Each trend shows its score, confidence, manipulation risk and freshness side by side. Missing channels show as unavailable, never as zero."
+      },
+      {
+        "type": "module",
+        "module": "trend_feed",
+        "heading": "Rising this week"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "slug": "trends",
+      "title": "Trends",
+      "sections": [
+        {
+          "type": "module",
+          "module": "trend_feed",
+          "heading": "Trend list",
+          "filters": true
+        }
+      ]
+    },
+    {
+      "slug": "unlinked-trends",
+      "title": "Unlinked trends",
+      "sections": [
+        {
+          "type": "notice",
+          "tone": "info",
+          "text": "These trends have no resolved product. They can be researched and saved, but never pinned."
+        },
+        {
+          "type": "module",
+          "module": "unlinked_trends",
+          "heading": "Unlinked"
+        }
+      ]
+    },
+    {
+      "slug": "saved-research",
+      "title": "Saved research",
+      "sections": [
+        {
+          "type": "module",
+          "module": "saved_research",
+          "heading": "Saved in this browser"
+        }
+      ]
+    },
+    {
+      "slug": "pin-preview",
+      "title": "Pin preview",
+      "sections": [
+        {
+          "type": "notice",
+          "tone": "gate",
+          "gate": "pin_generation",
+          "text": "Pin creation opens only after the trend feed is accepted. A pin needs a resolved product and media the group owns or holds written rights to."
+        },
+        {
+          "type": "module",
+          "module": "pin_preview",
+          "heading": "Pin preview (internal)"
+        }
+      ]
+    },
+    {
+      "slug": "how-scores-work",
+      "title": "How scores work",
+      "sections": [
+        {
+          "type": "points",
+          "heading": "Reading a trend",
+          "items": [
+            {
+              "title": "Score",
+              "text": "A versioned score per trend. The version is shown with every score."
+            },
+            {
+              "title": "Confidence",
+              "text": "How much evidence supports the score. Low confidence means treat with care."
+            },
+            {
+              "title": "Manipulation risk",
+              "text": "Shown separately and never folded into the score."
+            },
+            {
+              "title": "Freshness",
+              "text": "When the data was last observed. Stale data is marked."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "required_pages": [
+    "trends",
+    "unlinked-trends",
+    "saved-research",
+    "pin-preview",
+    "how-scores-work"
+  ],
+  "forms": {},
+  "i18n": {
+    "ur": {
+      "Trends": "رجحانات",
+      "Unlinked trends": "غیر منسلک رجحانات",
+      "Saved research": "محفوظ تحقیق",
+      "Pin preview": "پن کا پیش منظر",
+      "How scores work": "اسکور کیسے کام کرتے ہیں",
+      "Language": "زبان",
+      "Internal research tool. Not a public service: no subscriptions, sharing or publishing.": "اندرونی تحقیقی ٹول۔ عوامی سروس نہیں: نہ سبسکرپشن، نہ شیئرنگ، نہ اشاعت۔",
+      "Which trends are real, and can they be supplied?": "کون سے رجحانات حقیقی ہیں، اور کیا ان کی فراہمی ممکن ہے؟",
+      "Rising this week": "اس ہفتے بڑھتے ہوئے",
+      "Score": "اسکور",
+      "Confidence": "اعتماد",
+      "Manipulation risk": "ہیرا پھیری کا خطرہ",
+      "Freshness": "تازگی",
+      "Unavailable": "دستیاب نہیں",
+      "Save": "محفوظ کریں"
+    }
+  },
+  "modules": [
+    "trend_feed",
+    "unlinked_trends",
+    "saved_research",
+    "pin_preview",
+    "identity",
+    "consent",
+    "analytics"
+  ],
+  "gates": {
+    "urdu_interface": {
+      "open": true,
+      "requires": "English/Urdu interface for Pakistan (P6 §2)",
+      "approval": {
+        "ref": "P6 §2 implication: mobile, Urdu and English, low bandwidth",
+        "approved_by": "brief requirement",
+        "date": "2026-12-12"
+      },
+      "permanent": false
+    },
+    "trend_feed_accepted": {
+      "open": false,
+      "requires": "Weekly scored list per market accepted (P6 §6 MVP exit)",
+      "approval": null,
+      "permanent": false
+    },
+    "pin_generation": {
+      "open": false,
+      "requires": "Accepted trend feed, resolved UPI and media rights (P6 §6 Next phase)",
+      "approval": null,
+      "permanent": false
+    },
+    "pin_publishing": {
+      "open": false,
+      "requires": "Gate B plus founder approval; marketing hold lifted (P6 §6)",
+      "approval": null,
+      "permanent": false
+    },
+    "public_launch": {
+      "open": false,
+      "requires": "Founder decision on Pinova public/internal (P6 §11 item 4)",
+      "approval": null,
+      "permanent": false
+    },
+    "subscriptions": {
+      "open": false,
+      "requires": "Closed loop reconciles; SBP-licensed rail; tax advice (P6 §6 Later, §11)",
+      "approval": null,
+      "permanent": false
+    },
+    "social_sharing": {
+      "open": false,
+      "requires": "Official API whose terms allow it (P6 §6)",
+      "approval": null,
+      "permanent": false
+    },
+    "affiliate_publishing": {
+      "open": false,
+      "requires": "Closed loop on group-owned offers reconciles (P6 §6)",
+      "approval": null,
+      "permanent": false
+    },
+    "trackers": {
+      "open": false,
+      "requires": "No trackers in internal MVP",
+      "approval": null,
+      "permanent": false
+    }
+  },
+  "privacy": {
+    "public_identifier_fields": []
+  }
+}

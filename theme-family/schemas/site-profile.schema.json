@@ -1,0 +1,338 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "t2x-site-profile-1.0",
+  "title": "theme2exsel family site profile",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "id",
+    "slug",
+    "brief",
+    "brand",
+    "market",
+    "seller",
+    "mode",
+    "purchase_policy",
+    "header",
+    "nav",
+    "home",
+    "pages",
+    "required_pages",
+    "forms",
+    "modules",
+    "gates",
+    "privacy"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^P[0-9]{1,2}$"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^theme2exsel-[a-z0-9-]+$"
+    },
+    "brief": {
+      "type": "string",
+      "pattern": "^P[0-9]+-[a-z0-9-]+\\.md$"
+    },
+    "brand": {
+      "type": "object",
+      "required": [
+        "name",
+        "wordmark"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "wordmark": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "maxItems": 2
+        },
+        "domain": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "market": {
+      "type": "object",
+      "required": [
+        "region",
+        "currency",
+        "markets",
+        "public_languages",
+        "default_locale",
+        "rtl_languages",
+        "noindex"
+      ],
+      "properties": {
+        "region": {
+          "type": "string"
+        },
+        "currency": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[A-Z]{3}$"
+        },
+        "markets": {
+          "type": "array"
+        },
+        "public_languages": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z]{2}$"
+          },
+          "minItems": 1
+        },
+        "default_locale": {
+          "type": "string"
+        },
+        "rtl_languages": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "noindex": {
+          "type": "boolean"
+        }
+      }
+    },
+    "seller": {
+      "type": "object",
+      "required": [
+        "entity",
+        "contact_email"
+      ],
+      "properties": {
+        "entity": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "contact_email": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "mode": {
+      "enum": [
+        "trade_catalogue",
+        "retail",
+        "services",
+        "platform",
+        "trends",
+        "showcase",
+        "data_api",
+        "wholesale"
+      ]
+    },
+    "purchase_policy": {
+      "enum": [
+        "quote_only",
+        "retail_basket_gated",
+        "service_checkout_gated",
+        "subscription_gated",
+        "internal_only",
+        "enquiry_only"
+      ]
+    },
+    "header": {
+      "type": "object",
+      "required": [
+        "actions",
+        "search"
+      ],
+      "properties": {
+        "search": {
+          "enum": [
+            "catalogue",
+            "site"
+          ]
+        },
+        "actions": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "account",
+              "orders",
+              "quote_list",
+              "basket",
+              "saved",
+              "saved_lists",
+              "workspace",
+              "usage",
+              "enquire",
+              "language"
+            ]
+          }
+        }
+      }
+    },
+    "nav": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "label"
+        ],
+        "properties": {
+          "label": {
+            "type": "string"
+          },
+          "page": {
+            "type": "string"
+          },
+          "route": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "home": {
+      "type": "object",
+      "required": [
+        "template"
+      ],
+      "properties": {
+        "template": {
+          "enum": [
+            "parent",
+            "family"
+          ]
+        },
+        "sections": {
+          "type": "array"
+        }
+      }
+    },
+    "pages": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "slug",
+          "title",
+          "sections"
+        ],
+        "properties": {
+          "slug": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "title": {
+            "type": "string"
+          },
+          "sections": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "type"
+              ],
+              "properties": {
+                "type": {
+                  "enum": [
+                    "hero",
+                    "notice",
+                    "points",
+                    "steps",
+                    "cards",
+                    "link",
+                    "module",
+                    "form"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "required_pages": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "forms": {
+      "type": "object"
+    },
+    "modules": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z_]+$"
+      }
+    },
+    "gates": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "open",
+          "requires",
+          "approval",
+          "permanent"
+        ],
+        "properties": {
+          "open": {
+            "type": "boolean"
+          },
+          "requires": {
+            "type": "string"
+          },
+          "approval": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "permanent": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "privacy": {
+      "type": "object",
+      "required": [
+        "public_identifier_fields"
+      ],
+      "properties": {
+        "public_identifier_fields": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "gtin",
+              "asin",
+              "mpn",
+              "brand"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,334 @@
+{
+  "cases": [
+    {
+      "locale": "en_GB",
+      "slug": "en",
+      "currency": "GBP",
+      "decimals": 2,
+      "minor": 1234567,
+      "decimal": "12345.67",
+      "presentation": "net_plus_vat",
+      "expected": "£12,345.67"
+    },
+    {
+      "locale": "en_GB",
+      "slug": "en",
+      "currency": "GBP",
+      "decimals": 2,
+      "minor": 1234567,
+      "decimal": "12345.67",
+      "presentation": "all_inclusive",
+      "expected": "£12,345.67"
+    },
+    {
+      "locale": "en_GB",
+      "slug": "en",
+      "currency": "GBP",
+      "decimals": 2,
+      "minor": 1234567,
+      "decimal": "12345.67",
+      "presentation": "us_tax_breakdown",
+      "expected": "£12,345.67"
+    },
+    {
+      "locale": "en_US",
+      "slug": "us",
+      "currency": "USD",
+      "decimals": 2,
+      "minor": 1234567,
+      "decimal": "12345.67",
+      "presentation": "net_plus_vat",
+      "expected": "$12,345.67"
+    },
+    {
+      "locale": "en_US",
+      "slug": "us",
+      "currency": "USD",
+      "decimals": 2,
+      "minor": 1234567,
+      "decimal": "12345.67",
+      "presentation": "all_inclusive",
+      "expected": "$12,345.67"
+    },
+    {
+      "locale": "en_US",
+      "slug": "us",
+      "currency": "USD",
+      "decimals": 2,
+      "minor": 1234567,
+      "decimal": "12345.67",
+      "presentation": "us_tax_breakdown",
+      "expected": "$12,345.67"
+    },
+    {
+      "locale": "en_IE",
+      "slug": "en-ie",
+      "currency": "EUR",
+      "decimals": 2,
+      "minor": 1234567,
+      "decimal": "12345.67",
+      "presentation": "net_plus_vat",
+      "expected": "€12,345.67"
+    },
+    {
+      "locale": "en_IE",
+      "slug": "en-ie",
+      "currency": "EUR",
+      "decimals": 2,
+      "minor": 1234567,
+      "decimal": "12345.67",
+      "presentation": "all_inclusive",
+      "expected": "€12,345.67"
+    },
+    {
+      "locale": "en_IE",
+      "slug": "en-ie",
+      "currency": "EUR",
+      "decimals": 2,
+      "minor": 1234567,
+      "decimal": "12345.67",
+      "presentation": "us_tax_breakdown",
+      "expected": "€12,345.67"
+    },
+    {
+      "locale": "pl_PL",
+      "slug": "pl",
+      "currency": "PLN",
+      "decimals": 2,
+      "minor": 1234567,
+      "decimal": "12345.67",
+      "presentation": "net_plus_vat",
+      "expected": "12 345,67 zł"
+    },
+    {
+      "locale": "pl_PL",
+      "slug": "pl",
+      "currency": "PLN",
+      "decimals": 2,
+      "minor": 1234567,
+      "decimal": "12345.67",
+      "presentation": "all_inclusive",
+      "expected": "12 345,67 zł"
+    },
+    {
+      "locale": "pl_PL",
+      "slug": "pl",
+      "currency": "PLN",
+      "decimals": 2,
+      "minor": 1234567,
+      "decimal": "12345.67",
+      "presentation": "us_tax_breakdown",
+      "expected": "12 345,67 zł"
+    },
+    {
+      "locale": "cs_CZ",
+      "slug": "cs",
+      "currency": "CZK",
+      "decimals": 2,
+      "minor": 1234567,
+      "decimal": "12345.67",
+      "presentation": "net_plus_vat",
+      "expected": "12 345,67 Kč"
+    },
+    {
+      "locale": "cs_CZ",
+      "slug": "cs",
+      "currency": "CZK",
+      "decimals": 2,
+      "minor": 1234567,
+      "decimal": "12345.67",
+      "presentation": "all_inclusive",
+      "expected": "12 345,67 Kč"
+    },
+    {
+      "locale": "cs_CZ",
+      "slug": "cs",
+      "currency": "CZK",
+      "decimals": 2,
+      "minor": 1234567,
+      "decimal": "12345.67",
+      "presentation": "us_tax_breakdown",
+      "expected": "12 345,67 Kč"
+    },
+    {
+      "locale": "hu_HU",
+      "slug": "hu",
+      "currency": "HUF",
+      "decimals": 0,
+      "minor": 1234567,
+      "decimal": "1234567",
+      "presentation": "net_plus_vat",
+      "expected": "1 234 567 Ft"
+    },
+    {
+      "locale": "hu_HU",
+      "slug": "hu",
+      "currency": "HUF",
+      "decimals": 0,
+      "minor": 1234567,
+      "decimal": "1234567",
+      "presentation": "all_inclusive",
+      "expected": "1 234 567 Ft"
+    },
+    {
+      "locale": "hu_HU",
+      "slug": "hu",
+      "currency": "HUF",
+      "decimals": 0,
+      "minor": 1234567,
+      "decimal": "1234567",
+      "presentation": "us_tax_breakdown",
+      "expected": "1 234 567 Ft"
+    },
+    {
+      "locale": "ro_RO",
+      "slug": "ro",
+      "currency": "RON",
+      "decimals": 2,
+      "minor": 1234567,
+      "decimal": "12345.67",
+      "presentation": "net_plus_vat",
+      "expected": "12.345,67 RON"
+    },
+    {
+      "locale": "ro_RO",
+      "slug": "ro",
+      "currency": "RON",
+      "decimals": 2,
+      "minor": 1234567,
+      "decimal": "12345.67",
+      "presentation": "all_inclusive",
+      "expected": "12.345,67 RON"
+    },
+    {
+      "locale": "ro_RO",
+      "slug": "ro",
+      "currency": "RON",
+      "decimals": 2,
+      "minor": 1234567,
+      "decimal": "12345.67",
+      "presentation": "us_tax_breakdown",
+      "expected": "12.345,67 RON"
+    },
+    {
+      "locale": "sv_SE",
+      "slug": "sv",
+      "currency": "SEK",
+      "decimals": 2,
+      "minor": 1234567,
+      "decimal": "12345.67",
+      "presentation": "net_plus_vat",
+      "expected": "12 345,67 kr"
+    },
+    {
+      "locale": "sv_SE",
+      "slug": "sv",
+      "currency": "SEK",
+      "decimals": 2,
+      "minor": 1234567,
+      "decimal": "12345.67",
+      "presentation": "all_inclusive",
+      "expected": "12 345,67 kr"
+    },
+    {
+      "locale": "sv_SE",
+      "slug": "sv",
+      "currency": "SEK",
+      "decimals": 2,
+      "minor": 1234567,
+      "decimal": "12345.67",
+      "presentation": "us_tax_breakdown",
+      "expected": "12 345,67 kr"
+    },
+    {
+      "locale": "da_DK",
+      "slug": "da",
+      "currency": "DKK",
+      "decimals": 2,
+      "minor": 1234567,
+      "decimal": "12345.67",
+      "presentation": "net_plus_vat",
+      "expected": "12.345,67 kr."
+    },
+    {
+      "locale": "da_DK",
+      "slug": "da",
+      "currency": "DKK",
+      "decimals": 2,
+      "minor": 1234567,
+      "decimal": "12345.67",
+      "presentation": "all_inclusive",
+      "expected": "12.345,67 kr."
+    },
+    {
+      "locale": "da_DK",
+      "slug": "da",
+      "currency": "DKK",
+      "decimals": 2,
+      "minor": 1234567,
+      "decimal": "12345.67",
+      "presentation": "us_tax_breakdown",
+      "expected": "12.345,67 kr."
+    },
+    {
+      "locale": "de_CH",
+      "slug": "de-ch",
+      "currency": "CHF",
+      "decimals": 2,
+      "minor": 1234567,
+      "decimal": "12345.67",
+      "presentation": "net_plus_vat",
+      "expected": "CHF 12’345.67"
+    },
+    {
+      "locale": "de_CH",
+      "slug": "de-ch",
+      "currency": "CHF",
+      "decimals": 2,
+      "minor": 1234567,
+      "decimal": "12345.67",
+      "presentation": "all_inclusive",
+      "expected": "CHF 12’345.67"
+    },
+    {
+      "locale": "de_CH",
+      "slug": "de-ch",
+      "currency": "CHF",
+      "decimals": 2,
+      "minor": 1234567,
+      "decimal": "12345.67",
+      "presentation": "us_tax_breakdown",
+      "expected": "CHF 12’345.67"
+    },
+    {
+      "locale": "nb_NO",
+      "slug": "nb-no",
+      "currency": "NOK",
+      "decimals": 2,
+      "minor": 1234567,
+      "decimal": "12345.67",
+      "presentation": "net_plus_vat",
+      "expected": "12 345,67 kr"
+    },
+    {
+      "locale": "nb_NO",
+      "slug": "nb-no",
+      "currency": "NOK",
+      "decimals": 2,
+      "minor": 1234567,
+      "decimal": "12345.67",
+      "presentation": "all_inclusive",
+      "expected": "12 345,67 kr"
+    },
+    {
+      "locale": "nb_NO",
+      "slug": "nb-no",
+      "currency": "NOK",
+      "decimals": 2,
+      "minor": 1234567,
+      "decimal": "12345.67",
+      "presentation": "us_tax_breakdown",
+      "expected": "12 345,67 kr"
+    }
+  ]
+}
