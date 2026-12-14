@@ -1,0 +1,2583 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: theme2exsel 1.2.0-dev\n"
+"POT-Creation-Date: 2026-10-10 00:00+0000\n"
+"PO-Revision-Date: 2026-10-27 00:00+0000\n"
+"Last-Translator: Machine drafts, native review pending: RunPod Ollama draft history for rows present before 2026-10-27; agent:claude I008 machine drafts for the 19 rows whose origin comment is agent:claude/machine_draft/native_review_pending/I008/2026-10-27\n"
+"Language-Team: sl_SI native review pending\n"
+"Language: sl_SI\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n % 100 == 1 ? 1 : n % 100 == 2 ? 2 : n % 100 == 3 || n % 100 == 4 ? 3 : 0);\n"
+"X-Draft-Provenance: I008 2026-10-27: 19 entries appended by agent:claude as machine_draft; no native, legal, launch or production approval\n"
+"X-Generator: scripts/localisation/locale_pipeline.py\n"
+"X-Owner-Approval: 2026-09-26 machine wording applies only to rows present before 2026-10-27; the 19 agent:claude I008 rows of 2026-10-27 are not owner-approved; native review pending\n"
+"X-Register: formal (vi)\n"
+"X-Review-State: machine_draft_owner_approved_soft=12_blocked=0\n"
+"X-Soft-Count-Scope: owner_approved_soft counts the offline soft-warning pass mode. It includes 0 new agent:claude I008 entries that carry no owner approval.\n"
+
+# origin: existing_pack
+#: 404.php:15 inc/template-tags.php:370
+msgid "Page not found"
+msgstr "Stran ne najdem"
+
+# origin: existing_pack
+#: 404.php:16
+msgid "That address does not lead to a page on this store. Search the catalogue, start from a department, or ask a person."
+msgstr "Ta naslov ne vodi na stran na tej spletni trgovini. Poiščite v katalogu, začnite z oddelkom ali se obrnite na osebo."
+
+# origin: existing_pack
+#: 404.php:16
+msgid "That address does not lead to a page on this store. Search the catalogue or start from a department."
+msgstr "Ta naslov ne vodi na stran na tej spletni trgovini. Poiščite v katalogu ali začnite z oddelkom."
+
+# origin: existing_pack
+#: 404.php:19
+msgid "Find what you were looking for"
+msgstr "Poiščite, kar ste iskali"
+
+# origin: existing_pack
+#: 404.php:21
+msgid "Search the catalogue"
+msgstr "Poiščite v katalogu"
+
+# origin: existing_pack
+#: 404.php:24 search.php:216
+msgid "Largest departments by item count"
+msgstr "Največji oddelki po številu izdelkov"
+
+# origin: existing_pack
+#: 404.php:30 inc/assistant.php:49 inc/home.php:252
+msgid "Question from the website"
+msgstr "Vprašanje s spletne strani"
+
+# origin: existing_pack
+#: 404.php:32 404.php:32 inc/assistant.php:41 inc/home.php:254 inc/product.php:196 search.php:170
+msgid "Ask a person"
+msgstr "Vprašajte osebo"
+
+# origin: existing_pack
+#: 404.php:32 search.php:170 search.php:228
+msgid "Tell us what you need; a person replies."
+msgstr "Povejte nam, kaj potrebujete; oseba vam bo odgovorila."
+
+# origin: existing_pack
+#: front-page.php:69
+msgid "Shop by brand"
+msgstr "Nakupujte po blagovni znamki"
+
+# origin: existing_pack
+#: front-page.php:73
+msgid "See all departments"
+msgstr "Poglejte vse oddelke"
+
+# origin: existing_pack
+#: front-page.php:87 inc/customizer.php:118 inc/locale-home.php:21 inc/locale-home.php:37
+msgid "Shop by department"
+msgstr "Nakupujte po oddelkih"
+
+# origin: existing_pack
+#: header.php:19
+msgid "Skip to product"
+msgstr "Preskoči na izdelek"
+
+# origin: existing_pack
+#: header.php:19
+msgid "Skip to main content"
+msgstr "Preskočite na glavno vsebino"
+
+# origin: existing_pack
+#: inc/assistant.php:146 inc/home.php:222 inc/locale-home.php:13 inc/locale-home.php:49 inc/template-tags.php:253 inc/template-tags.php:786
+msgid "Find a product"
+msgstr "Poišči izdelek"
+
+# origin: existing_pack
+#: inc/assistant.php:147 inc/customizer.php:39 inc/home.php:223 inc/template-tags.php:456 inc/template-tags.php:779
+msgid "Delivery"
+msgstr "Dostava"
+
+# origin: existing_pack
+#: inc/assistant.php:148 inc/customizer.php:45 inc/home.php:224 inc/template-tags.php:205 inc/template-tags.php:809
+msgid "Returns"
+msgstr "Vračila"
+
+# origin: existing_pack
+#: inc/assistant.php:149 inc/customizer.php:69 inc/home.php:225
+msgid "Warranty"
+msgstr "Garancija"
+
+# origin: existing_pack
+#: inc/assistant.php:150 inc/home.php:226
+msgid "Getting a price"
+msgstr "Pridobivanje cene"
+
+# origin: existing_pack
+#: inc/assistant.php:151 inc/home.php:227
+msgid "Ordering as a business"
+msgstr "Naročanje kot podjetje"
+
+# origin: existing_pack
+#: inc/assistant.php:152 inc/home.php:251
+msgid "My quote list"
+msgstr "Moj seznam ponudb"
+
+# origin: existing_pack
+#. translators: %s: clause link
+#: inc/assistant.php:193 inc/template-tags.php:1119 inc/template-tags.php:1145 inc/template-tags.php:1154
+#, php-format
+msgid "Source: %s"
+msgstr "Vir: %s"
+
+# origin: existing_pack
+#: inc/assistant.php:210
+msgid "our contact page"
+msgstr "naša kontaktna stran"
+
+# origin: existing_pack
+#. translators: %s: the site name (Settings > General)
+#: inc/assistant.php:25
+#, php-format
+msgid "Help from %s — automated"
+msgstr "Pomagajte od %s — avtomatizirano"
+
+# origin: pod_machine_draft
+#. translators: %s: the site name (Settings > General)
+#: inc/assistant.php:26
+msgid "This is an automated helper; it answers from this page and our published terms. A person replies to anything it can't:"
+msgstr "To je avtomatski pomočnik; odgovarja s te strani in našimi objavljenimi pogoji. Osebna vam bo odgovorila na vse, česar ne more:"
+
+# origin: existing_pack
+#. translators: %s: the site name (Settings > General)
+#: inc/assistant.php:27
+msgid "Help"
+msgstr "Pomoc"
+
+# origin: existing_pack
+#: inc/assistant.php:28
+msgid "Close help"
+msgstr "Zapri pomoc"
+
+# origin: existing_pack
+#: inc/assistant.php:29
+msgid "Common questions"
+msgstr "Pogosta vprašanja"
+
+# origin: existing_pack
+#: inc/assistant.php:30
+msgid "Ask a question about this page"
+msgstr "Postavite vprašanje o tej strani"
+
+# origin: existing_pack
+#: inc/assistant.php:31
+msgid "Ask"
+msgstr "Vprašajte"
+
+# origin: existing_pack
+#: inc/assistant.php:32
+msgid "You asked"
+msgstr "Vprašali ste"
+
+# origin: pod_machine_draft
+#: inc/assistant.php:33
+msgid "Automated answer from this page"
+msgstr "Avtomatski odgovor s te strani"
+
+# origin: existing_pack
+#: inc/assistant.php:34
+msgid "Automated answer from our published terms"
+msgstr "Avtomatiziran odgovor iz naših objavljenih pogojev"
+
+# origin: existing_pack
+#: inc/assistant.php:35
+msgid "Automated answer"
+msgstr "Avtomatiziran odgovor"
+
+# origin: existing_pack
+#: inc/assistant.php:36
+msgid "Type what you are looking for: a product name, brand, part number or EAN."
+msgstr "Vnesite, kaj iščete: ime izdelka, blagovna znamka, številka dela ali EAN."
+
+# origin: existing_pack
+#: inc/assistant.php:37
+msgid "Matching products loaded on this page:"
+msgstr "Na tej strani so naloženi ujemajoči se izdelki:"
+
+# origin: existing_pack
+#: inc/assistant.php:38
+msgid "Matching departments on this page:"
+msgstr "Ujemajoči se oddelki na tej strani:"
+
+# origin: existing_pack
+#: inc/assistant.php:39
+msgid "Nothing loaded on this page matches that."
+msgstr "Na tej strani ni najdenih ujemajočih se rezultatov."
+
+# origin: existing_pack
+#: inc/assistant.php:40
+msgid "Search the whole catalogue for it"
+msgstr "Poiščite ga v celotnem katalogu"
+
+# origin: existing_pack
+#: inc/assistant.php:42
+msgid "Not what you needed? Ask a person"
+msgstr "Niste našli, kar ste iskali? Obrnite se na našo ekipo."
+
+# origin: pod_machine_draft
+#: inc/assistant.php:43
+msgid "I can't answer that from this page or our terms, and I won't guess. A person can: send us the question and we reply."
+msgstr "Na to vam ne morem odgovoriti s te strani ali iz naših pogojev in ne bom ugibal. Osebna lahko: nam pošlje vprašanje in vam odgovorimo."
+
+# origin: existing_pack
+#: inc/assistant.php:44
+msgid "Send your question to a person"
+msgstr "Pošljite svoje vprašanje naši ekipi"
+
+# origin: existing_pack
+#: inc/assistant.php:45
+msgid "Your quote list holds"
+msgstr "Vaš seznam ponudb vsebuje"
+
+# origin: existing_pack
+#: inc/assistant.php:46
+msgid "Your quote list is empty. Use Add to quote list on any product."
+msgstr "Vaš seznam ponudb je prazen. Uporabite Dodaj na seznam ponudb na katerem koli izdelku."
+
+# origin: existing_pack
+#: inc/assistant.php:47
+msgid "It is saved in this browser only."
+msgstr "Shranjeno je samo v tem brskalniku."
+
+# origin: existing_pack
+#: inc/assistant.php:48
+msgid "Open your quote list"
+msgstr "Odprite svoj seznam ponudb"
+
+# origin: existing_pack
+#: inc/assistant.php:50
+msgid "Ask a person instead"
+msgstr "Vprašajte našo ekipo"
+
+# origin: existing_pack
+#. translators: %s: number of items
+#: inc/catalogue-data.php:552 inc/catalogue-data.php:760
+#, php-format
+msgid "%s items for trade buyers"
+msgstr "%s artiklov za poslovne kupce"
+
+# origin: existing_pack
+#: inc/catalogue-data.php:555 inc/home.php:34
+msgid "Shop now"
+msgstr "Nakupujte zdaj"
+
+# origin: existing_pack
+#: inc/catalogue-data.php:555 inc/home.php:313 inc/template-tags.php:766
+msgid "Open a trade account"
+msgstr "Odprite trgovinski račun"
+
+# origin: existing_pack
+#. translators: %s: billing country name
+#: inc/checkout-fields.php:100
+#, php-format
+msgid "Enter a VAT number valid for %s: 8 to 15 letters and digits."
+msgstr "Vnesite davčno številko, veljavno za %s: 8 do 15 črk in številk."
+
+# origin: existing_pack
+#: inc/checkout-fields.php:120
+msgid "Purchase order number"
+msgstr "Številka naročilnice"
+
+# origin: existing_pack
+#: inc/checkout-fields.php:121
+msgid "Printed on our invoice so your accounts team can match it."
+msgstr "Natisnjeno na našem računu, da ga lahko vaša računovodska ekipa ujema."
+
+# origin: existing_pack
+#: inc/checkout-fields.php:130
+msgid "VAT number"
+msgstr "Davčna številka"
+
+# origin: existing_pack
+#: inc/checkout-fields.php:131
+msgid "With the country prefix, for example NL123456789B01."
+msgstr "Z državno kodo, na primer NL123456789B01."
+
+# origin: pod_machine_draft
+#: inc/checkout-fields.php:163
+msgid "This VAT number could not be confirmed with the EU VAT register (VIES). Check it, or leave the field empty and we will contact you."
+msgstr "Te številke DDV ni bilo mogoče potrditi v register DDV EU (VIES). Preverite jo ali pustite polje prazno in vas bomo kontaktirali."
+
+# origin: existing_pack
+#: inc/checkout-fields.php:169
+msgid "Use letters, numbers, spaces, dots, dashes and slashes only, up to 35 characters."
+msgstr "Uporabite samo črke, številke, presledke, pike, pomišljaje in poševnice, do 35 znakov."
+
+# origin: existing_pack
+#. translators: 1: billing country name, 2: format example such as NL123456789B01
+#: inc/checkout-fields.php:97
+#, php-format
+msgid "Enter a VAT number valid for %1$s, for example %2$s."
+msgstr "Vnesite davčno številko, veljavno za %1$s, na primer %2$s."
+
+# origin: existing_pack
+#: inc/customizer.php:109
+msgid "United Kingdom"
+msgstr "Združeno kraljestvo"
+
+# origin: existing_pack
+#: inc/customizer.php:110
+msgid "United Kingdom, English"
+msgstr "Združeno kraljestvo, angleščina"
+
+# origin: pod_machine_draft
+#: inc/customizer.php:112
+msgid "Trade supply · UK"
+msgstr "Dobava za trgovino · Združeno kraljestvo"
+
+# origin: existing_pack
+#: inc/customizer.php:116
+msgid "Get to know us"
+msgstr "Spoznajte nas"
+
+# origin: existing_pack
+#: inc/customizer.php:117
+msgid "Trade with us"
+msgstr "Trgujte z nami"
+
+# origin: existing_pack
+#: inc/customizer.php:119
+msgid "Let us help you"
+msgstr "Pustite, da vam pomagamo"
+
+# origin: existing_pack
+#: inc/customizer.php:215
+msgid "theme2exsel shows prices only while WooCommerce calculates tax. Switch on WooCommerce > Settings > General > \"Enable tax rates and calculations\", then switch Show prices on. How each price is laid out (excluding VAT with VAT listed separately, one total price, or US sales tax) follows the destination and is set by the theme. Until then every page stays on price on enquiry."
+msgstr "Theme2exsel prikazuje cene, medtem ko WooCommerce izračunava davek. Vklopite WooCommerce > Nastavitve > Splošno > \"Omogoči davčne stopnje in izračune\", nato pa vklopite Pokaži cene. Način prikaza vsake cene (brez DDV z ločeno navedenim DDV, ena skupna cena ali ameriški davek na prodajo) je odvisen od cilja in ga določa tema. Do takrat ostanejo vse strani na ceni na zahtevo."
+
+# origin: existing_pack
+#: inc/customizer.php:224
+msgid "theme2exsel: prices are switched on, but no destination price presentation is available (the region layer is not active), so every page stays on price on enquiry and the basket, checkout and account pages are closed."
+msgstr "Theme2exsel: cene so vključene, vendar ni na voljo predstavitve cen za cilj (regijski sloj ni aktiven), zato vse strani ostanejo na ceni na zahtevo in so strani košarice, zaključka nakupa in računa zaprte."
+
+# origin: existing_pack
+#: inc/customizer.php:266
+msgid "theme2exsel: the basket, checkout and account pages are closed to shoppers (\"Basket unavailable until pricing is configured\"). Switch on WooCommerce > Settings > General > \"Enable tax rates and calculations\"."
+msgstr "Theme2exsel: strani košarice, zaključka nakupa in računa so zaprte za kupce (\"Košarica ni na voljo, dokler ni konfigurirano cenjenje\"). Vklopite WooCommerce > Nastavitve > Splošno > \"Omogoči davčne stopnje in izračune\"."
+
+# origin: existing_pack
+#: inc/customizer.php:27
+msgid "Pricing"
+msgstr "Cenik"
+
+# origin: existing_pack
+#: inc/customizer.php:28
+msgid "This page carries no price: trade terms are quoted per customer. A quoted price is exclusive of VAT, and VAT is charged on our VAT invoice."
+msgstr "Na tej strani ni cene: trgovinski pogoji so navedeni za vsakega posameznega kupca. Navedena cena je brez DDV, DDV pa se obračuna na našem računih."
+
+# origin: existing_pack
+#: inc/customizer.php:29
+msgid "Terms 9.3"
+msgstr "Pogoji 9.3"
+
+# origin: existing_pack
+#. translators: %s: minimum order quantity
+#: inc/customizer.php:33 inc/product.php:356
+msgid "Quantity"
+msgstr "Količina"
+
+# origin: existing_pack
+#: inc/customizer.php:34
+msgid "Single units welcome; any quantity quoted."
+msgstr "Dobrodošli tudi posamezni izdelki; navedena je količina."
+
+# origin: existing_pack
+#: inc/customizer.php:35
+msgid "Dropshipping page"
+msgstr "Stran dropshippinga"
+
+# origin: existing_pack
+#: inc/customizer.php:40
+msgid "To your address, or direct to your end customer. The contract forms when we email a Dispatch Confirmation - or, for goods sent straight to your customer, a Reservation Confirmation."
+msgstr "Na vaš naslov ali neposredno vašemu končnemu kupcu. Pogodba nastane, ko vam pošljemo potrditev o odpremi – ali, za blago, poslano neposredno vašemu kupcu, potrditev o rezervaciji."
+
+# origin: existing_pack
+#: inc/customizer.php:41
+msgid "Terms 5.4, 5.5 and 6.1"
+msgstr "Pogoji 5.4, 5.5 in 6.1"
+
+# origin: existing_pack
+#: inc/customizer.php:419 inc/template-tags.php:636 woocommerce/content-single-product.php:303
+msgid "This page carries no price: trade terms are quoted per customer."
+msgstr "Na tej strani ni cene: trgovinski pogoji so navedeni za vsakega posameznega kupca."
+
+# origin: existing_pack
+#: inc/customizer.php:420
+msgid "Trade terms are quoted per customer."
+msgstr "Trgovinski pogoji so navedeni za vsakega posameznega kupca."
+
+# origin: existing_pack
+#: inc/customizer.php:46
+msgid "Request a return within 14 days of delivery, by email, quoting the invoice number. Authorised hardware returns must be unused and complete in unopened original packaging, returned at your cost within 28 business days of authorisation."
+msgstr "Zahtevajte vračilo v 14 dneh od dostave, po e-pošti, z navedbo številke računa. Pooblaščen povratek strojne opreme mora biti nerabljen in popoln v neodprti originalni embalaži, vrnjen v 28 delovnih dneh od pooblastila na vaše stroške."
+
+# origin: existing_pack
+#: inc/customizer.php:47
+msgid "Returns policy and Terms 12"
+msgstr "Pravila vračila in pogoji 12"
+
+# origin: pod_machine_draft
+#: inc/customizer.php:502
+msgid "theme2exsel"
+msgstr "theme2exsel"
+
+# origin: existing_pack
+#: inc/customizer.php:503
+msgid "Store-wide options. Defaults are the certified theme2exsel values."
+msgstr "Možnosti za celotno trgovino. Privzete vrednosti so certificirane vrednosti theme2exsel."
+
+# origin: existing_pack
+#: inc/customizer.php:509
+msgid "Store and prices"
+msgstr "Trgovina in cene"
+
+# origin: existing_pack
+#: inc/customizer.php:51
+msgid "Cancellation"
+msgstr "Preklic"
+
+# origin: existing_pack
+#: inc/customizer.php:52
+msgid "An order cancelled after dispatch carries a restocking fee; the amount is set out in the terms."
+msgstr "Naročilo, preklicano po odpremi, ima strošek ponovnega polnjenja; znesek je naveden v pogojih."
+
+# origin: existing_pack
+#: inc/customizer.php:523
+msgid "Show prices"
+msgstr "Pokaži cene"
+
+# origin: existing_pack
+#: inc/customizer.php:524
+msgid "Off (default): every catalogue and product page says \"Price on enquiry\" and offers the quote list. On: the price in the presentation of the destination (excluding VAT with VAT listed separately for the United Kingdom and the Netherlands, one total price elsewhere, US sales tax for the United States), the add-to-basket form, and Product structured data with an offer. Needs WooCommerce tax calculation enabled and a destination price presentation; otherwise it stays off."
+msgstr "Izklopljeno (privzeto): vsaka stran kataloga in izdelka prikazuje \"Cena na zahtevo\" in ponuja seznam ponudb. Vklopljeno: cena v predstavitvi cilja (brez DDV z ločeno navedenim DDV za Združeno kraljestvo in Nizozemsko, ena skupna cena drugod, ameriški davek na prodajo za Združene države), obrazec za dodajanje v košarico in strukturirani podatki o izdelku s ponudbo. Potrebuje omogočen izračun davka WooCommerce in predstavitveno ceno cilja; sicer ostane izklopljeno."
+
+# origin: existing_pack
+#: inc/customizer.php:529
+msgid "Contact page (a human route for questions when there is no enquiry email; none = no automated helper without an email)"
+msgstr "Kontaktna stran (pot za ljudi za vprašanja, ko ni e-poštnega naslova za povpraševanja; ni = ni avtomatskega pomočnika brez e-pošte)"
+
+# origin: existing_pack
+#: inc/customizer.php:53
+msgid "Terms 6"
+msgstr "Pogoji 6"
+
+# origin: existing_pack
+#: inc/customizer.php:530
+msgid "Deliver-to label (header)"
+msgstr "Označba za dostavo (naslov)"
+
+# origin: existing_pack
+#: inc/customizer.php:531
+msgid "Locale pills (footer, comma-separated)"
+msgstr "Jezikovne table (noge, ločene z vejico)"
+
+# origin: existing_pack
+#: inc/customizer.php:532
+msgid "Automated helper endpoint (same-origin path, empty = answers from the page only)"
+msgstr "Avtomatska končna točka za pomoč (pot istega izvora, prazno = odgovori samo s strani)"
+
+# origin: existing_pack
+#: inc/customizer.php:543
+msgid "Trade terms (nine rows)"
+msgstr "Trgovinski pogoji (devet vrstic)"
+
+# origin: existing_pack
+#: inc/customizer.php:545
+msgid "Shown in the footer, the buy box, the trade FAQ and the automated helper. Restate your published terms only; cite the clause."
+msgstr "Prikazano v nogi, nakupovalnem okvirju, pogostih vprašanjih o trgovanju in avtomatskem pomočniku. Ponovite samo svoje objavljene pogoje; navedite člen."
+
+# origin: existing_pack
+#. translators: 1: row number, 2: field name
+#: inc/customizer.php:565
+#, php-format
+msgid "Term %1$d: %2$s"
+msgstr "Člen %1$d: %2$s"
+
+# origin: existing_pack
+#: inc/customizer.php:57
+msgid "Resold goods"
+msgstr "Ponovno prodana blaga"
+
+# origin: existing_pack
+#: inc/customizer.php:575
+msgid "Home hero tiles (six)"
+msgstr "Hero ploščice na domači strani (šest)"
+
+# origin: existing_pack
+#: inc/customizer.php:577
+msgid "Leave a field empty to use the default: the six largest product categories that have a thumbnail, their item counts, links and product photos."
+msgstr "Pustite polje prazno, da uporabite privzeto vrednost: šest največjih kategorij izdelkov, ki imajo sličico, število izdelkov, povezave in fotografije izdelkov."
+
+# origin: existing_pack
+#: inc/customizer.php:58
+msgid "Once you have resold an item you cannot return it, unless it is found defective within 7 days of delivery."
+msgstr "Ko ste artikel ponovno prodali, ga ne morete vrniti, razen če je ugotovljena napaka v 7 dneh od dostave."
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:586
+#, php-format
+msgid "Tile %d title"
+msgstr "Naslov ploščice %d"
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:589
+#, php-format
+msgid "Tile %d line"
+msgstr "Vrstica ploščice %d"
+
+# origin: existing_pack
+#: inc/customizer.php:59
+msgid "Terms 12"
+msgstr "Pogoji 12"
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:592
+#, php-format
+msgid "Tile %d ground colour"
+msgstr "Barva talnega polja %d"
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:595
+#, php-format
+msgid "Tile %d link"
+msgstr "Povezava polja %d"
+
+# origin: existing_pack
+#. translators: 1: tile number, 2: image number
+#: inc/customizer.php:607
+#, php-format
+msgid "Tile %1$d image %2$d"
+msgstr "Slika polja %1$d %2$d"
+
+# origin: existing_pack
+#: inc/customizer.php:615
+msgid "Home answer card"
+msgstr "Odgovorna kartica na domači strani"
+
+# origin: existing_pack
+#: inc/customizer.php:617
+msgid "Kicker"
+msgstr "Naslov"
+
+# origin: existing_pack
+#: inc/customizer.php:618
+msgid "Heading (H1; empty = site name and tagline)"
+msgstr "Naslov (H1; prazen = ime spletnega mesta in geslo)"
+
+# origin: existing_pack
+#: inc/customizer.php:619
+msgid "Answer paragraph (empty = built from your largest departments)"
+msgstr "Odgovorni odstavek (prazen = zgrajen iz vaših največjih oddelkov)"
+
+# origin: existing_pack
+#: inc/customizer.php:620
+msgid "New-in rail length (4 to 24)"
+msgstr "Dolžina pasu novih izdelkov (4 do 24)"
+
+# origin: existing_pack
+#: inc/customizer.php:63
+msgid "Damage"
+msgstr "Poškodba"
+
+# origin: existing_pack
+#: inc/customizer.php:631
+msgid "Footer link columns"
+msgstr "Število stolpcev v nogovinu"
+
+# origin: existing_pack
+#: inc/customizer.php:633
+msgid "Each column shows the menu assigned to Footer column N; with no menu it lists the store pages that exist (shop, account, basket, privacy policy, terms)."
+msgstr "Vsak stolpec prikazuje meni, dodeljen stolpcu N v nogi; če ni dodeljenega menija, izpiše strani trgovine, ki obstajajo (trgovina, račun, košček, politika zasebnosti, pogoji)."
+
+# origin: existing_pack
+#: inc/customizer.php:64
+msgid "Report faulty, damaged or wrong items within 3 working days of receipt."
+msgstr "O napakah, poškodbah ali napačnih artiklih obvestite v 3 delovnih dneh od prejetja."
+
+# origin: existing_pack
+#. translators: %d: column number
+#: inc/customizer.php:640
+#, php-format
+msgid "Column %d heading"
+msgstr "Naslov stolpca %d"
+
+# origin: existing_pack
+#: inc/customizer.php:65 inc/template-tags.php:780 inc/template-tags.php:858
+msgid "Returns policy"
+msgstr "Pravila vračila"
+
+# origin: existing_pack
+#: inc/customizer.php:70
+msgid "We assign to you whatever guarantee or warranty rights we hold against the manufacturer. That transfers our rights; it does not add to them."
+msgstr "Mi vam dodelimo vse garancijske ali uveljavljene pravice, ki jih imamo mi proti proizvajalcu. To prenese naše pravice; ne dodaja pa jih."
+
+# origin: existing_pack
+#: inc/customizer.php:71
+msgid "Terms 10.1"
+msgstr "Pogoji 10.1"
+
+# origin: existing_pack
+#: inc/customizer.php:75
+msgid "Account"
+msgstr "Račun"
+
+# origin: existing_pack
+#: inc/customizer.php:76
+msgid "You must register an account and pass our credit checks before you can place an order; a credit account can be applied for and may be refused."
+msgstr "Pred oddajo naročila se morate registrirati in opraviti naše kreditne preglede; za kreditni račun se lahko zaprosi in zavrne."
+
+# origin: existing_pack
+#: inc/customizer.php:77
+msgid "Terms 4.1 and 9.8"
+msgstr "Pogoji 4.1 in 9.8"
+
+# origin: existing_pack
+#: inc/customizer.php:90
+msgid "Blue (white type)"
+msgstr "Modra (beli tipi)"
+
+# origin: existing_pack
+#: inc/customizer.php:91
+msgid "Orange (ink type)"
+msgstr "Oranžna (črnilni tipi)"
+
+# origin: existing_pack
+#: inc/customizer.php:92
+msgid "Purple (white type)"
+msgstr "Vijolična (beli tip)"
+
+# origin: existing_pack
+#: inc/customizer.php:93
+msgid "Lilac (ink type)"
+msgstr "Lila (črnilni tip)"
+
+# origin: existing_pack
+#: inc/customizer.php:94
+msgid "Lime (ink type)"
+msgstr "Limeta (črnilni tip)"
+
+# origin: existing_pack
+#: inc/customizer.php:95
+msgid "Ink (white type)"
+msgstr "Črnilo (beli tip)"
+
+# origin: existing_pack
+#: inc/dmcc.php:151
+msgid "excl. VAT"
+msgstr "brez DDV"
+
+# origin: existing_pack
+#: inc/dmcc.php:157 inc/price-presentation.php:654 inc/price-presentation.php:657
+msgid "plus applicable sales tax"
+msgstr "plus davek na dodano vrednost"
+
+# origin: existing_pack
+#: inc/dmcc.php:373
+msgid "Trade catalogue"
+msgstr "Trgovski katalog"
+
+# origin: existing_pack
+#. translators: %d: product ID
+#: inc/dmcc.php:414
+#, php-format
+msgid "Product %d"
+msgstr "Izdelek %d"
+
+# origin: existing_pack
+#: inc/enqueue.php:100
+msgid "Quantity must be a whole number from 1 to 999."
+msgstr "Količina mora biti celo število od 1 do 999."
+
+# origin: existing_pack
+#: inc/enqueue.php:101
+msgid "Could not save in this browser (storage blocked). Use \"Ask a question\" instead."
+msgstr "Ni bilo mogoče shraniti v tem brskalniku (blokirano shranjevanje). Uporabite \"Postavite vprašanje\" namesto tega."
+
+# origin: existing_pack
+#: inc/enqueue.php:102
+#, php-format
+msgid "Removed %s."
+msgstr "Odstranjeno %s."
+
+# origin: existing_pack
+#: inc/enqueue.php:103
+#, php-format
+msgid "%d items left."
+msgstr "%d artikel ostal."
+
+# origin: existing_pack
+#: inc/enqueue.php:104
+#, php-format
+msgid "Quantity for %1$s set to %2$d."
+msgstr "Količina za %1$s je nastavljena na %2$d."
+
+# origin: existing_pack
+#: inc/enqueue.php:105
+msgid "Remove"
+msgstr "Odstrani"
+
+# origin: existing_pack
+#: inc/enqueue.php:106
+#, php-format
+msgid "Quantity for %s"
+msgstr "Količina za %s"
+
+# origin: existing_pack
+#: inc/enqueue.php:107
+#, php-format
+msgid "Quote request (%d items)"
+msgstr "Zahteva za ponudbo (%d artiklov)"
+
+# origin: existing_pack
+#. translators: %d: number of lines
+#: inc/enqueue.php:108 page-cart.php:56
+msgid "Please quote trade pricing, availability and lead time."
+msgstr "Prosimo, navedite cene za trgovino, razpoložljivost in dobavni rok."
+
+# origin: existing_pack
+#. translators: %d: number of lines
+#: inc/enqueue.php:109 page-cart.php:57
+msgid ""
+"Company:\n"
+"Contact name:\n"
+"Delivery postcode:\n"
+"VAT number:\n"
+"Needed by:"
+msgstr ""
+"Podjetje:\n"
+"Kontaktna oseba:\n"
+"Poštna številka dostave:\n"
+"Številka DDV:\n"
+"Potrebno do:"
+
+# origin: existing_pack
+#: inc/enqueue.php:110
+#, php-format
+msgid "Loading page %1$d of %2$d..."
+msgstr "Nalagam stran %1$d od %2$d..."
+
+# origin: existing_pack
+#: inc/enqueue.php:111
+#, php-format
+msgid "Showing page %1$d of %2$d."
+msgstr "Prikazujem stran %1$d od %2$d."
+
+# origin: existing_pack
+#: inc/enqueue.php:112
+msgid "Could not load the next page. Use the button or the page links below."
+msgstr "Ni bilo mogoče naložiti naslednje strani. Uporabite gumb ali povezave na strani spodaj."
+
+# origin: existing_pack
+#: inc/enqueue.php:113 inc/template-tags.php:600
+msgid "You have reached the end of the list."
+msgstr "Dosegli ste konec seznama."
+
+# origin: existing_pack
+#: inc/enqueue.php:114
+#, php-format
+msgid "%1$d of %2$d loaded results match your filters."
+msgstr "%1$d od %2$d naloženih rezultatov ustreza vašim filtrom."
+
+# origin: existing_pack
+#: inc/enqueue.php:115
+#, php-format
+msgid "%1$d of %2$d rows match"
+msgstr "%1$d od %2$d vrstic se ujema"
+
+# origin: existing_pack
+#: inc/enqueue.php:116
+#, php-format
+msgid "%d answers on this page"
+msgstr "%d odgovorov na tej strani"
+
+# origin: existing_pack
+#: inc/enqueue.php:117
+msgid "Reference copied."
+msgstr "Referenca je kopirana."
+
+# origin: existing_pack
+#: inc/enqueue.php:118
+msgid "Reference selected - press Ctrl+C (Cmd+C on a Mac) to copy it."
+msgstr "Referenca je izbrana – pritisnite Ctrl+C (Cmd+C na Macu), da jo kopirate."
+
+# origin: existing_pack
+#: inc/enqueue.php:120
+msgid "Nothing on this page answers that. The closest facts we hold are below - send us the question and we will answer it."
+msgstr "Na tej strani ni odgovora na to vprašanje. Najbližji podatki, ki jih imamo, so spodaj – pošljite nam vprašanje in odgovorili vam bomo."
+
+# origin: existing_pack
+#: inc/enqueue.php:120
+msgid "Nothing on this page answers that. The closest facts we hold are below."
+msgstr "Na tej strani ni odgovora na to vprašanje. Najbližji podatki, ki jih imamo, so spodaj."
+
+# origin: existing_pack
+#: inc/enqueue.php:121
+msgid "Nothing on this page answers that - send it to us below and we will."
+msgstr "Na tej strani ni odgovora na to vprašanje – pošljite ga nam spodaj, odgovorili vam bomo."
+
+# origin: existing_pack
+#: inc/enqueue.php:121
+msgid "Nothing on this page answers that."
+msgstr "Na tej strani ni odgovora na to vprašanje."
+
+# origin: existing_pack
+#: inc/enqueue.php:122 inc/home.php:45
+msgid "Pause slideshow"
+msgstr "Zaustavite predstavitveno vrstico"
+
+# origin: pod_machine_draft
+#: inc/enqueue.php:123
+msgid "Play slideshow"
+msgstr "Predvajaj predstavitveno diaprojekcijo"
+
+# origin: existing_pack
+#: inc/enqueue.php:124
+msgid "Continue with your quote list"
+msgstr "Nadaljujte s seznamom ponudb"
+
+# origin: existing_pack
+#: inc/enqueue.php:125
+#, php-format
+msgid "Open your quote list (%d)"
+msgstr "Odprite svoj seznam ponudb (%d)"
+
+# origin: existing_pack
+#: inc/enqueue.php:126
+#, php-format
+msgid "Qty %d"
+msgstr "Količina %d"
+
+# origin: pod_machine_draft
+#: inc/enqueue.php:127
+#, php-format
+msgid "%1$d of %2$d loaded results contain those words. Press Refine to search the whole catalogue."
+msgstr "%1$d od %2$d naloženih rezultatov vsebuje te besede. Pritisnite Izboljšaj, da preiščete celoten katalog."
+
+# origin: existing_pack
+#: inc/enqueue.php:97
+msgid "Added to your quote list"
+msgstr "Dodano na seznam ponudb"
+
+# origin: existing_pack
+#: inc/enqueue.php:98
+#, php-format
+msgid "Added %d to your quote list."
+msgstr "Dodano %d na seznam ponudb."
+
+# origin: existing_pack
+#: inc/enqueue.php:99
+#, php-format
+msgid "Your quote list already holds %d of this item; the maximum per line is 999."
+msgstr "Vaš seznam ponudb že vsebuje %d tega artikla; največ na vrstici je 999."
+
+# origin: existing_pack
+#: inc/home.php:143 inc/template-tags.php:805
+msgid "Start a quote list"
+msgstr "Začnite seznam ponudb"
+
+# origin: existing_pack
+#: inc/home.php:147 inc/home.php:245 inc/locale-home.php:16 inc/locale-home.php:22 inc/locale-home.php:50 inc/template-tags.php:254
+msgid "How trade buying works"
+msgstr "Kako deluje trgovsko nakupovanje"
+
+# origin: existing_pack
+#: inc/home.php:174 inc/home.php:298
+msgid "New in"
+msgstr "Novo v ponudbi"
+
+# origin: existing_pack
+#: inc/home.php:175
+msgid "See all new in"
+msgstr "Poglejte vse novosti"
+
+# origin: existing_pack
+#. translators: 1: number of items, 2: department
+#: inc/home.php:197
+#, php-format
+msgid "%1$s items in %2$s"
+msgstr "%1$s artiklov v %2$s"
+
+# origin: existing_pack
+#. translators: 1: number of items, 2: department
+#: inc/home.php:199
+msgid "and"
+msgstr "in"
+
+# origin: existing_pack
+#: inc/home.php:205
+msgid "Prices excl. VAT; VAT shown separately at checkout. Add to your basket, or build a quote list and we reply with trade terms."
+msgstr "Cene brez DDV; DDV je prikazan ločeno ob zaključku nakupa. Dodajte v košarico ali sestavite seznam ponudb in odgovorili vam bomo s trgovinskimi pogoji."
+
+# origin: existing_pack
+#: inc/home.php:208
+msgid "Sales tax calculated at checkout. Add to your basket, or build a quote list and we reply with trade terms."
+msgstr "Davek na prodajo se izračuna ob zaključku nakupa. Dodajte v košarico ali sestavite seznam ponudb in odgovorili vam bomo s trgovinskimi pogoji."
+
+# origin: existing_pack
+#: inc/home.php:211
+msgid "Total prices shown. Add to your basket, or build a quote list and we reply with trade terms."
+msgstr "Prikazane so skupne cene. Dodajte v košarico ali sestavite seznam ponudb in odgovorili vam bomo s trgovinskimi pogoji."
+
+# origin: existing_pack
+#: inc/home.php:214 inc/locale-home.php:48
+msgid "Price on enquiry, single units welcome: build a quote list and we reply with trade pricing."
+msgstr "Cena na zahtevo, posamezni izdelki so dobrodošli: sestavite seznam ponudb in odgovorili vam bomo s trgovinskimi cenami."
+
+# origin: existing_pack
+#. translators: 1: site name, 2: department list, 3: closing sentence
+#: inc/home.php:217
+#, php-format
+msgid "%1$s supplies UK trade buyers: %2$s. %3$s"
+msgstr "%1$s oskrbuje britanske trgovinske kupce: %2$s. %3$s"
+
+# origin: existing_pack
+#. translators: %s: department
+#: inc/home.php:241
+#, php-format
+msgid "Browse %s"
+msgstr "Brskajte po %s"
+
+# origin: existing_pack
+#: inc/home.php:247 inc/locale-home.php:51
+msgid "How can we help?"
+msgstr "Kako vam lahko pomagamo?"
+
+# origin: existing_pack
+#: inc/home.php:247
+msgid "Answers come from our published terms; a person replies to anything else."
+msgstr "Odgovori izhajajo iz naših objavljenih pogojev; oseba odgovori na vse ostalo."
+
+# origin: existing_pack
+#: inc/home.php:247
+msgid "Answers come from our published terms."
+msgstr "Odgovori izhajajo iz naših objavljenih pogojev."
+
+# origin: existing_pack
+#. translators: 1: slide number, 2: slide count, 3: title
+#: inc/home.php:25
+#, php-format
+msgid "Show slide %1$d of %2$d: %3$s"
+msgstr "Pokaži sliko %1$d od %2$d: %3$s"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: inc/home.php:252 search.php:166 search.php:224 template-parts/product-listing.php:113
+msgid "Page:"
+msgstr "Stran:"
+
+# origin: existing_pack
+#: inc/home.php:289 inc/price-presentation.php:699 inc/product.php:350 inc/template-tags.php:477 inc/template-tags.php:805
+msgid "Price on enquiry"
+msgstr "Cena na zahtevo"
+
+# origin: existing_pack
+#: inc/home.php:296
+msgid "Recently added products, newest first."
+msgstr "Nedavno dodani izdelki, najnovejši prvi."
+
+# origin: existing_pack
+#: inc/home.php:297
+msgid "Recently added products, newest first. Every item is priced on enquiry."
+msgstr "Nedavno dodani izdelki, najnovejši prvi. Vsak izdelek je ocenjen na zahtevo."
+
+# origin: existing_pack
+#: inc/home.php:299
+msgid "Scroll left"
+msgstr "Pomaknite se v levo"
+
+# origin: existing_pack
+#: inc/home.php:300
+msgid "Scroll right"
+msgstr "Pomaknite se v desno"
+
+# origin: existing_pack
+#: inc/home.php:313 inc/locale-home.php:15 inc/locale-home.php:23 inc/template-tags.php:263 inc/template-tags.php:282 inc/template-tags.php:807
+msgid "Trade account"
+msgstr "Trgovinski račun"
+
+# origin: existing_pack
+#: inc/home.php:313
+msgid "Sign in for your saved quotes, orders and trade terms"
+msgstr "Prijava za shranjene ponudbe, naročila in trgovinske pogoje"
+
+# origin: existing_pack
+#: inc/home.php:313 inc/template-tags.php:767
+msgid "Sign in"
+msgstr "Prijava"
+
+# origin: existing_pack
+#: inc/home.php:313
+msgid "New customer?"
+msgstr "Nova stranka?"
+
+# origin: existing_pack
+#. translators: 1: slide number, 2: slide count, 3: title
+#: inc/home.php:40
+#, php-format
+msgid "%1$d of %2$d: %3$s"
+msgstr "%1$d od %2$d: %3$s"
+
+# origin: existing_pack
+#. translators: 1: slide number, 2: slide count, 3: title
+#: inc/home.php:41
+msgid "slide"
+msgstr "slajd"
+
+# origin: existing_pack
+#: inc/home.php:44
+msgid "carousel"
+msgstr "karusel"
+
+# origin: existing_pack
+#: inc/home.php:44 inc/locale-home.php:28
+msgid "Featured departments"
+msgstr "Izbrane kategorije"
+
+# origin: existing_pack
+#: inc/home.php:47
+msgid "Choose a slide"
+msgstr "Izberite slajd"
+
+# origin: existing_pack
+#: inc/home.php:48
+msgid "Previous slide"
+msgstr "Prejšnji slajd"
+
+# origin: existing_pack
+#: inc/home.php:49
+msgid "Next slide"
+msgstr "Naslednji slajd"
+
+# origin: existing_pack
+#. translators: %s: card title
+#: inc/home.php:66 inc/home.php:84 inc/locale-home.php:31
+msgid "See more"
+msgstr "Poglej več"
+
+# origin: existing_pack
+#. translators: %s: number of items
+#: inc/home.php:78
+#, php-format
+msgid "%s items"
+msgstr "%s artiklov"
+
+# origin: existing_pack
+#. translators: %s: card title
+#: inc/home.php:86
+#, php-format
+msgid "in %s"
+msgstr "v %s"
+
+# origin: existing_pack
+#: inc/locale-home.php:14 inc/template-tags.php:768 inc/template-tags.php:806 inc/template-tags.php:901 woocommerce/content-single-product.php:234
+msgid "Request a quote"
+msgstr "Zahtevajte ponudbo"
+
+# origin: existing_pack
+#: inc/locale-home.php:17 inc/locale-home.php:24 inc/locale-home.php:52 inc/template-tags.php:255 inc/template-tags.php:761
+msgid "About us"
+msgstr "O nas"
+
+# origin: existing_pack
+#: inc/locale-home.php:18 inc/locale-home.php:53 inc/template-tags.php:256 inc/template-tags.php:762
+msgid "Contact us"
+msgstr "Kontaktirajte nas"
+
+# origin: curated_payment_label
+#: inc/payment-presentation.php:14
+msgid "Payment"
+msgstr "Plačilo"
+
+# origin: pod_machine_draft
+#. translators: 1: lowest price, 2: highest price
+#: inc/price-presentation.php:611
+#, php-format
+msgid "%1$s – %2$s"
+msgstr "%1$s – %2$s"
+
+# origin: existing_pack
+#. translators: label after a single all-inclusive price; localise to the legal wording for the locale (for example "incl. VAT", "inkl. MwSt.", "TTC")
+#: inc/price-presentation.php:622
+msgid "total price"
+msgstr "skupna cena"
+
+# origin: existing_pack
+#. translators: %s: price excluding VAT
+#: inc/price-presentation.php:638
+#, php-format
+msgid "%s excl. VAT"
+msgstr "%s brez DDV"
+
+# origin: existing_pack
+#. translators: %s: VAT amount
+#: inc/price-presentation.php:642
+#, php-format
+msgid "VAT %s"
+msgstr "DDV %s"
+
+# origin: existing_pack
+#. translators: %s: price including VAT
+#: inc/price-presentation.php:645
+#, php-format
+msgid "Total incl. VAT %s"
+msgstr "Skupaj z DDV %s"
+
+# origin: existing_pack
+#. translators: %s: sales tax amount
+#: inc/price-presentation.php:660
+#, php-format
+msgid "Sales tax %s"
+msgstr "Davek na prodajo %s"
+
+# origin: existing_pack
+#. translators: %s: total including sales tax
+#: inc/price-presentation.php:662
+#, php-format
+msgid "Total %s"
+msgstr "Skupaj %s"
+
+# origin: existing_pack
+#: inc/price-presentation.php:669
+msgid "Reverse charge: VAT is accounted for by the buyer."
+msgstr "Obračun DDV: DDV ga plača kupec."
+
+# origin: existing_pack
+#: inc/price-presentation.php:714
+msgid "Prices are shown excluding VAT, with the VAT amount listed separately."
+msgstr "Cene so prikazane brez DDV, znesek DDV pa je naveden ločeno."
+
+# origin: existing_pack
+#: inc/price-presentation.php:716
+msgid "Each price shown is the total price."
+msgstr "Vsaka prikazana cena je skupna cena."
+
+# origin: existing_pack
+#: inc/price-presentation.php:718
+msgid "Prices exclude applicable sales tax, which is shown before you pay."
+msgstr "Cene ne vključujejo veljavnega davka na prodajo, ki je prikazan pred plačilom."
+
+# origin: existing_pack
+#: inc/product.php:116
+msgid "Weight"
+msgstr "Teža"
+
+# origin: existing_pack
+#: inc/product.php:119
+msgid "Dimensions"
+msgstr "Dimenzije"
+
+# origin: existing_pack
+#: inc/product.php:122
+msgid "Product details"
+msgstr "Podrobnosti o izdelku"
+
+# origin: existing_pack
+#: inc/product.php:188
+msgid "Not answered here? Send us the question with the product reference attached and we will answer it with your quotation."
+msgstr "Nimate odgovora tukaj? Pošljite nam vprašanje s priloženo referenčno številko izdelka in odgovorili vam bomo z vašo ponudbo."
+
+# origin: existing_pack
+#: inc/product.php:189
+msgid "Email this question"
+msgstr "Pošljite to vprašanje po e-pošti"
+
+# origin: existing_pack
+#. translators: %s: the product reference (EAN or SKU), shown as copyable code
+#: inc/product.php:193
+#, php-format
+msgid "Ask a person on our contact page - quote the product reference %s in your message."
+msgstr "Vprašajte osebo na naši kontaktni strani – navedite referenčno številko izdelka %s v svojem sporočilu."
+
+# origin: existing_pack
+#. translators: %s: the product reference (EAN or SKU), shown as copyable code
+#: inc/product.php:194
+msgid "Copy reference"
+msgstr "Kopiraj referenco"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/product.php:214
+msgid "manufacturer specification"
+msgstr "specifikacija proizvajalca"
+
+# origin: existing_pack
+#. translators: 1: product name, 2: reference
+#: inc/product.php:333
+#, php-format
+msgid "Enquiry: %1$s (%2$s)"
+msgstr "Povpraševanje: %1$s (%2$s)"
+
+# origin: existing_pack
+#: inc/product.php:341
+msgid "Enquire about this product"
+msgstr "Povprašajte o tem izdelku"
+
+# origin: existing_pack
+#: inc/product.php:344 inc/template-tags.php:480 template-parts/product-listing.php:54
+msgid "In stock"
+msgstr "Na zalogi"
+
+# origin: existing_pack
+#: inc/product.php:344 inc/template-tags.php:481
+msgid "Availability on request"
+msgstr "Razpoložljivost na zahtevo"
+
+# origin: existing_pack
+#: inc/product.php:351
+msgid "Availability: confirmed on quotation"
+msgstr "Razpoložljivost: potrjena v ponudbi"
+
+# origin: existing_pack
+#. translators: %s: minimum order quantity
+#: inc/product.php:354
+#, php-format
+msgid "Minimum order: %s"
+msgstr "Minimalno naročilo: %s"
+
+# origin: existing_pack
+#: inc/product.php:361
+msgid "Ask a question"
+msgstr "Postavite vprašanje"
+
+# origin: existing_pack
+#. translators: %s: EAN or SKU
+#: inc/product.php:366
+#, php-format
+msgid "Enquiry reference: %s"
+msgstr "Referenčna številka povpraševanja: %s"
+
+# origin: pod_machine_draft
+#. translators: %s: EAN or SKU
+#: inc/product.php:368
+msgid "UK business supplier"
+msgstr "Dobavitelj za podjetja v Združenem kraljestvu"
+
+# origin: existing_pack
+#. translators: %s: EAN or SKU
+#: inc/product.php:368
+msgid "Manufacturer-supplied specifications"
+msgstr "Specifikacije, dobavljene s strani proizvajalca"
+
+# origin: existing_pack
+#: inc/product.php:370 inc/template-tags.php:828
+msgid "Buying as a business"
+msgstr "Nakup kot podjetje"
+
+# origin: existing_pack
+#: inc/product.php:388
+msgid "Quick actions"
+msgstr "Hitri ukrepi"
+
+# origin: existing_pack
+#. translators: 1: product name, 2: photo number, 3: photo count
+#: inc/product.php:39
+#, php-format
+msgid "%1$s, photo %2$d of %3$d"
+msgstr "%1$s, fotografija %2$d od %3$d"
+
+# origin: existing_pack
+#: inc/product.php:391
+msgid "Add to quote"
+msgstr "Dodaj na ponudbo"
+
+# origin: existing_pack
+#: inc/product.php:394
+msgid "Full-size product photo"
+msgstr "Celotna fotografija izdelka"
+
+# origin: existing_pack
+#: inc/product.php:395 inc/template-tags.php:903
+msgid "Close"
+msgstr "Zapri"
+
+# origin: existing_pack
+#: inc/product.php:397
+msgid "Previous photo"
+msgstr "Prejšnja fotografija"
+
+# origin: existing_pack
+#: inc/product.php:398
+msgid "Next photo"
+msgstr "Naslednja fotografija"
+
+# origin: existing_pack
+#. translators: %s: image description
+#: inc/product.php:65
+#, php-format
+msgid "Show: %s"
+msgstr "Pokaži: %s"
+
+# origin: existing_pack
+#: inc/product.php:70
+msgid "Product photos"
+msgstr "Fotografije izdelka"
+
+# origin: existing_pack
+#: inc/product.php:73
+msgid "Zoom: open full-size photo"
+msgstr "Povečava: odpri celotno fotografijo"
+
+# origin: existing_pack
+#: inc/product.php:73
+msgid "Zoom"
+msgstr "Povečava"
+
+# origin: existing_pack
+#: inc/quote.php:49
+msgid "Add to quote list"
+msgstr "Dodajte na seznam ponudb"
+
+# origin: existing_pack
+#. translators: 1: product name, 2: SKU suffix
+#: inc/quote.php:61
+#, php-format
+msgid "Quote request: %1$s%2$s"
+msgstr "Zahteva za ponudbo: %1$s%2$s"
+
+# origin: existing_pack
+#: inc/quote.php:66
+msgid "Ask for a quote"
+msgstr "Zaprosite za ponudbo"
+
+# origin: existing_pack
+#. translators: %s: product name
+#: inc/seo.php:117
+#, php-format
+msgid "%s: specifications, documents and trade terms. Pricing on enquiry."
+msgstr "%s: specifikacije, dokumenti in trgovinski pogoji. Cene na zahtevo."
+
+# origin: existing_pack
+#. translators: 1: department, 2: site name
+#: inc/seo.php:124
+#, php-format
+msgid "%1$s at %2$s: browse by department or brand and build a quote list; we reply with trade pricing, availability and lead time."
+msgstr "%1$s na %2$s: brskajte po oddelkih ali blagovni znamki in sestavite seznam ponudb; odgovorili vam bomo s trgovinskimi cenami, razpoložljivostjo in dobavnim rokom."
+
+# origin: existing_pack
+#. translators: 1: department, 2: site name
+#: inc/seo.php:124 inc/template-tags.php:336 inc/template-tags.php:1053 template-parts/product-listing.php:15
+msgid "This department"
+msgstr "Ta oddelek"
+
+# origin: existing_pack
+#: inc/setup.php:62
+msgid "Department strip (under the header belt)"
+msgstr "Pas oddelka (pod pasom glave)"
+
+# origin: existing_pack
+#: inc/setup.php:63
+msgid "Footer column 1"
+msgstr "Prvi stolpec noge"
+
+# origin: existing_pack
+#: inc/setup.php:64
+msgid "Footer column 2"
+msgstr "Drugi stolpec noge"
+
+# origin: existing_pack
+#: inc/setup.php:65
+msgid "Footer column 3"
+msgstr "Tretji stolpec noge"
+
+# origin: existing_pack
+#: inc/setup.php:66
+msgid "Footer column 4"
+msgstr "Četrti stolpec noge"
+
+# origin: existing_pack
+#: inc/setup.php:79 woocommerce/content-single-product.php:270
+msgid "At a glance"
+msgstr "Na prvi pogled"
+
+# origin: existing_pack
+#: inc/setup.php:83 inc/setup.php:84 woocommerce/content-single-product.php:135
+msgid "Product information"
+msgstr "Informacije o izdelku"
+
+# origin: existing_pack
+#: inc/setup.php:92 inc/template-tags.php:871
+msgid "Footer"
+msgstr "Noga"
+
+# origin: existing_pack
+#: inc/template-tags.php:1024 inc/template-tags.php:1025 search.php:96 search.php:97
+msgid "Refine results"
+msgstr "Izboljšajte rezultate"
+
+# origin: existing_pack
+#: inc/template-tags.php:1026 search.php:99
+msgid "Department"
+msgstr "Oddelek"
+
+# origin: existing_pack
+#: inc/template-tags.php:1069 search.php:116
+msgid "Availability"
+msgstr "Razpoložljivost"
+
+# origin: existing_pack
+#: inc/template-tags.php:1070 search.php:117
+msgid "In stock now"
+msgstr "Na zalogi zdaj"
+
+# origin: existing_pack
+#: inc/template-tags.php:1073 search.php:119
+msgid "Filters narrow the results already loaded on this page; the links above open the full department lists."
+msgstr "Filtri že zožijo rezultate, naložene na tej strani; povezave zgoraj odprejo polne sezname oddelkov."
+
+# origin: existing_pack
+#: inc/template-tags.php:1085
+msgid "this product"
+msgstr "ta izdelek"
+
+# origin: existing_pack
+#. translators: %s: product or department
+#: inc/template-tags.php:1088
+#, php-format
+msgid "How do I get a price for %s?"
+msgstr "Kako dobim ceno za %s?"
+
+# origin: existing_pack
+#. translators: %s: product or department
+#: inc/template-tags.php:1089
+msgid "Can I order a single unit?"
+msgstr "Ali lahko naročim en sam kos?"
+
+# origin: existing_pack
+#. translators: %s: product or department
+#: inc/template-tags.php:1090
+msgid "Can you deliver direct to my customer?"
+msgstr "Ali lahko dostavite neposredno mojemu kupcu?"
+
+# origin: existing_pack
+#: inc/template-tags.php:1091
+msgid "How do I return an item?"
+msgstr "Kako lahko vrnem artikel?"
+
+# origin: existing_pack
+#: inc/template-tags.php:1092
+msgid "What warranty applies?"
+msgstr "Katera garancija velja?"
+
+# origin: existing_pack
+#: inc/template-tags.php:1093
+msgid "Do I need a trade account to order?"
+msgstr "Potrebujem trgovinski račun za naročilo?"
+
+# origin: existing_pack
+#: inc/template-tags.php:1133
+msgid "Who you are buying from"
+msgstr "Od katerega podjetja kupujete"
+
+# origin: existing_pack
+#. translators: 1: store name, 2: email link
+#: inc/template-tags.php:1136
+#, php-format
+msgid "You are buying from %1$s. Questions: %2$s."
+msgstr "Kupujete od %1$s. Vprašanja: %2$s."
+
+# origin: existing_pack
+#. translators: %s: store name
+#: inc/template-tags.php:1138
+#, php-format
+msgid "You are buying from %s."
+msgstr "Kupujete od %s."
+
+# origin: existing_pack
+#: inc/template-tags.php:1143
+msgid "VAT"
+msgstr "DDV"
+
+# origin: existing_pack
+#: inc/template-tags.php:1143
+msgid "VAT is shown on our VAT invoice."
+msgstr "DDV je prikazan na našem računih z DDV."
+
+# origin: existing_pack
+#. translators: %s: clause link
+#: inc/template-tags.php:1156 woocommerce/content-single-product.php:191
+msgid "Buying from us"
+msgstr "Nakupovanje pri nas"
+
+# origin: existing_pack
+#: inc/template-tags.php:1185
+msgid "This page shows no prices until pricing is configured for your destination."
+msgstr "Na tej strani se ne prikazujejo cene, dokler se ne konfigurira cena za vašo destinacijo."
+
+# origin: existing_pack
+#: inc/template-tags.php:1188
+msgid "Basket unavailable until pricing is configured"
+msgstr "Košček ni na voljo, dokler se ne konfigurira cena."
+
+# origin: existing_pack
+#: inc/template-tags.php:1192
+msgid "Prices, VAT and delivery come from the store at the moment this page is shown."
+msgstr "Cene, DDV in dostava izvirajo iz trgovine v trenutku, ko je ta stran prikazana."
+
+# origin: curated_footer_label
+#: inc/template-tags.php:179
+msgid "Legal information"
+msgstr "Pravne informacije"
+
+# origin: existing_pack
+#. translators: %s: customer's display name
+#: inc/template-tags.php:196
+#, php-format
+msgid "Hello, %s"
+msgstr "Dober dan, %s"
+
+# origin: existing_pack
+#. translators: %s: customer's display name
+#: inc/template-tags.php:197
+msgid "Hello, sign in"
+msgstr "Dober dan, prijavite se"
+
+# origin: existing_pack
+#: inc/template-tags.php:202
+msgid "Deliver to"
+msgstr "Dostava na"
+
+# origin: existing_pack
+#: inc/template-tags.php:204
+msgid "Account & Lists"
+msgstr "Račun in seznami"
+
+# origin: existing_pack
+#: inc/template-tags.php:205
+msgid "& Orders"
+msgstr "in naročila"
+
+# origin: existing_pack
+#: inc/template-tags.php:206
+msgid "Your"
+msgstr "Vaš"
+
+# origin: existing_pack
+#: inc/template-tags.php:206
+msgid "Quote list"
+msgstr "Seznam ponudb"
+
+# origin: existing_pack
+#: inc/template-tags.php:208 inc/template-tags.php:769
+msgid "Basket"
+msgstr "Košček"
+
+# origin: existing_pack
+#: inc/template-tags.php:211 template-parts/product-listing.php:52
+msgid "Departments"
+msgstr "Oddelki"
+
+# origin: existing_pack
+#: inc/template-tags.php:249
+msgid "All"
+msgstr "Vse"
+
+# origin: existing_pack
+#: inc/template-tags.php:306 inc/template-tags.php:307
+msgid "In this department"
+msgstr "V tem oddelku"
+
+# origin: existing_pack
+#: inc/template-tags.php:316
+msgid "Home"
+msgstr "Domov"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: inc/template-tags.php:323 search.php:65 search.php:185
+#, php-format
+msgid "Results for “%s”"
+msgstr "Rezultati za »%s«"
+
+# origin: existing_pack
+#: inc/template-tags.php:341 inc/template-tags.php:777 template-parts/product-listing.php:15
+msgid "All departments"
+msgstr "Vsi oddelki"
+
+# origin: existing_pack
+#: inc/template-tags.php:361
+msgid "Product"
+msgstr "Izdelek"
+
+# origin: existing_pack
+#: inc/template-tags.php:366 page.php:33 page.php:45
+msgid "Page"
+msgstr "Stran"
+
+# origin: existing_pack
+#: inc/template-tags.php:373 index.php:19
+msgid "Archive"
+msgstr "Arhiv"
+
+# origin: existing_pack
+#: inc/template-tags.php:393
+msgid "Breadcrumb"
+msgstr "Navigacijska pot"
+
+# origin: existing_pack
+#: inc/template-tags.php:443 inc/template-tags.php:1062 search.php:110
+msgid "Brand"
+msgstr "Blagovna znamka"
+
+# origin: existing_pack
+#: inc/template-tags.php:446
+msgid "MPN / SKU"
+msgstr "Številka dela / SKU"
+
+# origin: existing_pack
+#: inc/template-tags.php:449 woocommerce/content-single-product.php:260
+msgid "EAN"
+msgstr "EAN"
+
+# origin: existing_pack
+#: inc/template-tags.php:452
+msgid "Available"
+msgstr "Na voljo"
+
+# origin: existing_pack
+#: inc/template-tags.php:460
+msgid "Min. order"
+msgstr "Min. naročilo"
+
+# origin: existing_pack
+#: inc/template-tags.php:477
+msgid "Trade terms quoted per customer"
+msgstr "Trgovinski pogoji so navedeni za vsakega posameznega kupca"
+
+# origin: existing_pack
+#: inc/template-tags.php:484
+msgid "Add to basket"
+msgstr "Dodaj v košarico"
+
+# origin: existing_pack
+#: inc/template-tags.php:498
+msgid "Full specification"
+msgstr "Celotna specifikacija"
+
+# origin: existing_pack
+#: inc/template-tags.php:529
+msgid "Featured"
+msgstr "Izbrano"
+
+# origin: existing_pack
+#: inc/template-tags.php:530
+msgid "Newest first"
+msgstr "Najnovejšo najprej"
+
+# origin: existing_pack
+#: inc/template-tags.php:531
+msgid "Price: low to high"
+msgstr "Cena: od najnižje do najvišje"
+
+# origin: existing_pack
+#: inc/template-tags.php:532
+msgid "Price: high to low"
+msgstr "Cena: od najvišje do najnižje"
+
+# origin: existing_pack
+#: inc/template-tags.php:536
+msgid "Relevance"
+msgstr "Relevantnost"
+
+# origin: existing_pack
+#. translators: 1: first result number, 2: last result number, 3: total, 4: where
+#: inc/template-tags.php:545
+#, php-format
+msgid "%1$s of %2$s %3$s"
+msgstr "%1$s od %2$s %3$s"
+
+# origin: existing_pack
+#: inc/template-tags.php:549
+msgid "Sort by"
+msgstr "Razvrsti po"
+
+# origin: existing_pack
+#: inc/template-tags.php:557
+msgid "Go"
+msgstr "Naprej"
+
+# origin: existing_pack
+#: inc/template-tags.php:576 index.php:62
+msgid "Previous"
+msgstr "Prejšnji"
+
+# origin: existing_pack
+#: inc/template-tags.php:582 index.php:63
+msgid "Next"
+msgstr "Naslednji"
+
+# origin: existing_pack
+#. translators: 1: page number, 2: page count
+#: inc/template-tags.php:585
+#, php-format
+msgid "Page %1$s of %2$s"
+msgstr "Stran %1$s od %2$s"
+
+# origin: existing_pack
+#. translators: 1: page number, 2: page count
+#: inc/template-tags.php:586
+msgid "Pagination"
+msgstr "Paginacija"
+
+# origin: existing_pack
+#: inc/template-tags.php:606
+msgid "Load more"
+msgstr "Naloži več"
+
+# origin: existing_pack
+#: inc/template-tags.php:606
+msgid "results"
+msgstr "rezultatov"
+
+# origin: existing_pack
+#. translators: %s: date
+#: inc/template-tags.php:633 woocommerce/content-single-product.php:298
+#, php-format
+msgid "Page generated %s."
+msgstr "Stran je ustvarjena %s."
+
+# origin: existing_pack
+#. translators: %s: date
+#: inc/template-tags.php:634 woocommerce/content-single-product.php:300
+msgid "No ratings and no reviews of any kind are shown on this page."
+msgstr "Na tej strani ni ocen in pregledov."
+
+# origin: existing_pack
+#: inc/template-tags.php:638 woocommerce/content-single-product.php:292
+msgid "Data provenance."
+msgstr "Izvor podatkov."
+
+# origin: existing_pack
+#: inc/template-tags.php:666
+msgid "Product data from our catalogue."
+msgstr "Podatki o izdelku iz našega kataloga."
+
+# origin: existing_pack
+#. translators: %s: date
+#: inc/template-tags.php:669 woocommerce/content-single-product.php:295
+#, php-format
+msgid "Product data from our catalogue, last updated %s."
+msgstr "Podatki o izdelku iz našega kataloga, zadnjič posodobljeni %s."
+
+# origin: existing_pack
+#: inc/template-tags.php:755
+msgid "Quote request"
+msgstr "Zahteva za ponudbo"
+
+# origin: existing_pack
+#: inc/template-tags.php:757 inc/template-tags.php:758
+msgid "Automated help"
+msgstr "Samodejna pomoč"
+
+# origin: existing_pack
+#: inc/template-tags.php:763 inc/template-tags.php:808
+msgid "Dropshipping"
+msgstr "Dostava po naročilu"
+
+# origin: existing_pack
+#: inc/template-tags.php:781
+msgid "Your orders"
+msgstr "Vaša naročila"
+
+# origin: existing_pack
+#: inc/template-tags.php:782 inc/template-tags.php:893
+msgid "Your quote list"
+msgstr "Vaš seznam ponudb"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#. translators: %s: number of items in a department
+#: inc/template-tags.php:798
+#, php-format
+msgid "%s item"
+msgid_plural "%s items"
+msgstr[0] "%s artiklov"
+msgstr[1] "%s artikel"
+msgstr[2] "%s artikla"
+msgstr[3] "%s artikli"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:804
+msgid "Every department"
+msgstr "Vse kategorije"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:806
+msgid "Trade pricing by reply"
+msgstr "Poslovne cene v našem odgovoru"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:807
+msgid "Saved quotes and orders"
+msgstr "Shranjene ponudbe in naročila"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:808
+msgid "Delivered to your customer"
+msgstr "Dostavljeno vaši stranki"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:809
+msgid "Policy and process"
+msgstr "Pravilnik in postopek"
+
+# origin: existing_pack
+#: inc/template-tags.php:833
+msgid "Most stocked departments"
+msgstr "Oddelek z največjo zalogo"
+
+# origin: existing_pack
+#: inc/template-tags.php:856
+msgid "Terms & conditions"
+msgstr "Pogoji poslovanja"
+
+# origin: existing_pack
+#: inc/template-tags.php:857
+msgid "Privacy policy"
+msgstr "Politika zasebnosti"
+
+# origin: existing_pack
+#: inc/template-tags.php:870
+msgid "Back to top"
+msgstr "Nazaj na vrh"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:876
+msgid "Legal"
+msgstr "Pravne informacije"
+
+# origin: existing_pack
+#: inc/template-tags.php:895
+msgid "Nothing saved yet. Use \"Add to quote list\" on any product."
+msgstr "Ni še shranjeno. Uporabite \"Dodaj na seznam ponudb\" na katerem koli izdelku."
+
+# origin: existing_pack
+#: inc/template-tags.php:899
+msgid "Email this quote request"
+msgstr "Pošljite to zahtevo za ponudbo po e-pošti"
+
+# origin: existing_pack
+#. translators: %s: enquiry email address
+#: inc/template-tags.php:908
+#, php-format
+msgid "Saved in this browser only. The email goes to %s with your items listed; we reply with trade pricing and availability."
+msgstr "Shranjeno samo v tem brskalniku. E-pošta gre na %s z vašimi artikli; odgovorili vam bomo s trgovinskimi cenami in razpoložljivostjo."
+
+# origin: existing_pack
+#. translators: %s: enquiry email address
+#: inc/template-tags.php:910
+msgid "Saved in this browser only."
+msgstr "Shranjeno samo v tem brskalniku."
+
+# origin: existing_pack
+#: index.php:17
+msgid "Articles"
+msgstr "Članki"
+
+# origin: existing_pack
+#: index.php:21 index.php:45 search.php:135
+msgid "Article"
+msgstr "Članek"
+
+# origin: existing_pack
+#: index.php:46
+msgid "Published"
+msgstr "Objavljeno"
+
+# origin: existing_pack
+#: index.php:68
+msgid "Nothing is published here yet."
+msgstr "Tu še ni objavljeno nič."
+
+# origin: existing_pack
+#. translators: %s: customer's display name
+#: page-account.php:19
+#, php-format
+msgid "Signed in as %s. Orders, addresses and account details are on the tabs below."
+msgstr "Prijavljeni ste kot %s. Naročila, naslovi in podatki o računu so na zavihkih spodaj."
+
+# origin: existing_pack
+#: page-account.php:23
+msgid "Sign in, or register for a trade account, to see your orders, addresses and trade terms."
+msgstr "Prijava, ali registracija za trgovinski račun, da si ogledate naročila, naslove in trgovinske pogoje."
+
+# origin: existing_pack
+#: page-account.php:26
+msgid "Your trade account"
+msgstr "Vaš trgovinski račun"
+
+# origin: existing_pack
+#. translators: %d: number of items
+#: page-cart.php:18
+#, php-format
+msgid "Your basket holds %d item."
+msgid_plural "Your basket holds %d items."
+msgstr[0] "Vaš košček vsebuje %d izdelek."
+msgstr[1] "Vaš košček vsebuje %d izdelka."
+msgstr[2] "Vaš košček vsebuje %d izdelkov."
+msgstr[3] "Vaš košček vsebuje %d izdelkov."
+
+# origin: existing_pack
+#: page-cart.php:24
+msgid "Prices excl. VAT; VAT shown separately at checkout, and delivery is shown here before checkout."
+msgstr "Cene brez DDV; DDV je prikazan ločeno ob zaključku nakupa, dostava pa je prikazana tukaj pred zaključkom nakupa."
+
+# origin: existing_pack
+#: page-cart.php:27
+msgid "Sales tax calculated at checkout, and delivery is shown here before checkout."
+msgstr "Davek na prodajo se izračuna ob zaključku nakupa, dostava pa je prikazana tukaj pred zaključkom nakupa."
+
+# origin: existing_pack
+#: page-cart.php:30
+msgid "Total prices shown, and delivery is shown here before checkout."
+msgstr "Prikazane so skupne cene, dostava pa je prikazana tukaj pred zaključkom nakupa."
+
+# origin: existing_pack
+#: page-cart.php:33
+msgid "Delivery is shown here before checkout."
+msgstr "Dostava je prikazana tukaj pred zaključkom nakupa."
+
+# origin: existing_pack
+#: page-cart.php:37
+msgid "Your basket is empty. Add products from any department, or build a quote list instead."
+msgstr "Vaš košček je prazen. Dodajte izdelke iz katerega koli oddelka ali sestavite seznam ponudb."
+
+# origin: existing_pack
+#. translators: %d: number of lines
+#: page-cart.php:55
+#, php-format
+msgid "Quote request for basket (%d item)"
+msgid_plural "Quote request for basket (%d items)"
+msgstr[0] "Zahteva za ponudbo za košček (%d izdelek)"
+msgstr[1] "Zahteva za ponudbo za košček (%d izdelka)"
+msgstr[2] "Zahteva za ponudbo za košček (%d izdelkov)"
+msgstr[3] "Zahteva za ponudbo za košček (%d izdelkov)"
+
+# origin: existing_pack
+#: page-cart.php:59
+msgid "Request a quote for this basket"
+msgstr "Zahtevajte ponudbo za ta košček"
+
+# origin: existing_pack
+#: page-cart.php:59
+msgid "We reply by email with trade pricing, availability and lead time."
+msgstr "Odgovorimo vam po e-pošti s trgovinskimi cenami, razpoložljivostjo in dobavnim rokom."
+
+# origin: existing_pack
+#: page-cart.php:62
+msgid "Your basket"
+msgstr "Vaš košček"
+
+# origin: existing_pack
+#: page-checkout.php:20
+msgid "Your details, delivery and payment on one page. Prices excl. VAT; VAT shown separately at checkout, and the order total includes delivery."
+msgstr "Vaši podatki, dostava in plačilo na eni strani. Cene brez DDV; DDV je prikazan ločeno ob zaključku nakupa, skupni znesek naročila pa vključuje dostavo."
+
+# origin: existing_pack
+#: page-checkout.php:23
+msgid "Your details, delivery and payment on one page. Sales tax calculated at checkout, and the order total includes delivery."
+msgstr "Vaši podatki, dostava in plačilo na eni strani. Davek na prodajo se izračuna ob zaključku nakupa, skupni znesek naročila pa vključuje dostavo."
+
+# origin: existing_pack
+#: page-checkout.php:26
+msgid "Your details, delivery and payment on one page. Total prices shown, and the order total includes delivery."
+msgstr "Vaši podatki, dostava in plačilo na eni strani. Prikazane so skupne cene, skupni znesek naročila pa vključuje dostavo."
+
+# origin: existing_pack
+#: page-checkout.php:29
+msgid "Your details, delivery and payment on one page. The order total includes delivery."
+msgstr "Vaši podatki, dostava in plačilo na eni strani. Skupni znesek naročila vključuje dostavo."
+
+# origin: existing_pack
+#: page-checkout.php:32
+msgid "Checkout"
+msgstr "Zaključek nakupa"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:126
+#, php-format
+msgid "results for “%s”"
+msgstr "rezultati za “%s”"
+
+# origin: existing_pack
+#: search.php:147
+msgid "Didn’t find it?"
+msgstr "Niste našli?"
+
+# origin: pod_machine_draft
+#: search.php:148
+msgid "Narrow these results, browse the department, or ask a person."
+msgstr "Ožajte te rezultate, brskajte po oddelku ali se obrnite na osebo."
+
+# origin: pod_machine_draft
+#: search.php:148
+msgid "Narrow these results or browse the department."
+msgstr "Ožajte te rezultate ali brskajte po oddelku."
+
+# origin: existing_pack
+#: search.php:150
+msgid "Refine within these results"
+msgstr "Izboljšajte znotraj teh rezultatov."
+
+# origin: existing_pack
+#: search.php:151
+msgid "Add words to narrow these results"
+msgstr "Dodajte besede za ožitev teh rezultatov."
+
+# origin: existing_pack
+#: search.php:151
+msgid "Refine"
+msgstr "Izboljšajte."
+
+# origin: existing_pack
+#: search.php:156
+msgid "Browse the department"
+msgstr "Brskajte po oddelku."
+
+# origin: existing_pack
+#. translators: %s: department
+#: search.php:159
+#, php-format
+msgid "Browse all of %s"
+msgstr "Brskajte po vsem %s."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:166
+#, php-format
+msgid "I searched for “%s” and need help finding the right item."
+msgstr "Iskal/a sem “%s” in potrebujem pomoč pri iskanju pravega izdelka."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:174 search.php:232
+#, php-format
+msgid "Ask us about “%s”"
+msgstr "Vprašajte nas o “%s”."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:176 search.php:234 template-parts/product-listing.php:108
+msgid "Ask the automated helper"
+msgstr "Vprašajte avtomatiziranega pomočnika."
+
+# origin: existing_pack
+#. translators: 1: query, 2: site
+#: search.php:194
+#, php-format
+msgid "No products match “%1$s” at %2$s. Try different words or a department below, or ask a person: we reply."
+msgstr "Noben izdelek se ne ujema z “%1$s” na %2$s. Poskusite z drugačnimi besedami ali oddelkom spodaj ali vprašajte osebo: odgovorili vam bomo."
+
+# origin: existing_pack
+#. translators: 1: query, 2: site
+#: search.php:196
+#, php-format
+msgid "No products match “%1$s” at %2$s. Try different words or a department below."
+msgstr "Noben izdelek se ne ujema z “%1$s” na %2$s. Poskusite z drugačnimi besedami ali oddelkom spodaj."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:206
+#, php-format
+msgid "Nothing matched “%s”"
+msgstr "Nič se ni ujemalo z “%s”."
+
+# origin: existing_pack
+#: search.php:209
+msgid "Try different words, start from a department, or ask a person."
+msgstr "Poskusite z drugačnimi besedami, začnite z oddelkom ali vprašajte osebo."
+
+# origin: existing_pack
+#: search.php:209
+msgid "Try different words or start from a department."
+msgstr "Poskusite z drugačnimi besedami ali začnite z oddelkom."
+
+# origin: existing_pack
+#: search.php:211
+msgid "Search again"
+msgstr "Iščite znova."
+
+# origin: existing_pack
+#: search.php:212
+msgid "Try fewer or different words"
+msgstr "Poskusite z manj ali drugačnimi besedami."
+
+# origin: existing_pack
+#: search.php:212 searchform.php:37
+msgid "Search"
+msgstr "Išči."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:224
+#, php-format
+msgid "I searched for “%s” and could not find what I need."
+msgstr "Iskal/a sem “%s” in nisem našel/la, kar potrebujem."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:55 template-parts/product-listing.php:111
+#, php-format
+msgid "Product enquiry: %s"
+msgstr "Povpraševanje o izdelku: %s."
+
+# origin: existing_pack
+#. translators: 1: number of results, 2: query, 3: site
+#: search.php:71
+#, php-format
+msgid "%1$s result for “%2$s” at %3$s"
+msgid_plural "%1$s results for “%2$s” at %3$s"
+msgstr[0] "%1$s rezultat za “%2$s” na %3$s."
+msgstr[1] "%1$s rezultata za “%2$s” na %3$s."
+msgstr[2] "%1$s rezultati za “%2$s” na %3$s."
+msgstr[3] "%1$s rezultatov za “%2$s” na %3$s."
+
+# origin: existing_pack
+#. translators: %s: brand names
+#: search.php:74
+#, php-format
+msgid ", led by %s"
+msgstr ", ki ga vodi %s"
+
+# origin: existing_pack
+#: search.php:77
+msgid ". Add to your basket, or build a quote list and we reply with trade terms."
+msgstr ". Dodajte v košarico ali sestavite seznam ponudb in vam bomo odgovorili s trgovinskimi pogoji."
+
+# origin: existing_pack
+#: search.php:78
+msgid ". Pricing is on enquiry: add items to a quote list and we reply with trade pricing."
+msgstr ". Cene so na zahtevo: dodajte izdelke na seznam ponudb in vam bomo odgovorili s trgovinskimi cenami."
+
+# origin: existing_pack
+#: search.php:82 template-parts/product-listing.php:46
+msgid "Key facts"
+msgstr "Ključna dejstva"
+
+# origin: existing_pack
+#: search.php:83 search.php:123 search.php:201 template-parts/product-listing.php:62
+msgid "Results"
+msgstr "Rezultati"
+
+# origin: existing_pack
+#: search.php:85
+msgid "Brands on this page"
+msgstr "Blagovne znamke na tej strani"
+
+# origin: existing_pack
+#: search.php:88
+msgid "Departments on this page"
+msgstr "Oddelki na tej strani"
+
+# origin: existing_pack
+#: search.php:91
+msgid "In stock on this page"
+msgstr "Na zalogi na tej strani"
+
+# origin: existing_pack
+#. translators: %s: site host or name
+#: searchform.php:18
+#, php-format
+msgid "Search %s"
+msgstr "Išči %s"
+
+# origin: existing_pack
+#: searchform.php:24
+msgid "Search in department"
+msgstr "Išči v oddelku"
+
+# origin: existing_pack
+#: searchform.php:24
+msgid "All Departments"
+msgstr "Vsi oddelki"
+
+# origin: existing_pack
+#. Description of the theme
+#: style.css
+msgid "A trade-catalogue theme for WordPress and WooCommerce. The proven information architecture of a large marketplace - header belt with department search, department strip, list-row results with a refinement sidebar, a datasheet product page with a sticky buy box, card-row home page - rendered in its own teal and amber design system. Price on enquiry by default with a client-side quote list; prices rendered per destination (excluding VAT with VAT shown separately, one VAT-inclusive total, or plus applicable sales tax, depending on where the buyer is) and the WooCommerce basket when switched on. No sale flashes, was-prices, star ratings, reviews or best-seller badges, ever. A first-party automated helper answers from the page and your published terms. One JSON-LD graph per page, AI search crawlers allowed in robots.txt. Fonts, scripts and styles are all local: no third-party request at page load; manufacturer documents open on demand as plain links."
+msgstr "Trgovinska tema za WordPress in WooCommerce. Preizkušena informacijska arhitektura velikega trga – pas z oddelkom za iskanje, pas oddelkov, rezultati v vrstnem redu s stransko vrstico za izboljšave, stran s podatkovnim listom izdelka s stalnim poljem za nakup, domača stran v vrstnem redu kartic – upodobljena v lastnem dizajnu teal in jantar. Cene na zahtevo privzeto s seznamom ponudb na strani odjemalca; cene upodobljene glede na ciljno lokacijo (brez DDV z ločeno prikazanim DDV, en skupen znesek z DDV ali plus veljavni davek na prodajo, odvisno od lokacije kupca) in košarica WooCommerce, ko je vklopljena. Brez utripajočih popustov, prečrtanih cen, zvezdic, ocen ali značk za najbolj prodajane izdelke. Samodejni pomočnik prve stranke odgovarja s strani in objavljenimi pogoji. En graf JSON-LD na strani, dovoljeni iskalniki AI v robots.txt. Pisave, skripte in slogi so vsi lokalni: noben zunanji zahtev pri nalaganju strani; dokumenti proizvajalca se odprejo na zahtevo kot navadne povezave."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:103
+msgid "Open a department in the list on the left to see only that kind of product."
+msgstr "Odprite oddelek na seznamu na levi strani, da vidite samo to vrsto izdelka."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:105
+msgid "Check availability on each row: In stock, or Availability on request, with the delivery time where the store publishes it."
+msgstr "Preverite razpoložljivost v vsaki vrsti: Na zalogi ali Razpoložljivost na zahtevo, z dobavnim rokom, kjer ga trgovina objavi."
+
+# origin: existing_pack
+#. translators: %s: department
+#: template-parts/product-listing.php:113
+#, php-format
+msgid "I need help choosing from %s."
+msgstr "Potrebujem pomoč pri izbiri %s."
+
+# origin: existing_pack
+#. translators: %s: department
+#: template-parts/product-listing.php:129
+#, php-format
+msgid "Buying %s from us"
+msgstr "Nakup %s pri nas"
+
+# origin: existing_pack
+#. translators: 1: department, 2: site, 3: products, 4: brands
+#: template-parts/product-listing.php:25
+#, php-format
+msgid "%1$s at %2$s: %3$s products from %4$s brands"
+msgstr "%1$s pri %2$s: %3$s izdelkov od %4$s blagovnih znamk"
+
+# origin: existing_pack
+#. translators: 1: department, 2: site, 3: products
+#: template-parts/product-listing.php:28
+#, php-format
+msgid "%1$s at %2$s: %3$s products"
+msgstr "%1$s pri %2$s: %3$s izdelkov"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:31
+msgid ". Browse by department or brand, add to your basket, or build a quote list and we reply with trade terms."
+msgstr ". Brskajte po oddelkih ali blagovnih znamkah, dodajte v košarico ali sestavite seznam ponudb in vam bomo odgovorili s trgovinskimi pogoji."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:32
+msgid ", supplied to trade with pricing on enquiry. Browse by department or brand, add what you need to a quote list, and we reply with trade pricing, availability and lead time."
+msgstr ", dobavljen za trgovino s cenami na zahtevo. Brskajte po oddelkih ali blagovnih znamkah, dodajte, kar potrebujete, na seznam ponudb, in odgovorili vam bomo s trgovinskimi cenami, razpoložljivostjo in dobavnim rokom."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:47
+msgid "Products"
+msgstr "Izdelki"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:49
+msgid "Brands"
+msgstr "Blagovne znamke"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:56
+msgid "List updated"
+msgstr "Seznam je posodobljen"
+
+# origin: existing_pack
+#. translators: %s: department
+#: template-parts/product-listing.php:69
+#, php-format
+msgid "results in %s"
+msgstr "rezultatov v %s"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:85
+msgid "No products are listed in this department yet. Ask us: we source trade products on request."
+msgstr "V tem oddelku še ni navedenih izdelkov. Vprašajte nas: trgovske izdelke nabavljamo na zahtevo."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:90
+msgid "Need help choosing?"
+msgstr "Potrebujete pomoč pri izbiri?"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:91
+msgid "A short guide built only from the facts listed on this page."
+msgstr "Kratek vodič, sestavljen samo iz dejstev, navedenih na tej strani."
+
+# origin: existing_pack
+#. translators: %s: brand names
+#: template-parts/product-listing.php:98
+#, php-format
+msgid "Narrow by brand under Refine results: this page lists %s and others."
+msgstr "Ožajte po blagovni znamki pod Izboljšaj rezultate: na tej strani so navedeni %s in drugi."
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:106
+msgid "Your browser cannot play this file."
+msgstr "Vaš brskalnik ne podpira predvajanja datoteke."
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:106
+msgid "Open the video file directly"
+msgstr "Odprite videodatoteko neposredno"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:111 woocommerce/content-single-product.php:228
+msgid "Video"
+msgid_plural "Videos"
+msgstr[0] "Videoposnetki"
+msgstr[1] "Videoposnetek"
+msgstr[2] "Videoposnetka"
+msgstr[3] "Videoposnetki"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:113
+msgid "Played from the manufacturer’s own file, only when you press play. No caption track is supplied with it."
+msgstr "Predvaja se iz lastne datoteke proizvajalca, samo ko pritisnete predvajanje. Podnapisi niso priloženi."
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:115
+#, php-format
+msgid "%s’s own product video"
+msgstr "Lastni videoposnetek izdelka podjetja %s"
+
+# origin: existing_pack
+#. translators: %d: number of facts
+#: woocommerce/content-single-product.php:129
+#, php-format
+msgid "%d fact"
+msgid_plural "%d facts"
+msgstr[0] "%d dejstvo"
+msgstr[1] "%d dejstvi"
+msgstr[2] "%d dejstva"
+msgstr[3] "%d dejstev"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:132
+msgid "Filter specifications"
+msgstr "Filtriraj specifikacije"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:132
+msgid "e.g. weight, colour, warranty"
+msgstr "npr. teža, barva, garancija"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:137
+msgid "Specifications as listed in our catalogue. Rows naming a price, rating, review or rank are never shown."
+msgstr "Specifikacije, kot so navedene v našem katalogu. Vrstice, ki navajajo ceno, oceno, pregled ali lestvico, nikoli niso prikazane."
+
+# origin: existing_pack
+#. translators: 1: facts, 2: groups
+#: woocommerce/content-single-product.php:139
+#, php-format
+msgid "%1$d facts in %2$d groups"
+msgstr "%1$d dejstvo v %2$d skupinah"
+
+# origin: existing_pack
+#. translators: %s: document name
+#: woocommerce/content-single-product.php:151
+#, php-format
+msgid "Open %s in a new tab"
+msgstr "Odprite %s v novem zavihku"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:156
+msgid "opens the manufacturer’s site"
+msgstr "odpre spletno stran proizvajalca"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:161
+msgid "Product guides & documents"
+msgstr "Vodiči in dokumenti za izdelke"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:165
+msgid "Manufacturer documents · opens here, loaded only when you open it"
+msgstr "Dokumenti proizvajalca · odpre se tukaj, naloženi so samo, ko ga odprete"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:166
+msgid "Manufacturer documents · links to the manufacturer’s site"
+msgstr "Dokumenti proizvajalca · povezava na spletno stran proizvajalca"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:174
+msgid "What’s in the box"
+msgstr "Kaj je v paketu"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:174
+msgid "As listed by the manufacturer."
+msgstr "Kot je navedel proizvajalec."
+
+# origin: existing_pack
+#. translators: 1: product name, 2: reference
+#: woocommerce/content-single-product.php:180
+#, php-format
+msgid "Question: %1$s (%2$s)"
+msgstr "Vprašanje: %1$s (%2$s)"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:186
+msgid "About this product"
+msgstr "O tem izdelku"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:187
+msgid "Ask the automated helper about this product"
+msgstr "Vprašajte avtomatiziranega pomočnika o tem izdelku"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:188
+msgid "e.g. which interfaces, can you deliver to my customer"
+msgstr "npr. katere vmesnike, ali lahko dostavite mojemu kupcu"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:195
+msgid "Questions and answers"
+msgstr "Vprašanja in odgovori"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:198
+msgid "Product answers restate the manufacturer’s specification; trade answers restate our published terms and name the clause. We do not publish other customers’ questions or answers."
+msgstr "Odgovori o izdelku povzemajo specifikacijo proizvajalca; poslovni odgovori povzemajo naše objavljene pogoje in navedejo ustrezno določbo. Vprašanj ali odgovorov drugih strank ne objavljamo."
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:199
+msgid "Answers restate the manufacturer’s specification shown on this page. We do not publish other customers’ questions or answers."
+msgstr "Odgovori povzemajo specifikacijo proizvajalca, prikazano na tej strani. Vprašanj ali odgovorov drugih strank ne objavljamo."
+
+# origin: existing_pack
+#. translators: %d: number of questions
+#: woocommerce/content-single-product.php:201
+#, php-format
+msgid "%d question answered"
+msgid_plural "%d questions answered"
+msgstr[0] "%d odgovorjeno vprašanje"
+msgstr[1] "%d odgovorjeni vprašanji"
+msgstr[2] "%d odgovorjena vprašanja"
+msgstr[3] "%d odgovorjenih vprašanj"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:215
+msgid "Similar products on this site"
+msgstr "Podobni izdelki na tem spletnem mestu"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:217
+msgid "Products with a page of their own here, chosen by category and brand, not matched to this model: compare the specifications before you enquire."
+msgstr "Izdelki z lastno stranjo na tem spletnem mestu, izbrani po kategoriji in blagovni znamki, niso usklajeni s tem modelom: pred povpraševanjem primerjajte specifikacije."
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:223
+msgid "Summary"
+msgstr "Povzetek"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:224
+msgid "Key points"
+msgstr "Ključne točke"
+
+# origin: existing_pack
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:227
+msgid "Description"
+msgstr "Opis"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:229
+msgid "Specifications"
+msgstr "Specifikacije"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:230
+msgid "Documents"
+msgstr "Dokumenti"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:231
+msgid "In the box"
+msgstr "V paketu"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:232
+msgid "Questions"
+msgstr "Vprašanja"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:233
+msgid "Similar products"
+msgstr "Podobni izdelki"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:234
+msgid "Buy"
+msgstr "Kupite"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:248 woocommerce/content-single-product.php:248
+msgid "On this page"
+msgstr "Na tej strani"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:253
+msgid "Only you can see this note: the product title is not shown to shoppers because it fails the theme’s DMCC content gate (a promotion name, a price, rating, rank or urgency claim, or a number that binds to no unit). Shoppers see the SKU as the heading and the product is hidden from listings until the title is edited."
+msgstr "Samo vi lahko vidite to opombo: naslov izdelka ni prikazan nakupovalcem, ker ne izpolnjuje DMCC vsebinskega vratnika teme (ime promocije, cena, ocena, uvrstitev ali zahteva po nujnosti ali številka, ki se ne veže na enoto). Nakupovalci vidijo SKU kot naslov in izdelek je skrit na seznamih, dokler se naslov ne uredi."
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:256
+msgid "by"
+msgstr "avtor"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:263
+msgid "SKU"
+msgstr "SKU"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:277
+msgid "About this item"
+msgstr "O tem izdelku"
+
+# origin: existing_pack
+#. translators: 1: product name
+#: woocommerce/content-single-product.php:48
+#, php-format
+msgid "The %1$s"
+msgstr "Izdelek %1$s"
+
+# origin: existing_pack
+#. translators: %s: part number
+#: woocommerce/content-single-product.php:53
+#, php-format
+msgid "(part number %s)"
+msgstr "(številka dela %s)"
+
+# origin: existing_pack
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:57
+#, php-format
+msgid "is made by %s and"
+msgstr "je izdelan s strani %s in"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:61
+msgid "is supplied to trade, and quotes are available for larger quantities."
+msgstr "je dobavljen trgovcem in so na voljo ponudbe za večje količine."
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:62
+msgid "is supplied to trade with pricing on enquiry."
+msgstr "je dobavljen trgovcem s cenami na zahtevo."
+
+# origin: existing_pack
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:87 woocommerce/content-single-product.php:226
+#, php-format
+msgid "In %s’s words"
+msgstr "Po besedah %s"
+
+# origin: existing_pack
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:90
+#, php-format
+msgid "Manufacturer copy reproduced from %s’s product data. Claims with conditions attached, and any not supported by the specification table, are omitted."
+msgstr "Kopija proizvajalca, razmnožena iz podatkov o izdelku %s. Zahteve s pogoji in vse, česar ne podpira specifikacijska tabela, so izpuščene."
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:96
+msgid "Product description"
+msgstr "Opis izdelka"

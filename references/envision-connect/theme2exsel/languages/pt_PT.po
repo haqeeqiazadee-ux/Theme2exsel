@@ -1,0 +1,2569 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: theme2exsel 1.2.0-dev\n"
+"POT-Creation-Date: 2026-10-10 00:00+0000\n"
+"PO-Revision-Date: 2026-10-27 00:00+0000\n"
+"Last-Translator: Machine drafts, native review pending: RunPod Ollama draft history for rows present before 2026-10-27; agent:claude I008 machine drafts for the 19 rows whose origin comment is agent:claude/machine_draft/native_review_pending/I008/2026-10-27\n"
+"Language-Team: pt_PT native review pending\n"
+"Language: pt_PT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Draft-Provenance: I008 2026-10-27: 19 entries appended by agent:claude as machine_draft; no native, legal, launch or production approval\n"
+"X-Generator: scripts/localisation/locale_pipeline.py\n"
+"X-Owner-Approval: 2026-09-26 machine wording applies only to rows present before 2026-10-27; the 19 agent:claude I008 rows of 2026-10-27 are not owner-approved; native review pending\n"
+"X-Register: formal (você)\n"
+"X-Review-State: machine_draft_owner_approved_soft=9_blocked=0\n"
+"X-Soft-Count-Scope: owner_approved_soft counts the offline soft-warning pass mode. It includes 0 new agent:claude I008 entries that carry no owner approval.\n"
+
+# origin: existing_pack
+#: 404.php:15 inc/template-tags.php:370
+msgid "Page not found"
+msgstr "Página não encontrada"
+
+# origin: existing_pack
+#: 404.php:16
+msgid "That address does not lead to a page on this store. Search the catalogue, start from a department, or ask a person."
+msgstr "Esse endereço não leva a uma página nesta loja. Pesquise o catálogo, comece por um departamento ou contacte um assistente."
+
+# origin: existing_pack
+#: 404.php:16
+msgid "That address does not lead to a page on this store. Search the catalogue or start from a department."
+msgstr "Esse endereço não leva a uma página nesta loja. Pesquise o catálogo ou comece por um departamento."
+
+# origin: existing_pack
+#: 404.php:19
+msgid "Find what you were looking for"
+msgstr "Encontre o que procurava"
+
+# origin: existing_pack
+#: 404.php:21
+msgid "Search the catalogue"
+msgstr "Pesquise o catálogo"
+
+# origin: existing_pack
+#: 404.php:24 search.php:216
+msgid "Largest departments by item count"
+msgstr "Departamentos maiores por contagem de artigos"
+
+# origin: existing_pack
+#: 404.php:30 inc/assistant.php:49 inc/home.php:252
+msgid "Question from the website"
+msgstr "Questão do website"
+
+# origin: existing_pack
+#: 404.php:32 404.php:32 inc/assistant.php:41 inc/home.php:254 inc/product.php:196 search.php:170
+msgid "Ask a person"
+msgstr "Contacte um assistente"
+
+# origin: existing_pack
+#: 404.php:32 search.php:170 search.php:228
+msgid "Tell us what you need; a person replies."
+msgstr "Diga-nos o que precisa; um assistente responderá."
+
+# origin: existing_pack
+#: front-page.php:69
+msgid "Shop by brand"
+msgstr "Compre por marca"
+
+# origin: existing_pack
+#: front-page.php:73
+msgid "See all departments"
+msgstr "Veja todos os departamentos"
+
+# origin: existing_pack
+#: front-page.php:87 inc/customizer.php:118 inc/locale-home.php:21 inc/locale-home.php:37
+msgid "Shop by department"
+msgstr "Compre por departamento"
+
+# origin: existing_pack
+#: header.php:19
+msgid "Skip to product"
+msgstr "Saltar para o produto"
+
+# origin: existing_pack
+#: header.php:19
+msgid "Skip to main content"
+msgstr "Saltar para o conteúdo principal"
+
+# origin: existing_pack
+#: inc/assistant.php:146 inc/home.php:222 inc/locale-home.php:13 inc/locale-home.php:49 inc/template-tags.php:253 inc/template-tags.php:786
+msgid "Find a product"
+msgstr "Encontrar um produto"
+
+# origin: existing_pack
+#: inc/assistant.php:147 inc/customizer.php:39 inc/home.php:223 inc/template-tags.php:456 inc/template-tags.php:779
+msgid "Delivery"
+msgstr "Entrega"
+
+# origin: existing_pack
+#: inc/assistant.php:148 inc/customizer.php:45 inc/home.php:224 inc/template-tags.php:205 inc/template-tags.php:809
+msgid "Returns"
+msgstr "Devoluções"
+
+# origin: existing_pack
+#: inc/assistant.php:149 inc/customizer.php:69 inc/home.php:225
+msgid "Warranty"
+msgstr "Garantia"
+
+# origin: existing_pack
+#: inc/assistant.php:150 inc/home.php:226
+msgid "Getting a price"
+msgstr "Obter um preço"
+
+# origin: existing_pack
+#: inc/assistant.php:151 inc/home.php:227
+msgid "Ordering as a business"
+msgstr "Encomendar como empresa"
+
+# origin: existing_pack
+#: inc/assistant.php:152 inc/home.php:251
+msgid "My quote list"
+msgstr "A minha lista de orçamentos"
+
+# origin: existing_pack
+#. translators: %s: clause link
+#: inc/assistant.php:193 inc/template-tags.php:1119 inc/template-tags.php:1145 inc/template-tags.php:1154
+#, php-format
+msgid "Source: %s"
+msgstr "Fonte: %s"
+
+# origin: existing_pack
+#: inc/assistant.php:210
+msgid "our contact page"
+msgstr "a nossa página de contactos"
+
+# origin: existing_pack
+#. translators: %s: the site name (Settings > General)
+#: inc/assistant.php:25
+#, php-format
+msgid "Help from %s — automated"
+msgstr "Ajuda de %s — automatizada"
+
+# origin: existing_pack
+#. translators: %s: the site name (Settings > General)
+#: inc/assistant.php:26
+msgid "This is an automated helper; it answers from this page and our published terms. A person replies to anything it can't:"
+msgstr "Este é um assistente automatizado; responde a partir desta página e dos nossos termos publicados. Um assistente responderá a tudo o que não conseguir:"
+
+# origin: existing_pack
+#. translators: %s: the site name (Settings > General)
+#: inc/assistant.php:27
+msgid "Help"
+msgstr "Ajuda"
+
+# origin: existing_pack
+#: inc/assistant.php:28
+msgid "Close help"
+msgstr "Fechar ajuda"
+
+# origin: existing_pack
+#: inc/assistant.php:29
+msgid "Common questions"
+msgstr "Perguntas frequentes"
+
+# origin: existing_pack
+#: inc/assistant.php:30
+msgid "Ask a question about this page"
+msgstr "Fazer uma pergunta sobre esta página"
+
+# origin: existing_pack
+#: inc/assistant.php:31
+msgid "Ask"
+msgstr "Perguntar"
+
+# origin: existing_pack
+#: inc/assistant.php:32
+msgid "You asked"
+msgstr "Você perguntou"
+
+# origin: existing_pack
+#: inc/assistant.php:33
+msgid "Automated answer from this page"
+msgstr "Resposta automática desta página"
+
+# origin: existing_pack
+#: inc/assistant.php:34
+msgid "Automated answer from our published terms"
+msgstr "Resposta automática dos nossos termos publicados"
+
+# origin: existing_pack
+#: inc/assistant.php:35
+msgid "Automated answer"
+msgstr "Resposta automática"
+
+# origin: existing_pack
+#: inc/assistant.php:36
+msgid "Type what you are looking for: a product name, brand, part number or EAN."
+msgstr "Digite o que procura: um nome de produto, marca, número de peça ou EAN."
+
+# origin: existing_pack
+#: inc/assistant.php:37
+msgid "Matching products loaded on this page:"
+msgstr "Produtos correspondentes carregados nesta página:"
+
+# origin: existing_pack
+#: inc/assistant.php:38
+msgid "Matching departments on this page:"
+msgstr "Departamentos correspondentes nesta página:"
+
+# origin: existing_pack
+#: inc/assistant.php:39
+msgid "Nothing loaded on this page matches that."
+msgstr "Nada nesta página corresponde a isso."
+
+# origin: existing_pack
+#: inc/assistant.php:40
+msgid "Search the whole catalogue for it"
+msgstr "Pesquisar em todo o catálogo"
+
+# origin: existing_pack
+#: inc/assistant.php:42
+msgid "Not what you needed? Ask a person"
+msgstr "Não era o que precisava? Pergunte a uma pessoa"
+
+# origin: existing_pack
+#: inc/assistant.php:43
+msgid "I can't answer that from this page or our terms, and I won't guess. A person can: send us the question and we reply."
+msgstr "Não consigo responder a isso a partir desta página ou dos nossos termos, e não vou adivinhar. Uma pessoa pode: enviar-nos a pergunta e responderemos."
+
+# origin: existing_pack
+#: inc/assistant.php:44
+msgid "Send your question to a person"
+msgstr "Enviar a sua pergunta a uma pessoa"
+
+# origin: existing_pack
+#: inc/assistant.php:45
+msgid "Your quote list holds"
+msgstr "A sua lista de orçamentos contém"
+
+# origin: existing_pack
+#: inc/assistant.php:46
+msgid "Your quote list is empty. Use Add to quote list on any product."
+msgstr "A sua lista de orçamentos está vazia. Use Adicionar à lista de orçamentos em qualquer produto."
+
+# origin: existing_pack
+#: inc/assistant.php:47
+msgid "It is saved in this browser only."
+msgstr "Está guardado apenas neste navegador."
+
+# origin: existing_pack
+#: inc/assistant.php:48
+msgid "Open your quote list"
+msgstr "Abrir a sua lista de orçamentos"
+
+# origin: existing_pack
+#: inc/assistant.php:50
+msgid "Ask a person instead"
+msgstr "Pergunte a uma pessoa em vez disso"
+
+# origin: existing_pack
+#. translators: %s: number of items
+#: inc/catalogue-data.php:552 inc/catalogue-data.php:760
+#, php-format
+msgid "%s items for trade buyers"
+msgstr "%s artigos para compradores profissionais"
+
+# origin: existing_pack
+#: inc/catalogue-data.php:555 inc/home.php:34
+msgid "Shop now"
+msgstr "Comprar agora"
+
+# origin: existing_pack
+#: inc/catalogue-data.php:555 inc/home.php:313 inc/template-tags.php:766
+msgid "Open a trade account"
+msgstr "Abrir uma conta comercial"
+
+# origin: existing_pack
+#. translators: %s: billing country name
+#: inc/checkout-fields.php:100
+#, php-format
+msgid "Enter a VAT number valid for %s: 8 to 15 letters and digits."
+msgstr "Insira um número de IVA válido para %s: 8 a 15 letras e dígitos."
+
+# origin: existing_pack
+#: inc/checkout-fields.php:120
+msgid "Purchase order number"
+msgstr "Número da ordem de compra"
+
+# origin: existing_pack
+#: inc/checkout-fields.php:121
+msgid "Printed on our invoice so your accounts team can match it."
+msgstr "Impresso na nossa fatura para que a sua equipa de contas possa corresponder."
+
+# origin: existing_pack
+#: inc/checkout-fields.php:130
+msgid "VAT number"
+msgstr "Número de IVA"
+
+# origin: existing_pack
+#: inc/checkout-fields.php:131
+msgid "With the country prefix, for example NL123456789B01."
+msgstr "Com o prefixo do país, por exemplo NL123456789B01."
+
+# origin: existing_pack
+#: inc/checkout-fields.php:163
+msgid "This VAT number could not be confirmed with the EU VAT register (VIES). Check it, or leave the field empty and we will contact you."
+msgstr "Este número de IVA não pôde ser confirmado com o registo de IVA da UE (VIES). Verifique-o ou deixe o campo em branco e entraremos em contacto consigo."
+
+# origin: existing_pack
+#: inc/checkout-fields.php:169
+msgid "Use letters, numbers, spaces, dots, dashes and slashes only, up to 35 characters."
+msgstr "Use apenas letras, números, espaços, pontos, hífens e barras, até 35 caracteres."
+
+# origin: existing_pack
+#. translators: 1: billing country name, 2: format example such as NL123456789B01
+#: inc/checkout-fields.php:97
+#, php-format
+msgid "Enter a VAT number valid for %1$s, for example %2$s."
+msgstr "Insira um número de IVA válido para %1$s, por exemplo %2$s."
+
+# origin: existing_pack
+#: inc/customizer.php:109
+msgid "United Kingdom"
+msgstr "Reino Unido"
+
+# origin: existing_pack
+#: inc/customizer.php:110
+msgid "United Kingdom, English"
+msgstr "Reino Unido, Inglês"
+
+# origin: pod_machine_draft
+#: inc/customizer.php:112
+msgid "Trade supply · UK"
+msgstr "Fornecimento para o comércio · Reino Unido"
+
+# origin: existing_pack
+#: inc/customizer.php:116
+msgid "Get to know us"
+msgstr "Conheça-nos"
+
+# origin: existing_pack
+#: inc/customizer.php:117
+msgid "Trade with us"
+msgstr "Comércio connosco"
+
+# origin: existing_pack
+#: inc/customizer.php:119
+msgid "Let us help you"
+msgstr "Deixe-nos ajudá-lo"
+
+# origin: existing_pack
+#: inc/customizer.php:215
+msgid "theme2exsel shows prices only while WooCommerce calculates tax. Switch on WooCommerce > Settings > General > \"Enable tax rates and calculations\", then switch Show prices on. How each price is laid out (excluding VAT with VAT listed separately, one total price, or US sales tax) follows the destination and is set by the theme. Until then every page stays on price on enquiry."
+msgstr "O theme2exsel mostra preços apenas enquanto o WooCommerce calcula o imposto. Ative WooCommerce > Definições > Geral > \"Ativar taxas e cálculos de impostos\", depois ative Mostrar preços. A forma como cada preço é apresentado (excluindo IVA com IVA listado separadamente, um preço total ou imposto de vendas dos EUA) segue o destino e é definido pelo tema. Até então, todas as páginas permanecem com preço sob consulta."
+
+# origin: existing_pack
+#: inc/customizer.php:224
+msgid "theme2exsel: prices are switched on, but no destination price presentation is available (the region layer is not active), so every page stays on price on enquiry and the basket, checkout and account pages are closed."
+msgstr "theme2exsel: os preços estão ativados, mas nenhuma apresentação de preços de destino está disponível (a camada de região não está ativa), por isso todas as páginas permanecem com preço sob consulta e as páginas do carrinho, checkout e conta estão fechadas."
+
+# origin: existing_pack
+#: inc/customizer.php:266
+msgid "theme2exsel: the basket, checkout and account pages are closed to shoppers (\"Basket unavailable until pricing is configured\"). Switch on WooCommerce > Settings > General > \"Enable tax rates and calculations\"."
+msgstr "theme2exsel: as páginas do carrinho, checkout e conta estão fechadas aos clientes (\"Carrinho indisponível até que os preços sejam configurados\"). Ative WooCommerce > Definições > Geral > \"Ativar taxas e cálculos de impostos\"."
+
+# origin: existing_pack
+#: inc/customizer.php:27
+msgid "Pricing"
+msgstr "Preços"
+
+# origin: existing_pack
+#: inc/customizer.php:28
+msgid "This page carries no price: trade terms are quoted per customer. A quoted price is exclusive of VAT, and VAT is charged on our VAT invoice."
+msgstr "Esta página não apresenta preços: os termos comerciais são cotados por cliente. Um preço cotado é exclusivo de IVA, e o IVA é cobrado na nossa fatura de IVA."
+
+# origin: existing_pack
+#: inc/customizer.php:29
+msgid "Terms 9.3"
+msgstr "Termos 9.3"
+
+# origin: existing_pack
+#. translators: %s: minimum order quantity
+#: inc/customizer.php:33 inc/product.php:356
+msgid "Quantity"
+msgstr "Quantidade"
+
+# origin: existing_pack
+#: inc/customizer.php:34
+msgid "Single units welcome; any quantity quoted."
+msgstr "Unidades individuais são bem-vindas; qualquer quantidade é cotada."
+
+# origin: existing_pack
+#: inc/customizer.php:35
+msgid "Dropshipping page"
+msgstr "Página de dropshipping"
+
+# origin: existing_pack
+#: inc/customizer.php:40
+msgid "To your address, or direct to your end customer. The contract forms when we email a Dispatch Confirmation - or, for goods sent straight to your customer, a Reservation Confirmation."
+msgstr "Para a sua morada, ou diretamente para o seu cliente final. O contrato é formado quando enviamos uma Confirmação de Expedição - ou, para mercadorias enviadas diretamente para o seu cliente, uma Confirmação de Reserva."
+
+# origin: existing_pack
+#: inc/customizer.php:41
+msgid "Terms 5.4, 5.5 and 6.1"
+msgstr "Termos 5.4, 5.5 e 6.1"
+
+# origin: existing_pack
+#: inc/customizer.php:419 inc/template-tags.php:636 woocommerce/content-single-product.php:303
+msgid "This page carries no price: trade terms are quoted per customer."
+msgstr "Esta página não apresenta preços: os termos comerciais são cotados por cliente."
+
+# origin: existing_pack
+#: inc/customizer.php:420
+msgid "Trade terms are quoted per customer."
+msgstr "Os termos comerciais são cotados por cliente."
+
+# origin: existing_pack
+#: inc/customizer.php:46
+msgid "Request a return within 14 days of delivery, by email, quoting the invoice number. Authorised hardware returns must be unused and complete in unopened original packaging, returned at your cost within 28 business days of authorisation."
+msgstr "Solicite uma devolução no prazo de 14 dias após a entrega, por email, indicando o número da fatura. As devoluções de hardware autorizadas devem ser não utilizadas e completas na embalagem original lacrada, devolvidas às suas custas no prazo de 28 dias úteis após a autorização."
+
+# origin: existing_pack
+#: inc/customizer.php:47
+msgid "Returns policy and Terms 12"
+msgstr "Política de devoluções e Termos 12"
+
+# origin: pod_machine_draft
+#: inc/customizer.php:502
+msgid "theme2exsel"
+msgstr "theme2exsel"
+
+# origin: existing_pack
+#: inc/customizer.php:503
+msgid "Store-wide options. Defaults are the certified theme2exsel values."
+msgstr "Opções em toda a loja. Os valores predefinidos são os valores certificados do theme2exsel."
+
+# origin: existing_pack
+#: inc/customizer.php:509
+msgid "Store and prices"
+msgstr "Loja e preços"
+
+# origin: existing_pack
+#: inc/customizer.php:51
+msgid "Cancellation"
+msgstr "Cancelamento"
+
+# origin: existing_pack
+#: inc/customizer.php:52
+msgid "An order cancelled after dispatch carries a restocking fee; the amount is set out in the terms."
+msgstr "Uma encomenda cancelada após expedição acarreta uma taxa de reabastecimento; o montante está definido nos termos."
+
+# origin: existing_pack
+#: inc/customizer.php:523
+msgid "Show prices"
+msgstr "Mostrar preços"
+
+# origin: existing_pack
+#: inc/customizer.php:524
+msgid "Off (default): every catalogue and product page says \"Price on enquiry\" and offers the quote list. On: the price in the presentation of the destination (excluding VAT with VAT listed separately for the United Kingdom and the Netherlands, one total price elsewhere, US sales tax for the United States), the add-to-basket form, and Product structured data with an offer. Needs WooCommerce tax calculation enabled and a destination price presentation; otherwise it stays off."
+msgstr "Desativado (predefinido): todas as páginas do catálogo e do produto dizem \"Preço sob consulta\" e oferecem a lista de orçamentos. Ativado: o preço na apresentação do destino (excluindo IVA com IVA listado separadamente para o Reino Unido e os Países Baixos, um preço total noutros locais, imposto de vendas dos EUA), o formulário de adicionar ao carrinho e os dados estruturados do Produto com uma oferta. Requer o cálculo de impostos do WooCommerce ativado e uma apresentação de preços de destino; caso contrário, permanece desativado."
+
+# origin: existing_pack
+#: inc/customizer.php:529
+msgid "Contact page (a human route for questions when there is no enquiry email; none = no automated helper without an email)"
+msgstr "Página de contacto (um canal humano para questões quando não existe email de contacto; nenhum = sem assistente automatizado sem email)"
+
+# origin: existing_pack
+#: inc/customizer.php:53
+msgid "Terms 6"
+msgstr "Termos 6"
+
+# origin: existing_pack
+#: inc/customizer.php:530
+msgid "Deliver-to label (header)"
+msgstr "Etiqueta de entrega (cabeçalho)"
+
+# origin: existing_pack
+#: inc/customizer.php:531
+msgid "Locale pills (footer, comma-separated)"
+msgstr "Pílulas de idioma (rodapé, separadas por vírgula)"
+
+# origin: existing_pack
+#: inc/customizer.php:532
+msgid "Automated helper endpoint (same-origin path, empty = answers from the page only)"
+msgstr "Ponto final do assistente automatizado (caminho do mesmo domínio, vazio = respostas apenas da página)"
+
+# origin: existing_pack
+#: inc/customizer.php:543
+msgid "Trade terms (nine rows)"
+msgstr "Termos comerciais (nove linhas)"
+
+# origin: existing_pack
+#: inc/customizer.php:545
+msgid "Shown in the footer, the buy box, the trade FAQ and the automated helper. Restate your published terms only; cite the clause."
+msgstr "Apresentado no rodapé, na caixa de compra, nas perguntas frequentes sobre o comércio e no assistente automatizado. Reafirme apenas os seus termos publicados; cite a cláusula."
+
+# origin: existing_pack
+#. translators: 1: row number, 2: field name
+#: inc/customizer.php:565
+#, php-format
+msgid "Term %1$d: %2$s"
+msgstr "Termo %1$d: %2$s"
+
+# origin: existing_pack
+#: inc/customizer.php:57
+msgid "Resold goods"
+msgstr "Mercadorias revendidas"
+
+# origin: existing_pack
+#: inc/customizer.php:575
+msgid "Home hero tiles (six)"
+msgstr "Blocos de destaque da página inicial (seis)"
+
+# origin: existing_pack
+#: inc/customizer.php:577
+msgid "Leave a field empty to use the default: the six largest product categories that have a thumbnail, their item counts, links and product photos."
+msgstr "Deixe um campo em branco para usar o padrão: as seis maiores categorias de produtos que têm uma miniatura, as suas contagens de itens, links e fotos de produtos."
+
+# origin: existing_pack
+#: inc/customizer.php:58
+msgid "Once you have resold an item you cannot return it, unless it is found defective within 7 days of delivery."
+msgstr "Uma vez que você tenha revendido um artigo, não o pode devolver, a menos que seja detetado com defeito nos 7 dias após a entrega."
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:586
+#, php-format
+msgid "Tile %d title"
+msgstr "Título do bloco %d"
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:589
+#, php-format
+msgid "Tile %d line"
+msgstr "Linha do bloco %d"
+
+# origin: existing_pack
+#: inc/customizer.php:59
+msgid "Terms 12"
+msgstr "Termos 12"
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:592
+#, php-format
+msgid "Tile %d ground colour"
+msgstr "Cor de fundo do bloco %d"
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:595
+#, php-format
+msgid "Tile %d link"
+msgstr "Link do bloco %d"
+
+# origin: existing_pack
+#. translators: 1: tile number, 2: image number
+#: inc/customizer.php:607
+#, php-format
+msgid "Tile %1$d image %2$d"
+msgstr "Imagem do bloco %1$d %2$d"
+
+# origin: pod_machine_draft
+#: inc/customizer.php:615
+msgid "Home answer card"
+msgstr "Cartão de resposta da página inicial"
+
+# origin: existing_pack
+#: inc/customizer.php:617
+msgid "Kicker"
+msgstr "Manchete"
+
+# origin: existing_pack
+#: inc/customizer.php:618
+msgid "Heading (H1; empty = site name and tagline)"
+msgstr "Título (H1; vazio = nome do site e slogan)"
+
+# origin: existing_pack
+#: inc/customizer.php:619
+msgid "Answer paragraph (empty = built from your largest departments)"
+msgstr "Parágrafo de resposta (vazio = construído a partir dos seus maiores departamentos)"
+
+# origin: existing_pack
+#: inc/customizer.php:620
+msgid "New-in rail length (4 to 24)"
+msgstr "Comprimento do carrossel de novidades (4 a 24)"
+
+# origin: existing_pack
+#: inc/customizer.php:63
+msgid "Damage"
+msgstr "Danos"
+
+# origin: existing_pack
+#: inc/customizer.php:631
+msgid "Footer link columns"
+msgstr "Colunas de links do rodapé"
+
+# origin: existing_pack
+#: inc/customizer.php:633
+msgid "Each column shows the menu assigned to Footer column N; with no menu it lists the store pages that exist (shop, account, basket, privacy policy, terms)."
+msgstr "Cada coluna mostra o menu atribuído à coluna de rodapé N; sem menu, lista as páginas da loja que existem (loja, conta, carrinho, política de privacidade, termos)."
+
+# origin: existing_pack
+#: inc/customizer.php:64
+msgid "Report faulty, damaged or wrong items within 3 working days of receipt."
+msgstr "Reporte artigos defeituosos, danificados ou incorretos no prazo de 3 dias úteis após o recebimento."
+
+# origin: existing_pack
+#. translators: %d: column number
+#: inc/customizer.php:640
+#, php-format
+msgid "Column %d heading"
+msgstr "Título da coluna %d"
+
+# origin: existing_pack
+#: inc/customizer.php:65 inc/template-tags.php:780 inc/template-tags.php:858
+msgid "Returns policy"
+msgstr "Política de devoluções"
+
+# origin: existing_pack
+#: inc/customizer.php:70
+msgid "We assign to you whatever guarantee or warranty rights we hold against the manufacturer. That transfers our rights; it does not add to them."
+msgstr "Atribuímos a você quaisquer direitos de garantia ou garantia que tenhamos contra o fabricante. Isso transfere nossos direitos; não os adiciona."
+
+# origin: existing_pack
+#: inc/customizer.php:71
+msgid "Terms 10.1"
+msgstr "Termos 10.1"
+
+# origin: existing_pack
+#: inc/customizer.php:75
+msgid "Account"
+msgstr "Conta"
+
+# origin: existing_pack
+#: inc/customizer.php:76
+msgid "You must register an account and pass our credit checks before you can place an order; a credit account can be applied for and may be refused."
+msgstr "Você deve registar uma conta e passar pelas nossas verificações de crédito antes de poder fazer uma encomenda; uma conta de crédito pode ser solicitada e pode ser recusada."
+
+# origin: existing_pack
+#: inc/customizer.php:77
+msgid "Terms 4.1 and 9.8"
+msgstr "Termos 4.1 e 9.8"
+
+# origin: existing_pack
+#: inc/customizer.php:90
+msgid "Blue (white type)"
+msgstr "Azul (tipo branco)"
+
+# origin: existing_pack
+#: inc/customizer.php:91
+msgid "Orange (ink type)"
+msgstr "Laranja (tipo tinta)"
+
+# origin: existing_pack
+#: inc/customizer.php:92
+msgid "Purple (white type)"
+msgstr "Roxo (tipo branco)"
+
+# origin: existing_pack
+#: inc/customizer.php:93
+msgid "Lilac (ink type)"
+msgstr "Lilás (tipo tinta)"
+
+# origin: existing_pack
+#: inc/customizer.php:94
+msgid "Lime (ink type)"
+msgstr "Lima (tipo tinta)"
+
+# origin: existing_pack
+#: inc/customizer.php:95
+msgid "Ink (white type)"
+msgstr "Tinta (tipo branco)"
+
+# origin: existing_pack
+#: inc/dmcc.php:151
+msgid "excl. VAT"
+msgstr "sem IVA"
+
+# origin: existing_pack
+#: inc/dmcc.php:157 inc/price-presentation.php:654 inc/price-presentation.php:657
+msgid "plus applicable sales tax"
+msgstr "mais imposto sobre vendas aplicável"
+
+# origin: pod_machine_draft
+#: inc/dmcc.php:373
+msgid "Trade catalogue"
+msgstr "Catálogo comercial"
+
+# origin: existing_pack
+#. translators: %d: product ID
+#: inc/dmcc.php:414
+#, php-format
+msgid "Product %d"
+msgstr "Produto %d"
+
+# origin: existing_pack
+#: inc/enqueue.php:100
+msgid "Quantity must be a whole number from 1 to 999."
+msgstr "A quantidade deve ser um número inteiro de 1 a 999."
+
+# origin: existing_pack
+#: inc/enqueue.php:101
+msgid "Could not save in this browser (storage blocked). Use \"Ask a question\" instead."
+msgstr "Não foi possível guardar neste navegador (armazenamento bloqueado). Use \"Fazer uma pergunta\" em vez disso."
+
+# origin: existing_pack
+#: inc/enqueue.php:102
+#, php-format
+msgid "Removed %s."
+msgstr "Removido %s."
+
+# origin: existing_pack
+#: inc/enqueue.php:103
+#, php-format
+msgid "%d items left."
+msgstr "%d artigo restante."
+
+# origin: existing_pack
+#: inc/enqueue.php:104
+#, php-format
+msgid "Quantity for %1$s set to %2$d."
+msgstr "Quantidade para %1$s definida para %2$d."
+
+# origin: existing_pack
+#: inc/enqueue.php:105
+msgid "Remove"
+msgstr "Remover"
+
+# origin: existing_pack
+#: inc/enqueue.php:106
+#, php-format
+msgid "Quantity for %s"
+msgstr "Quantidade para %s"
+
+# origin: existing_pack
+#: inc/enqueue.php:107
+#, php-format
+msgid "Quote request (%d items)"
+msgstr "Pedido de orçamento (%d artigos)"
+
+# origin: existing_pack
+#. translators: %d: number of lines
+#: inc/enqueue.php:108 page-cart.php:56
+msgid "Please quote trade pricing, availability and lead time."
+msgstr "Por favor, indique preços comerciais, disponibilidade e prazo de entrega."
+
+# origin: existing_pack
+#. translators: %d: number of lines
+#: inc/enqueue.php:109 page-cart.php:57
+msgid ""
+"Company:\n"
+"Contact name:\n"
+"Delivery postcode:\n"
+"VAT number:\n"
+"Needed by:"
+msgstr ""
+"Empresa:\n"
+"Nome do contacto:\n"
+"Código postal de entrega:\n"
+"Número de IVA:\n"
+"Necessário até:"
+
+# origin: existing_pack
+#: inc/enqueue.php:110
+#, php-format
+msgid "Loading page %1$d of %2$d..."
+msgstr "A carregar a página %1$d de %2$d..."
+
+# origin: existing_pack
+#: inc/enqueue.php:111
+#, php-format
+msgid "Showing page %1$d of %2$d."
+msgstr "A mostrar a página %1$d de %2$d."
+
+# origin: existing_pack
+#: inc/enqueue.php:112
+msgid "Could not load the next page. Use the button or the page links below."
+msgstr "Não foi possível carregar a página seguinte. Utilize o botão ou os links da página abaixo."
+
+# origin: existing_pack
+#: inc/enqueue.php:113 inc/template-tags.php:600
+msgid "You have reached the end of the list."
+msgstr "Você atingiu o fim da lista."
+
+# origin: existing_pack
+#: inc/enqueue.php:114
+#, php-format
+msgid "%1$d of %2$d loaded results match your filters."
+msgstr "%1$d de %2$d resultados carregados correspondem aos seus filtros."
+
+# origin: existing_pack
+#: inc/enqueue.php:115
+#, php-format
+msgid "%1$d of %2$d rows match"
+msgstr "%1$d de %2$d linhas correspondem"
+
+# origin: existing_pack
+#: inc/enqueue.php:116
+#, php-format
+msgid "%d answers on this page"
+msgstr "%d resposta nesta página"
+
+# origin: existing_pack
+#: inc/enqueue.php:117
+msgid "Reference copied."
+msgstr "Referência copiada."
+
+# origin: existing_pack
+#: inc/enqueue.php:118
+msgid "Reference selected - press Ctrl+C (Cmd+C on a Mac) to copy it."
+msgstr "Referência selecionada – pressione Ctrl+C (Cmd+C num Mac) para copiá-la."
+
+# origin: existing_pack
+#: inc/enqueue.php:120
+msgid "Nothing on this page answers that. The closest facts we hold are below - send us the question and we will answer it."
+msgstr "Nada nesta página responde a isso. Os factos mais próximos que temos estão abaixo – envie-nos a questão e responderemos."
+
+# origin: existing_pack
+#: inc/enqueue.php:120
+msgid "Nothing on this page answers that. The closest facts we hold are below."
+msgstr "Nada nesta página responde a isso. Os factos mais próximos que temos estão abaixo."
+
+# origin: existing_pack
+#: inc/enqueue.php:121
+msgid "Nothing on this page answers that - send it to us below and we will."
+msgstr "Nada nesta página responde a isso – envie-o abaixo e nós responderemos."
+
+# origin: existing_pack
+#: inc/enqueue.php:121
+msgid "Nothing on this page answers that."
+msgstr "Nada nesta página responde a isso."
+
+# origin: existing_pack
+#: inc/enqueue.php:122 inc/home.php:45
+msgid "Pause slideshow"
+msgstr "Pausar apresentação de slides"
+
+# origin: pod_machine_draft
+#: inc/enqueue.php:123
+msgid "Play slideshow"
+msgstr "Reproduzir apresentação de slides"
+
+# origin: existing_pack
+#: inc/enqueue.php:124
+msgid "Continue with your quote list"
+msgstr "Continue com a sua lista de orçamentos"
+
+# origin: existing_pack
+#: inc/enqueue.php:125
+#, php-format
+msgid "Open your quote list (%d)"
+msgstr "Abrir a sua lista de orçamentos (%d)"
+
+# origin: existing_pack
+#: inc/enqueue.php:126
+#, php-format
+msgid "Qty %d"
+msgstr "Quantidade %d"
+
+# origin: existing_pack
+#: inc/enqueue.php:127
+#, php-format
+msgid "%1$d of %2$d loaded results contain those words. Press Refine to search the whole catalogue."
+msgstr "%1$d de %2$d resultados carregados contêm essas palavras. Pressione Refinar para pesquisar todo o catálogo."
+
+# origin: existing_pack
+#: inc/enqueue.php:97
+msgid "Added to your quote list"
+msgstr "Adicionado à sua lista de orçamentos"
+
+# origin: existing_pack
+#: inc/enqueue.php:98
+#, php-format
+msgid "Added %d to your quote list."
+msgstr "Adicionado %d à sua lista de orçamentos."
+
+# origin: existing_pack
+#: inc/enqueue.php:99
+#, php-format
+msgid "Your quote list already holds %d of this item; the maximum per line is 999."
+msgstr "A sua lista de orçamentos já contém %d deste artigo; o máximo por linha é 999."
+
+# origin: existing_pack
+#: inc/home.php:143 inc/template-tags.php:805
+msgid "Start a quote list"
+msgstr "Iniciar uma lista de orçamentos"
+
+# origin: existing_pack
+#: inc/home.php:147 inc/home.php:245 inc/locale-home.php:16 inc/locale-home.php:22 inc/locale-home.php:50 inc/template-tags.php:254
+msgid "How trade buying works"
+msgstr "Como funcionam as compras comerciais"
+
+# origin: existing_pack
+#: inc/home.php:174 inc/home.php:298
+msgid "New in"
+msgstr "Novidades"
+
+# origin: existing_pack
+#: inc/home.php:175
+msgid "See all new in"
+msgstr "Ver todas as novidades"
+
+# origin: existing_pack
+#. translators: 1: number of items, 2: department
+#: inc/home.php:197
+#, php-format
+msgid "%1$s items in %2$s"
+msgstr "%1$s artigos em %2$s"
+
+# origin: existing_pack
+#. translators: 1: number of items, 2: department
+#: inc/home.php:199
+msgid "and"
+msgstr "e"
+
+# origin: existing_pack
+#: inc/home.php:205
+msgid "Prices excl. VAT; VAT shown separately at checkout. Add to your basket, or build a quote list and we reply with trade terms."
+msgstr "Preços sem IVA; IVA exibido separadamente no checkout. Adicione ao seu carrinho, ou crie uma lista de orçamentos e responderemos com termos comerciais."
+
+# origin: existing_pack
+#: inc/home.php:208
+msgid "Sales tax calculated at checkout. Add to your basket, or build a quote list and we reply with trade terms."
+msgstr "Imposto sobre vendas calculado no checkout. Adicione ao seu cesto, ou crie uma lista de orçamentos e responderemos com termos comerciais."
+
+# origin: existing_pack
+#: inc/home.php:211
+msgid "Total prices shown. Add to your basket, or build a quote list and we reply with trade terms."
+msgstr "Preços totais apresentados. Adicione ao seu cesto, ou crie uma lista de orçamentos e responderemos com termos comerciais."
+
+# origin: existing_pack
+#: inc/home.php:214 inc/locale-home.php:48
+msgid "Price on enquiry, single units welcome: build a quote list and we reply with trade pricing."
+msgstr "Preço sob consulta, unidades individuais são bem-vindas: crie uma lista de orçamentos e responderemos com preços comerciais."
+
+# origin: existing_pack
+#. translators: 1: site name, 2: department list, 3: closing sentence
+#: inc/home.php:217
+#, php-format
+msgid "%1$s supplies UK trade buyers: %2$s. %3$s"
+msgstr "%1$s fornece compradores comerciais no Reino Unido: %2$s. %3$s"
+
+# origin: existing_pack
+#. translators: %s: department
+#: inc/home.php:241
+#, php-format
+msgid "Browse %s"
+msgstr "Navegar por %s"
+
+# origin: existing_pack
+#: inc/home.php:247 inc/locale-home.php:51
+msgid "How can we help?"
+msgstr "Como podemos ajudar?"
+
+# origin: existing_pack
+#: inc/home.php:247
+msgid "Answers come from our published terms; a person replies to anything else."
+msgstr "As respostas vêm dos nossos termos publicados; uma pessoa responde a tudo o mais."
+
+# origin: existing_pack
+#: inc/home.php:247
+msgid "Answers come from our published terms."
+msgstr "As respostas vêm dos nossos termos publicados."
+
+# origin: existing_pack
+#. translators: 1: slide number, 2: slide count, 3: title
+#: inc/home.php:25
+#, php-format
+msgid "Show slide %1$d of %2$d: %3$s"
+msgstr "Mostrar slide %1$d de %2$d: %3$s"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: inc/home.php:252 search.php:166 search.php:224 template-parts/product-listing.php:113
+msgid "Page:"
+msgstr "Página:"
+
+# origin: existing_pack
+#: inc/home.php:289 inc/price-presentation.php:699 inc/product.php:350 inc/template-tags.php:477 inc/template-tags.php:805
+msgid "Price on enquiry"
+msgstr "Preço sob consulta"
+
+# origin: existing_pack
+#: inc/home.php:296
+msgid "Recently added products, newest first."
+msgstr "Produtos adicionados recentemente, do mais recente para o mais antigo."
+
+# origin: existing_pack
+#: inc/home.php:297
+msgid "Recently added products, newest first. Every item is priced on enquiry."
+msgstr "Produtos adicionados recentemente, do mais recente para o mais antigo. O preço de cada artigo é fornecido mediante consulta."
+
+# origin: existing_pack
+#: inc/home.php:299
+msgid "Scroll left"
+msgstr "Deslizar para a esquerda"
+
+# origin: existing_pack
+#: inc/home.php:300
+msgid "Scroll right"
+msgstr "Deslizar para a direita"
+
+# origin: existing_pack
+#: inc/home.php:313 inc/locale-home.php:15 inc/locale-home.php:23 inc/template-tags.php:263 inc/template-tags.php:282 inc/template-tags.php:807
+msgid "Trade account"
+msgstr "Conta comercial"
+
+# origin: existing_pack
+#: inc/home.php:313
+msgid "Sign in for your saved quotes, orders and trade terms"
+msgstr "Inicie sessão para aceder aos seus orçamentos, encomendas e termos comerciais guardados."
+
+# origin: existing_pack
+#: inc/home.php:313 inc/template-tags.php:767
+msgid "Sign in"
+msgstr "Iniciar sessão"
+
+# origin: existing_pack
+#: inc/home.php:313
+msgid "New customer?"
+msgstr "Novo cliente?"
+
+# origin: existing_pack
+#. translators: 1: slide number, 2: slide count, 3: title
+#: inc/home.php:40
+#, php-format
+msgid "%1$d of %2$d: %3$s"
+msgstr "%1$d de %2$d: %3$s"
+
+# origin: pod_machine_draft
+#. translators: 1: slide number, 2: slide count, 3: title
+#: inc/home.php:41
+msgid "slide"
+msgstr "slide"
+
+# origin: existing_pack
+#: inc/home.php:44
+msgid "carousel"
+msgstr "carrossel"
+
+# origin: existing_pack
+#: inc/home.php:44 inc/locale-home.php:28
+msgid "Featured departments"
+msgstr "Departamentos em destaque"
+
+# origin: existing_pack
+#: inc/home.php:47
+msgid "Choose a slide"
+msgstr "Escolher um slide"
+
+# origin: existing_pack
+#: inc/home.php:48
+msgid "Previous slide"
+msgstr "Slide anterior"
+
+# origin: existing_pack
+#: inc/home.php:49
+msgid "Next slide"
+msgstr "Próximo slide"
+
+# origin: existing_pack
+#. translators: %s: card title
+#: inc/home.php:66 inc/home.php:84 inc/locale-home.php:31
+msgid "See more"
+msgstr "Ver mais"
+
+# origin: owner_approved_placeholder_repair
+#. translators: %s: number of items
+#: inc/home.php:78
+#, php-format
+msgid "%s items"
+msgstr "%s artigos"
+
+# origin: existing_pack
+#. translators: %s: card title
+#: inc/home.php:86
+#, php-format
+msgid "in %s"
+msgstr "em %s"
+
+# origin: existing_pack
+#: inc/locale-home.php:14 inc/template-tags.php:768 inc/template-tags.php:806 inc/template-tags.php:901 woocommerce/content-single-product.php:234
+msgid "Request a quote"
+msgstr "Solicitar um orçamento"
+
+# origin: existing_pack
+#: inc/locale-home.php:17 inc/locale-home.php:24 inc/locale-home.php:52 inc/template-tags.php:255 inc/template-tags.php:761
+msgid "About us"
+msgstr "Sobre nós"
+
+# origin: existing_pack
+#: inc/locale-home.php:18 inc/locale-home.php:53 inc/template-tags.php:256 inc/template-tags.php:762
+msgid "Contact us"
+msgstr "Contacte-nos"
+
+# origin: curated_payment_label
+#: inc/payment-presentation.php:14
+msgid "Payment"
+msgstr "Pagamento"
+
+# origin: pod_machine_draft
+#. translators: 1: lowest price, 2: highest price
+#: inc/price-presentation.php:611
+#, php-format
+msgid "%1$s – %2$s"
+msgstr "%1$s – %2$s"
+
+# origin: existing_pack
+#. translators: label after a single all-inclusive price; localise to the legal wording for the locale (for example "incl. VAT", "inkl. MwSt.", "TTC")
+#: inc/price-presentation.php:622
+msgid "total price"
+msgstr "preço total"
+
+# origin: existing_pack
+#. translators: %s: price excluding VAT
+#: inc/price-presentation.php:638
+#, php-format
+msgid "%s excl. VAT"
+msgstr "%s sem IVA"
+
+# origin: existing_pack
+#. translators: %s: VAT amount
+#: inc/price-presentation.php:642
+#, php-format
+msgid "VAT %s"
+msgstr "IVA %s"
+
+# origin: existing_pack
+#. translators: %s: price including VAT
+#: inc/price-presentation.php:645
+#, php-format
+msgid "Total incl. VAT %s"
+msgstr "Total incluindo IVA %s"
+
+# origin: existing_pack
+#. translators: %s: sales tax amount
+#: inc/price-presentation.php:660
+#, php-format
+msgid "Sales tax %s"
+msgstr "Imposto sobre vendas %s"
+
+# origin: pod_machine_draft
+#. translators: %s: total including sales tax
+#: inc/price-presentation.php:662
+#, php-format
+msgid "Total %s"
+msgstr "Total %s"
+
+# origin: existing_pack
+#: inc/price-presentation.php:669
+msgid "Reverse charge: VAT is accounted for by the buyer."
+msgstr "Pagamento por conta do comprador: o IVA é contabilizado pelo comprador."
+
+# origin: existing_pack
+#: inc/price-presentation.php:714
+msgid "Prices are shown excluding VAT, with the VAT amount listed separately."
+msgstr "Os preços são apresentados excluindo o IVA, com o montante do IVA listado separadamente."
+
+# origin: existing_pack
+#: inc/price-presentation.php:716
+msgid "Each price shown is the total price."
+msgstr "Cada preço apresentado é o preço total."
+
+# origin: existing_pack
+#: inc/price-presentation.php:718
+msgid "Prices exclude applicable sales tax, which is shown before you pay."
+msgstr "Os preços excluem o imposto sobre vendas aplicável, que é apresentado antes de efetuar o pagamento."
+
+# origin: existing_pack
+#: inc/product.php:116
+msgid "Weight"
+msgstr "Peso"
+
+# origin: existing_pack
+#: inc/product.php:119
+msgid "Dimensions"
+msgstr "Dimensões"
+
+# origin: existing_pack
+#: inc/product.php:122
+msgid "Product details"
+msgstr "Detalhes do produto"
+
+# origin: existing_pack
+#: inc/product.php:188
+msgid "Not answered here? Send us the question with the product reference attached and we will answer it with your quotation."
+msgstr "Não encontrou resposta aqui? Envie-nos a questão com a referência do produto em anexo e responderemos com a sua cotação."
+
+# origin: existing_pack
+#: inc/product.php:189
+msgid "Email this question"
+msgstr "Enviar esta questão por email"
+
+# origin: existing_pack
+#. translators: %s: the product reference (EAN or SKU), shown as copyable code
+#: inc/product.php:193
+#, php-format
+msgid "Ask a person on our contact page - quote the product reference %s in your message."
+msgstr "Contacte um membro da nossa equipa na nossa página de contactos - indique a referência do produto %s na sua mensagem."
+
+# origin: existing_pack
+#. translators: %s: the product reference (EAN or SKU), shown as copyable code
+#: inc/product.php:194
+msgid "Copy reference"
+msgstr "Copiar referência"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/product.php:214
+msgid "manufacturer specification"
+msgstr "especificação do fabricante"
+
+# origin: existing_pack
+#. translators: 1: product name, 2: reference
+#: inc/product.php:333
+#, php-format
+msgid "Enquiry: %1$s (%2$s)"
+msgstr "Questão: %1$s (%2$s)"
+
+# origin: existing_pack
+#: inc/product.php:341
+msgid "Enquire about this product"
+msgstr "Colocar uma questão sobre este produto"
+
+# origin: existing_pack
+#: inc/product.php:344 inc/template-tags.php:480 template-parts/product-listing.php:54
+msgid "In stock"
+msgstr "Em stock"
+
+# origin: existing_pack
+#: inc/product.php:344 inc/template-tags.php:481
+msgid "Availability on request"
+msgstr "Disponibilidade mediante pedido"
+
+# origin: existing_pack
+#: inc/product.php:351
+msgid "Availability: confirmed on quotation"
+msgstr "Disponibilidade: confirmada no orçamento"
+
+# origin: existing_pack
+#. translators: %s: minimum order quantity
+#: inc/product.php:354
+#, php-format
+msgid "Minimum order: %s"
+msgstr "Encomenda mínima: %s"
+
+# origin: existing_pack
+#: inc/product.php:361
+msgid "Ask a question"
+msgstr "Fazer uma pergunta"
+
+# origin: existing_pack
+#. translators: %s: EAN or SKU
+#: inc/product.php:366
+#, php-format
+msgid "Enquiry reference: %s"
+msgstr "Referência do pedido de informação: %s"
+
+# origin: existing_pack
+#. translators: %s: EAN or SKU
+#: inc/product.php:368
+msgid "UK business supplier"
+msgstr "Fornecedor empresarial do Reino Unido"
+
+# origin: existing_pack
+#. translators: %s: EAN or SKU
+#: inc/product.php:368
+msgid "Manufacturer-supplied specifications"
+msgstr "Especificações fornecidas pelo fabricante"
+
+# origin: existing_pack
+#: inc/product.php:370 inc/template-tags.php:828
+msgid "Buying as a business"
+msgstr "Comprar como empresa"
+
+# origin: existing_pack
+#: inc/product.php:388
+msgid "Quick actions"
+msgstr "Ações rápidas"
+
+# origin: existing_pack
+#. translators: 1: product name, 2: photo number, 3: photo count
+#: inc/product.php:39
+#, php-format
+msgid "%1$s, photo %2$d of %3$d"
+msgstr "%1$s, fotografia %2$d de %3$d"
+
+# origin: existing_pack
+#: inc/product.php:391
+msgid "Add to quote"
+msgstr "Adicionar a orçamento"
+
+# origin: existing_pack
+#: inc/product.php:394
+msgid "Full-size product photo"
+msgstr "Fotografia do produto em tamanho real"
+
+# origin: existing_pack
+#: inc/product.php:395 inc/template-tags.php:903
+msgid "Close"
+msgstr "Fechar"
+
+# origin: existing_pack
+#: inc/product.php:397
+msgid "Previous photo"
+msgstr "Fotografia anterior"
+
+# origin: existing_pack
+#: inc/product.php:398
+msgid "Next photo"
+msgstr "Fotografia seguinte"
+
+# origin: existing_pack
+#. translators: %s: image description
+#: inc/product.php:65
+#, php-format
+msgid "Show: %s"
+msgstr "Mostrar: %s"
+
+# origin: existing_pack
+#: inc/product.php:70
+msgid "Product photos"
+msgstr "Fotografias do produto"
+
+# origin: existing_pack
+#: inc/product.php:73
+msgid "Zoom: open full-size photo"
+msgstr "Aumentar: abrir fotografia em tamanho real"
+
+# origin: existing_pack
+#: inc/product.php:73
+msgid "Zoom"
+msgstr "Aumentar"
+
+# origin: existing_pack
+#: inc/quote.php:49
+msgid "Add to quote list"
+msgstr "Adicionar à lista de orçamentos"
+
+# origin: existing_pack
+#. translators: 1: product name, 2: SKU suffix
+#: inc/quote.php:61
+#, php-format
+msgid "Quote request: %1$s%2$s"
+msgstr "Pedido de orçamento: %1$s%2$s"
+
+# origin: existing_pack
+#: inc/quote.php:66
+msgid "Ask for a quote"
+msgstr "Solicitar um orçamento"
+
+# origin: existing_pack
+#. translators: %s: product name
+#: inc/seo.php:117
+#, php-format
+msgid "%s: specifications, documents and trade terms. Pricing on enquiry."
+msgstr "%s: especificações, documentos e termos comerciais. Preços mediante consulta."
+
+# origin: existing_pack
+#. translators: 1: department, 2: site name
+#: inc/seo.php:124
+#, php-format
+msgid "%1$s at %2$s: browse by department or brand and build a quote list; we reply with trade pricing, availability and lead time."
+msgstr "%1$s em %2$s: navegue por departamento ou marca e crie uma lista de orçamentos; responderemos com preços comerciais, disponibilidade e prazo de entrega."
+
+# origin: existing_pack
+#. translators: 1: department, 2: site name
+#: inc/seo.php:124 inc/template-tags.php:336 inc/template-tags.php:1053 template-parts/product-listing.php:15
+msgid "This department"
+msgstr "Este departamento"
+
+# origin: existing_pack
+#: inc/setup.php:62
+msgid "Department strip (under the header belt)"
+msgstr "Barra de departamento (abaixo do cinto do cabeçalho)"
+
+# origin: existing_pack
+#: inc/setup.php:63
+msgid "Footer column 1"
+msgstr "Coluna de rodapé 1"
+
+# origin: existing_pack
+#: inc/setup.php:64
+msgid "Footer column 2"
+msgstr "Coluna de rodapé 2"
+
+# origin: existing_pack
+#: inc/setup.php:65
+msgid "Footer column 3"
+msgstr "Coluna de rodapé 3"
+
+# origin: existing_pack
+#: inc/setup.php:66
+msgid "Footer column 4"
+msgstr "Coluna de rodapé 4"
+
+# origin: existing_pack
+#: inc/setup.php:79 woocommerce/content-single-product.php:270
+msgid "At a glance"
+msgstr "De relance"
+
+# origin: existing_pack
+#: inc/setup.php:83 inc/setup.php:84 woocommerce/content-single-product.php:135
+msgid "Product information"
+msgstr "Informação do produto"
+
+# origin: existing_pack
+#: inc/setup.php:92 inc/template-tags.php:871
+msgid "Footer"
+msgstr "Rodapé"
+
+# origin: existing_pack
+#: inc/template-tags.php:1024 inc/template-tags.php:1025 search.php:96 search.php:97
+msgid "Refine results"
+msgstr "Refinar resultados"
+
+# origin: existing_pack
+#: inc/template-tags.php:1026 search.php:99
+msgid "Department"
+msgstr "Departamento"
+
+# origin: existing_pack
+#: inc/template-tags.php:1069 search.php:116
+msgid "Availability"
+msgstr "Disponibilidade"
+
+# origin: existing_pack
+#: inc/template-tags.php:1070 search.php:117
+msgid "In stock now"
+msgstr "Em stock agora"
+
+# origin: existing_pack
+#: inc/template-tags.php:1073 search.php:119
+msgid "Filters narrow the results already loaded on this page; the links above open the full department lists."
+msgstr "Os filtros estreitam os resultados já carregados nesta página; os links acima abrem as listas completas de departamentos."
+
+# origin: existing_pack
+#: inc/template-tags.php:1085
+msgid "this product"
+msgstr "este produto"
+
+# origin: existing_pack
+#. translators: %s: product or department
+#: inc/template-tags.php:1088
+#, php-format
+msgid "How do I get a price for %s?"
+msgstr "Como posso obter um preço para %s?"
+
+# origin: existing_pack
+#. translators: %s: product or department
+#: inc/template-tags.php:1089
+msgid "Can I order a single unit?"
+msgstr "Posso encomendar uma única unidade?"
+
+# origin: existing_pack
+#. translators: %s: product or department
+#: inc/template-tags.php:1090
+msgid "Can you deliver direct to my customer?"
+msgstr "Podem entregar diretamente ao meu cliente?"
+
+# origin: existing_pack
+#: inc/template-tags.php:1091
+msgid "How do I return an item?"
+msgstr "Como posso devolver um artigo?"
+
+# origin: existing_pack
+#: inc/template-tags.php:1092
+msgid "What warranty applies?"
+msgstr "Que garantia se aplica?"
+
+# origin: existing_pack
+#: inc/template-tags.php:1093
+msgid "Do I need a trade account to order?"
+msgstr "Preciso de uma conta comercial para efetuar uma encomenda?"
+
+# origin: existing_pack
+#: inc/template-tags.php:1133
+msgid "Who you are buying from"
+msgstr "De quem está a comprar"
+
+# origin: existing_pack
+#. translators: 1: store name, 2: email link
+#: inc/template-tags.php:1136
+#, php-format
+msgid "You are buying from %1$s. Questions: %2$s."
+msgstr "Está a comprar a %1$s. Questões: %2$s."
+
+# origin: existing_pack
+#. translators: %s: store name
+#: inc/template-tags.php:1138
+#, php-format
+msgid "You are buying from %s."
+msgstr "Está a comprar a %s."
+
+# origin: existing_pack
+#: inc/template-tags.php:1143
+msgid "VAT"
+msgstr "IVA"
+
+# origin: existing_pack
+#: inc/template-tags.php:1143
+msgid "VAT is shown on our VAT invoice."
+msgstr "O IVA é indicado na nossa fatura de IVA."
+
+# origin: existing_pack
+#. translators: %s: clause link
+#: inc/template-tags.php:1156 woocommerce/content-single-product.php:191
+msgid "Buying from us"
+msgstr "Comprar connosco"
+
+# origin: existing_pack
+#: inc/template-tags.php:1185
+msgid "This page shows no prices until pricing is configured for your destination."
+msgstr "Esta página não apresenta preços até que os preços sejam configurados para o seu destino."
+
+# origin: existing_pack
+#: inc/template-tags.php:1188
+msgid "Basket unavailable until pricing is configured"
+msgstr "Carrinho indisponível até que os preços sejam configurados."
+
+# origin: existing_pack
+#: inc/template-tags.php:1192
+msgid "Prices, VAT and delivery come from the store at the moment this page is shown."
+msgstr "Os preços, o IVA e a entrega provêm da loja no momento em que esta página é apresentada."
+
+# origin: curated_footer_label
+#: inc/template-tags.php:179
+msgid "Legal information"
+msgstr "Informações legais"
+
+# origin: existing_pack
+#. translators: %s: customer's display name
+#: inc/template-tags.php:196
+#, php-format
+msgid "Hello, %s"
+msgstr "Olá, %s"
+
+# origin: existing_pack
+#. translators: %s: customer's display name
+#: inc/template-tags.php:197
+msgid "Hello, sign in"
+msgstr "Olá, iniciar sessão"
+
+# origin: existing_pack
+#: inc/template-tags.php:202
+msgid "Deliver to"
+msgstr "Entregar em"
+
+# origin: existing_pack
+#: inc/template-tags.php:204
+msgid "Account & Lists"
+msgstr "Conta e Listas"
+
+# origin: existing_pack
+#: inc/template-tags.php:205
+msgid "& Orders"
+msgstr "& Encomendas"
+
+# origin: existing_pack
+#: inc/template-tags.php:206
+msgid "Your"
+msgstr "O seu"
+
+# origin: existing_pack
+#: inc/template-tags.php:206
+msgid "Quote list"
+msgstr "Lista de orçamentos"
+
+# origin: existing_pack
+#: inc/template-tags.php:208 inc/template-tags.php:769
+msgid "Basket"
+msgstr "Carrinho"
+
+# origin: existing_pack
+#: inc/template-tags.php:211 template-parts/product-listing.php:52
+msgid "Departments"
+msgstr "Departamentos"
+
+# origin: existing_pack
+#: inc/template-tags.php:249
+msgid "All"
+msgstr "Todos"
+
+# origin: existing_pack
+#: inc/template-tags.php:306 inc/template-tags.php:307
+msgid "In this department"
+msgstr "Neste departamento"
+
+# origin: existing_pack
+#: inc/template-tags.php:316
+msgid "Home"
+msgstr "Início"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: inc/template-tags.php:323 search.php:65 search.php:185
+#, php-format
+msgid "Results for “%s”"
+msgstr "Resultados para “%s”"
+
+# origin: existing_pack
+#: inc/template-tags.php:341 inc/template-tags.php:777 template-parts/product-listing.php:15
+msgid "All departments"
+msgstr "Todos os departamentos"
+
+# origin: pod_machine_draft
+#: inc/template-tags.php:361
+msgid "Product"
+msgstr "Produto"
+
+# origin: existing_pack
+#: inc/template-tags.php:366 page.php:33 page.php:45
+msgid "Page"
+msgstr "Página"
+
+# origin: pod_machine_draft
+#: inc/template-tags.php:373 index.php:19
+msgid "Archive"
+msgstr "Arquivo"
+
+# origin: existing_pack
+#: inc/template-tags.php:393
+msgid "Breadcrumb"
+msgstr "Migalhas de pão"
+
+# origin: existing_pack
+#: inc/template-tags.php:443 inc/template-tags.php:1062 search.php:110
+msgid "Brand"
+msgstr "Marca"
+
+# origin: pod_machine_draft
+#: inc/template-tags.php:446
+msgid "MPN / SKU"
+msgstr "MPN / SKU"
+
+# origin: existing_pack
+#: inc/template-tags.php:449 woocommerce/content-single-product.php:260
+msgid "EAN"
+msgstr "EAN"
+
+# origin: existing_pack
+#: inc/template-tags.php:452
+msgid "Available"
+msgstr "Disponível"
+
+# origin: pod_machine_draft
+#: inc/template-tags.php:460
+msgid "Min. order"
+msgstr "Encomenda mínima"
+
+# origin: existing_pack
+#: inc/template-tags.php:477
+msgid "Trade terms quoted per customer"
+msgstr "Termos comerciais cotados por cliente"
+
+# origin: existing_pack
+#: inc/template-tags.php:484
+msgid "Add to basket"
+msgstr "Adicionar ao carrinho"
+
+# origin: existing_pack
+#: inc/template-tags.php:498
+msgid "Full specification"
+msgstr "Especificação completa"
+
+# origin: existing_pack
+#: inc/template-tags.php:529
+msgid "Featured"
+msgstr "Em destaque"
+
+# origin: existing_pack
+#: inc/template-tags.php:530
+msgid "Newest first"
+msgstr "Mais recentes primeiro"
+
+# origin: existing_pack
+#: inc/template-tags.php:531
+msgid "Price: low to high"
+msgstr "Preço: mais baixo para mais alto"
+
+# origin: existing_pack
+#: inc/template-tags.php:532
+msgid "Price: high to low"
+msgstr "Preço: mais alto para mais baixo"
+
+# origin: existing_pack
+#: inc/template-tags.php:536
+msgid "Relevance"
+msgstr "Relevância"
+
+# origin: existing_pack
+#. translators: 1: first result number, 2: last result number, 3: total, 4: where
+#: inc/template-tags.php:545
+#, php-format
+msgid "%1$s of %2$s %3$s"
+msgstr "%1$s de %2$s %3$s"
+
+# origin: existing_pack
+#: inc/template-tags.php:549
+msgid "Sort by"
+msgstr "Ordenar por"
+
+# origin: existing_pack
+#: inc/template-tags.php:557
+msgid "Go"
+msgstr "Ir"
+
+# origin: existing_pack
+#: inc/template-tags.php:576 index.php:62
+msgid "Previous"
+msgstr "Anterior"
+
+# origin: existing_pack
+#: inc/template-tags.php:582 index.php:63
+msgid "Next"
+msgstr "Seguinte"
+
+# origin: existing_pack
+#. translators: 1: page number, 2: page count
+#: inc/template-tags.php:585
+#, php-format
+msgid "Page %1$s of %2$s"
+msgstr "Página %1$s de %2$s"
+
+# origin: existing_pack
+#. translators: 1: page number, 2: page count
+#: inc/template-tags.php:586
+msgid "Pagination"
+msgstr "Paginação"
+
+# origin: existing_pack
+#: inc/template-tags.php:606
+msgid "Load more"
+msgstr "Carregar mais"
+
+# origin: existing_pack
+#: inc/template-tags.php:606
+msgid "results"
+msgstr "resultados"
+
+# origin: existing_pack
+#. translators: %s: date
+#: inc/template-tags.php:633 woocommerce/content-single-product.php:298
+#, php-format
+msgid "Page generated %s."
+msgstr "Página gerada em %s."
+
+# origin: existing_pack
+#. translators: %s: date
+#: inc/template-tags.php:634 woocommerce/content-single-product.php:300
+msgid "No ratings and no reviews of any kind are shown on this page."
+msgstr "Não são apresentadas classificações ou avaliações nesta página."
+
+# origin: existing_pack
+#: inc/template-tags.php:638 woocommerce/content-single-product.php:292
+msgid "Data provenance."
+msgstr "Proveniência dos dados."
+
+# origin: existing_pack
+#: inc/template-tags.php:666
+msgid "Product data from our catalogue."
+msgstr "Dados do produto do nosso catálogo."
+
+# origin: existing_pack
+#. translators: %s: date
+#: inc/template-tags.php:669 woocommerce/content-single-product.php:295
+#, php-format
+msgid "Product data from our catalogue, last updated %s."
+msgstr "Dados do produto do nosso catálogo, atualizados pela última vez em %s."
+
+# origin: existing_pack
+#: inc/template-tags.php:755
+msgid "Quote request"
+msgstr "Pedido de orçamento"
+
+# origin: existing_pack
+#: inc/template-tags.php:757 inc/template-tags.php:758
+msgid "Automated help"
+msgstr "Ajuda automatizada"
+
+# origin: pod_machine_draft
+#: inc/template-tags.php:763 inc/template-tags.php:808
+msgid "Dropshipping"
+msgstr "Dropshipping"
+
+# origin: existing_pack
+#: inc/template-tags.php:781
+msgid "Your orders"
+msgstr "As suas encomendas"
+
+# origin: existing_pack
+#: inc/template-tags.php:782 inc/template-tags.php:893
+msgid "Your quote list"
+msgstr "A sua lista de orçamentos"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#. translators: %s: number of items in a department
+#: inc/template-tags.php:798
+#, php-format
+msgid "%s item"
+msgid_plural "%s items"
+msgstr[0] "%s artigo"
+msgstr[1] "%s artigos"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:804
+msgid "Every department"
+msgstr "Todas as categorias"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:806
+msgid "Trade pricing by reply"
+msgstr "Preços profissionais na nossa resposta"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:807
+msgid "Saved quotes and orders"
+msgstr "Orçamentos e encomendas guardados"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:808
+msgid "Delivered to your customer"
+msgstr "Entregue ao seu cliente"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:809
+msgid "Policy and process"
+msgstr "Política e procedimento"
+
+# origin: existing_pack
+#: inc/template-tags.php:833
+msgid "Most stocked departments"
+msgstr "Departamentos com maior stock"
+
+# origin: existing_pack
+#: inc/template-tags.php:856
+msgid "Terms & conditions"
+msgstr "Termos e condições"
+
+# origin: existing_pack
+#: inc/template-tags.php:857
+msgid "Privacy policy"
+msgstr "Política de privacidade"
+
+# origin: existing_pack
+#: inc/template-tags.php:870
+msgid "Back to top"
+msgstr "Voltar ao topo"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:876
+msgid "Legal"
+msgstr "Informação legal"
+
+# origin: existing_pack
+#: inc/template-tags.php:895
+msgid "Nothing saved yet. Use \"Add to quote list\" on any product."
+msgstr "Ainda não foi nada guardado. Utilize \"Adicionar à lista de orçamentos\" em qualquer produto."
+
+# origin: existing_pack
+#: inc/template-tags.php:899
+msgid "Email this quote request"
+msgstr "Enviar este pedido de orçamento por email"
+
+# origin: existing_pack
+#. translators: %s: enquiry email address
+#: inc/template-tags.php:908
+#, php-format
+msgid "Saved in this browser only. The email goes to %s with your items listed; we reply with trade pricing and availability."
+msgstr "Guardado apenas neste navegador. O email é enviado para %s com os seus artigos listados; responderemos com preços comerciais e disponibilidade."
+
+# origin: existing_pack
+#. translators: %s: enquiry email address
+#: inc/template-tags.php:910
+msgid "Saved in this browser only."
+msgstr "Guardado apenas neste navegador."
+
+# origin: pod_machine_draft
+#: index.php:17
+msgid "Articles"
+msgstr "Artigos"
+
+# origin: pod_machine_draft
+#: index.php:21 index.php:45 search.php:135
+msgid "Article"
+msgstr "Artigo"
+
+# origin: existing_pack
+#: index.php:46
+msgid "Published"
+msgstr "Publicado"
+
+# origin: existing_pack
+#: index.php:68
+msgid "Nothing is published here yet."
+msgstr "Nada foi publicado aqui ainda."
+
+# origin: existing_pack
+#. translators: %s: customer's display name
+#: page-account.php:19
+#, php-format
+msgid "Signed in as %s. Orders, addresses and account details are on the tabs below."
+msgstr "Iniciado sessão como %s. As encomendas, moradas e detalhes da conta estão nos separadores abaixo."
+
+# origin: existing_pack
+#: page-account.php:23
+msgid "Sign in, or register for a trade account, to see your orders, addresses and trade terms."
+msgstr "Inicie sessão ou registe-se para uma conta comercial para ver as suas encomendas, moradas e termos comerciais."
+
+# origin: existing_pack
+#: page-account.php:26
+msgid "Your trade account"
+msgstr "A sua conta comercial"
+
+# origin: owner_approved_placeholder_repair
+#. translators: %d: number of items
+#: page-cart.php:18
+#, php-format
+msgid "Your basket holds %d item."
+msgid_plural "Your basket holds %d items."
+msgstr[0] "O seu carrinho contém %d artigo."
+msgstr[1] "O seu carrinho contém %d artigos."
+
+# origin: existing_pack
+#: page-cart.php:24
+msgid "Prices excl. VAT; VAT shown separately at checkout, and delivery is shown here before checkout."
+msgstr "Preços sem IVA; o IVA é indicado separadamente no checkout e a entrega é apresentada aqui antes do checkout."
+
+# origin: existing_pack
+#: page-cart.php:27
+msgid "Sales tax calculated at checkout, and delivery is shown here before checkout."
+msgstr "Imposto sobre vendas calculado no checkout e a entrega é apresentada aqui antes do checkout."
+
+# origin: existing_pack
+#: page-cart.php:30
+msgid "Total prices shown, and delivery is shown here before checkout."
+msgstr "Preços totais apresentados e a entrega é apresentada aqui antes do checkout."
+
+# origin: existing_pack
+#: page-cart.php:33
+msgid "Delivery is shown here before checkout."
+msgstr "A entrega é apresentada aqui antes de finalizar a compra."
+
+# origin: existing_pack
+#: page-cart.php:37
+msgid "Your basket is empty. Add products from any department, or build a quote list instead."
+msgstr "O seu carrinho está vazio. Adicione produtos de qualquer departamento ou crie uma lista de orçamentos."
+
+# origin: existing_pack
+#. translators: %d: number of lines
+#: page-cart.php:55
+#, php-format
+msgid "Quote request for basket (%d item)"
+msgid_plural "Quote request for basket (%d items)"
+msgstr[0] "Pedido de orçamento para o carrinho (%d artigo)"
+msgstr[1] "Pedido de orçamento para o carrinho (%d artigos)"
+
+# origin: existing_pack
+#: page-cart.php:59
+msgid "Request a quote for this basket"
+msgstr "Solicitar um orçamento para este carrinho"
+
+# origin: existing_pack
+#: page-cart.php:59
+msgid "We reply by email with trade pricing, availability and lead time."
+msgstr "Responderemos por email com preços comerciais, disponibilidade e prazo de entrega."
+
+# origin: existing_pack
+#: page-cart.php:62
+msgid "Your basket"
+msgstr "O seu carrinho"
+
+# origin: existing_pack
+#: page-checkout.php:20
+msgid "Your details, delivery and payment on one page. Prices excl. VAT; VAT shown separately at checkout, and the order total includes delivery."
+msgstr "Os seus dados, entrega e pagamento numa única página. Preços sem IVA; IVA apresentado separadamente no checkout, e o total da encomenda inclui a entrega."
+
+# origin: existing_pack
+#: page-checkout.php:23
+msgid "Your details, delivery and payment on one page. Sales tax calculated at checkout, and the order total includes delivery."
+msgstr "Os seus dados, entrega e pagamento numa única página. Imposto sobre vendas calculado no checkout, e o total da encomenda inclui a entrega."
+
+# origin: existing_pack
+#: page-checkout.php:26
+msgid "Your details, delivery and payment on one page. Total prices shown, and the order total includes delivery."
+msgstr "Os seus dados, entrega e pagamento numa única página. Preços totais apresentados, e o total da encomenda inclui a entrega."
+
+# origin: existing_pack
+#: page-checkout.php:29
+msgid "Your details, delivery and payment on one page. The order total includes delivery."
+msgstr "Os seus dados, entrega e pagamento numa única página. O total da encomenda inclui a entrega."
+
+# origin: existing_pack
+#: page-checkout.php:32
+msgid "Checkout"
+msgstr "Finalizar compra"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:126
+#, php-format
+msgid "results for “%s”"
+msgstr "resultados para “%s”"
+
+# origin: existing_pack
+#: search.php:147
+msgid "Didn’t find it?"
+msgstr "Não encontrou o que procurava?"
+
+# origin: existing_pack
+#: search.php:148
+msgid "Narrow these results, browse the department, or ask a person."
+msgstr "Refine estes resultados, explore o departamento ou contacte um assistente."
+
+# origin: existing_pack
+#: search.php:148
+msgid "Narrow these results or browse the department."
+msgstr "Refine estes resultados ou explore o departamento."
+
+# origin: existing_pack
+#: search.php:150
+msgid "Refine within these results"
+msgstr "Refinar dentro destes resultados"
+
+# origin: existing_pack
+#: search.php:151
+msgid "Add words to narrow these results"
+msgstr "Adicione palavras para refinar estes resultados"
+
+# origin: existing_pack
+#: search.php:151
+msgid "Refine"
+msgstr "Refinar"
+
+# origin: existing_pack
+#: search.php:156
+msgid "Browse the department"
+msgstr "Explorar o departamento"
+
+# origin: existing_pack
+#. translators: %s: department
+#: search.php:159
+#, php-format
+msgid "Browse all of %s"
+msgstr "Navegar por todos os %s"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:166
+#, php-format
+msgid "I searched for “%s” and need help finding the right item."
+msgstr "Procurei por “%s” e preciso de ajuda para encontrar o artigo certo."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:174 search.php:232
+#, php-format
+msgid "Ask us about “%s”"
+msgstr "Pergunte-nos sobre “%s”"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:176 search.php:234 template-parts/product-listing.php:108
+msgid "Ask the automated helper"
+msgstr "Pergunte ao assistente automatizado"
+
+# origin: existing_pack
+#. translators: 1: query, 2: site
+#: search.php:194
+#, php-format
+msgid "No products match “%1$s” at %2$s. Try different words or a department below, or ask a person: we reply."
+msgstr "Não foram encontrados produtos correspondentes a “%1$s” em %2$s. Tente palavras diferentes ou um departamento abaixo, ou pergunte a um funcionário: responderemos."
+
+# origin: existing_pack
+#. translators: 1: query, 2: site
+#: search.php:196
+#, php-format
+msgid "No products match “%1$s” at %2$s. Try different words or a department below."
+msgstr "Não foram encontrados produtos correspondentes a “%1$s” em %2$s. Tente palavras diferentes ou um departamento abaixo."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:206
+#, php-format
+msgid "Nothing matched “%s”"
+msgstr "Nada correspondeu a “%s”"
+
+# origin: existing_pack
+#: search.php:209
+msgid "Try different words, start from a department, or ask a person."
+msgstr "Tente palavras diferentes, comece por um departamento ou pergunte a um funcionário."
+
+# origin: existing_pack
+#: search.php:209
+msgid "Try different words or start from a department."
+msgstr "Tente palavras diferentes ou comece por um departamento."
+
+# origin: existing_pack
+#: search.php:211
+msgid "Search again"
+msgstr "Pesquisar novamente"
+
+# origin: existing_pack
+#: search.php:212
+msgid "Try fewer or different words"
+msgstr "Tente menos ou palavras diferentes"
+
+# origin: existing_pack
+#: search.php:212 searchform.php:37
+msgid "Search"
+msgstr "Pesquisar"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:224
+#, php-format
+msgid "I searched for “%s” and could not find what I need."
+msgstr "Procurei por “%s” e não consegui encontrar o que preciso."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:55 template-parts/product-listing.php:111
+#, php-format
+msgid "Product enquiry: %s"
+msgstr "Consulta de produto: %s"
+
+# origin: existing_pack
+#. translators: 1: number of results, 2: query, 3: site
+#: search.php:71
+#, php-format
+msgid "%1$s result for “%2$s” at %3$s"
+msgid_plural "%1$s results for “%2$s” at %3$s"
+msgstr[0] "%1$s resultado para “%2$s” em %3$s"
+msgstr[1] "%1$s resultados para “%2$s” em %3$s"
+
+# origin: existing_pack
+#. translators: %s: brand names
+#: search.php:74
+#, php-format
+msgid ", led by %s"
+msgstr ", liderado por %s"
+
+# origin: existing_pack
+#: search.php:77
+msgid ". Add to your basket, or build a quote list and we reply with trade terms."
+msgstr ". Adicione ao seu carrinho, ou crie uma lista de orçamentos e responderemos com termos comerciais."
+
+# origin: existing_pack
+#: search.php:78
+msgid ". Pricing is on enquiry: add items to a quote list and we reply with trade pricing."
+msgstr ". Preços mediante consulta: adicione artigos a uma lista de orçamentos e responderemos com preços comerciais."
+
+# origin: existing_pack
+#: search.php:82 template-parts/product-listing.php:46
+msgid "Key facts"
+msgstr "Factos principais"
+
+# origin: existing_pack
+#: search.php:83 search.php:123 search.php:201 template-parts/product-listing.php:62
+msgid "Results"
+msgstr "Resultados"
+
+# origin: existing_pack
+#: search.php:85
+msgid "Brands on this page"
+msgstr "Marcas nesta página"
+
+# origin: existing_pack
+#: search.php:88
+msgid "Departments on this page"
+msgstr "Departamentos nesta página"
+
+# origin: existing_pack
+#: search.php:91
+msgid "In stock on this page"
+msgstr "Em stock nesta página"
+
+# origin: existing_pack
+#. translators: %s: site host or name
+#: searchform.php:18
+#, php-format
+msgid "Search %s"
+msgstr "Pesquisar %s"
+
+# origin: existing_pack
+#: searchform.php:24
+msgid "Search in department"
+msgstr "Pesquisar em departamento"
+
+# origin: existing_pack
+#: searchform.php:24
+msgid "All Departments"
+msgstr "Todos os Departamentos"
+
+# origin: existing_pack
+#. Description of the theme
+#: style.css
+msgid "A trade-catalogue theme for WordPress and WooCommerce. The proven information architecture of a large marketplace - header belt with department search, department strip, list-row results with a refinement sidebar, a datasheet product page with a sticky buy box, card-row home page - rendered in its own teal and amber design system. Price on enquiry by default with a client-side quote list; prices rendered per destination (excluding VAT with VAT shown separately, one VAT-inclusive total, or plus applicable sales tax, depending on where the buyer is) and the WooCommerce basket when switched on. No sale flashes, was-prices, star ratings, reviews or best-seller badges, ever. A first-party automated helper answers from the page and your published terms. One JSON-LD graph per page, AI search crawlers allowed in robots.txt. Fonts, scripts and styles are all local: no third-party request at page load; manufacturer documents open on demand as plain links."
+msgstr "Um tema de catálogo comercial para WordPress e WooCommerce. A arquitetura de informação comprovada de um grande mercado – faixa de cabeçalho com pesquisa por departamento, faixa de departamentos, resultados em linha de lista com uma barra lateral de refinamento, página de produto de folha de dados com uma caixa de compra fixa, página inicial em linha de cartão – renderizada no seu próprio sistema de design azul-petróleo e âmbar. Preço sob consulta por padrão com uma lista de orçamentos do lado do cliente; preços renderizados por destino (excluindo IVA com IVA mostrado separadamente, um total incluindo IVA ou mais imposto sobre vendas aplicável, dependendo de onde o comprador está) e o carrinho do WooCommerce quando ativado. Sem flashes de venda, preços antigos, classificações de estrelas, avaliações ou selos de mais vendidos, nunca. Um assistente automatizado de primeira parte responde da página e dos seus termos publicados. Um gráfico JSON-LD por página, rastreadores de pesquisa de IA permitidos em robots.txt. Fontes, scripts e estilos são todos locais: sem solicitação de terceiros no carregamento da página; documentos do fabricante abrem sob demanda como links simples."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:103
+msgid "Open a department in the list on the left to see only that kind of product."
+msgstr "Abra um departamento na lista à esquerda para ver apenas esse tipo de produto."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:105
+msgid "Check availability on each row: In stock, or Availability on request, with the delivery time where the store publishes it."
+msgstr "Verifique a disponibilidade em cada linha: Em stock, ou Disponibilidade sob consulta, com o prazo de entrega onde a loja o publica."
+
+# origin: existing_pack
+#. translators: %s: department
+#: template-parts/product-listing.php:113
+#, php-format
+msgid "I need help choosing from %s."
+msgstr "Preciso de ajuda para escolher entre %s."
+
+# origin: existing_pack
+#. translators: %s: department
+#: template-parts/product-listing.php:129
+#, php-format
+msgid "Buying %s from us"
+msgstr "Comprar %s de nós"
+
+# origin: existing_pack
+#. translators: 1: department, 2: site, 3: products, 4: brands
+#: template-parts/product-listing.php:25
+#, php-format
+msgid "%1$s at %2$s: %3$s products from %4$s brands"
+msgstr "%1$s em %2$s: %3$s produtos de %4$s marcas"
+
+# origin: existing_pack
+#. translators: 1: department, 2: site, 3: products
+#: template-parts/product-listing.php:28
+#, php-format
+msgid "%1$s at %2$s: %3$s products"
+msgstr "%1$s em %2$s: %3$s produtos"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:31
+msgid ". Browse by department or brand, add to your basket, or build a quote list and we reply with trade terms."
+msgstr ". Navegue por departamento ou marca, adicione ao seu carrinho ou crie uma lista de orçamentos e responderemos com termos comerciais."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:32
+msgid ", supplied to trade with pricing on enquiry. Browse by department or brand, add what you need to a quote list, and we reply with trade pricing, availability and lead time."
+msgstr ", fornecido ao comércio com preços sob consulta. Navegue por departamento ou marca, adicione o que precisa a uma lista de orçamentos e responderemos com preços comerciais, disponibilidade e prazo de entrega."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:47
+msgid "Products"
+msgstr "Produtos"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:49
+msgid "Brands"
+msgstr "Marcas"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:56
+msgid "List updated"
+msgstr "Lista atualizada"
+
+# origin: existing_pack
+#. translators: %s: department
+#: template-parts/product-listing.php:69
+#, php-format
+msgid "results in %s"
+msgstr "resultados em %s"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:85
+msgid "No products are listed in this department yet. Ask us: we source trade products on request."
+msgstr "Ainda não existem produtos listados neste departamento. Contacte-nos: adquirimos produtos comerciais mediante pedido."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:90
+msgid "Need help choosing?"
+msgstr "Precisa de ajuda para escolher?"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:91
+msgid "A short guide built only from the facts listed on this page."
+msgstr "Um guia breve construído apenas com os factos listados nesta página."
+
+# origin: existing_pack
+#. translators: %s: brand names
+#: template-parts/product-listing.php:98
+#, php-format
+msgid "Narrow by brand under Refine results: this page lists %s and others."
+msgstr "Refine os resultados por marca: esta página lista %s e outros."
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:106
+msgid "Your browser cannot play this file."
+msgstr "O seu navegador não consegue reproduzir este ficheiro."
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:106
+msgid "Open the video file directly"
+msgstr "Abrir diretamente o ficheiro de vídeo"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:111 woocommerce/content-single-product.php:228
+msgid "Video"
+msgid_plural "Videos"
+msgstr[0] "Vídeo"
+msgstr[1] "Vídeos"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:113
+msgid "Played from the manufacturer’s own file, only when you press play. No caption track is supplied with it."
+msgstr "Reproduzido a partir do ficheiro do próprio fabricante, apenas quando carrega em reproduzir. Não é fornecida nenhuma faixa de legendas."
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:115
+#, php-format
+msgid "%s’s own product video"
+msgstr "Vídeo de produto de %s"
+
+# origin: owner_approved_placeholder_repair
+#. translators: %d: number of facts
+#: woocommerce/content-single-product.php:129
+#, php-format
+msgid "%d fact"
+msgid_plural "%d facts"
+msgstr[0] "%d facto"
+msgstr[1] "%d factos"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:132
+msgid "Filter specifications"
+msgstr "Filtrar especificações"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:132
+msgid "e.g. weight, colour, warranty"
+msgstr "por exemplo, peso, cor, garantia"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:137
+msgid "Specifications as listed in our catalogue. Rows naming a price, rating, review or rank are never shown."
+msgstr "Especificações conforme listado no nosso catálogo. As linhas que indicam um preço, avaliação, comentário ou classificação nunca são apresentadas."
+
+# origin: existing_pack
+#. translators: 1: facts, 2: groups
+#: woocommerce/content-single-product.php:139
+#, php-format
+msgid "%1$d facts in %2$d groups"
+msgstr "%1$d factos em %2$d grupos"
+
+# origin: existing_pack
+#. translators: %s: document name
+#: woocommerce/content-single-product.php:151
+#, php-format
+msgid "Open %s in a new tab"
+msgstr "Abrir %s numa nova aba"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:156
+msgid "opens the manufacturer’s site"
+msgstr "abre o site do fabricante"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:161
+msgid "Product guides & documents"
+msgstr "Guias e documentos do produto"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:165
+msgid "Manufacturer documents · opens here, loaded only when you open it"
+msgstr "Documentos do fabricante · abre aqui, carregado apenas quando o abrir"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:166
+msgid "Manufacturer documents · links to the manufacturer’s site"
+msgstr "Documentos do fabricante · liga para o site do fabricante"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:174
+msgid "What’s in the box"
+msgstr "O que está na caixa"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:174
+msgid "As listed by the manufacturer."
+msgstr "Conforme listado pelo fabricante."
+
+# origin: existing_pack
+#. translators: 1: product name, 2: reference
+#: woocommerce/content-single-product.php:180
+#, php-format
+msgid "Question: %1$s (%2$s)"
+msgstr "Pergunta: %1$s (%2$s)"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:186
+msgid "About this product"
+msgstr "Sobre este produto"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:187
+msgid "Ask the automated helper about this product"
+msgstr "Pergunte ao assistente automatizado sobre este produto"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:188
+msgid "e.g. which interfaces, can you deliver to my customer"
+msgstr "por exemplo, quais as interfaces, consegue entregar ao meu cliente"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:195
+msgid "Questions and answers"
+msgstr "Perguntas e respostas"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:198
+msgid "Product answers restate the manufacturer’s specification; trade answers restate our published terms and name the clause. We do not publish other customers’ questions or answers."
+msgstr "As respostas sobre o produto reproduzem a especificação do fabricante; as respostas comerciais reproduzem os nossos termos publicados e indicam a cláusula. Não publicamos perguntas nem respostas de outros clientes."
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:199
+msgid "Answers restate the manufacturer’s specification shown on this page. We do not publish other customers’ questions or answers."
+msgstr "As respostas reproduzem a especificação do fabricante apresentada nesta página. Não publicamos perguntas nem respostas de outros clientes."
+
+# origin: existing_pack
+#. translators: %d: number of questions
+#: woocommerce/content-single-product.php:201
+#, php-format
+msgid "%d question answered"
+msgid_plural "%d questions answered"
+msgstr[0] "%d pergunta respondida"
+msgstr[1] "%d perguntas respondidas"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:215
+msgid "Similar products on this site"
+msgstr "Produtos semelhantes neste site"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:217
+msgid "Products with a page of their own here, chosen by category and brand, not matched to this model: compare the specifications before you enquire."
+msgstr "Produtos com página própria neste site, escolhidos por categoria e marca, não associados a este modelo: compare as especificações antes de fazer um pedido."
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:223
+msgid "Summary"
+msgstr "Resumo"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:224
+msgid "Key points"
+msgstr "Pontos chave"
+
+# origin: existing_pack
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:227
+msgid "Description"
+msgstr "Descrição"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:229
+msgid "Specifications"
+msgstr "Especificações"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:230
+msgid "Documents"
+msgstr "Documentos"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:231
+msgid "In the box"
+msgstr "Na caixa"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:232
+msgid "Questions"
+msgstr "Perguntas"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:233
+msgid "Similar products"
+msgstr "Produtos semelhantes"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:234
+msgid "Buy"
+msgstr "Comprar"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:248 woocommerce/content-single-product.php:248
+msgid "On this page"
+msgstr "Nesta página"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:253
+msgid "Only you can see this note: the product title is not shown to shoppers because it fails the theme’s DMCC content gate (a promotion name, a price, rating, rank or urgency claim, or a number that binds to no unit). Shoppers see the SKU as the heading and the product is hidden from listings until the title is edited."
+msgstr "Apenas você pode ver esta nota: o título do produto não é exibido aos clientes porque não passa no filtro de conteúdo DMCC do tema (um nome de promoção, um preço, classificação, posição ou alegação de urgência, ou um número que não se vincula a nenhuma unidade). Os clientes veem o SKU como o título e o produto fica oculto nas listagens até que o título seja editado."
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:256
+msgid "by"
+msgstr "por"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:263
+msgid "SKU"
+msgstr "SKU"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:277
+msgid "About this item"
+msgstr "Sobre este artigo"
+
+# origin: existing_pack
+#. translators: 1: product name
+#: woocommerce/content-single-product.php:48
+#, php-format
+msgid "The %1$s"
+msgstr "O %1$s"
+
+# origin: existing_pack
+#. translators: %s: part number
+#: woocommerce/content-single-product.php:53
+#, php-format
+msgid "(part number %s)"
+msgstr "(número de peça %s)"
+
+# origin: existing_pack
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:57
+#, php-format
+msgid "is made by %s and"
+msgstr "é fabricado por %s e"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:61
+msgid "is supplied to trade, and quotes are available for larger quantities."
+msgstr "é fornecido ao comércio, e orçamentos estão disponíveis para quantidades maiores."
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:62
+msgid "is supplied to trade with pricing on enquiry."
+msgstr "é fornecido ao comércio com preços mediante consulta."
+
+# origin: existing_pack
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:87 woocommerce/content-single-product.php:226
+#, php-format
+msgid "In %s’s words"
+msgstr "Nas palavras de %s"
+
+# origin: existing_pack
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:90
+#, php-format
+msgid "Manufacturer copy reproduced from %s’s product data. Claims with conditions attached, and any not supported by the specification table, are omitted."
+msgstr "Cópia do fabricante reproduzida dos dados do produto de %s. Alegações com condições anexas e quaisquer não suportadas pela tabela de especificações são omitidas."
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:96
+msgid "Product description"
+msgstr "Descrição do produto"

@@ -1,0 +1,2570 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: theme2exsel 1.2.0-dev\n"
+"POT-Creation-Date: 2026-10-10 00:00+0000\n"
+"PO-Revision-Date: 2026-10-27 00:00+0000\n"
+"Last-Translator: en_GB source variant (existing offline en_IE branch); RunPod label is historical pipeline header only; native review pending\n"
+"Language-Team: en_IE native review pending\n"
+"Language: en_IE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Draft-Provenance: I008 2026-10-27: 19 entries regenerated in memory from the en_GB source by the unchanged en_IE source-variant branch; cache unchanged; no agent:claude translation; no native, legal, launch or production approval\n"
+"X-Generator: scripts/localisation/locale_pipeline.py\n"
+"X-Owner-Approval: 2026-09-26 machine wording applies only to rows present before 2026-10-27; the 19 en_GB_source_variant rows added on 2026-10-27 are not owner-approved; native review pending\n"
+"X-Register: informal-professional (you)\n"
+"X-Review-State: machine_draft_owner_approved_soft=0_blocked=0\n"
+"X-Soft-Count-Scope: owner_approved_soft counts the unchanged offline source-variant gate mode; no new owner or native approval is conferred by this count.\n"
+"X-Source-Variant: en_GB\n"
+
+# origin: en_GB_source_variant
+#: 404.php:15 inc/template-tags.php:370
+msgid "Page not found"
+msgstr "Page not found"
+
+# origin: en_GB_source_variant
+#: 404.php:16
+msgid "That address does not lead to a page on this store. Search the catalogue, start from a department, or ask a person."
+msgstr "That address does not lead to a page on this store. Search the catalogue, start from a department, or ask a person."
+
+# origin: en_GB_source_variant
+#: 404.php:16
+msgid "That address does not lead to a page on this store. Search the catalogue or start from a department."
+msgstr "That address does not lead to a page on this store. Search the catalogue or start from a department."
+
+# origin: en_GB_source_variant
+#: 404.php:19
+msgid "Find what you were looking for"
+msgstr "Find what you were looking for"
+
+# origin: en_GB_source_variant
+#: 404.php:21
+msgid "Search the catalogue"
+msgstr "Search the catalogue"
+
+# origin: en_GB_source_variant
+#: 404.php:24 search.php:216
+msgid "Largest departments by item count"
+msgstr "Largest departments by item count"
+
+# origin: en_GB_source_variant
+#: 404.php:30 inc/assistant.php:49 inc/home.php:252
+msgid "Question from the website"
+msgstr "Question from the website"
+
+# origin: en_GB_source_variant
+#: 404.php:32 404.php:32 inc/assistant.php:41 inc/home.php:254 inc/product.php:196 search.php:170
+msgid "Ask a person"
+msgstr "Ask a person"
+
+# origin: en_GB_source_variant
+#: 404.php:32 search.php:170 search.php:228
+msgid "Tell us what you need; a person replies."
+msgstr "Tell us what you need; a person replies."
+
+# origin: en_GB_source_variant
+#: front-page.php:69
+msgid "Shop by brand"
+msgstr "Shop by brand"
+
+# origin: en_GB_source_variant
+#: front-page.php:73
+msgid "See all departments"
+msgstr "See all departments"
+
+# origin: en_GB_source_variant
+#: front-page.php:87 inc/customizer.php:118 inc/locale-home.php:21 inc/locale-home.php:37
+msgid "Shop by department"
+msgstr "Shop by department"
+
+# origin: en_GB_source_variant
+#: header.php:19
+msgid "Skip to product"
+msgstr "Skip to product"
+
+# origin: en_GB_source_variant
+#: header.php:19
+msgid "Skip to main content"
+msgstr "Skip to main content"
+
+# origin: en_GB_source_variant
+#: inc/assistant.php:146 inc/home.php:222 inc/locale-home.php:13 inc/locale-home.php:49 inc/template-tags.php:253 inc/template-tags.php:786
+msgid "Find a product"
+msgstr "Find a product"
+
+# origin: en_GB_source_variant
+#: inc/assistant.php:147 inc/customizer.php:39 inc/home.php:223 inc/template-tags.php:456 inc/template-tags.php:779
+msgid "Delivery"
+msgstr "Delivery"
+
+# origin: en_GB_source_variant
+#: inc/assistant.php:148 inc/customizer.php:45 inc/home.php:224 inc/template-tags.php:205 inc/template-tags.php:809
+msgid "Returns"
+msgstr "Returns"
+
+# origin: en_GB_source_variant
+#: inc/assistant.php:149 inc/customizer.php:69 inc/home.php:225
+msgid "Warranty"
+msgstr "Warranty"
+
+# origin: en_GB_source_variant
+#: inc/assistant.php:150 inc/home.php:226
+msgid "Getting a price"
+msgstr "Getting a price"
+
+# origin: en_GB_source_variant
+#: inc/assistant.php:151 inc/home.php:227
+msgid "Ordering as a business"
+msgstr "Ordering as a business"
+
+# origin: en_GB_source_variant
+#: inc/assistant.php:152 inc/home.php:251
+msgid "My quote list"
+msgstr "My quote list"
+
+# origin: en_GB_source_variant
+#. translators: %s: clause link
+#: inc/assistant.php:193 inc/template-tags.php:1119 inc/template-tags.php:1145 inc/template-tags.php:1154
+#, php-format
+msgid "Source: %s"
+msgstr "Source: %s"
+
+# origin: en_GB_source_variant
+#: inc/assistant.php:210
+msgid "our contact page"
+msgstr "our contact page"
+
+# origin: en_GB_source_variant
+#. translators: %s: the site name (Settings > General)
+#: inc/assistant.php:25
+#, php-format
+msgid "Help from %s — automated"
+msgstr "Help from %s — automated"
+
+# origin: en_GB_source_variant
+#. translators: %s: the site name (Settings > General)
+#: inc/assistant.php:26
+msgid "This is an automated helper; it answers from this page and our published terms. A person replies to anything it can't:"
+msgstr "This is an automated helper; it answers from this page and our published terms. A person replies to anything it can't:"
+
+# origin: en_GB_source_variant
+#. translators: %s: the site name (Settings > General)
+#: inc/assistant.php:27
+msgid "Help"
+msgstr "Help"
+
+# origin: en_GB_source_variant
+#: inc/assistant.php:28
+msgid "Close help"
+msgstr "Close help"
+
+# origin: en_GB_source_variant
+#: inc/assistant.php:29
+msgid "Common questions"
+msgstr "Common questions"
+
+# origin: en_GB_source_variant
+#: inc/assistant.php:30
+msgid "Ask a question about this page"
+msgstr "Ask a question about this page"
+
+# origin: en_GB_source_variant
+#: inc/assistant.php:31
+msgid "Ask"
+msgstr "Ask"
+
+# origin: en_GB_source_variant
+#: inc/assistant.php:32
+msgid "You asked"
+msgstr "You asked"
+
+# origin: en_GB_source_variant
+#: inc/assistant.php:33
+msgid "Automated answer from this page"
+msgstr "Automated answer from this page"
+
+# origin: en_GB_source_variant
+#: inc/assistant.php:34
+msgid "Automated answer from our published terms"
+msgstr "Automated answer from our published terms"
+
+# origin: en_GB_source_variant
+#: inc/assistant.php:35
+msgid "Automated answer"
+msgstr "Automated answer"
+
+# origin: en_GB_source_variant
+#: inc/assistant.php:36
+msgid "Type what you are looking for: a product name, brand, part number or EAN."
+msgstr "Type what you are looking for: a product name, brand, part number or EAN."
+
+# origin: en_GB_source_variant
+#: inc/assistant.php:37
+msgid "Matching products loaded on this page:"
+msgstr "Matching products loaded on this page:"
+
+# origin: en_GB_source_variant
+#: inc/assistant.php:38
+msgid "Matching departments on this page:"
+msgstr "Matching departments on this page:"
+
+# origin: en_GB_source_variant
+#: inc/assistant.php:39
+msgid "Nothing loaded on this page matches that."
+msgstr "Nothing loaded on this page matches that."
+
+# origin: en_GB_source_variant
+#: inc/assistant.php:40
+msgid "Search the whole catalogue for it"
+msgstr "Search the whole catalogue for it"
+
+# origin: en_GB_source_variant
+#: inc/assistant.php:42
+msgid "Not what you needed? Ask a person"
+msgstr "Not what you needed? Ask a person"
+
+# origin: en_GB_source_variant
+#: inc/assistant.php:43
+msgid "I can't answer that from this page or our terms, and I won't guess. A person can: send us the question and we reply."
+msgstr "I can't answer that from this page or our terms, and I won't guess. A person can: send us the question and we reply."
+
+# origin: en_GB_source_variant
+#: inc/assistant.php:44
+msgid "Send your question to a person"
+msgstr "Send your question to a person"
+
+# origin: en_GB_source_variant
+#: inc/assistant.php:45
+msgid "Your quote list holds"
+msgstr "Your quote list holds"
+
+# origin: en_GB_source_variant
+#: inc/assistant.php:46
+msgid "Your quote list is empty. Use Add to quote list on any product."
+msgstr "Your quote list is empty. Use Add to quote list on any product."
+
+# origin: en_GB_source_variant
+#: inc/assistant.php:47
+msgid "It is saved in this browser only."
+msgstr "It is saved in this browser only."
+
+# origin: en_GB_source_variant
+#: inc/assistant.php:48
+msgid "Open your quote list"
+msgstr "Open your quote list"
+
+# origin: en_GB_source_variant
+#: inc/assistant.php:50
+msgid "Ask a person instead"
+msgstr "Ask a person instead"
+
+# origin: en_GB_source_variant
+#. translators: %s: number of items
+#: inc/catalogue-data.php:552 inc/catalogue-data.php:760
+#, php-format
+msgid "%s items for trade buyers"
+msgstr "%s items for trade buyers"
+
+# origin: en_GB_source_variant
+#: inc/catalogue-data.php:555 inc/home.php:34
+msgid "Shop now"
+msgstr "Shop now"
+
+# origin: en_GB_source_variant
+#: inc/catalogue-data.php:555 inc/home.php:313 inc/template-tags.php:766
+msgid "Open a trade account"
+msgstr "Open a trade account"
+
+# origin: en_GB_source_variant
+#. translators: %s: billing country name
+#: inc/checkout-fields.php:100
+#, php-format
+msgid "Enter a VAT number valid for %s: 8 to 15 letters and digits."
+msgstr "Enter a VAT number valid for %s: 8 to 15 letters and digits."
+
+# origin: en_GB_source_variant
+#: inc/checkout-fields.php:120
+msgid "Purchase order number"
+msgstr "Purchase order number"
+
+# origin: en_GB_source_variant
+#: inc/checkout-fields.php:121
+msgid "Printed on our invoice so your accounts team can match it."
+msgstr "Printed on our invoice so your accounts team can match it."
+
+# origin: en_GB_source_variant
+#: inc/checkout-fields.php:130
+msgid "VAT number"
+msgstr "VAT number"
+
+# origin: en_GB_source_variant
+#: inc/checkout-fields.php:131
+msgid "With the country prefix, for example NL123456789B01."
+msgstr "With the country prefix, for example NL123456789B01."
+
+# origin: en_GB_source_variant
+#: inc/checkout-fields.php:163
+msgid "This VAT number could not be confirmed with the EU VAT register (VIES). Check it, or leave the field empty and we will contact you."
+msgstr "This VAT number could not be confirmed with the EU VAT register (VIES). Check it, or leave the field empty and we will contact you."
+
+# origin: en_GB_source_variant
+#: inc/checkout-fields.php:169
+msgid "Use letters, numbers, spaces, dots, dashes and slashes only, up to 35 characters."
+msgstr "Use letters, numbers, spaces, dots, dashes and slashes only, up to 35 characters."
+
+# origin: en_GB_source_variant
+#. translators: 1: billing country name, 2: format example such as NL123456789B01
+#: inc/checkout-fields.php:97
+#, php-format
+msgid "Enter a VAT number valid for %1$s, for example %2$s."
+msgstr "Enter a VAT number valid for %1$s, for example %2$s."
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:109
+msgid "United Kingdom"
+msgstr "United Kingdom"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:110
+msgid "United Kingdom, English"
+msgstr "United Kingdom, English"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:112
+msgid "Trade supply · UK"
+msgstr "Trade supply · UK"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:116
+msgid "Get to know us"
+msgstr "Get to know us"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:117
+msgid "Trade with us"
+msgstr "Trade with us"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:119
+msgid "Let us help you"
+msgstr "Let us help you"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:215
+msgid "theme2exsel shows prices only while WooCommerce calculates tax. Switch on WooCommerce > Settings > General > \"Enable tax rates and calculations\", then switch Show prices on. How each price is laid out (excluding VAT with VAT listed separately, one total price, or US sales tax) follows the destination and is set by the theme. Until then every page stays on price on enquiry."
+msgstr "theme2exsel shows prices only while WooCommerce calculates tax. Switch on WooCommerce > Settings > General > \"Enable tax rates and calculations\", then switch Show prices on. How each price is laid out (excluding VAT with VAT listed separately, one total price, or US sales tax) follows the destination and is set by the theme. Until then every page stays on price on enquiry."
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:224
+msgid "theme2exsel: prices are switched on, but no destination price presentation is available (the region layer is not active), so every page stays on price on enquiry and the basket, checkout and account pages are closed."
+msgstr "theme2exsel: prices are switched on, but no destination price presentation is available (the region layer is not active), so every page stays on price on enquiry and the basket, checkout and account pages are closed."
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:266
+msgid "theme2exsel: the basket, checkout and account pages are closed to shoppers (\"Basket unavailable until pricing is configured\"). Switch on WooCommerce > Settings > General > \"Enable tax rates and calculations\"."
+msgstr "theme2exsel: the basket, checkout and account pages are closed to shoppers (\"Basket unavailable until pricing is configured\"). Switch on WooCommerce > Settings > General > \"Enable tax rates and calculations\"."
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:27
+msgid "Pricing"
+msgstr "Pricing"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:28
+msgid "This page carries no price: trade terms are quoted per customer. A quoted price is exclusive of VAT, and VAT is charged on our VAT invoice."
+msgstr "This page carries no price: trade terms are quoted per customer. A quoted price is exclusive of VAT, and VAT is charged on our VAT invoice."
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:29
+msgid "Terms 9.3"
+msgstr "Terms 9.3"
+
+# origin: en_GB_source_variant
+#. translators: %s: minimum order quantity
+#: inc/customizer.php:33 inc/product.php:356
+msgid "Quantity"
+msgstr "Quantity"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:34
+msgid "Single units welcome; any quantity quoted."
+msgstr "Single units welcome; any quantity quoted."
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:35
+msgid "Dropshipping page"
+msgstr "Dropshipping page"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:40
+msgid "To your address, or direct to your end customer. The contract forms when we email a Dispatch Confirmation - or, for goods sent straight to your customer, a Reservation Confirmation."
+msgstr "To your address, or direct to your end customer. The contract forms when we email a Dispatch Confirmation - or, for goods sent straight to your customer, a Reservation Confirmation."
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:41
+msgid "Terms 5.4, 5.5 and 6.1"
+msgstr "Terms 5.4, 5.5 and 6.1"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:419 inc/template-tags.php:636 woocommerce/content-single-product.php:303
+msgid "This page carries no price: trade terms are quoted per customer."
+msgstr "This page carries no price: trade terms are quoted per customer."
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:420
+msgid "Trade terms are quoted per customer."
+msgstr "Trade terms are quoted per customer."
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:46
+msgid "Request a return within 14 days of delivery, by email, quoting the invoice number. Authorised hardware returns must be unused and complete in unopened original packaging, returned at your cost within 28 business days of authorisation."
+msgstr "Request a return within 14 days of delivery, by email, quoting the invoice number. Authorised hardware returns must be unused and complete in unopened original packaging, returned at your cost within 28 business days of authorisation."
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:47
+msgid "Returns policy and Terms 12"
+msgstr "Returns policy and Terms 12"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:502
+msgid "theme2exsel"
+msgstr "theme2exsel"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:503
+msgid "Store-wide options. Defaults are the certified theme2exsel values."
+msgstr "Store-wide options. Defaults are the certified theme2exsel values."
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:509
+msgid "Store and prices"
+msgstr "Store and prices"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:51
+msgid "Cancellation"
+msgstr "Cancellation"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:52
+msgid "An order cancelled after dispatch carries a restocking fee; the amount is set out in the terms."
+msgstr "An order cancelled after dispatch carries a restocking fee; the amount is set out in the terms."
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:523
+msgid "Show prices"
+msgstr "Show prices"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:524
+msgid "Off (default): every catalogue and product page says \"Price on enquiry\" and offers the quote list. On: the price in the presentation of the destination (excluding VAT with VAT listed separately for the United Kingdom and the Netherlands, one total price elsewhere, US sales tax for the United States), the add-to-basket form, and Product structured data with an offer. Needs WooCommerce tax calculation enabled and a destination price presentation; otherwise it stays off."
+msgstr "Off (default): every catalogue and product page says \"Price on enquiry\" and offers the quote list. On: the price in the presentation of the destination (excluding VAT with VAT listed separately for the United Kingdom and the Netherlands, one total price elsewhere, US sales tax for the United States), the add-to-basket form, and Product structured data with an offer. Needs WooCommerce tax calculation enabled and a destination price presentation; otherwise it stays off."
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:529
+msgid "Contact page (a human route for questions when there is no enquiry email; none = no automated helper without an email)"
+msgstr "Contact page (a human route for questions when there is no enquiry email; none = no automated helper without an email)"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:53
+msgid "Terms 6"
+msgstr "Terms 6"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:530
+msgid "Deliver-to label (header)"
+msgstr "Deliver-to label (header)"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:531
+msgid "Locale pills (footer, comma-separated)"
+msgstr "Locale pills (footer, comma-separated)"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:532
+msgid "Automated helper endpoint (same-origin path, empty = answers from the page only)"
+msgstr "Automated helper endpoint (same-origin path, empty = answers from the page only)"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:543
+msgid "Trade terms (nine rows)"
+msgstr "Trade terms (nine rows)"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:545
+msgid "Shown in the footer, the buy box, the trade FAQ and the automated helper. Restate your published terms only; cite the clause."
+msgstr "Shown in the footer, the buy box, the trade FAQ and the automated helper. Restate your published terms only; cite the clause."
+
+# origin: en_GB_source_variant
+#. translators: 1: row number, 2: field name
+#: inc/customizer.php:565
+#, php-format
+msgid "Term %1$d: %2$s"
+msgstr "Term %1$d: %2$s"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:57
+msgid "Resold goods"
+msgstr "Resold goods"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:575
+msgid "Home hero tiles (six)"
+msgstr "Home hero tiles (six)"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:577
+msgid "Leave a field empty to use the default: the six largest product categories that have a thumbnail, their item counts, links and product photos."
+msgstr "Leave a field empty to use the default: the six largest product categories that have a thumbnail, their item counts, links and product photos."
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:58
+msgid "Once you have resold an item you cannot return it, unless it is found defective within 7 days of delivery."
+msgstr "Once you have resold an item you cannot return it, unless it is found defective within 7 days of delivery."
+
+# origin: en_GB_source_variant
+#. translators: %d: tile number
+#: inc/customizer.php:586
+#, php-format
+msgid "Tile %d title"
+msgstr "Tile %d title"
+
+# origin: en_GB_source_variant
+#. translators: %d: tile number
+#: inc/customizer.php:589
+#, php-format
+msgid "Tile %d line"
+msgstr "Tile %d line"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:59
+msgid "Terms 12"
+msgstr "Terms 12"
+
+# origin: en_GB_source_variant
+#. translators: %d: tile number
+#: inc/customizer.php:592
+#, php-format
+msgid "Tile %d ground colour"
+msgstr "Tile %d ground colour"
+
+# origin: en_GB_source_variant
+#. translators: %d: tile number
+#: inc/customizer.php:595
+#, php-format
+msgid "Tile %d link"
+msgstr "Tile %d link"
+
+# origin: en_GB_source_variant
+#. translators: 1: tile number, 2: image number
+#: inc/customizer.php:607
+#, php-format
+msgid "Tile %1$d image %2$d"
+msgstr "Tile %1$d image %2$d"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:615
+msgid "Home answer card"
+msgstr "Home answer card"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:617
+msgid "Kicker"
+msgstr "Kicker"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:618
+msgid "Heading (H1; empty = site name and tagline)"
+msgstr "Heading (H1; empty = site name and tagline)"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:619
+msgid "Answer paragraph (empty = built from your largest departments)"
+msgstr "Answer paragraph (empty = built from your largest departments)"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:620
+msgid "New-in rail length (4 to 24)"
+msgstr "New-in rail length (4 to 24)"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:63
+msgid "Damage"
+msgstr "Damage"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:631
+msgid "Footer link columns"
+msgstr "Footer link columns"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:633
+msgid "Each column shows the menu assigned to Footer column N; with no menu it lists the store pages that exist (shop, account, basket, privacy policy, terms)."
+msgstr "Each column shows the menu assigned to Footer column N; with no menu it lists the store pages that exist (shop, account, basket, privacy policy, terms)."
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:64
+msgid "Report faulty, damaged or wrong items within 3 working days of receipt."
+msgstr "Report faulty, damaged or wrong items within 3 working days of receipt."
+
+# origin: en_GB_source_variant
+#. translators: %d: column number
+#: inc/customizer.php:640
+#, php-format
+msgid "Column %d heading"
+msgstr "Column %d heading"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:65 inc/template-tags.php:780 inc/template-tags.php:858
+msgid "Returns policy"
+msgstr "Returns policy"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:70
+msgid "We assign to you whatever guarantee or warranty rights we hold against the manufacturer. That transfers our rights; it does not add to them."
+msgstr "We assign to you whatever guarantee or warranty rights we hold against the manufacturer. That transfers our rights; it does not add to them."
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:71
+msgid "Terms 10.1"
+msgstr "Terms 10.1"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:75
+msgid "Account"
+msgstr "Account"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:76
+msgid "You must register an account and pass our credit checks before you can place an order; a credit account can be applied for and may be refused."
+msgstr "You must register an account and pass our credit checks before you can place an order; a credit account can be applied for and may be refused."
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:77
+msgid "Terms 4.1 and 9.8"
+msgstr "Terms 4.1 and 9.8"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:90
+msgid "Blue (white type)"
+msgstr "Blue (white type)"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:91
+msgid "Orange (ink type)"
+msgstr "Orange (ink type)"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:92
+msgid "Purple (white type)"
+msgstr "Purple (white type)"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:93
+msgid "Lilac (ink type)"
+msgstr "Lilac (ink type)"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:94
+msgid "Lime (ink type)"
+msgstr "Lime (ink type)"
+
+# origin: en_GB_source_variant
+#: inc/customizer.php:95
+msgid "Ink (white type)"
+msgstr "Ink (white type)"
+
+# origin: en_GB_source_variant
+#: inc/dmcc.php:151
+msgid "excl. VAT"
+msgstr "excl. VAT"
+
+# origin: en_GB_source_variant
+#: inc/dmcc.php:157 inc/price-presentation.php:654 inc/price-presentation.php:657
+msgid "plus applicable sales tax"
+msgstr "plus applicable sales tax"
+
+# origin: en_GB_source_variant
+#: inc/dmcc.php:373
+msgid "Trade catalogue"
+msgstr "Trade catalogue"
+
+# origin: en_GB_source_variant
+#. translators: %d: product ID
+#: inc/dmcc.php:414
+#, php-format
+msgid "Product %d"
+msgstr "Product %d"
+
+# origin: en_GB_source_variant
+#: inc/enqueue.php:100
+msgid "Quantity must be a whole number from 1 to 999."
+msgstr "Quantity must be a whole number from 1 to 999."
+
+# origin: en_GB_source_variant
+#: inc/enqueue.php:101
+msgid "Could not save in this browser (storage blocked). Use \"Ask a question\" instead."
+msgstr "Could not save in this browser (storage blocked). Use \"Ask a question\" instead."
+
+# origin: en_GB_source_variant
+#: inc/enqueue.php:102
+#, php-format
+msgid "Removed %s."
+msgstr "Removed %s."
+
+# origin: en_GB_source_variant
+#: inc/enqueue.php:103
+#, php-format
+msgid "%d items left."
+msgstr "%d items left."
+
+# origin: en_GB_source_variant
+#: inc/enqueue.php:104
+#, php-format
+msgid "Quantity for %1$s set to %2$d."
+msgstr "Quantity for %1$s set to %2$d."
+
+# origin: en_GB_source_variant
+#: inc/enqueue.php:105
+msgid "Remove"
+msgstr "Remove"
+
+# origin: en_GB_source_variant
+#: inc/enqueue.php:106
+#, php-format
+msgid "Quantity for %s"
+msgstr "Quantity for %s"
+
+# origin: en_GB_source_variant
+#: inc/enqueue.php:107
+#, php-format
+msgid "Quote request (%d items)"
+msgstr "Quote request (%d items)"
+
+# origin: en_GB_source_variant
+#. translators: %d: number of lines
+#: inc/enqueue.php:108 page-cart.php:56
+msgid "Please quote trade pricing, availability and lead time."
+msgstr "Please quote trade pricing, availability and lead time."
+
+# origin: en_GB_source_variant
+#. translators: %d: number of lines
+#: inc/enqueue.php:109 page-cart.php:57
+msgid ""
+"Company:\n"
+"Contact name:\n"
+"Delivery postcode:\n"
+"VAT number:\n"
+"Needed by:"
+msgstr ""
+"Company:\n"
+"Contact name:\n"
+"Delivery postcode:\n"
+"VAT number:\n"
+"Needed by:"
+
+# origin: en_GB_source_variant
+#: inc/enqueue.php:110
+#, php-format
+msgid "Loading page %1$d of %2$d..."
+msgstr "Loading page %1$d of %2$d..."
+
+# origin: en_GB_source_variant
+#: inc/enqueue.php:111
+#, php-format
+msgid "Showing page %1$d of %2$d."
+msgstr "Showing page %1$d of %2$d."
+
+# origin: en_GB_source_variant
+#: inc/enqueue.php:112
+msgid "Could not load the next page. Use the button or the page links below."
+msgstr "Could not load the next page. Use the button or the page links below."
+
+# origin: en_GB_source_variant
+#: inc/enqueue.php:113 inc/template-tags.php:600
+msgid "You have reached the end of the list."
+msgstr "You have reached the end of the list."
+
+# origin: en_GB_source_variant
+#: inc/enqueue.php:114
+#, php-format
+msgid "%1$d of %2$d loaded results match your filters."
+msgstr "%1$d of %2$d loaded results match your filters."
+
+# origin: en_GB_source_variant
+#: inc/enqueue.php:115
+#, php-format
+msgid "%1$d of %2$d rows match"
+msgstr "%1$d of %2$d rows match"
+
+# origin: en_GB_source_variant
+#: inc/enqueue.php:116
+#, php-format
+msgid "%d answers on this page"
+msgstr "%d answers on this page"
+
+# origin: en_GB_source_variant
+#: inc/enqueue.php:117
+msgid "Reference copied."
+msgstr "Reference copied."
+
+# origin: en_GB_source_variant
+#: inc/enqueue.php:118
+msgid "Reference selected - press Ctrl+C (Cmd+C on a Mac) to copy it."
+msgstr "Reference selected - press Ctrl+C (Cmd+C on a Mac) to copy it."
+
+# origin: en_GB_source_variant
+#: inc/enqueue.php:120
+msgid "Nothing on this page answers that. The closest facts we hold are below - send us the question and we will answer it."
+msgstr "Nothing on this page answers that. The closest facts we hold are below - send us the question and we will answer it."
+
+# origin: en_GB_source_variant
+#: inc/enqueue.php:120
+msgid "Nothing on this page answers that. The closest facts we hold are below."
+msgstr "Nothing on this page answers that. The closest facts we hold are below."
+
+# origin: en_GB_source_variant
+#: inc/enqueue.php:121
+msgid "Nothing on this page answers that - send it to us below and we will."
+msgstr "Nothing on this page answers that - send it to us below and we will."
+
+# origin: en_GB_source_variant
+#: inc/enqueue.php:121
+msgid "Nothing on this page answers that."
+msgstr "Nothing on this page answers that."
+
+# origin: en_GB_source_variant
+#: inc/enqueue.php:122 inc/home.php:45
+msgid "Pause slideshow"
+msgstr "Pause slideshow"
+
+# origin: en_GB_source_variant
+#: inc/enqueue.php:123
+msgid "Play slideshow"
+msgstr "Play slideshow"
+
+# origin: en_GB_source_variant
+#: inc/enqueue.php:124
+msgid "Continue with your quote list"
+msgstr "Continue with your quote list"
+
+# origin: en_GB_source_variant
+#: inc/enqueue.php:125
+#, php-format
+msgid "Open your quote list (%d)"
+msgstr "Open your quote list (%d)"
+
+# origin: en_GB_source_variant
+#: inc/enqueue.php:126
+#, php-format
+msgid "Qty %d"
+msgstr "Qty %d"
+
+# origin: en_GB_source_variant
+#: inc/enqueue.php:127
+#, php-format
+msgid "%1$d of %2$d loaded results contain those words. Press Refine to search the whole catalogue."
+msgstr "%1$d of %2$d loaded results contain those words. Press Refine to search the whole catalogue."
+
+# origin: en_GB_source_variant
+#: inc/enqueue.php:97
+msgid "Added to your quote list"
+msgstr "Added to your quote list"
+
+# origin: en_GB_source_variant
+#: inc/enqueue.php:98
+#, php-format
+msgid "Added %d to your quote list."
+msgstr "Added %d to your quote list."
+
+# origin: en_GB_source_variant
+#: inc/enqueue.php:99
+#, php-format
+msgid "Your quote list already holds %d of this item; the maximum per line is 999."
+msgstr "Your quote list already holds %d of this item; the maximum per line is 999."
+
+# origin: en_GB_source_variant
+#: inc/home.php:143 inc/template-tags.php:805
+msgid "Start a quote list"
+msgstr "Start a quote list"
+
+# origin: en_GB_source_variant
+#: inc/home.php:147 inc/home.php:245 inc/locale-home.php:16 inc/locale-home.php:22 inc/locale-home.php:50 inc/template-tags.php:254
+msgid "How trade buying works"
+msgstr "How trade buying works"
+
+# origin: en_GB_source_variant
+#: inc/home.php:174 inc/home.php:298
+msgid "New in"
+msgstr "New in"
+
+# origin: en_GB_source_variant
+#: inc/home.php:175
+msgid "See all new in"
+msgstr "See all new in"
+
+# origin: en_GB_source_variant
+#. translators: 1: number of items, 2: department
+#: inc/home.php:197
+#, php-format
+msgid "%1$s items in %2$s"
+msgstr "%1$s items in %2$s"
+
+# origin: en_GB_source_variant
+#. translators: 1: number of items, 2: department
+#: inc/home.php:199
+msgid "and"
+msgstr "and"
+
+# origin: en_GB_source_variant
+#: inc/home.php:205
+msgid "Prices excl. VAT; VAT shown separately at checkout. Add to your basket, or build a quote list and we reply with trade terms."
+msgstr "Prices excl. VAT; VAT shown separately at checkout. Add to your basket, or build a quote list and we reply with trade terms."
+
+# origin: en_GB_source_variant
+#: inc/home.php:208
+msgid "Sales tax calculated at checkout. Add to your basket, or build a quote list and we reply with trade terms."
+msgstr "Sales tax calculated at checkout. Add to your basket, or build a quote list and we reply with trade terms."
+
+# origin: en_GB_source_variant
+#: inc/home.php:211
+msgid "Total prices shown. Add to your basket, or build a quote list and we reply with trade terms."
+msgstr "Total prices shown. Add to your basket, or build a quote list and we reply with trade terms."
+
+# origin: en_GB_source_variant
+#: inc/home.php:214 inc/locale-home.php:48
+msgid "Price on enquiry, single units welcome: build a quote list and we reply with trade pricing."
+msgstr "Price on enquiry, single units welcome: build a quote list and we reply with trade pricing."
+
+# origin: en_GB_source_variant
+#. translators: 1: site name, 2: department list, 3: closing sentence
+#: inc/home.php:217
+#, php-format
+msgid "%1$s supplies UK trade buyers: %2$s. %3$s"
+msgstr "%1$s supplies UK trade buyers: %2$s. %3$s"
+
+# origin: en_GB_source_variant
+#. translators: %s: department
+#: inc/home.php:241
+#, php-format
+msgid "Browse %s"
+msgstr "Browse %s"
+
+# origin: en_GB_source_variant
+#: inc/home.php:247 inc/locale-home.php:51
+msgid "How can we help?"
+msgstr "How can we help?"
+
+# origin: en_GB_source_variant
+#: inc/home.php:247
+msgid "Answers come from our published terms; a person replies to anything else."
+msgstr "Answers come from our published terms; a person replies to anything else."
+
+# origin: en_GB_source_variant
+#: inc/home.php:247
+msgid "Answers come from our published terms."
+msgstr "Answers come from our published terms."
+
+# origin: en_GB_source_variant
+#. translators: 1: slide number, 2: slide count, 3: title
+#: inc/home.php:25
+#, php-format
+msgid "Show slide %1$d of %2$d: %3$s"
+msgstr "Show slide %1$d of %2$d: %3$s"
+
+# origin: en_GB_source_variant
+#. translators: %s: search query
+#: inc/home.php:252 search.php:166 search.php:224 template-parts/product-listing.php:113
+msgid "Page:"
+msgstr "Page:"
+
+# origin: en_GB_source_variant
+#: inc/home.php:289 inc/price-presentation.php:699 inc/product.php:350 inc/template-tags.php:477 inc/template-tags.php:805
+msgid "Price on enquiry"
+msgstr "Price on enquiry"
+
+# origin: en_GB_source_variant
+#: inc/home.php:296
+msgid "Recently added products, newest first."
+msgstr "Recently added products, newest first."
+
+# origin: en_GB_source_variant
+#: inc/home.php:297
+msgid "Recently added products, newest first. Every item is priced on enquiry."
+msgstr "Recently added products, newest first. Every item is priced on enquiry."
+
+# origin: en_GB_source_variant
+#: inc/home.php:299
+msgid "Scroll left"
+msgstr "Scroll left"
+
+# origin: en_GB_source_variant
+#: inc/home.php:300
+msgid "Scroll right"
+msgstr "Scroll right"
+
+# origin: en_GB_source_variant
+#: inc/home.php:313 inc/locale-home.php:15 inc/locale-home.php:23 inc/template-tags.php:263 inc/template-tags.php:282 inc/template-tags.php:807
+msgid "Trade account"
+msgstr "Trade account"
+
+# origin: en_GB_source_variant
+#: inc/home.php:313
+msgid "Sign in for your saved quotes, orders and trade terms"
+msgstr "Sign in for your saved quotes, orders and trade terms"
+
+# origin: en_GB_source_variant
+#: inc/home.php:313 inc/template-tags.php:767
+msgid "Sign in"
+msgstr "Sign in"
+
+# origin: en_GB_source_variant
+#: inc/home.php:313
+msgid "New customer?"
+msgstr "New customer?"
+
+# origin: en_GB_source_variant
+#. translators: 1: slide number, 2: slide count, 3: title
+#: inc/home.php:40
+#, php-format
+msgid "%1$d of %2$d: %3$s"
+msgstr "%1$d of %2$d: %3$s"
+
+# origin: en_GB_source_variant
+#. translators: 1: slide number, 2: slide count, 3: title
+#: inc/home.php:41
+msgid "slide"
+msgstr "slide"
+
+# origin: en_GB_source_variant
+#: inc/home.php:44
+msgid "carousel"
+msgstr "carousel"
+
+# origin: en_GB_source_variant
+#: inc/home.php:44 inc/locale-home.php:28
+msgid "Featured departments"
+msgstr "Featured departments"
+
+# origin: en_GB_source_variant
+#: inc/home.php:47
+msgid "Choose a slide"
+msgstr "Choose a slide"
+
+# origin: en_GB_source_variant
+#: inc/home.php:48
+msgid "Previous slide"
+msgstr "Previous slide"
+
+# origin: en_GB_source_variant
+#: inc/home.php:49
+msgid "Next slide"
+msgstr "Next slide"
+
+# origin: en_GB_source_variant
+#. translators: %s: card title
+#: inc/home.php:66 inc/home.php:84 inc/locale-home.php:31
+msgid "See more"
+msgstr "See more"
+
+# origin: en_GB_source_variant
+#. translators: %s: number of items
+#: inc/home.php:78
+#, php-format
+msgid "%s items"
+msgstr "%s items"
+
+# origin: en_GB_source_variant
+#. translators: %s: card title
+#: inc/home.php:86
+#, php-format
+msgid "in %s"
+msgstr "in %s"
+
+# origin: en_GB_source_variant
+#: inc/locale-home.php:14 inc/template-tags.php:768 inc/template-tags.php:806 inc/template-tags.php:901 woocommerce/content-single-product.php:234
+msgid "Request a quote"
+msgstr "Request a quote"
+
+# origin: en_GB_source_variant
+#: inc/locale-home.php:17 inc/locale-home.php:24 inc/locale-home.php:52 inc/template-tags.php:255 inc/template-tags.php:761
+msgid "About us"
+msgstr "About us"
+
+# origin: en_GB_source_variant
+#: inc/locale-home.php:18 inc/locale-home.php:53 inc/template-tags.php:256 inc/template-tags.php:762
+msgid "Contact us"
+msgstr "Contact us"
+
+# origin: en_GB_source_variant
+#: inc/payment-presentation.php:14
+msgid "Payment"
+msgstr "Payment"
+
+# origin: en_GB_source_variant
+#. translators: 1: lowest price, 2: highest price
+#: inc/price-presentation.php:611
+#, php-format
+msgid "%1$s – %2$s"
+msgstr "%1$s – %2$s"
+
+# origin: en_GB_source_variant
+#. translators: label after a single all-inclusive price; localise to the legal wording for the locale (for example "incl. VAT", "inkl. MwSt.", "TTC")
+#: inc/price-presentation.php:622
+msgid "total price"
+msgstr "total price"
+
+# origin: en_GB_source_variant
+#. translators: %s: price excluding VAT
+#: inc/price-presentation.php:638
+#, php-format
+msgid "%s excl. VAT"
+msgstr "%s excl. VAT"
+
+# origin: en_GB_source_variant
+#. translators: %s: VAT amount
+#: inc/price-presentation.php:642
+#, php-format
+msgid "VAT %s"
+msgstr "VAT %s"
+
+# origin: en_GB_source_variant
+#. translators: %s: price including VAT
+#: inc/price-presentation.php:645
+#, php-format
+msgid "Total incl. VAT %s"
+msgstr "Total incl. VAT %s"
+
+# origin: en_GB_source_variant
+#. translators: %s: sales tax amount
+#: inc/price-presentation.php:660
+#, php-format
+msgid "Sales tax %s"
+msgstr "Sales tax %s"
+
+# origin: en_GB_source_variant
+#. translators: %s: total including sales tax
+#: inc/price-presentation.php:662
+#, php-format
+msgid "Total %s"
+msgstr "Total %s"
+
+# origin: en_GB_source_variant
+#: inc/price-presentation.php:669
+msgid "Reverse charge: VAT is accounted for by the buyer."
+msgstr "Reverse charge: VAT is accounted for by the buyer."
+
+# origin: en_GB_source_variant
+#: inc/price-presentation.php:714
+msgid "Prices are shown excluding VAT, with the VAT amount listed separately."
+msgstr "Prices are shown excluding VAT, with the VAT amount listed separately."
+
+# origin: en_GB_source_variant
+#: inc/price-presentation.php:716
+msgid "Each price shown is the total price."
+msgstr "Each price shown is the total price."
+
+# origin: en_GB_source_variant
+#: inc/price-presentation.php:718
+msgid "Prices exclude applicable sales tax, which is shown before you pay."
+msgstr "Prices exclude applicable sales tax, which is shown before you pay."
+
+# origin: en_GB_source_variant
+#: inc/product.php:116
+msgid "Weight"
+msgstr "Weight"
+
+# origin: en_GB_source_variant
+#: inc/product.php:119
+msgid "Dimensions"
+msgstr "Dimensions"
+
+# origin: en_GB_source_variant
+#: inc/product.php:122
+msgid "Product details"
+msgstr "Product details"
+
+# origin: en_GB_source_variant
+#: inc/product.php:188
+msgid "Not answered here? Send us the question with the product reference attached and we will answer it with your quotation."
+msgstr "Not answered here? Send us the question with the product reference attached and we will answer it with your quotation."
+
+# origin: en_GB_source_variant
+#: inc/product.php:189
+msgid "Email this question"
+msgstr "Email this question"
+
+# origin: en_GB_source_variant
+#. translators: %s: the product reference (EAN or SKU), shown as copyable code
+#: inc/product.php:193
+#, php-format
+msgid "Ask a person on our contact page - quote the product reference %s in your message."
+msgstr "Ask a person on our contact page - quote the product reference %s in your message."
+
+# origin: en_GB_source_variant
+#. translators: %s: the product reference (EAN or SKU), shown as copyable code
+#: inc/product.php:194
+msgid "Copy reference"
+msgstr "Copy reference"
+
+# origin: en_GB_source_variant
+#: inc/product.php:214
+msgid "manufacturer specification"
+msgstr "manufacturer specification"
+
+# origin: en_GB_source_variant
+#. translators: 1: product name, 2: reference
+#: inc/product.php:333
+#, php-format
+msgid "Enquiry: %1$s (%2$s)"
+msgstr "Enquiry: %1$s (%2$s)"
+
+# origin: en_GB_source_variant
+#: inc/product.php:341
+msgid "Enquire about this product"
+msgstr "Enquire about this product"
+
+# origin: en_GB_source_variant
+#: inc/product.php:344 inc/template-tags.php:480 template-parts/product-listing.php:54
+msgid "In stock"
+msgstr "In stock"
+
+# origin: en_GB_source_variant
+#: inc/product.php:344 inc/template-tags.php:481
+msgid "Availability on request"
+msgstr "Availability on request"
+
+# origin: en_GB_source_variant
+#: inc/product.php:351
+msgid "Availability: confirmed on quotation"
+msgstr "Availability: confirmed on quotation"
+
+# origin: en_GB_source_variant
+#. translators: %s: minimum order quantity
+#: inc/product.php:354
+#, php-format
+msgid "Minimum order: %s"
+msgstr "Minimum order: %s"
+
+# origin: en_GB_source_variant
+#: inc/product.php:361
+msgid "Ask a question"
+msgstr "Ask a question"
+
+# origin: en_GB_source_variant
+#. translators: %s: EAN or SKU
+#: inc/product.php:366
+#, php-format
+msgid "Enquiry reference: %s"
+msgstr "Enquiry reference: %s"
+
+# origin: en_GB_source_variant
+#. translators: %s: EAN or SKU
+#: inc/product.php:368
+msgid "UK business supplier"
+msgstr "UK business supplier"
+
+# origin: en_GB_source_variant
+#. translators: %s: EAN or SKU
+#: inc/product.php:368
+msgid "Manufacturer-supplied specifications"
+msgstr "Manufacturer-supplied specifications"
+
+# origin: en_GB_source_variant
+#: inc/product.php:370 inc/template-tags.php:828
+msgid "Buying as a business"
+msgstr "Buying as a business"
+
+# origin: en_GB_source_variant
+#: inc/product.php:388
+msgid "Quick actions"
+msgstr "Quick actions"
+
+# origin: en_GB_source_variant
+#. translators: 1: product name, 2: photo number, 3: photo count
+#: inc/product.php:39
+#, php-format
+msgid "%1$s, photo %2$d of %3$d"
+msgstr "%1$s, photo %2$d of %3$d"
+
+# origin: en_GB_source_variant
+#: inc/product.php:391
+msgid "Add to quote"
+msgstr "Add to quote"
+
+# origin: en_GB_source_variant
+#: inc/product.php:394
+msgid "Full-size product photo"
+msgstr "Full-size product photo"
+
+# origin: en_GB_source_variant
+#: inc/product.php:395 inc/template-tags.php:903
+msgid "Close"
+msgstr "Close"
+
+# origin: en_GB_source_variant
+#: inc/product.php:397
+msgid "Previous photo"
+msgstr "Previous photo"
+
+# origin: en_GB_source_variant
+#: inc/product.php:398
+msgid "Next photo"
+msgstr "Next photo"
+
+# origin: en_GB_source_variant
+#. translators: %s: image description
+#: inc/product.php:65
+#, php-format
+msgid "Show: %s"
+msgstr "Show: %s"
+
+# origin: en_GB_source_variant
+#: inc/product.php:70
+msgid "Product photos"
+msgstr "Product photos"
+
+# origin: en_GB_source_variant
+#: inc/product.php:73
+msgid "Zoom: open full-size photo"
+msgstr "Zoom: open full-size photo"
+
+# origin: en_GB_source_variant
+#: inc/product.php:73
+msgid "Zoom"
+msgstr "Zoom"
+
+# origin: en_GB_source_variant
+#: inc/quote.php:49
+msgid "Add to quote list"
+msgstr "Add to quote list"
+
+# origin: en_GB_source_variant
+#. translators: 1: product name, 2: SKU suffix
+#: inc/quote.php:61
+#, php-format
+msgid "Quote request: %1$s%2$s"
+msgstr "Quote request: %1$s%2$s"
+
+# origin: en_GB_source_variant
+#: inc/quote.php:66
+msgid "Ask for a quote"
+msgstr "Ask for a quote"
+
+# origin: en_GB_source_variant
+#. translators: %s: product name
+#: inc/seo.php:117
+#, php-format
+msgid "%s: specifications, documents and trade terms. Pricing on enquiry."
+msgstr "%s: specifications, documents and trade terms. Pricing on enquiry."
+
+# origin: en_GB_source_variant
+#. translators: 1: department, 2: site name
+#: inc/seo.php:124
+#, php-format
+msgid "%1$s at %2$s: browse by department or brand and build a quote list; we reply with trade pricing, availability and lead time."
+msgstr "%1$s at %2$s: browse by department or brand and build a quote list; we reply with trade pricing, availability and lead time."
+
+# origin: en_GB_source_variant
+#. translators: 1: department, 2: site name
+#: inc/seo.php:124 inc/template-tags.php:336 inc/template-tags.php:1053 template-parts/product-listing.php:15
+msgid "This department"
+msgstr "This department"
+
+# origin: en_GB_source_variant
+#: inc/setup.php:62
+msgid "Department strip (under the header belt)"
+msgstr "Department strip (under the header belt)"
+
+# origin: en_GB_source_variant
+#: inc/setup.php:63
+msgid "Footer column 1"
+msgstr "Footer column 1"
+
+# origin: en_GB_source_variant
+#: inc/setup.php:64
+msgid "Footer column 2"
+msgstr "Footer column 2"
+
+# origin: en_GB_source_variant
+#: inc/setup.php:65
+msgid "Footer column 3"
+msgstr "Footer column 3"
+
+# origin: en_GB_source_variant
+#: inc/setup.php:66
+msgid "Footer column 4"
+msgstr "Footer column 4"
+
+# origin: en_GB_source_variant
+#: inc/setup.php:79 woocommerce/content-single-product.php:270
+msgid "At a glance"
+msgstr "At a glance"
+
+# origin: en_GB_source_variant
+#: inc/setup.php:83 inc/setup.php:84 woocommerce/content-single-product.php:135
+msgid "Product information"
+msgstr "Product information"
+
+# origin: en_GB_source_variant
+#: inc/setup.php:92 inc/template-tags.php:871
+msgid "Footer"
+msgstr "Footer"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:1024 inc/template-tags.php:1025 search.php:96 search.php:97
+msgid "Refine results"
+msgstr "Refine results"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:1026 search.php:99
+msgid "Department"
+msgstr "Department"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:1069 search.php:116
+msgid "Availability"
+msgstr "Availability"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:1070 search.php:117
+msgid "In stock now"
+msgstr "In stock now"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:1073 search.php:119
+msgid "Filters narrow the results already loaded on this page; the links above open the full department lists."
+msgstr "Filters narrow the results already loaded on this page; the links above open the full department lists."
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:1085
+msgid "this product"
+msgstr "this product"
+
+# origin: en_GB_source_variant
+#. translators: %s: product or department
+#: inc/template-tags.php:1088
+#, php-format
+msgid "How do I get a price for %s?"
+msgstr "How do I get a price for %s?"
+
+# origin: en_GB_source_variant
+#. translators: %s: product or department
+#: inc/template-tags.php:1089
+msgid "Can I order a single unit?"
+msgstr "Can I order a single unit?"
+
+# origin: en_GB_source_variant
+#. translators: %s: product or department
+#: inc/template-tags.php:1090
+msgid "Can you deliver direct to my customer?"
+msgstr "Can you deliver direct to my customer?"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:1091
+msgid "How do I return an item?"
+msgstr "How do I return an item?"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:1092
+msgid "What warranty applies?"
+msgstr "What warranty applies?"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:1093
+msgid "Do I need a trade account to order?"
+msgstr "Do I need a trade account to order?"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:1133
+msgid "Who you are buying from"
+msgstr "Who you are buying from"
+
+# origin: en_GB_source_variant
+#. translators: 1: store name, 2: email link
+#: inc/template-tags.php:1136
+#, php-format
+msgid "You are buying from %1$s. Questions: %2$s."
+msgstr "You are buying from %1$s. Questions: %2$s."
+
+# origin: en_GB_source_variant
+#. translators: %s: store name
+#: inc/template-tags.php:1138
+#, php-format
+msgid "You are buying from %s."
+msgstr "You are buying from %s."
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:1143
+msgid "VAT"
+msgstr "VAT"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:1143
+msgid "VAT is shown on our VAT invoice."
+msgstr "VAT is shown on our VAT invoice."
+
+# origin: en_GB_source_variant
+#. translators: %s: clause link
+#: inc/template-tags.php:1156 woocommerce/content-single-product.php:191
+msgid "Buying from us"
+msgstr "Buying from us"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:1185
+msgid "This page shows no prices until pricing is configured for your destination."
+msgstr "This page shows no prices until pricing is configured for your destination."
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:1188
+msgid "Basket unavailable until pricing is configured"
+msgstr "Basket unavailable until pricing is configured"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:1192
+msgid "Prices, VAT and delivery come from the store at the moment this page is shown."
+msgstr "Prices, VAT and delivery come from the store at the moment this page is shown."
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:179
+msgid "Legal information"
+msgstr "Legal information"
+
+# origin: en_GB_source_variant
+#. translators: %s: customer's display name
+#: inc/template-tags.php:196
+#, php-format
+msgid "Hello, %s"
+msgstr "Hello, %s"
+
+# origin: en_GB_source_variant
+#. translators: %s: customer's display name
+#: inc/template-tags.php:197
+msgid "Hello, sign in"
+msgstr "Hello, sign in"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:202
+msgid "Deliver to"
+msgstr "Deliver to"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:204
+msgid "Account & Lists"
+msgstr "Account & Lists"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:205
+msgid "& Orders"
+msgstr "& Orders"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:206
+msgid "Your"
+msgstr "Your"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:206
+msgid "Quote list"
+msgstr "Quote list"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:208 inc/template-tags.php:769
+msgid "Basket"
+msgstr "Basket"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:211 template-parts/product-listing.php:52
+msgid "Departments"
+msgstr "Departments"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:249
+msgid "All"
+msgstr "All"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:306 inc/template-tags.php:307
+msgid "In this department"
+msgstr "In this department"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:316
+msgid "Home"
+msgstr "Home"
+
+# origin: en_GB_source_variant
+#. translators: %s: search query
+#: inc/template-tags.php:323 search.php:65 search.php:185
+#, php-format
+msgid "Results for “%s”"
+msgstr "Results for “%s”"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:341 inc/template-tags.php:777 template-parts/product-listing.php:15
+msgid "All departments"
+msgstr "All departments"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:361
+msgid "Product"
+msgstr "Product"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:366 page.php:33 page.php:45
+msgid "Page"
+msgstr "Page"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:373 index.php:19
+msgid "Archive"
+msgstr "Archive"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:393
+msgid "Breadcrumb"
+msgstr "Breadcrumb"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:443 inc/template-tags.php:1062 search.php:110
+msgid "Brand"
+msgstr "Brand"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:446
+msgid "MPN / SKU"
+msgstr "MPN / SKU"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:449 woocommerce/content-single-product.php:260
+msgid "EAN"
+msgstr "EAN"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:452
+msgid "Available"
+msgstr "Available"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:460
+msgid "Min. order"
+msgstr "Min. order"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:477
+msgid "Trade terms quoted per customer"
+msgstr "Trade terms quoted per customer"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:484
+msgid "Add to basket"
+msgstr "Add to basket"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:498
+msgid "Full specification"
+msgstr "Full specification"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:529
+msgid "Featured"
+msgstr "Featured"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:530
+msgid "Newest first"
+msgstr "Newest first"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:531
+msgid "Price: low to high"
+msgstr "Price: low to high"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:532
+msgid "Price: high to low"
+msgstr "Price: high to low"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:536
+msgid "Relevance"
+msgstr "Relevance"
+
+# origin: en_GB_source_variant
+#. translators: 1: first result number, 2: last result number, 3: total, 4: where
+#: inc/template-tags.php:545
+#, php-format
+msgid "%1$s of %2$s %3$s"
+msgstr "%1$s of %2$s %3$s"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:549
+msgid "Sort by"
+msgstr "Sort by"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:557
+msgid "Go"
+msgstr "Go"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:576 index.php:62
+msgid "Previous"
+msgstr "Previous"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:582 index.php:63
+msgid "Next"
+msgstr "Next"
+
+# origin: en_GB_source_variant
+#. translators: 1: page number, 2: page count
+#: inc/template-tags.php:585
+#, php-format
+msgid "Page %1$s of %2$s"
+msgstr "Page %1$s of %2$s"
+
+# origin: en_GB_source_variant
+#. translators: 1: page number, 2: page count
+#: inc/template-tags.php:586
+msgid "Pagination"
+msgstr "Pagination"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:606
+msgid "Load more"
+msgstr "Load more"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:606
+msgid "results"
+msgstr "results"
+
+# origin: en_GB_source_variant
+#. translators: %s: date
+#: inc/template-tags.php:633 woocommerce/content-single-product.php:298
+#, php-format
+msgid "Page generated %s."
+msgstr "Page generated %s."
+
+# origin: en_GB_source_variant
+#. translators: %s: date
+#: inc/template-tags.php:634 woocommerce/content-single-product.php:300
+msgid "No ratings and no reviews of any kind are shown on this page."
+msgstr "No ratings and no reviews of any kind are shown on this page."
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:638 woocommerce/content-single-product.php:292
+msgid "Data provenance."
+msgstr "Data provenance."
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:666
+msgid "Product data from our catalogue."
+msgstr "Product data from our catalogue."
+
+# origin: en_GB_source_variant
+#. translators: %s: date
+#: inc/template-tags.php:669 woocommerce/content-single-product.php:295
+#, php-format
+msgid "Product data from our catalogue, last updated %s."
+msgstr "Product data from our catalogue, last updated %s."
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:755
+msgid "Quote request"
+msgstr "Quote request"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:757 inc/template-tags.php:758
+msgid "Automated help"
+msgstr "Automated help"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:763 inc/template-tags.php:808
+msgid "Dropshipping"
+msgstr "Dropshipping"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:781
+msgid "Your orders"
+msgstr "Your orders"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:782 inc/template-tags.php:893
+msgid "Your quote list"
+msgstr "Your quote list"
+
+# origin: en_GB_source_variant
+#. translators: %s: number of items in a department
+#: inc/template-tags.php:798
+#, php-format
+msgid "%s item"
+msgid_plural "%s items"
+msgstr[0] "%s item"
+msgstr[1] "%s items"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:804
+msgid "Every department"
+msgstr "Every department"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:806
+msgid "Trade pricing by reply"
+msgstr "Trade pricing by reply"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:807
+msgid "Saved quotes and orders"
+msgstr "Saved quotes and orders"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:808
+msgid "Delivered to your customer"
+msgstr "Delivered to your customer"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:809
+msgid "Policy and process"
+msgstr "Policy and process"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:833
+msgid "Most stocked departments"
+msgstr "Most stocked departments"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:856
+msgid "Terms & conditions"
+msgstr "Terms & conditions"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:857
+msgid "Privacy policy"
+msgstr "Privacy policy"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:870
+msgid "Back to top"
+msgstr "Back to top"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:876
+msgid "Legal"
+msgstr "Legal"
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:895
+msgid "Nothing saved yet. Use \"Add to quote list\" on any product."
+msgstr "Nothing saved yet. Use \"Add to quote list\" on any product."
+
+# origin: en_GB_source_variant
+#: inc/template-tags.php:899
+msgid "Email this quote request"
+msgstr "Email this quote request"
+
+# origin: en_GB_source_variant
+#. translators: %s: enquiry email address
+#: inc/template-tags.php:908
+#, php-format
+msgid "Saved in this browser only. The email goes to %s with your items listed; we reply with trade pricing and availability."
+msgstr "Saved in this browser only. The email goes to %s with your items listed; we reply with trade pricing and availability."
+
+# origin: en_GB_source_variant
+#. translators: %s: enquiry email address
+#: inc/template-tags.php:910
+msgid "Saved in this browser only."
+msgstr "Saved in this browser only."
+
+# origin: en_GB_source_variant
+#: index.php:17
+msgid "Articles"
+msgstr "Articles"
+
+# origin: en_GB_source_variant
+#: index.php:21 index.php:45 search.php:135
+msgid "Article"
+msgstr "Article"
+
+# origin: en_GB_source_variant
+#: index.php:46
+msgid "Published"
+msgstr "Published"
+
+# origin: en_GB_source_variant
+#: index.php:68
+msgid "Nothing is published here yet."
+msgstr "Nothing is published here yet."
+
+# origin: en_GB_source_variant
+#. translators: %s: customer's display name
+#: page-account.php:19
+#, php-format
+msgid "Signed in as %s. Orders, addresses and account details are on the tabs below."
+msgstr "Signed in as %s. Orders, addresses and account details are on the tabs below."
+
+# origin: en_GB_source_variant
+#: page-account.php:23
+msgid "Sign in, or register for a trade account, to see your orders, addresses and trade terms."
+msgstr "Sign in, or register for a trade account, to see your orders, addresses and trade terms."
+
+# origin: en_GB_source_variant
+#: page-account.php:26
+msgid "Your trade account"
+msgstr "Your trade account"
+
+# origin: en_GB_source_variant
+#. translators: %d: number of items
+#: page-cart.php:18
+#, php-format
+msgid "Your basket holds %d item."
+msgid_plural "Your basket holds %d items."
+msgstr[0] "Your basket holds %d item."
+msgstr[1] "Your basket holds %d items."
+
+# origin: en_GB_source_variant
+#: page-cart.php:24
+msgid "Prices excl. VAT; VAT shown separately at checkout, and delivery is shown here before checkout."
+msgstr "Prices excl. VAT; VAT shown separately at checkout, and delivery is shown here before checkout."
+
+# origin: en_GB_source_variant
+#: page-cart.php:27
+msgid "Sales tax calculated at checkout, and delivery is shown here before checkout."
+msgstr "Sales tax calculated at checkout, and delivery is shown here before checkout."
+
+# origin: en_GB_source_variant
+#: page-cart.php:30
+msgid "Total prices shown, and delivery is shown here before checkout."
+msgstr "Total prices shown, and delivery is shown here before checkout."
+
+# origin: en_GB_source_variant
+#: page-cart.php:33
+msgid "Delivery is shown here before checkout."
+msgstr "Delivery is shown here before checkout."
+
+# origin: en_GB_source_variant
+#: page-cart.php:37
+msgid "Your basket is empty. Add products from any department, or build a quote list instead."
+msgstr "Your basket is empty. Add products from any department, or build a quote list instead."
+
+# origin: en_GB_source_variant
+#. translators: %d: number of lines
+#: page-cart.php:55
+#, php-format
+msgid "Quote request for basket (%d item)"
+msgid_plural "Quote request for basket (%d items)"
+msgstr[0] "Quote request for basket (%d item)"
+msgstr[1] "Quote request for basket (%d items)"
+
+# origin: en_GB_source_variant
+#: page-cart.php:59
+msgid "Request a quote for this basket"
+msgstr "Request a quote for this basket"
+
+# origin: en_GB_source_variant
+#: page-cart.php:59
+msgid "We reply by email with trade pricing, availability and lead time."
+msgstr "We reply by email with trade pricing, availability and lead time."
+
+# origin: en_GB_source_variant
+#: page-cart.php:62
+msgid "Your basket"
+msgstr "Your basket"
+
+# origin: en_GB_source_variant
+#: page-checkout.php:20
+msgid "Your details, delivery and payment on one page. Prices excl. VAT; VAT shown separately at checkout, and the order total includes delivery."
+msgstr "Your details, delivery and payment on one page. Prices excl. VAT; VAT shown separately at checkout, and the order total includes delivery."
+
+# origin: en_GB_source_variant
+#: page-checkout.php:23
+msgid "Your details, delivery and payment on one page. Sales tax calculated at checkout, and the order total includes delivery."
+msgstr "Your details, delivery and payment on one page. Sales tax calculated at checkout, and the order total includes delivery."
+
+# origin: en_GB_source_variant
+#: page-checkout.php:26
+msgid "Your details, delivery and payment on one page. Total prices shown, and the order total includes delivery."
+msgstr "Your details, delivery and payment on one page. Total prices shown, and the order total includes delivery."
+
+# origin: en_GB_source_variant
+#: page-checkout.php:29
+msgid "Your details, delivery and payment on one page. The order total includes delivery."
+msgstr "Your details, delivery and payment on one page. The order total includes delivery."
+
+# origin: en_GB_source_variant
+#: page-checkout.php:32
+msgid "Checkout"
+msgstr "Checkout"
+
+# origin: en_GB_source_variant
+#. translators: %s: search query
+#: search.php:126
+#, php-format
+msgid "results for “%s”"
+msgstr "results for “%s”"
+
+# origin: en_GB_source_variant
+#: search.php:147
+msgid "Didn’t find it?"
+msgstr "Didn’t find it?"
+
+# origin: en_GB_source_variant
+#: search.php:148
+msgid "Narrow these results, browse the department, or ask a person."
+msgstr "Narrow these results, browse the department, or ask a person."
+
+# origin: en_GB_source_variant
+#: search.php:148
+msgid "Narrow these results or browse the department."
+msgstr "Narrow these results or browse the department."
+
+# origin: en_GB_source_variant
+#: search.php:150
+msgid "Refine within these results"
+msgstr "Refine within these results"
+
+# origin: en_GB_source_variant
+#: search.php:151
+msgid "Add words to narrow these results"
+msgstr "Add words to narrow these results"
+
+# origin: en_GB_source_variant
+#: search.php:151
+msgid "Refine"
+msgstr "Refine"
+
+# origin: en_GB_source_variant
+#: search.php:156
+msgid "Browse the department"
+msgstr "Browse the department"
+
+# origin: en_GB_source_variant
+#. translators: %s: department
+#: search.php:159
+#, php-format
+msgid "Browse all of %s"
+msgstr "Browse all of %s"
+
+# origin: en_GB_source_variant
+#. translators: %s: search query
+#: search.php:166
+#, php-format
+msgid "I searched for “%s” and need help finding the right item."
+msgstr "I searched for “%s” and need help finding the right item."
+
+# origin: en_GB_source_variant
+#. translators: %s: search query
+#: search.php:174 search.php:232
+#, php-format
+msgid "Ask us about “%s”"
+msgstr "Ask us about “%s”"
+
+# origin: en_GB_source_variant
+#. translators: %s: search query
+#: search.php:176 search.php:234 template-parts/product-listing.php:108
+msgid "Ask the automated helper"
+msgstr "Ask the automated helper"
+
+# origin: en_GB_source_variant
+#. translators: 1: query, 2: site
+#: search.php:194
+#, php-format
+msgid "No products match “%1$s” at %2$s. Try different words or a department below, or ask a person: we reply."
+msgstr "No products match “%1$s” at %2$s. Try different words or a department below, or ask a person: we reply."
+
+# origin: en_GB_source_variant
+#. translators: 1: query, 2: site
+#: search.php:196
+#, php-format
+msgid "No products match “%1$s” at %2$s. Try different words or a department below."
+msgstr "No products match “%1$s” at %2$s. Try different words or a department below."
+
+# origin: en_GB_source_variant
+#. translators: %s: search query
+#: search.php:206
+#, php-format
+msgid "Nothing matched “%s”"
+msgstr "Nothing matched “%s”"
+
+# origin: en_GB_source_variant
+#: search.php:209
+msgid "Try different words, start from a department, or ask a person."
+msgstr "Try different words, start from a department, or ask a person."
+
+# origin: en_GB_source_variant
+#: search.php:209
+msgid "Try different words or start from a department."
+msgstr "Try different words or start from a department."
+
+# origin: en_GB_source_variant
+#: search.php:211
+msgid "Search again"
+msgstr "Search again"
+
+# origin: en_GB_source_variant
+#: search.php:212
+msgid "Try fewer or different words"
+msgstr "Try fewer or different words"
+
+# origin: en_GB_source_variant
+#: search.php:212 searchform.php:37
+msgid "Search"
+msgstr "Search"
+
+# origin: en_GB_source_variant
+#. translators: %s: search query
+#: search.php:224
+#, php-format
+msgid "I searched for “%s” and could not find what I need."
+msgstr "I searched for “%s” and could not find what I need."
+
+# origin: en_GB_source_variant
+#. translators: %s: search query
+#: search.php:55 template-parts/product-listing.php:111
+#, php-format
+msgid "Product enquiry: %s"
+msgstr "Product enquiry: %s"
+
+# origin: en_GB_source_variant
+#. translators: 1: number of results, 2: query, 3: site
+#: search.php:71
+#, php-format
+msgid "%1$s result for “%2$s” at %3$s"
+msgid_plural "%1$s results for “%2$s” at %3$s"
+msgstr[0] "%1$s result for “%2$s” at %3$s"
+msgstr[1] "%1$s results for “%2$s” at %3$s"
+
+# origin: en_GB_source_variant
+#. translators: %s: brand names
+#: search.php:74
+#, php-format
+msgid ", led by %s"
+msgstr ", led by %s"
+
+# origin: en_GB_source_variant
+#: search.php:77
+msgid ". Add to your basket, or build a quote list and we reply with trade terms."
+msgstr ". Add to your basket, or build a quote list and we reply with trade terms."
+
+# origin: en_GB_source_variant
+#: search.php:78
+msgid ". Pricing is on enquiry: add items to a quote list and we reply with trade pricing."
+msgstr ". Pricing is on enquiry: add items to a quote list and we reply with trade pricing."
+
+# origin: en_GB_source_variant
+#: search.php:82 template-parts/product-listing.php:46
+msgid "Key facts"
+msgstr "Key facts"
+
+# origin: en_GB_source_variant
+#: search.php:83 search.php:123 search.php:201 template-parts/product-listing.php:62
+msgid "Results"
+msgstr "Results"
+
+# origin: en_GB_source_variant
+#: search.php:85
+msgid "Brands on this page"
+msgstr "Brands on this page"
+
+# origin: en_GB_source_variant
+#: search.php:88
+msgid "Departments on this page"
+msgstr "Departments on this page"
+
+# origin: en_GB_source_variant
+#: search.php:91
+msgid "In stock on this page"
+msgstr "In stock on this page"
+
+# origin: en_GB_source_variant
+#. translators: %s: site host or name
+#: searchform.php:18
+#, php-format
+msgid "Search %s"
+msgstr "Search %s"
+
+# origin: en_GB_source_variant
+#: searchform.php:24
+msgid "Search in department"
+msgstr "Search in department"
+
+# origin: en_GB_source_variant
+#: searchform.php:24
+msgid "All Departments"
+msgstr "All Departments"
+
+# origin: en_GB_source_variant
+#. Description of the theme
+#: style.css
+msgid "A trade-catalogue theme for WordPress and WooCommerce. The proven information architecture of a large marketplace - header belt with department search, department strip, list-row results with a refinement sidebar, a datasheet product page with a sticky buy box, card-row home page - rendered in its own teal and amber design system. Price on enquiry by default with a client-side quote list; prices rendered per destination (excluding VAT with VAT shown separately, one VAT-inclusive total, or plus applicable sales tax, depending on where the buyer is) and the WooCommerce basket when switched on. No sale flashes, was-prices, star ratings, reviews or best-seller badges, ever. A first-party automated helper answers from the page and your published terms. One JSON-LD graph per page, AI search crawlers allowed in robots.txt. Fonts, scripts and styles are all local: no third-party request at page load; manufacturer documents open on demand as plain links."
+msgstr "A trade-catalogue theme for WordPress and WooCommerce. The proven information architecture of a large marketplace - header belt with department search, department strip, list-row results with a refinement sidebar, a datasheet product page with a sticky buy box, card-row home page - rendered in its own teal and amber design system. Price on enquiry by default with a client-side quote list; prices rendered per destination (excluding VAT with VAT shown separately, one VAT-inclusive total, or plus applicable sales tax, depending on where the buyer is) and the WooCommerce basket when switched on. No sale flashes, was-prices, star ratings, reviews or best-seller badges, ever. A first-party automated helper answers from the page and your published terms. One JSON-LD graph per page, AI search crawlers allowed in robots.txt. Fonts, scripts and styles are all local: no third-party request at page load; manufacturer documents open on demand as plain links."
+
+# origin: en_GB_source_variant
+#: template-parts/product-listing.php:103
+msgid "Open a department in the list on the left to see only that kind of product."
+msgstr "Open a department in the list on the left to see only that kind of product."
+
+# origin: en_GB_source_variant
+#: template-parts/product-listing.php:105
+msgid "Check availability on each row: In stock, or Availability on request, with the delivery time where the store publishes it."
+msgstr "Check availability on each row: In stock, or Availability on request, with the delivery time where the store publishes it."
+
+# origin: en_GB_source_variant
+#. translators: %s: department
+#: template-parts/product-listing.php:113
+#, php-format
+msgid "I need help choosing from %s."
+msgstr "I need help choosing from %s."
+
+# origin: en_GB_source_variant
+#. translators: %s: department
+#: template-parts/product-listing.php:129
+#, php-format
+msgid "Buying %s from us"
+msgstr "Buying %s from us"
+
+# origin: en_GB_source_variant
+#. translators: 1: department, 2: site, 3: products, 4: brands
+#: template-parts/product-listing.php:25
+#, php-format
+msgid "%1$s at %2$s: %3$s products from %4$s brands"
+msgstr "%1$s at %2$s: %3$s products from %4$s brands"
+
+# origin: en_GB_source_variant
+#. translators: 1: department, 2: site, 3: products
+#: template-parts/product-listing.php:28
+#, php-format
+msgid "%1$s at %2$s: %3$s products"
+msgstr "%1$s at %2$s: %3$s products"
+
+# origin: en_GB_source_variant
+#: template-parts/product-listing.php:31
+msgid ". Browse by department or brand, add to your basket, or build a quote list and we reply with trade terms."
+msgstr ". Browse by department or brand, add to your basket, or build a quote list and we reply with trade terms."
+
+# origin: en_GB_source_variant
+#: template-parts/product-listing.php:32
+msgid ", supplied to trade with pricing on enquiry. Browse by department or brand, add what you need to a quote list, and we reply with trade pricing, availability and lead time."
+msgstr ", supplied to trade with pricing on enquiry. Browse by department or brand, add what you need to a quote list, and we reply with trade pricing, availability and lead time."
+
+# origin: en_GB_source_variant
+#: template-parts/product-listing.php:47
+msgid "Products"
+msgstr "Products"
+
+# origin: en_GB_source_variant
+#: template-parts/product-listing.php:49
+msgid "Brands"
+msgstr "Brands"
+
+# origin: en_GB_source_variant
+#: template-parts/product-listing.php:56
+msgid "List updated"
+msgstr "List updated"
+
+# origin: en_GB_source_variant
+#. translators: %s: department
+#: template-parts/product-listing.php:69
+#, php-format
+msgid "results in %s"
+msgstr "results in %s"
+
+# origin: en_GB_source_variant
+#: template-parts/product-listing.php:85
+msgid "No products are listed in this department yet. Ask us: we source trade products on request."
+msgstr "No products are listed in this department yet. Ask us: we source trade products on request."
+
+# origin: en_GB_source_variant
+#: template-parts/product-listing.php:90
+msgid "Need help choosing?"
+msgstr "Need help choosing?"
+
+# origin: en_GB_source_variant
+#: template-parts/product-listing.php:91
+msgid "A short guide built only from the facts listed on this page."
+msgstr "A short guide built only from the facts listed on this page."
+
+# origin: en_GB_source_variant
+#. translators: %s: brand names
+#: template-parts/product-listing.php:98
+#, php-format
+msgid "Narrow by brand under Refine results: this page lists %s and others."
+msgstr "Narrow by brand under Refine results: this page lists %s and others."
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:106
+msgid "Your browser cannot play this file."
+msgstr "Your browser cannot play this file."
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:106
+msgid "Open the video file directly"
+msgstr "Open the video file directly"
+
+# origin: en_GB_source_variant
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:111 woocommerce/content-single-product.php:228
+msgid "Video"
+msgid_plural "Videos"
+msgstr[0] "Video"
+msgstr[1] "Videos"
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:113
+msgid "Played from the manufacturer’s own file, only when you press play. No caption track is supplied with it."
+msgstr "Played from the manufacturer’s own file, only when you press play. No caption track is supplied with it."
+
+# origin: en_GB_source_variant
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:115
+#, php-format
+msgid "%s’s own product video"
+msgstr "%s’s own product video"
+
+# origin: en_GB_source_variant
+#. translators: %d: number of facts
+#: woocommerce/content-single-product.php:129
+#, php-format
+msgid "%d fact"
+msgid_plural "%d facts"
+msgstr[0] "%d fact"
+msgstr[1] "%d facts"
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:132
+msgid "Filter specifications"
+msgstr "Filter specifications"
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:132
+msgid "e.g. weight, colour, warranty"
+msgstr "e.g. weight, colour, warranty"
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:137
+msgid "Specifications as listed in our catalogue. Rows naming a price, rating, review or rank are never shown."
+msgstr "Specifications as listed in our catalogue. Rows naming a price, rating, review or rank are never shown."
+
+# origin: en_GB_source_variant
+#. translators: 1: facts, 2: groups
+#: woocommerce/content-single-product.php:139
+#, php-format
+msgid "%1$d facts in %2$d groups"
+msgstr "%1$d facts in %2$d groups"
+
+# origin: en_GB_source_variant
+#. translators: %s: document name
+#: woocommerce/content-single-product.php:151
+#, php-format
+msgid "Open %s in a new tab"
+msgstr "Open %s in a new tab"
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:156
+msgid "opens the manufacturer’s site"
+msgstr "opens the manufacturer’s site"
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:161
+msgid "Product guides & documents"
+msgstr "Product guides & documents"
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:165
+msgid "Manufacturer documents · opens here, loaded only when you open it"
+msgstr "Manufacturer documents · opens here, loaded only when you open it"
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:166
+msgid "Manufacturer documents · links to the manufacturer’s site"
+msgstr "Manufacturer documents · links to the manufacturer’s site"
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:174
+msgid "What’s in the box"
+msgstr "What’s in the box"
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:174
+msgid "As listed by the manufacturer."
+msgstr "As listed by the manufacturer."
+
+# origin: en_GB_source_variant
+#. translators: 1: product name, 2: reference
+#: woocommerce/content-single-product.php:180
+#, php-format
+msgid "Question: %1$s (%2$s)"
+msgstr "Question: %1$s (%2$s)"
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:186
+msgid "About this product"
+msgstr "About this product"
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:187
+msgid "Ask the automated helper about this product"
+msgstr "Ask the automated helper about this product"
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:188
+msgid "e.g. which interfaces, can you deliver to my customer"
+msgstr "e.g. which interfaces, can you deliver to my customer"
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:195
+msgid "Questions and answers"
+msgstr "Questions and answers"
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:198
+msgid "Product answers restate the manufacturer’s specification; trade answers restate our published terms and name the clause. We do not publish other customers’ questions or answers."
+msgstr "Product answers restate the manufacturer’s specification; trade answers restate our published terms and name the clause. We do not publish other customers’ questions or answers."
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:199
+msgid "Answers restate the manufacturer’s specification shown on this page. We do not publish other customers’ questions or answers."
+msgstr "Answers restate the manufacturer’s specification shown on this page. We do not publish other customers’ questions or answers."
+
+# origin: en_GB_source_variant
+#. translators: %d: number of questions
+#: woocommerce/content-single-product.php:201
+#, php-format
+msgid "%d question answered"
+msgid_plural "%d questions answered"
+msgstr[0] "%d question answered"
+msgstr[1] "%d questions answered"
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:215
+msgid "Similar products on this site"
+msgstr "Similar products on this site"
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:217
+msgid "Products with a page of their own here, chosen by category and brand, not matched to this model: compare the specifications before you enquire."
+msgstr "Products with a page of their own here, chosen by category and brand, not matched to this model: compare the specifications before you enquire."
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:223
+msgid "Summary"
+msgstr "Summary"
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:224
+msgid "Key points"
+msgstr "Key points"
+
+# origin: en_GB_source_variant
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:227
+msgid "Description"
+msgstr "Description"
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:229
+msgid "Specifications"
+msgstr "Specifications"
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:230
+msgid "Documents"
+msgstr "Documents"
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:231
+msgid "In the box"
+msgstr "In the box"
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:232
+msgid "Questions"
+msgstr "Questions"
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:233
+msgid "Similar products"
+msgstr "Similar products"
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:234
+msgid "Buy"
+msgstr "Buy"
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:248 woocommerce/content-single-product.php:248
+msgid "On this page"
+msgstr "On this page"
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:253
+msgid "Only you can see this note: the product title is not shown to shoppers because it fails the theme’s DMCC content gate (a promotion name, a price, rating, rank or urgency claim, or a number that binds to no unit). Shoppers see the SKU as the heading and the product is hidden from listings until the title is edited."
+msgstr "Only you can see this note: the product title is not shown to shoppers because it fails the theme’s DMCC content gate (a promotion name, a price, rating, rank or urgency claim, or a number that binds to no unit). Shoppers see the SKU as the heading and the product is hidden from listings until the title is edited."
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:256
+msgid "by"
+msgstr "by"
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:263
+msgid "SKU"
+msgstr "SKU"
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:277
+msgid "About this item"
+msgstr "About this item"
+
+# origin: en_GB_source_variant
+#. translators: 1: product name
+#: woocommerce/content-single-product.php:48
+#, php-format
+msgid "The %1$s"
+msgstr "The %1$s"
+
+# origin: en_GB_source_variant
+#. translators: %s: part number
+#: woocommerce/content-single-product.php:53
+#, php-format
+msgid "(part number %s)"
+msgstr "(part number %s)"
+
+# origin: en_GB_source_variant
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:57
+#, php-format
+msgid "is made by %s and"
+msgstr "is made by %s and"
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:61
+msgid "is supplied to trade, and quotes are available for larger quantities."
+msgstr "is supplied to trade, and quotes are available for larger quantities."
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:62
+msgid "is supplied to trade with pricing on enquiry."
+msgstr "is supplied to trade with pricing on enquiry."
+
+# origin: en_GB_source_variant
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:87 woocommerce/content-single-product.php:226
+#, php-format
+msgid "In %s’s words"
+msgstr "In %s’s words"
+
+# origin: en_GB_source_variant
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:90
+#, php-format
+msgid "Manufacturer copy reproduced from %s’s product data. Claims with conditions attached, and any not supported by the specification table, are omitted."
+msgstr "Manufacturer copy reproduced from %s’s product data. Claims with conditions attached, and any not supported by the specification table, are omitted."
+
+# origin: en_GB_source_variant
+#: woocommerce/content-single-product.php:96
+msgid "Product description"
+msgstr "Product description"

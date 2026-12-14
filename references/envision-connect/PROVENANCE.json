@@ -1,0 +1,15 @@
+{
+  "agent": "codex",
+  "purpose": "Repo-local historical reference for the repo-only Claude theme-variation task",
+  "source_commit": "870203585c704a6f8f2f3c59d0ff311a0163723e",
+  "source_path": "roadmap/phase2/amazon_own/theme2exsel",
+  "source_tree": "801be6ec847bfbdae8d0272d49c3fb261ff90a9d",
+  "theme_version": "1.2.5-dev",
+  "reference_basis": "P1-envision-connect.md reports this version and commit as production-matched on 2026-12-02. This snapshot is exact source, not a fresh production-server hash audit.",
+  "prepared_date": "2026-12-14",
+  "briefs_source_commit": "369062e6f61c637ba37737d7e7e52a37c4742fce",
+  "files": 176,
+  "bytes": 7666989,
+  "file_manifest": "THEME-FILE-HASHES.json",
+  "external_repository_access_required": false
+}
