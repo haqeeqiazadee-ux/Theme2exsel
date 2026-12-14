@@ -1,7 +1,7 @@
 # Prompt Validation Report
 
 - Prompt: `START-CLAUDE.md`
-- SHA-256: `3a13a72997ee99184928f5aa70c42dea29b328671b9975e823771f388cc1a308`
+- SHA-256: `c2871c63702094421c102ac27267cc3c8fbaaab71c73ac320d4f0c592f0756b1`
 - Score: `111/111` (100.0%)
 - Verdict: `PASS`
 - Hard failures: `none`

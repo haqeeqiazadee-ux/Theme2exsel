@@ -25,6 +25,8 @@ Accepted feedback:
 
 Additional producer correction: explicit instructions distinguish a repo connection from actual file-write/shell/WordPress capabilities. A read-only agent must produce actual patches and label checks unrun, rather than fabricate files or runtime success.
 
+Final staging check also identified inherited whitespace warnings in the exact historical reference. The prompt explicitly requires recording these baseline warnings separately, keeping the reference unchanged, and passing checks for newly authored/modified code. The new prompt/tooling/metadata whitespace check passed.
+
 Final independent verdict: **PASS; no remaining material issues**. No feedback was rejected. Parent Codex retains final authority for this prompt package.
 
 ## Unavailable independent lanes and local substitute
