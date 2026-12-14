@@ -1,0 +1,58 @@
+[
+  {
+    "sku": "B00SKU0001AA",
+    "current_ean_global_unique_id": null,
+    "current_ff_ean": null,
+    "proposed_ean": "5012345678900",
+    "source": "rainforest_fixture"
+  },
+  {
+    "sku": "B00SKU0002BB",
+    "current_ean_global_unique_id": "4006381333931",
+    "current_ff_ean": "4006381333931",
+    "proposed_ean": "4006381333931",
+    "source": "icecat_fixture"
+  },
+  {
+    "sku": "B00SKU0003CC",
+    "current_ean_global_unique_id": "0000000000000",
+    "current_ff_ean": "9780201379624",
+    "proposed_ean": "9780201379624",
+    "source": "qogita_fixture"
+  },
+  {
+    "sku": "B00SKU0004DD",
+    "current_ean_global_unique_id": null,
+    "current_ff_ean": "1234567890123",
+    "proposed_ean": "1234567890123",
+    "source": "page_records_fixture"
+  },
+  {
+    "sku": "B00SKU0005EE",
+    "current_ean_global_unique_id": null,
+    "current_ff_ean": null,
+    "proposed_ean": "bad-ean-xyz",
+    "source": "manual_fixture"
+  },
+  {
+    "sku": "B00SKU0006FF",
+    "current_ean_global_unique_id": null,
+    "current_ff_ean": null,
+    "proposed_ean": null,
+    "source": "no_route_fixture"
+  },
+  {
+    "sku": "B00SKU0007GG",
+    "current_ean_global_unique_id": "5000000000000",
+    "current_ff_ean": null,
+    "proposed_ean": "5000000000001",
+    "source": "rainforest_fixture"
+  },
+  {
+    "sku": "B00SKU0008HH",
+    "current_ean_global_unique_id": "7350053850018",
+    "current_ff_ean": "7350053850018",
+    "proposed_ean": "7350053850018",
+    "source": "icecat_fixture"
+  }
+]

@@ -1,0 +1,3344 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: theme2exsel 1.2.0-dev\n"
+"POT-Creation-Date: 2026-10-10 00:00+0000\n"
+"PO-Revision-Date: 2026-10-27 00:00+0000\n"
+"Last-Translator: Machine drafts, native review pending: RunPod Ollama draft history for rows present before 2026-10-27; agent:claude I008 machine drafts for the 19 rows whose origin comment is agent:claude/machine_draft/native_review_pending/I008/2026-10-27\n"
+"Language-Team: lv native review pending\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11 ? 0 : n != 0 ? 1 : 2);\n"
+"X-Draft-Provenance: I008 2026-10-27: 19 entries appended by agent:claude as machine_draft; no native, legal, launch or production approval\n"
+"X-Generator: scripts/localisation/locale_pipeline.py\n"
+"X-Owner-Approval: 2026-09-26 machine wording applies only to rows present before 2026-10-27; the 19 agent:claude I008 rows of 2026-10-27 are not owner-approved; native review pending; rows added 2026-12-08 are Codex machine drafts and not owner-approved\n"
+"X-Register: formal (Jūs)\n"
+"X-Review-State: machine_draft_owner_approved_soft=7_blocked=0\n"
+"X-Soft-Count-Scope: owner_approved_soft counts the offline soft-warning pass mode. It includes 0 new agent:claude I008 entries that carry no owner approval.\n"
+
+# origin: existing_pack
+#: 404.php:15 inc/template-tags.php:370
+msgid "Page not found"
+msgstr "Lapa nav atrasta"
+
+# origin: existing_pack
+#: 404.php:16
+msgid "That address does not lead to a page on this store. Search the catalogue, start from a department, or ask a person."
+msgstr "Šī adrese neved uz lapu šajā veikalā. Meklējiet katalogā, sāciet no nodaļas vai sazinieties ar personu."
+
+# origin: existing_pack
+#: 404.php:16
+msgid "That address does not lead to a page on this store. Search the catalogue or start from a department."
+msgstr "Šī adrese neved uz lapu šajā veikalā. Meklējiet katalogā vai sāciet no nodaļas."
+
+# origin: existing_pack
+#: 404.php:19
+msgid "Find what you were looking for"
+msgstr "Atrodiet to, ko meklējāt"
+
+# origin: existing_pack
+#: 404.php:21
+msgid "Search the catalogue"
+msgstr "Meklējiet katalogā"
+
+# origin: existing_pack
+#: 404.php:24 search.php:216
+msgid "Largest departments by item count"
+msgstr "Lielākās nodaļas pēc preču skaita"
+
+# origin: existing_pack
+#: 404.php:30 inc/assistant.php:49 inc/home.php:252
+msgid "Question from the website"
+msgstr "Jautājums no vietnes"
+
+# origin: existing_pack
+#: 404.php:32 404.php:32 inc/assistant.php:41 inc/home.php:254 inc/product.php:196 search.php:170
+msgid "Ask a person"
+msgstr "Sazinieties ar personu"
+
+# origin: existing_pack
+#: 404.php:32 search.php:170 search.php:228
+msgid "Tell us what you need; a person replies."
+msgstr "Pastāstiet mums, kas Jums ir vajadzīgs; persona atbild."
+
+# origin: existing_pack
+#: front-page.php:69
+msgid "Shop by brand"
+msgstr "Iepirkšanās pēc zīmola"
+
+# origin: existing_pack
+#: front-page.php:73
+msgid "See all departments"
+msgstr "Skatīt visas nodaļas"
+
+# origin: existing_pack
+#: front-page.php:87 inc/customizer.php:118 inc/locale-home.php:21 inc/locale-home.php:37
+msgid "Shop by department"
+msgstr "Iepirkšanās pēc nodaļas"
+
+# origin: existing_pack
+#: header.php:19
+msgid "Skip to product"
+msgstr "Pārlēkt uz produktu"
+
+# origin: existing_pack
+#: header.php:19
+msgid "Skip to main content"
+msgstr "Pārlēkt uz galveno saturu"
+
+# origin: existing_pack
+#: inc/assistant.php:146 inc/home.php:222 inc/locale-home.php:13 inc/locale-home.php:49 inc/template-tags.php:253 inc/template-tags.php:786
+msgid "Find a product"
+msgstr "Atrodiet produktu"
+
+# origin: existing_pack
+#: inc/assistant.php:147 inc/customizer.php:39 inc/home.php:223 inc/template-tags.php:456 inc/template-tags.php:779
+msgid "Delivery"
+msgstr "Piegāde"
+
+# origin: existing_pack
+#: inc/assistant.php:148 inc/customizer.php:45 inc/home.php:224 inc/template-tags.php:205 inc/template-tags.php:809
+msgid "Returns"
+msgstr "Atgriešana"
+
+# origin: existing_pack
+#: inc/assistant.php:149 inc/customizer.php:69 inc/home.php:225
+msgid "Warranty"
+msgstr "Garantija"
+
+# origin: existing_pack
+#: inc/assistant.php:150 inc/home.php:226
+msgid "Getting a price"
+msgstr "Saņemiet cenu"
+
+# origin: existing_pack
+#: inc/assistant.php:151 inc/home.php:227
+msgid "Ordering as a business"
+msgstr "Pasūtiet kā uzņēmums"
+
+# origin: existing_pack
+#: inc/assistant.php:152 inc/home.php:251
+msgid "My quote list"
+msgstr "Jūsu piedāvājumu saraksts"
+
+# origin: existing_pack
+#. translators: %s: clause link
+#: inc/assistant.php:193 inc/template-tags.php:1119 inc/template-tags.php:1145 inc/template-tags.php:1154
+#, php-format
+msgid "Source: %s"
+msgstr "Avots: %s"
+
+# origin: existing_pack
+#: inc/assistant.php:210
+msgid "our contact page"
+msgstr "mūsu kontaktlapa"
+
+# origin: existing_pack
+#. translators: %s: the site name (Settings > General)
+#: inc/assistant.php:25
+#, php-format
+msgid "Help from %s — automated"
+msgstr "Palīdzība no %s — automatizēta"
+
+# origin: existing_pack
+#. translators: %s: the site name (Settings > General)
+#: inc/assistant.php:26
+msgid "This is an automated helper; it answers from this page and our published terms. A person replies to anything it can't:"
+msgstr "Šis ir automatizēts palīgs; tas atbild no šīs lapas un mūsu publicētajiem noteikumiem. Persona atbild uz visu, ko tas nevar:"
+
+# origin: existing_pack
+#. translators: %s: the site name (Settings > General)
+#: inc/assistant.php:27
+msgid "Help"
+msgstr "Palīdzība"
+
+# origin: existing_pack
+#: inc/assistant.php:28
+msgid "Close help"
+msgstr "Aizvērt palīdzību"
+
+# origin: existing_pack
+#: inc/assistant.php:29
+msgid "Common questions"
+msgstr "Biežāk uzdotie jautājumi"
+
+# origin: existing_pack
+#: inc/assistant.php:30
+msgid "Ask a question about this page"
+msgstr "Uzdot jautājumu par šo lapu"
+
+# origin: existing_pack
+#: inc/assistant.php:31
+msgid "Ask"
+msgstr "Jautāt"
+
+# origin: existing_pack
+#: inc/assistant.php:32
+msgid "You asked"
+msgstr "Jūs jautājāt"
+
+# origin: existing_pack
+#: inc/assistant.php:33
+msgid "Automated answer from this page"
+msgstr "Automatizēta atbilde no šīs lapas"
+
+# origin: existing_pack
+#: inc/assistant.php:34
+msgid "Automated answer from our published terms"
+msgstr "Automatizēta atbilde no mūsu publicētajiem noteikumiem"
+
+# origin: existing_pack
+#: inc/assistant.php:35
+msgid "Automated answer"
+msgstr "Automatizēta atbilde"
+
+# origin: existing_pack
+#: inc/assistant.php:36
+msgid "Type what you are looking for: a product name, brand, part number or EAN."
+msgstr "Ierakstiet to, ko meklējat: produkta nosaukumu, zīmolu, daļas numuru vai EAN."
+
+# origin: existing_pack
+#: inc/assistant.php:37
+msgid "Matching products loaded on this page:"
+msgstr "Atbilstošie produkti ielādēti šajā lapā:"
+
+# origin: existing_pack
+#: inc/assistant.php:38
+msgid "Matching departments on this page:"
+msgstr "Atbilstošas nodaļas šajā lapā:"
+
+# origin: existing_pack
+#: inc/assistant.php:39
+msgid "Nothing loaded on this page matches that."
+msgstr "Šajā lapā nekas neatbilst jūsu meklējumam."
+
+# origin: existing_pack
+#: inc/assistant.php:40
+msgid "Search the whole catalogue for it"
+msgstr "Meklējiet to visā katalogā"
+
+# origin: existing_pack
+#: inc/assistant.php:42
+msgid "Not what you needed? Ask a person"
+msgstr "Vai Jūs neatrodat vajadzīgo? Jautājiet personai"
+
+# origin: existing_pack
+#: inc/assistant.php:43
+msgid "I can't answer that from this page or our terms, and I won't guess. A person can: send us the question and we reply."
+msgstr "Es nevaru atbildēt uz šo jautājumu no šīs lapas vai mūsu noteikumiem, un es neuzminēšu. Persona var: nosūtīt mums jautājumu, un mēs atbildēsim."
+
+# origin: existing_pack
+#: inc/assistant.php:44
+msgid "Send your question to a person"
+msgstr "Nosūtiet savu jautājumu personai"
+
+# origin: existing_pack
+#: inc/assistant.php:45
+msgid "Your quote list holds"
+msgstr "Jūsu piedāvājumu saraksts satur"
+
+# origin: existing_pack
+#: inc/assistant.php:46
+msgid "Your quote list is empty. Use Add to quote list on any product."
+msgstr "Jūsu piedāvājumu saraksts ir tukšs. Izmantojiet Pievienot piedāvājumu sarakstam jebkuram produktam."
+
+# origin: existing_pack
+#: inc/assistant.php:47
+msgid "It is saved in this browser only."
+msgstr "Tas ir saglabāts tikai šajā pārlūkprogrammā."
+
+# origin: existing_pack
+#: inc/assistant.php:48
+msgid "Open your quote list"
+msgstr "Atveriet Jūsu piedāvājumu sarakstu"
+
+# origin: existing_pack
+#: inc/assistant.php:50
+msgid "Ask a person instead"
+msgstr "Jautājiet personai"
+
+# origin: existing_pack
+#. translators: %s: number of items
+#: inc/catalogue-data.php:552 inc/catalogue-data.php:760
+#, php-format
+msgid "%s items for trade buyers"
+msgstr "%s preces tirdzniecības pircējiem"
+
+# origin: existing_pack
+#: inc/catalogue-data.php:555 inc/home.php:34
+msgid "Shop now"
+msgstr "Iepērcieties tūlīt"
+
+# origin: existing_pack
+#: inc/catalogue-data.php:555 inc/home.php:313 inc/template-tags.php:766
+msgid "Open a trade account"
+msgstr "Atvērt uzņēmuma kontu"
+
+# origin: existing_pack
+#. translators: %s: billing country name
+#: inc/checkout-fields.php:100
+#, php-format
+msgid "Enter a VAT number valid for %s: 8 to 15 letters and digits."
+msgstr "Ievadiet derīgu PVN numuru valstij %s: 8 līdz 15 burti un cipari."
+
+# origin: existing_pack
+#: inc/checkout-fields.php:120
+msgid "Purchase order number"
+msgstr "Iepirkuma pasūtījuma numurs"
+
+# origin: existing_pack
+#: inc/checkout-fields.php:121
+msgid "Printed on our invoice so your accounts team can match it."
+msgstr "Iespiests uz mūsu rēķina, lai Jūsu grāmatvedības komanda varētu to saskaņot."
+
+# origin: existing_pack
+#: inc/checkout-fields.php:130
+msgid "VAT number"
+msgstr "PVN numurs"
+
+# origin: existing_pack
+#: inc/checkout-fields.php:131
+msgid "With the country prefix, for example NL123456789B01."
+msgstr "Ar valsts prefiksu, piemēram, NL123456789B01."
+
+# origin: existing_pack
+#: inc/checkout-fields.php:163
+msgid "This VAT number could not be confirmed with the EU VAT register (VIES). Check it, or leave the field empty and we will contact you."
+msgstr "Šo PVN numuru nevarēja apstiprināt ar ES PVN reģistru (VIES). Pārbaudiet to vai atstājiet lauku tukšu, un mēs sazināsimies ar Jums."
+
+# origin: existing_pack
+#: inc/checkout-fields.php:169
+msgid "Use letters, numbers, spaces, dots, dashes and slashes only, up to 35 characters."
+msgstr "Izmantojiet tikai burtus, ciparus, atstarpes, punktus, defises un slīpsvītras, līdz 35 rakstzīmēm."
+
+# origin: existing_pack
+#. translators: 1: billing country name, 2: format example such as NL123456789B01
+#: inc/checkout-fields.php:97
+#, php-format
+msgid "Enter a VAT number valid for %1$s, for example %2$s."
+msgstr "Ievadiet derīgu PVN numuru valstij %1$s, piemēram, %2$s."
+
+# origin: existing_pack
+#: inc/customizer.php:109
+msgid "United Kingdom"
+msgstr "Apvienotā Karaliste"
+
+# origin: existing_pack
+#: inc/customizer.php:116
+msgid "Get to know us"
+msgstr "Iepazīstieties ar mums"
+
+# origin: existing_pack
+#: inc/customizer.php:117
+msgid "Trade with us"
+msgstr "Tirgojieties ar mums"
+
+# origin: existing_pack
+#: inc/customizer.php:119
+msgid "Let us help you"
+msgstr "Ļaujiet mums Jums palīdzēt"
+
+# origin: existing_pack
+#: inc/customizer.php:215
+msgid "theme2exsel shows prices only while WooCommerce calculates tax. Switch on WooCommerce > Settings > General > \"Enable tax rates and calculations\", then switch Show prices on. How each price is laid out (excluding VAT with VAT listed separately, one total price, or US sales tax) follows the destination and is set by the theme. Until then every page stays on price on enquiry."
+msgstr "theme2exsel rāda cenas tikai tad, kad WooCommerce aprēķina nodokļus. Ieslēdziet WooCommerce > Iestatījumi > Vispārīgi > \"Iespējot nodokļu likmes un aprēķinus\", pēc tam ieslēdziet Rādīt cenas. Kā katra cena tiek izkārtota (bez PVN ar atsevišķi uzskaitītu PVN, viena kopējā cena vai ASV pārdošanas nodoklis) atbilst galamērķim un to nosaka tēma. Līdz tam katra lapa paliek uz cenas pēc pieprasījuma."
+
+# origin: existing_pack
+#: inc/customizer.php:224
+msgid "theme2exsel: prices are switched on, but no destination price presentation is available (the region layer is not active), so every page stays on price on enquiry and the basket, checkout and account pages are closed."
+msgstr "theme2exsel: cenas ir ieslēgtas, bet nav pieejama galamērķa cenu prezentācija (reģiona slānis nav aktīvs), tāpēc katra lapa paliek uz cenas pēc pieprasījuma un grozs, kasē un konta lapas ir slēgtas."
+
+# origin: existing_pack
+#: inc/customizer.php:266
+msgid "theme2exsel: the basket, checkout and account pages are closed to shoppers (\"Basket unavailable until pricing is configured\"). Switch on WooCommerce > Settings > General > \"Enable tax rates and calculations\"."
+msgstr "theme2exsel: grozs, kasē un konta lapas ir slēgtas pircējiem (\"Grozs nav pieejams, līdz cenas ir konfigurētas\"). Ieslēdziet WooCommerce > Iestatījumi > Vispārīgi > \"Iespējot nodokļu likmes un aprēķinus\"."
+
+# origin: existing_pack
+#: inc/customizer.php:27
+msgid "Pricing"
+msgstr "Cenu noteikšana"
+
+# origin: existing_pack
+#. translators: %s: minimum order quantity
+#: inc/customizer.php:33 inc/product.php:356
+msgid "Quantity"
+msgstr "Daudzums"
+
+# origin: existing_pack
+#: inc/customizer.php:419 inc/template-tags.php:636 woocommerce/content-single-product.php:303
+msgid "This page carries no price: trade terms are quoted per customer."
+msgstr "Šajā lapā nav cenas: tirdzniecības noteikumi tiek kotēti katram klientam."
+
+# origin: existing_pack
+#: inc/customizer.php:420
+msgid "Trade terms are quoted per customer."
+msgstr "Tirdzniecības noteikumi tiek kotēti katram klientam."
+
+# origin: pod_machine_draft
+#: inc/customizer.php:502
+msgid "theme2exsel"
+msgstr "theme2exsel"
+
+# origin: existing_pack
+#: inc/customizer.php:503
+msgid "Store-wide options. Defaults are the certified theme2exsel values."
+msgstr "Veikala plašas opcijas. Noklusējums ir sertificētas theme2exsel vērtības."
+
+# origin: existing_pack
+#: inc/customizer.php:509
+msgid "Store and prices"
+msgstr "Veikals un cenas"
+
+# origin: existing_pack
+#: inc/customizer.php:51
+msgid "Cancellation"
+msgstr "Atcelšana"
+
+# origin: existing_pack
+#: inc/customizer.php:523
+msgid "Show prices"
+msgstr "Rādīt cenas"
+
+# origin: existing_pack
+#: inc/customizer.php:524
+msgid "Off (default): every catalogue and product page says \"Price on enquiry\" and offers the quote list. On: the price in the presentation of the destination (excluding VAT with VAT listed separately for the United Kingdom and the Netherlands, one total price elsewhere, US sales tax for the United States), the add-to-basket form, and Product structured data with an offer. Needs WooCommerce tax calculation enabled and a destination price presentation; otherwise it stays off."
+msgstr "Izslēgts (noklusējums): katrā kataloga un produkta lapā ir teikts \"Cena pēc pieprasījuma\" un piedāvā piedāvājumu sarakstu. Ieslēgts: cena galamērķa prezentācijā (bez PVN ar atsevišķi uzskaitītu PVN Apvienotajai Karalistei un Nīderlandei, viena kopējā cena citur, ASV pārdošanas nodoklis Amerikas Savienotajām Valstīm), pievienošanas grozam forma un Produkta strukturētie dati ar piedāvājumu. Nepieciešams ieslēgts WooCommerce nodokļu aprēķins un galamērķa cenu prezentācija; pretējā gadījumā tas paliek izslēgts."
+
+# origin: existing_pack
+#: inc/customizer.php:529
+msgid "Contact page (a human route for questions when there is no enquiry email; none = no automated helper without an email)"
+msgstr "Kontaktlapa (cilvēka maršruts jautājumiem, ja nav izziņojuma e-pasta; nav = nav automatizēta palīga bez e-pasta)"
+
+# origin: existing_pack
+#: inc/customizer.php:531
+msgid "Locale pills (footer, comma-separated)"
+msgstr "Vietējās valodas iestatījumi (apakšpusē, atdalīti ar komatiem)"
+
+# origin: existing_pack
+#: inc/customizer.php:532
+msgid "Automated helper endpoint (same-origin path, empty = answers from the page only)"
+msgstr "Automatizētā palīga galapunkti (tāda paša izcelsmes ceļš, tukšs = atbildes tikai no lapas)"
+
+# origin: existing_pack
+#: inc/customizer.php:543
+msgid "Trade terms (nine rows)"
+msgstr "Tirdzniecības noteikumi (deviņas rindas)"
+
+# origin: existing_pack
+#: inc/customizer.php:545
+msgid "Shown in the footer, the buy box, the trade FAQ and the automated helper. Restate your published terms only; cite the clause."
+msgstr "Parādīts apakšpusē, pirkšanas kastītē, tirdzniecības FAQ un automatizētajā palīgā. Atkārtoti norādiet tikai savus publicētos noteikumus; norādiet klauzulu."
+
+# origin: existing_pack
+#. translators: 1: row number, 2: field name
+#: inc/customizer.php:565
+#, php-format
+msgid "Term %1$d: %2$s"
+msgstr "Noteikums %1$d: %2$s"
+
+# origin: existing_pack
+#: inc/customizer.php:57
+msgid "Resold goods"
+msgstr "Pārdošanas preces"
+
+# origin: existing_pack
+#: inc/customizer.php:575
+msgid "Home hero tiles (six)"
+msgstr "Sākumlapas galvenās tiles (sešas)"
+
+# origin: existing_pack
+#: inc/customizer.php:577
+msgid "Leave a field empty to use the default: the six largest product categories that have a thumbnail, their item counts, links and product photos."
+msgstr "Atstājiet lauku tukšu, lai izmantotu noklusējumu: sešas lielākās produktu kategorijas, kurām ir miniatūra, to vienumu skaits, saites un produktu fotoattēli."
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:586
+#, php-format
+msgid "Tile %d title"
+msgstr "Tile %d nosaukums"
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:589
+#, php-format
+msgid "Tile %d line"
+msgstr "Tile %d rinda"
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:592
+#, php-format
+msgid "Tile %d ground colour"
+msgstr "Tile %d fona krāsa"
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:595
+#, php-format
+msgid "Tile %d link"
+msgstr "Tile %d saite"
+
+# origin: existing_pack
+#. translators: 1: tile number, 2: image number
+#: inc/customizer.php:607
+#, php-format
+msgid "Tile %1$d image %2$d"
+msgstr "Tile %1$d attēls %2$d"
+
+# origin: existing_pack
+#: inc/customizer.php:615
+msgid "Home answer card"
+msgstr "Sākumlapas atbilžu karte"
+
+# origin: existing_pack
+#: inc/customizer.php:617
+msgid "Kicker"
+msgstr "Virsraksts"
+
+# origin: existing_pack
+#: inc/customizer.php:618
+msgid "Heading (H1; empty = site name and tagline)"
+msgstr "Virsraksts (H1; tukšs = vietnes nosaukums un parole)"
+
+# origin: existing_pack
+#: inc/customizer.php:619
+msgid "Answer paragraph (empty = built from your largest departments)"
+msgstr "Atbildes paragrāfs (tukšs = veidots no Jūsu lielākajām nodaļām)"
+
+# origin: existing_pack
+#: inc/customizer.php:620
+msgid "New-in rail length (4 to 24)"
+msgstr "Jaunumu slaižu garums (4 līdz 24)"
+
+# origin: existing_pack
+#: inc/customizer.php:63
+msgid "Damage"
+msgstr "Bojājums"
+
+# origin: existing_pack
+#: inc/customizer.php:631
+msgid "Footer link columns"
+msgstr "Apakšējās saites kolonnas"
+
+# origin: existing_pack
+#: inc/customizer.php:633
+msgid "Each column shows the menu assigned to Footer column N; with no menu it lists the store pages that exist (shop, account, basket, privacy policy, terms)."
+msgstr "Katrā kolonnā tiek rādīts izvēlnei piešķirts Apakšējās kolonnas N; ja nav izvēlnes, tā uzskaita veikala lapas, kas pastāv (veikals, konts, grozs, konfidencialitātes politika, noteikumi)."
+
+# origin: existing_pack
+#. translators: %d: column number
+#: inc/customizer.php:640
+#, php-format
+msgid "Column %d heading"
+msgstr "Kolonna %d virsraksts"
+
+# origin: existing_pack
+#: inc/customizer.php:65 inc/template-tags.php:780 inc/template-tags.php:858
+msgid "Returns policy"
+msgstr "Atgriešanas politika"
+
+# origin: existing_pack
+#: inc/customizer.php:75
+msgid "Account"
+msgstr "Konts"
+
+# origin: existing_pack
+#: inc/customizer.php:90
+msgid "Blue (white type)"
+msgstr "Zils (balta raksta)"
+
+# origin: existing_pack
+#: inc/customizer.php:91
+msgid "Orange (ink type)"
+msgstr "Oranžs (tintes raksta)"
+
+# origin: existing_pack
+#: inc/customizer.php:92
+msgid "Purple (white type)"
+msgstr "Purpurs (balta raksta)"
+
+# origin: existing_pack
+#: inc/customizer.php:93
+msgid "Lilac (ink type)"
+msgstr "Lilā (tintes raksta)"
+
+# origin: existing_pack
+#: inc/customizer.php:94
+msgid "Lime (ink type)"
+msgstr "Laime (tintes raksta)"
+
+# origin: existing_pack
+#: inc/customizer.php:95
+msgid "Ink (white type)"
+msgstr "Tinte (balta raksta)"
+
+# origin: existing_pack
+#: inc/dmcc.php:151
+msgid "excl. VAT"
+msgstr "bez PVN"
+
+# origin: existing_pack
+#: inc/dmcc.php:157 inc/price-presentation.php:654 inc/price-presentation.php:657
+msgid "plus applicable sales tax"
+msgstr "plus piemērojams PVN"
+
+# origin: existing_pack
+#: inc/dmcc.php:373
+msgid "Trade catalogue"
+msgstr "Tirdzniecības katalogs"
+
+# origin: existing_pack
+#. translators: %d: product ID
+#: inc/dmcc.php:414
+#, php-format
+msgid "Product %d"
+msgstr "Prece %d"
+
+# origin: existing_pack
+#: inc/enqueue.php:100
+msgid "Quantity must be a whole number from 1 to 999."
+msgstr "Daudzumam jābūt veselam skaitlim no 1 līdz 999."
+
+# origin: existing_pack
+#: inc/enqueue.php:101
+msgid "Could not save in this browser (storage blocked). Use \"Ask a question\" instead."
+msgstr "Nevarēja saglabāt šajā pārlūkprogrammā (uzglabāšana bloķēta). Izmantojiet \"Uzdot jautājumu\" vietā."
+
+# origin: existing_pack
+#: inc/enqueue.php:102
+#, php-format
+msgid "Removed %s."
+msgstr "Noņemts %s."
+
+# origin: existing_pack
+#: inc/enqueue.php:103
+#, php-format
+msgid "%d items left."
+msgstr "Atlikušas %d vienības."
+
+# origin: existing_pack
+#: inc/enqueue.php:104
+#, php-format
+msgid "Quantity for %1$s set to %2$d."
+msgstr "Apjoms produktam %1$s iestatīts uz %2$d."
+
+# origin: existing_pack
+#: inc/enqueue.php:105
+msgid "Remove"
+msgstr "Noņemt"
+
+# origin: existing_pack
+#: inc/enqueue.php:106
+#, php-format
+msgid "Quantity for %s"
+msgstr "Apjoms produktam %s"
+
+# origin: existing_pack
+#: inc/enqueue.php:107
+#, php-format
+msgid "Quote request (%d items)"
+msgstr "Piedāvājuma pieprasījums (%d vienības)"
+
+# origin: existing_pack
+#. translators: %d: number of lines
+#: inc/enqueue.php:108 page-cart.php:56
+msgid "Please quote trade pricing, availability and lead time."
+msgstr "Lūdzu, norādiet tirdzniecības cenas, pieejamību un piegādes laiku."
+
+# origin: existing_pack
+#. translators: %d: number of lines
+#: inc/enqueue.php:109 page-cart.php:57
+msgid ""
+"Company:\n"
+"Contact name:\n"
+"Delivery postcode:\n"
+"VAT number:\n"
+"Needed by:"
+msgstr ""
+"Uzņēmums:\n"
+"Kontakta vārds:\n"
+"Piegādes pasta indekss:\n"
+"PVN numurs:\n"
+"Vajadzīgs līdz:"
+
+# origin: existing_pack
+#: inc/enqueue.php:110
+#, php-format
+msgid "Loading page %1$d of %2$d..."
+msgstr "Ielādē lapu %1$d no %2$d..."
+
+# origin: existing_pack
+#: inc/enqueue.php:111
+#, php-format
+msgid "Showing page %1$d of %2$d."
+msgstr "Rādās %1$d. lapa no %2$d."
+
+# origin: existing_pack
+#: inc/enqueue.php:112
+msgid "Could not load the next page. Use the button or the page links below."
+msgstr "Nespējām ielādēt nākamo lapu. Izmantojiet pogu vai lapas saites zemāk."
+
+# origin: existing_pack
+#: inc/enqueue.php:113 inc/template-tags.php:600
+msgid "You have reached the end of the list."
+msgstr "Jūs esat sasnieguši saraksta beigas."
+
+# origin: owner_approved_placeholder_repair
+#: inc/enqueue.php:114
+#, php-format
+msgid "%1$d of %2$d loaded results match your filters."
+msgstr "Ielādēti %1$d no %2$d rezultātiem, kas atbilst jūsu filtriem."
+
+# origin: existing_pack
+#: inc/enqueue.php:115
+#, php-format
+msgid "%1$d of %2$d rows match"
+msgstr "Atbilst %1$d no %2$d rindām."
+
+# origin: existing_pack
+#: inc/enqueue.php:116
+#, php-format
+msgid "%d answers on this page"
+msgstr "Šajā lapā ir %d atbildes."
+
+# origin: existing_pack
+#: inc/enqueue.php:117
+msgid "Reference copied."
+msgstr "Atsauce kopēta."
+
+# origin: existing_pack
+#: inc/enqueue.php:118
+msgid "Reference selected - press Ctrl+C (Cmd+C on a Mac) to copy it."
+msgstr "Atsauce atlasīta – nospiediet Ctrl+C (Mac datorā Cmd+C), lai to kopētu."
+
+# origin: existing_pack
+#: inc/enqueue.php:120
+msgid "Nothing on this page answers that. The closest facts we hold are below - send us the question and we will answer it."
+msgstr "Šajā lapā nav atbilžu uz jūsu jautājumu. Tuvākie fakti, kas mums ir, ir zemāk – sūtiet mums jautājumu, un mēs atbildēsim."
+
+# origin: existing_pack
+#: inc/enqueue.php:120
+msgid "Nothing on this page answers that. The closest facts we hold are below."
+msgstr "Šajā lapā nav atbilžu uz jūsu jautājumu. Tuvākie fakti, kas mums ir, ir zemāk."
+
+# origin: existing_pack
+#: inc/enqueue.php:121
+msgid "Nothing on this page answers that - send it to us below and we will."
+msgstr "Šajā lapā nav atbildes uz to – sūtiet mums to zemāk, un mēs to izpildīsim."
+
+# origin: existing_pack
+#: inc/enqueue.php:121
+msgid "Nothing on this page answers that."
+msgstr "Šajā lapā nav atbildes uz to."
+
+# origin: existing_pack
+#: inc/enqueue.php:122 inc/home.php:45
+msgid "Pause slideshow"
+msgstr "Pauzēt slaidrādi"
+
+# origin: existing_pack
+#: inc/enqueue.php:123
+msgid "Play slideshow"
+msgstr "Atskaņot slaidrādi"
+
+# origin: existing_pack
+#: inc/enqueue.php:124
+msgid "Continue with your quote list"
+msgstr "Turpināt ar Jūsu piedāvājumu sarakstu"
+
+# origin: existing_pack
+#: inc/enqueue.php:125
+#, php-format
+msgid "Open your quote list (%d)"
+msgstr "Atvērt Jūsu piedāvājumu sarakstu (%d)"
+
+# origin: existing_pack
+#: inc/enqueue.php:126
+#, php-format
+msgid "Qty %d"
+msgstr "Daudzums %d"
+
+# origin: existing_pack
+#: inc/enqueue.php:127
+#, php-format
+msgid "%1$d of %2$d loaded results contain those words. Press Refine to search the whole catalogue."
+msgstr "%1$d no %2$d ielādētajiem rezultātiem satur šos vārdus. Nospiediet Uzlabot, lai meklētu visā katalogā."
+
+# origin: existing_pack
+#: inc/enqueue.php:97
+msgid "Added to your quote list"
+msgstr "Pievienots Jūsu piedāvājumu sarakstam"
+
+# origin: existing_pack
+#: inc/enqueue.php:98
+#, php-format
+msgid "Added %d to your quote list."
+msgstr "Pievienots %d Jūsu piedāvājumu sarakstam."
+
+# origin: existing_pack
+#: inc/enqueue.php:99
+#, php-format
+msgid "Your quote list already holds %d of this item; the maximum per line is 999."
+msgstr "Jūsu piedāvājumu sarakstā jau ir %d šī produkta vienības; maksimālais daudzums vienā rindā ir 999."
+
+# origin: existing_pack
+#: inc/home.php:143 inc/template-tags.php:805
+msgid "Start a quote list"
+msgstr "Sākt piedāvājumu sarakstu"
+
+# origin: existing_pack
+#: inc/home.php:147 inc/home.php:245 inc/locale-home.php:16 inc/locale-home.php:22 inc/locale-home.php:50 inc/template-tags.php:254
+msgid "How trade buying works"
+msgstr "Kā darbojas tirdzniecības pirkšana"
+
+# origin: existing_pack
+#: inc/home.php:174 inc/home.php:298
+msgid "New in"
+msgstr "Jaunumi"
+
+# origin: existing_pack
+#: inc/home.php:175
+msgid "See all new in"
+msgstr "Skatīt visus jaunumus"
+
+# origin: existing_pack
+#. translators: 1: number of items, 2: department
+#: inc/home.php:197
+#, php-format
+msgid "%1$s items in %2$s"
+msgstr "%1$s vienības %2$s"
+
+# origin: existing_pack
+#. translators: 1: number of items, 2: department
+#: inc/home.php:199
+msgid "and"
+msgstr "un"
+
+# origin: existing_pack
+#: inc/home.php:205
+msgid "Prices excl. VAT; VAT shown separately at checkout. Add to your basket, or build a quote list and we reply with trade terms."
+msgstr "Cenas bez PVN; PVN tiek rādīts atsevišķi kasē. Pievienojiet grozam vai izveidojiet piedāvājumu sarakstu, un mēs atbildēsim ar tirdzniecības noteikumiem."
+
+# origin: existing_pack
+#: inc/home.php:208
+msgid "Sales tax calculated at checkout. Add to your basket, or build a quote list and we reply with trade terms."
+msgstr "Pievienotās vērtības nodoklis tiek aprēķināts norēķinu laikā. Pievienojiet grozam, vai izveidojiet piedāvājumu sarakstu, un mēs atbildēsim ar tirdzniecības noteikumiem."
+
+# origin: existing_pack
+#: inc/home.php:211
+msgid "Total prices shown. Add to your basket, or build a quote list and we reply with trade terms."
+msgstr "Rādītas kopējās cenas. Pievienojiet grozam, vai izveidojiet piedāvājumu sarakstu, un mēs atbildēsim ar tirdzniecības noteikumiem."
+
+# origin: existing_pack
+#: inc/home.php:214 inc/locale-home.php:48
+msgid "Price on enquiry, single units welcome: build a quote list and we reply with trade pricing."
+msgstr "Cena pēc pieprasījuma, viena vienība pieņemama: izveidojiet piedāvājumu sarakstu, un mēs atbildēsim ar tirdzniecības cenām."
+
+# origin: existing_pack
+#. translators: 1: site name, 2: department list, 3: closing sentence
+#: inc/home.php:217
+#, php-format
+msgid "%1$s supplies UK trade buyers: %2$s. %3$s"
+msgstr "%1$s piegādā Apvienotās Karalistes tirdzniecības pircējiem: %2$s. %3$s"
+
+# origin: existing_pack
+#. translators: %s: department
+#: inc/home.php:241
+#, php-format
+msgid "Browse %s"
+msgstr "Pārlūkot %s"
+
+# origin: existing_pack
+#: inc/home.php:247 inc/locale-home.php:51
+msgid "How can we help?"
+msgstr "Kā mēs varam palīdzēt?"
+
+# origin: existing_pack
+#: inc/home.php:247
+msgid "Answers come from our published terms; a person replies to anything else."
+msgstr "Atbildes nāk no mūsu publicētajiem noteikumiem; persona atbild uz visu pārējo."
+
+# origin: existing_pack
+#: inc/home.php:247
+msgid "Answers come from our published terms."
+msgstr "Atbildes nāk no mūsu publicētajiem noteikumiem."
+
+# origin: existing_pack
+#. translators: 1: slide number, 2: slide count, 3: title
+#: inc/home.php:25
+#, php-format
+msgid "Show slide %1$d of %2$d: %3$s"
+msgstr "Rādīt slaidu %1$d no %2$d: %3$s"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: inc/home.php:252 search.php:166 search.php:224 template-parts/product-listing.php:113
+msgid "Page:"
+msgstr "Lapa:"
+
+# origin: existing_pack
+#: inc/home.php:289 inc/price-presentation.php:699 inc/product.php:350 inc/template-tags.php:477 inc/template-tags.php:805
+msgid "Price on enquiry"
+msgstr "Cena pēc pieprasījuma"
+
+# origin: existing_pack
+#: inc/home.php:296
+msgid "Recently added products, newest first."
+msgstr "Nesen pievienoti produkti, jaunākie pirmie."
+
+# origin: existing_pack
+#: inc/home.php:297
+msgid "Recently added products, newest first. Every item is priced on enquiry."
+msgstr "Nesen pievienoti produkti, jaunākie pirmie. Katrai precei ir jāpieprasa cena."
+
+# origin: existing_pack
+#: inc/home.php:299
+msgid "Scroll left"
+msgstr "Rullējiet pa kreisi"
+
+# origin: existing_pack
+#: inc/home.php:300
+msgid "Scroll right"
+msgstr "Rullējiet pa labi"
+
+# origin: existing_pack
+#: inc/home.php:313 inc/locale-home.php:15 inc/locale-home.php:23 inc/template-tags.php:263 inc/template-tags.php:282 inc/template-tags.php:807
+msgid "Trade account"
+msgstr "Uzņēmuma konts"
+
+# origin: existing_pack
+#: inc/home.php:313
+msgid "Sign in for your saved quotes, orders and trade terms"
+msgstr "Pieslēdzieties, lai piekļūtu saviem saglabātajiem piedāvājumiem, pasūtījumiem un tirdzniecības noteikumiem."
+
+# origin: existing_pack
+#: inc/home.php:313 inc/template-tags.php:767
+msgid "Sign in"
+msgstr "Pieslēgties"
+
+# origin: existing_pack
+#: inc/home.php:313
+msgid "New customer?"
+msgstr "Jauns klients?"
+
+# origin: existing_pack
+#. translators: 1: slide number, 2: slide count, 3: title
+#: inc/home.php:40
+#, php-format
+msgid "%1$d of %2$d: %3$s"
+msgstr "%1$d no %2$d: %3$s"
+
+# origin: existing_pack
+#. translators: 1: slide number, 2: slide count, 3: title
+#: inc/home.php:41
+msgid "slide"
+msgstr "slids"
+
+# origin: existing_pack
+#: inc/home.php:44
+msgid "carousel"
+msgstr "karuselis"
+
+# origin: existing_pack
+#: inc/home.php:44 inc/locale-home.php:28
+msgid "Featured departments"
+msgstr "Ierakstīti departamenti"
+
+# origin: existing_pack
+#: inc/home.php:47
+msgid "Choose a slide"
+msgstr "Izvēlieties slidi"
+
+# origin: existing_pack
+#: inc/home.php:48
+msgid "Previous slide"
+msgstr "Iepriekšējais slids"
+
+# origin: existing_pack
+#: inc/home.php:49
+msgid "Next slide"
+msgstr "Nākamais slids"
+
+# origin: existing_pack
+#. translators: %s: card title
+#: inc/home.php:66 inc/home.php:84 inc/locale-home.php:31
+msgid "See more"
+msgstr "Skatīt vairāk"
+
+# origin: existing_pack
+#. translators: %s: number of items
+#: inc/home.php:78
+#, php-format
+msgid "%s items"
+msgstr "%s vienības"
+
+# origin: existing_pack
+#. translators: %s: card title
+#: inc/home.php:86
+#, php-format
+msgid "in %s"
+msgstr "uz %s"
+
+# origin: existing_pack
+#: inc/locale-home.php:17 inc/locale-home.php:24 inc/locale-home.php:52 inc/template-tags.php:255 inc/template-tags.php:761
+msgid "About us"
+msgstr "Par mums"
+
+# origin: existing_pack
+#: inc/locale-home.php:18 inc/locale-home.php:53 inc/template-tags.php:256 inc/template-tags.php:762
+msgid "Contact us"
+msgstr "Sazināties ar mums"
+
+# origin: curated_payment_label
+#: inc/payment-presentation.php:14
+msgid "Payment"
+msgstr "Maksājums"
+
+# origin: pod_machine_draft
+#. translators: 1: lowest price, 2: highest price
+#: inc/price-presentation.php:611
+#, php-format
+msgid "%1$s – %2$s"
+msgstr "%1$s – %2$s"
+
+# origin: existing_pack
+#. translators: label after a single all-inclusive price; localise to the legal wording for the locale (for example "incl. VAT", "inkl. MwSt.", "TTC")
+#: inc/price-presentation.php:622
+msgid "total price"
+msgstr "kopējā cena"
+
+# origin: existing_pack
+#. translators: %s: price excluding VAT
+#: inc/price-presentation.php:638
+#, php-format
+msgid "%s excl. VAT"
+msgstr "%s bez PVN"
+
+# origin: existing_pack
+#. translators: %s: VAT amount
+#: inc/price-presentation.php:642
+#, php-format
+msgid "VAT %s"
+msgstr "PVN %s"
+
+# origin: existing_pack
+#. translators: %s: price including VAT
+#: inc/price-presentation.php:645
+#, php-format
+msgid "Total incl. VAT %s"
+msgstr "Kopsumma ar PVN %s"
+
+# origin: pod_machine_draft
+#. translators: %s: sales tax amount
+#: inc/price-presentation.php:660
+#, php-format
+msgid "Sales tax %s"
+msgstr "Pievienotās vērtības nodoklis %s"
+
+# origin: existing_pack
+#. translators: %s: total including sales tax
+#: inc/price-presentation.php:662
+#, php-format
+msgid "Total %s"
+msgstr "Kopsumma %s"
+
+# origin: existing_pack
+#: inc/price-presentation.php:669
+msgid "Reverse charge: VAT is accounted for by the buyer."
+msgstr "Apgrieztā maksa: PVN apmaksā pircējs."
+
+# origin: existing_pack
+#: inc/price-presentation.php:714
+msgid "Prices are shown excluding VAT, with the VAT amount listed separately."
+msgstr "Cenas ir norādītas bez PVN, un PVN summa ir norādīta atsevišķi."
+
+# origin: existing_pack
+#: inc/price-presentation.php:716
+msgid "Each price shown is the total price."
+msgstr "Katrā norādītā cenā ir iekļauta kopējā cena."
+
+# origin: existing_pack
+#: inc/price-presentation.php:718
+msgid "Prices exclude applicable sales tax, which is shown before you pay."
+msgstr "Cenas neietver piemērojamo PVN, kas tiek rādīts pirms apmaksas."
+
+# origin: existing_pack
+#: inc/product.php:116
+msgid "Weight"
+msgstr "Svars"
+
+# origin: existing_pack
+#: inc/product.php:119
+msgid "Dimensions"
+msgstr "Izmēri"
+
+# origin: existing_pack
+#: inc/product.php:122
+msgid "Product details"
+msgstr "Produkta informācija"
+
+# origin: existing_pack
+#: inc/product.php:188
+msgid "Not answered here? Send us the question with the product reference attached and we will answer it with your quotation."
+msgstr "Vai atbilde netika atrasta šeit? Nosūtiet mums jautājumu ar pievienotu produkta atsauci, un mēs atbildēsim ar Jūsu piedāvājumu."
+
+# origin: existing_pack
+#: inc/product.php:189
+msgid "Email this question"
+msgstr "Nosūtīt šo jautājumu pa e-pastu"
+
+# origin: existing_pack
+#. translators: %s: the product reference (EAN or SKU), shown as copyable code
+#: inc/product.php:193
+#, php-format
+msgid "Ask a person on our contact page - quote the product reference %s in your message."
+msgstr "Uzdodiet jautājumu mūsu kontaktlapā – lūdzu, norādiet produkta atsauci %s savā ziņojumā."
+
+# origin: existing_pack
+#. translators: %s: the product reference (EAN or SKU), shown as copyable code
+#: inc/product.php:194
+msgid "Copy reference"
+msgstr "Kopēt atsauci"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/product.php:214
+msgid "manufacturer specification"
+msgstr "ražotāja specifikācija"
+
+# origin: existing_pack
+#. translators: 1: product name, 2: reference
+#: inc/product.php:333
+#, php-format
+msgid "Enquiry: %1$s (%2$s)"
+msgstr "Vaicājums: %1$s (%2$s)"
+
+# origin: existing_pack
+#: inc/product.php:344 inc/template-tags.php:480 template-parts/product-listing.php:54
+msgid "In stock"
+msgstr "Noliktavā"
+
+# origin: existing_pack
+#: inc/product.php:344 inc/template-tags.php:481
+msgid "Availability on request"
+msgstr "Pieejamība pēc pieprasījuma"
+
+# origin: existing_pack
+#. translators: %s: minimum order quantity
+#: inc/product.php:354
+#, php-format
+msgid "Minimum order: %s"
+msgstr "Minimālais pasūtījums: %s"
+
+# origin: existing_pack
+#: inc/product.php:361
+msgid "Ask a question"
+msgstr "Uzdot jautājumu"
+
+# origin: existing_pack
+#. translators: %s: EAN or SKU
+#: inc/product.php:368
+msgid "UK business supplier"
+msgstr "Apvienotās Karalistes uzņēmumu piegādātājs"
+
+# origin: existing_pack
+#. translators: %s: EAN or SKU
+#: inc/product.php:368
+msgid "Manufacturer-supplied specifications"
+msgstr "Ražotāja piegādāti specifikācijas"
+
+# origin: existing_pack
+#: inc/product.php:370 inc/template-tags.php:828
+msgid "Buying as a business"
+msgstr "Iepirkšanās kā uzņēmums"
+
+# origin: existing_pack
+#: inc/product.php:388
+msgid "Quick actions"
+msgstr "Ātrās darbības"
+
+# origin: existing_pack
+#. translators: 1: product name, 2: photo number, 3: photo count
+#: inc/product.php:39
+#, php-format
+msgid "%1$s, photo %2$d of %3$d"
+msgstr "%1$s, fotoattēls %2$d no %3$d"
+
+# origin: existing_pack
+#: inc/product.php:394
+msgid "Full-size product photo"
+msgstr "Pilna izmēra produkta fotoattēls"
+
+# origin: existing_pack
+#: inc/product.php:395 inc/template-tags.php:903
+msgid "Close"
+msgstr "Aizvērt"
+
+# origin: existing_pack
+#: inc/product.php:397
+msgid "Previous photo"
+msgstr "Iepriekšējais fotoattēls"
+
+# origin: existing_pack
+#: inc/product.php:398
+msgid "Next photo"
+msgstr "Nākamais fotoattēls"
+
+# origin: existing_pack
+#. translators: %s: image description
+#: inc/product.php:65
+#, php-format
+msgid "Show: %s"
+msgstr "Rādīt: %s"
+
+# origin: existing_pack
+#: inc/product.php:70
+msgid "Product photos"
+msgstr "Produktu fotoattēli"
+
+# origin: existing_pack
+#: inc/product.php:73
+msgid "Zoom: open full-size photo"
+msgstr "Tuvināt: atvērt pilna izmēra fotoattēlu"
+
+# origin: existing_pack
+#: inc/product.php:73
+msgid "Zoom"
+msgstr "Tuvināt"
+
+# origin: existing_pack
+#: inc/quote.php:49
+msgid "Add to quote list"
+msgstr "Pievienot piedāvājumu sarakstam"
+
+# origin: existing_pack
+#. translators: 1: product name, 2: SKU suffix
+#: inc/quote.php:61
+#, php-format
+msgid "Quote request: %1$s%2$s"
+msgstr "Piedāvājuma pieprasījums: %1$s%2$s"
+
+# origin: existing_pack
+#: inc/quote.php:66
+msgid "Ask for a quote"
+msgstr "Piesakiet piedāvājumu"
+
+# origin: existing_pack
+#. translators: %s: product name
+#: inc/seo.php:117
+#, php-format
+msgid "%s: specifications, documents and trade terms. Pricing on enquiry."
+msgstr "%s: specifikācijas, dokumenti un tirdzniecības noteikumi. Cenas pēc pieprasījuma."
+
+# origin: existing_pack
+#. translators: 1: department, 2: site name
+#: inc/seo.php:124
+#, php-format
+msgid "%1$s at %2$s: browse by department or brand and build a quote list; we reply with trade pricing, availability and lead time."
+msgstr "%1$s pie %2$s: pārlūkojiet pēc nodaļas vai zīmola un izveidojiet piedāvājumu sarakstu; mēs atbildēsim ar tirdzniecības cenām, pieejamību un piegādes termiņiem."
+
+# origin: existing_pack
+#. translators: 1: department, 2: site name
+#: inc/seo.php:124 inc/template-tags.php:336 inc/template-tags.php:1053 template-parts/product-listing.php:15
+msgid "This department"
+msgstr "Šī nodaļa"
+
+# origin: existing_pack
+#: inc/setup.php:62
+msgid "Department strip (under the header belt)"
+msgstr "Nodaļu josla (zem galvenes)"
+
+# origin: existing_pack
+#: inc/setup.php:63
+msgid "Footer column 1"
+msgstr "Apakšējās kolonnas 1"
+
+# origin: existing_pack
+#: inc/setup.php:64
+msgid "Footer column 2"
+msgstr "Apakšējās kolonnas 2"
+
+# origin: existing_pack
+#: inc/setup.php:65
+msgid "Footer column 3"
+msgstr "Apakšējās kolonnas 3"
+
+# origin: existing_pack
+#: inc/setup.php:66
+msgid "Footer column 4"
+msgstr "Apakšējās kolonnas 4"
+
+# origin: existing_pack
+#: inc/setup.php:79 woocommerce/content-single-product.php:270
+msgid "At a glance"
+msgstr "Pārskats"
+
+# origin: existing_pack
+#: inc/setup.php:83 inc/setup.php:84 woocommerce/content-single-product.php:135
+msgid "Product information"
+msgstr "Produkta informācija"
+
+# origin: existing_pack
+#: inc/setup.php:92 inc/template-tags.php:871
+msgid "Footer"
+msgstr "Apakšdaļa"
+
+# origin: existing_pack
+#: inc/template-tags.php:1024 inc/template-tags.php:1025 search.php:96 search.php:97
+msgid "Refine results"
+msgstr "Precizēt rezultātus"
+
+# origin: existing_pack
+#: inc/template-tags.php:1026 search.php:99
+msgid "Department"
+msgstr "Departaments"
+
+# origin: existing_pack
+#: inc/template-tags.php:1069 search.php:116
+msgid "Availability"
+msgstr "Pieejamība"
+
+# origin: existing_pack
+#: inc/template-tags.php:1070 search.php:117
+msgid "In stock now"
+msgstr "Noliktavā tagad"
+
+# origin: existing_pack
+#: inc/template-tags.php:1073 search.php:119
+msgid "Filters narrow the results already loaded on this page; the links above open the full department lists."
+msgstr "Filtri sašina jau ielādētos rezultātus šajā lapā; augšējās saites atver pilnos departamentu sarakstus."
+
+# origin: existing_pack
+#: inc/template-tags.php:1085
+msgid "this product"
+msgstr "šis produkts"
+
+# origin: existing_pack
+#. translators: %s: product or department
+#: inc/template-tags.php:1088
+#, php-format
+msgid "How do I get a price for %s?"
+msgstr "Kā es varu saņemt cenu par %s?"
+
+# origin: existing_pack
+#. translators: %s: product or department
+#: inc/template-tags.php:1089
+msgid "Can I order a single unit?"
+msgstr "Vai es varu pasūtīt vienu vienību?"
+
+# origin: existing_pack
+#. translators: %s: product or department
+#: inc/template-tags.php:1090
+msgid "Can you deliver direct to my customer?"
+msgstr "Vai Jūs varat piegādāt tieši manam klientam?"
+
+# origin: existing_pack
+#: inc/template-tags.php:1091
+msgid "How do I return an item?"
+msgstr "Kā es varu atgriezt preci?"
+
+# origin: existing_pack
+#: inc/template-tags.php:1092
+msgid "What warranty applies?"
+msgstr "Kāda garantija ir spēkā?"
+
+# origin: existing_pack
+#: inc/template-tags.php:1093
+msgid "Do I need a trade account to order?"
+msgstr "Vai man ir nepieciešams uzņēmuma konts, lai veiktu pasūtījumu?"
+
+# origin: existing_pack
+#: inc/template-tags.php:1133
+msgid "Who you are buying from"
+msgstr "No kā Jūs pērkat"
+
+# origin: existing_pack
+#. translators: 1: store name, 2: email link
+#: inc/template-tags.php:1136
+#, php-format
+msgid "You are buying from %1$s. Questions: %2$s."
+msgstr "Jūs pērkat no %1$s. Jautājumi: %2$s."
+
+# origin: existing_pack
+#. translators: %s: store name
+#: inc/template-tags.php:1138
+#, php-format
+msgid "You are buying from %s."
+msgstr "Jūs pērkat no %s."
+
+# origin: existing_pack
+#: inc/template-tags.php:1143
+msgid "VAT"
+msgstr "PVN"
+
+# origin: existing_pack
+#: inc/template-tags.php:1143
+msgid "VAT is shown on our VAT invoice."
+msgstr "PVN ir norādīts uz mūsu PVN rēķina."
+
+# origin: existing_pack
+#. translators: %s: clause link
+#: inc/template-tags.php:1156 woocommerce/content-single-product.php:191
+msgid "Buying from us"
+msgstr "Iepirkšanās no mums"
+
+# origin: existing_pack
+#: inc/template-tags.php:1185
+msgid "This page shows no prices until pricing is configured for your destination."
+msgstr "Šajā lapā netiek rādītas cenas, līdz cenas ir konfigurētas Jūsu piegādes vietai."
+
+# origin: existing_pack
+#: inc/template-tags.php:1188
+msgid "Basket unavailable until pricing is configured"
+msgstr "Grozs nav pieejams, līdz cenas ir konfigurētas."
+
+# origin: existing_pack
+#: inc/template-tags.php:1192
+msgid "Prices, VAT and delivery come from the store at the moment this page is shown."
+msgstr "Cenas, PVN un piegāde nāk no veikala brīdī, kad šī lapa tiek rādīta."
+
+# origin: curated_footer_label
+#: inc/template-tags.php:179
+msgid "Legal information"
+msgstr "Juridiskā informācija"
+
+# origin: existing_pack
+#. translators: %s: customer's display name
+#: inc/template-tags.php:196
+#, php-format
+msgid "Hello, %s"
+msgstr "Sveiki, %s"
+
+# origin: existing_pack
+#. translators: %s: customer's display name
+#: inc/template-tags.php:197
+msgid "Hello, sign in"
+msgstr "Sveiki, pieteikties"
+
+# origin: existing_pack
+#: inc/template-tags.php:202
+msgid "Deliver to"
+msgstr "Piegādāt uz"
+
+# origin: existing_pack
+#: inc/template-tags.php:204
+msgid "Account & Lists"
+msgstr "Konts un Saraksti"
+
+# origin: existing_pack
+#: inc/template-tags.php:205
+msgid "& Orders"
+msgstr "& Pasūtījumi"
+
+# origin: existing_pack
+#: inc/template-tags.php:206
+msgid "Your"
+msgstr "Jūsu"
+
+# origin: existing_pack
+#: inc/template-tags.php:206
+msgid "Quote list"
+msgstr "Piedāvājumu saraksts"
+
+# origin: existing_pack
+#: inc/template-tags.php:208 inc/template-tags.php:769
+msgid "Basket"
+msgstr "Grozs"
+
+# origin: existing_pack
+#: inc/template-tags.php:211 template-parts/product-listing.php:52
+msgid "Departments"
+msgstr "Nodaļas"
+
+# origin: existing_pack
+#: inc/template-tags.php:249
+msgid "All"
+msgstr "Visi"
+
+# origin: existing_pack
+#: inc/template-tags.php:306 inc/template-tags.php:307
+msgid "In this department"
+msgstr "Šajā nodaļā"
+
+# origin: existing_pack
+#: inc/template-tags.php:316
+msgid "Home"
+msgstr "Sākums"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: inc/template-tags.php:323 search.php:65 search.php:185
+#, php-format
+msgid "Results for “%s”"
+msgstr "Rezultāti meklējumam “%s”"
+
+# origin: existing_pack
+#: inc/template-tags.php:341 inc/template-tags.php:777 template-parts/product-listing.php:15
+msgid "All departments"
+msgstr "Visas nodaļas"
+
+# origin: existing_pack
+#: inc/template-tags.php:361
+msgid "Product"
+msgstr "Prece"
+
+# origin: existing_pack
+#: inc/template-tags.php:366 page.php:33 page.php:45
+msgid "Page"
+msgstr "Lapa"
+
+# origin: existing_pack
+#: inc/template-tags.php:373 index.php:19
+msgid "Archive"
+msgstr "Arhīvs"
+
+# origin: existing_pack
+#: inc/template-tags.php:393
+msgid "Breadcrumb"
+msgstr "Drupatas"
+
+# origin: existing_pack
+#: inc/template-tags.php:443 inc/template-tags.php:1062 search.php:110
+msgid "Brand"
+msgstr "Zīmols"
+
+# origin: pod_machine_draft
+#: inc/template-tags.php:446
+msgid "MPN / SKU"
+msgstr "MPN / SKU"
+
+# origin: existing_pack
+#: inc/template-tags.php:449 woocommerce/content-single-product.php:260
+msgid "EAN"
+msgstr "EAN"
+
+# origin: existing_pack
+#: inc/template-tags.php:452
+msgid "Available"
+msgstr "Pieejams"
+
+# origin: pod_machine_draft
+#: inc/template-tags.php:460
+msgid "Min. order"
+msgstr "Minimālais pasūtījuma daudzums"
+
+# origin: existing_pack
+#: inc/template-tags.php:477
+msgid "Trade terms quoted per customer"
+msgstr "Tirdzniecības noteikumi tiek kotēti katram klientam"
+
+# origin: existing_pack
+#: inc/template-tags.php:484
+msgid "Add to basket"
+msgstr "Pievienot grozam"
+
+# origin: existing_pack
+#: inc/template-tags.php:498
+msgid "Full specification"
+msgstr "Pilna specifikācija"
+
+# origin: existing_pack
+#: inc/template-tags.php:529
+msgid "Featured"
+msgstr "Ieteiktais"
+
+# origin: existing_pack
+#: inc/template-tags.php:530
+msgid "Newest first"
+msgstr "Jaunākais pirmais"
+
+# origin: existing_pack
+#: inc/template-tags.php:531
+msgid "Price: low to high"
+msgstr "Cena: no zemākās līdz augstākajai"
+
+# origin: existing_pack
+#: inc/template-tags.php:532
+msgid "Price: high to low"
+msgstr "Cena: no augstākās līdz zemākajai"
+
+# origin: existing_pack
+#: inc/template-tags.php:536
+msgid "Relevance"
+msgstr "Atbilstība"
+
+# origin: existing_pack
+#. translators: 1: first result number, 2: last result number, 3: total, 4: where
+#: inc/template-tags.php:545
+#, php-format
+msgid "%1$s of %2$s %3$s"
+msgstr "%1$s no %2$s %3$s"
+
+# origin: existing_pack
+#: inc/template-tags.php:549
+msgid "Sort by"
+msgstr "Kārtot pēc"
+
+# origin: existing_pack
+#: inc/template-tags.php:557
+msgid "Go"
+msgstr "Doties"
+
+# origin: existing_pack
+#: inc/template-tags.php:576 index.php:62
+msgid "Previous"
+msgstr "Iepriekšējā"
+
+# origin: existing_pack
+#: inc/template-tags.php:582 index.php:63
+msgid "Next"
+msgstr "Nākamā"
+
+# origin: existing_pack
+#. translators: 1: page number, 2: page count
+#: inc/template-tags.php:585
+#, php-format
+msgid "Page %1$s of %2$s"
+msgstr "Lapa %1$s no %2$s"
+
+# origin: existing_pack
+#. translators: 1: page number, 2: page count
+#: inc/template-tags.php:586
+msgid "Pagination"
+msgstr "Lapinācija"
+
+# origin: existing_pack
+#: inc/template-tags.php:606
+msgid "Load more"
+msgstr "Ielādēt vairāk"
+
+# origin: existing_pack
+#: inc/template-tags.php:606
+msgid "results"
+msgstr "rezultāti"
+
+# origin: existing_pack
+#. translators: %s: date
+#: inc/template-tags.php:633 woocommerce/content-single-product.php:298
+#, php-format
+msgid "Page generated %s."
+msgstr "Lapa ģenerēta %s."
+
+# origin: existing_pack
+#. translators: %s: date
+#: inc/template-tags.php:634 woocommerce/content-single-product.php:300
+msgid "No ratings and no reviews of any kind are shown on this page."
+msgstr "Šajā lapā netiek rādīti vērtējumi un atsauksmes."
+
+# origin: existing_pack
+#: inc/template-tags.php:638 woocommerce/content-single-product.php:292
+msgid "Data provenance."
+msgstr "Datu izcelsme."
+
+# origin: existing_pack
+#: inc/template-tags.php:666
+msgid "Product data from our catalogue."
+msgstr "Produkta dati no mūsu kataloga."
+
+# origin: existing_pack
+#. translators: %s: date
+#: inc/template-tags.php:669 woocommerce/content-single-product.php:295
+#, php-format
+msgid "Product data from our catalogue, last updated %s."
+msgstr "Produkta dati no mūsu kataloga, pēdējo reizi atjaunināti %s."
+
+# origin: existing_pack
+#: inc/template-tags.php:755
+msgid "Quote request"
+msgstr "Piedāvājuma pieprasījums"
+
+# origin: existing_pack
+#: inc/template-tags.php:757 inc/template-tags.php:758
+msgid "Automated help"
+msgstr "Automatizēta palīdzība"
+
+# origin: pod_machine_draft
+#: inc/template-tags.php:763 inc/template-tags.php:808
+msgid "Dropshipping"
+msgstr "Dropshipping"
+
+# origin: existing_pack
+#: inc/template-tags.php:781
+msgid "Your orders"
+msgstr "Jūsu pasūtījumi"
+
+# origin: existing_pack
+#: inc/template-tags.php:782 inc/template-tags.php:893
+msgid "Your quote list"
+msgstr "Jūsu piedāvājumu saraksts"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#. translators: %s: number of items in a department
+#: inc/template-tags.php:798
+#, php-format
+msgid "%s item"
+msgid_plural "%s items"
+msgstr[0] "%s prece"
+msgstr[1] "%s preces"
+msgstr[2] "%s preces"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:804
+msgid "Every department"
+msgstr "Visas kategorijas"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:806
+msgid "Trade pricing by reply"
+msgstr "Uzņēmumu cenas mūsu atbildē"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:807
+msgid "Saved quotes and orders"
+msgstr "Saglabātie piedāvājumi un pasūtījumi"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:808
+msgid "Delivered to your customer"
+msgstr "Piegādāts Jūsu klientam"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:809
+msgid "Policy and process"
+msgstr "Noteikumi un process"
+
+# origin: existing_pack
+#: inc/template-tags.php:833
+msgid "Most stocked departments"
+msgstr "Vispopulārākie departamenti"
+
+# origin: existing_pack
+#: inc/template-tags.php:856
+msgid "Terms & conditions"
+msgstr "Noteikumi un nosacījumi"
+
+# origin: existing_pack
+#: inc/template-tags.php:857
+msgid "Privacy policy"
+msgstr "Privātuma politika"
+
+# origin: existing_pack
+#: inc/template-tags.php:870
+msgid "Back to top"
+msgstr "Atgriezties augšpusē"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:876
+msgid "Legal"
+msgstr "Juridiskā informācija"
+
+# origin: existing_pack
+#: inc/template-tags.php:895
+msgid "Nothing saved yet. Use \"Add to quote list\" on any product."
+msgstr "Vēl nekas nav saglabāts. Izmantojiet \"Pievienot piedāvājumu sarakstam\" jebkuram produktam."
+
+# origin: existing_pack
+#: inc/template-tags.php:899
+msgid "Email this quote request"
+msgstr "Nosūtiet šo piedāvājuma pieprasījumu pa e-pastu"
+
+# origin: existing_pack
+#. translators: %s: enquiry email address
+#: inc/template-tags.php:908
+#, php-format
+msgid "Saved in this browser only. The email goes to %s with your items listed; we reply with trade pricing and availability."
+msgstr "Saglabāts tikai šajā pārlūkprogrammā. E-pasts tiek nosūtīts uz %s ar Jūsu iekļautajām precēm; mēs atbildēsim ar tirdzniecības cenām un pieejamību."
+
+# origin: existing_pack
+#. translators: %s: enquiry email address
+#: inc/template-tags.php:910
+msgid "Saved in this browser only."
+msgstr "Saglabāts tikai šajā pārlūkprogrammā."
+
+# origin: existing_pack
+#: index.php:17
+msgid "Articles"
+msgstr "Raksti"
+
+# origin: existing_pack
+#: index.php:21 index.php:45 search.php:135
+msgid "Article"
+msgstr "Raksts"
+
+# origin: existing_pack
+#: index.php:46
+msgid "Published"
+msgstr "Publicēts"
+
+# origin: existing_pack
+#: index.php:68
+msgid "Nothing is published here yet."
+msgstr "Šeit vēl nekas nav publicēts."
+
+# origin: existing_pack
+#. translators: %s: customer's display name
+#: page-account.php:19
+#, php-format
+msgid "Signed in as %s. Orders, addresses and account details are on the tabs below."
+msgstr "Esat pieteicies kā %s. Pasūtījumi, adreses un konta informācija ir atrodami zemāk esošajās cilnēs."
+
+# origin: existing_pack
+#: page-account.php:23
+msgid "Sign in, or register for a trade account, to see your orders, addresses and trade terms."
+msgstr "Piesakieties vai reģistrējieties uzņēmuma kontam, lai redzētu savus pasūtījumus, adreses un tirdzniecības noteikumus."
+
+# origin: existing_pack
+#: page-account.php:26
+msgid "Your trade account"
+msgstr "Jūsu uzņēmuma konts"
+
+# origin: existing_pack
+#: page-cart.php:24
+msgid "Prices excl. VAT; VAT shown separately at checkout, and delivery is shown here before checkout."
+msgstr "Cenas bez PVN; PVN tiek rādīts atsevišķi kasē, un piegāde tiek rādīta šeit pirms kasē."
+
+# origin: existing_pack
+#: page-cart.php:27
+msgid "Sales tax calculated at checkout, and delivery is shown here before checkout."
+msgstr "Pievienotās vērtības nodoklis tiek aprēķināts kasē, un piegāde tiek rādīta šeit pirms kasē."
+
+# origin: existing_pack
+#: page-cart.php:30
+msgid "Total prices shown, and delivery is shown here before checkout."
+msgstr "Rādītas kopējās cenas, un piegāde tiek rādīta šeit pirms kasē."
+
+# origin: existing_pack
+#: page-cart.php:33
+msgid "Delivery is shown here before checkout."
+msgstr "Piegāde tiek rādīta šeit pirms kasē."
+
+# origin: existing_pack
+#: page-cart.php:37
+msgid "Your basket is empty. Add products from any department, or build a quote list instead."
+msgstr "Jūsu grozs ir tukšs. Pievienojiet produktus no jebkuras nodaļas vai izveidojiet piedāvājumu sarakstu."
+
+# origin: existing_pack
+#. translators: %d: number of lines
+#: page-cart.php:55
+#, php-format
+msgid "Quote request for basket (%d item)"
+msgid_plural "Quote request for basket (%d items)"
+msgstr[0] "Piedāvājuma pieprasījums grozam (%d prece)"
+msgstr[1] "Piedāvājuma pieprasījums grozam (%d preces)"
+msgstr[2] "Piedāvājuma pieprasījums grozam (%d preču)"
+
+# origin: existing_pack
+#: page-cart.php:59
+msgid "Request a quote for this basket"
+msgstr "Pieprasiet piedāvājumu šim grozam"
+
+# origin: existing_pack
+#: page-cart.php:59
+msgid "We reply by email with trade pricing, availability and lead time."
+msgstr "Mēs atbildam pa e-pastu ar tirdzniecības cenām, pieejamību un piegādes termiņu."
+
+# origin: existing_pack
+#: page-cart.php:62
+msgid "Your basket"
+msgstr "Jūsu grozs"
+
+# origin: existing_pack
+#: page-checkout.php:32
+msgid "Checkout"
+msgstr "Kase"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:126
+#, php-format
+msgid "results for “%s”"
+msgstr "rezultāti meklējumam “%s”"
+
+# origin: existing_pack
+#: search.php:147
+msgid "Didn’t find it?"
+msgstr "Vai neatrodat to?"
+
+# origin: existing_pack
+#: search.php:148
+msgid "Narrow these results, browse the department, or ask a person."
+msgstr "Samaziniet šos rezultātus, pārlūkojiet nodaļu vai jautājiet personai."
+
+# origin: existing_pack
+#: search.php:148
+msgid "Narrow these results or browse the department."
+msgstr "Sašauriniet šos rezultātus vai pārlūkojiet nodaļu."
+
+# origin: existing_pack
+#: search.php:150
+msgid "Refine within these results"
+msgstr "Precizējiet šo rezultātu ietvaros."
+
+# origin: existing_pack
+#: search.php:151
+msgid "Add words to narrow these results"
+msgstr "Pievienojiet vārdus, lai sašaurinātu šos rezultātus."
+
+# origin: existing_pack
+#: search.php:151
+msgid "Refine"
+msgstr "Precizēt."
+
+# origin: existing_pack
+#: search.php:156
+msgid "Browse the department"
+msgstr "Pārlūkojiet nodaļu."
+
+# origin: existing_pack
+#. translators: %s: department
+#: search.php:159
+#, php-format
+msgid "Browse all of %s"
+msgstr "Pārlūkojiet visu %s."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:166
+#, php-format
+msgid "I searched for “%s” and need help finding the right item."
+msgstr "Es meklēju “%s” un man ir nepieciešama palīdzība, lai atrastu pareizo preci."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:174 search.php:232
+#, php-format
+msgid "Ask us about “%s”"
+msgstr "Jautājiet mums par “%s”."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:176 search.php:234 template-parts/product-listing.php:108
+msgid "Ask the automated helper"
+msgstr "Jautājiet automatizētajam palīgam."
+
+# origin: existing_pack
+#. translators: 1: query, 2: site
+#: search.php:194
+#, php-format
+msgid "No products match “%1$s” at %2$s. Try different words or a department below, or ask a person: we reply."
+msgstr "Neviens produkts neatbilst “%1$s” pie %2$s. Mēģiniet citus vārdus vai nodaļu zemāk, vai jautājiet personai: mēs atbildēsim."
+
+# origin: existing_pack
+#. translators: 1: query, 2: site
+#: search.php:196
+#, php-format
+msgid "No products match “%1$s” at %2$s. Try different words or a department below."
+msgstr "Neviens produkts neatbilst “%1$s” pie %2$s. Mēģiniet citus vārdus vai nodaļu zemāk."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:206
+#, php-format
+msgid "Nothing matched “%s”"
+msgstr "Neatbilda “%s”."
+
+# origin: existing_pack
+#: search.php:209
+msgid "Try different words, start from a department, or ask a person."
+msgstr "Mēģiniet citus vārdus, sāciet no nodaļas vai jautājiet personai."
+
+# origin: existing_pack
+#: search.php:209
+msgid "Try different words or start from a department."
+msgstr "Mēģiniet citus vārdus vai sāciet no nodaļas."
+
+# origin: existing_pack
+#: search.php:211
+msgid "Search again"
+msgstr "Meklējiet vēlreiz."
+
+# origin: existing_pack
+#: search.php:212
+msgid "Try fewer or different words"
+msgstr "Mēģiniet mazāk vai citus vārdus."
+
+# origin: existing_pack
+#: search.php:212 searchform.php:37
+msgid "Search"
+msgstr "Meklēt."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:224
+#, php-format
+msgid "I searched for “%s” and could not find what I need."
+msgstr "Es meklēju “%s” un nevarēju atrast to, kas man vajadzīgs."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:55 template-parts/product-listing.php:111
+#, php-format
+msgid "Product enquiry: %s"
+msgstr "Produkta pieprasījums: %s."
+
+# origin: existing_pack
+#. translators: 1: number of results, 2: query, 3: site
+#: search.php:71
+#, php-format
+msgid "%1$s result for “%2$s” at %3$s"
+msgid_plural "%1$s results for “%2$s” at %3$s"
+msgstr[0] "%1$s rezultāts par “%2$s” pie %3$s"
+msgstr[1] "%1$s rezultāti par “%2$s” pie %3$s"
+msgstr[2] "%1$s rezultāti par “%2$s” pie %3$s"
+
+# origin: existing_pack
+#. translators: %s: brand names
+#: search.php:74
+#, php-format
+msgid ", led by %s"
+msgstr ", vadīts ar %s"
+
+# origin: existing_pack
+#: search.php:77
+msgid ". Add to your basket, or build a quote list and we reply with trade terms."
+msgstr ". Pievienojiet grozam vai izveidojiet piedāvājumu sarakstu, un mēs atbildēsim ar tirdzniecības noteikumiem."
+
+# origin: existing_pack
+#: search.php:78
+msgid ". Pricing is on enquiry: add items to a quote list and we reply with trade pricing."
+msgstr ". Cena pēc pieprasījuma: pievienojiet preces piedāvājumu sarakstam, un mēs atbildēsim ar tirdzniecības cenām."
+
+# origin: existing_pack
+#: search.php:82 template-parts/product-listing.php:46
+msgid "Key facts"
+msgstr "Būtiski fakti"
+
+# origin: existing_pack
+#: search.php:83 search.php:123 search.php:201 template-parts/product-listing.php:62
+msgid "Results"
+msgstr "Rezultāti"
+
+# origin: existing_pack
+#: search.php:85
+msgid "Brands on this page"
+msgstr "Zīmoli šajā lapā"
+
+# origin: existing_pack
+#: search.php:88
+msgid "Departments on this page"
+msgstr "Nodaļas šajā lapā"
+
+# origin: existing_pack
+#: search.php:91
+msgid "In stock on this page"
+msgstr "Noliktavā šajā lapā"
+
+# origin: existing_pack
+#. translators: %s: site host or name
+#: searchform.php:18
+#, php-format
+msgid "Search %s"
+msgstr "Meklējiet %s"
+
+# origin: existing_pack
+#: searchform.php:24
+msgid "Search in department"
+msgstr "Meklējiet nodaļā"
+
+# origin: existing_pack
+#: searchform.php:24
+msgid "All Departments"
+msgstr "Visas nodaļas"
+
+# origin: existing_pack
+#. Description of the theme
+#: style.css
+msgid "A trade-catalogue theme for WordPress and WooCommerce. The proven information architecture of a large marketplace - header belt with department search, department strip, list-row results with a refinement sidebar, a datasheet product page with a sticky buy box, card-row home page - rendered in its own teal and amber design system. Price on enquiry by default with a client-side quote list; prices rendered per destination (excluding VAT with VAT shown separately, one VAT-inclusive total, or plus applicable sales tax, depending on where the buyer is) and the WooCommerce basket when switched on. No sale flashes, was-prices, star ratings, reviews or best-seller badges, ever. A first-party automated helper answers from the page and your published terms. One JSON-LD graph per page, AI search crawlers allowed in robots.txt. Fonts, scripts and styles are all local: no third-party request at page load; manufacturer documents open on demand as plain links."
+msgstr "Tirdzniecības kataloga tēma WordPress un WooCommerce. Pierādīta informācijas arhitektūra liela tirgus vietnei - galvenes josla ar nodaļu meklēšanu, nodaļu josla, rezultātu saraksta rinda ar uzlabošanas joslu, datu lapas produkta lapa ar lipīgu pirkšanas bloku, kartes rindas sākuma lapa - atveidota savā teal un amber dizaina sistēmā. Cena pēc pieprasījuma pēc noklusējuma ar klientu puses piedāvājumu sarakstu; cenas atveidotas pēc galamērķa (bez PVN ar atsevišķi rādītu PVN, viena PVN iekļauta kopsumma vai plus piemērojams nodoklis atkarībā no pircēja atrašanās vietas) un WooCommerce grozs, kad ir ieslēgts. Nekādas izpārdošanas zibspuldzes, cenas, zvaigznes vērtējumi, atsauksmes vai populārāko produktu emblēmas. Pirmās puses automatizēts palīgs atbild no lapas un Jūsu publicētajiem noteikumiem. Viens JSON-LD grafs vienā lapā, AI meklēšanas rāpotājiem atļauts robots.txt. Fonti, skripti un stili ir visi vietējie: nav trešās puses pieprasījuma lapas ielādē, ražotāja dokumenti atveras pēc pieprasījuma kā vienkāršas saites."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:103
+msgid "Open a department in the list on the left to see only that kind of product."
+msgstr "Atveriet nodaļu sarakstā pa kreisi, lai redzētu tikai šāda veida produktu."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:105
+msgid "Check availability on each row: In stock, or Availability on request, with the delivery time where the store publishes it."
+msgstr "Pārbaudiet pieejamību katrā rindā: Noliktavā vai Pieejamība pēc pieprasījuma, ar piegādes laiku, ja veikals to publicē."
+
+# origin: existing_pack
+#. translators: %s: department
+#: template-parts/product-listing.php:113
+#, php-format
+msgid "I need help choosing from %s."
+msgstr "Man ir nepieciešama palīdzība, izvēloties no %s."
+
+# origin: existing_pack
+#. translators: %s: department
+#: template-parts/product-listing.php:129
+#, php-format
+msgid "Buying %s from us"
+msgstr "Iegādājoties %s no mums"
+
+# origin: existing_pack
+#. translators: 1: department, 2: site, 3: products, 4: brands
+#: template-parts/product-listing.php:25
+#, php-format
+msgid "%1$s at %2$s: %3$s products from %4$s brands"
+msgstr "%1$s vietā %2$s: %3$s preces no %4$s zīmoliem"
+
+# origin: existing_pack
+#. translators: 1: department, 2: site, 3: products
+#: template-parts/product-listing.php:28
+#, php-format
+msgid "%1$s at %2$s: %3$s products"
+msgstr "%1$s vietā %2$s: %3$s preces"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:31
+msgid ". Browse by department or brand, add to your basket, or build a quote list and we reply with trade terms."
+msgstr ". Pārlūkojiet pēc nodaļas vai zīmola, pievienojiet grozam vai izveidojiet piedāvājumu sarakstu, un mēs atbildēsim ar tirdzniecības noteikumiem."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:32
+msgid ", supplied to trade with pricing on enquiry. Browse by department or brand, add what you need to a quote list, and we reply with trade pricing, availability and lead time."
+msgstr ", piegādāts tirdzniecībai ar cenām pēc pieprasījuma. Pārlūkojiet pēc nodaļas vai zīmola, pievienojiet nepieciešamo piedāvājumu sarakstam, un mēs atbildēsim ar tirdzniecības cenām, pieejamību un piegādes termiņiem."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:47
+msgid "Products"
+msgstr "Preces"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:49
+msgid "Brands"
+msgstr "Zīmoli"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:56
+msgid "List updated"
+msgstr "Saraksts atjaunināts"
+
+# origin: existing_pack
+#. translators: %s: department
+#: template-parts/product-listing.php:69
+#, php-format
+msgid "results in %s"
+msgstr "rezultāti %s"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:85
+msgid "No products are listed in this department yet. Ask us: we source trade products on request."
+msgstr "Šajā nodaļā vēl nav iekļautas preces. Jautājiet mums: mēs piegādājam tirdzniecības preces pēc pieprasījuma."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:90
+msgid "Need help choosing?"
+msgstr "Vajadzīga palīdzība izvēlē?"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:91
+msgid "A short guide built only from the facts listed on this page."
+msgstr "Īss ceļvedis, kas veidots tikai no šajā lapā uzskaitītajiem faktiem."
+
+# origin: existing_pack
+#. translators: %s: brand names
+#: template-parts/product-listing.php:98
+#, php-format
+msgid "Narrow by brand under Refine results: this page lists %s and others."
+msgstr "Sašauriniet pēc zīmola sadaļā Refine results: šajā lapā ir uzskaitīts %s un citi."
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:115
+#, php-format
+msgid "%s’s own product video"
+msgstr "%s produkta videoklips"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:132
+msgid "Filter specifications"
+msgstr "Filtru specifikācijas"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:137
+msgid "Specifications as listed in our catalogue. Rows naming a price, rating, review or rank are never shown."
+msgstr "Specifikācijas, kā norādīts mūsu katalogā. Rindas, kurās norādīta cena, vērtējums, atsauksme vai rangs, nekad netiek rādītas."
+
+# origin: existing_pack
+#. translators: %s: document name
+#: woocommerce/content-single-product.php:151
+#, php-format
+msgid "Open %s in a new tab"
+msgstr "Atvērt %s jaunā cilnē"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:161
+msgid "Product guides & documents"
+msgstr "Produkta rokasgrāmatas un dokumenti"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:174
+msgid "What’s in the box"
+msgstr "Kas ir kastē"
+
+# origin: existing_pack
+#. translators: 1: product name, 2: reference
+#: woocommerce/content-single-product.php:180
+#, php-format
+msgid "Question: %1$s (%2$s)"
+msgstr "Jautājums: %1$s (%2$s)"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:186
+msgid "About this product"
+msgstr "Par šo produktu"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:187
+msgid "Ask the automated helper about this product"
+msgstr "Uzdot jautājumu automatizētajam palīgam par šo produktu"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:188
+msgid "e.g. which interfaces, can you deliver to my customer"
+msgstr "piemēram, kādas ir saskarnes, vai Jūs varat piegādāt manam klientam"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:195
+msgid "Questions and answers"
+msgstr "Jautājumi un atbildes"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:232
+msgid "Questions"
+msgstr "Jautājumi"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:233
+msgid "Similar products"
+msgstr "Līdzīgi produkti"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:248 woocommerce/content-single-product.php:248
+msgid "On this page"
+msgstr "Šajā lapā"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:253
+msgid "Only you can see this note: the product title is not shown to shoppers because it fails the theme’s DMCC content gate (a promotion name, a price, rating, rank or urgency claim, or a number that binds to no unit). Shoppers see the SKU as the heading and the product is hidden from listings until the title is edited."
+msgstr "Tikai Jūs varat redzēt šo piezīmi: produkta nosaukums netiek rādīts pircējiem, jo tas neatbilst tēmas DMCC satura vārtejam (akcijas nosaukums, cena, vērtējums, rangs vai steidzamības apgalvojums vai skaitlis, kas nav saistīts ar vienību). Pircēji redz SKU kā virsrakstu, un produkts ir paslēpts no sarakstiem, līdz nosaukums ir rediģēts."
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:277
+msgid "About this item"
+msgstr "Par šo preci"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:96
+msgid "Product description"
+msgstr "Produkta apraksts"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/category-v2.php:486 template-parts/category-v2.php:48
+msgid "Ready to order online"
+msgstr "Gatavs pasūtīšanai tiešsaistē"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/category-v2.php:487 template-parts/category-v2.php:47
+msgid "New to our range"
+msgstr "Jaunumi mūsu klāstā"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/category-v2.php:488 inc/m360.php:391 inc/m360.php:393
+msgid "Accessories and spares"
+msgstr "Piederumi un rezerves daļas"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: department or brand
+#: inc/category-v2.php:490
+#, php-format
+msgid "Our picks in %s"
+msgstr "Mūsu izlase kategorijā %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: department or brand
+#: inc/category-v2.php:490
+#, php-format
+msgid "Our picks from %s"
+msgstr "Mūsu izlase no %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: department or brand
+#: inc/category-v2.php:491
+msgid "Available in quantity"
+msgstr "Pieejams lielākā daudzumā"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: sub-department
+#: inc/category-v2.php:493
+#, php-format
+msgid "Spotlight: %s"
+msgstr "Uzmanības centrā: %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: minimum order quantity
+#: inc/category-v2.php:565
+#, php-format
+msgid "Min order %s"
+msgstr "Minimālais pasūtījums %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: units
+#: inc/category-v2.php:591
+#, php-format
+msgid "In stock · %s available"
+msgstr "Noliktavā · pieejams: %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/category-v2.php:594
+msgid "Lead time on quote"
+msgstr "Piegādes termiņš piedāvājumā"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: part number
+#: inc/category-v2.php:598
+#, php-format
+msgid "Part no. %s"
+msgstr "Daļas Nr. %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: minimum order quantity, 2: the delivery sentence
+#: inc/category-v2.php:601
+#, php-format
+msgid "Min order %1$s · %2$s"
+msgstr "Minimālais pasūtījums %1$s · %2$s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/category-v2.php:607
+msgid "Delivery priced at checkout or with your quote"
+msgstr "Piegādes cena norādīta kasē vai Jūsu piedāvājumā"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: department or brand
+#: inc/category-v2.php:745
+#, php-format
+msgid "No products match these filters in %s"
+msgstr "Kategorijā %s šiem filtriem neatbilst neviena prece"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: first, 2: last, 3: total
+#: inc/category-v2.php:748
+#, php-format
+msgid "%1$s-%2$s of %3$s results for"
+msgstr "%1$s-%2$s no %3$s rezultātiem meklējumam"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:132
+msgid "country"
+msgstr "valsts"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: delivery region, for example "UK and the Netherlands"
+#: inc/customizer.php:142
+#, php-format
+msgid "Delivers across the whole %s"
+msgstr "Piegāde visā reģionā: %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:27
+msgid "Prices and how tax is shown are set out on each product page and in our terms."
+msgstr "Cenas un nodokļu norādīšanas kārtība ir aprakstīta katras preces lapā un mūsu noteikumos."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:28
+msgid "Single units are welcome; ask us for larger quantities."
+msgstr "Varat pasūtīt arī vienu vienību; par lielāku daudzumu jautājiet mums."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:29
+msgid "Delivery options, times and charges are shown at checkout and on our delivery page."
+msgstr "Piegādes veidi, termiņi un izmaksas ir norādītas kasē un mūsu piegādes lapā."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:30
+msgid "How to return an item, and the time limits, are set out in our returns policy."
+msgstr "Preču atgriešanas kārtība un termiņi ir aprakstīti mūsu atgriešanas noteikumos."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:31
+msgid "Your cancellation rights are set out in our terms."
+msgstr "Jūsu atteikuma tiesības ir aprakstītas mūsu noteikumos."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:32
+msgid "Goods bought for resale follow our trade terms."
+msgstr "Precēm, kas iegādātas tālākpārdošanai, piemēro mūsu tirdzniecības noteikumus."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:33
+msgid "Tell us promptly about any item that arrives faulty, damaged or wrong."
+msgstr "Nekavējoties ziņojiet mums, ja saņemtā prece ir bojāta, ar defektu vai neatbilst pasūtītajai."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:34
+msgid "Manufacturer warranties apply as set out in our terms."
+msgstr "Ražotāja garantija ir spēkā saskaņā ar mūsu noteikumiem."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:35
+msgid "A free account keeps your orders, quotes and invoices in one place."
+msgstr "Bezmaksas kontā Jūsu pasūtījumi, piedāvājumi un rēķini ir vienuviet."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:559
+msgid "Deliver-to label (header, languages other than English)"
+msgstr "Piegādes galamērķa etiķete (galvenē, valodās, kas nav angļu valoda)"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:560
+msgid "Delivery region (every delivery statement reads: Delivers across the whole ...)"
+msgstr "Piegādes reģions (katrs piegādes paziņojums sākas ar: Piegāde visā reģionā: ...)"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:584
+msgid "Show the trade terms"
+msgstr "Rādīt tirdzniecības noteikumus"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:585
+msgid "Off until you have replaced the starting wording below with your own published terms."
+msgstr "Izslēgts, līdz tālāk redzamais sākotnējais teksts ir aizstāts ar Jūsu publicētajiem noteikumiem."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:594
+msgid "Do not link policy pages containing"
+msgstr "Nesaistīt noteikumu lapas, kurās ir"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:595
+msgid "Comma-separated words. A terms, returns or privacy page whose text contains one of them is not linked from the theme (useful while an inherited policy is being rewritten)."
+msgstr "Ar komatiem atdalīti vārdi. Ja noteikumu, atgriešanas vai privātuma lapas tekstā ir kāds no tiem, tēma uz šo lapu neveido saiti (noder, kamēr tiek pārstrādāti iepriekšējie noteikumi)."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:688
+msgid "Home shows priced products only"
+msgstr "Sākumlapā rādīt tikai preces ar cenu"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:689
+msgid "Off (default): the home shows your departments and newest products. On: product tiles, brand cards, the tall card and the rail show only products with a price, and cards with prices come first. Needs \"Show prices\" on. With fewer than four priced products that have a photo, the normal home is shown."
+msgstr "Izslēgts (noklusējums): sākumlapā redzamas Jūsu nodaļas un jaunākās preces. Ieslēgts: preču blokos, zīmolu kartītēs, augstajā kartītē un preču joslā redzamas tikai preces ar cenu, un kartītes ar cenām tiek rādītas pirmās. Jābūt ieslēgtai opcijai \"Rādīt cenas\". Ja ir mazāk par četrām precēm ar cenu un attēlu, tiek rādīta parastā sākumlapa."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:704
+msgid "Departments to leave out (category slugs, comma-separated)"
+msgstr "Izslēdzamās nodaļas (kategoriju identifikatori, atdalīti ar komatiem)"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:705
+msgid "These product categories and their sub-categories are left out of the hero, the home cards, the department bar and the footer department lists. Their products and category pages stay available."
+msgstr "Šīs preču kategorijas un to apakškategorijas netiek rādītas galvenajā blokā, sākumlapas kartītēs, nodaļu joslā un kājenes nodaļu sarakstos. To preces un kategoriju lapas joprojām ir pieejamas."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: brand name
+#: inc/home.php:686 template-parts/category-v2.php:176
+#, php-format
+msgid "Shop %s"
+msgstr "Skatīt %s preces"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/home.php:723 inc/home.php:784
+msgid "Priced products"
+msgstr "Preces ar cenu"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/home.php:723
+msgid "More priced products"
+msgstr "Vairāk preču ar cenu"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/home.php:748
+msgid "See priced products"
+msgstr "Skatīt preces ar cenu"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/home.php:784
+msgid "Products with a price, newest first."
+msgstr "Preces ar cenu, jaunākās vispirms."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/home.php:857
+msgid "Trade prices shown online, with a quote for anything else."
+msgstr "Tirdzniecības cenas ir redzamas tiešsaistē; pārējām precēm varat pieprasīt piedāvājumu."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:304
+msgid "Item"
+msgstr "Prece"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:304
+msgid "Detail"
+msgstr "Informācija"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:352 inc/pdp-v2.php:358 woocommerce/content-single-product.php:173
+msgid "Part number"
+msgstr "Daļas numurs"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:352
+msgid "What it is"
+msgstr "Preces apraksts"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:387
+msgid "Other versions in this product family"
+msgstr "Citas šīs preču saimes versijas"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:389
+msgid "Versions and variants"
+msgstr "Versijas un varianti"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:389
+msgid "Versions the manufacturer lists in the same family. Check the part number before you order: specifications differ between versions."
+msgstr "Versijas, ko ražotājs iekļāvis vienā preču saimē. Pirms pasūtīšanas pārbaudiet daļas numuru: versiju specifikācijas atšķiras."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:393
+msgid "Parts the manufacturer lists for this model. Parts we sell link to their page."
+msgstr "Daļas, ko ražotājs norādījis šim modelim. Daļām, ko pārdodam, ir saite uz to lapu."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:396
+msgid "Safety and compliance"
+msgstr "Drošība un atbilstība"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:396
+msgid "Conformity, safety and origin details as the manufacturer publishes them."
+msgstr "Ražotāja publicētā informācija par atbilstību, drošību un izcelsmi."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:397
+msgid "Sustainability and repair"
+msgstr "Ilgtspēja un remonts"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:397
+msgid "Only statements the manufacturer makes for this product or its family."
+msgstr "Tikai ražotāja paziņojumi par šo preci vai tās preču saimi."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:407
+msgid "Manufacturer warranty and support"
+msgstr "Ražotāja garantija un atbalsts"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:423
+msgid "Our terms for this product"
+msgstr "Mūsu noteikumi šai precei"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:457
+msgid "Warranty, returns and support"
+msgstr "Garantija, atgriešana un atbalsts"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:457
+msgid "Our terms restate the clause they cite; the full text is on the linked page."
+msgstr "Mūsu noteikumos ir pārstāstīts norādītais punkts; pilnais teksts ir pieejams saistītajā lapā."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:460
+msgid "Security updates and support life"
+msgstr "Drošības atjauninājumi un atbalsta ilgums"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:462
+msgid "Security and support life"
+msgstr "Drošība un atbalsta ilgums"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:462
+msgid "How long the manufacturer supports this product and, for connected products, its security updates and how to report a vulnerability."
+msgstr "Cik ilgi ražotājs nodrošina šīs preces atbalstu un savienotām precēm — drošības atjauninājumus, kā arī kā ziņot par ievainojamību."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:464 inc/m360.php:466
+msgid "Licence and delivery"
+msgstr "Licence un piegāde"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:471
+msgid "Product lists use the store’s own catalogue order by default, and can also be sorted by newest."
+msgstr "Preču saraksti pēc noklusējuma ir sakārtoti veikala kataloga secībā; tos var kārtot arī pēc jaunuma."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:472
+msgid "No list is ordered by sales or popularity."
+msgstr "Neviens saraksts nav sakārtots pēc pārdošanas apjoma vai popularitātes."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:473
+msgid "Similar products are chosen by category and brand, not by sales."
+msgstr "Līdzīgas preces tiek atlasītas pēc kategorijas un zīmola, nevis pārdošanas apjoma."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:475
+msgid "How we rank products"
+msgstr "Kā kārtojam preces"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:496 inc/m360.php:496 inc/m360.php:542
+msgid "Staff only: Media-360 data"
+msgstr "Tikai darbiniekiem: Media-360 dati"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:496
+msgid "No 360 record has been written for this product."
+msgstr "Šai precei nav izveidots 360 ieraksts."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: fields, 2: with a value, 3: read time
+#: inc/m360.php:501
+#, php-format
+msgid "%1$d contract fields, %2$d with a value. Read %3$s."
+msgstr "%1$d datu līguma lauki, %2$d ar vērtību. Nolasīts: %3$s."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: dimension, 2: fields, 3: with a value
+#: inc/m360.php:529
+#, php-format
+msgid "%1$s: %2$d fields, %3$d with a value"
+msgstr "%1$s: %2$d lauki, %3$d ar vērtību"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: dimension, 2: fields, 3: with a value
+#: inc/m360.php:530
+msgid "Field"
+msgstr "Lauks"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: dimension, 2: fields, 3: with a value
+#: inc/m360.php:530
+msgid "Value, or why there is none"
+msgstr "Vērtība vai tās neesamības iemesls"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: dimension, 2: fields, 3: with a value
+#: inc/m360.php:530
+msgid "Source"
+msgstr "Avots"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: dimension, 2: fields, 3: with a value
+#: inc/m360.php:530
+msgid "Tier"
+msgstr "Līmenis"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: dimension, 2: fields, 3: with a value
+#: inc/m360.php:530
+msgid "Shown in"
+msgstr "Redzams sadaļā"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:540
+msgid "Marketplace listing facts (seller-entered, unverified, never shown to buyers)"
+msgstr "Tirdzniecības platformas sludinājuma dati (pārdevēja ievadīti, nepārbaudīti, pircējiem nekad netiek rādīti)"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:543
+msgid "Visible only to signed-in staff who can edit products. Buyers and search engines never receive this panel."
+msgstr "Redzams tikai tiem darbiniekiem, kuri ir pierakstījušies un var rediģēt preces. Pircējiem un meklētājprogrammām šis panelis nekad netiek nosūtīts."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:104
+msgid "Delivery terms"
+msgstr "Piegādes noteikumi"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:389
+msgid "e.g. speed, voltage, size"
+msgstr "piem., ātrums, spriegums, izmērs"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:391
+msgid "Technical details"
+msgstr "Tehniskie dati"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:392
+msgid "Additional information"
+msgstr "Papildinformācija"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:463 woocommerce/content-single-product.php:128
+msgid "From the manufacturer"
+msgstr "No ražotāja"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: brand
+#: inc/pdp-v2.php:466
+#, php-format
+msgid "In %s’s words, from its product data, with its own images. Claims with conditions attached, and any not supported by the specification table, are omitted."
+msgstr "Ražotāja %s sniegtā informācija no tā preču datiem un ar tā attēliem. Apgalvojumi, kuriem pievienoti nosacījumi vai kurus neapstiprina specifikāciju tabula, ir izlaisti."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:488 inc/pdp-v2.php:508
+msgctxt "video title"
+msgid "Product video"
+msgstr "Preces video"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: video title
+#: inc/pdp-v2.php:494 inc/pdp-v2.php:497 inc/pdp-v2.php:510
+#, php-format
+msgid "Play video: %s"
+msgstr "Atskaņot video: %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:518
+msgid "Product video"
+msgid_plural "Product videos"
+msgstr[0] "Preces video"
+msgstr[1] "Preces video"
+msgstr[2] "Preces video"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:520
+msgid "From the manufacturer’s own YouTube channel. Nothing loads from YouTube until you press play."
+msgstr "No ražotāja YouTube kanāla. No YouTube nekas netiek ielādēts, līdz nospiežat atskaņošanas pogu."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:520
+msgid "Played from the manufacturer’s own file, only when you press play."
+msgstr "Tiek atskaņots no ražotāja faila tikai tad, kad nospiežat atskaņošanas pogu."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:536
+msgid "Sign in or open a trade account to order online."
+msgstr "Lai veiktu pasūtījumu tiešsaistē, pierakstieties vai atveriet uzņēmuma kontu."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:537
+msgid "Create an account"
+msgstr "Izveidot kontu"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:609
+msgid "Recently viewed"
+msgstr "Nesen skatītās preces"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: part number
+#: inc/pdp-v2.php:61
+#, php-format
+msgid "%s is not sold on this site"
+msgstr "%s šajā vietnē netiek pārdots"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:610
+msgid "Kept in this browser only, for 30 days."
+msgstr "Tiek glabāts tikai šajā pārlūkā 30 dienas."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:610
+msgid "Clear this list"
+msgstr "Notīrīt šo sarakstu"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:67
+msgid "Versions"
+msgstr "Versijas"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: part number
+#: inc/pdp-v2.php:69
+#, php-format
+msgid "This item (%s)"
+msgstr "Šī prece (%s)"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: part number
+#: inc/pdp-v2.php:69
+msgid "This item"
+msgstr "Šī prece"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: part number
+#: inc/pdp-v2.php:70
+msgid "Versions with a link are sold here. Check the part number before you order."
+msgstr "Šeit tiek pārdotas versijas, kurām ir saite. Pirms pasūtīšanas pārbaudiet daļas numuru."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:99
+msgid "Sold by"
+msgstr "Pārdevējs"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/product.php:406
+msgid "Buy this product"
+msgstr "Pirkt šo preci"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/product.php:411
+msgid "Free delivery: the price includes delivery."
+msgstr "Bezmaksas piegāde: piegāde ir iekļauta cenā."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/product.php:434 inc/product.php:439
+msgid "Create a trade account"
+msgstr "Izveidot uzņēmuma kontu"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/product.php:438 inc/product.php:503
+msgid "Sign in to buy"
+msgstr "Pierakstīties, lai pirktu"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/product.php:446
+msgid "Ask for a quote and we reply with trade pricing, availability and lead time."
+msgstr "Pieprasiet piedāvājumu, un mēs atbildēsim ar tirdzniecības cenām, pieejamību un piegādes termiņu."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: EAN or SKU
+#: inc/product.php:466
+#, php-format
+msgid "Product reference: %s"
+msgstr "Preces kods: %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/product.php:501
+msgid "Buy now"
+msgstr "Pirkt tagad"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/results-v2.php:128 inc/results-v2.php:184
+msgid "All products"
+msgstr "Visas preces"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: search words
+#: inc/results-v2.php:91
+#, php-format
+msgid "“%s”"
+msgstr "“%s”"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/search-ai.php:610
+msgid "See all results for"
+msgstr "Skatīt visus rezultātus meklējumam"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/search-ai.php:611
+msgid "No match yet. Press Enter to search every product."
+msgstr "Pagaidām nekas nav atrasts. Nospiediet Enter, lai meklētu visās precēs."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/seo.php:328
+msgid "Ask about this product"
+msgstr "Jautāt par šo preci"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:100
+msgid "Two or three sentences on what you sell, who you sell to and why they can rely on you."
+msgstr "Divi vai trīs teikumi par to, ko pārdodat, kam pārdodat un kāpēc uz Jums var paļauties."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:102
+msgid "Browse the catalogue"
+msgstr "Pārlūkot katalogu"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:113
+msgid "Numbered steps"
+msgstr "Numurēti soļi"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:114
+msgid "Three numbered cards, for \"how it works\" pages."
+msgstr "Trīs numurētas kartītes lapām \"Kā tas darbojas\"."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:117
+msgid "Find the right product"
+msgstr "Atrast piemērotu preci"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:117
+msgid "Search by department, brand or model."
+msgstr "Meklējiet pēc nodaļas, zīmola vai modeļa."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:118
+msgid "Ask or order"
+msgstr "Jautāt vai pasūtīt"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:118
+msgid "Buy online, or send us the items and quantities for a quote."
+msgstr "Pērciet tiešsaistē vai nosūtiet mums preces un daudzumus piedāvājuma sagatavošanai."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:119
+msgid "Delivered to you"
+msgstr "Piegāde Jums"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:119
+msgid "We confirm delivery and send tracking as soon as it ships."
+msgstr "Mēs apstiprinām piegādi un nosūtām izsekošanas informāciju, tiklīdz pasūtījums ir nosūtīts."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:123
+msgid "Call-to-action panel"
+msgstr "Aicinājuma rīkoties panelis"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:126
+msgid "Talk to our team"
+msgstr "Sazinieties ar mūsu komandu"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:127
+msgid "Have a specific product or project in mind? Send us the details and a person will reply."
+msgstr "Vai Jums ir padomā konkrēta prece vai projekts? Nosūtiet informāciju, un mūsu darbinieks atbildēs."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:162
+msgid "theme2exsel works best with its companion plugin, theme2exsel Core."
+msgstr "theme2exsel vislabāk darbojas kopā ar papildspraudni theme2exsel Core."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:163
+msgid "It adds the setup wizard, demo content, invoices, cookie consent, trade enquiries and search features."
+msgstr "Tas pievieno iestatīšanas vedni, demonstrācijas saturu, rēķinus, sīkdatņu piekrišanu, tirdzniecības pieprasījumus un meklēšanas funkcijas."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:164
+msgid "Activate theme2exsel Core"
+msgstr "Aktivizēt theme2exsel Core"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:164
+msgid "Install and activate theme2exsel Core"
+msgstr "Instalēt un aktivizēt theme2exsel Core"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:165
+msgid "Dismiss"
+msgstr "Nerādīt"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:172
+msgid "You are not allowed to install plugins."
+msgstr "Jums nav atļaujas instalēt spraudņus."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:185
+msgid "The plugin package is missing from the theme. Upload theme2exsel-core.zip from Plugins → Add New."
+msgstr "Tēmā nav spraudņa pakotnes. Augšupielādējiet theme2exsel-core.zip sadaļā Spraudņi → Pievienot jaunu."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:191
+msgid "The plugin could not be installed. Upload theme2exsel-core.zip from Plugins → Add New."
+msgstr "Spraudni neizdevās instalēt. Augšupielādējiet theme2exsel-core.zip sadaļā Spraudņi → Pievienot jaunu."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:211
+msgid "Legal page"
+msgstr "Juridiskā informācija"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:212
+msgid "Centred page"
+msgstr "Centrēta lapa"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:94
+msgid "Page hero"
+msgstr "Lapas galvenais bloks"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:95
+msgid "An eyebrow line, a large heading, an introduction and two buttons."
+msgstr "Virsraksta ievadrinda, liels virsraksts, ievads un divas pogas."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:99
+msgid "A short promise to your customers"
+msgstr "Īss solījums Jūsu klientiem"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/template-tags.php:211
+msgid "Delivers across the whole"
+msgstr "Piegāde visā reģionā:"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: product name
+#: inc/template-tags.php:498
+#, php-format
+msgid "%s: image not available yet"
+msgstr "%s: attēls vēl nav pieejams"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: product name
+#: inc/template-tags.php:498 inc/template-tags.php:499
+msgid "Image not available yet"
+msgstr "Attēls vēl nav pieejams"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/template-tags.php:891
+msgid "All brands"
+msgstr "Visi zīmoli"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: number of brands
+#: page-brands.php:41
+#, php-format
+msgid "%1$s brands supplied to trade. %2$s. Open a brand to see its products by department."
+msgstr "%1$s zīmoli uzņēmumu klientiem. %2$s. Atveriet zīmolu, lai skatītu preces pa nodaļām."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: page-brands.php:46
+msgid "Brands with the most products"
+msgstr "Zīmoli ar visvairāk precēm"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: products
+#: page-brands.php:52
+#, php-format
+msgid "%s product"
+msgid_plural "%s products"
+msgstr[0] "%s prece"
+msgstr[1] "%s preces"
+msgstr[2] "%s preču"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: page-brands.php:59
+msgid "Brands by letter"
+msgstr "Zīmoli pēc alfabēta"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: page-cart.php:17
+msgid "Review the items in your basket."
+msgstr "Pārskatiet preces Jūsu grozā."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: page-checkout.php:20
+msgid "Your details, delivery and payment on one page. Prices excl. VAT; VAT shown separately at checkout, and delivery availability and the final total are shown below."
+msgstr "Jūsu dati, piegāde un apmaksa vienā lapā. Cenas bez PVN; PVN tiek norādīts atsevišķi kasē, savukārt piegādes pieejamība un galīgā kopsumma ir redzama tālāk."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: page-checkout.php:23
+msgid "Your details, delivery and payment on one page. Sales tax calculated at checkout, and delivery availability and the final total are shown below."
+msgstr "Jūsu dati, piegāde un apmaksa vienā lapā. Pievienotās vērtības nodoklis tiek aprēķināts kasē, savukārt piegādes pieejamība un galīgā kopsumma ir redzama tālāk."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: page-checkout.php:26
+msgid "Your details, delivery and payment on one page. Total prices shown, and delivery availability and the final total are shown below."
+msgstr "Jūsu dati, piegāde un apmaksa vienā lapā. Norādītas kopējās cenas, savukārt piegādes pieejamība un galīgā kopsumma ir redzama tālāk."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: page-checkout.php:29
+msgid "Your details, delivery and payment on one page. Review delivery availability and the final total below."
+msgstr "Jūsu dati, piegāde un apmaksa vienā lapā. Pārskatiet piegādes pieejamību un galīgo kopsummu tālāk."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: date the page was last changed
+#: page.php:38
+#, php-format
+msgid "Last updated %s"
+msgstr "Pēdējoreiz atjaunināts %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:100 template-parts/results-v2.php:94
+msgid "Last 90 days"
+msgstr "Pēdējās 90 dienas"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:102 template-parts/results-v2.php:96
+msgid "Stock"
+msgstr "Krājumi"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:104 template-parts/results-v2.php:98
+msgid "100 or more available"
+msgstr "Pieejams 100 vai vairāk"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:105 template-parts/results-v2.php:99
+msgid "Apply filters"
+msgstr "Lietot filtrus"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:106 template-parts/results-v2.php:100
+msgid "Clear all filters"
+msgstr "Notīrīt visus filtrus"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: linked departments
+#: template-parts/category-v2.php:120
+#, php-format
+msgid "Browse our range of %s"
+msgstr "Pārlūkojiet mūsu klāstu kategorijās %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: brands
+#: template-parts/category-v2.php:123
+#, php-format
+msgid ", from %s and more."
+msgstr ", no %s un citiem zīmoliem."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: product count
+#: template-parts/category-v2.php:130 template-parts/results-v2.php:36
+#, php-format
+msgid "%1$s products, supplied to trade with pricing on enquiry. %2$s."
+msgstr "%1$s preces uzņēmumu klientiem, cena pēc pieprasījuma. %2$s."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: department, lower case
+#: template-parts/category-v2.php:143
+#, php-format
+msgid "Kit out your business with %s"
+msgstr "Aprīkojiet savu uzņēmumu: %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: brand
+#: template-parts/category-v2.php:145
+#, php-format
+msgid "%s, supplied to trade"
+msgstr "%s uzņēmumu klientiem"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:157
+msgid "Featured categories"
+msgstr "Atlasītās kategorijas"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: brand, 2: department
+#: template-parts/category-v2.php:174
+#, php-format
+msgid "%1$s %2$s, supplied to trade. %3$s."
+msgstr "%1$s %2$s uzņēmumu klientiem. %3$s."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:196 template-parts/results-v2.php:119
+msgid "See more results"
+msgstr "Skatīt vairāk rezultātu"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: department or brand, 2: site
+#: template-parts/category-v2.php:203
+#, php-format
+msgid "%1$s at %2$s"
+msgstr "%1$s vietnē %2$s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: department or brand, 2: product count
+#: template-parts/category-v2.php:207
+#, php-format
+msgid "Our %1$s range lists %2$s products for trade buyers. Each product shows its online price where one exists, otherwise Price on enquiry. Add products to a quote list and we reply with trade pricing, availability and lead time; where the store sets a minimum order it is shown on each product. %3$s, with delivery priced at checkout or in your quote."
+msgstr "Mūsu klāstā kategorijā %1$s ir %2$s preces uzņēmumu pircējiem. Katrai precei ir norādīta tiešsaistes cena, ja tā ir pieejama, citādi — Cena pēc pieprasījuma. Pievienojiet preces piedāvājumu sarakstam, un mēs atbildēsim ar tirdzniecības cenām, pieejamību un piegādes termiņu; ja veikals nosaka minimālo pasūtījumu, tas ir norādīts katrai precei. %3$s, un piegādes cena tiek norādīta kasē vai Jūsu piedāvājumā."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: department or brand, 2: product count
+#: template-parts/category-v2.php:209
+msgid "Browse every product"
+msgstr "Pārlūkot visas preces"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:26 template-parts/results-v2.php:25
+msgid "Newest arrivals"
+msgstr "Jaunākās preces"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:27 template-parts/results-v2.php:26
+msgid "Name A to Z"
+msgstr "Nosaukums no A līdz Z"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:31 template-parts/results-v2.php:40
+msgid "Show results"
+msgstr "Rādīt rezultātus"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:33
+msgid "Departments for this brand"
+msgstr "Šī zīmola nodaļas"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:42 template-parts/category-v2.php:110 template-parts/results-v2.php:44 template-parts/results-v2.php:104
+msgid "Filters"
+msgstr "Filtri"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:43 template-parts/results-v2.php:45
+msgid "Trade services"
+msgstr "Pakalpojumi uzņēmumiem"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:46
+msgid "Discover"
+msgstr "Iepazīt"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:64 template-parts/results-v2.php:60
+msgid "Ready to order"
+msgstr "Gatavs pasūtīšanai"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:65 template-parts/results-v2.php:61
+msgid "Online price available"
+msgstr "Pieejama tiešsaistes cena"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:68 template-parts/results-v2.php:64
+msgid "Netherlands"
+msgstr "Nīderlande"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:69 template-parts/results-v2.php:65
+msgid "delivery is priced at checkout or with your quote."
+msgstr "piegādes cena tiek norādīta kasē vai Jūsu piedāvājumā."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:86 template-parts/results-v2.php:83
+msgid "Price"
+msgstr "Cena"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:89 template-parts/results-v2.php:85
+msgid "Minimum price"
+msgstr "Minimālā cena"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:90 template-parts/results-v2.php:86
+msgid "Maximum price"
+msgstr "Maksimālā cena"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:93
+msgid "to filter by trade price."
+msgstr "lai filtrētu pēc tirdzniecības cenas."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:95 template-parts/results-v2.php:89
+msgid "Condition"
+msgstr "Stāvoklis"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:96 template-parts/results-v2.php:90
+msgid "New"
+msgstr "Jauns"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:98 template-parts/results-v2.php:92
+msgid "New arrivals"
+msgstr "Jaunumi"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:99 template-parts/results-v2.php:93
+msgid "Last 30 days"
+msgstr "Pēdējās 30 dienas"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/results-v2.php:24
+msgid "Best match"
+msgstr "Atbilstošākie"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: search words
+#: template-parts/results-v2.php:30
+#, php-format
+msgid "Results for %s"
+msgstr "Rezultāti meklējumam %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: number of products, 2: search words
+#: template-parts/results-v2.php:32
+#, php-format
+msgid "%1$s product matches %2$s. Narrow them with the filters, or ask us for anything you cannot find."
+msgid_plural "%1$s products match %2$s. Narrow them with the filters, or ask us for anything you cannot find."
+msgstr[0] "%1$s prece atbilst meklējumam %2$s. Sašauriniet rezultātus ar filtriem vai jautājiet mums par to, ko nevarat atrast."
+msgstr[1] "%1$s preces atbilst meklējumam %2$s. Sašauriniet rezultātus ar filtriem vai jautājiet mums par to, ko nevarat atrast."
+msgstr[2] "%1$s preču atbilst meklējumam %2$s. Sašauriniet rezultātus ar filtriem vai jautājiet mums par to, ko nevarat atrast."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:104
+msgid "Product answers restate the manufacturer’s specification; trade answers restate our published terms. We do not publish other customers’ questions or answers."
+msgstr "Atbildēs par precēm ir pārstāstītas ražotāja specifikācijas; atbildēs par tirdzniecību — mūsu publicētie noteikumi. Mēs nepublicējam citu klientu jautājumus vai atbildes."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:117
+msgid "From the same category on this site. Compare the specifications before you order."
+msgstr "No tās pašas kategorijas šajā vietnē. Pirms pasūtīšanas salīdziniet specifikācijas."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:119
+#, php-format
+msgid "More from %s"
+msgstr "Vairāk no %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:127
+msgid "Details"
+msgstr "Informācija"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:129
+msgid "Videos"
+msgstr "Video"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:131
+msgid "Warranty and returns"
+msgstr "Garantija un atgriešana"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:152
+msgid "Product videos"
+msgstr "Preču video"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: video title
+#: woocommerce/content-single-product.php:154
+#, php-format
+msgid "Video: %s"
+msgstr "Video: %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:162
+#, php-format
+msgid "Brand: %s · more from %s"
+msgstr "Zīmols: %s · vairāk no %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:188
+msgid "See more product details"
+msgstr "Skatīt vairāk informācijas par preci"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:213
+msgid "Customers who ordered this also ordered"
+msgstr "Klienti, kuri pasūtīja šo preci, pasūtīja arī"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:213
+msgid "From our own orders: shown once at least five different customers have ordered both products."
+msgstr "No mūsu pasūtījumu datiem: tiek rādīts, kad vismaz pieci dažādi klienti ir pasūtījuši abas preces."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:231
+msgid "Prices are shown to signed-in business customers."
+msgstr "Cenas tiek rādītas uzņēmumu klientiem, kuri ir pierakstījušies."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:77
+msgid "Manufacturer documents, opened here and loaded only when you open them."
+msgstr "Ražotāja dokumenti, kas atveras šeit un tiek ielādēti tikai tad, kad tos atverat."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:84
+msgid "Package contents for this part number."
+msgstr "Iepakojuma saturs šim daļas numuram."

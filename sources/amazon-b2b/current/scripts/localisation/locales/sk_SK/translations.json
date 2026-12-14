@@ -1,0 +1,4057 @@
+{
+  "c0746e5a607815d0": {
+    "forms": [
+      "Preskočiť na produkt"
+    ],
+    "origin": "existing_pack"
+  },
+  "2cbd69858a888b2f": {
+    "forms": [
+      "Nájsť produkt"
+    ],
+    "origin": "existing_pack"
+  },
+  "49aa96618bbb5092": {
+    "forms": [
+      "Doručenie"
+    ],
+    "origin": "existing_pack"
+  },
+  "41b31ee9ed0ba391": {
+    "forms": [
+      "Vrátenie tovaru"
+    ],
+    "origin": "existing_pack"
+  },
+  "239cc0504adedea4": {
+    "forms": [
+      "Získanie ceny"
+    ],
+    "origin": "existing_pack"
+  },
+  "a834c64becbc4d79": {
+    "forms": [
+      "Objednávanie ako firma"
+    ],
+    "origin": "existing_pack"
+  },
+  "a81342df4f5c4947": {
+    "forms": [
+      "Môj zoznam ponúk"
+    ],
+    "origin": "existing_pack"
+  },
+  "2474e4b39bc31640": {
+    "forms": [
+      "Napíšte, čo hľadáte: názov produktu, značku, číslo dielu alebo EAN."
+    ],
+    "origin": "existing_pack"
+  },
+  "a9cf1025e9681ce9": {
+    "forms": [
+      "Zhodné produkty načítané na tejto stránke:"
+    ],
+    "origin": "existing_pack"
+  },
+  "91b392a0ee7b4b42": {
+    "forms": [
+      "Váš zoznam ponúk obsahuje"
+    ],
+    "origin": "existing_pack"
+  },
+  "bec09538e853049e": {
+    "forms": [
+      "Váš zoznam ponúk je prázdny. Použite tlačidlo Pridať do zoznamu ponúk na ľubovoľnom produkte."
+    ],
+    "origin": "existing_pack"
+  },
+  "5c43d046cf5c7586": {
+    "forms": [
+      "Otvoriť zoznam ponúk"
+    ],
+    "origin": "existing_pack"
+  },
+  "e36ec8d50af8a53d": {
+    "forms": [
+      "Zadajte platné DPH číslo pre %s: 8 až 15 písmen a číslic."
+    ],
+    "origin": "existing_pack"
+  },
+  "5f5852e2244d270b": {
+    "forms": [
+      "Číslo objednávky"
+    ],
+    "origin": "existing_pack"
+  },
+  "5c457a779bac1f4e": {
+    "forms": [
+      "Vytlačené na našej faktúre, aby ho mohol porovnať váš účtovný tím."
+    ],
+    "origin": "existing_pack"
+  },
+  "105f87244979b055": {
+    "forms": [
+      "DPH číslo"
+    ],
+    "origin": "existing_pack"
+  },
+  "e1a6f12180abfb62": {
+    "forms": [
+      "Zadajte platné DPH číslo pre %1$s, napríklad %2$s."
+    ],
+    "origin": "existing_pack"
+  },
+  "669101cb03da98b3": {
+    "forms": [
+      "Vítame aj jednotlivé kusy; uvádzané množstvo je akékoľvek."
+    ],
+    "origin": "existing_pack"
+  },
+  "87e642c7e47f70d8": {
+    "forms": [
+      "Táto stránka neobsahuje cenu: obchodné podmienky sú uvádzané pre každého zákazníka."
+    ],
+    "origin": "existing_pack"
+  },
+  "fb58e28b6ad36113": {
+    "forms": [
+      "Obchodné podmienky sú uvádzané pre každého zákazníka."
+    ],
+    "origin": "existing_pack"
+  },
+  "6acf60a6ea159b96": {
+    "forms": [
+      "Zásady vrátenia a Podmienky 12"
+    ],
+    "origin": "existing_pack"
+  },
+  "828816a1f7e39e9b": {
+    "forms": [
+      "Obchod a ceny"
+    ],
+    "origin": "existing_pack"
+  },
+  "eefc9b16c80c5798": {
+    "forms": [
+      "Zobraziť ceny"
+    ],
+    "origin": "existing_pack"
+  },
+  "46d0bbd16ecfcf35": {
+    "forms": [
+      "Objednávka zrušená po odoslaní podlieha poplatku za opätovné naskladnenie; výška je uvedená v podmienkach."
+    ],
+    "origin": "existing_pack"
+  },
+  "4b016dfb3551f49f": {
+    "forms": [
+      "Akonáhle ste tovar predali, nemôžete ho vrátiť, pokiaľ sa nezistí, že je vadný do 7 dní od doručenia."
+    ],
+    "origin": "existing_pack"
+  },
+  "8379b3d0b73887d1": {
+    "forms": [
+      "Zásady vrátenia"
+    ],
+    "origin": "existing_pack"
+  },
+  "cbfd0409ed89e395": {
+    "forms": [
+      "Účet"
+    ],
+    "origin": "existing_pack"
+  },
+  "9a04dd714b4acdf3": {
+    "forms": [
+      "bez DPH"
+    ],
+    "origin": "existing_pack"
+  },
+  "0ab912203a153a54": {
+    "forms": [
+      "Produkt %d"
+    ],
+    "origin": "existing_pack"
+  },
+  "a0668dee58245a2b": {
+    "forms": [
+      "Žiadosť o cenovú ponuku (%d položiek)"
+    ],
+    "origin": "existing_pack"
+  },
+  "9517cf31d56cac76": {
+    "forms": [
+      "Prosím, uveďte obchodné ceny, dostupnosť a dodaciu dobu."
+    ],
+    "origin": "existing_pack"
+  },
+  "59771ba7959663f7": {
+    "forms": [
+      "Pokračujte so svojím zoznamom cien"
+    ],
+    "origin": "existing_pack"
+  },
+  "6dbc6f071a7add05": {
+    "forms": [
+      "Otvorte si svoj zoznam cien (%d)"
+    ],
+    "origin": "existing_pack"
+  },
+  "5f151b4732ccc668": {
+    "forms": [
+      "Pridané do vášho zoznamu cien"
+    ],
+    "origin": "existing_pack"
+  },
+  "659fa9fa2b051efd": {
+    "forms": [
+      "Pridal som %d do vášho zoznamu cien."
+    ],
+    "origin": "existing_pack"
+  },
+  "621dbf31175601e0": {
+    "forms": [
+      "Váš zoznam cien už obsahuje %d tejto položky; maximum na riadok je 999."
+    ],
+    "origin": "existing_pack"
+  },
+  "2ce96781fb17e007": {
+    "forms": [
+      "Začnite zoznam cien"
+    ],
+    "origin": "existing_pack"
+  },
+  "03454937bb9c6b24": {
+    "forms": [
+      "Daň z predaja sa vypočíta pri pokladni. Pridajte do košíka alebo si vytvorte zoznam cien a my vám odpovieme obchodnými podmienkami."
+    ],
+    "origin": "existing_pack"
+  },
+  "772002278c8cf944": {
+    "forms": [
+      "Zobrazené celkové ceny. Pridajte do košíka alebo si vytvorte zoznam cien a my vám odpovieme obchodnými podmienkami."
+    ],
+    "origin": "existing_pack"
+  },
+  "2375264ed8f73fa4": {
+    "forms": [
+      "Časté otázky"
+    ],
+    "origin": "existing_pack"
+  },
+  "b4416c4dc461519d": {
+    "forms": [
+      "Položiť otázku k tejto stránke"
+    ],
+    "origin": "existing_pack"
+  },
+  "63656fe48a33c9f5": {
+    "forms": [
+      "Opýtať sa"
+    ],
+    "origin": "existing_pack"
+  },
+  "93bf4ca2b18471ac": {
+    "forms": [
+      "Vy ste sa pýtali"
+    ],
+    "origin": "existing_pack"
+  },
+  "e805a3ccc1fb1fe9": {
+    "forms": [
+      "Automatická odpoveď z tejto stránky"
+    ],
+    "origin": "existing_pack"
+  },
+  "5a85d8fd342d776d": {
+    "forms": [
+      "Automatická odpoveď z našich zverejnených podmienok"
+    ],
+    "origin": "existing_pack"
+  },
+  "b6ac140993f64ade": {
+    "forms": [
+      "Automatická odpoveď"
+    ],
+    "origin": "existing_pack"
+  },
+  "f2b59787e5adaa85": {
+    "forms": [
+      "Zhodné oddelenia na tejto stránke:"
+    ],
+    "origin": "existing_pack"
+  },
+  "586ad14856967467": {
+    "forms": [
+      "Na tejto stránke sa nič nezhoduje s vaším vyhľadávaním."
+    ],
+    "origin": "existing_pack"
+  },
+  "1c981ff1a1853f9f": {
+    "forms": [
+      "Vyhľadajte to v celom katalógu"
+    ],
+    "origin": "existing_pack"
+  },
+  "2e167081eb5b95ae": {
+    "forms": [
+      "Nenašli ste, čo ste potrebovali? Opýtajte sa"
+    ],
+    "origin": "existing_pack"
+  },
+  "484548b35fc667e8": {
+    "forms": [
+      "Nemôžem na to odpovedať z tejto stránky alebo z našich podmienok a nebudem hádať. Osoba môže: poslať nám otázku a my odpovieme."
+    ],
+    "origin": "existing_pack"
+  },
+  "6627714914ba179c": {
+    "forms": [
+      "Poslať vašu otázku osobe"
+    ],
+    "origin": "existing_pack"
+  },
+  "988bb3c889e3e434": {
+    "forms": [
+      "Je uložené iba v tomto prehliadači."
+    ],
+    "origin": "existing_pack"
+  },
+  "455a31a879a706c5": {
+    "forms": [
+      "Opýtajte sa radšej osoby"
+    ],
+    "origin": "existing_pack"
+  },
+  "207ffa9573aa15f0": {
+    "forms": [
+      "%s položiek pre obchodných kupujúcich"
+    ],
+    "origin": "existing_pack"
+  },
+  "5031b1390bb93b25": {
+    "forms": [
+      "So štátnym predčíslom, napríklad NL123456789B01."
+    ],
+    "origin": "existing_pack"
+  },
+  "2676e5f73de48ef6": {
+    "forms": [
+      "Toto DPH číslo sa nepodarilo potvrdiť v registri DPH EÚ (VIES). Skontrolujte ho alebo nechajte pole prázdne a my vás kontaktujeme."
+    ],
+    "origin": "existing_pack"
+  },
+  "9bdf60dde37d804d": {
+    "forms": [
+      "Používajte iba písmená, čísla, medzery, bodky, pomlčky a lomky, maximálne 35 znakov."
+    ],
+    "origin": "existing_pack"
+  },
+  "28a4168933a97fce": {
+    "forms": [
+      "Spojené kráľovstvo"
+    ],
+    "origin": "existing_pack"
+  },
+  "796c9ddac0bf6a6d": {
+    "forms": [
+      "Spojené kráľovstvo, angličtina"
+    ],
+    "origin": "existing_pack"
+  },
+  "5e26708bd0d596bf": {
+    "forms": [
+      "Obchodné dodávky · UK"
+    ],
+    "origin": "existing_pack"
+  },
+  "e4f80c3d14005ec9": {
+    "forms": [
+      "Spoznajte nás"
+    ],
+    "origin": "existing_pack"
+  },
+  "ff6e4cd7bffee7fa": {
+    "forms": [
+      "Obchodujte s nami"
+    ],
+    "origin": "existing_pack"
+  },
+  "aed07c573d497b64": {
+    "forms": [
+      "Nechajte nás vám pomôcť"
+    ],
+    "origin": "existing_pack"
+  },
+  "0bf67c9c8c3bc597": {
+    "forms": [
+      "Theme2exsel zobrazuje ceny iba vtedy, keď WooCommerce vypočítava daň. Zapnite WooCommerce > Nastavenia > Všeobecné > \"Povoliť sadzby a výpočty dane\", potom zapnite Zobraziť ceny. Ako je každá cena usporiadaná (bez DPH s DPH uvedenou samostatne, jedna celková cena alebo americká daň z predaja) závisí od destinácie a je nastavená témou. Dovtedy zostane každá stránka na cene na vyžiadanie."
+    ],
+    "origin": "existing_pack"
+  },
+  "2c93e5c1a588c5ed": {
+    "forms": [
+      "Theme2exsel: ceny sú zapnuté, ale nie je k dispozícii prezentácia ceny pre destináciu (vrstva regiónu nie je aktívna), takže každá stránka zostane na cene na vyžiadanie a košík, pokladňa a účet sú zatvorené."
+    ],
+    "origin": "existing_pack"
+  },
+  "103976938026ec68": {
+    "forms": [
+      "Theme2exsel: košík, pokladňa a účet sú zatvorené pre nakupujúcich („Košík nedostupný, kým nie je nakonfigurované cenotvorba“). Zapnite WooCommerce > Nastavenia > Všeobecné > \"Povoliť sadzby a výpočty dane\"."
+    ],
+    "origin": "existing_pack"
+  },
+  "d6114a3b8af2d93c": {
+    "forms": [
+      "Cenotvorba"
+    ],
+    "origin": "existing_pack"
+  },
+  "65738f476a9e8237": {
+    "forms": [
+      "Táto stránka neobsahuje cenu: obchodné podmienky sú uvádzané pre každého zákazníka. Uvedená cena je bez DPH a DPH je účtovaná na našej faktúre s DPH."
+    ],
+    "origin": "existing_pack"
+  },
+  "90c8499b67f6485e": {
+    "forms": [
+      "Podmienky 9.3"
+    ],
+    "origin": "existing_pack"
+  },
+  "a8d91131f648a1b5": {
+    "forms": [
+      "Množstvo"
+    ],
+    "origin": "existing_pack"
+  },
+  "1d22c40d77bac991": {
+    "forms": [
+      "Stránka dropshippingu"
+    ],
+    "origin": "existing_pack"
+  },
+  "4d98195ada48db71": {
+    "forms": [
+      "Na vašu adresu alebo priamo k vášmu koncovému zákazníkovi. Zmluva vzniká, keď vám pošleme Potvrdenie o odoslaní – alebo, pre tovar zaslaný priamo k vášmu zákazníkovi, Potvrdenie o rezervácii."
+    ],
+    "origin": "existing_pack"
+  },
+  "525aaee1da14f800": {
+    "forms": [
+      "Podmienky 5.4, 5.5 a 6.1"
+    ],
+    "origin": "existing_pack"
+  },
+  "5ee16c2e42df5fb1": {
+    "forms": [
+      "Požiadajte o vrátenie tovaru do 14 dní od doručenia e-mailom so uvedením čísla faktúry. Autorizované hardvérové vrátenie musí byť nepoužité a kompletné v neotvorenom pôvodnom obale, vrátené na vaše náklady do 28 pracovných dní od autorizácie."
+    ],
+    "origin": "existing_pack"
+  },
+  "083600097c9f5f69": {
+    "forms": [
+      "Možnosti pre celý obchod. Predvolené hodnoty sú certifikované hodnoty theme2exsel."
+    ],
+    "origin": "existing_pack"
+  },
+  "8e64f0179e97350b": {
+    "forms": [
+      "Zrušenie"
+    ],
+    "origin": "existing_pack"
+  },
+  "8cdd028a9fce5efc": {
+    "forms": [
+      "Vypnuté (predvolené): každá katalógová a produktová stránka hovorí \"Cena na vyžiadanie\" a ponúka zoznam ponúk. Zapnuté: cena v prezentácii destinácie (bez DPH s DPH uvedenou samostatne pre Spojené kráľovstvo a Holandsko, jedna celková cena inde, americká daň z predaja pre Spojené štáty), formulár pridať do košíka a štruktúrované dáta produktu s ponukou. Vyžaduje povolený výpočet dane WooCommerce a prezentáciu ceny pre destináciu; inak zostane vypnuté."
+    ],
+    "origin": "existing_pack"
+  },
+  "9c34d61dd383f4ab": {
+    "forms": [
+      "Nadpis (H1; prázdne = názov a slogan webu)"
+    ],
+    "origin": "existing_pack"
+  },
+  "bad52f63886cb78c": {
+    "forms": [
+      "Odpoveďový odsek (prázdne = vytvorené z vašich najväčších oddelení)"
+    ],
+    "origin": "existing_pack"
+  },
+  "9f36f4a96abbcdae": {
+    "forms": [
+      "Dĺžka nového pruhu (4 až 24)"
+    ],
+    "origin": "existing_pack"
+  },
+  "104e7308810e4493": {
+    "forms": [
+      "Stĺpce pre odkazy v päte"
+    ],
+    "origin": "existing_pack"
+  },
+  "5b92bb49c788f1be": {
+    "forms": [
+      "Každý stĺpec zobrazuje menu priradené k stĺpcu N v päte; ak nie je priradené žiadne menu, zobrazuje sa zoznam stránok obchodu (obchod, účet, košík, zásady ochrany osobných údajov, podmienky)."
+    ],
+    "origin": "existing_pack"
+  },
+  "7bc87553841da549": {
+    "forms": [
+      "Poškodenie"
+    ],
+    "origin": "existing_pack"
+  },
+  "7ba87a39211bb777": {
+    "forms": [
+      "Nadpis stĺpca %d"
+    ],
+    "origin": "existing_pack"
+  },
+  "4ad407b33ab32fcc": {
+    "forms": [
+      "Nahláste chybné, poškodené alebo nesprávne položky do 3 pracovných dní od prijatia."
+    ],
+    "origin": "existing_pack"
+  },
+  "a0e2246ae99e43f8": {
+    "forms": [
+      "Postupujeme vám všetky záručné alebo záručné práva, ktoré máme voči výrobcovi. To prevádza naše práva; nepridáva ich."
+    ],
+    "origin": "existing_pack"
+  },
+  "bef2541215e71221": {
+    "forms": [
+      "Podmienky 10.1"
+    ],
+    "origin": "existing_pack"
+  },
+  "d80ed4cd9a04fb71": {
+    "forms": [
+      "Pred vytvorením objednávky sa musíte zaregistrovať a prejsť našimi úverovými kontrolami; o úverový účet môžete požiadať a môže byť zamietnutý."
+    ],
+    "origin": "existing_pack"
+  },
+  "a82e390ea168a8d9": {
+    "forms": [
+      "Podmienky 4.1 a 9.8"
+    ],
+    "origin": "existing_pack"
+  },
+  "8a4eb04d06a85932": {
+    "forms": [
+      "Modrá (biely typ)"
+    ],
+    "origin": "existing_pack"
+  },
+  "408823b97df15bc9": {
+    "forms": [
+      "Oranžová (atramentový typ)"
+    ],
+    "origin": "existing_pack"
+  },
+  "04cc9e6e43c790d7": {
+    "forms": [
+      "Fialová (biely typ)"
+    ],
+    "origin": "existing_pack"
+  },
+  "ddd9686976ff492f": {
+    "forms": [
+      "Levanduľová (atramentový typ)"
+    ],
+    "origin": "existing_pack"
+  },
+  "012575f8a4974e6c": {
+    "forms": [
+      "Zelená (atramentový typ)"
+    ],
+    "origin": "existing_pack"
+  },
+  "1f293f46d9fbc0cf": {
+    "forms": [
+      "Atrament (biely typ)"
+    ],
+    "origin": "existing_pack"
+  },
+  "9c49e1d0e5c6b89a": {
+    "forms": [
+      "plus príslušná daň z predaja"
+    ],
+    "origin": "existing_pack"
+  },
+  "1e1b754ee80d8a48": {
+    "forms": [
+      "Nepodarilo sa uložiť v tomto prehliadači (blokované úložisko). Použite namiesto toho možnosť „Položiť otázku“."
+    ],
+    "origin": "existing_pack"
+  },
+  "6482177de4c4e69e": {
+    "forms": [
+      "Stránka sa nenašla"
+    ],
+    "origin": "existing_pack"
+  },
+  "85552995b9019a2a": {
+    "forms": [
+      "Táto adresa nevedie na stránku v tomto obchode. Prehľadajte katalóg, začnite od oddelenia, alebo sa obráťte na zamestnanca."
+    ],
+    "origin": "existing_pack"
+  },
+  "60c8d18dc0ed3685": {
+    "forms": [
+      "Táto adresa nevedie na stránku v tomto obchode. Prehľadajte katalóg alebo začnite od oddelenia."
+    ],
+    "origin": "existing_pack"
+  },
+  "1466c8d301ff485a": {
+    "forms": [
+      "Nájdite, čo ste hľadali"
+    ],
+    "origin": "existing_pack"
+  },
+  "127016a964515e16": {
+    "forms": [
+      "Prehľadajte katalóg"
+    ],
+    "origin": "existing_pack"
+  },
+  "7d3bf7fff5a8b8fc": {
+    "forms": [
+      "Najväčšie oddelenia podľa počtu položiek"
+    ],
+    "origin": "existing_pack"
+  },
+  "7c46ae627fcf7223": {
+    "forms": [
+      "Otázka z webovej stránky"
+    ],
+    "origin": "existing_pack"
+  },
+  "439aac70363945d2": {
+    "forms": [
+      "Opýtajte sa zamestnanca"
+    ],
+    "origin": "existing_pack"
+  },
+  "f1b4af0ad10468ad": {
+    "forms": [
+      "Povedzte nám, čo potrebujete; odpovie vám zamestnanec."
+    ],
+    "origin": "existing_pack"
+  },
+  "7fb277602567a89d": {
+    "forms": [
+      "Nakupujte podľa značky"
+    ],
+    "origin": "existing_pack"
+  },
+  "a97bd1ebbc2dd56f": {
+    "forms": [
+      "Zobraziť všetky oddelenia"
+    ],
+    "origin": "existing_pack"
+  },
+  "c22ddfd34915c0d5": {
+    "forms": [
+      "Nakupujte podľa oddelenia"
+    ],
+    "origin": "existing_pack"
+  },
+  "f52255522fb386d0": {
+    "forms": [
+      "Preskočiť na hlavný obsah"
+    ],
+    "origin": "existing_pack"
+  },
+  "283ef3c90bc3855d": {
+    "forms": [
+      "Záruka"
+    ],
+    "origin": "existing_pack"
+  },
+  "0d6dd4f37dec1cc5": {
+    "forms": [
+      "Zdroj: %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "148607b73fb89b63": {
+    "forms": [
+      "naša kontaktná stránka"
+    ],
+    "origin": "existing_pack"
+  },
+  "aa7dfd8ee9df710e": {
+    "forms": [
+      "Pomoc od %s — automatizovaná"
+    ],
+    "origin": "existing_pack"
+  },
+  "e8c96716a5373b47": {
+    "forms": [
+      "Toto je automatizovaný pomocník; odpovedá z tejto stránky a z našich zverejnených podmienok. Zamestnanec odpovie na všetko, čo nemôže:"
+    ],
+    "origin": "existing_pack"
+  },
+  "e5cf4ed5b1946e40": {
+    "forms": [
+      "Pomoc"
+    ],
+    "origin": "existing_pack"
+  },
+  "01c704397f007197": {
+    "forms": [
+      "Zatvoriť pomoc"
+    ],
+    "origin": "existing_pack"
+  },
+  "218616dbc97cb77c": {
+    "forms": [
+      "Kontaktná stránka (ľudská cesta pre otázky, keď nie je e-mail pre dopyty; žiadna = žiadna automatická pomoc bez e-mailu)"
+    ],
+    "origin": "existing_pack"
+  },
+  "97f62fac151a22c5": {
+    "forms": [
+      "Štítok pre doručenie (záhlavie)"
+    ],
+    "origin": "existing_pack"
+  },
+  "c648c7253d4074a0": {
+    "forms": [
+      "Lokálne nastavenia (pätá časť, oddelené čiarkou)"
+    ],
+    "origin": "existing_pack"
+  },
+  "ebccb6ae55f3cdd8": {
+    "forms": [
+      "Automatický koncový bod pomocníka (cesta rovnakého pôvodu, prázdna = odpovede iba zo stránky)"
+    ],
+    "origin": "existing_pack"
+  },
+  "b0ff080cd4cded49": {
+    "forms": [
+      "Podmienky 6"
+    ],
+    "origin": "existing_pack"
+  },
+  "644b76ef489eef93": {
+    "forms": [
+      "Obchodné podmienky (deväť riadkov)"
+    ],
+    "origin": "existing_pack"
+  },
+  "30a9151fadf19905": {
+    "forms": [
+      "Zobrazené v päte, v nákupnom boxe, v obchodných FAQ a v automatickom pomocníkovi. Uveďte iba svoje zverejnené podmienky; uveďte vetu."
+    ],
+    "origin": "existing_pack"
+  },
+  "9d94400ff06d816c": {
+    "forms": [
+      "Článok %1$d: %2$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "3f9b0b2916dd93d0": {
+    "forms": [
+      "Dlaždice hlavnej stránky (šesť)"
+    ],
+    "origin": "existing_pack"
+  },
+  "db3e5ba069f31677": {
+    "forms": [
+      "Nechajte pole prázdne, aby ste použili predvolené nastavenie: šesť najväčších kategórií produktov, ktoré majú miniatúru, ich počty položiek, odkazy a fotografie produktov."
+    ],
+    "origin": "existing_pack"
+  },
+  "32e6343f0646e77f": {
+    "forms": [
+      "Predaný tovar"
+    ],
+    "origin": "existing_pack"
+  },
+  "df9ecc7aa0d0cdac": {
+    "forms": [
+      "Názov dlaždice %d"
+    ],
+    "origin": "existing_pack"
+  },
+  "31359081278b091d": {
+    "forms": [
+      "Riadok dlaždice %d"
+    ],
+    "origin": "existing_pack"
+  },
+  "5b511ae75bb5694f": {
+    "forms": [
+      "Základná farba dlaždice %d"
+    ],
+    "origin": "existing_pack"
+  },
+  "bf35f3514778bb7e": {
+    "forms": [
+      "Odkaz dlaždice %d"
+    ],
+    "origin": "existing_pack"
+  },
+  "0a379f42f7d629f7": {
+    "forms": [
+      "Podmienky 12"
+    ],
+    "origin": "existing_pack"
+  },
+  "034931520765bef3": {
+    "forms": [
+      "Obrázok dlaždice %1$d %2$d"
+    ],
+    "origin": "existing_pack"
+  },
+  "9f0aef70648ef8df": {
+    "forms": [
+      "Karta odpovede na hlavnej stránke"
+    ],
+    "origin": "existing_pack"
+  },
+  "85bbbd18dcc5c15c": {
+    "forms": [
+      "Nadpis"
+    ],
+    "origin": "existing_pack"
+  },
+  "41914b21d49a1635": {
+    "forms": [
+      "Nedávno pridané produkty, najnovšie ako prvé. Cena každého produktu je na vyžiadanie."
+    ],
+    "origin": "existing_pack"
+  },
+  "84e7e3f5b2132dd5": {
+    "forms": [
+      "Posuňte sa doľava"
+    ],
+    "origin": "existing_pack"
+  },
+  "e734b556640db014": {
+    "forms": [
+      "Posuňte sa doprava"
+    ],
+    "origin": "existing_pack"
+  },
+  "06b54c6341cbcab1": {
+    "forms": [
+      "Obchodný účet"
+    ],
+    "origin": "existing_pack"
+  },
+  "7c58d89ab318560e": {
+    "forms": [
+      "Prihláste sa pre prístup k uloženým ponukám, objednávkam a obchodným podmienkam."
+    ],
+    "origin": "existing_pack"
+  },
+  "186a460939f102ca": {
+    "forms": [
+      "Prihlásiť sa"
+    ],
+    "origin": "existing_pack"
+  },
+  "9a5b71c882f5e270": {
+    "forms": [
+      "Nový zákazník?"
+    ],
+    "origin": "existing_pack"
+  },
+  "8f604f1e5b4e7e0b": {
+    "forms": [
+      "Otvorte si obchodný účet"
+    ],
+    "origin": "existing_pack"
+  },
+  "55f2c187407e8c44": {
+    "forms": [
+      "Nakupujte teraz"
+    ],
+    "origin": "existing_pack"
+  },
+  "915053aed3597448": {
+    "forms": [
+      "%1$d z %2$d: %3$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "b1353b4c614a2018": {
+    "forms": [
+      "snímka"
+    ],
+    "origin": "existing_pack"
+  },
+  "3ca9f8b653e9c371": {
+    "forms": [
+      "karusel"
+    ],
+    "origin": "existing_pack"
+  },
+  "cf9483c24c14efce": {
+    "forms": [
+      "Odporúčané kategórie"
+    ],
+    "origin": "existing_pack"
+  },
+  "f1cb30a2dea59708": {
+    "forms": [
+      "Vyberte snímku"
+    ],
+    "origin": "existing_pack"
+  },
+  "6ea69d845316fdaa": {
+    "forms": [
+      "Predchádzajúca snímka"
+    ],
+    "origin": "existing_pack"
+  },
+  "6fa56d19fd4e0536": {
+    "forms": [
+      "Nasledujúca snímka"
+    ],
+    "origin": "existing_pack"
+  },
+  "ed94b1b90b677f5a": {
+    "forms": [
+      "Pozrieť si viac"
+    ],
+    "origin": "existing_pack"
+  },
+  "0068b17ec3220ef0": {
+    "forms": [
+      "%s položiek"
+    ],
+    "origin": "existing_pack"
+  },
+  "4d34d21f2a80d635": {
+    "forms": [
+      "v %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "70fdb2a5c192080a": {
+    "forms": [
+      "Odstránené %s."
+    ],
+    "origin": "existing_pack"
+  },
+  "9897fb36a83d0385": {
+    "forms": [
+      "Zostáva %d položiek."
+    ],
+    "origin": "existing_pack"
+  },
+  "47cda6c913f37917": {
+    "forms": [
+      "Množstvo pre %1$s nastavené na %2$d."
+    ],
+    "origin": "existing_pack"
+  },
+  "3b823bca83751d64": {
+    "forms": [
+      "Odstrániť"
+    ],
+    "origin": "existing_pack"
+  },
+  "611e54807c2d8ddf": {
+    "forms": [
+      "Množstvo pre %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "b2ee4cb4d26be286": {
+    "forms": [
+      "Spoločnosť:\nKontaktná osoba:\nPSČ doručenia:\nDIČ:\nPotrebujem do:"
+    ],
+    "origin": "existing_pack"
+  },
+  "13c772db870d6b7a": {
+    "forms": [
+      "Načítava sa strana %1$d z %2$d..."
+    ],
+    "origin": "existing_pack"
+  },
+  "5d2f3f5c98d7e015": {
+    "forms": [
+      "Zobrazuje sa strana %1$d z %2$d."
+    ],
+    "origin": "existing_pack"
+  },
+  "872086fdcb8beca5": {
+    "forms": [
+      "Nepodarilo sa načítať ďalšiu stranu. Použite tlačidlo alebo odkazy na stránky nižšie."
+    ],
+    "origin": "existing_pack"
+  },
+  "cea2b1e3fb0d571f": {
+    "forms": [
+      "Dostali ste sa na koniec zoznamu."
+    ],
+    "origin": "existing_pack"
+  },
+  "830d178db5bf2414": {
+    "forms": [
+      "%1$d z %2$d načítaných výsledkov zodpovedá vašim filtrom."
+    ],
+    "origin": "existing_pack"
+  },
+  "dd5d29b173dbd905": {
+    "forms": [
+      "%1$d z %2$d riadkov sa zhoduje"
+    ],
+    "origin": "existing_pack"
+  },
+  "e87d34f4570255f3": {
+    "forms": [
+      "%d odpovedí na tejto stránke"
+    ],
+    "origin": "existing_pack"
+  },
+  "e9a4d9a91824daba": {
+    "forms": [
+      "Referencia skopírovaná."
+    ],
+    "origin": "existing_pack"
+  },
+  "8f9f14859620df8e": {
+    "forms": [
+      "Referencia vybraná - stlačte Ctrl+C (Cmd+C na Macu) a skopírujte ju."
+    ],
+    "origin": "existing_pack"
+  },
+  "e793931199386edc": {
+    "forms": [
+      "Na tejto stránke nie sú odpovede na túto otázku. Najbližšie fakty, ktoré máme, sú uvedené nižšie – pošlite nám otázku a my ju zodpovieme."
+    ],
+    "origin": "existing_pack"
+  },
+  "90168683916886b4": {
+    "forms": [
+      "Na tejto stránke nie sú odpovede na túto otázku. Najbližšie fakty, ktoré máme, sú uvedené nižšie."
+    ],
+    "origin": "existing_pack"
+  },
+  "7015c58784ddbc02": {
+    "forms": [
+      "Na tejto stránke nie sú odpovede na túto otázku – pošlite ju nám nižšie a my ju zodpovieme."
+    ],
+    "origin": "existing_pack"
+  },
+  "170c4f4738025da2": {
+    "forms": [
+      "Na tejto stránke nie sú odpovede na túto otázku."
+    ],
+    "origin": "existing_pack"
+  },
+  "2f25ec491f3805e4": {
+    "forms": [
+      "Pozastaviť prezentáciu"
+    ],
+    "origin": "existing_pack"
+  },
+  "7408577c907a8793": {
+    "forms": [
+      "Dostupnosť na vyžiadanie"
+    ],
+    "origin": "existing_pack"
+  },
+  "27f556ec3e8c9ea3": {
+    "forms": [
+      "Dostupnosť: potvrdená v ponuke"
+    ],
+    "origin": "existing_pack"
+  },
+  "08c23f181f982441": {
+    "forms": [
+      "Minimálna objednávka: %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "dc715e4d9b735f8c": {
+    "forms": [
+      "Položiť otázku"
+    ],
+    "origin": "existing_pack"
+  },
+  "3f166ed77fbd241e": {
+    "forms": [
+      "Referencia dopytu: %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "2d414de829a01adc": {
+    "forms": [
+      "Dodávateľ pre podniky v Spojenom kráľovstve"
+    ],
+    "origin": "existing_pack"
+  },
+  "5d27f3e8a9487a01": {
+    "forms": [
+      "Špecifikácie dodané výrobcom"
+    ],
+    "origin": "existing_pack"
+  },
+  "444a77ce2d4c382c": {
+    "forms": [
+      "Nákup ako firma"
+    ],
+    "origin": "existing_pack"
+  },
+  "dc1d729f753951b7": {
+    "forms": [
+      "Rýchle akcie"
+    ],
+    "origin": "existing_pack"
+  },
+  "6fda51a1f9625430": {
+    "forms": [
+      "Pridať do ponuky"
+    ],
+    "origin": "existing_pack"
+  },
+  "852a058ef453d31d": {
+    "forms": [
+      "Fotografia produktu v plnej veľkosti"
+    ],
+    "origin": "existing_pack"
+  },
+  "3445f4690e9b43b3": {
+    "forms": [
+      "Zavrieť"
+    ],
+    "origin": "existing_pack"
+  },
+  "5a76f06319c690b9": {
+    "forms": [
+      "Predošlá fotografia"
+    ],
+    "origin": "existing_pack"
+  },
+  "90af490d5dcade21": {
+    "forms": [
+      "Nasledujúca fotografia"
+    ],
+    "origin": "existing_pack"
+  },
+  "b2eed3cddfe38951": {
+    "forms": [
+      "%1$s, fotografia %2$d z %3$d"
+    ],
+    "origin": "existing_pack"
+  },
+  "a08255e3f120c6cb": {
+    "forms": [
+      "Zobraziť: %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "0f4573d103507ed7": {
+    "forms": [
+      "Fotografie produktov"
+    ],
+    "origin": "existing_pack"
+  },
+  "72a87bdbf89fdbb9": {
+    "forms": [
+      "Zoom: otvoriť fotografiu v plnej veľkosti"
+    ],
+    "origin": "existing_pack"
+  },
+  "da9f36f5552d5ad9": {
+    "forms": [
+      "Pridať do zoznamu cien"
+    ],
+    "origin": "existing_pack"
+  },
+  "0f439dd0d0b34f5d": {
+    "forms": [
+      "Prehrať prezentáciu"
+    ],
+    "origin": "existing_pack"
+  },
+  "3e63d36d3864769b": {
+    "forms": [
+      "Množstvo %d"
+    ],
+    "origin": "existing_pack"
+  },
+  "7cd4825c783472e0": {
+    "forms": [
+      "%1$d z %2$d načítaných výsledkov obsahuje tieto slová. Stlačte Zjemniť na vyhľadávanie v celom katalógu."
+    ],
+    "origin": "existing_pack"
+  },
+  "8ff412c7b176afad": {
+    "forms": [
+      "Množstvo musí byť celé číslo od 1 do 999."
+    ],
+    "origin": "existing_pack"
+  },
+  "00fd69cfc459f538": {
+    "forms": [
+      "Ako funguje obchodné nakupovanie"
+    ],
+    "origin": "existing_pack"
+  },
+  "15d2f617c7eaf031": {
+    "forms": [
+      "Novinky"
+    ],
+    "origin": "existing_pack"
+  },
+  "e720e2425c96f393": {
+    "forms": [
+      "Pozrieť všetky novinky"
+    ],
+    "origin": "existing_pack"
+  },
+  "69aa1473de65006f": {
+    "forms": [
+      "%1$s položiek v %2$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "02cfee03c68270c3": {
+    "forms": [
+      "a"
+    ],
+    "origin": "existing_pack"
+  },
+  "325d761ae02db88d": {
+    "forms": [
+      "Ceny bez DPH; DPH sa zobrazuje samostatne pri pokladni. Pridajte do košíka alebo si vytvorte zoznam cien a my vám odpovieme obchodnými podmienkami."
+    ],
+    "origin": "existing_pack"
+  },
+  "81dde6784fee22f4": {
+    "forms": [
+      "Cena na vyžiadanie, vítame aj jednotlivé kusy: vytvorte si zoznam cien a my vám odpovieme obchodnými cenami."
+    ],
+    "origin": "existing_pack"
+  },
+  "a2f456658f5931e9": {
+    "forms": [
+      "%1$s dodáva obchodným kupujúcim v Spojenom kráľovstve: %2$s. %3$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "17d7c25799a1adb3": {
+    "forms": [
+      "Prehliadať %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "301366e7582442c1": {
+    "forms": [
+      "Ako vám môžeme pomôcť?"
+    ],
+    "origin": "existing_pack"
+  },
+  "52b8fbad86ed629c": {
+    "forms": [
+      "Odpovede pochádzajú z našich zverejnených podmienok; osoba odpovie na všetko ostatné."
+    ],
+    "origin": "existing_pack"
+  },
+  "a7be3ac20e5af8d7": {
+    "forms": [
+      "Odpovede pochádzajú z našich zverejnených podmienok."
+    ],
+    "origin": "existing_pack"
+  },
+  "afbbac97f1dccd7c": {
+    "forms": [
+      "Strana:"
+    ],
+    "origin": "existing_pack"
+  },
+  "50027feed801f1d7": {
+    "forms": [
+      "Zobraziť snímku %1$d z %2$d: %3$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "95cd886e7482450e": {
+    "forms": [
+      "Cena na vyžiadanie"
+    ],
+    "origin": "existing_pack"
+  },
+  "1ce5200afd6e5e17": {
+    "forms": [
+      "Nedávno pridané produkty, najnovšie ako prvé."
+    ],
+    "origin": "existing_pack"
+  },
+  "7fbf318104be3aa4": {
+    "forms": [
+      "celková cena"
+    ],
+    "origin": "existing_pack"
+  },
+  "7669a8ed4d0d51a7": {
+    "forms": [
+      "%s bez DPH"
+    ],
+    "origin": "existing_pack"
+  },
+  "4dcabb4c813f5cce": {
+    "forms": [
+      "DPH %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "c1931b676ca38cdd": {
+    "forms": [
+      "Celková suma vrátane DPH %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "a8e7bd5dc2ce1eef": {
+    "forms": [
+      "Daň z predaja %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "b69f0160c4eee538": {
+    "forms": [
+      "Celková suma %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "db5b2b39965cf5c9": {
+    "forms": [
+      "Prechodná daňová povinnosť: DPH hradí kupujúci."
+    ],
+    "origin": "existing_pack"
+  },
+  "5b294244a17331fe": {
+    "forms": [
+      "Ceny sú uvedené bez DPH, pričom suma DPH je uvedená samostatne."
+    ],
+    "origin": "existing_pack"
+  },
+  "613c440082da908f": {
+    "forms": [
+      "Každá uvedená cena je celková cena."
+    ],
+    "origin": "existing_pack"
+  },
+  "88162b38c0a845fb": {
+    "forms": [
+      "Ceny nezahŕňajú príslušnú daň z predaja, ktorá sa zobrazí pred platbou."
+    ],
+    "origin": "existing_pack"
+  },
+  "ae5e6667fe773cc2": {
+    "forms": [
+      "Hmotnosť"
+    ],
+    "origin": "existing_pack"
+  },
+  "14aa1980e1102191": {
+    "forms": [
+      "Rozmery"
+    ],
+    "origin": "existing_pack"
+  },
+  "5d731f18c4ac2452": {
+    "forms": [
+      "Podrobnosti o produkte"
+    ],
+    "origin": "existing_pack"
+  },
+  "a5e8306c834b3da5": {
+    "forms": [
+      "Nemáte tu odpoveď? Pošlite nám otázku s priloženou referenciou produktu a my ju zodpovieme s vašou cenovou ponukou."
+    ],
+    "origin": "existing_pack"
+  },
+  "be879cef805fde4c": {
+    "forms": [
+      "Poslať túto otázku e-mailom"
+    ],
+    "origin": "existing_pack"
+  },
+  "1666f7aba1925da7": {
+    "forms": [
+      "Kontaktujte osobu na našej kontaknej stránke – uveďte referenciu produktu %s vo vašej správe."
+    ],
+    "origin": "existing_pack"
+  },
+  "95db262a8684618b": {
+    "forms": [
+      "Kopírovať referenciu"
+    ],
+    "origin": "existing_pack"
+  },
+  "e81ec1e56ec06007": {
+    "forms": [
+      "Dopyt: %1$s (%2$s)"
+    ],
+    "origin": "existing_pack"
+  },
+  "f39a010e6f06e0e2": {
+    "forms": [
+      "Opýtajte sa na tento produkt"
+    ],
+    "origin": "existing_pack"
+  },
+  "64ec3ba00d0fd490": {
+    "forms": [
+      "Dostupné na sklade"
+    ],
+    "origin": "existing_pack"
+  },
+  "6c1b33343bd7e0e7": {
+    "forms": [
+      "Choďte"
+    ],
+    "origin": "existing_pack"
+  },
+  "351acbe33a76ecce": {
+    "forms": [
+      "Predchádzajúci"
+    ],
+    "origin": "existing_pack"
+  },
+  "7e4e8da770968702": {
+    "forms": [
+      "Nasledujúci"
+    ],
+    "origin": "existing_pack"
+  },
+  "b5400087c55aa6cb": {
+    "forms": [
+      "Strana %1$s z %2$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "57b46a1e87bd909d": {
+    "forms": [
+      "Stránkovanie"
+    ],
+    "origin": "existing_pack"
+  },
+  "140a6c089deba3ca": {
+    "forms": [
+      "Načítať viac"
+    ],
+    "origin": "existing_pack"
+  },
+  "9bf8514dfc21c026": {
+    "forms": [
+      "výsledkov"
+    ],
+    "origin": "existing_pack"
+  },
+  "6e4d9fdf981ab59b": {
+    "forms": [
+      "Strana vygenerovaná %s."
+    ],
+    "origin": "existing_pack"
+  },
+  "6be9663633d2624f": {
+    "forms": [
+      "Na tejto stránke sa nezobrazujú žiadne hodnotenia ani recenzie."
+    ],
+    "origin": "existing_pack"
+  },
+  "c06be57752a4e97a": {
+    "forms": [
+      "Pôvod dát."
+    ],
+    "origin": "existing_pack"
+  },
+  "3bdef46e81cd496b": {
+    "forms": [
+      "Produktové dáta z nášho katalógu."
+    ],
+    "origin": "existing_pack"
+  },
+  "e93b8c59b92133ba": {
+    "forms": [
+      "Produktové dáta z nášho katalógu, naposledy aktualizované %s."
+    ],
+    "origin": "existing_pack"
+  },
+  "dacc18f328aa582a": {
+    "forms": [
+      "Žiadosť o cenovú ponuku"
+    ],
+    "origin": "existing_pack"
+  },
+  "9c271b119ec0417f": {
+    "forms": [
+      "Automatizovaná pomoc"
+    ],
+    "origin": "existing_pack"
+  },
+  "9af5eb680c30f909": {
+    "forms": [
+      "O nás"
+    ],
+    "origin": "existing_pack"
+  },
+  "d53993fa5441906e": {
+    "forms": [
+      "Kontaktujte nás"
+    ],
+    "origin": "existing_pack"
+  },
+  "61a6c82db60b0917": {
+    "forms": [
+      "Požiadať o cenovú ponuku"
+    ],
+    "origin": "existing_pack"
+  },
+  "c9fbe61a5512451d": {
+    "forms": [
+      "Vaše objednávky"
+    ],
+    "origin": "existing_pack"
+  },
+  "6f026990bb818cb5": {
+    "forms": [
+      "Váš zoznam ponúk"
+    ],
+    "origin": "existing_pack"
+  },
+  "0f5b1ce7bb08f9d6": {
+    "forms": [
+      "Žiadosť o cenovú ponuku: %1$s%2$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "8d837895967e9a19": {
+    "forms": [
+      "Požiadať o cenovú ponuku"
+    ],
+    "origin": "existing_pack"
+  },
+  "8429e96826b193e9": {
+    "forms": [
+      "%s: špecifikácie, dokumenty a obchodné podmienky. Ceny na vyžiadanie."
+    ],
+    "origin": "existing_pack"
+  },
+  "bac2090945a9b655": {
+    "forms": [
+      "%1$s na %2$s: prehliadajte si podľa oddelenia alebo značky a vytvorte si zoznam cien; my vám odpovieme obchodnými cenami, dostupnosťou a dodacou lehotou."
+    ],
+    "origin": "existing_pack"
+  },
+  "00ff3a0fc23e8292": {
+    "forms": [
+      "Toto oddelenie"
+    ],
+    "origin": "existing_pack"
+  },
+  "7be099185738a896": {
+    "forms": [
+      "Pás oddelenia (pod hlavným pásom)"
+    ],
+    "origin": "existing_pack"
+  },
+  "b0dea387c018be13": {
+    "forms": [
+      "Stĺpec päty 1"
+    ],
+    "origin": "existing_pack"
+  },
+  "d7244f143f9c5e70": {
+    "forms": [
+      "Stĺpec päty 2"
+    ],
+    "origin": "existing_pack"
+  },
+  "08bba592ac3e454b": {
+    "forms": [
+      "Stĺpec päty 3"
+    ],
+    "origin": "existing_pack"
+  },
+  "f23125dba13203df": {
+    "forms": [
+      "Stĺpec päty 4"
+    ],
+    "origin": "existing_pack"
+  },
+  "5c88f1b763f4d5ba": {
+    "forms": [
+      "Dobrý deň, %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "946c2ff4c2b65a26": {
+    "forms": [
+      "Dobrý deň, prihlásiť sa"
+    ],
+    "origin": "existing_pack"
+  },
+  "04ebaa1b1c7e494b": {
+    "forms": [
+      "Doručiť na"
+    ],
+    "origin": "existing_pack"
+  },
+  "175e9be1c603c876": {
+    "forms": [
+      "Účet a zoznamy"
+    ],
+    "origin": "existing_pack"
+  },
+  "1ecfcb1a05da0a53": {
+    "forms": [
+      "a objednávky"
+    ],
+    "origin": "existing_pack"
+  },
+  "0cb8346e4c98b3f2": {
+    "forms": [
+      "Váš"
+    ],
+    "origin": "existing_pack"
+  },
+  "37f86a94714b4b06": {
+    "forms": [
+      "Zoznam cien"
+    ],
+    "origin": "existing_pack"
+  },
+  "f6e1539fb40d9118": {
+    "forms": [
+      "Košík"
+    ],
+    "origin": "existing_pack"
+  },
+  "80d82332fde02e78": {
+    "forms": [
+      "Oddelenia"
+    ],
+    "origin": "existing_pack"
+  },
+  "01f2523fca72b1c8": {
+    "forms": [
+      "Všetko"
+    ],
+    "origin": "existing_pack"
+  },
+  "a90833fc38cdf8f5": {
+    "forms": [
+      "V tomto oddelení"
+    ],
+    "origin": "existing_pack"
+  },
+  "e4bcbd847955f824": {
+    "forms": [
+      "Domov"
+    ],
+    "origin": "existing_pack"
+  },
+  "15b15cfa4dc16214": {
+    "forms": [
+      "Výsledky pre „%s“"
+    ],
+    "origin": "existing_pack"
+  },
+  "93806d0ea809f62a": {
+    "forms": [
+      "Všetky oddelenia"
+    ],
+    "origin": "existing_pack"
+  },
+  "d544fa95b71c4c1c": {
+    "forms": [
+      "Navigácia"
+    ],
+    "origin": "existing_pack"
+  },
+  "6d2ee1a990bdeb7b": {
+    "forms": [
+      "Značka"
+    ],
+    "origin": "existing_pack"
+  },
+  "c5f9cda0ff7ad7a1": {
+    "forms": [
+      "EAN"
+    ],
+    "origin": "existing_pack"
+  },
+  "f1a07dd9b5a65c2d": {
+    "forms": [
+      "Dostupné"
+    ],
+    "origin": "existing_pack"
+  },
+  "f16ca176ce6b9b76": {
+    "forms": [
+      "Min. objednávka"
+    ],
+    "origin": "existing_pack"
+  },
+  "8b25e256519deae2": {
+    "forms": [
+      "Obchodné podmienky sú uvádzané pre každého zákazníka"
+    ],
+    "origin": "existing_pack"
+  },
+  "858d931ce7a034de": {
+    "forms": [
+      "Pridať do košíka"
+    ],
+    "origin": "existing_pack"
+  },
+  "162fe3312f5a137c": {
+    "forms": [
+      "Úplná špecifikácia"
+    ],
+    "origin": "existing_pack"
+  },
+  "474026d2e5576cf8": {
+    "forms": [
+      "Odporúčané"
+    ],
+    "origin": "existing_pack"
+  },
+  "73aa99a469a84900": {
+    "forms": [
+      "Najnovšie najprv"
+    ],
+    "origin": "existing_pack"
+  },
+  "7af97bc02dbc97b8": {
+    "forms": [
+      "Cena: najnižšia po najvyššia"
+    ],
+    "origin": "existing_pack"
+  },
+  "b972a3f86a75d2f7": {
+    "forms": [
+      "Cena: najvyššia po najnižšia"
+    ],
+    "origin": "existing_pack"
+  },
+  "e95c2a52ae696167": {
+    "forms": [
+      "Význam"
+    ],
+    "origin": "existing_pack"
+  },
+  "d94376cd3d07b399": {
+    "forms": [
+      "%1$s z %2$s %3$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "bec706d1920ecce1": {
+    "forms": [
+      "Triediť podľa"
+    ],
+    "origin": "existing_pack"
+  },
+  "4e84ba2e9fb4e9f0": {
+    "forms": [
+      "Zásady ochrany osobných údajov"
+    ],
+    "origin": "existing_pack"
+  },
+  "6c011d16def3725f": {
+    "forms": [
+      "Podmienky používania"
+    ],
+    "origin": "existing_pack"
+  },
+  "f58a016cd4467b6d": {
+    "forms": [
+      "položky"
+    ],
+    "origin": "existing_pack"
+  },
+  "33e0e2b95495dd31": {
+    "forms": [
+      "Najviac naskladnené oddelenia"
+    ],
+    "origin": "existing_pack"
+  },
+  "4566ef3030ced14b": {
+    "forms": [
+      "Späť na začiatok"
+    ],
+    "origin": "existing_pack"
+  },
+  "3161135746d50cac": {
+    "forms": [
+      "Päta"
+    ],
+    "origin": "existing_pack"
+  },
+  "06917a4d5cea07e8": {
+    "forms": [
+      "Zatiaľ nič nebolo uložené. Použite možnosť \"Pridať do zoznamu ponúk\" na ľubovoľnom produkte."
+    ],
+    "origin": "existing_pack"
+  },
+  "f82815087a9eac7d": {
+    "forms": [
+      "Poslať túto žiadosť o cenovú ponuku e-mailom"
+    ],
+    "origin": "existing_pack"
+  },
+  "934334b159b6a22e": {
+    "forms": [
+      "Uložené iba v tomto prehliadači. E-mail bude odoslaný na %s so zoznamom vašich položiek; my vám odpovieme obchodnými cenami a dostupnosťou."
+    ],
+    "origin": "existing_pack"
+  },
+  "207aeb83ca64ac87": {
+    "forms": [
+      "Uložené iba v tomto prehliadači."
+    ],
+    "origin": "existing_pack"
+  },
+  "a8448311020e252b": {
+    "forms": [
+      "Zmeniť výsledky"
+    ],
+    "origin": "existing_pack"
+  },
+  "d379916bb5af6a14": {
+    "forms": [
+      "Oddelenie"
+    ],
+    "origin": "existing_pack"
+  },
+  "45067f35a854da92": {
+    "forms": [
+      "Dostupnosť"
+    ],
+    "origin": "existing_pack"
+  },
+  "2a9a192b4e17ec92": {
+    "forms": [
+      "Dostupné na sklade teraz"
+    ],
+    "origin": "existing_pack"
+  },
+  "c3efb9efcd653abb": {
+    "forms": [
+      "Filtre zúžili výsledky, ktoré sú už načítané na tejto stránke; odkazy vyššie otvoria zoznamy celých oddelení."
+    ],
+    "origin": "existing_pack"
+  },
+  "296c8e0c68f823fd": {
+    "forms": [
+      "tento produkt"
+    ],
+    "origin": "existing_pack"
+  },
+  "76d7bffcf8017864": {
+    "forms": [
+      "Ako získam cenu pre %s?"
+    ],
+    "origin": "existing_pack"
+  },
+  "859aced843584b64": {
+    "forms": [
+      "Môžem objednať iba jeden kus?"
+    ],
+    "origin": "existing_pack"
+  },
+  "4ebc8fcf2ccfebfb": {
+    "forms": [
+      "Môžete doručiť priamo môjmu zákazníkovi?"
+    ],
+    "origin": "existing_pack"
+  },
+  "404229397c6c12d6": {
+    "forms": [
+      "Ako vrátim položku?"
+    ],
+    "origin": "existing_pack"
+  },
+  "ff7c782e15338347": {
+    "forms": [
+      "Aká záruka sa vzťahuje?"
+    ],
+    "origin": "existing_pack"
+  },
+  "0b2ac7b89ec5a805": {
+    "forms": [
+      "Potrebujem obchodný účet na objednávku?"
+    ],
+    "origin": "existing_pack"
+  },
+  "2a68cdfb30ea3b37": {
+    "forms": [
+      "Kto je predávajúci"
+    ],
+    "origin": "existing_pack"
+  },
+  "c0d36c106c8b227d": {
+    "forms": [
+      "Nakupujete od %1$s. Otázky: %2$s."
+    ],
+    "origin": "existing_pack"
+  },
+  "4e98bddb0b38463e": {
+    "forms": [
+      "Nakupujete od %s."
+    ],
+    "origin": "existing_pack"
+  },
+  "f1d999d3fb702dcf": {
+    "forms": [
+      "DPH"
+    ],
+    "origin": "existing_pack"
+  },
+  "b604c2d5cb8c39ce": {
+    "forms": [
+      "DPH je uvedená na našej faktúre s DPH."
+    ],
+    "origin": "existing_pack"
+  },
+  "9cd8c1c6d29c4ff1": {
+    "forms": [
+      "Nákup u nás"
+    ],
+    "origin": "existing_pack"
+  },
+  "2b1b3f1e11377b57": {
+    "forms": [
+      "Táto stránka nezobrazuje ceny, kým sa ceny nenakonfigurujú pre vašu destináciu."
+    ],
+    "origin": "existing_pack"
+  },
+  "2d8c074218827208": {
+    "forms": [
+      "Košík nedostupný, kým sa ceny nenakonfigurujú."
+    ],
+    "origin": "existing_pack"
+  },
+  "9c6e48cc7e0a841f": {
+    "forms": [
+      "Ceny, DPH a doručenie pochádzajú z obchodu v momente zobrazenia tejto stránky."
+    ],
+    "origin": "existing_pack"
+  },
+  "c42ae48b2fc95efb": {
+    "forms": [
+      "Zverejnené"
+    ],
+    "origin": "existing_pack"
+  },
+  "3dc0a320beb95a6f": {
+    "forms": [
+      "Tu zatiaľ nič nebolo zverejnené."
+    ],
+    "origin": "existing_pack"
+  },
+  "8cd40b541e6b3393": {
+    "forms": [
+      "Prihlásení ako %s. Objednávky, adresy a údaje o účte nájdete na záložkách nižšie."
+    ],
+    "origin": "existing_pack"
+  },
+  "f24469364b13d98a": {
+    "forms": [
+      "Prihláste sa alebo sa zaregistrujte na obchodný účet, aby ste mohli zobraziť svoje objednávky, adresy a obchodné podmienky."
+    ],
+    "origin": "existing_pack"
+  },
+  "9fbc82119b2952ea": {
+    "forms": [
+      "Váš obchodný účet"
+    ],
+    "origin": "existing_pack"
+  },
+  "b8276828c5dc91d7": {
+    "forms": [
+      "Ceny bez DPH; DPH sa zobrazuje samostatne pri pokladni a doručenie sa zobrazuje tu pred pokladňou."
+    ],
+    "origin": "existing_pack"
+  },
+  "20293aaa1bcf6253": {
+    "forms": [
+      "Daň z predaja sa vypočíta pri pokladni a doručenie sa zobrazuje tu pred pokladňou."
+    ],
+    "origin": "existing_pack"
+  },
+  "1df3a8b65007c733": {
+    "forms": [
+      "Zobrazené celkové ceny a doručenie sa zobrazuje tu pred pokladňou."
+    ],
+    "origin": "existing_pack"
+  },
+  "07e6af78eaf0a3f7": {
+    "forms": [
+      "Doručenie je zobrazené tu pred pokladňou."
+    ],
+    "origin": "existing_pack"
+  },
+  "9d15bf2337b29074": {
+    "forms": [
+      "Váš košík je prázdny. Pridajte produkty z ľubovoľného oddelenia, alebo si vytvorte zoznam cien namiesto toho."
+    ],
+    "origin": "existing_pack"
+  },
+  "c17cc78837a75da2": {
+    "forms": [
+      "Žiadosť o cenovú ponuku pre košík (%d položka)",
+      "Žiadosť o cenovú ponuku pre košík (%d položky)",
+      "Žiadosť o cenovú ponuku pre košík (%d položiek)"
+    ],
+    "origin": "existing_pack"
+  },
+  "8c1a913303108960": {
+    "forms": [
+      "Požiadať o cenovú ponuku pre tento košík"
+    ],
+    "origin": "existing_pack"
+  },
+  "19c181c93853eca7": {
+    "forms": [
+      "Odpovieme vám e-mailom s obchodnými cenami, dostupnosťou a dodacou lehotou."
+    ],
+    "origin": "existing_pack"
+  },
+  "a13068b797ee8940": {
+    "forms": [
+      "Váš košík"
+    ],
+    "origin": "existing_pack"
+  },
+  "8ac392072faca1cb": {
+    "forms": [
+      "Vaše údaje, doručenie a platba na jednej stránke. Ceny bez DPH; DPH sa zobrazuje samostatne pri pokladni a celková suma objednávky zahŕňa doručenie."
+    ],
+    "origin": "existing_pack"
+  },
+  "14242103aaba6a7f": {
+    "forms": [
+      "Vaše údaje, doručenie a platba na jednej stránke. Daň z predaja sa vypočíta pri pokladni a celková suma objednávky zahŕňa doručenie."
+    ],
+    "origin": "existing_pack"
+  },
+  "639039e6df4ae979": {
+    "forms": [
+      "Vaše údaje, doručenie a platba na jednej stránke. Zobrazené celkové ceny a celková suma objednávky zahŕňa doručenie."
+    ],
+    "origin": "existing_pack"
+  },
+  "9c5afeed2fa1aa2e": {
+    "forms": [
+      "Vaše údaje, doručenie a platba na jednej stránke. Celková suma objednávky zahŕňa doručenie."
+    ],
+    "origin": "existing_pack"
+  },
+  "724e8b02e8aaef5c": {
+    "forms": [
+      "Pokladňa"
+    ],
+    "origin": "existing_pack"
+  },
+  "5c0e00b52ebf4c3e": {
+    "forms": [
+      "Stránka"
+    ],
+    "origin": "existing_pack"
+  },
+  "890c7d4597fafe2a": {
+    "forms": [
+      "Výsledky pre “%s”"
+    ],
+    "origin": "existing_pack"
+  },
+  "590de92c6d6e32d0": {
+    "forms": [
+      "Nenašli ste to?"
+    ],
+    "origin": "existing_pack"
+  },
+  "92760df8f7ed1ecd": {
+    "forms": [
+      "Zúžte tieto výsledky, prehliadajte oddelenie alebo sa obráťte na osobu."
+    ],
+    "origin": "existing_pack"
+  },
+  "03ad7e25c75d3798": {
+    "forms": [
+      "Zúžte tieto výsledky alebo prehliadajte oddelenie."
+    ],
+    "origin": "existing_pack"
+  },
+  "bfda690802568247": {
+    "forms": [
+      "Upraviť v rámci týchto výsledkov"
+    ],
+    "origin": "existing_pack"
+  },
+  "bc019c7a62fa82da": {
+    "forms": [
+      "Pridajte slová na zúženie týchto výsledkov"
+    ],
+    "origin": "existing_pack"
+  },
+  "1a9057677b13822e": {
+    "forms": [
+      "Upraviť"
+    ],
+    "origin": "existing_pack"
+  },
+  "818127d7a9e90471": {
+    "forms": [
+      "Prehliadať oddelenie"
+    ],
+    "origin": "existing_pack"
+  },
+  "d17acbe8bf9b1232": {
+    "forms": [
+      "V tejto kategórii zatiaľ nie sú uvedené žiadne produkty. Opýtajte sa nás: obstarávame obchodné produkty na základe požiadavky."
+    ],
+    "origin": "existing_pack"
+  },
+  "146b2d560cddd07e": {
+    "forms": [
+      "Potrebujete pomoc s výberom?"
+    ],
+    "origin": "existing_pack"
+  },
+  "798ecbd6e3cffb63": {
+    "forms": [
+      "Stručný sprievodca zostavený len z faktov uvedených na tejto stránke."
+    ],
+    "origin": "existing_pack"
+  },
+  "3ae8073dbb190831": {
+    "forms": [
+      "Zúžte výber podľa značky v sekcii Zjemnenie výsledkov: táto stránka uvádza %s a ďalšie."
+    ],
+    "origin": "existing_pack"
+  },
+  "a3099f559fb88134": {
+    "forms": [
+      "Filtrovanie špecifikácií"
+    ],
+    "origin": "existing_pack"
+  },
+  "464cc389e902a960": {
+    "forms": [
+      "napr. hmotnosť, farba, záruka"
+    ],
+    "origin": "existing_pack"
+  },
+  "906cf77222fe3591": {
+    "forms": [
+      "Informácie o produkte"
+    ],
+    "origin": "existing_pack"
+  },
+  "a9b6680d3afac9f6": {
+    "forms": [
+      "Špecifikácie uvedené v našom katalógu. Riadky uvádzajúce cenu, hodnotenie, recenziu alebo poradie sa nikdy nezobrazujú."
+    ],
+    "origin": "existing_pack"
+  },
+  "6cb6cfeebe437284": {
+    "forms": [
+      "%1$d faktov v %2$d skupinách"
+    ],
+    "origin": "existing_pack"
+  },
+  "5b6d50e60f8f14b3": {
+    "forms": [
+      "Otvoriť %s v novom okne"
+    ],
+    "origin": "existing_pack"
+  },
+  "35a546b3e743cf69": {
+    "forms": [
+      "otvára webovú stránku výrobcu"
+    ],
+    "origin": "existing_pack"
+  },
+  "2997905503ef3be2": {
+    "forms": [
+      "Sprievodca produktom a dokumenty"
+    ],
+    "origin": "existing_pack"
+  },
+  "c0580c350686e300": {
+    "forms": [
+      "Dokumenty výrobcu · otvára sa tu, načítajú sa len pri otvorení"
+    ],
+    "origin": "existing_pack"
+  },
+  "514ff9b831440ddd": {
+    "forms": [
+      "Dokumenty výrobcu · odkazuje na webovú stránku výrobcu"
+    ],
+    "origin": "existing_pack"
+  },
+  "c06344f2c77e714f": {
+    "forms": [
+      "Čo je v balení"
+    ],
+    "origin": "existing_pack"
+  },
+  "26184f7fb162e047": {
+    "forms": [
+      "Ako uvádza výrobca."
+    ],
+    "origin": "existing_pack"
+  },
+  "5cecacdd344a4e7f": {
+    "forms": [
+      "Otázka: %1$s (%2$s)"
+    ],
+    "origin": "existing_pack"
+  },
+  "67d35fc3c69f7cb0": {
+    "forms": [
+      "Opýtajte sa automatického asistenta na tento produkt"
+    ],
+    "origin": "existing_pack"
+  },
+  "7262f4db56e0a492": {
+    "forms": [
+      "napr. ktoré rozhrania, môžem doručiť vášmu zákazníkovi"
+    ],
+    "origin": "existing_pack"
+  },
+  "fd3a7e2776c3189b": {
+    "forms": [
+      "Otázky a odpovede"
+    ],
+    "origin": "existing_pack"
+  },
+  "5319c8a300727a1d": {
+    "forms": [
+      "Obchodné odpovede preformulujú naše zverejnené podmienky a uvádzajú príslušnú klauzulu. Neuvádzame otázky alebo odpovede iných zákazníkov."
+    ],
+    "origin": "existing_pack"
+  },
+  "b01cfc186b3024d5": {
+    "forms": [
+      "%d odpoveď zodpovedaná",
+      "%d odpovede zodpovedané",
+      "%d odpovedí zodpovedaných"
+    ],
+    "origin": "existing_pack"
+  },
+  "dd369e5ef91f984d": {
+    "forms": [
+      "Zhrnutie"
+    ],
+    "origin": "existing_pack"
+  },
+  "24275e81b4384578": {
+    "forms": [
+      "Kľúčové body"
+    ],
+    "origin": "existing_pack"
+  },
+  "3b8344caa5069e06": {
+    "forms": [
+      "Popis"
+    ],
+    "origin": "existing_pack"
+  },
+  "e651695671a6bdc4": {
+    "forms": [
+      "Špecifikácie"
+    ],
+    "origin": "existing_pack"
+  },
+  "1eb2489aed252b16": {
+    "forms": [
+      "Dokumenty"
+    ],
+    "origin": "existing_pack"
+  },
+  "5b1b98241909bd36": {
+    "forms": [
+      "V balení"
+    ],
+    "origin": "existing_pack"
+  },
+  "f9a0ba7c82b90bd9": {
+    "forms": [
+      "Otázky"
+    ],
+    "origin": "existing_pack"
+  },
+  "606e7f15d9fdc7c1": {
+    "forms": [
+      "Kúpiť"
+    ],
+    "origin": "existing_pack"
+  },
+  "f58e05da8490f124": {
+    "forms": [
+      "Na tejto stránke"
+    ],
+    "origin": "existing_pack"
+  },
+  "99cef1ec0dcaf315": {
+    "forms": [
+      "Len vy vidíte túto poznámku: názov produktu sa nezobrazuje nakupujúcim, pretože nezodpovedá obsahu DMCC témy (názov akcie, cena, hodnotenie, poradie alebo naliehavé tvrdenie, alebo číslo, ktoré nie je viazané na jednotku). Nakupujúci vidia SKU ako nadpis a produkt je skrytý v zoznamoch, kým sa názov neupraví."
+    ],
+    "origin": "existing_pack"
+  },
+  "5eafcd42bcd275bd": {
+    "forms": [
+      "od"
+    ],
+    "origin": "existing_pack"
+  },
+  "ae33652a624545af": {
+    "forms": [
+      "SKU"
+    ],
+    "origin": "existing_pack"
+  },
+  "1ef15a8fe9c79ad9": {
+    "forms": [
+      "Na prvý pohľad"
+    ],
+    "origin": "existing_pack"
+  },
+  "5cf068d648ce1426": {
+    "forms": [
+      "O tejto položke"
+    ],
+    "origin": "existing_pack"
+  },
+  "4e9e5bc43e112377": {
+    "forms": [
+      "%1$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "c891b4675b87b792": {
+    "forms": [
+      "(číslo dielu %s)"
+    ],
+    "origin": "existing_pack"
+  },
+  "7152e5d23bf4b023": {
+    "forms": [
+      "je vyrobený spoločnosťou %s a"
+    ],
+    "origin": "existing_pack"
+  },
+  "c1c5cf4e158744e3": {
+    "forms": [
+      "dodáva sa obchodníkom a cenové ponuky sú dostupné pri väčších množstvách."
+    ],
+    "origin": "existing_pack"
+  },
+  "877fd5e6323f4178": {
+    "forms": [
+      "dodáva sa obchodníkom s cenami na vyžiadanie."
+    ],
+    "origin": "existing_pack"
+  },
+  "43d602c0431e87e6": {
+    "forms": [
+      "Podľa slov spoločnosti %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "bdbd8b1151d71a93": {
+    "forms": [
+      "Kópia od výrobcu reprodukovaná z produktových údajov spoločnosti %s. Nároky s podmienkami a tie, ktoré nie sú podporované v tabuľke špecifikácií, sú vynechané."
+    ],
+    "origin": "existing_pack"
+  },
+  "c8459e6bf3eca7db": {
+    "forms": [
+      "Popis produktu"
+    ],
+    "origin": "existing_pack"
+  },
+  "5e7b7452ae3cc57d": {
+    "forms": [
+      "Prezrieť všetky možnosti %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "067eb1cfb513db7f": {
+    "forms": [
+      "Hľadal som \"%s\" a potrebujem pomoc pri nájdení správnej položky."
+    ],
+    "origin": "existing_pack"
+  },
+  "157ec9f879d3e0db": {
+    "forms": [
+      "Opýtajte sa nás na \"%s\""
+    ],
+    "origin": "existing_pack"
+  },
+  "c5f0867433bb2c5b": {
+    "forms": [
+      "Opýtajte sa automatického asistenta"
+    ],
+    "origin": "existing_pack"
+  },
+  "f240a533cf662030": {
+    "forms": [
+      "Žiadne produkty sa nezhodujú s \"%1$s\" v %2$s. Skúste iné slová alebo oddelenie nižšie, alebo sa spýtajte: odpovieme vám."
+    ],
+    "origin": "existing_pack"
+  },
+  "45a96462a0a6a34b": {
+    "forms": [
+      "Žiadne produkty sa nezhodujú s \"%1$s\" v %2$s. Skúste iné slová alebo oddelenie nižšie."
+    ],
+    "origin": "existing_pack"
+  },
+  "47c6d1dec4292bdd": {
+    "forms": [
+      "Nič sa nezhoduje s \"%s\""
+    ],
+    "origin": "existing_pack"
+  },
+  "dd0939427c0c3f53": {
+    "forms": [
+      "Skúste iné slová, začnite od oddelenia, alebo sa spýtajte."
+    ],
+    "origin": "existing_pack"
+  },
+  "bf991c96958ab92c": {
+    "forms": [
+      "Skúste iné slová alebo začnite od oddelenia."
+    ],
+    "origin": "existing_pack"
+  },
+  "d9ad2c0b900da90d": {
+    "forms": [
+      "Znova vyhľadať"
+    ],
+    "origin": "existing_pack"
+  },
+  "b63cf8eec99762b4": {
+    "forms": [
+      "Skúste menej alebo iné slová"
+    ],
+    "origin": "existing_pack"
+  },
+  "c8ab478e913b40d7": {
+    "forms": [
+      "Vyhľadávanie"
+    ],
+    "origin": "existing_pack"
+  },
+  "184a51ab80096026": {
+    "forms": [
+      "Hľadal som \"%s\" a nemohol som nájsť, čo potrebujem."
+    ],
+    "origin": "existing_pack"
+  },
+  "f0e504daa882fe85": {
+    "forms": [
+      "Dopyt na produkt: %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "fbaef773a043246b": {
+    "forms": [
+      "%1$s výsledok pre \"%2$s\" v %3$s",
+      "%1$s výsledky pre \"%2$s\" v %3$s",
+      "%1$s výsledkov pre \"%2$s\" v %3$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "23b876b656e193bd": {
+    "forms": [
+      ", viedol %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "7f7e920ea0aa604e": {
+    "forms": [
+      ". Pridajte do košíka, alebo si vytvorte zoznam cien a my vám odpovieme obchodnými podmienkami."
+    ],
+    "origin": "existing_pack"
+  },
+  "b7f807da94507496": {
+    "forms": [
+      ". Cena je na vyžiadanie: pridajte položky do zoznamu cien a my vám odpovieme obchodnými cenami."
+    ],
+    "origin": "existing_pack"
+  },
+  "b672ca2a41520b19": {
+    "forms": [
+      "Kľúčové fakty"
+    ],
+    "origin": "existing_pack"
+  },
+  "357fd39983d19301": {
+    "forms": [
+      "Výsledky"
+    ],
+    "origin": "existing_pack"
+  },
+  "bcaa3aa5292021b2": {
+    "forms": [
+      "Značky na tejto stránke"
+    ],
+    "origin": "existing_pack"
+  },
+  "9c08103ba6101980": {
+    "forms": [
+      "Oddelenia na tejto stránke"
+    ],
+    "origin": "existing_pack"
+  },
+  "77d42fd3d0c2848d": {
+    "forms": [
+      "Dostupné na sklade na tejto stránke"
+    ],
+    "origin": "existing_pack"
+  },
+  "dcf461659d7b4e4a": {
+    "forms": [
+      "Vyhľadať %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "02ca3b76abbd5600": {
+    "forms": [
+      "Vyhľadať v oddelení"
+    ],
+    "origin": "existing_pack"
+  },
+  "0cfcbdb3f796cca6": {
+    "forms": [
+      "Všetky oddelenia"
+    ],
+    "origin": "existing_pack"
+  },
+  "87eea86828518f09": {
+    "forms": [
+      "Téma obchodného katalógu pre WordPress a WooCommerce. Overená informačná architektúra rozsiahleho trhoviska – pásik hlavičky s vyhľadávaním oddelení, pruh oddelení, výsledky v riadkoch so sidebarom na prečisťovanie, produktová stránka s detailnými údajmi s prilepeným nákupným boxom, domovská stránka s kartičkami – vykreslená vo vlastnom dizajnovom systéme tyrkysovej a jantárovej farby. Cena na vyžiadanie predvolene so zoznamom ponúk na strane klienta; ceny vykreslené podľa destinácie (bez DPH s DPH zobrazenou samostatne, jedna DPH-inkluzívna celková suma alebo plus príslušná daň z predaja, v závislosti od miesta nákupu kupujúceho) a nákupný košík WooCommerce po zapnutí. Žiadne zľavy, ceny pôvodných cien, hviezdičkové hodnotenia, recenzie ani odznaky najpredávanejších produktov. Automatický pomocník odpovedá priamo zo stránky a z vašich zverejnených podmienok. Jeden JSON-LD graf na stránku, povolené AI vyhľadávacie crawlery v robots.txt. Fonty, skripty a štýly sú všetky lokálne: žiadny externý request pri načítaní stránky; dokumenty výrobcu sa otvárajú na požiadanie ako jednoduché odkazy."
+    ],
+    "origin": "existing_pack"
+  },
+  "f6b4379102cb2b15": {
+    "forms": [
+      "Otvorte oddelenie v zozname naľavo, aby ste videli iba tento typ produktu."
+    ],
+    "origin": "existing_pack"
+  },
+  "00f08b2c62224a28": {
+    "forms": [
+      "Skontrolujte dostupnosť v každom riadku: Dostupné na sklade alebo Dostupnosť na vyžiadanie, s časom doručenia, ak ho obchod zverejní."
+    ],
+    "origin": "existing_pack"
+  },
+  "e4ee24cc654eca12": {
+    "forms": [
+      "Potrebujem pomoc pri výbere z %s."
+    ],
+    "origin": "existing_pack"
+  },
+  "3ba116e4050a2ea7": {
+    "forms": [
+      "Kupovanie %s od nás"
+    ],
+    "origin": "existing_pack"
+  },
+  "3aa308a3450c4bcc": {
+    "forms": [
+      "%1$s na %2$s: %3$s produktov od %4$s značiek"
+    ],
+    "origin": "existing_pack"
+  },
+  "889e371c40ed92d7": {
+    "forms": [
+      "%1$s na %2$s: %3$s produktov"
+    ],
+    "origin": "existing_pack"
+  },
+  "2a2fafacf288291e": {
+    "forms": [
+      ". Prehliadajte si podľa oddelenia alebo značky, pridajte do košíka alebo si vytvorte zoznam ponúk a my vám odpovieme obchodnými podmienkami."
+    ],
+    "origin": "existing_pack"
+  },
+  "a69ebda7530c342b": {
+    "forms": [
+      ", dodávané obchodníkom s cenami na vyžiadanie. Prehliadajte si podľa oddelenia alebo značky, pridajte, čo potrebujete, do zoznamu ponúk a my vám odpovieme obchodnými cenami, dostupnosťou a dodacou lehotou."
+    ],
+    "origin": "existing_pack"
+  },
+  "2e1cf1c3b7ced879": {
+    "forms": [
+      "Produkty"
+    ],
+    "origin": "existing_pack"
+  },
+  "7139ace8e9d24fd4": {
+    "forms": [
+      "Značky"
+    ],
+    "origin": "existing_pack"
+  },
+  "eac13ddc6286cfc6": {
+    "forms": [
+      "Zoznam aktualizovaný"
+    ],
+    "origin": "existing_pack"
+  },
+  "151f76189a3158d8": {
+    "forms": [
+      "výsledkov v %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "cda7150644d10883": {
+    "forms": [
+      "Obchodný katalóg"
+    ],
+    "origin": "existing_pack"
+  },
+  "3a733658a9ab7fa3": {
+    "forms": [
+      "Produkt"
+    ],
+    "origin": "existing_pack"
+  },
+  "e8cfdb2808f54a31": {
+    "forms": [
+      "Archív"
+    ],
+    "origin": "existing_pack"
+  },
+  "01d764825b039be1": {
+    "forms": [
+      "Články"
+    ],
+    "origin": "existing_pack"
+  },
+  "08430a50316c6b26": {
+    "forms": [
+      "Článok"
+    ],
+    "origin": "existing_pack"
+  },
+  "c9aa8f5915f7f782": {
+    "forms": [
+      "Theme2exsel"
+    ]
+  },
+  "e8a20c2b76259d6f": {
+    "forms": [
+      "%1$s – %2$s",
+      "%1$s – %2$s",
+      "%1$s – %2$s"
+    ]
+  },
+  "d8fd86e47dd71be2": {
+    "forms": [
+      "Zoom",
+      "Zoom",
+      "Zoom"
+    ]
+  },
+  "ab2346573fcf7e13": {
+    "forms": [
+      "MPN / SKU"
+    ]
+  },
+  "a3ec25f9fc1bc12c": {
+    "forms": [
+      "Dropshipping",
+      "Dropshipping",
+      "Dropshipping"
+    ]
+  },
+  "3211411d7222d73d": {
+    "forms": [
+      "Váš košík obsahuje %d položku.",
+      "Váš košík obsahuje %d položky.",
+      "Váš košík obsahuje %d položiek."
+    ],
+    "origin": "owner_approved_placeholder_repair",
+    "approval_note": "machine draft, placeholder safety corrected 2026-09-26"
+  },
+  "cbd6a4d641c703c6": {
+    "forms": [
+      "%d fakt",
+      "%d fakty",
+      "%d faktov"
+    ],
+    "origin": "owner_approved_placeholder_repair",
+    "approval_note": "machine draft, placeholder safety corrected 2026-09-26"
+  },
+  "fba2b731dcef3977": {
+    "forms": [
+      "Platba"
+    ],
+    "origin": "curated_payment_label"
+  },
+  "4e0a23d1950a18c8": {
+    "forms": [
+      "Právne informácie"
+    ],
+    "origin": "curated_footer_label"
+  },
+  "dd8e72662a7435fc": {
+    "forms": [
+      "špecifikácia výrobcu"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "372357e94275f4b8": {
+    "forms": [
+      "%s položka",
+      "%s položky",
+      "%s položiek"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "6e832edb4aa3e289": {
+    "forms": [
+      "Všetky kategórie"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "e256d0402de5cc83": {
+    "forms": [
+      "Veľkoobchodné ceny v našej odpovedi"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "d92fd15550568b1c": {
+    "forms": [
+      "Uložené ponuky a objednávky"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "e560217af77ebe5b": {
+    "forms": [
+      "Doručenie vášmu zákazníkovi"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "d60efedc049b95d9": {
+    "forms": [
+      "Zásady a postup"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "71fefa372269f18c": {
+    "forms": [
+      "Právne informácie"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "d10f86f2002a8882": {
+    "forms": [
+      "Váš prehliadač nedokáže tento súbor prehrať."
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "2841719ee7541bfc": {
+    "forms": [
+      "Otvoriť videosúbor priamo"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "1f0f27f8bf429d82": {
+    "forms": [
+      "Video",
+      "Videá",
+      "Videá"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "0582cd13e22ecdb4": {
+    "forms": [
+      "Prehráva sa z vlastného súboru výrobcu, a to iba po stlačení tlačidla prehrávania. Titulky k nemu nie sú dodané."
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "fbe64c9883164ced": {
+    "forms": [
+      "Vlastné produktové video spoločnosti %s"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "0f9e02318283ba82": {
+    "forms": [
+      "O tomto produkte"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "c1639feb6aa6b240": {
+    "forms": [
+      "Odpovede k produktu preberajú špecifikáciu výrobcu; obchodné odpovede preberajú naše zverejnené podmienky a uvádzajú príslušný článok. Otázky ani odpovede iných zákazníkov nezverejňujeme."
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "2481100e69922e18": {
+    "forms": [
+      "Odpovede preberajú špecifikáciu výrobcu uvedenú na tejto stránke. Otázky ani odpovede iných zákazníkov nezverejňujeme."
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "7cb57de50a4ed3a3": {
+    "forms": [
+      "Podobné produkty na tomto webe"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "06a6e3be08c2a1a4": {
+    "forms": [
+      "Produkty, ktoré tu majú vlastnú stránku, vybrané podľa kategórie a značky, nie priradené k tomuto modelu: pred dopytom porovnajte špecifikácie."
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "7108198f2a38caf6": {
+    "forms": [
+      "Podobné produkty"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "6d8622126378b825": {
+    "forms": [
+      "Pripravené na objednanie online"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e3d963fa8cc527f5": {
+    "forms": [
+      "Novinky v našej ponuke"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "72d44836d9980275": {
+    "forms": [
+      "Príslušenstvo a náhradné diely"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0cbb45f476973395": {
+    "forms": [
+      "Náš výber v kategórii %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "b30be08a43155f4c": {
+    "forms": [
+      "Náš výber od %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "9ea3c756e94c4413": {
+    "forms": [
+      "Dostupné vo väčšom množstve"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "1a8201174688d92b": {
+    "forms": [
+      "V centre pozornosti: %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c95afe5d4c27bd24": {
+    "forms": [
+      "Minimálna objednávka %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "9f02a920344db98d": {
+    "forms": [
+      "Dostupné na sklade · k dispozícii %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d40f67db93e8c446": {
+    "forms": [
+      "Dodacia lehota v ponuke"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "fafe32c241ad02e7": {
+    "forms": [
+      "Číslo dielu %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8e5d4f2698fccd2a": {
+    "forms": [
+      "Minimálna objednávka %1$s · %2$s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bc25fe4306ee61ce": {
+    "forms": [
+      "Cena doručenia sa uvádza v pokladni alebo vo Vašej ponuke"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e13a4ba888905f90": {
+    "forms": [
+      "Žiadne produkty v %s nezodpovedajú týmto filtrom"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e89c1657791e0a07": {
+    "forms": [
+      "%1$s-%2$s z %3$s výsledkov pre"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "62a7580eba1ffb0e": {
+    "forms": [
+      "krajina"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2c601f61e09a7291": {
+    "forms": [
+      "Doručujeme na celé územie: %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8f5c21cdc63ee76e": {
+    "forms": [
+      "Ceny a spôsob uvádzania dane nájdete na stránke každého produktu a v našich podmienkach."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c3ad1438705be74f": {
+    "forms": [
+      "Objednať si môžete aj jednotlivé kusy; na väčšie množstvá sa nás opýtajte."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "7b74e3a340a9eb99": {
+    "forms": [
+      "Možnosti, lehoty a ceny doručenia sú uvedené v pokladni a na našej stránke o doručení."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "125b0edb7745a6c3": {
+    "forms": [
+      "Postup vrátenia položky a príslušné lehoty sú uvedené v našich podmienkach vrátenia tovaru."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c588c67bf336c2a3": {
+    "forms": [
+      "Vaše práva na zrušenie objednávky sú uvedené v našich podmienkach."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e417222059f3f691": {
+    "forms": [
+      "Na tovar zakúpený na ďalší predaj sa vzťahujú naše obchodné podmienky."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d14a41ac6aef17b7": {
+    "forms": [
+      "Bezodkladne nás informujte o každej položke, ktorá Vám príde chybná, poškodená alebo nezodpovedá objednávke."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4fe9dbf30047c6b4": {
+    "forms": [
+      "Záruky výrobcu platia podľa našich podmienok."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2de7d5ba35b708ce": {
+    "forms": [
+      "Bezplatný účet uchováva Vaše objednávky, ponuky a faktúry na jednom mieste."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "eb4342829caa360c": {
+    "forms": [
+      "Označenie miesta doručenia (hlavička, iné jazyky než angličtina)"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "f4c952d4a12fa7da": {
+    "forms": [
+      "Oblasť doručenia (každé oznámenie o doručení znie: Doručujeme na celé územie: ...)"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "163b84627a0355b2": {
+    "forms": [
+      "Zobraziť obchodné podmienky"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "9fc7b7e1743218f7": {
+    "forms": [
+      "Nechajte vypnuté, kým nenahradíte nižšie uvedené východiskové znenie vlastnými zverejnenými podmienkami."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "86998f7d82cc735a": {
+    "forms": [
+      "Neodkazovať na stránky zásad obsahujúce"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4576941de358fbb6": {
+    "forms": [
+      "Slová oddelené čiarkami. Na stránku obchodných podmienok, vrátenia tovaru alebo ochrany súkromia, ktorej text obsahuje niektoré z nich, téma neodkazuje (užitočné počas prepracúvania prevzatých zásad)."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "f818ac5558e5ec54": {
+    "forms": [
+      "Na úvodnej stránke zobrazovať iba produkty s cenou"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "74ef4bdb41669d0b": {
+    "forms": [
+      "Vypnuté (predvolené): úvodná stránka zobrazuje Vaše oddelenia a najnovšie produkty. Zapnuté: dlaždice produktov, karty značiek, vysoká karta a vodorovný pás zobrazujú iba produkty s cenou a karty s cenami sú na prvom mieste. Vyžaduje zapnuté nastavenie „Zobraziť ceny“. Ak sú k dispozícii menej než štyri produkty s cenou a fotografiou, zobrazí sa bežná úvodná stránka."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "277c35d8faf0ebb6": {
+    "forms": [
+      "Vynechané oddelenia (identifikátory kategórií v URL oddelené čiarkami)"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bf9f04c84f7a3017": {
+    "forms": [
+      "Tieto kategórie produktov a ich podkategórie sa nezobrazujú v hlavnom úvodnom bloku, na kartách úvodnej stránky, v paneli oddelení ani v zoznamoch oddelení v päte. Ich produkty a stránky kategórií zostávajú dostupné."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "f168468c0a8dc32e": {
+    "forms": [
+      "Nakupovať produkty %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2f993c60591827b2": {
+    "forms": [
+      "Produkty s cenou"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "1bb3a1f937912903": {
+    "forms": [
+      "Ďalšie produkty s cenou"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "f5178e20729c3b0d": {
+    "forms": [
+      "Zobraziť produkty s cenou"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "b2a8514dd5006e4a": {
+    "forms": [
+      "Produkty s cenou, od najnovších."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0b4c02c51a8a742a": {
+    "forms": [
+      "Obchodné ceny sú uvedené online, na ostatné produkty Vám pripravíme ponuku."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "45c38a1b5e983616": {
+    "forms": [
+      "Položka"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "5d26af2a2d9bfdb2": {
+    "forms": [
+      "Podrobnosť"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "5647bf2b9bffd9b0": {
+    "forms": [
+      "Číslo dielu"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "631642c8aa418408": {
+    "forms": [
+      "Popis produktu"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "86bf1da404aefd27": {
+    "forms": [
+      "Ďalšie verzie v tejto produktovej rodine"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "cee8c90925a4b53e": {
+    "forms": [
+      "Verzie a varianty"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "fddffe961b927c51": {
+    "forms": [
+      "Verzie, ktoré výrobca uvádza v rovnakej produktovej rodine. Pred objednaním skontrolujte číslo dielu: technické parametre sa medzi verziami líšia."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "cfa9a9209f582853": {
+    "forms": [
+      "Diely, ktoré výrobca uvádza pre tento model. Pri dieloch, ktoré predávame, nájdete odkaz na ich stránku."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "760e7c1d9c75b40f": {
+    "forms": [
+      "Bezpečnosť a súlad s predpismi"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4977dedc37835d9b": {
+    "forms": [
+      "Údaje o zhode, bezpečnosti a pôvode v znení zverejnenom výrobcom."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "b796f1cdb6f0fc15": {
+    "forms": [
+      "Udržateľnosť a opravy"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "124802d9cc482f03": {
+    "forms": [
+      "Iba tvrdenia výrobcu týkajúce sa tohto produktu alebo jeho produktovej rodiny."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "445fee5785734ec1": {
+    "forms": [
+      "Záruka a podpora výrobcu"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ed1bdd8f5ad8f95a": {
+    "forms": [
+      "Naše podmienky pre tento produkt"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "326e94edc3a39e35": {
+    "forms": [
+      "Záruka, vrátenie tovaru a podpora"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "87291951e0506137": {
+    "forms": [
+      "Naše podmienky reprodukujú citované ustanovenie; úplné znenie je na prepojenej stránke."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "3a0520a6b6e84366": {
+    "forms": [
+      "Bezpečnostné aktualizácie a obdobie podpory"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "6cfc8a259049e114": {
+    "forms": [
+      "Bezpečnosť a obdobie podpory"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a95404c0b69a96e9": {
+    "forms": [
+      "Ako dlho výrobca podporuje tento produkt a pri pripojených produktoch aj informácie o bezpečnostných aktualizáciách a postupe nahlásenia zraniteľnosti."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c1c65fff003bd285": {
+    "forms": [
+      "Licencia a doručenie"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "247b3f4ce15d7b71": {
+    "forms": [
+      "Zoznamy produktov predvolene používajú poradie katalógu obchodu a možno ich zoradiť aj od najnovších."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "67408689b55f7db8": {
+    "forms": [
+      "Žiadny zoznam nie je zoradený podľa predaja ani obľúbenosti."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "3dccad5e4ba5306a": {
+    "forms": [
+      "Podobné produkty sa vyberajú podľa kategórie a značky, nie podľa predaja."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "f0bb42bb7be4cd29": {
+    "forms": [
+      "Ako zoraďujeme produkty"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bde00fd2ae9c16e2": {
+    "forms": [
+      "Iba pre zamestnancov: údaje Media-360"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "caae7c8280c7bd6d": {
+    "forms": [
+      "Pre tento produkt zatiaľ nebol zapísaný záznam 360."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bffb626b52de5d61": {
+    "forms": [
+      "Počet polí dátového kontraktu: %1$d, s hodnotou: %2$d. Čas načítania: %3$s."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2dc28ca2d006ae56": {
+    "forms": [
+      "%1$s: počet polí: %2$d, s hodnotou: %3$d"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8701727031adefbb": {
+    "forms": [
+      "Pole"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d6301363364aed8f": {
+    "forms": [
+      "Hodnota alebo dôvod jej chýbania"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "9d248607386abbdc": {
+    "forms": [
+      "Zdroj"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ccc4f179fa23c298": {
+    "forms": [
+      "Úroveň"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d9135ae8ae1d6fc9": {
+    "forms": [
+      "Zobrazuje sa v"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "05c23eed199c84d6": {
+    "forms": [
+      "Údaje z ponuky na trhovisku (zadané predajcom, neoverené, nikdy sa nezobrazujú kupujúcim)"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "94b38947f1436d8b": {
+    "forms": [
+      "Viditeľné iba pre prihlásených zamestnancov s oprávnením upravovať produkty. Kupujúci ani vyhľadávače tento panel nikdy nedostanú."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a7471303850e8527": {
+    "forms": [
+      "Podmienky doručenia"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0f05f35e90a71581": {
+    "forms": [
+      "napr. rýchlosť, napätie, veľkosť"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "5ea74f4016c7784d": {
+    "forms": [
+      "Technické podrobnosti"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "acc1ebea2afdce73": {
+    "forms": [
+      "Ďalšie informácie"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c1758ef26e7a6f1f": {
+    "forms": [
+      "Od výrobcu"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d1cff8316afe24be": {
+    "forms": [
+      "Text výrobcu %s z jeho produktových údajov s jeho vlastnými obrázkami. Tvrdenia viazané na podmienky a tvrdenia nepodložené tabuľkou technických parametrov sú vynechané."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d945c38bed2081c4": {
+    "forms": [
+      "Video produktu"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "98a37d1e8df9f9d9": {
+    "forms": [
+      "Prehrať video: %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "918c02ffd430b5c3": {
+    "forms": [
+      "Video produktu",
+      "Videá produktu",
+      "Videí produktu"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a5f56fc160025982": {
+    "forms": [
+      "Z vlastného kanála výrobcu na YouTube. Z YouTube sa nič nenačíta, kým nespustíte prehrávanie."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "28db899bb71344b4": {
+    "forms": [
+      "Prehráva sa z vlastného súboru výrobcu, až keď spustíte prehrávanie."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bc4801e8f07800f3": {
+    "forms": [
+      "Ak chcete objednávať online, prihláste sa alebo si otvorte obchodný účet."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "91a5c1d601b09a7f": {
+    "forms": [
+      "Vytvoriť účet"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8da34a673d1454e0": {
+    "forms": [
+      "Nedávno zobrazené"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ef17c035fcb0c807": {
+    "forms": [
+      "%s sa na tejto stránke nepredáva"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e45a1d1684859175": {
+    "forms": [
+      "Uchováva sa iba v tomto prehliadači počas 30 dní."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "57f64bdc53ef996c": {
+    "forms": [
+      "Vymazať tento zoznam"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "07528144362efb24": {
+    "forms": [
+      "Verzie"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ddd12de84f47e20d": {
+    "forms": [
+      "Táto položka (%s)"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ef6c25cff77f724c": {
+    "forms": [
+      "Táto položka"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "42204fb2639b64c3": {
+    "forms": [
+      "Verzie s odkazom sa predávajú na tejto stránke. Pred objednaním skontrolujte číslo dielu."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ed76f8230cb973ca": {
+    "forms": [
+      "Predajca"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2a0b3d66b38df7b9": {
+    "forms": [
+      "Kúpiť tento produkt"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "dcd4013a2f634e73": {
+    "forms": [
+      "Bezplatné doručenie: cena zahŕňa doručenie."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "49e6ce6ae9ea58f9": {
+    "forms": [
+      "Vytvoriť obchodný účet"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c2b73921b27f61b3": {
+    "forms": [
+      "Prihlásiť sa a nakupovať"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "32f0650115a59d2e": {
+    "forms": [
+      "Požiadajte o ponuku a odpovieme Vám s obchodnými cenami, dostupnosťou a dodacou lehotou."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "67825cbf5795d044": {
+    "forms": [
+      "Referenčný kód produktu: %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "f6d5de42c53945be": {
+    "forms": [
+      "Kúpiť teraz"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8fbc17df86fa2b5d": {
+    "forms": [
+      "Všetky produkty"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e846a5ca60ce9674": {
+    "forms": [
+      "„%s“"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0619efeea8ec36cf": {
+    "forms": [
+      "Zobraziť všetky výsledky pre"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "78bc4e6d36c1b94c": {
+    "forms": [
+      "Zatiaľ žiadna zhoda. Stlačením klávesu Enter vyhľadáte vo všetkých produktoch."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8cb40baab2fdb125": {
+    "forms": [
+      "Opýtať sa na tento produkt"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "6248bfd04cd65e51": {
+    "forms": [
+      "Dve alebo tri vety o tom, čo predávate, komu predávate a prečo sa na Vás zákazníci môžu spoľahnúť."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a736e44827ffd785": {
+    "forms": [
+      "Prehliadať katalóg"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e3b8fe8c8e83f392": {
+    "forms": [
+      "Číslované kroky"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8dbc3c4e933483c7": {
+    "forms": [
+      "Tri očíslované karty pre stránky „Ako to funguje“."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "5ac03de60dfb324c": {
+    "forms": [
+      "Nájsť vhodný produkt"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "7501341182e7128c": {
+    "forms": [
+      "Vyhľadávajte podľa oddelenia, značky alebo modelu."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "7b8d60e9be296fe4": {
+    "forms": [
+      "Opýtať sa alebo objednať"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bf96b09b2c2cb548": {
+    "forms": [
+      "Nakupujte online alebo nám pošlite položky a množstvá na vypracovanie ponuky."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8e4cd8641603165d": {
+    "forms": [
+      "Doručené k Vám"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ce1e2de89215a58f": {
+    "forms": [
+      "Potvrdíme doručenie a po odoslaní Vám pošleme údaje na sledovanie zásielky."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d60b85c4156ac047": {
+    "forms": [
+      "Panel s výzvou na akciu"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "72c30546a0f43bb5": {
+    "forms": [
+      "Kontaktovať náš tím"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "aa612d3bb1b6ea04": {
+    "forms": [
+      "Máte na mysli konkrétny produkt alebo projekt? Pošlite nám podrobnosti a odpovie Vám člen nášho tímu."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "49400cb02d311665": {
+    "forms": [
+      "theme2exsel funguje najlepšie so sprievodným doplnkom theme2exsel Core."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "43b602aeda43efdb": {
+    "forms": [
+      "Pridáva sprievodcu nastavením, ukážkový obsah, faktúry, súhlas so súbormi cookie, obchodné dopyty a funkcie vyhľadávania."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8d36426f753d1a56": {
+    "forms": [
+      "Aktivovať theme2exsel Core"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "adfc42449f1072a4": {
+    "forms": [
+      "Nainštalovať a aktivovať theme2exsel Core"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "402987af378e75b4": {
+    "forms": [
+      "Zavrieť"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "63919913ce649571": {
+    "forms": [
+      "Nemáte oprávnenie inštalovať doplnky."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "3cc104435ba5e6ba": {
+    "forms": [
+      "V téme chýba balík doplnku. Nahrajte theme2exsel-core.zip cez Doplnky → Pridať nový."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "1baa9c41fbfe01f5": {
+    "forms": [
+      "Doplnok sa nepodarilo nainštalovať. Nahrajte theme2exsel-core.zip cez Doplnky → Pridať nový."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "41b9ddc09abe18e1": {
+    "forms": [
+      "Právne informácie"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d4a2a0e9fbe70612": {
+    "forms": [
+      "Stránka na stred"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2b8b02000e56b781": {
+    "forms": [
+      "Úvodný blok stránky"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c16ff36307742a09": {
+    "forms": [
+      "Krátky text nad nadpisom, veľký nadpis, úvod a dve tlačidlá."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "18360ab219d81960": {
+    "forms": [
+      "Krátky prísľub Vašim zákazníkom"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c648a601567ab0af": {
+    "forms": [
+      "Doručujeme na celé územie:"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "cfe94f087a3c5799": {
+    "forms": [
+      "%s: obrázok zatiaľ nie je k dispozícii"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c6975942cfb98b52": {
+    "forms": [
+      "Obrázok zatiaľ nie je k dispozícii"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "9a444e6b7e820732": {
+    "forms": [
+      "Všetky značky"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "edf59ea6f42ba4da": {
+    "forms": [
+      "Počet značiek dodávaných firemným zákazníkom: %1$s. %2$s. Otvorte značku a zobrazte jej produkty podľa oddelení."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d7fd1d324a1514fc": {
+    "forms": [
+      "Značky s najväčším počtom produktov"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "3fe83e015ddf3b83": {
+    "forms": [
+      "%s produkt",
+      "%s produkty",
+      "%s produktov"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "70c3b06e7e2a4e4f": {
+    "forms": [
+      "Značky podľa abecedy"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "807827786cf50703": {
+    "forms": [
+      "Skontrolujte položky vo Vašom košíku."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "64cae0ee0661bd5a": {
+    "forms": [
+      "Vaše údaje, doručenie a platba na jednej stránke. Ceny sú bez DPH; DPH sa uvádza samostatne v pokladni a dostupnosť doručenia aj konečná celková suma sú uvedené nižšie."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "5a05b89c1b4813ad": {
+    "forms": [
+      "Vaše údaje, doručenie a platba na jednej stránke. Daň z predaja sa vypočíta v pokladni a dostupnosť doručenia aj konečná celková suma sú uvedené nižšie."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "7803da9689c00835": {
+    "forms": [
+      "Vaše údaje, doručenie a platba na jednej stránke. Uvedené sú celkové ceny a dostupnosť doručenia aj konečná celková suma sú uvedené nižšie."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ad6291934909e6ee": {
+    "forms": [
+      "Vaše údaje, doručenie a platba na jednej stránke. Nižšie skontrolujte dostupnosť doručenia a konečnú celkovú sumu."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "aa2b3e5894275058": {
+    "forms": [
+      "Posledná aktualizácia %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "aec2d07384bb25da": {
+    "forms": [
+      "Posledných 90 dní"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "80fbb5981727e4bb": {
+    "forms": [
+      "Skladové zásoby"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "b51b20769960688b": {
+    "forms": [
+      "K dispozícii 100 alebo viac"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8abf771fdec1a9de": {
+    "forms": [
+      "Použiť filtre"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ede56c993b859179": {
+    "forms": [
+      "Vymazať všetky filtre"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "96eecabad475aceb": {
+    "forms": [
+      "Prezrite si náš sortiment: %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2d6852b095fa589d": {
+    "forms": [
+      ", od %s a ďalších značiek."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0c4d083f54676687": {
+    "forms": [
+      "Počet produktov pre firemných zákazníkov s cenou na vyžiadanie: %1$s. %2$s."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ff76a6730db11f92": {
+    "forms": [
+      "Vybavte svoju firmu produktmi z kategórie %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "853a93045073f4fe": {
+    "forms": [
+      "%s pre firemných zákazníkov"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "537d749a5e9bd374": {
+    "forms": [
+      "Vybrané kategórie"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "300c86dc0a8a5eec": {
+    "forms": [
+      "%1$s %2$s pre firemných zákazníkov. %3$s."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a00945780cb53eae": {
+    "forms": [
+      "Zobraziť ďalšie výsledky"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4ee6222553c002b1": {
+    "forms": [
+      "%1$s na %2$s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ebeead1fef0835a0": {
+    "forms": [
+      "Náš sortiment %1$s zahŕňa %2$s produktov pre firemných zákazníkov. Pri každom produkte sa uvádza online cena, ak je k dispozícii, inak označenie Cena na vyžiadanie. Pridajte produkty do zoznamu ponúk a odpovieme Vám s obchodnými cenami, dostupnosťou a dodacou lehotou; ak obchod stanovuje minimálnu objednávku, je uvedená pri každom produkte. %3$s, pričom cena doručenia sa uvádza v pokladni alebo vo Vašej ponuke."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d5ddc93066b72193": {
+    "forms": [
+      "Prehliadať všetky produkty"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2a99069588dd1e07": {
+    "forms": [
+      "Najnovšie prírastky"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a95c111927cd11bd": {
+    "forms": [
+      "Názov od A po Z"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4103a49253dddb5b": {
+    "forms": [
+      "Zobraziť výsledky"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c418fb8dab53ce7a": {
+    "forms": [
+      "Oddelenia pre túto značku"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "406df5ae0d7f9578": {
+    "forms": [
+      "Filtre"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "730bcbc49ed5f1ab": {
+    "forms": [
+      "Služby pre firmy"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "b93255482e019960": {
+    "forms": [
+      "Objaviť"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "1e899dff86f1f7d0": {
+    "forms": [
+      "Pripravené na objednanie"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a6c7b34e906c5d7f": {
+    "forms": [
+      "Online cena je k dispozícii"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "17f26f7f53906cb6": {
+    "forms": [
+      "Holandsko"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "28d312c3f5b411d9": {
+    "forms": [
+      "cena doručenia sa uvádza v pokladni alebo vo Vašej ponuke."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bb8b05bd45a816c1": {
+    "forms": [
+      "Cena"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "63076dae83c509b8": {
+    "forms": [
+      "Minimálna cena"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "afde3c23fafb0475": {
+    "forms": [
+      "Maximálna cena"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "b5af0c564c04df2e": {
+    "forms": [
+      "na filtrovanie podľa obchodnej ceny."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "03af4b73b5e178cf": {
+    "forms": [
+      "Stav"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c2f667a349d80fa5": {
+    "forms": [
+      "Nové"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "3dc0c279c5062650": {
+    "forms": [
+      "Novinky"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4f22460797c27626": {
+    "forms": [
+      "Posledných 30 dní"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d7b06a6da559fdeb": {
+    "forms": [
+      "Najlepšia zhoda"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bb28e76a041ed7b5": {
+    "forms": [
+      "Výsledky pre %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0324d2dc68907e1a": {
+    "forms": [
+      "%1$s produkt zodpovedá dopytu %2$s. Výsledky zúžte pomocou filtrov alebo sa nás opýtajte na čokoľvek, čo nemôžete nájsť.",
+      "%1$s produkty zodpovedajú dopytu %2$s. Výsledky zúžte pomocou filtrov alebo sa nás opýtajte na čokoľvek, čo nemôžete nájsť.",
+      "%1$s produktov zodpovedá dopytu %2$s. Výsledky zúžte pomocou filtrov alebo sa nás opýtajte na čokoľvek, čo nemôžete nájsť."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "140d6042cf73f430": {
+    "forms": [
+      "Odpovede o produktoch reprodukujú technické parametre výrobcu; odpovede o obchodných podmienkach reprodukujú naše zverejnené podmienky. Otázky ani odpovede iných zákazníkov nezverejňujeme."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4f85eac06fa7165d": {
+    "forms": [
+      "Z rovnakej kategórie na tejto stránke. Pred objednaním porovnajte technické parametre."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "5188c67dd64e7b34": {
+    "forms": [
+      "Ďalšie od %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ae0552b537a833c6": {
+    "forms": [
+      "Podrobnosti"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a891e4e1b115e509": {
+    "forms": [
+      "Videá"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "41e9cfc33f8d9e2d": {
+    "forms": [
+      "Záruka a vrátenie tovaru"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "dbc410fd9b805f2d": {
+    "forms": [
+      "Videá produktov"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "9470d81670a20bec": {
+    "forms": [
+      "Video: %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0c48fc54d1a53cc1": {
+    "forms": [
+      "Značka: %s · ďalšie od %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "60fb86e2e38b7095": {
+    "forms": [
+      "Zobraziť ďalšie podrobnosti o produkte"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c0a3847b901326a2": {
+    "forms": [
+      "Zákazníci, ktorí si objednali túto položku, si objednali aj"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "64bb58d923aaa87d": {
+    "forms": [
+      "Z našich vlastných objednávok: zobrazí sa, keď si oba produkty objedná aspoň päť rôznych zákazníkov."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e4dd91b5de56a3cb": {
+    "forms": [
+      "Ceny sa zobrazujú prihláseným firemným zákazníkom."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "685d02c9af7cb4f5": {
+    "forms": [
+      "Dokumenty výrobcu sa otvárajú tu a načítajú sa až pri otvorení."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "fb5af9ee085db7b5": {
+    "forms": [
+      "Obsah balenia pre toto číslo dielu."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  }
+}

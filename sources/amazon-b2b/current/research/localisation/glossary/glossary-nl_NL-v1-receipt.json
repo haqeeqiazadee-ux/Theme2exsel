@@ -1,0 +1,27 @@
+{
+ "locale": "nl_NL",
+ "style_version": "nl-NL-theme-1",
+ "termbase_sha256_prefix": "4e4f1dea558d7bd5",
+ "counts": {
+  "total": 74,
+  "auto_pass": 63,
+  "needs_review": 11,
+  "termbase_override": 0
+ },
+ "auto_pass_pct": 85.1,
+ "needs_review_pct": 14.9,
+ "disagreement_distribution": {
+  "0.0-0.1": 49,
+  "0.1-0.3": 9,
+  "0.3-0.5": 8,
+  "0.5-1.0": 8
+ },
+ "sources": {
+  "categories_distinct": 50,
+  "attr_names_distinct": 15,
+  "attr_values_distinct": 9
+ },
+ "csv_out": "research/localisation/glossary/glossary-nl_NL-v1.csv",
+ "elapsed_s": 92.3,
+ "generated_utc": "2026-09-25T14:18:43Z"
+}

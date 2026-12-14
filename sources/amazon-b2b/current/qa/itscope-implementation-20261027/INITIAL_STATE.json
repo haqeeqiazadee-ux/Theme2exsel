@@ -1,0 +1,19 @@
+{
+  "task_id": "CODEX-ITSCOPE-IMPL-20261027-01",
+  "agent": "codex",
+  "started_utc": "2026-10-27T15:08:07.350278+00:00",
+  "reuse": "extend_existing",
+  "source_plan_sha256": "150ff3db9f007786be5665a88ddefeb4537465f0f038c67638c5001feed78e1e",
+  "roots": {
+    "amazon": {
+      "path": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring",
+      "head": "f98794ef4ba13f3bb8d7812935175bd2e86a0e1b",
+      "status_before": " M config/s3_protected_file_hashes.json\n M docs/FUNNEL_ADMIN_CONTROLS.md\n M docs/PRODUCT_FUNNEL_PLAN.md\n M docs/ROADMAP_P2P_FUNNEL_FINAL_2026-10-05.md\n M reports/db_schema_map/DB_SCHEMA_MAP_LATEST.html\n M reports/db_schema_map/DB_SCHEMA_MAP_LATEST.xlsx\n M reports/qa/s3p_payment_readiness.json\n M roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-pricing-bridge.php\n M roadmap/phase2/amazon_own/theme2exsel/page-cart.php\n M roadmap/phase2/amazon_own/theme2exsel/page-checkout.php\n M scripts/oneshot/funnel_eligibility.py\n M scripts/oneshot/generate_s3p_payment_readiness.py\n M services/pod-engine/README.md\n M services/pod-engine/app.py\n M services/pod-engine/eushipments.py\n M services/pod-engine/tests/test_eushipments_poller.py\n M tests/fixtures/funnel_negative/cases.json\n M tests/test_build_product_funnel.py\n M tests/test_product_funnel_phase3.py\n M tests/test_s3p_payment_presentation.py\n?? docs/architecture/ITSCOPE_FMS_MEDIA360_IMPLEMENTATION_PLAN_2026-10-27.md\n?? output/\n?? prompts/execution/CLAUDE_FIVE_PROVIDER_LIVE_PROOF_20261026.md\n?? prompts/execution/FUNNEL_GAP_CLOSURE_AND_ASSERTION_RECONCILIATION_20261024.md\n?? qa/e5-pricing-codex-20261027/\n?? qa/envision-connect/\n?? qa/funnel-audit/\n?? qa/funnel-repair/\n?? qa/itscope-implementation-20261027/\n?? qa/itscope-strategy-claude-20261027/\n?? qa/itscope-strategy-revision2-20261027/\n?? qa/itscope-strategy-revision3-final-20261027/\n?? qa/platform-architecture/\n?? qa/prompt-validation/2026-10-24/\n?? qa/prompt-validation/2026-10-25/\n?? qa/prompt-validation/2026-10-27/\n?? qa/prompt-validation/funnel-audit-20261024/\n?? qa/prompt-validation/funnel-closure-20261024/\n?? qa/prompt-validation/spine-audit-20261024/\n?? reports/handover/SHEET_RESTORE_HANDOVER_2026-10-27.md\n?? reports/itscope_architecture_20261027/\n?? research/merchandising/\n?? research/prompts/Funnel-Disk-Implementation-Audit-20261024.md\n?? research/prompts/Spine-Disk-Implementation-Audit-20261024.md\n?? scripts/oneshot/e5_apply_canonicals.py\n?? scripts/oneshot/funnel_full_qa_scope_inventory.py\n?? scripts/oneshot/yousell_vat_setup.py\n?? services/pod-engine/.dockerignore\n?? services/pod-engine/Dockerfile\n?? services/pod-engine/config/envision-staged.yaml\n?? services/pod-engine/deployment_start.py\n?? services/pod-engine/railway.toml\n?? services/pod-engine/tests/test_carrier_contact_history.py\n?? services/pod-engine/tests/test_deployment_start.py\n?? tests/fixtures/payments/\n?? tests/test_funnel_full_qa_scope_inventory.py\n"
+    },
+    "fms": {
+      "path": "E:\\Scraper-app-verified_MIGRATED",
+      "head": "e251cdef5f973efd92a0279e0d5a69d053bbb28d",
+      "status_before": ""
+    }
+  }
+}

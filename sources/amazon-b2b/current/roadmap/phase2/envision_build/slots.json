@@ -1,0 +1,1562 @@
+{
+ "generated_utc": "2026-07-12T19:42:49.323753+00:00",
+ "task_id": "s5-envision-homepage-001",
+ "store": "envision-connect.com",
+ "market": "EU",
+ "currency": "EUR",
+ "vat_rate": 0.21,
+ "vat_note": "Stored Woo prices are treated VAT-inclusive; ex-VAT display is presentational (inc / 1.21).",
+ "bestsellers_source": "woo_new_arrivals_by_date (total_sales=0 store-wide -> no real sales to rank; 'Best sellers' claim withheld to avoid fabrication)",
+ "woo_pull": {
+  "pulled_at": "2026-07-12T19:38:40.265252+00:00",
+  "endpoint": "https://envision-connect.com/wp-json/wc/v3/products",
+  "requests_made": 23,
+  "products_pulled": 2000,
+  "categories_pulled": 201,
+  "store_total_products": 11800,
+  "write_calls": 0,
+  "method": "GET-only (read-only)",
+  "loaded_from_cache": true
+ },
+ "counts": {
+  "woo_products_pulled": 2000,
+  "woo_imaged_instock": 1287,
+  "it_department_cards": 8,
+  "beauty_department_cards": 4,
+  "new_strip": 20,
+  "deals": 20
+ },
+ "slots": {
+  "hero_finder": {
+   "kind": "eu_business_sourcing_finder",
+   "headline": "IT hardware at EU trade prices",
+   "subhead": "Ex-VAT business pricing across the whole catalogue — VAT invoices as standard."
+  },
+  "category_cards": [
+   {
+    "department": "Components",
+    "anchor": "#components",
+    "score": 312.0,
+    "score_components": {
+     "imaged_instock_count": 312,
+     "signal": "product_count (total_sales=0 store-wide)"
+    },
+    "tiles": [
+     {
+      "ean": "34BA75QE-B.AEU",
+      "asin": "",
+      "title": "LG Monitor 34BA75QE-BAEU  34BA75QE-BAEU Black",
+      "brand": "LG",
+      "department": "Components",
+      "department_anchor": "#components",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/06/642302d2211f59360b7f21a30464211fb3d5fccd.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     },
+     {
+      "ean": "32353-01-20G",
+      "asin": "",
+      "title": "Sapphire W7800 48GB Graphics Card (GPU)",
+      "brand": "Sapphire",
+      "department": "Components",
+      "department_anchor": "#components",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/07/2922553-radeon-pro-w7800-front-product.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     },
+     {
+      "ean": "32358-01-20G",
+      "asin": "",
+      "title": "Sapphire R9700 32GB Graphics Card (GPU)",
+      "brand": "Sapphire",
+      "department": "Components",
+      "department_anchor": "#components",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/06/611Ihpoq9L.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     },
+     {
+      "ean": "WDS500G4X0E",
+      "asin": "",
+      "title": "WD SSD 500GB M2 PCI-E SN7100 BLACK 2280 NVMe",
+      "brand": "WD",
+      "department": "Components",
+      "department_anchor": "#components",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/06/61uDl4amtnL.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     }
+    ]
+   },
+   {
+    "department": "Storage",
+    "anchor": "#storage",
+    "score": 270.0,
+    "score_components": {
+     "imaged_instock_count": 270,
+     "signal": "product_count (total_sales=0 store-wide)"
+    },
+    "tiles": [
+     {
+      "ean": "HAT5310-20T",
+      "asin": "",
+      "title": "Synology HAT5310 20TB Hard Drive (HDD)",
+      "brand": "Synology",
+      "department": "Storage",
+      "department_anchor": "#storage",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/06/71M3g-uJ-qL.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     },
+     {
+      "ean": "2305000-R",
+      "asin": "",
+      "title": "Microchip SFF8654 NVME SSD",
+      "brand": "Microchip",
+      "department": "Storage",
+      "department_anchor": "#storage",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/06/41IMbJ5wPL.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     },
+     {
+      "ean": "00-256555",
+      "asin": "",
+      "title": "Innovation IT SATA3 256GB M2 Internal SSD",
+      "brand": "Innovation",
+      "department": "Storage",
+      "department_anchor": "#storage",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/06/41jGkIxGWwL.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     },
+     {
+      "ean": "MG11ACA22TE",
+      "asin": "",
+      "title": "Toshiba SATA3 22TB Hard Drive (HDD)",
+      "brand": "Toshiba",
+      "department": "Storage",
+      "department_anchor": "#storage",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/06/41KpeJpNc6L.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     }
+    ]
+   },
+   {
+    "department": "Fragrance",
+    "anchor": "#fragrance",
+    "score": 200.0,
+    "score_components": {
+     "source": "qogita_staged_segment",
+     "category_pool": [
+      "Perfume & Cologne"
+     ]
+    },
+    "tiles": [
+     {
+      "ean": "6290171072836",
+      "asin": "",
+      "title": "Afnan 9am Dive Eau De Parfum 100ml Spray Unisex Fragrance",
+      "brand": "Afnan",
+      "department": "Fragrance",
+      "department_anchor": "#fragrance",
+      "image": "https://static.prod.qogita.com/files/images/variants/HHsuskHvbiyAF23tpANUy9.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "qogita_staged"
+     },
+     {
+      "ean": "8011003809219",
+      "asin": "",
+      "title": "Versace Eros Eau De Toilette 100ml For Men",
+      "brand": "Versace",
+      "department": "Fragrance",
+      "department_anchor": "#fragrance",
+      "image": "https://static.prod.qogita.com/files/images/variants/74G7RepgmNocQ7R3qY66kh.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "qogita_staged"
+     },
+     {
+      "ean": "8011003845132",
+      "asin": "",
+      "title": "Moschino Toy Boy Eau De Parfum 100ml Spray For Men",
+      "brand": "Moschino",
+      "department": "Fragrance",
+      "department_anchor": "#fragrance",
+      "image": "https://static.prod.qogita.com/files/images/variants/MHUYG5WuCoZUFVZUqcEfZ3.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "qogita_staged"
+     },
+     {
+      "ean": "3360372009436",
+      "asin": "",
+      "title": "Guy Laroche Drakkar Noir Eau De Toilette Spray 100ml",
+      "brand": "Guy Laroche",
+      "department": "Fragrance",
+      "department_anchor": "#fragrance",
+      "image": "https://static.prod.qogita.com/files/images/variants/dWYfmYhknFD3XKmPMUz4ny.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "qogita_staged"
+     }
+    ]
+   },
+   {
+    "department": "Beauty & Skincare",
+    "anchor": "#beauty-skincare",
+    "score": 150.0,
+    "score_components": {
+     "source": "qogita_staged_segment",
+     "category_pool": [
+      "Lotions & Moisturisers",
+      "Facial Cleansers",
+      "Anti-ageing Skin Care Kits"
+     ]
+    },
+    "tiles": [
+     {
+      "ean": "3264680015847",
+      "asin": "",
+      "title": "Nuxe Prodigieuse Boost Silk Cream For Normal To Dry Skin 40 Ml",
+      "brand": "NUXE",
+      "department": "Beauty & Skincare",
+      "department_anchor": "#beauty-skincare",
+      "image": "https://static.prod.qogita.com/files/images/variants/DcTUnV9fwsCBYXg6d2Adhq.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "qogita_staged"
+     },
+     {
+      "ean": "3504105034306",
+      "asin": "",
+      "title": "Mustela Bb Stelatopia Shower Oil 500 Ml For Extremely Dry And Atopic Skin",
+      "brand": "Mustela",
+      "department": "Beauty & Skincare",
+      "department_anchor": "#beauty-skincare",
+      "image": "https://static.prod.qogita.com/files/images/variants/JLmiY4JA8w3ZMcMLjB4SHY.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "qogita_staged"
+     },
+     {
+      "ean": "8015150250573",
+      "asin": "",
+      "title": "Collistar Intensive Firming Cream 400 Ml",
+      "brand": "Collistar",
+      "department": "Beauty & Skincare",
+      "department_anchor": "#beauty-skincare",
+      "image": "https://static.prod.qogita.com/files/images/variants/AspcN4QkUggBYjyRvGe7fu.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "qogita_staged"
+     },
+     {
+      "ean": "3540550009476",
+      "asin": "",
+      "title": "Filorga Global Repair Intensive Nutrirestorative Serum 30ml",
+      "brand": "Filorga",
+      "department": "Beauty & Skincare",
+      "department_anchor": "#beauty-skincare",
+      "image": "https://static.prod.qogita.com/files/images/variants/9tk6dbyZYuweYWdy6Ax3Bg.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "qogita_staged"
+     }
+    ]
+   },
+   {
+    "department": "Memory (RAM)",
+    "anchor": "#memory-ram",
+    "score": 139.0,
+    "score_components": {
+     "imaged_instock_count": 139,
+     "signal": "product_count (total_sales=0 store-wide)"
+    },
+    "tiles": [
+     {
+      "ean": "D4ES04-4G",
+      "asin": "",
+      "title": "SYNOLOGY 4GB DDR4 ECC SODIMM RAM",
+      "brand": "SYNOLOGY",
+      "department": "Memory (RAM)",
+      "department_anchor": "#memory-ram",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/06/71fpDlpnALL.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     },
+     {
+      "ean": "F4-3200C16D-32GIS",
+      "asin": "",
+      "title": "G.skill DDR4-RAM 32GB DDR4 PC3200 Memory Module (RAM)",
+      "brand": "G.skill",
+      "department": "Memory (RAM)",
+      "department_anchor": "#memory-ram",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/06/51WP9OTH8oL.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     },
+     {
+      "ean": "MTC8C1084S1SC48BA1",
+      "asin": "",
+      "title": "Micron PC4800 16GB DDR5 Memory Module (RAM)",
+      "brand": "Micron",
+      "department": "Memory (RAM)",
+      "department_anchor": "#memory-ram",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/07/micron-ddr5-ecc-sodimm-16GB-front-image.png",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     },
+     {
+      "ean": "AB120719",
+      "asin": "",
+      "title": "Dell 288-PIN 32GB DDR4 3200MHz Server Memory (ECC)",
+      "brand": "Dell",
+      "department": "Memory (RAM)",
+      "department_anchor": "#memory-ram",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/06/79590106_8756859261.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     }
+    ]
+   },
+   {
+    "department": "Hair Care",
+    "anchor": "#hair-care",
+    "score": 100.0,
+    "score_components": {
+     "source": "qogita_staged_segment",
+     "category_pool": [
+      "Shampoo",
+      "Conditioner",
+      "Hair Masks",
+      "Hair Styling Products"
+     ]
+    },
+    "tiles": [
+     {
+      "ean": "8032274061892",
+      "asin": "",
+      "title": "Milk Shake Silver Shine Shampoo 300ml Neutralizes Yellow Tones",
+      "brand": "Milk_Shake",
+      "department": "Hair Care",
+      "department_anchor": "#hair-care",
+      "image": "https://static.prod.qogita.com/files/images/variants/4ahcXcfhD2SK9ogyyjKund.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "qogita_staged"
+     },
+     {
+      "ean": "8432225114538",
+      "asin": "",
+      "title": "Revlon Professional Hydrating Micellar Shampoo Restart Hydration 1000ml",
+      "brand": "Revlon Professional",
+      "department": "Hair Care",
+      "department_anchor": "#hair-care",
+      "image": "https://static.prod.qogita.com/files/images/variants/jhWFKYBEFLHPRdKFo9WBq2.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "qogita_staged"
+     },
+     {
+      "ean": "4064666318264",
+      "asin": "",
+      "title": "Wella Professionals Fusion Intense Repair Conditioner 1000ml",
+      "brand": "Wella Professionals",
+      "department": "Hair Care",
+      "department_anchor": "#hair-care",
+      "image": "https://static.prod.qogita.com/files/images/variants/CcsubMPKxk7nj4ecnKr7xt.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "qogita_staged"
+     },
+     {
+      "ean": "8022297064949",
+      "asin": "",
+      "title": "Alfaparf Milano Semi Di Lino Diamond Illuminating Low Shampoo 1000ml Brightening Shampoo F",
+      "brand": "Alfaparf Milano",
+      "department": "Hair Care",
+      "department_anchor": "#hair-care",
+      "image": "https://static.prod.qogita.com/files/images/variants/PRd6JXHATDH6BM2cmnGfjj.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "qogita_staged"
+     }
+    ]
+   },
+   {
+    "department": "Networking",
+    "anchor": "#networking",
+    "score": 91.0,
+    "score_components": {
+     "imaged_instock_count": 91,
+     "signal": "product_count (total_sales=0 store-wide)"
+    },
+    "tiles": [
+     {
+      "ean": "EAP211-BRIDGE KIT",
+      "asin": "",
+      "title": "TP-Link EAP211-BRIDGE Wireless Access Point",
+      "brand": "TP-Link",
+      "department": "Networking",
+      "department_anchor": "#networking",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/07/51rWbFMsBL.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     },
+     {
+      "ean": "SG3452XMPP",
+      "asin": "",
+      "title": "TP-Link SG3452XMPP PoE Network Switch",
+      "brand": "TP-Link",
+      "department": "Networking",
+      "department_anchor": "#networking",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/07/31J3T-ptO8L.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     },
+     {
+      "ean": "USW-48-POE",
+      "asin": "",
+      "title": "Ubiquiti 48XTP PoE Network Switch",
+      "brand": "Ubiquiti",
+      "department": "Networking",
+      "department_anchor": "#networking",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/06/41BzrXLHK-L.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     },
+     {
+      "ean": "NWA50AXPRO-EU0102F",
+      "asin": "",
+      "title": "Zyxel WIFI6 PoE Wireless Access Point",
+      "brand": "Zyxel",
+      "department": "Networking",
+      "department_anchor": "#networking",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/07/41fSKXBL1bL.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     }
+    ]
+   },
+   {
+    "department": "Peripherals",
+    "anchor": "#peripherals",
+    "score": 89.0,
+    "score_components": {
+     "imaged_instock_count": 89,
+     "signal": "product_count (total_sales=0 store-wide)"
+    },
+    "tiles": [
+     {
+      "ean": "PN: 6-80-NL710-07A-1",
+      "asin": "",
+      "title": "NB MOBILE 1717 Tastatur beleuchtet in wei DE beleuchtete Tastatur (wei)",
+      "brand": "NB",
+      "department": "Peripherals",
+      "department_anchor": "#peripherals",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/07/terra-mobile-360-13r_1.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     },
+     {
+      "ean": "I350T4V2BLK-C",
+      "asin": "",
+      "title": "Intel I350-T4 Cable / Adapter",
+      "brand": "Intel",
+      "department": "Peripherals",
+      "department_anchor": "#peripherals",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/06/31AEuVq-McL.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     },
+     {
+      "ean": "S14I/KB DE",
+      "asin": "",
+      "title": "Tastatur Mobile 1432 Industry DE",
+      "brand": "Tastatur",
+      "department": "Peripherals",
+      "department_anchor": "#peripherals",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/07/81Nuzw-nkmL._AC_UF350350_QL80_-1.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     },
+     {
+      "ean": "MR.JW011.001",
+      "asin": "",
+      "title": "Acer X1528KI Cable / Adapter",
+      "brand": "Acer",
+      "department": "Peripherals",
+      "department_anchor": "#peripherals",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/06/78317962_3485768356.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     }
+    ]
+   },
+   {
+    "department": "Health & Personal Care",
+    "anchor": "#health-personal-care",
+    "score": 70.0,
+    "score_components": {
+     "source": "qogita_staged_segment",
+     "category_pool": [
+      "Vitamins & Supplements",
+      "Sunscreen"
+     ]
+    },
+    "tiles": [
+     {
+      "ean": "3264680007002",
+      "asin": "",
+      "title": "Nuxe Sun Delicious Sunscreen Spray Spf 30 150 Ml",
+      "brand": "NUXE",
+      "department": "Health & Personal Care",
+      "department_anchor": "#health-personal-care",
+      "image": "https://static.prod.qogita.com/files/images/variants/8GcUrHNjmXHuUwY5RKiSvC.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "qogita_staged"
+     },
+     {
+      "ean": "3337875695145",
+      "asin": "",
+      "title": "Vichy Capital Soleil Solar Protective Water Spf 50 Hydrating Spray For Sunbathing 200 Ml",
+      "brand": "Vichy",
+      "department": "Health & Personal Care",
+      "department_anchor": "#health-personal-care",
+      "image": "https://static.prod.qogita.com/files/images/variants/W7wLSkNXP7i5N5LnVXAmCv.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "qogita_staged"
+     },
+     {
+      "ean": "8015150262521",
+      "asin": "",
+      "title": "Collistar Sun Care Active Protection Milk Spray Ultrarapid Application Spf50 200 Ml",
+      "brand": "Collistar",
+      "department": "Health & Personal Care",
+      "department_anchor": "#health-personal-care",
+      "image": "https://static.prod.qogita.com/files/images/variants/VPcS2GjeQWdNmupqVUrj7o.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "qogita_staged"
+     },
+     {
+      "ean": "3337875761031",
+      "asin": "",
+      "title": "La Rocheposay Anthelios Age Correct Daily Care Spf 50 50ml",
+      "brand": "La Roche-Posay",
+      "department": "Health & Personal Care",
+      "department_anchor": "#health-personal-care",
+      "image": "https://static.prod.qogita.com/files/images/variants/SQrZkpnkXWhASJjUneomkC.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "qogita_staged"
+     }
+    ]
+   },
+   {
+    "department": "Printers & Consumables",
+    "anchor": "#printers-consumables",
+    "score": 62.0,
+    "score_components": {
+     "imaged_instock_count": 62,
+     "signal": "product_count (total_sales=0 store-wide)"
+    },
+    "tiles": [
+     {
+      "ean": "QL1100C",
+      "asin": "",
+      "title": "Brother QL-1100C Printer",
+      "brand": "Brother",
+      "department": "Printers & Consumables",
+      "department_anchor": "#printers-consumables",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/06/8e366f1ac08f25eb827926c421cf46bfff97d64c.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     },
+     {
+      "ean": "QL800",
+      "asin": "",
+      "title": "Brother QL-800 Printer",
+      "brand": "Brother",
+      "department": "Printers & Consumables",
+      "department_anchor": "#printers-consumables",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/06/691f3ce6ff127b0d9692aefbf358c0f1704bbad1.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     },
+     {
+      "ean": "QD2590-BKK1S",
+      "asin": "",
+      "title": "Datalogic QD2590S Scanner",
+      "brand": "Datalogic",
+      "department": "Printers & Consumables",
+      "department_anchor": "#printers-consumables",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/07/51W6usNHgyL.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     },
+     {
+      "ean": "3G651F#B19",
+      "asin": "",
+      "title": "HP 3002DN Laser Printer",
+      "brand": "HP",
+      "department": "Printers & Consumables",
+      "department_anchor": "#printers-consumables",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/06/95782071_7752581647.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     }
+    ]
+   },
+   {
+    "department": "Servers & Components",
+    "anchor": "#servers-components",
+    "score": 39.0,
+    "score_components": {
+     "imaged_instock_count": 39,
+     "signal": "product_count (total_sales=0 store-wide)"
+    },
+    "tiles": [
+     {
+      "ean": "TS-464EU-8G",
+      "asin": "",
+      "title": "QNAP TS-464EU Server",
+      "brand": "QNAP",
+      "department": "Servers & Components",
+      "department_anchor": "#servers-components",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/06/2817d489c401079270fe7381eb09d873a8649cf4-1-scaled.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     },
+     {
+      "ean": "WR9NT",
+      "asin": "",
+      "title": "Dell WR9NT 512MB RAID / Controller",
+      "brand": "Dell",
+      "department": "Servers & Components",
+      "department_anchor": "#servers-components",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/07/WR9NT_1000-1.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     },
+     {
+      "ean": "UD551",
+      "asin": "",
+      "title": "DELL HBA 4GB SINGLE PORT FC PCI-E",
+      "brand": "DELL",
+      "department": "Servers & Components",
+      "department_anchor": "#servers-components",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/07/QLE24601430.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     },
+     {
+      "ean": "T80X9",
+      "asin": "",
+      "title": "DELL HBA QLOGIC 2690 V2 16GB",
+      "brand": "DELL",
+      "department": "Servers & Components",
+      "department_anchor": "#servers-components",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/07/59253c9e-9e39-4981-aa85-60bfccbc9c67.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     }
+    ]
+   },
+   {
+    "department": "Computers",
+    "anchor": "#computers",
+    "score": 36.0,
+    "score_components": {
+     "imaged_instock_count": 36,
+     "signal": "product_count (total_sales=0 store-wide)"
+    },
+    "tiles": [
+     {
+      "ean": "BG035",
+      "asin": "",
+      "title": "GEH Midi Tower be quiet - Pure Base 500 wei",
+      "brand": "GEH",
+      "department": "Computers",
+      "department_anchor": "#computers",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/06/74341760_4012909628-1-scaled.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     },
+     {
+      "ean": "SM-X930NZAREUB",
+      "asin": "",
+      "title": "Samsung 256GB12GB 12GB Tablet",
+      "brand": "Samsung",
+      "department": "Computers",
+      "department_anchor": "#computers",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/06/1e851c5ed51452d792a4294796bf475bd9a389ed.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     },
+     {
+      "ean": "Q9U25A",
+      "asin": "",
+      "title": "HPE AP-MNT-W4 Tablet",
+      "brand": "HPE",
+      "department": "Computers",
+      "department_anchor": "#computers",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/07/71lg0sIfmuL.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     },
+     {
+      "ean": "AD3G8ET#ABD",
+      "asin": "",
+      "title": "HPI CULTRA5 Laptop",
+      "brand": "HPI",
+      "department": "Computers",
+      "department_anchor": "#computers",
+      "image": "https://envision-connect.com/wp-content/uploads/2026/06/610uawxWKDL.jpg",
+      "rank": 9999,
+      "unified_product_score": 0.0,
+      "source": "woo_live"
+     }
+    ]
+   }
+  ],
+  "bestsellers": [
+   {
+    "ean": "D4ES04-4G",
+    "asin": "",
+    "title": "SYNOLOGY 4GB DDR4 ECC SODIMM RAM",
+    "brand": "",
+    "department": "Memory (RAM)",
+    "department_anchor": "#memory-ram",
+    "image": "https://envision-connect.com/wp-content/uploads/2026/06/71fpDlpnALL.jpg",
+    "rank": 9999,
+    "price": {
+     "single_inc_vat": 256.19,
+     "single_label": "EUR 256.19",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "source": "woo_live_new"
+   },
+   {
+    "ean": "BC800Z",
+    "asin": "",
+    "title": "Synology BC800Z IT Hardware",
+    "brand": "",
+    "department": "Other IT Hardware",
+    "department_anchor": "#other-it-hardware",
+    "image": "https://envision-connect.com/wp-content/uploads/2026/06/31bhLUrwFSL.jpg",
+    "rank": 9999,
+    "price": {
+     "single_inc_vat": 451.58,
+     "single_label": "EUR 451.58",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "source": "woo_live_new"
+   },
+   {
+    "ean": "HAT5310-20T",
+    "asin": "",
+    "title": "Synology HAT5310 20TB Hard Drive (HDD)",
+    "brand": "",
+    "department": "Storage",
+    "department_anchor": "#storage",
+    "image": "https://envision-connect.com/wp-content/uploads/2026/06/71M3g-uJ-qL.jpg",
+    "rank": 9999,
+    "price": {
+     "single_inc_vat": 1038.88,
+     "single_label": "EUR 1,038.88",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "source": "woo_live_new"
+   },
+   {
+    "ean": "F4-3200C16D-32GIS",
+    "asin": "",
+    "title": "G.skill DDR4-RAM 32GB DDR4 PC3200 Memory Module (RAM)",
+    "brand": "",
+    "department": "Memory (RAM)",
+    "department_anchor": "#memory-ram",
+    "image": "https://envision-connect.com/wp-content/uploads/2026/06/51WP9OTH8oL.jpg",
+    "rank": 9999,
+    "price": {
+     "single_inc_vat": 192.5,
+     "single_label": "EUR 192.50",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "source": "woo_live_new"
+   },
+   {
+    "ean": "MTC8C1084S1SC48BA1",
+    "asin": "",
+    "title": "Micron PC4800 16GB DDR5 Memory Module (RAM)",
+    "brand": "",
+    "department": "Memory (RAM)",
+    "department_anchor": "#memory-ram",
+    "image": "https://envision-connect.com/wp-content/uploads/2026/07/micron-ddr5-ecc-sodimm-16GB-front-image.png",
+    "rank": 9999,
+    "price": {
+     "single_inc_vat": 227.48,
+     "single_label": "EUR 227.48",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "source": "woo_live_new"
+   },
+   {
+    "ean": "2305000-R",
+    "asin": "",
+    "title": "Microchip SFF8654 NVME SSD",
+    "brand": "",
+    "department": "Storage",
+    "department_anchor": "#storage",
+    "image": "https://envision-connect.com/wp-content/uploads/2026/06/41IMbJ5wPL.jpg",
+    "rank": 9999,
+    "price": {
+     "single_inc_vat": 66.99,
+     "single_label": "EUR 66.99",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "source": "woo_live_new"
+   },
+   {
+    "ean": "27G610A-B.AEUQ",
+    "asin": "",
+    "title": "LG Electronics 27G610A-B Monitor",
+    "brand": "",
+    "department": "Monitors & Displays",
+    "department_anchor": "#monitors-displays",
+    "image": "https://envision-connect.com/wp-content/uploads/2026/06/f0962c13833ded4ee9e42cc17ba43afb0bd39833.jpg",
+    "rank": 9999,
+    "price": {
+     "single_inc_vat": 163.9,
+     "single_label": "EUR 163.90",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "source": "woo_live_new"
+   },
+   {
+    "ean": "TS-464EU-8G",
+    "asin": "",
+    "title": "QNAP TS-464EU Server",
+    "brand": "",
+    "department": "Servers & Components",
+    "department_anchor": "#servers-components",
+    "image": "https://envision-connect.com/wp-content/uploads/2026/06/2817d489c401079270fe7381eb09d873a8649cf4-1-scaled.jpg",
+    "rank": 9999,
+    "price": {
+     "single_inc_vat": 896.79,
+     "single_label": "EUR 896.79",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "source": "woo_live_new"
+   },
+   {
+    "ean": "BG035",
+    "asin": "",
+    "title": "GEH Midi Tower be quiet - Pure Base 500 wei",
+    "brand": "",
+    "department": "Computers",
+    "department_anchor": "#computers",
+    "image": "https://envision-connect.com/wp-content/uploads/2026/06/74341760_4012909628-1-scaled.jpg",
+    "rank": 9999,
+    "price": {
+     "single_inc_vat": 64.9,
+     "single_label": "EUR 64.90",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "source": "woo_live_new"
+   },
+   {
+    "ean": "PN: 6-80-NL710-07A-1",
+    "asin": "",
+    "title": "NB MOBILE 1717 Tastatur beleuchtet in wei DE beleuchtete Tastatur (wei)",
+    "brand": "",
+    "department": "Peripherals",
+    "department_anchor": "#peripherals",
+    "image": "https://envision-connect.com/wp-content/uploads/2026/07/terra-mobile-360-13r_1.jpg",
+    "rank": 9999,
+    "price": {
+     "single_inc_vat": 31.9,
+     "single_label": "EUR 31.90",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "source": "woo_live_new"
+   },
+   {
+    "ean": "34BA75QE-B.AEU",
+    "asin": "",
+    "title": "LG Monitor 34BA75QE-BAEU  34BA75QE-BAEU Black",
+    "brand": "",
+    "department": "Components",
+    "department_anchor": "#components",
+    "image": "https://envision-connect.com/wp-content/uploads/2026/06/642302d2211f59360b7f21a30464211fb3d5fccd.jpg",
+    "rank": 9999,
+    "price": {
+     "single_inc_vat": 417.89,
+     "single_label": "EUR 417.89",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "source": "woo_live_new"
+   },
+   {
+    "ean": "00-256555",
+    "asin": "",
+    "title": "Innovation IT SATA3 256GB M2 Internal SSD",
+    "brand": "",
+    "department": "Storage",
+    "department_anchor": "#storage",
+    "image": "https://envision-connect.com/wp-content/uploads/2026/06/41jGkIxGWwL.jpg",
+    "rank": 9999,
+    "price": {
+     "single_inc_vat": 30.25,
+     "single_label": "EUR 30.25",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "source": "woo_live_new"
+   },
+   {
+    "ean": "32353-01-20G",
+    "asin": "",
+    "title": "Sapphire W7800 48GB Graphics Card (GPU)",
+    "brand": "",
+    "department": "Components",
+    "department_anchor": "#components",
+    "image": "https://envision-connect.com/wp-content/uploads/2026/07/2922553-radeon-pro-w7800-front-product.jpg",
+    "rank": 9999,
+    "price": {
+     "single_inc_vat": 1954.59,
+     "single_label": "EUR 1,954.59",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "source": "woo_live_new"
+   },
+   {
+    "ean": "32358-01-20G",
+    "asin": "",
+    "title": "Sapphire R9700 32GB Graphics Card (GPU)",
+    "brand": "",
+    "department": "Components",
+    "department_anchor": "#components",
+    "image": "https://envision-connect.com/wp-content/uploads/2026/06/611Ihpoq9L.jpg",
+    "rank": 9999,
+    "price": {
+     "single_inc_vat": 1471.69,
+     "single_label": "EUR 1,471.69",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "source": "woo_live_new"
+   },
+   {
+    "ean": "I350T4V2BLK-C",
+    "asin": "",
+    "title": "Intel I350-T4 Cable / Adapter",
+    "brand": "",
+    "department": "Peripherals",
+    "department_anchor": "#peripherals",
+    "image": "https://envision-connect.com/wp-content/uploads/2026/06/31AEuVq-McL.jpg",
+    "rank": 9999,
+    "price": {
+     "single_inc_vat": 122.1,
+     "single_label": "EUR 122.10",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "source": "woo_live_new"
+   },
+   {
+    "ean": "S14I/KB DE",
+    "asin": "",
+    "title": "Tastatur Mobile 1432 Industry DE",
+    "brand": "",
+    "department": "Peripherals",
+    "department_anchor": "#peripherals",
+    "image": "https://envision-connect.com/wp-content/uploads/2026/07/81Nuzw-nkmL._AC_UF350350_QL80_-1.jpg",
+    "rank": 9999,
+    "price": {
+     "single_inc_vat": 75.9,
+     "single_label": "EUR 75.90",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "source": "woo_live_new"
+   },
+   {
+    "ean": "SP-UTM-11721",
+    "asin": "",
+    "title": "Securepoint RC200 IT Hardware",
+    "brand": "",
+    "department": "Other IT Hardware",
+    "department_anchor": "#other-it-hardware",
+    "image": "https://envision-connect.com/wp-content/uploads/2026/07/item212062110000.jpg",
+    "rank": 9999,
+    "price": {
+     "single_inc_vat": 153.89,
+     "single_label": "EUR 153.89",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "source": "woo_live_new"
+   },
+   {
+    "ean": "WDS500G4X0E",
+    "asin": "",
+    "title": "WD SSD 500GB M2 PCI-E SN7100 BLACK 2280 NVMe",
+    "brand": "",
+    "department": "Components",
+    "department_anchor": "#components",
+    "image": "https://envision-connect.com/wp-content/uploads/2026/06/61uDl4amtnL.jpg",
+    "rank": 9999,
+    "price": {
+     "single_inc_vat": 143.29,
+     "single_label": "EUR 143.29",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "source": "woo_live_new"
+   },
+   {
+    "ean": "UVC-G6-TURRET-W",
+    "asin": "",
+    "title": "Ubiquiti 8MPPOEAISMARTDETECTIONIP66 IT Hardware",
+    "brand": "",
+    "department": "Other IT Hardware",
+    "department_anchor": "#other-it-hardware",
+    "image": "https://envision-connect.com/wp-content/uploads/2026/06/41E8p6j5NL.jpg",
+    "rank": 9999,
+    "price": {
+     "single_inc_vat": 194.59,
+     "single_label": "EUR 194.59",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "source": "woo_live_new"
+   },
+   {
+    "ean": "920-008676",
+    "asin": "",
+    "title": "Logitech Desktop MK540 Advanced WL FR blacknoir",
+    "brand": "",
+    "department": "Components",
+    "department_anchor": "#components",
+    "image": "https://envision-connect.com/wp-content/uploads/2026/06/71SbEnxKpnL.jpg",
+    "rank": 9999,
+    "price": {
+     "single_inc_vat": 58.19,
+     "single_label": "EUR 58.19",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "source": "woo_live_new"
+   }
+  ],
+  "trade_strip": {
+   "kind": "trade_tier_explainer",
+   "headline": "Open a business account",
+   "points": [
+    "Verify your EU business once — pricing shown ex VAT for B2B decisions",
+    "VAT invoices as standard on every order",
+    "EU-wide dispatch, thousands of IT lines in stock"
+   ],
+   "cta": "Apply for a business account",
+   "cta_anchor": "#trade-account"
+  },
+  "sourcing_module": {
+   "kind": "sourcing_request",
+   "headline": "Can’t find a part? Send us the code.",
+   "subhead": "Paste an EAN or a product link and our EU sourcing desk quotes against your current supplier.",
+   "cta": "Request a quote",
+   "cta_anchor": "#sourcing-request"
+  },
+  "deals_carousel": [
+   {
+    "ean": "3349668566372",
+    "asin": "",
+    "title": "Paco Rabanne 1 Million Men Eau De Toilette Spray 200ml",
+    "brand": "Paco Rabanne",
+    "department": "Fragrance",
+    "department_anchor": "#fragrance",
+    "image": "https://static.prod.qogita.com/files/images/variants/ayPo9MRtFhrj8DMaf6QfLB.jpg",
+    "price": {
+     "single_inc_vat": 104.17,
+     "single_label": "EUR 104.17",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "benchmark_price": 109.65,
+    "benchmark_source": "amazon_it",
+    "undercut_pct": 0.05,
+    "saving_abs": 5.48,
+    "source": "qogita_whatif_clean"
+   },
+   {
+    "ean": "8011003813858",
+    "asin": "",
+    "title": "Versace Eros Eau De Toilette Spray 200ml For Men",
+    "brand": "Versace",
+    "department": "Fragrance",
+    "department_anchor": "#fragrance",
+    "image": "https://static.prod.qogita.com/files/images/variants/UkGq7EJaADDBzazE5VFeXA.jpg",
+    "price": {
+     "single_inc_vat": 84.51,
+     "single_label": "EUR 84.51",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "benchmark_price": 88.96,
+    "benchmark_source": "amazon_it",
+    "undercut_pct": 0.05,
+    "saving_abs": 4.45,
+    "source": "qogita_whatif_clean"
+   },
+   {
+    "ean": "8435415017206",
+    "asin": "",
+    "title": "Jean Paul Gaultier Le Beau Eau De Toilette Spray 125ml",
+    "brand": "Jean Paul Gaultier",
+    "department": "Fragrance",
+    "department_anchor": "#fragrance",
+    "image": "https://static.prod.qogita.com/files/images/variants/UanMpmhCJmTCwrcnkBDbYe.jpg",
+    "price": {
+     "single_inc_vat": 80.66,
+     "single_label": "EUR 80.66",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "benchmark_price": 84.9,
+    "benchmark_source": "amazon_it",
+    "undercut_pct": 0.0499,
+    "saving_abs": 4.24,
+    "source": "qogita_whatif_clean"
+   },
+   {
+    "ean": "0667820013025",
+    "asin": "",
+    "title": "Toppik Hair Building Fibers Dark Brown 55g194oz",
+    "brand": "Toppik",
+    "department": "Hair Care",
+    "department_anchor": "#hair-care",
+    "image": "https://static.prod.qogita.com/files/images/variants/c1b79cffa1a5fa8aab226414b9e4a063.jpg",
+    "price": {
+     "single_inc_vat": 79.7,
+     "single_label": "EUR 79.70",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "benchmark_price": 83.9,
+    "benchmark_source": "amazon_it",
+    "undercut_pct": 0.0501,
+    "saving_abs": 4.2,
+    "source": "qogita_whatif_clean"
+   },
+   {
+    "ean": "8435415012669",
+    "asin": "",
+    "title": "Jean Paul Gaultier Le Male Eau De Toilette Spray 125ml",
+    "brand": "Jean-Paul Gaultier",
+    "department": "Fragrance",
+    "department_anchor": "#fragrance",
+    "image": "https://static.prod.qogita.com/files/images/variants/LPuD8C9SYfugfrGTiaQsCx.jpg",
+    "price": {
+     "single_inc_vat": 74.57,
+     "single_label": "EUR 74.57",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "benchmark_price": 78.49,
+    "benchmark_source": "amazon_it",
+    "undercut_pct": 0.0499,
+    "saving_abs": 3.92,
+    "source": "qogita_whatif_clean"
+   },
+   {
+    "ean": "8411061026250",
+    "asin": "",
+    "title": "Carolina Herrera Good Girl Eau De Parfum Spray 50ml",
+    "brand": "Carolina Herrera",
+    "department": "Fragrance",
+    "department_anchor": "#fragrance",
+    "image": "https://static.prod.qogita.com/files/images/variants/dpJCcTPhSFKWBxBXwzBo9W.jpg",
+    "price": {
+     "single_inc_vat": 73.3,
+     "single_label": "EUR 73.30",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "benchmark_price": 77.16,
+    "benchmark_source": "amazon_it",
+    "undercut_pct": 0.05,
+    "saving_abs": 3.86,
+    "source": "qogita_whatif_clean"
+   },
+   {
+    "ean": "3614273955546",
+    "asin": "",
+    "title": "Armani Acqua Di Gi Eau De Toilette Refillable 100ml",
+    "brand": "Giorgio Armani",
+    "department": "Fragrance",
+    "department_anchor": "#fragrance",
+    "image": "https://static.prod.qogita.com/files/images/variants/eFiKxpTkzkmbLQCQtduVrr.jpg",
+    "price": {
+     "single_inc_vat": 68.3,
+     "single_label": "EUR 68.30",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "benchmark_price": 71.89,
+    "benchmark_source": "amazon_es",
+    "undercut_pct": 0.0499,
+    "saving_abs": 3.59,
+    "source": "qogita_whatif_clean"
+   },
+   {
+    "ean": "8032472021575",
+    "asin": "",
+    "title": "ABOCA SPA Agricultural Company METARECOD 40 Bust.100G Granules",
+    "brand": "Aboca",
+    "department": "Health & Personal Care",
+    "department_anchor": "#health-personal-care",
+    "image": "https://static.prod.qogita.com/files/images/variants/Tid5ax5aoYgSd9HrvGZR2x.jpg",
+    "price": {
+     "single_inc_vat": 68.31,
+     "single_label": "EUR 68.31",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "benchmark_price": 71.9,
+    "benchmark_source": "amazon_it",
+    "undercut_pct": 0.0499,
+    "saving_abs": 3.59,
+    "source": "qogita_whatif_clean"
+   },
+   {
+    "ean": "3770000002775",
+    "asin": "",
+    "title": "Juliette Has A Gun Not A Perfume Eau De Parfum 100ml",
+    "brand": "Juliette has a gun",
+    "department": "Fragrance",
+    "department_anchor": "#fragrance",
+    "image": "https://static.prod.qogita.com/files/images/variants/JQ3QweGRTmTKwqqCCDP3mL.jpg",
+    "price": {
+     "single_inc_vat": 65.45,
+     "single_label": "EUR 65.45",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "benchmark_price": 68.9,
+    "benchmark_source": "amazon_it",
+    "undercut_pct": 0.0501,
+    "saving_abs": 3.45,
+    "source": "qogita_whatif_clean"
+   },
+   {
+    "ean": "8420282012225",
+    "asin": "",
+    "title": "Salerm Cosmetics 21 Silk Protein Leavein Conditioner 1000ml",
+    "brand": "Salerm",
+    "department": "Hair Care",
+    "department_anchor": "#hair-care",
+    "image": "https://static.prod.qogita.com/files/images/variants/nyuiqg2UxP5iAQEAnJcYiH.jpg",
+    "price": {
+     "single_inc_vat": 61.73,
+     "single_label": "EUR 61.73",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "benchmark_price": 64.98,
+    "benchmark_source": "amazon_es",
+    "undercut_pct": 0.05,
+    "saving_abs": 3.25,
+    "source": "qogita_whatif_clean"
+   },
+   {
+    "ean": "8429420236912",
+    "asin": "",
+    "title": "Isdin Isdinceutics Retinal Intense Serum 50ml",
+    "brand": "ISDIN",
+    "department": "Beauty & Skincare",
+    "department_anchor": "#beauty-skincare",
+    "image": "https://static.prod.qogita.com/files/images/variants/bayiEnvdepBPPuDg6fh3cU.jpg",
+    "price": {
+     "single_inc_vat": 60.24,
+     "single_label": "EUR 60.24",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "benchmark_price": 63.41,
+    "benchmark_source": "amazon_it",
+    "undercut_pct": 0.05,
+    "saving_abs": 3.17,
+    "source": "qogita_whatif_clean"
+   },
+   {
+    "ean": "6294015131017",
+    "asin": "",
+    "title": "Armaf Club De Nuit Intense Man Pure Parfum 150ml",
+    "brand": "Armaf",
+    "department": "Fragrance",
+    "department_anchor": "#fragrance",
+    "image": "https://static.prod.qogita.com/files/images/variants/2WPmg94CdnW7qXqpuFBFTh.jpg",
+    "price": {
+     "single_inc_vat": 50.06,
+     "single_label": "EUR 50.06",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "benchmark_price": 52.69,
+    "benchmark_source": "amazon_it",
+    "undercut_pct": 0.0499,
+    "saving_abs": 2.63,
+    "source": "qogita_whatif_clean"
+   },
+   {
+    "ean": "8011003845132",
+    "asin": "",
+    "title": "Moschino Toy Boy Eau De Parfum 100ml Spray For Men",
+    "brand": "Moschino",
+    "department": "Fragrance",
+    "department_anchor": "#fragrance",
+    "image": "https://static.prod.qogita.com/files/images/variants/MHUYG5WuCoZUFVZUqcEfZ3.jpg",
+    "price": {
+     "single_inc_vat": 47.69,
+     "single_label": "EUR 47.69",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "benchmark_price": 50.2,
+    "benchmark_source": "amazon_it",
+    "undercut_pct": 0.05,
+    "saving_abs": 2.51,
+    "source": "qogita_whatif_clean"
+   },
+   {
+    "ean": "0667820012028",
+    "asin": "",
+    "title": "Toppik Hair Building Fibers Powder Dark Brown 27.5g",
+    "brand": "Toppik",
+    "department": "Hair Care",
+    "department_anchor": "#hair-care",
+    "image": "https://static.prod.qogita.com/files/images/variants/7xcoKAgi8av3ZtXVGs4u6t.jpg",
+    "price": {
+     "single_inc_vat": 45.16,
+     "single_label": "EUR 45.16",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "benchmark_price": 47.54,
+    "benchmark_source": "amazon_it",
+    "undercut_pct": 0.0501,
+    "saving_abs": 2.38,
+    "source": "qogita_whatif_clean"
+   },
+   {
+    "ean": "3701436909031",
+    "asin": "",
+    "title": "Lierac Lift Integral Firming Face Serum 30ml",
+    "brand": "Lierac",
+    "department": "Beauty & Skincare",
+    "department_anchor": "#beauty-skincare",
+    "image": "https://static.prod.qogita.com/files/images/variants/C7ZVCuKJenVE2nE8gdrsCE.jpg",
+    "price": {
+     "single_inc_vat": 42.81,
+     "single_label": "EUR 42.81",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "benchmark_price": 45.06,
+    "benchmark_source": "amazon_it",
+    "undercut_pct": 0.0499,
+    "saving_abs": 2.25,
+    "source": "qogita_whatif_clean"
+   },
+   {
+    "ean": "8700216747967",
+    "asin": "",
+    "title": "Dash 110 Scoops Washing Liquid 495l By Dash",
+    "brand": "Dash",
+    "department": "Health & Personal Care",
+    "department_anchor": "#health-personal-care",
+    "image": "https://static.prod.qogita.com/files/images/variants/RYZGMqrZ8CeTBQ4VUVkQ4b.jpg",
+    "price": {
+     "single_inc_vat": 41.71,
+     "single_label": "EUR 41.71",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "benchmark_price": 43.91,
+    "benchmark_source": "amazon_it",
+    "undercut_pct": 0.0501,
+    "saving_abs": 2.2,
+    "source": "qogita_whatif_clean"
+   },
+   {
+    "ean": "4064666599526",
+    "asin": "",
+    "title": "Wella Professionals Ultimate Repair Mask 500ml Intensive Mask For Damaged Hair",
+    "brand": "Wella Professionals",
+    "department": "Hair Care",
+    "department_anchor": "#hair-care",
+    "image": "https://static.prod.qogita.com/files/images/variants/4fvjmxoJibUEqMcbXDp88P.jpg",
+    "price": {
+     "single_inc_vat": 40.14,
+     "single_label": "EUR 40.14",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "benchmark_price": 42.25,
+    "benchmark_source": "amazon_es",
+    "undercut_pct": 0.0499,
+    "saving_abs": 2.11,
+    "source": "qogita_whatif_clean"
+   },
+   {
+    "ean": "3264680026089",
+    "asin": "",
+    "title": "Nuxe Merveillance Lift Lifting Cream For Combination Skin 50ml",
+    "brand": "NUXE",
+    "department": "Beauty & Skincare",
+    "department_anchor": "#beauty-skincare",
+    "image": "https://static.prod.qogita.com/files/images/variants/iN6jf5VaKoetP4Z5dxPJGM.jpg",
+    "price": {
+     "single_inc_vat": 36.36,
+     "single_label": "EUR 36.36",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "benchmark_price": 38.27,
+    "benchmark_source": "amazon_it",
+    "undercut_pct": 0.0499,
+    "saving_abs": 1.91,
+    "source": "qogita_whatif_clean"
+   },
+   {
+    "ean": "3264680036880",
+    "asin": "",
+    "title": "Nuxe Nuxuriance Ultra Global Antiaging Cream 50 Ml",
+    "brand": "NUXE",
+    "department": "Beauty & Skincare",
+    "department_anchor": "#beauty-skincare",
+    "image": "https://static.prod.qogita.com/files/images/variants/ejy3JbwwEwg62QGk8HkuLo.jpg",
+    "price": {
+     "single_inc_vat": 35.93,
+     "single_label": "EUR 35.93",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "benchmark_price": 37.82,
+    "benchmark_source": "amazon_es",
+    "undercut_pct": 0.05,
+    "saving_abs": 1.89,
+    "source": "qogita_whatif_clean"
+   },
+   {
+    "ean": "4005900991058",
+    "asin": "",
+    "title": "Eucerin Hyaluronfiller X3 Effect Night Cream Refill 50ml",
+    "brand": "Eucerin",
+    "department": "Beauty & Skincare",
+    "department_anchor": "#beauty-skincare",
+    "image": "https://static.prod.qogita.com/files/images/variants/8hjAgZbqncBER82pzzHGih.jpg",
+    "price": {
+     "single_inc_vat": 26.22,
+     "single_label": "EUR 26.22",
+     "unit_inc_vat": null,
+     "moq_qty": null,
+     "moq_label": null
+    },
+    "benchmark_price": 27.6,
+    "benchmark_source": "amazon_es",
+    "undercut_pct": 0.05,
+    "saving_abs": 1.38,
+    "source": "qogita_whatif_clean"
+   }
+  ]
+ }
+}

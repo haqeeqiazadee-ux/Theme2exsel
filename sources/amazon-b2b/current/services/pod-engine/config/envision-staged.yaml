@@ -1,0 +1,197 @@
+# Envision staged engine: founder approved activation on 2026-10-26.
+# POD remains disabled until the documented technical readiness gates pass.
+# Existing RO/RON pilot economics are retained, not approved for Envision EUR sales.
+# No demo SKU is admitted. Account hub ID verified; receiving instructions pending.
+market: RO
+currency: RON
+carrier:
+  ready: false
+  contact_history_enabled: false
+  contracted_services: []
+  event_feed_required: true
+  remittance_sla_days: null
+verification:
+  required: true
+  ready: false
+pi:
+  p_hat: 0.25
+  pi_source: assumed
+lambda:
+  lambda_0: 8.0
+  daily_subsidy_cap_minor: 4538
+priors:
+  u_d: 0.0
+  u_d_when_built: 0.1
+  s_d: 0.05
+  c_reschedule: 3.0
+  c_msg: 0.1
+  u_c: 0.0
+  u_c_when_built: 0.15
+  q_c: 0.2
+  c_friction: 0.1
+  r_recover: 0.0
+  r_recover_when_built: 0.15
+  c_link: 0.1
+  delta_L: 0.0
+  s_show: 0.6
+  rho_show: 0.5
+  s_confirm: 0.55
+  rho_confirm: 0.5
+  rho_hide: 0.5
+  deposit:
+    enabled: false
+    phi: 0.0
+    amount: 40.0
+    q_dep: 0.35
+    u_dep: 0.25
+    c_refund: 1.5
+    c_dep_ops: 0.8
+    r_recover_dep: 0.1
+experiments:
+  assignment_secret: CHANGE-ME-PRODUCTION-SECRET
+  holdout_share: 0.05
+  holdout_share_catchup: 0.08
+  holdout_share_ceiling: 0.1
+  holdout_n_min_cumulative: 1000
+  epsilon: 0.05
+  exploration_max_order_minor: 20000
+  exploration_max_per_cluster_per_epoch: 1
+  exploration_budget_minor_per_month: 200000
+  exploration_tail_p_hat: 0.6
+carrier_rate_card:
+  source: CP_ENVISION-CONNECT exSlovakia 31-07-2026, sheet 'RO, BG, GR'
+  currency: EUR
+  offer_valid_days: 60
+  vat_excluded: true
+  selected: cargus
+  couriers:
+    cargus:
+      courier_id: 832
+      forward_eur_by_kg:
+        1: 2.57
+        2: 2.86
+        3: 3.15
+        4: 3.53
+        5: 3.82
+      cod_min_charge_eur: 0.45
+      cod_percent: 0.0
+      cod_by_card_eur: 0.0
+      return_discount: 0.25
+      fuel_surcharge: 0.0
+      volumetric_divisor: 6000
+      max_cod_local: 5000
+    sameday_ro:
+      courier_id: 17
+      forward_eur_by_kg:
+        1: 2.7
+        2: 2.99
+        3: 3.43
+        4: 3.87
+        5: 4.31
+      cod_min_charge_eur: 0.43
+      cod_percent: 0.0
+      cod_by_card_eur: 0.0
+      return_discount: 0.45
+      fuel_surcharge: 0.0
+      volumetric_divisor: 5000
+      max_cod_local: 5000
+    fan_courier:
+      courier_id: 17
+      forward_eur_by_kg:
+        1: 2.68
+        2: 2.97
+        3: 3.26
+        4: 3.55
+        5: 3.84
+      cod_min_charge_eur: 0.32
+      cod_percent: 0.0
+      cod_by_card_eur: 0.009
+      return_discount: 0.0
+      fuel_surcharge: 0.0
+      volumetric_divisor: 6000
+      max_cod_local: 5000
+  cod_fee_waived_on_failure: true
+  cod_declared_in_local_currency: true
+fx:
+  eur_ron: 5.25
+  as_of: '2026-07-28'
+  source: 'mid-market reference (~5.24-5.25). PROVISIONAL: replace with the effective
+    realised rate from the euShipments remittance terms and/or the bank''s conversion
+    rate before go-live.'
+economics:
+  margin_rate: 0.3
+  r_base_return_rate: 0.06
+  c_return_stack: 25.0
+  c_forward: 13.49
+  c_collect: 2.36
+  c_attempts: 6.0
+  c_cs_accept: 2.0
+  c_cs_fail: 12.0
+  chargeback_e: 0.5
+  c_fx: 0.0
+  float_cost: 0.8
+  c_return: 10.12
+  writedown_rate: 0.12
+  c_unattributed_share: 0.5
+  stockout_cost: 0.0
+pod:
+  enabled: false
+  countries:
+  - RO
+  max_cod_contract_minor: 500000
+  max_order_minor: 40000
+  max_units: 2
+  max_open_orders_per_identity: 1
+  catalogue_skus: []
+  sku_inflight_caps: {}
+  cap_tiers:
+  - T0
+  - T1
+  - T2
+  fee:
+    label: 9.90 RON
+    free_below_minor: 15000
+    bands:
+    - upto_minor: 40000
+      amount_minor: 990
+lane_state_default: pilot
+lanes:
+  ro:
+    state: pilot
+guardrails:
+  dispute_ratio_threshold: 0.0075
+  max_assignments_per_cluster_epoch: 3
+  min_anchor_coverage: 0.8
+checkout:
+  denomination_step_minor: 500
+  denomination_enabled: true
+  ranking_randomization_share: 0.05
+  surcharge_forbidden_classes:
+  - card
+  - wallet
+  - a2a
+  messaging_domain: shop.exsel.ai
+  verify_lookup_path: /verify-message
+logistics:
+  direct_to_nl: false
+  inbound_via_hub_required: true
+  preferred_hub_country: SK
+  preferred_hub_city: Senec
+  warehouse_id: 17
+  warehouse_id_source: https://clients2.inout.bg/cabinet/requests
+  client_id: 3713
+  published_address:
+    street: Diaľničná cesta 2
+    address_2: Prologis Gate 1, building DC2, ramps 22-24
+    postal_code: "90301"
+    city: Senec
+    country: SK
+    source: https://sk.linkedin.com/company/eushipments-slovakia
+  hub_city_source: https://eushipments.com/countries/slovakia
+  optional_hub_countries:
+  - HR
+  - BG
+  - RO
+  - IT
+  - ES
+  hub_address_confirmed: false

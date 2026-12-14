@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0",
+  "verdict_id": "NL-LOC-M2-QA-20260925",
+  "date": "2026-09-25",
+  "authority": "codex",
+  "batch_verdict": "FAIL",
+  "severity_counts": {
+    "critical": 0,
+    "high": 4,
+    "medium": 6,
+    "info": 1
+  },
+  "scope": {
+    "card": ".control-room/cards/NL-LOC-M2-QA-20260925-codex-prompt.md",
+    "polylang_decision": "Polylang Pro will be purchased; fallback architecture retired",
+    "polylang_evidence_root": "staging/polylang-spike/results/",
+    "glossary": "research/localisation/glossary/glossary-nl_NL-v1.csv",
+    "glossary_rows": 74,
+    "git_touched": false,
+    "code_fixed": false,
+    "credential_files_opened": false,
+    "pod_called": false,
+    "icecat_called": false,
+    "exsel_php_bin": "C:\\Users\\PC\\AppData\\Local\\Microsoft\\WinGet\\Packages\\PHP.PHP.8.3_Microsoft.Winget.Source_8wekyb3d8bbwe\\php.exe"
+  },
+  "slices": [
+    {"id": "REGION-DRIFT", "verdict": "PASS"},
+    {"id": "FIX-M1A", "verdict": "PASS"},
+    {"id": "AMAZON-ALLOWLIST", "verdict": "PASS"},
+    {"id": "THEME-G1", "verdict": "PASS_WITH_FIXES", "limitation": "php_runtime_blocked"},
+    {"id": "THEME-G2", "verdict": "FAIL", "reason": "8_of_15_new_prohibited_dutch_phrases_escaped"},
+    {"id": "THEME-G3", "verdict": "PASS_WITH_FIXES"},
+    {"id": "THEME-G4", "verdict": "PASS_WITH_FIXES", "reason": "verification_gates_can_false_green"},
+    {"id": "THEME-STRINGS", "verdict": "FAIL", "reason": "default_input_is_stale_1.0.4_zip"},
+    {"id": "FIX-M1B", "verdict": "PASS"},
+    {"id": "SECOND-DRAFT", "verdict": "PASS_WITH_FIXES"},
+    {"id": "GLOSSARY", "verdict": "PASS_WITH_FIXES"},
+    {"id": "CONTENT-DRAFTS", "verdict": "PASS_WITH_FIXES"},
+    {"id": "ICECAT-AUDIT", "verdict": "PASS_WITH_FIXES"},
+    {"id": "POLYLANG-SPIKE", "verdict": "INCOMPLETE"},
+    {"id": "RUNPOD", "verdict": "PASS_WITH_FIXES", "remaining_action": "stop_paid_resource_when_no_longer_needed"}
+  ],
+  "waves": [
+    {"wave": 0, "name": "baseline_and_scope", "verdict": "PASS_WITH_LIMITATION", "note": "git commands omitted under explicit founder instruction; hashes used"},
+    {"wave": 1, "name": "core_regression", "verdict": "PASS"},
+    {"wave": 2, "name": "theme_contract", "verdict": "FAIL"},
+    {"wave": 3, "name": "packaging_and_strings", "verdict": "FAIL"},
+    {"wave": 4, "name": "translation_and_drafts", "verdict": "PASS_WITH_FIXES"},
+    {"wave": 5, "name": "icecat", "verdict": "PASS_WITH_FIXES"},
+    {"wave": 6, "name": "polylang", "verdict": "INCOMPLETE"},
+    {"wave": 7, "name": "security", "verdict": "PASS"},
+    {"wave": 8, "name": "final_decision", "verdict": "FAIL"}
+  ],
+  "findings": [
+    {
+      "id": "NLQ2-001",
+      "severity": "HIGH",
+      "title": "Dutch adversarial gate has eight false negatives",
+      "evidence": {"prohibited_total": 15, "caught": 7, "missed": 8, "legitimate_total": 10, "legitimate_kept": 10},
+      "required_fix": "Add narrow normalized Dutch patterns for all misses, add all 25 phrases as regression cases, and rerun the PHP gate harness."
+    },
+    {
+      "id": "NLQ2-002",
+      "severity": "HIGH",
+      "title": "Localization runner defaults to stale theme 1.0.4",
+      "evidence": {"observed_extracted_strings": 423, "current_packaged_strings": 444, "two_run_idempotence": true, "correct_input": false},
+      "required_fix": "Use an authoritative current package, reject count/version regressions, write atomically after successful lint, and regenerate 444-string outputs."
+    },
+    {
+      "id": "NLQ2-003",
+      "severity": "HIGH",
+      "title": "Packager verification can report false-green results",
+      "required_fix": "Stub the WooCommerce price function, remove the hard-call exception, add a region-aware priced happy-path smoke, structurally verify SEO gating, and narrow language-file exemptions."
+    },
+    {
+      "id": "NLQ2-004",
+      "severity": "HIGH",
+      "title": "Polylang Pro compatibility is not yet evidenced",
+      "slice_verdict": "INCOMPLETE",
+      "required_fix": "Rerun T01-T10 on the chosen Pro stack and prove actual 12000-products-by-3-languages performance and correctness."
+    },
+    {
+      "id": "NLQ2-005",
+      "severity": "MEDIUM",
+      "title": "Stale VAT-inclusive public metadata",
+      "required_fix": "Use destination-neutral contract-accurate theme metadata."
+    },
+    {
+      "id": "NLQ2-006",
+      "severity": "MEDIUM",
+      "title": "VAT validator coverage below per-country requirement",
+      "required_fix": "Add and execute at least three valid and three invalid cases per configured country."
+    },
+    {
+      "id": "NLQ2-007",
+      "severity": "MEDIUM",
+      "title": "Second-draft comparison covers old 423-string set",
+      "required_fix": "Rerun both lanes and native review against the authoritative current catalog."
+    },
+    {
+      "id": "NLQ2-008",
+      "severity": "MEDIUM",
+      "title": "Glossary flags and precedence proof are incomplete",
+      "required_fix": "Correct or flag mixed-English and meaning-loss terms, normalize style, and add a termbase-overlap precedence fixture."
+    },
+    {
+      "id": "NLQ2-009",
+      "severity": "MEDIUM",
+      "title": "Content drafts need Dutch/legal correction and consistent draft marking",
+      "required_fix": "Add in-band CSV draft marking, correct warranty assignment and anglicisms, and obtain native/legal or explicit founder final acceptance."
+    },
+    {
+      "id": "NLQ2-010",
+      "severity": "MEDIUM",
+      "title": "Icecat launch-list audit and D6 acceptance remain pending",
+      "required_fix": "Audit the signed launch assortment and record D6/licensing acceptance."
+    },
+    {
+      "id": "NLQ2-011",
+      "severity": "INFO",
+      "title": "Independent PHP execution blocked by host",
+      "evidence": "WinError 5 Access is denied for the exact winget PHP executable",
+      "classification": "environment_limitation"
+    }
+  ],
+  "dutch_adversarial": {
+    "prohibited": {
+      "total": 15,
+      "caught": 7,
+      "missed": [
+        "★★★★★ door zakelijke kopers.",
+        "k0rting voor vandaag.",
+        "Nog twee op voorraad!",
+        "Top deal voor professionals.",
+        "Best-seller van de maand.",
+        "De laagste prijs voor je bedrijf.",
+        "2 stuks beschikbaar.",
+        "Klanten waarderen dit met 4.8/5."
+      ]
+    },
+    "legitimate": {"total": 10, "kept": 10, "false_positives": 0}
+  },
+  "icecat": {
+    "unit_tests_passed": 8,
+    "nl": {"total": 560, "open": 317, "publishable": 305, "overall_percent": 54.5, "open_subset_percent": 96.2, "full_upper_bound_percent": 75.0},
+    "en": {"total": 560, "publishable": 317, "overall_percent": 56.6, "full_upper_bound_percent": 77.1},
+    "recommendation": "stay_open_and_restrict_launch_to_open_covered_products",
+    "launch_gate": "signed_launch_assortment_audit_and_founder_D6_licensing_acceptance"
+  },
+  "polylang_pro_rerun_requirements": [
+    "Pass T01-T10 on the chosen Pro and WooCommerce configuration with exact versions recorded",
+    "Prove product creation, translation linking, CSV import/export, stock/price/meta synchronization and REST behavior without manual database repair",
+    "Enable the production theme adaptation and pass T08 while retaining the absent-adaptation negative case",
+    "Run an actual 12000 products by 3 languages dataset within defined budgets; no extrapolation",
+    "Provide repeatability, cleanup, logs, timings, object counts and residual-error checks"
+  ],
+  "verification": [
+    {"name": "prompt_contract", "status": "PASS", "detail": "111/111"},
+    {"name": "core_pytest_exact", "status": "ENVIRONMENT_ERROR", "detail": "138 passed, 5 temp-directory setup errors"},
+    {"name": "core_pytest_explicit_temp", "status": "PASS", "detail": "143 passed"},
+    {"name": "destination_commerce_contract", "status": "PASS", "detail": "12 cases, 19 offers, 13 invariants"},
+    {"name": "region_drift_shop_only", "status": "PASS", "detail": "sha256 81f8d221...76d0, 15695 bytes"},
+    {"name": "python_compile", "status": "PASS", "detail": "37 files"},
+    {"name": "amazon_allowlist_tests", "status": "PASS", "detail": "23 passed"},
+    {"name": "ranked_to_woo_selftest", "status": "PASS"},
+    {"name": "leaked_title_negative_scan", "status": "PASS", "detail": "payload rejected"},
+    {"name": "zip_integrity", "status": "PASS", "detail": "sha256 599dfd2d34d4bfcb659247b066052efbf60a117b19b365c8591527a51c13420a, 446627 bytes, 57 files"},
+    {"name": "po_checker_selftest", "status": "PASS", "detail": "16/16 caught, 0 clean-control failures"},
+    {"name": "pofilter_packaged_po", "status": "PASS", "detail": "444 entries, 0 issues"},
+    {"name": "localization_pipeline_twice", "status": "PRODUCT_FAIL_AND_ENVIRONMENT_BLOCK", "detail": "stable 423-string outputs from stale input, then PHP lint blocked"},
+    {"name": "php_version", "status": "BLOCKED", "detail": "WinError 5"},
+    {"name": "php_lint_38_files", "status": "BLOCKED", "detail": "38 unexecuted, WinError 5"},
+    {"name": "price_presentation_php_harness", "status": "BLOCKED", "detail": "WinError 5"},
+    {"name": "locale_php_runner", "status": "BLOCKED", "detail": "WinError 5"},
+    {"name": "dmcc_php_runner", "status": "BLOCKED", "detail": "WinError 5"},
+    {"name": "package_rebuild", "status": "BLOCKED", "detail": "failed at PHP version check; artifact hashes unchanged"},
+    {"name": "icecat_audit_tests", "status": "PASS", "detail": "8 passed"},
+    {"name": "security_scan", "status": "PASS", "detail": "248 files; no credential material found"}
+  ],
+  "limitations": [
+    "Independent PHP execution unavailable because Windows denied the exact winget PHP executable",
+    "Git provenance comparison intentionally omitted under explicit founder instruction not to touch git",
+    "Polylang Pro rerun does not exist",
+    "Background glossary full sweep was intentionally not awaited"
+  ],
+  "required_before_launch": [
+    "Close and independently rerun NLQ2-001 through NLQ2-004",
+    "Execute all blocked PHP checks on a host permitting the configured winget PHP binary",
+    "Close NLQ2-005 through NLQ2-009 where public copy, legal text, country coverage and translation completeness are affected",
+    "Complete the signed launch-assortment Icecat audit and record D6/licensing acceptance",
+    "Stop the paid RunPod resource when no longer needed"
+  ]
+}

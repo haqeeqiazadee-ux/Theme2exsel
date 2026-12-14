@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<!-- One small sprite for products that have no photo yet: a department icon per symbol, drawn in currentColor. No per-product files. -->
+<symbol id="storage" viewBox="0 0 48 48"><rect x="7" y="12" width="34" height="24" rx="3"/><path d="M7 28h34M13 32h4M36 32h.01"/></symbol>
+<symbol id="memory" viewBox="0 0 48 48"><rect x="5" y="14" width="38" height="16" rx="2"/><path d="M10 30v5M16 30v5M22 30v5M28 30v5M34 30v5M12 20h6v4h-6zM22 20h6v4h-6zM32 20h6v4h-6z"/></symbol>
+<symbol id="server" viewBox="0 0 48 48"><rect x="8" y="8" width="32" height="10" rx="2"/><rect x="8" y="21" width="32" height="10" rx="2"/><rect x="8" y="34" width="32" height="8" rx="2"/><path d="M13 13h.01M13 26h.01M13 38h.01M30 13h6M30 26h6"/></symbol>
+<symbol id="network" viewBox="0 0 48 48"><rect x="6" y="26" width="36" height="12" rx="2"/><path d="M12 32h.01M18 32h.01M24 32h.01M30 32h.01M36 32h.01M24 26V16M16 16h16M16 16v-4M32 16v-4"/></symbol>
+<symbol id="computer" viewBox="0 0 48 48"><rect x="7" y="9" width="34" height="23" rx="2"/><path d="M18 40h12M24 32v8"/></symbol>
+<symbol id="generic" viewBox="0 0 48 48"><path d="M24 6l16 8v20l-16 8-16-8V14zM8 14l16 8 16-8M24 22v20"/></symbol>
+</svg>

@@ -1,0 +1,12 @@
+{
+  "channel_fee_roles": {
+    "direct": [],
+    "tiktok": ["fee_tiktok_commission", "fee_tiktok_fixed"],
+    "fba": ["fee_fba_fulfilment", "fee_fba_referral", "fee_fba_storage"]
+  },
+  "methods": {
+    "bank": {"status": "founder", "s": "0", "phi": "0", "f": "0", "fx_phi": "0", "rate_source": "founder 6 Dec: bank costs nothing; no checkout fee"},
+    "paypal": {"status": "founder", "s": "0", "f": "0", "fx_phi": null, "fx_status": "unconfirmed", "rate_source": "WP-S payment allowance; founder 6 Dec; conversion cost unconfirmed; no checkout fee"},
+    "stripe": {"status": "founder", "s": "0", "f": "0.20", "fx_phi": "0.02", "rate_source": "WP-S payment allowance; Stripe fixed and conversion costs per addendum 2; no checkout fee"}
+  }
+}

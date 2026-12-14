@@ -1,0 +1,18 @@
+Verdict: stub fixed; static QA passed; PHP execution blocked.
+Task ID: CODEX-20261208-PR890-SCHEDULER
+
+Change: one wp_schedule_single_event stub records t2x_quote_accept_retry and returns true; all other hooks retain the Action Scheduler guard. Default args supported. No production bridge changes.
+
+Declaration audit: scan.py scans ^function NAME, classes/traits/interfaces and constants in both PHP tests and the bridge; no duplicates or test/bridge collisions. Tests run separately, so their shared check() helper is intentional. The bridge also has an indented t2x_bridge_set_cookie fallback guarded by function_exists; runtime's replacement is intentional.
+Last-commit call audit: added global calls are defined by harness/bridge or PHP built-ins; GET_LOCK/RELEASE_LOCK/VALUES are SQL, not PHP calls. Added instance/static calls get_col, get_var, prepare, esc_like, get_shipping_total, get_cart, get_tax_class, is_taxable, get_rates, read_meta_data, get_meta/update_meta_data/save/get_id all have runtime implementations. Pure tests load with T2X_BRIDGE_TEST and return before runtime hook registration.
+
+Round-6 static verification:
+- Mixed tax: product 22 has reduced class versus quoted product 11 standard; quote_tax_compatible returns false, so no fee is applied. Shipping=10 and changed saved rates likewise reject; each scenario restores cart/session inputs.
+- Wrong gross: fee -3.00 plus -0.30 tax is -330 pennies; standard 20% requires -360, so reservation throws as asserted.
+- Cartless retry: clone of reserved order 9191 retains claim/payload; clearing done permits one filter call. Acceptance recording does not read cart/session or expiry. Lock stub returns 1; first callback sets done to jti, status and cron callbacks return without another call.
+- Interleaved probes: outer 100 event inserts before get_col invokes and unsets the callback. Nested 99/98/97 inserts cannot recurse. Immutable rows are sorted by timestamp/name, persisted history is assessed without a second append, preserving three strict decreases and returning true. Saved alarms are restored for subsequent assertions.
+
+Validation: scan.py completed; git diff --check passed; edited PHP and evidence files use LF. Both PHP test commands were attempted using PATH and direct installed PHP 8.3 binary; Windows denied execution. No PHP lint/runtime pass claimed.
+Shared-brain search was unavailable via requested working directory; reuse gate returned extend_existing. No graph exists in this checkout.
+Global workbook logging PENDING: workbook and logger are outside writable sandbox; no external writes attempted. This directory contains a task manifest and exact tracked-file patch for later logging.
+No commit, push, gh, or GitHub API writes performed.

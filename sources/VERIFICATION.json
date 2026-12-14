@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-14",
+  "agent": "codex",
+  "classification": "extend_existing",
+  "current_copied_files": 1855,
+  "current_file_hash_differences": 0,
+  "archive_current_tree_entries": 21240,
+  "theme_referencing_source_files_covered": 841,
+  "missing_theme_referencing_source_files": [],
+  "history_verification": [
+    {
+      "repository": "amazon-b2b",
+      "history": "amazon-history.git",
+      "source_refs": 1251,
+      "filtered_refs": 1246,
+      "exact_subtree_hash_checks": 9236,
+      "original_blob_checks": 29970,
+      "differences": 0,
+      "verified_paths": [
+        "roadmap/phase2/amazon_own/theme2exsel",
+        "roadmap/phase2/amazon_own/envision-connect",
+        "roadmap/phase2/amazon_own/envisionconnect-shop",
+        "roadmap/phase2/amazon_own/exsel-payment-bridge",
+        "integrations/yousell",
+        "scripts/t2x_envision",
+        "tests/t2x_envision",
+        "research/localisation",
+        "research/merchandising"
+      ]
+    },
+    {
+      "repository": "amazon-b2b",
+      "history": "amazon-supplement-0.git",
+      "source_refs": 1251,
+      "filtered_refs": 1246,
+      "exact_subtree_hash_checks": 1246,
+      "original_blob_checks": 18435,
+      "differences": 0,
+      "verified_paths": [
+        "roadmap/phase2/amazon_own"
+      ]
+    },
+    {
+      "repository": "amazon-b2b",
+      "history": "amazon-supplement-1.git",
+      "source_refs": 1251,
+      "filtered_refs": 1246,
+      "exact_subtree_hash_checks": 0,
+      "original_blob_checks": 580,
+      "differences": 0,
+      "verified_paths": []
+    },
+    {
+      "repository": "yousell-admin",
+      "history": "yousell-history.git",
+      "source_refs": 103,
+      "filtered_refs": 45,
+      "exact_subtree_hash_checks": 45,
+      "original_blob_checks": 188,
+      "differences": 0,
+      "verified_paths": [
+        "services/envision-assistant"
+      ]
+    }
+  ],
+  "bundle_verification": [
+    {
+      "bundle": "amazon-history.bundle",
+      "standalone_verified": true
+    },
+    {
+      "bundle": "integration-history-0.bundle",
+      "standalone_verified": true
+    },
+    {
+      "bundle": "integration-history-1.bundle",
+      "standalone_verified": true
+    },
+    {
+      "bundle": "yousell-admin/history.bundle",
+      "standalone_verified": true
+    }
+  ],
+  "split_archive_verification": [
+    {
+      "manifest": "HISTORY-PARTS.json",
+      "parts": 16,
+      "bytes": 632430489,
+      "sha256": "f13caeddbaedd90edc869921cc36f73b5c5bdec2366bee64ea4a13213accc5aa",
+      "verified": true
+    },
+    {
+      "manifest": "INTEGRATION-HISTORY-0-PARTS.json",
+      "parts": 5,
+      "bytes": 184024330,
+      "sha256": "47552cb03ea0aa77ba62aba7e4744eaa0fae9e33fcd3503750175a6d2f142079",
+      "verified": true
+    },
+    {
+      "manifest": "INTEGRATION-HISTORY-1-PARTS.json",
+      "parts": 1,
+      "bytes": 16082513,
+      "sha256": "5863dcad231424a17a0267cdb7812b2728d79d09170b14091146687a447570ef",
+      "verified": true
+    }
+  ],
+  "credential_pattern_matches": 0,
+  "lfs_payloads_required": 0,
+  "release_attachments": 0,
+  "scope": "GitHub-committed source and discovered supporting paths from the three documented repositories; historical selected paths are retained in bundles; generated reports/outputs are archived."
+}

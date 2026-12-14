@@ -1,0 +1,92 @@
+ M .control-room/ledger.jsonl
+ M config/s3_protected_file_hashes.json
+ M docs/FUNNEL_ADMIN_CONTROLS.md
+ M docs/PRODUCT_FUNNEL_PLAN.md
+ M docs/ROADMAP_P2P_FUNNEL_FINAL_2026-10-05.md
+ M reports/codex_backlog.md
+ M reports/db_schema_map/DB_SCHEMA_MAP_LATEST.html
+ M reports/db_schema_map/DB_SCHEMA_MAP_LATEST.xlsx
+ M reports/qa/s3p_payment_readiness.json
+ M reports/task_code_log/Claude_Task_Code_Log.xlsx
+ M roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-pricing-bridge.php
+ M roadmap/phase2/amazon_own/theme2exsel/assets/js/theme.js
+ M roadmap/phase2/amazon_own/theme2exsel/assets/js/theme.min.js
+ M roadmap/phase2/amazon_own/theme2exsel/inc/enqueue.php
+ M roadmap/phase2/amazon_own/theme2exsel/inc/template-tags.php
+ M roadmap/phase2/amazon_own/theme2exsel/page-cart.php
+ M roadmap/phase2/amazon_own/theme2exsel/page-checkout.php
+ M scripts/keepa/api_landing.py
+ M scripts/keepa/test_api_landing.py
+ M scripts/oneshot/funnel_eligibility.py
+ M scripts/oneshot/generate_s3p_payment_readiness.py
+ M services/pod-engine/README.md
+ M services/pod-engine/app.py
+ M services/pod-engine/eushipments.py
+ M services/pod-engine/tests/test_eushipments_poller.py
+ M tests/fixtures/funnel_negative/cases.json
+ M tests/test_build_product_funnel.py
+ M tests/test_product_funnel_phase3.py
+ M tests/test_s3p_payment_presentation.py
+?? docs/architecture/ITSCOPE_FMS_MEDIA360_IMPLEMENTATION_PLAN_2026-10-27.md
+?? integrations/yousell/
+?? output/
+?? prompts/execution/CLAUDE_FIVE_PROVIDER_LIVE_PROOF_20261026.md
+?? prompts/execution/FUNNEL_GAP_CLOSURE_AND_ASSERTION_RECONCILIATION_20261024.md
+?? qa/e5-3pl-fee-codex-20261027/
+?? qa/e5-pricing-codex-20261027/
+?? qa/envision-connect/
+?? qa/funnel-audit/
+?? qa/funnel-repair/
+?? qa/itscope-implementation-20261027/
+?? qa/itscope-strategy-claude-20261027/
+?? qa/itscope-strategy-revision2-20261027/
+?? qa/itscope-strategy-revision3-final-20261027/
+?? qa/platform-architecture/
+?? qa/prompt-validation/2026-10-24/
+?? qa/prompt-validation/2026-10-25/
+?? qa/prompt-validation/2026-10-27/
+?? qa/prompt-validation/2026-10-28/
+?? qa/prompt-validation/funnel-audit-20261024/
+?? qa/prompt-validation/funnel-closure-20261024/
+?? qa/prompt-validation/spine-audit-20261024/
+?? qa/yousell-global-20261028/
+?? qa/yousell-onepage-20261028/
+?? qa/yousell-search-20261028/
+?? qa/yousell-services-redesign-20261028/
+?? qa/yousell-stripe-20261028/
+?? qa/yousell-vibrant-20261028/
+?? reports/handover/SHEET_RESTORE_HANDOVER_2026-10-27.md
+?? reports/itscope_architecture_20261027/
+?? reports/moq/
+?? research/merchandising/
+?? research/prompts/Funnel-Disk-Implementation-Audit-20261024.md
+?? research/prompts/Spine-Disk-Implementation-Audit-20261024.md
+?? scripts/oneshot/e5_apply_canonicals.py
+?? scripts/oneshot/funnel_full_qa_scope_inventory.py
+?? scripts/oneshot/yousell_e5_build.py
+?? scripts/oneshot/yousell_e5_content.py
+?? scripts/oneshot/yousell_e5_fulfil.py
+?? scripts/oneshot/yousell_e5_fulfil_task.ps1
+?? scripts/oneshot/yousell_e5_inputs.py
+?? scripts/oneshot/yousell_e5_render.py
+?? scripts/oneshot/yousell_e5_reports.py
+?? scripts/oneshot/yousell_handover_page.py
+?? scripts/oneshot/yousell_onepage_build.py
+?? scripts/oneshot/yousell_onepage_content.py
+?? scripts/oneshot/yousell_ranked_snapshot.py
+?? scripts/oneshot/yousell_search_build.py
+?? scripts/oneshot/yousell_services_design.py
+?? scripts/oneshot/yousell_site_inventory.py
+?? scripts/oneshot/yousell_vat_setup.py
+?? scripts/oneshot/yousell_vibrant_design.py
+?? services/pod-engine/.dockerignore
+?? services/pod-engine/Dockerfile
+?? services/pod-engine/config/envision-staged.yaml
+?? services/pod-engine/deployment_start.py
+?? services/pod-engine/railway.toml
+?? services/pod-engine/tests/test_carrier_contact_history.py
+?? services/pod-engine/tests/test_deployment_start.py
+?? tests/fixtures/payments/
+?? tests/test_funnel_full_qa_scope_inventory.py
+?? tests/test_yousell_search.py
+?? tests/test_yousell_services_design.py

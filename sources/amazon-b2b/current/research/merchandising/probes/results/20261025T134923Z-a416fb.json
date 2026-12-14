@@ -1,0 +1,451 @@
+{
+  "run": "20261025T134923Z-a416fb",
+  "target": "https://dev.fairfields.shop",
+  "probe_url": "https://dev.fairfields.shop/xp-20261025T134923Z-a416fb",
+  "context": {
+    "active_plugins": "name,version\nadvanced-woo-search,3.67\nchatway-live-chat,1.5.0\nclassic-editor,1.7.0\ncontact-form-7,6.1.6\ncustomer-reviews-woocommerce,5.114.0\ndokan-lite,5.0.11\nrox-dynamic-cpt-fields-engine,1.0.4\nelementor,4.1.5\nelementskit-lite,3.10.02\nemailkit,1.6.7\nemail-template-customizer-for-woo,1.3.2\nenvato-market,2.0.14\ngetgenie,4.5.0\ngoogle-listings-and-ads,3.7.3\ngutenkit-blocks-addon,2.4.13\nkirki,6.1.1\nlitespeed-cache,7.8.1\nmailchimp-for-wp,4.13.1\nmeta-box,5.13.1\nfacebook-for-woocommerce,3.7.6\nmetform,4.1.7\nwc-min-max-quantities,2.3.0\nperfect-woocommerce-brands,3.6.14\nfacebook-conversion-pixel,3.4.0\npopup-builder-block,2.3.2\nproduct-import-export-for-woo,2.6.5\nrox-appointment-booking,1.0.7\nsmart-manager-for-wp-e-commerce,8.98.0\nwoocommerce,10.9.4\nwoocommerce-gateway-stripe,10.8.5\nwp-all-export,1.5.0\nwordpress-seo,28.1",
+    "lscache_esi_option": "",
+    "lscache_cache_rest_option": "1",
+    "htaccess_litespeed_lines": "1:# BEGIN LSCACHE\n2:## LITESPEED WP CACHE PLUGIN - Do not edit the contents of this block! ##\n5:RewriteRule litespeed/debug/.*\\.log$ - [F,L]\n6:RewriteRule \\.litespeed_conf\\.dat - [F,L]\n8:<IfModule LiteSpeed>\n9:CacheLookup on\n14:RewriteCond %{QUERY_STRING} action=async_litespeed\n26:## LITESPEED WP CACHE PLUGIN - Do not edit the contents of this block! ##\n27:# END LSCACHE\n28:# BEGIN NON_LSCACHE\n29:## LITESPEED WP CACHE PLUGIN - Do not edit the contents of this block! ##\n30:## LITESPEED WP CACHE PLUGIN - Do not edit the contents of this block! ##"
+  },
+  "info": {
+    "status": 200,
+    "elapsed_ms": 2576.3,
+    "headers": {
+      "x-litespeed-cache-control": "no-cache",
+      "x-hcdn-cache-status": "DYNAMIC",
+      "x-hcdn-upstream-rt": "0.310",
+      "content-type": "application/json"
+    },
+    "body": "{\"php\":\"8.2.34\",\"SERVER_SOFTWARE\":\"LiteSpeed\",\"X-LSCACHE\":\"on,crawler,esi,combine\",\"LSWS_EDITION\":null}"
+  },
+  "p2": {
+    "html_cached": true,
+    "json_cached": true,
+    "tag_purge_refreshed_slot": true,
+    "tag_purge_left_manifest_cached": true,
+    "slot_recached_after_purge": true,
+    "stale_purge_first_request_served": "fresh copy",
+    "stale_purge_refreshed_by_second_request": true
+  },
+  "p1": {
+    "esi_tag_left_raw_in_html": true,
+    "outer_values": [
+      "1792936225.689794",
+      "1792936225.689794",
+      "1792936225.689794",
+      "1792936225.689794",
+      "1792936225.689794"
+    ],
+    "live_block_values": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "cached_block_values": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "outer_stayed_cached": true,
+    "live_block_rendered_per_request": false,
+    "cached_block_held_before_purge": false,
+    "cached_block_refreshed_alone_by_tag_purge": false
+  },
+  "p3": {
+    "samples": 30,
+    "edge_fn_health_default_region__cold": {
+      "n": 30,
+      "p50_ms": 168.2,
+      "p95_ms": 295.1,
+      "max_ms": 316.9,
+      "min_ms": 65.8,
+      "tls_handshake_p50_ms": 24.3,
+      "status_codes": {
+        "200": 30
+      },
+      "response_headers": {
+        "cf-ray": "a501b10a5f09ae19-ATL",
+        "server": "cloudflare",
+        "sb-gateway-version": "1",
+        "sb-project-ref": "xatuihgeerszhybqlzyn",
+        "sb-request-id": "01a17353-e283-7370-be3d-f5e12d31b325",
+        "x-deno-execution-id": "eb76e29c-ebda-4848-b049-a00e91ef353e",
+        "x-sb-edge-region": "us-east-1",
+        "x-served-by": "supabase-edge-runtime"
+      }
+    },
+    "edge_fn_health_default_region__warm": {
+      "n": 30,
+      "p50_ms": 125.6,
+      "p95_ms": 163,
+      "max_ms": 194.1,
+      "min_ms": 35.2,
+      "tls_handshake_p50_ms": 0,
+      "status_codes": {
+        "200": 30
+      },
+      "response_headers": {
+        "cf-ray": "a501b12988f8811d-ATL",
+        "server": "cloudflare",
+        "sb-gateway-version": "1",
+        "sb-project-ref": "xatuihgeerszhybqlzyn",
+        "sb-request-id": "01a17353-f5fb-7e71-871a-447a134195c1",
+        "x-deno-execution-id": "720cb492-12cf-45d5-8817-a1094e98ffa6",
+        "x-sb-edge-region": "us-east-1",
+        "x-served-by": "supabase-edge-runtime"
+      }
+    },
+    "edge_fn_health_forced_tokyo__cold": {
+      "n": 30,
+      "p50_ms": 327.7,
+      "p95_ms": 1716.8,
+      "max_ms": 1998.3,
+      "min_ms": 263.8,
+      "tls_handshake_p50_ms": 23.2,
+      "status_codes": {
+        "200": 30
+      },
+      "response_headers": {
+        "cf-ray": "a501b13f8cd25e54-ATL",
+        "server": "cloudflare",
+        "sb-gateway-version": "1",
+        "sb-project-ref": "xatuihgeerszhybqlzyn",
+        "sb-request-id": "01a17354-03bf-7d3f-b1f5-162d06599b75",
+        "x-deno-execution-id": "60ca005a-4c2f-40d5-a617-97618a235ad3",
+        "x-sb-edge-region": "ap-northeast-1",
+        "x-served-by": "supabase-edge-runtime"
+      }
+    },
+    "edge_fn_health_forced_tokyo__warm": {
+      "n": 30,
+      "p50_ms": 274.1,
+      "p95_ms": 316.5,
+      "max_ms": 323.1,
+      "min_ms": 179.3,
+      "tls_handshake_p50_ms": 0,
+      "status_codes": {
+        "200": 30
+      },
+      "response_headers": {
+        "cf-ray": "a501b19b1e9a53fa-ATL",
+        "server": "cloudflare",
+        "sb-gateway-version": "1",
+        "sb-project-ref": "xatuihgeerszhybqlzyn",
+        "sb-request-id": "01a17354-3cfd-7e12-ba4e-27d835a3e6ff",
+        "x-deno-execution-id": "3d36c165-6aa0-4876-90d9-7b5846f49ff1",
+        "x-sb-edge-region": "ap-northeast-1",
+        "x-served-by": "supabase-edge-runtime"
+      }
+    },
+    "rest_gateway_no_key__cold": {
+      "n": 30,
+      "p50_ms": 45,
+      "p95_ms": 59.6,
+      "max_ms": 111.4,
+      "min_ms": 39.5,
+      "tls_handshake_p50_ms": 23.7,
+      "status_codes": {
+        "401": 30
+      },
+      "response_headers": {
+        "sb-error-code": "UNAUTHORIZED_MISSING_API_KEY",
+        "sb-gateway-version": "1",
+        "sb-project-ref": "xatuihgeerszhybqlzyn",
+        "sb-request-id": "01a17354-5d0d-7d48-a75e-af53f07e0434",
+        "server": "cloudflare",
+        "cf-ray": "a501b1ce7a657e8e-ATL"
+      }
+    },
+    "rest_gateway_no_key__warm": {
+      "n": 30,
+      "p50_ms": 16.3,
+      "p95_ms": 27.9,
+      "max_ms": 63.5,
+      "min_ms": 13,
+      "tls_handshake_p50_ms": 0,
+      "status_codes": {
+        "401": 30
+      },
+      "response_headers": {
+        "sb-error-code": "UNAUTHORIZED_MISSING_API_KEY",
+        "sb-gateway-version": "1",
+        "sb-project-ref": "xatuihgeerszhybqlzyn",
+        "sb-request-id": "01a17354-62ed-728e-9926-61c5ba0a4fd7",
+        "server": "cloudflare",
+        "cf-ray": "a501b1d7cd1d53c6-ATL"
+      }
+    },
+    "pooler_tcp_tokyo_dm_crm": {
+      "n": 30,
+      "p50_ms": 170.2,
+      "p95_ms": 187.4,
+      "max_ms": 187.7,
+      "min_ms": 162,
+      "connect_failures": 0
+    },
+    "pooler_tcp_us_east_1": {
+      "n": 30,
+      "p50_ms": 21.1,
+      "p95_ms": 22.7,
+      "max_ms": 23.3,
+      "min_ms": 19.6,
+      "connect_failures": 0
+    }
+  },
+  "cleanup": {
+    "purge_all": {
+      "status": 200,
+      "elapsed_ms": 1919.5,
+      "headers": {
+        "x-litespeed-cache-control": "no-cache",
+        "x-hcdn-cache-status": "DYNAMIC",
+        "x-hcdn-upstream-rt": "0.271",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "purged all probe tags"
+    },
+    "dirs_left": "done",
+    "after_delete": {
+      "/slot.php": 404,
+      "/manifest.php": 404,
+      "/outer.php": 404
+    }
+  },
+  "fetch_log": [
+    {
+      "step": "slot#1",
+      "status": 200,
+      "elapsed_ms": 1479.3,
+      "headers": {
+        "x-litespeed-cache": "miss",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "0.274",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "slot_a rendered=1792936204.675960"
+    },
+    {
+      "step": "slot#2",
+      "status": 200,
+      "elapsed_ms": 1919.5,
+      "headers": {
+        "x-litespeed-cache": "miss",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "0.224",
+        "age": "2",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "slot_a rendered=1792936204.675960"
+    },
+    {
+      "step": "slot#3",
+      "status": 200,
+      "elapsed_ms": 1139.4,
+      "headers": {
+        "x-litespeed-cache": "hit",
+        "x-hcdn-cache-status": "HIT",
+        "age": "1",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "slot_a rendered=1792936204.675960"
+    },
+    {
+      "step": "manifest#1",
+      "status": 200,
+      "elapsed_ms": 1365.7,
+      "headers": {
+        "x-litespeed-cache": "miss",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "0.261",
+        "content-type": "application/json"
+      },
+      "body": "{\"rendered\":\"1792936209.090924\"}"
+    },
+    {
+      "step": "manifest#2",
+      "status": 200,
+      "elapsed_ms": 1247.2,
+      "headers": {
+        "x-litespeed-cache": "hit",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "0.238",
+        "content-type": "application/json"
+      },
+      "body": "{\"rendered\":\"1792936209.090924\"}"
+    },
+    {
+      "step": "purge_slot",
+      "status": 200,
+      "elapsed_ms": 1485.1,
+      "headers": {
+        "x-litespeed-cache-control": "no-cache",
+        "x-hcdn-cache-status": "DYNAMIC",
+        "x-hcdn-upstream-rt": "0.265",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "purged slot_a"
+    },
+    {
+      "step": "slot#4 after tag purge",
+      "status": 200,
+      "elapsed_ms": 1457.1,
+      "headers": {
+        "x-litespeed-cache": "miss",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "0.260",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "slot_a rendered=1792936213.295738"
+    },
+    {
+      "step": "manifest#3 after slot purge",
+      "status": 200,
+      "elapsed_ms": 1384.7,
+      "headers": {
+        "x-litespeed-cache": "hit",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "0.225",
+        "content-type": "application/json"
+      },
+      "body": "{\"rendered\":\"1792936209.090924\"}"
+    },
+    {
+      "step": "slot#5",
+      "status": 200,
+      "elapsed_ms": 1428.1,
+      "headers": {
+        "x-litespeed-cache": "hit",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "0.228",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "slot_a rendered=1792936213.295738"
+    },
+    {
+      "step": "purge_slot_stale",
+      "status": 200,
+      "elapsed_ms": 2036.1,
+      "headers": {
+        "x-litespeed-cache-control": "no-cache",
+        "x-hcdn-cache-status": "DYNAMIC",
+        "x-hcdn-upstream-rt": "0.270",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "stale-purged slot_a"
+    },
+    {
+      "step": "slot#6 after stale purge",
+      "status": 200,
+      "elapsed_ms": 1471.5,
+      "headers": {
+        "x-litespeed-cache": "miss",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "0.255",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "slot_a rendered=1792936219.631594"
+    },
+    {
+      "step": "slot#7",
+      "status": 200,
+      "elapsed_ms": 1457.2,
+      "headers": {
+        "x-litespeed-cache": "hit",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "0.224",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "slot_a rendered=1792936219.631594"
+    },
+    {
+      "step": "slot#8",
+      "status": 200,
+      "elapsed_ms": 1651.0,
+      "headers": {
+        "x-litespeed-cache": "hit",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "0.230",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "slot_a rendered=1792936219.631594"
+    },
+    {
+      "step": "outer#1",
+      "status": 200,
+      "elapsed_ms": 1957.2,
+      "headers": {
+        "x-litespeed-cache": "miss",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "0.264",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "<p>outer=1792936225.689794</p><p><esi:include src=\"/xp-20261025T134923Z-a416fb/frag_live.php\" /></p><p><esi:include src=\"/xp-20261025T134923Z-a416fb/frag_slot.php\" /></p>"
+    },
+    {
+      "step": "outer#2",
+      "status": 200,
+      "elapsed_ms": 1215.5,
+      "headers": {
+        "x-litespeed-cache": "hit",
+        "x-hcdn-cache-status": "HIT",
+        "age": "3",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "<p>outer=1792936225.689794</p><p><esi:include src=\"/xp-20261025T134923Z-a416fb/frag_live.php\" /></p><p><esi:include src=\"/xp-20261025T134923Z-a416fb/frag_slot.php\" /></p>"
+    },
+    {
+      "step": "outer#3",
+      "status": 200,
+      "elapsed_ms": 1588.1,
+      "headers": {
+        "x-litespeed-cache": "hit",
+        "x-hcdn-cache-status": "HIT",
+        "age": "6",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "<p>outer=1792936225.689794</p><p><esi:include src=\"/xp-20261025T134923Z-a416fb/frag_live.php\" /></p><p><esi:include src=\"/xp-20261025T134923Z-a416fb/frag_slot.php\" /></p>"
+    },
+    {
+      "step": "purge_frag",
+      "status": 200,
+      "elapsed_ms": 1637.9,
+      "headers": {
+        "x-litespeed-cache-control": "no-cache",
+        "x-hcdn-cache-status": "DYNAMIC",
+        "x-hcdn-upstream-rt": "0.255",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "purged frag"
+    },
+    {
+      "step": "outer#4 after frag purge",
+      "status": 200,
+      "elapsed_ms": 1434.4,
+      "headers": {
+        "x-litespeed-cache": "hit",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "0.224",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "<p>outer=1792936225.689794</p><p><esi:include src=\"/xp-20261025T134923Z-a416fb/frag_live.php\" /></p><p><esi:include src=\"/xp-20261025T134923Z-a416fb/frag_slot.php\" /></p>"
+    },
+    {
+      "step": "outer#5 after frag purge",
+      "status": 200,
+      "elapsed_ms": 1512.6,
+      "headers": {
+        "x-litespeed-cache": "hit",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "0.222",
+        "age": "3",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "<p>outer=1792936225.689794</p><p><esi:include src=\"/xp-20261025T134923Z-a416fb/frag_live.php\" /></p><p><esi:include src=\"/xp-20261025T134923Z-a416fb/frag_slot.php\" /></p>"
+    }
+  ]
+}

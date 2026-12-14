@@ -1,0 +1,4037 @@
+{
+  "c0746e5a607815d0": {
+    "forms": [
+      "Passer au produit"
+    ],
+    "origin": "existing_pack"
+  },
+  "2cbd69858a888b2f": {
+    "forms": [
+      "Trouver un produit"
+    ],
+    "origin": "existing_pack"
+  },
+  "49aa96618bbb5092": {
+    "forms": [
+      "Livraison"
+    ],
+    "origin": "existing_pack"
+  },
+  "41b31ee9ed0ba391": {
+    "forms": [
+      "Retours"
+    ],
+    "origin": "existing_pack"
+  },
+  "239cc0504adedea4": {
+    "forms": [
+      "Obtenir un prix"
+    ],
+    "origin": "existing_pack"
+  },
+  "a834c64becbc4d79": {
+    "forms": [
+      "Commander en tant qu'entreprise"
+    ],
+    "origin": "existing_pack"
+  },
+  "a81342df4f5c4947": {
+    "forms": [
+      "Ma liste de devis"
+    ],
+    "origin": "existing_pack"
+  },
+  "2474e4b39bc31640": {
+    "forms": [
+      "Tapez ce que vous recherchez : un nom de produit, une marque, un numéro de pièce ou un EAN."
+    ],
+    "origin": "existing_pack"
+  },
+  "a9cf1025e9681ce9": {
+    "forms": [
+      "Produits correspondants chargés sur cette page :"
+    ],
+    "origin": "existing_pack"
+  },
+  "91b392a0ee7b4b42": {
+    "forms": [
+      "Votre liste de devis contient"
+    ],
+    "origin": "existing_pack"
+  },
+  "bec09538e853049e": {
+    "forms": [
+      "Votre liste de devis est vide. Utilisez Ajouter à la liste de devis sur n'importe quel produit."
+    ],
+    "origin": "existing_pack"
+  },
+  "5c43d046cf5c7586": {
+    "forms": [
+      "Ouvrir votre liste de devis"
+    ],
+    "origin": "existing_pack"
+  },
+  "e36ec8d50af8a53d": {
+    "forms": [
+      "Entrez un numéro de TVA valide pour %s : de 8 à 15 lettres et chiffres."
+    ],
+    "origin": "existing_pack"
+  },
+  "5f5852e2244d270b": {
+    "forms": [
+      "Numéro de bon de commande"
+    ],
+    "origin": "existing_pack"
+  },
+  "5c457a779bac1f4e": {
+    "forms": [
+      "Imprimé sur notre facture afin que votre service comptabilité puisse le faire correspondre."
+    ],
+    "origin": "existing_pack"
+  },
+  "105f87244979b055": {
+    "forms": [
+      "Numéro de TVA"
+    ],
+    "origin": "existing_pack"
+  },
+  "e1a6f12180abfb62": {
+    "forms": [
+      "Entrez un numéro de TVA valide pour %1$s, par exemple %2$s."
+    ],
+    "origin": "existing_pack"
+  },
+  "669101cb03da98b3": {
+    "forms": [
+      "Les unités individuelles sont les bienvenues ; toute quantité est cotée."
+    ],
+    "origin": "existing_pack"
+  },
+  "87e642c7e47f70d8": {
+    "forms": [
+      "Cette page n'affiche pas de prix : les conditions commerciales sont cotées par client."
+    ],
+    "origin": "existing_pack"
+  },
+  "fb58e28b6ad36113": {
+    "forms": [
+      "Les conditions commerciales sont cotées par client."
+    ],
+    "origin": "existing_pack"
+  },
+  "6acf60a6ea159b96": {
+    "forms": [
+      "Politique de retour et conditions générales 12"
+    ],
+    "origin": "existing_pack"
+  },
+  "828816a1f7e39e9b": {
+    "forms": [
+      "Magasin et prix"
+    ],
+    "origin": "existing_pack"
+  },
+  "eefc9b16c80c5798": {
+    "forms": [
+      "Afficher les prix"
+    ],
+    "origin": "existing_pack"
+  },
+  "46d0bbd16ecfcf35": {
+    "forms": [
+      "Une commande annulée après expédition entraîne des frais de remise en stock ; le montant est indiqué dans les conditions générales."
+    ],
+    "origin": "existing_pack"
+  },
+  "4b016dfb3551f49f": {
+    "forms": [
+      "Une fois que vous avez revendu un article, vous ne pouvez pas le retourner, sauf s'il est défectueux dans les 7 jours suivant la livraison."
+    ],
+    "origin": "existing_pack"
+  },
+  "8379b3d0b73887d1": {
+    "forms": [
+      "Politique de retour"
+    ],
+    "origin": "existing_pack"
+  },
+  "cbfd0409ed89e395": {
+    "forms": [
+      "Compte"
+    ],
+    "origin": "existing_pack"
+  },
+  "9a04dd714b4acdf3": {
+    "forms": [
+      "TVA exclue"
+    ],
+    "origin": "existing_pack"
+  },
+  "0ab912203a153a54": {
+    "forms": [
+      "Produit %d"
+    ],
+    "origin": "existing_pack"
+  },
+  "a0668dee58245a2b": {
+    "forms": [
+      "Demande de devis (%d articles)"
+    ],
+    "origin": "existing_pack"
+  },
+  "9517cf31d56cac76": {
+    "forms": [
+      "Veuillez indiquer les prix professionnels, la disponibilité et le délai de livraison."
+    ],
+    "origin": "existing_pack"
+  },
+  "59771ba7959663f7": {
+    "forms": [
+      "Continuer avec votre liste de devis"
+    ],
+    "origin": "existing_pack"
+  },
+  "6dbc6f071a7add05": {
+    "forms": [
+      "Ouvrir votre liste de devis (%d)"
+    ],
+    "origin": "existing_pack"
+  },
+  "5f151b4732ccc668": {
+    "forms": [
+      "Ajouté à votre liste de devis"
+    ],
+    "origin": "existing_pack"
+  },
+  "659fa9fa2b051efd": {
+    "forms": [
+      "Vous avez ajouté %d à votre liste de devis."
+    ],
+    "origin": "existing_pack"
+  },
+  "621dbf31175601e0": {
+    "forms": [
+      "Votre liste de devis contient déjà %d de cet article ; le maximum par ligne est de 999."
+    ],
+    "origin": "existing_pack"
+  },
+  "2ce96781fb17e007": {
+    "forms": [
+      "Créer une liste de devis"
+    ],
+    "origin": "existing_pack"
+  },
+  "03454937bb9c6b24": {
+    "forms": [
+      "La taxe de vente est calculée au moment du paiement. Ajoutez au panier ou créez une liste de devis et nous vous répondrons avec les conditions commerciales."
+    ],
+    "origin": "existing_pack"
+  },
+  "772002278c8cf944": {
+    "forms": [
+      "Les prix totaux sont affichés. Ajoutez au panier ou créez une liste de devis et nous vous répondrons avec les conditions commerciales."
+    ],
+    "origin": "existing_pack"
+  },
+  "2375264ed8f73fa4": {
+    "forms": [
+      "Questions fréquentes"
+    ],
+    "origin": "existing_pack"
+  },
+  "b4416c4dc461519d": {
+    "forms": [
+      "Poser une question à propos de cette page"
+    ],
+    "origin": "existing_pack"
+  },
+  "63656fe48a33c9f5": {
+    "forms": [
+      "Poser"
+    ],
+    "origin": "existing_pack"
+  },
+  "93bf4ca2b18471ac": {
+    "forms": [
+      "Vous avez demandé"
+    ],
+    "origin": "existing_pack"
+  },
+  "e805a3ccc1fb1fe9": {
+    "forms": [
+      "Réponse automatisée de cette page"
+    ],
+    "origin": "existing_pack"
+  },
+  "5a85d8fd342d776d": {
+    "forms": [
+      "Réponse automatisée de nos conditions générales publiées"
+    ],
+    "origin": "existing_pack"
+  },
+  "b6ac140993f64ade": {
+    "forms": [
+      "Réponse automatisée"
+    ],
+    "origin": "existing_pack"
+  },
+  "f2b59787e5adaa85": {
+    "forms": [
+      "Services compétents sur cette page :"
+    ],
+    "origin": "existing_pack"
+  },
+  "586ad14856967467": {
+    "forms": [
+      "Rien sur cette page ne correspond à votre recherche."
+    ],
+    "origin": "existing_pack"
+  },
+  "1c981ff1a1853f9f": {
+    "forms": [
+      "Recherchez-le dans l'ensemble du catalogue"
+    ],
+    "origin": "existing_pack"
+  },
+  "2e167081eb5b95ae": {
+    "forms": [
+      "Ce n'est pas ce que vous cherchiez ? Contactez un conseiller."
+    ],
+    "origin": "existing_pack"
+  },
+  "484548b35fc667e8": {
+    "forms": [
+      "Je ne peux pas répondre à cette question à partir de cette page ou de nos conditions générales, et je ne vais pas deviner. Un conseiller peut : nous envoyer la question et nous vous répondrons."
+    ],
+    "origin": "existing_pack"
+  },
+  "6627714914ba179c": {
+    "forms": [
+      "Envoyez votre question à un conseiller"
+    ],
+    "origin": "existing_pack"
+  },
+  "988bb3c889e3e434": {
+    "forms": [
+      "Il est enregistré uniquement dans ce navigateur."
+    ],
+    "origin": "existing_pack"
+  },
+  "455a31a879a706c5": {
+    "forms": [
+      "Contactez plutôt un conseiller"
+    ],
+    "origin": "existing_pack"
+  },
+  "5031b1390bb93b25": {
+    "forms": [
+      "Avec l'indicatif du pays, par exemple BE12345678901."
+    ],
+    "origin": "existing_pack"
+  },
+  "2676e5f73de48ef6": {
+    "forms": [
+      "Ce numéro de TVA n'a pas pu être confirmé auprès du registre TVA de l'UE (VIES). Vérifiez-le, ou laissez le champ vide et nous vous contacterons."
+    ],
+    "origin": "existing_pack"
+  },
+  "9bdf60dde37d804d": {
+    "forms": [
+      "N'utilisez que des lettres, des chiffres, des espaces, des points, des tirets et des barres obliques, jusqu'à 35 caractères."
+    ],
+    "origin": "existing_pack"
+  },
+  "28a4168933a97fce": {
+    "forms": [
+      "Royaume-Uni"
+    ],
+    "origin": "existing_pack"
+  },
+  "6482177de4c4e69e": {
+    "forms": [
+      "Page introuvable"
+    ],
+    "origin": "existing_pack"
+  },
+  "85552995b9019a2a": {
+    "forms": [
+      "Cette adresse ne mène pas à une page de ce magasin. Recherchez dans le catalogue, commencez par un département, ou contactez un conseiller."
+    ],
+    "origin": "existing_pack"
+  },
+  "60c8d18dc0ed3685": {
+    "forms": [
+      "Cette adresse ne mène pas à une page de ce magasin. Recherchez dans le catalogue ou commencez par un département."
+    ],
+    "origin": "existing_pack"
+  },
+  "1466c8d301ff485a": {
+    "forms": [
+      "Retrouvez ce que vous cherchiez"
+    ],
+    "origin": "existing_pack"
+  },
+  "127016a964515e16": {
+    "forms": [
+      "Recherchez dans le catalogue"
+    ],
+    "origin": "existing_pack"
+  },
+  "7d3bf7fff5a8b8fc": {
+    "forms": [
+      "Les plus grands départements par nombre d'articles"
+    ],
+    "origin": "existing_pack"
+  },
+  "7c46ae627fcf7223": {
+    "forms": [
+      "Question provenant du site web"
+    ],
+    "origin": "existing_pack"
+  },
+  "439aac70363945d2": {
+    "forms": [
+      "Contactez un conseiller"
+    ],
+    "origin": "existing_pack"
+  },
+  "f1b4af0ad10468ad": {
+    "forms": [
+      "Indiquez-nous vos besoins ; un conseiller vous répondra."
+    ],
+    "origin": "existing_pack"
+  },
+  "7fb277602567a89d": {
+    "forms": [
+      "Achetez par marque"
+    ],
+    "origin": "existing_pack"
+  },
+  "a97bd1ebbc2dd56f": {
+    "forms": [
+      "Voir tous les départements"
+    ],
+    "origin": "existing_pack"
+  },
+  "c22ddfd34915c0d5": {
+    "forms": [
+      "Achetez par département"
+    ],
+    "origin": "existing_pack"
+  },
+  "f52255522fb386d0": {
+    "forms": [
+      "Passer au contenu principal"
+    ],
+    "origin": "existing_pack"
+  },
+  "283ef3c90bc3855d": {
+    "forms": [
+      "Garantie"
+    ],
+    "origin": "existing_pack"
+  },
+  "148607b73fb89b63": {
+    "forms": [
+      "notre page de contact"
+    ],
+    "origin": "existing_pack"
+  },
+  "aa7dfd8ee9df710e": {
+    "forms": [
+      "Aide de %s — automatisée"
+    ],
+    "origin": "existing_pack"
+  },
+  "e8c96716a5373b47": {
+    "forms": [
+      "Il s'agit d'un assistant automatisé ; il répond à partir de cette page et de nos conditions générales publiées. Un conseiller répondra à tout ce qu'il ne peut pas :"
+    ],
+    "origin": "existing_pack"
+  },
+  "e5cf4ed5b1946e40": {
+    "forms": [
+      "Aide"
+    ],
+    "origin": "existing_pack"
+  },
+  "01c704397f007197": {
+    "forms": [
+      "Fermer l'aide"
+    ],
+    "origin": "existing_pack"
+  },
+  "796c9ddac0bf6a6d": {
+    "forms": [
+      "Royaume-Uni, anglais"
+    ],
+    "origin": "existing_pack"
+  },
+  "5e26708bd0d596bf": {
+    "forms": [
+      "Fourniture en gros · Royaume-Uni"
+    ],
+    "origin": "existing_pack"
+  },
+  "e4f80c3d14005ec9": {
+    "forms": [
+      "Apprenez-nous à connaître"
+    ],
+    "origin": "existing_pack"
+  },
+  "ff6e4cd7bffee7fa": {
+    "forms": [
+      "Commercer avec nous"
+    ],
+    "origin": "existing_pack"
+  },
+  "aed07c573d497b64": {
+    "forms": [
+      "Laissez-nous vous aider"
+    ],
+    "origin": "existing_pack"
+  },
+  "0bf67c9c8c3bc597": {
+    "forms": [
+      "theme2exsel affiche les prix uniquement pendant que WooCommerce calcule la TVA. Activez WooCommerce > Paramètres > Général > « Activer les taux et calculs de TVA », puis activez Afficher les prix. La présentation de chaque prix (TVA exclue avec TVA indiquée séparément, un prix total ou taxe de vente américaine) suit la destination et est définie par le thème. Dans l’intervalle, chaque page reste sur demande de prix."
+    ],
+    "origin": "existing_pack"
+  },
+  "2c93e5c1a588c5ed": {
+    "forms": [
+      "theme2exsel : les prix sont activés, mais aucune présentation de prix de destination n’est disponible (la couche régionale n’est pas active), de sorte que chaque page reste sur demande de prix et que les pages panier, validation de la commande et compte sont fermées."
+    ],
+    "origin": "existing_pack"
+  },
+  "103976938026ec68": {
+    "forms": [
+      "theme2exsel : les pages panier, validation de la commande et compte sont fermées aux acheteurs (« Panier indisponible jusqu’à la configuration des prix »). Activez WooCommerce > Paramètres > Général > « Activer les taux et calculs de TVA »."
+    ],
+    "origin": "existing_pack"
+  },
+  "d6114a3b8af2d93c": {
+    "forms": [
+      "Tarification"
+    ],
+    "origin": "existing_pack"
+  },
+  "65738f476a9e8237": {
+    "forms": [
+      "Cette page n’affiche pas de prix : les conditions commerciales sont cotées par client. Un prix coté est hors TVA et la TVA est facturée sur notre facture de TVA."
+    ],
+    "origin": "existing_pack"
+  },
+  "90c8499b67f6485e": {
+    "forms": [
+      "Conditions générales 9.3"
+    ],
+    "origin": "existing_pack"
+  },
+  "a8d91131f648a1b5": {
+    "forms": [
+      "Quantité"
+    ],
+    "origin": "existing_pack"
+  },
+  "1d22c40d77bac991": {
+    "forms": [
+      "Page de dropshipping"
+    ],
+    "origin": "existing_pack"
+  },
+  "4d98195ada48db71": {
+    "forms": [
+      "À votre adresse, ou directement à votre client final. Le contrat se forme lorsque nous envoyons une Confirmation d’expédition – ou, pour les marchandises envoyées directement à votre client, une Confirmation de réservation."
+    ],
+    "origin": "existing_pack"
+  },
+  "525aaee1da14f800": {
+    "forms": [
+      "Conditions générales 5.4, 5.5 et 6.1"
+    ],
+    "origin": "existing_pack"
+  },
+  "5ee16c2e42df5fb1": {
+    "forms": [
+      "Demandez un retour dans les 14 jours suivant la livraison, par e-mail, en indiquant le numéro de facture. Les retours de matériel autorisés doivent être inutilisés et complets dans leur emballage d’origine non ouvert, retournés à vos frais dans les 28 jours ouvrables suivant l’autorisation."
+    ],
+    "origin": "existing_pack"
+  },
+  "083600097c9f5f69": {
+    "forms": [
+      "Options à l’échelle du magasin. Les valeurs par défaut sont les valeurs certifiées theme2exsel."
+    ],
+    "origin": "existing_pack"
+  },
+  "8e64f0179e97350b": {
+    "forms": [
+      "Annulation"
+    ],
+    "origin": "existing_pack"
+  },
+  "8cdd028a9fce5efc": {
+    "forms": [
+      "Désactivé (par défaut) : chaque page de catalogue et de produit affiche « Prix sur demande » et propose la liste de devis. Activé : le prix dans la présentation de la destination (TVA exclue avec TVA indiquée séparément pour le Royaume-Uni et les Pays-Bas, un prix total ailleurs, taxe de vente américaine pour les États-Unis), le formulaire d’ajout au panier et les données structurées du produit avec une offre. Nécessite l’activation du calcul de la TVA WooCommerce et une présentation de prix de destination ; sinon, il reste désactivé."
+    ],
+    "origin": "existing_pack"
+  },
+  "218616dbc97cb77c": {
+    "forms": [
+      "Page de contact (un interlocuteur pour les questions en l'absence d'adresse e-mail pour les demandes ; aucune = aucun assistant automatisé sans adresse e-mail)"
+    ],
+    "origin": "existing_pack"
+  },
+  "97f62fac151a22c5": {
+    "forms": [
+      "Étiquette d'adresse de livraison (en-tête)"
+    ],
+    "origin": "existing_pack"
+  },
+  "c648c7253d4074a0": {
+    "forms": [
+      "Pilules de langue (pied de page, séparées par des virgules)"
+    ],
+    "origin": "existing_pack"
+  },
+  "ebccb6ae55f3cdd8": {
+    "forms": [
+      "Point de terminaison de l'assistant automatisé (chemin du même domaine, vide = réponses uniquement à partir de la page)"
+    ],
+    "origin": "existing_pack"
+  },
+  "b0ff080cd4cded49": {
+    "forms": [
+      "Conditions générales 6"
+    ],
+    "origin": "existing_pack"
+  },
+  "644b76ef489eef93": {
+    "forms": [
+      "Conditions commerciales (neuf lignes)"
+    ],
+    "origin": "existing_pack"
+  },
+  "30a9151fadf19905": {
+    "forms": [
+      "Affiché dans le pied de page, la zone d'achat, la FAQ commerciale et l'assistant automatisé. Reformulez uniquement vos conditions générales publiées ; citez la clause."
+    ],
+    "origin": "existing_pack"
+  },
+  "9d94400ff06d816c": {
+    "forms": [
+      "Condition %1$d : %2$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "3f9b0b2916dd93d0": {
+    "forms": [
+      "Tuiles de la page d'accueil (six)"
+    ],
+    "origin": "existing_pack"
+  },
+  "db3e5ba069f31677": {
+    "forms": [
+      "Laissez un champ vide pour utiliser la valeur par défaut : les six principales catégories de produits qui ont une vignette, leur nombre d'articles, leurs liens et leurs photos de produits."
+    ],
+    "origin": "existing_pack"
+  },
+  "32e6343f0646e77f": {
+    "forms": [
+      "Marchandises revendues"
+    ],
+    "origin": "existing_pack"
+  },
+  "df9ecc7aa0d0cdac": {
+    "forms": [
+      "Titre de la tuile %d"
+    ],
+    "origin": "existing_pack"
+  },
+  "31359081278b091d": {
+    "forms": [
+      "Ligne de la tuile %d"
+    ],
+    "origin": "existing_pack"
+  },
+  "5b511ae75bb5694f": {
+    "forms": [
+      "Couleur de fond de la tuile %d"
+    ],
+    "origin": "existing_pack"
+  },
+  "bf35f3514778bb7e": {
+    "forms": [
+      "Lien de la tuile %d"
+    ],
+    "origin": "existing_pack"
+  },
+  "0a379f42f7d629f7": {
+    "forms": [
+      "Conditions générales 12"
+    ],
+    "origin": "existing_pack"
+  },
+  "034931520765bef3": {
+    "forms": [
+      "Image de la tuile %1$d %2$d"
+    ],
+    "origin": "existing_pack"
+  },
+  "85bbbd18dcc5c15c": {
+    "forms": [
+      "Titre secondaire"
+    ],
+    "origin": "existing_pack"
+  },
+  "9c34d61dd383f4ab": {
+    "forms": [
+      "Titre (H1 ; vide = nom du site et slogan)"
+    ],
+    "origin": "existing_pack"
+  },
+  "bad52f63886cb78c": {
+    "forms": [
+      "Paragraphe de réponse (vide = construit à partir de vos plus grands services)"
+    ],
+    "origin": "existing_pack"
+  },
+  "9f36f4a96abbcdae": {
+    "forms": [
+      "Longueur du rail des nouveautés (de 4 à 24)"
+    ],
+    "origin": "existing_pack"
+  },
+  "104e7308810e4493": {
+    "forms": [
+      "Colonnes de liens de pied de page"
+    ],
+    "origin": "existing_pack"
+  },
+  "5b92bb49c788f1be": {
+    "forms": [
+      "Chaque colonne affiche le menu assigné à la colonne N du pied de page ; en l'absence de menu, elle liste les pages du magasin qui existent (boutique, compte, panier, politique de confidentialité, conditions générales)."
+    ],
+    "origin": "existing_pack"
+  },
+  "7bc87553841da549": {
+    "forms": [
+      "Dommage"
+    ],
+    "origin": "existing_pack"
+  },
+  "7ba87a39211bb777": {
+    "forms": [
+      "Titre de la colonne %d"
+    ],
+    "origin": "existing_pack"
+  },
+  "4ad407b33ab32fcc": {
+    "forms": [
+      "Signalez les articles défectueux, endommagés ou incorrects dans les 3 jours ouvrables suivant la réception."
+    ],
+    "origin": "existing_pack"
+  },
+  "a0e2246ae99e43f8": {
+    "forms": [
+      "Nous vous cédons les droits de garantie ou de garantie que nous détenons à l'encontre du fabricant. Cela transfère nos droits ; cela ne les ajoute pas."
+    ],
+    "origin": "existing_pack"
+  },
+  "d80ed4cd9a04fb71": {
+    "forms": [
+      "Vous devez vous enregistrer et passer nos vérifications de crédit avant de pouvoir passer une commande ; un compte de crédit peut être demandé et peut être refusé."
+    ],
+    "origin": "existing_pack"
+  },
+  "a82e390ea168a8d9": {
+    "forms": [
+      "Conditions générales 4.1 et 9.8"
+    ],
+    "origin": "existing_pack"
+  },
+  "8a4eb04d06a85932": {
+    "forms": [
+      "Bleu (type blanc)"
+    ],
+    "origin": "existing_pack"
+  },
+  "408823b97df15bc9": {
+    "forms": [
+      "Orange (type encre)"
+    ],
+    "origin": "existing_pack"
+  },
+  "04cc9e6e43c790d7": {
+    "forms": [
+      "Violet (type blanc)"
+    ],
+    "origin": "existing_pack"
+  },
+  "ddd9686976ff492f": {
+    "forms": [
+      "Lilas (type encre)"
+    ],
+    "origin": "existing_pack"
+  },
+  "012575f8a4974e6c": {
+    "forms": [
+      "Vert citron (type encre)"
+    ],
+    "origin": "existing_pack"
+  },
+  "1f293f46d9fbc0cf": {
+    "forms": [
+      "Encre (type blanc)"
+    ],
+    "origin": "existing_pack"
+  },
+  "9c49e1d0e5c6b89a": {
+    "forms": [
+      "plus TVA applicable"
+    ],
+    "origin": "existing_pack"
+  },
+  "1e1b754ee80d8a48": {
+    "forms": [
+      "Impossible d'enregistrer dans ce navigateur (stockage bloqué). Utilisez \"Poser une question\" à la place."
+    ],
+    "origin": "existing_pack"
+  },
+  "70fdb2a5c192080a": {
+    "forms": [
+      "Supprimé %s."
+    ],
+    "origin": "existing_pack"
+  },
+  "9897fb36a83d0385": {
+    "forms": [
+      "%d article restant."
+    ],
+    "origin": "existing_pack"
+  },
+  "47cda6c913f37917": {
+    "forms": [
+      "Quantité pour %1$s définie sur %2$d."
+    ],
+    "origin": "existing_pack"
+  },
+  "3b823bca83751d64": {
+    "forms": [
+      "Supprimer"
+    ],
+    "origin": "existing_pack"
+  },
+  "611e54807c2d8ddf": {
+    "forms": [
+      "Quantité pour %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "b2ee4cb4d26be286": {
+    "forms": [
+      "Entreprise :\nNom du contact :\nCode postal de livraison :\nNuméro de TVA :\nBesoin pour :"
+    ],
+    "origin": "existing_pack"
+  },
+  "13c772db870d6b7a": {
+    "forms": [
+      "Chargement de la page %1$d sur %2$d..."
+    ],
+    "origin": "existing_pack"
+  },
+  "5d2f3f5c98d7e015": {
+    "forms": [
+      "Affichage de la page %1$d sur %2$d."
+    ],
+    "origin": "existing_pack"
+  },
+  "872086fdcb8beca5": {
+    "forms": [
+      "Impossible de charger la page suivante. Utilisez le bouton ou les liens de page ci-dessous."
+    ],
+    "origin": "existing_pack"
+  },
+  "cea2b1e3fb0d571f": {
+    "forms": [
+      "Vous avez atteint la fin de la liste."
+    ],
+    "origin": "existing_pack"
+  },
+  "830d178db5bf2414": {
+    "forms": [
+      "%1$d sur %2$d des résultats chargés correspondent à vos filtres."
+    ],
+    "origin": "existing_pack"
+  },
+  "dd5d29b173dbd905": {
+    "forms": [
+      "%1$d sur %2$d des lignes correspondent"
+    ],
+    "origin": "existing_pack"
+  },
+  "e87d34f4570255f3": {
+    "forms": [
+      "%d réponse sur cette page"
+    ],
+    "origin": "existing_pack"
+  },
+  "e9a4d9a91824daba": {
+    "forms": [
+      "Référence copiée."
+    ],
+    "origin": "existing_pack"
+  },
+  "8f9f14859620df8e": {
+    "forms": [
+      "Référence sélectionnée - appuyez sur Ctrl+C (Cmd+C sur un Mac) pour la copier."
+    ],
+    "origin": "existing_pack"
+  },
+  "e793931199386edc": {
+    "forms": [
+      "Rien sur cette page ne répond à cela. Les informations les plus proches que nous ayons sont ci-dessous - envoyez-nous la question et nous y répondrons."
+    ],
+    "origin": "existing_pack"
+  },
+  "90168683916886b4": {
+    "forms": [
+      "Rien sur cette page ne répond à cela. Les informations les plus proches que nous ayons sont ci-dessous."
+    ],
+    "origin": "existing_pack"
+  },
+  "7015c58784ddbc02": {
+    "forms": [
+      "Rien sur cette page ne répond à cela - envoyez-le nous ci-dessous et nous le ferons."
+    ],
+    "origin": "existing_pack"
+  },
+  "170c4f4738025da2": {
+    "forms": [
+      "Rien sur cette page ne répond à cela."
+    ],
+    "origin": "existing_pack"
+  },
+  "2f25ec491f3805e4": {
+    "forms": [
+      "Mettre en pause le diaporama"
+    ],
+    "origin": "existing_pack"
+  },
+  "0f439dd0d0b34f5d": {
+    "forms": [
+      "Lancer le diaporama"
+    ],
+    "origin": "existing_pack"
+  },
+  "3e63d36d3864769b": {
+    "forms": [
+      "Quantité %d"
+    ],
+    "origin": "existing_pack"
+  },
+  "7cd4825c783472e0": {
+    "forms": [
+      "%1$d des %2$d résultats chargés contiennent ces mots. Appuyez sur Affiner pour rechercher dans l'ensemble du catalogue."
+    ],
+    "origin": "existing_pack"
+  },
+  "8ff412c7b176afad": {
+    "forms": [
+      "La quantité doit être un nombre entier compris entre 1 et 999."
+    ],
+    "origin": "existing_pack"
+  },
+  "00fd69cfc459f538": {
+    "forms": [
+      "Comment fonctionne l'achat professionnel"
+    ],
+    "origin": "existing_pack"
+  },
+  "15d2f617c7eaf031": {
+    "forms": [
+      "Nouveautés"
+    ],
+    "origin": "existing_pack"
+  },
+  "e720e2425c96f393": {
+    "forms": [
+      "Voir toutes les nouveautés"
+    ],
+    "origin": "existing_pack"
+  },
+  "69aa1473de65006f": {
+    "forms": [
+      "%1$s articles dans %2$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "02cfee03c68270c3": {
+    "forms": [
+      "et"
+    ],
+    "origin": "existing_pack"
+  },
+  "325d761ae02db88d": {
+    "forms": [
+      "Prix TVA exclue ; la TVA est affichée séparément à la validation de la commande. Ajoutez à votre panier ou créez une liste de devis et nous vous répondrons avec les conditions commerciales."
+    ],
+    "origin": "existing_pack"
+  },
+  "81dde6784fee22f4": {
+    "forms": [
+      "Prix sur demande, les unités individuelles sont les bienvenues : créez une liste de devis et nous vous répondrons avec les prix professionnels."
+    ],
+    "origin": "existing_pack"
+  },
+  "a2f456658f5931e9": {
+    "forms": [
+      "%1$s fournit aux acheteurs professionnels britanniques : %2$s. %3$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "17d7c25799a1adb3": {
+    "forms": [
+      "Parcourir %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "301366e7582442c1": {
+    "forms": [
+      "Comment pouvons-nous vous aider ?"
+    ],
+    "origin": "existing_pack"
+  },
+  "52b8fbad86ed629c": {
+    "forms": [
+      "Les réponses proviennent de nos conditions générales publiées ; une personne répond à tout le reste."
+    ],
+    "origin": "existing_pack"
+  },
+  "a7be3ac20e5af8d7": {
+    "forms": [
+      "Les réponses proviennent de nos conditions générales publiées."
+    ],
+    "origin": "existing_pack"
+  },
+  "50027feed801f1d7": {
+    "forms": [
+      "Afficher la diapositive %1$d sur %2$d : %3$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "95cd886e7482450e": {
+    "forms": [
+      "Prix sur demande"
+    ],
+    "origin": "existing_pack"
+  },
+  "1ce5200afd6e5e17": {
+    "forms": [
+      "Produits récemment ajoutés, du plus récent au plus ancien."
+    ],
+    "origin": "existing_pack"
+  },
+  "41914b21d49a1635": {
+    "forms": [
+      "Produits récemment ajoutés, du plus récent au plus ancien. Le prix de chaque article est indiqué sur demande."
+    ],
+    "origin": "existing_pack"
+  },
+  "06b54c6341cbcab1": {
+    "forms": [
+      "Compte professionnel"
+    ],
+    "origin": "existing_pack"
+  },
+  "7c58d89ab318560e": {
+    "forms": [
+      "Connectez-vous pour accéder à vos devis, commandes et conditions commerciales enregistrés."
+    ],
+    "origin": "existing_pack"
+  },
+  "186a460939f102ca": {
+    "forms": [
+      "Se connecter"
+    ],
+    "origin": "existing_pack"
+  },
+  "9a5b71c882f5e270": {
+    "forms": [
+      "Nouveau client ?"
+    ],
+    "origin": "existing_pack"
+  },
+  "8f604f1e5b4e7e0b": {
+    "forms": [
+      "Ouvrir un compte professionnel"
+    ],
+    "origin": "existing_pack"
+  },
+  "55f2c187407e8c44": {
+    "forms": [
+      "Acheter maintenant"
+    ],
+    "origin": "existing_pack"
+  },
+  "915053aed3597448": {
+    "forms": [
+      "%1$d sur %2$d : %3$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "b1353b4c614a2018": {
+    "forms": [
+      "diapositive"
+    ],
+    "origin": "existing_pack"
+  },
+  "3ca9f8b653e9c371": {
+    "forms": [
+      "carrousel"
+    ],
+    "origin": "existing_pack"
+  },
+  "cf9483c24c14efce": {
+    "forms": [
+      "Départements en vedette"
+    ],
+    "origin": "existing_pack"
+  },
+  "f1cb30a2dea59708": {
+    "forms": [
+      "Choisir une diapositive"
+    ],
+    "origin": "existing_pack"
+  },
+  "6ea69d845316fdaa": {
+    "forms": [
+      "Diapositive précédente"
+    ],
+    "origin": "existing_pack"
+  },
+  "6fa56d19fd4e0536": {
+    "forms": [
+      "Diapositive suivante"
+    ],
+    "origin": "existing_pack"
+  },
+  "ed94b1b90b677f5a": {
+    "forms": [
+      "Voir plus"
+    ],
+    "origin": "existing_pack"
+  },
+  "0068b17ec3220ef0": {
+    "forms": [
+      "%s articles"
+    ],
+    "origin": "existing_pack"
+  },
+  "4d34d21f2a80d635": {
+    "forms": [
+      "en %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "7fbf318104be3aa4": {
+    "forms": [
+      "Prix total"
+    ],
+    "origin": "existing_pack"
+  },
+  "7669a8ed4d0d51a7": {
+    "forms": [
+      "%s TVA exclue"
+    ],
+    "origin": "existing_pack"
+  },
+  "4dcabb4c813f5cce": {
+    "forms": [
+      "TVA %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "c1931b676ca38cdd": {
+    "forms": [
+      "Total TTC %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "a8e7bd5dc2ce1eef": {
+    "forms": [
+      "Taxe de vente %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "db5b2b39965cf5c9": {
+    "forms": [
+      "Recouvrement de TVA : la TVA est imputée à l'acheteur."
+    ],
+    "origin": "existing_pack"
+  },
+  "5b294244a17331fe": {
+    "forms": [
+      "Les prix sont indiqués hors TVA, le montant de la TVA étant indiqué séparément."
+    ],
+    "origin": "existing_pack"
+  },
+  "613c440082da908f": {
+    "forms": [
+      "Chaque prix indiqué est le prix total."
+    ],
+    "origin": "existing_pack"
+  },
+  "88162b38c0a845fb": {
+    "forms": [
+      "Les prix excluent la taxe de vente applicable, qui est affichée avant le paiement."
+    ],
+    "origin": "existing_pack"
+  },
+  "ae5e6667fe773cc2": {
+    "forms": [
+      "Poids"
+    ],
+    "origin": "existing_pack"
+  },
+  "5d731f18c4ac2452": {
+    "forms": [
+      "Détails du produit"
+    ],
+    "origin": "existing_pack"
+  },
+  "a5e8306c834b3da5": {
+    "forms": [
+      "Vous n'avez pas trouvé de réponse ici ? Veuillez nous envoyer la question en joignant la référence du produit et nous y répondrons avec votre devis."
+    ],
+    "origin": "existing_pack"
+  },
+  "be879cef805fde4c": {
+    "forms": [
+      "Envoyer cette question par e-mail"
+    ],
+    "origin": "existing_pack"
+  },
+  "1666f7aba1925da7": {
+    "forms": [
+      "Posez la question à une personne sur notre page de contact - indiquez la référence du produit %s dans votre message."
+    ],
+    "origin": "existing_pack"
+  },
+  "95db262a8684618b": {
+    "forms": [
+      "Copier la référence"
+    ],
+    "origin": "existing_pack"
+  },
+  "e81ec1e56ec06007": {
+    "forms": [
+      "Demande : %1$s (%2$s)"
+    ],
+    "origin": "existing_pack"
+  },
+  "f39a010e6f06e0e2": {
+    "forms": [
+      "Renseignez-vous sur ce produit"
+    ],
+    "origin": "existing_pack"
+  },
+  "64ec3ba00d0fd490": {
+    "forms": [
+      "En stock"
+    ],
+    "origin": "existing_pack"
+  },
+  "7408577c907a8793": {
+    "forms": [
+      "Disponibilité sur demande"
+    ],
+    "origin": "existing_pack"
+  },
+  "27f556ec3e8c9ea3": {
+    "forms": [
+      "Disponibilité : confirmée sur devis"
+    ],
+    "origin": "existing_pack"
+  },
+  "08c23f181f982441": {
+    "forms": [
+      "Commande minimale : %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "dc715e4d9b735f8c": {
+    "forms": [
+      "Poser une question"
+    ],
+    "origin": "existing_pack"
+  },
+  "3f166ed77fbd241e": {
+    "forms": [
+      "Référence de la demande : %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "2d414de829a01adc": {
+    "forms": [
+      "Fournisseur professionnel au Royaume-Uni"
+    ],
+    "origin": "existing_pack"
+  },
+  "5d27f3e8a9487a01": {
+    "forms": [
+      "Spécifications fournies par le fabricant"
+    ],
+    "origin": "existing_pack"
+  },
+  "444a77ce2d4c382c": {
+    "forms": [
+      "Acheter en tant qu'entreprise"
+    ],
+    "origin": "existing_pack"
+  },
+  "dc1d729f753951b7": {
+    "forms": [
+      "Actions rapides"
+    ],
+    "origin": "existing_pack"
+  },
+  "6fda51a1f9625430": {
+    "forms": [
+      "Ajouter au devis"
+    ],
+    "origin": "existing_pack"
+  },
+  "852a058ef453d31d": {
+    "forms": [
+      "Photo du produit en taille réelle"
+    ],
+    "origin": "existing_pack"
+  },
+  "3445f4690e9b43b3": {
+    "forms": [
+      "Fermer"
+    ],
+    "origin": "existing_pack"
+  },
+  "5a76f06319c690b9": {
+    "forms": [
+      "Photo précédente"
+    ],
+    "origin": "existing_pack"
+  },
+  "90af490d5dcade21": {
+    "forms": [
+      "Photo suivante"
+    ],
+    "origin": "existing_pack"
+  },
+  "b2eed3cddfe38951": {
+    "forms": [
+      "%1$s, photo %2$d sur %3$d"
+    ],
+    "origin": "existing_pack"
+  },
+  "a08255e3f120c6cb": {
+    "forms": [
+      "Afficher : %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "0f4573d103507ed7": {
+    "forms": [
+      "Photos du produit"
+    ],
+    "origin": "existing_pack"
+  },
+  "72a87bdbf89fdbb9": {
+    "forms": [
+      "Zoom : ouvrir la photo en taille réelle"
+    ],
+    "origin": "existing_pack"
+  },
+  "da9f36f5552d5ad9": {
+    "forms": [
+      "Ajouter à la liste de devis"
+    ],
+    "origin": "existing_pack"
+  },
+  "0f5b1ce7bb08f9d6": {
+    "forms": [
+      "Demande de devis : %1$s%2$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "8d837895967e9a19": {
+    "forms": [
+      "Demander un devis"
+    ],
+    "origin": "existing_pack"
+  },
+  "8429e96826b193e9": {
+    "forms": [
+      "%s : spécifications, documents et conditions commerciales. Tarifs sur demande."
+    ],
+    "origin": "existing_pack"
+  },
+  "bac2090945a9b655": {
+    "forms": [
+      "%1$s à %2$s : parcourez par département ou marque et créez une liste de devis ; nous vous répondrons avec les prix professionnels, la disponibilité et le délai de livraison."
+    ],
+    "origin": "existing_pack"
+  },
+  "00ff3a0fc23e8292": {
+    "forms": [
+      "Ce département"
+    ],
+    "origin": "existing_pack"
+  },
+  "7be099185738a896": {
+    "forms": [
+      "Bande de département (sous la ceinture d'en-tête)"
+    ],
+    "origin": "existing_pack"
+  },
+  "b0dea387c018be13": {
+    "forms": [
+      "Colonne de pied de page 1"
+    ],
+    "origin": "existing_pack"
+  },
+  "d7244f143f9c5e70": {
+    "forms": [
+      "Colonne de pied de page 2"
+    ],
+    "origin": "existing_pack"
+  },
+  "08bba592ac3e454b": {
+    "forms": [
+      "Colonne de pied de page 3"
+    ],
+    "origin": "existing_pack"
+  },
+  "f23125dba13203df": {
+    "forms": [
+      "Colonne de pied de page 4"
+    ],
+    "origin": "existing_pack"
+  },
+  "5c88f1b763f4d5ba": {
+    "forms": [
+      "Bonjour, %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "946c2ff4c2b65a26": {
+    "forms": [
+      "Bonjour, connectez-vous"
+    ],
+    "origin": "existing_pack"
+  },
+  "04ebaa1b1c7e494b": {
+    "forms": [
+      "Livrer à"
+    ],
+    "origin": "existing_pack"
+  },
+  "175e9be1c603c876": {
+    "forms": [
+      "Compte et listes"
+    ],
+    "origin": "existing_pack"
+  },
+  "1ecfcb1a05da0a53": {
+    "forms": [
+      "& Commandes"
+    ],
+    "origin": "existing_pack"
+  },
+  "0cb8346e4c98b3f2": {
+    "forms": [
+      "Votre"
+    ],
+    "origin": "existing_pack"
+  },
+  "37f86a94714b4b06": {
+    "forms": [
+      "Liste de devis"
+    ],
+    "origin": "existing_pack"
+  },
+  "f6e1539fb40d9118": {
+    "forms": [
+      "Panier"
+    ],
+    "origin": "existing_pack"
+  },
+  "80d82332fde02e78": {
+    "forms": [
+      "Départements"
+    ],
+    "origin": "existing_pack"
+  },
+  "01f2523fca72b1c8": {
+    "forms": [
+      "Tout"
+    ],
+    "origin": "existing_pack"
+  },
+  "a90833fc38cdf8f5": {
+    "forms": [
+      "Dans ce département"
+    ],
+    "origin": "existing_pack"
+  },
+  "e4bcbd847955f824": {
+    "forms": [
+      "Accueil"
+    ],
+    "origin": "existing_pack"
+  },
+  "15b15cfa4dc16214": {
+    "forms": [
+      "Résultats pour « %s »"
+    ],
+    "origin": "existing_pack"
+  },
+  "93806d0ea809f62a": {
+    "forms": [
+      "Tous les départements"
+    ],
+    "origin": "existing_pack"
+  },
+  "d544fa95b71c4c1c": {
+    "forms": [
+      "Fil d'Ariane"
+    ],
+    "origin": "existing_pack"
+  },
+  "6d2ee1a990bdeb7b": {
+    "forms": [
+      "Marque"
+    ],
+    "origin": "existing_pack"
+  },
+  "c5f9cda0ff7ad7a1": {
+    "forms": [
+      "EAN"
+    ],
+    "origin": "existing_pack"
+  },
+  "f1a07dd9b5a65c2d": {
+    "forms": [
+      "Disponible"
+    ],
+    "origin": "existing_pack"
+  },
+  "f16ca176ce6b9b76": {
+    "forms": [
+      "Commande min."
+    ],
+    "origin": "existing_pack"
+  },
+  "8b25e256519deae2": {
+    "forms": [
+      "Conditions commerciales cotées par client"
+    ],
+    "origin": "existing_pack"
+  },
+  "858d931ce7a034de": {
+    "forms": [
+      "Ajouter au panier"
+    ],
+    "origin": "existing_pack"
+  },
+  "162fe3312f5a137c": {
+    "forms": [
+      "Spécifications complètes"
+    ],
+    "origin": "existing_pack"
+  },
+  "474026d2e5576cf8": {
+    "forms": [
+      "En vedette"
+    ],
+    "origin": "existing_pack"
+  },
+  "7af97bc02dbc97b8": {
+    "forms": [
+      "Prix : du plus bas au plus élevé"
+    ],
+    "origin": "existing_pack"
+  },
+  "b972a3f86a75d2f7": {
+    "forms": [
+      "Prix : du plus élevé au plus bas"
+    ],
+    "origin": "existing_pack"
+  },
+  "e95c2a52ae696167": {
+    "forms": [
+      "Pertinence"
+    ],
+    "origin": "existing_pack"
+  },
+  "d94376cd3d07b399": {
+    "forms": [
+      "%1$s sur %2$s %3$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "bec706d1920ecce1": {
+    "forms": [
+      "Trier par"
+    ],
+    "origin": "existing_pack"
+  },
+  "6c1b33343bd7e0e7": {
+    "forms": [
+      "Aller"
+    ],
+    "origin": "existing_pack"
+  },
+  "351acbe33a76ecce": {
+    "forms": [
+      "Précédent"
+    ],
+    "origin": "existing_pack"
+  },
+  "7e4e8da770968702": {
+    "forms": [
+      "Suivant"
+    ],
+    "origin": "existing_pack"
+  },
+  "b5400087c55aa6cb": {
+    "forms": [
+      "Page %1$s sur %2$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "140a6c089deba3ca": {
+    "forms": [
+      "Charger plus"
+    ],
+    "origin": "existing_pack"
+  },
+  "9bf8514dfc21c026": {
+    "forms": [
+      "résultats"
+    ],
+    "origin": "existing_pack"
+  },
+  "6e4d9fdf981ab59b": {
+    "forms": [
+      "Page générée le %s."
+    ],
+    "origin": "existing_pack"
+  },
+  "6be9663633d2624f": {
+    "forms": [
+      "Aucune évaluation ou avis de quelque nature que ce soit n'est affiché sur cette page."
+    ],
+    "origin": "existing_pack"
+  },
+  "c06be57752a4e97a": {
+    "forms": [
+      "Provenance des données."
+    ],
+    "origin": "existing_pack"
+  },
+  "3bdef46e81cd496b": {
+    "forms": [
+      "Données produit de notre catalogue."
+    ],
+    "origin": "existing_pack"
+  },
+  "e93b8c59b92133ba": {
+    "forms": [
+      "Données produit de notre catalogue, dernière mise à jour le %s."
+    ],
+    "origin": "existing_pack"
+  },
+  "dacc18f328aa582a": {
+    "forms": [
+      "Demande de devis"
+    ],
+    "origin": "existing_pack"
+  },
+  "9c271b119ec0417f": {
+    "forms": [
+      "Aide automatisée"
+    ],
+    "origin": "existing_pack"
+  },
+  "9af5eb680c30f909": {
+    "forms": [
+      "À propos de nous"
+    ],
+    "origin": "existing_pack"
+  },
+  "d53993fa5441906e": {
+    "forms": [
+      "Contactez-nous"
+    ],
+    "origin": "existing_pack"
+  },
+  "61a6c82db60b0917": {
+    "forms": [
+      "Demander un devis"
+    ],
+    "origin": "existing_pack"
+  },
+  "c9fbe61a5512451d": {
+    "forms": [
+      "Vos commandes"
+    ],
+    "origin": "existing_pack"
+  },
+  "6f026990bb818cb5": {
+    "forms": [
+      "Votre liste de devis"
+    ],
+    "origin": "existing_pack"
+  },
+  "4e84ba2e9fb4e9f0": {
+    "forms": [
+      "Politique de confidentialité"
+    ],
+    "origin": "existing_pack"
+  },
+  "6c011d16def3725f": {
+    "forms": [
+      "Conditions générales"
+    ],
+    "origin": "existing_pack"
+  },
+  "f58a016cd4467b6d": {
+    "forms": [
+      "articles"
+    ],
+    "origin": "existing_pack"
+  },
+  "33e0e2b95495dd31": {
+    "forms": [
+      "Départements les plus fournis"
+    ],
+    "origin": "existing_pack"
+  },
+  "4566ef3030ced14b": {
+    "forms": [
+      "Retour en haut"
+    ],
+    "origin": "existing_pack"
+  },
+  "3161135746d50cac": {
+    "forms": [
+      "Pied de page"
+    ],
+    "origin": "existing_pack"
+  },
+  "06917a4d5cea07e8": {
+    "forms": [
+      "Rien n'a encore été enregistré. Utilisez \"Ajouter à la liste de devis\" sur n'importe quel produit."
+    ],
+    "origin": "existing_pack"
+  },
+  "f82815087a9eac7d": {
+    "forms": [
+      "Envoyer cette demande de devis par e-mail"
+    ],
+    "origin": "existing_pack"
+  },
+  "934334b159b6a22e": {
+    "forms": [
+      "Enregistré uniquement dans ce navigateur. L'e-mail est envoyé à %s avec votre liste d'articles ; nous vous répondrons avec les prix professionnels et la disponibilité."
+    ],
+    "origin": "existing_pack"
+  },
+  "207aeb83ca64ac87": {
+    "forms": [
+      "Enregistré uniquement dans ce navigateur."
+    ],
+    "origin": "existing_pack"
+  },
+  "a8448311020e252b": {
+    "forms": [
+      "Affiner les résultats"
+    ],
+    "origin": "existing_pack"
+  },
+  "d379916bb5af6a14": {
+    "forms": [
+      "Département"
+    ],
+    "origin": "existing_pack"
+  },
+  "45067f35a854da92": {
+    "forms": [
+      "Disponibilité"
+    ],
+    "origin": "existing_pack"
+  },
+  "2a9a192b4e17ec92": {
+    "forms": [
+      "En stock maintenant"
+    ],
+    "origin": "existing_pack"
+  },
+  "c3efb9efcd653abb": {
+    "forms": [
+      "Les filtres réduisent les résultats déjà chargés sur cette page ; les liens ci-dessus ouvrent les listes complètes des départements."
+    ],
+    "origin": "existing_pack"
+  },
+  "296c8e0c68f823fd": {
+    "forms": [
+      "ce produit"
+    ],
+    "origin": "existing_pack"
+  },
+  "76d7bffcf8017864": {
+    "forms": [
+      "Comment puis-je obtenir un prix pour %s ?"
+    ],
+    "origin": "existing_pack"
+  },
+  "859aced843584b64": {
+    "forms": [
+      "Puis-je commander une seule unité ?"
+    ],
+    "origin": "existing_pack"
+  },
+  "4ebc8fcf2ccfebfb": {
+    "forms": [
+      "Pouvez-vous livrer directement à mon client ?"
+    ],
+    "origin": "existing_pack"
+  },
+  "404229397c6c12d6": {
+    "forms": [
+      "Comment puis-je retourner un article ?"
+    ],
+    "origin": "existing_pack"
+  },
+  "ff7c782e15338347": {
+    "forms": [
+      "Quelle garantie s'applique ?"
+    ],
+    "origin": "existing_pack"
+  },
+  "0b2ac7b89ec5a805": {
+    "forms": [
+      "Ai-je besoin d'un compte professionnel pour commander ?"
+    ],
+    "origin": "existing_pack"
+  },
+  "2a68cdfb30ea3b37": {
+    "forms": [
+      "Qui vous vendez"
+    ],
+    "origin": "existing_pack"
+  },
+  "c0d36c106c8b227d": {
+    "forms": [
+      "Vous achetez auprès de %1$s. Questions : %2$s."
+    ],
+    "origin": "existing_pack"
+  },
+  "4e98bddb0b38463e": {
+    "forms": [
+      "Vous achetez auprès de %s."
+    ],
+    "origin": "existing_pack"
+  },
+  "f1d999d3fb702dcf": {
+    "forms": [
+      "TVA"
+    ],
+    "origin": "existing_pack"
+  },
+  "b604c2d5cb8c39ce": {
+    "forms": [
+      "La TVA est indiquée sur notre facture de TVA."
+    ],
+    "origin": "existing_pack"
+  },
+  "9cd8c1c6d29c4ff1": {
+    "forms": [
+      "Acheter chez nous"
+    ],
+    "origin": "existing_pack"
+  },
+  "2b1b3f1e11377b57": {
+    "forms": [
+      "Cette page n'affiche pas de prix jusqu'à ce que les prix soient configurés pour votre destination."
+    ],
+    "origin": "existing_pack"
+  },
+  "2d8c074218827208": {
+    "forms": [
+      "Panier indisponible jusqu'à la configuration des prix."
+    ],
+    "origin": "existing_pack"
+  },
+  "9c6e48cc7e0a841f": {
+    "forms": [
+      "Les prix, la TVA et la livraison proviennent du magasin au moment où cette page est affichée."
+    ],
+    "origin": "existing_pack"
+  },
+  "c42ae48b2fc95efb": {
+    "forms": [
+      "Publié"
+    ],
+    "origin": "existing_pack"
+  },
+  "3dc0a320beb95a6f": {
+    "forms": [
+      "Rien n'est encore publié ici."
+    ],
+    "origin": "existing_pack"
+  },
+  "8cd40b541e6b3393": {
+    "forms": [
+      "Connecté en tant que %s. Les commandes, les adresses et les détails du compte se trouvent dans les onglets ci-dessous."
+    ],
+    "origin": "existing_pack"
+  },
+  "f24469364b13d98a": {
+    "forms": [
+      "Connectez-vous ou enregistrez-vous pour un compte professionnel afin de consulter vos commandes, vos adresses et vos conditions commerciales."
+    ],
+    "origin": "existing_pack"
+  },
+  "9fbc82119b2952ea": {
+    "forms": [
+      "Votre compte professionnel"
+    ],
+    "origin": "existing_pack"
+  },
+  "3211411d7222d73d": {
+    "forms": [
+      "Votre panier contient %d article.",
+      "Votre panier contient %d articles."
+    ],
+    "origin": "existing_pack"
+  },
+  "b8276828c5dc91d7": {
+    "forms": [
+      "Prix TVA exclue ; la TVA est affichée séparément à la validation de la commande, et la livraison est affichée ici avant la validation de la commande."
+    ],
+    "origin": "existing_pack"
+  },
+  "20293aaa1bcf6253": {
+    "forms": [
+      "La taxe de vente est calculée à la validation de la commande, et la livraison est affichée ici avant la validation de la commande."
+    ],
+    "origin": "existing_pack"
+  },
+  "1df3a8b65007c733": {
+    "forms": [
+      "Les prix totaux sont affichés, et la livraison est affichée ici avant la validation de la commande."
+    ],
+    "origin": "existing_pack"
+  },
+  "07e6af78eaf0a3f7": {
+    "forms": [
+      "La livraison est affichée ici avant la validation de la commande."
+    ],
+    "origin": "existing_pack"
+  },
+  "9d15bf2337b29074": {
+    "forms": [
+      "Votre panier est vide. Ajoutez des produits depuis n'importe quel département, ou créez une liste de devis à la place."
+    ],
+    "origin": "existing_pack"
+  },
+  "c17cc78837a75da2": {
+    "forms": [
+      "Demande de devis pour le panier (%d article)",
+      "Demande de devis pour le panier (%d articles)"
+    ],
+    "origin": "existing_pack"
+  },
+  "8c1a913303108960": {
+    "forms": [
+      "Demander un devis pour ce panier"
+    ],
+    "origin": "existing_pack"
+  },
+  "19c181c93853eca7": {
+    "forms": [
+      "Nous répondons par e-mail avec les prix professionnels, la disponibilité et le délai de livraison."
+    ],
+    "origin": "existing_pack"
+  },
+  "a13068b797ee8940": {
+    "forms": [
+      "Votre panier"
+    ],
+    "origin": "existing_pack"
+  },
+  "8ac392072faca1cb": {
+    "forms": [
+      "Vos coordonnées, la livraison et le paiement sur une seule page. Prix TVA exclue ; la TVA est affichée séparément à la validation de la commande, et le total de la commande comprend la livraison."
+    ],
+    "origin": "existing_pack"
+  },
+  "14242103aaba6a7f": {
+    "forms": [
+      "Vos coordonnées, la livraison et le paiement sur une seule page. La taxe de vente est calculée à la validation de la commande, et le total de la commande comprend la livraison."
+    ],
+    "origin": "existing_pack"
+  },
+  "639039e6df4ae979": {
+    "forms": [
+      "Vos coordonnées, la livraison et le paiement sur une seule page. Les prix totaux sont affichés, et le total de la commande comprend la livraison."
+    ],
+    "origin": "existing_pack"
+  },
+  "9c5afeed2fa1aa2e": {
+    "forms": [
+      "Vos coordonnées, la livraison et le paiement sur une seule page. Le total de la commande comprend la livraison."
+    ],
+    "origin": "existing_pack"
+  },
+  "890c7d4597fafe2a": {
+    "forms": [
+      "résultats pour “%s”"
+    ],
+    "origin": "existing_pack"
+  },
+  "92760df8f7ed1ecd": {
+    "forms": [
+      "Affinez ces résultats, parcourez le département, ou contactez un conseiller."
+    ],
+    "origin": "existing_pack"
+  },
+  "03ad7e25c75d3798": {
+    "forms": [
+      "Affinez ces résultats ou parcourez le département."
+    ],
+    "origin": "existing_pack"
+  },
+  "bfda690802568247": {
+    "forms": [
+      "Affiner les résultats"
+    ],
+    "origin": "existing_pack"
+  },
+  "bc019c7a62fa82da": {
+    "forms": [
+      "Ajoutez des mots-clés pour affiner ces résultats"
+    ],
+    "origin": "existing_pack"
+  },
+  "1a9057677b13822e": {
+    "forms": [
+      "Affiner"
+    ],
+    "origin": "existing_pack"
+  },
+  "818127d7a9e90471": {
+    "forms": [
+      "Parcourir le département"
+    ],
+    "origin": "existing_pack"
+  },
+  "5e7b7452ae3cc57d": {
+    "forms": [
+      "Parcourir tous les %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "067eb1cfb513db7f": {
+    "forms": [
+      "J'ai recherché « %s » et j'ai besoin d'aide pour trouver l'article approprié."
+    ],
+    "origin": "existing_pack"
+  },
+  "c5f0867433bb2c5b": {
+    "forms": [
+      "Posez une question à l'assistant automatisé"
+    ],
+    "origin": "existing_pack"
+  },
+  "f240a533cf662030": {
+    "forms": [
+      "Aucun produit ne correspond à « %1$s » sur %2$s. Essayez d'autres mots ou une catégorie ci-dessous, ou contactez un conseiller : nous vous répondrons."
+    ],
+    "origin": "existing_pack"
+  },
+  "45a96462a0a6a34b": {
+    "forms": [
+      "Aucun produit ne correspond à « %1$s » sur %2$s. Essayez d'autres mots ou une catégorie ci-dessous."
+    ],
+    "origin": "existing_pack"
+  },
+  "47c6d1dec4292bdd": {
+    "forms": [
+      "Aucun résultat pour « %s »"
+    ],
+    "origin": "existing_pack"
+  },
+  "dd0939427c0c3f53": {
+    "forms": [
+      "Essayez d'autres mots, commencez par une catégorie, ou contactez un conseiller."
+    ],
+    "origin": "existing_pack"
+  },
+  "bf991c96958ab92c": {
+    "forms": [
+      "Essayez d'autres mots ou commencez par une catégorie."
+    ],
+    "origin": "existing_pack"
+  },
+  "d9ad2c0b900da90d": {
+    "forms": [
+      "Rechercher à nouveau"
+    ],
+    "origin": "existing_pack"
+  },
+  "b63cf8eec99762b4": {
+    "forms": [
+      "Essayez moins de mots ou des mots différents"
+    ],
+    "origin": "existing_pack"
+  },
+  "c8ab478e913b40d7": {
+    "forms": [
+      "Recherche"
+    ],
+    "origin": "existing_pack"
+  },
+  "184a51ab80096026": {
+    "forms": [
+      "J'ai recherché « %s » et je n'ai pas trouvé ce dont j'ai besoin."
+    ],
+    "origin": "existing_pack"
+  },
+  "fbaef773a043246b": {
+    "forms": [
+      "%1$s résultat pour « %2$s » sur %3$s",
+      "%1$s résultats pour « %2$s » sur %3$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "23b876b656e193bd": {
+    "forms": [
+      ", dirigé par %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "7f7e920ea0aa604e": {
+    "forms": [
+      ". Ajoutez au panier, ou créez une liste de devis et nous vous répondrons avec les conditions commerciales."
+    ],
+    "origin": "existing_pack"
+  },
+  "b7f807da94507496": {
+    "forms": [
+      ". Les prix sont sur demande : ajoutez des articles à une liste de devis et nous vous répondrons avec les prix professionnels."
+    ],
+    "origin": "existing_pack"
+  },
+  "b672ca2a41520b19": {
+    "forms": [
+      "Informations clés"
+    ],
+    "origin": "existing_pack"
+  },
+  "357fd39983d19301": {
+    "forms": [
+      "Résultats"
+    ],
+    "origin": "existing_pack"
+  },
+  "d17acbe8bf9b1232": {
+    "forms": [
+      "Aucun produit n'est actuellement répertorié dans ce département. Contactez-nous : nous nous procurons des produits professionnels sur demande."
+    ],
+    "origin": "existing_pack"
+  },
+  "146b2d560cddd07e": {
+    "forms": [
+      "Besoin d'aide pour choisir ?"
+    ],
+    "origin": "existing_pack"
+  },
+  "798ecbd6e3cffb63": {
+    "forms": [
+      "Un guide succinct uniquement basé sur les informations listées sur cette page."
+    ],
+    "origin": "existing_pack"
+  },
+  "3ae8073dbb190831": {
+    "forms": [
+      "Affinez par marque sous Affiner les résultats : cette page répertorie %s et d'autres."
+    ],
+    "origin": "existing_pack"
+  },
+  "a3099f559fb88134": {
+    "forms": [
+      "Filtrer les spécifications"
+    ],
+    "origin": "existing_pack"
+  },
+  "464cc389e902a960": {
+    "forms": [
+      "par exemple poids, couleur, garantie"
+    ],
+    "origin": "existing_pack"
+  },
+  "906cf77222fe3591": {
+    "forms": [
+      "Informations sur le produit"
+    ],
+    "origin": "existing_pack"
+  },
+  "a9b6680d3afac9f6": {
+    "forms": [
+      "Spécifications telles que répertoriées dans notre catalogue. Les lignes indiquant un prix, une évaluation, un avis ou un classement ne sont jamais affichées."
+    ],
+    "origin": "existing_pack"
+  },
+  "6cb6cfeebe437284": {
+    "forms": [
+      "%1$d faits dans %2$d groupes"
+    ],
+    "origin": "existing_pack"
+  },
+  "5b6d50e60f8f14b3": {
+    "forms": [
+      "Ouvrir %s dans un nouvel onglet"
+    ],
+    "origin": "existing_pack"
+  },
+  "35a546b3e743cf69": {
+    "forms": [
+      "ouvre le site du fabricant"
+    ],
+    "origin": "existing_pack"
+  },
+  "2997905503ef3be2": {
+    "forms": [
+      "Guides et documents produits"
+    ],
+    "origin": "existing_pack"
+  },
+  "c0580c350686e300": {
+    "forms": [
+      "Documents du fabricant · s'ouvre ici, chargé uniquement lorsque vous l'ouvrez"
+    ],
+    "origin": "existing_pack"
+  },
+  "514ff9b831440ddd": {
+    "forms": [
+      "Documents du fabricant · liens vers le site du fabricant"
+    ],
+    "origin": "existing_pack"
+  },
+  "c06344f2c77e714f": {
+    "forms": [
+      "Contenu de la boîte"
+    ],
+    "origin": "existing_pack"
+  },
+  "26184f7fb162e047": {
+    "forms": [
+      "Tel que répertorié par le fabricant."
+    ],
+    "origin": "existing_pack"
+  },
+  "67d35fc3c69f7cb0": {
+    "forms": [
+      "Poser une question à l'assistant automatisé concernant ce produit"
+    ],
+    "origin": "existing_pack"
+  },
+  "7262f4db56e0a492": {
+    "forms": [
+      "par exemple, quelles interfaces, puis-je livrer chez mon client"
+    ],
+    "origin": "existing_pack"
+  },
+  "fd3a7e2776c3189b": {
+    "forms": [
+      "Questions et réponses"
+    ],
+    "origin": "existing_pack"
+  },
+  "5319c8a300727a1d": {
+    "forms": [
+      "Les réponses aux questions commerciales réitèrent nos conditions générales publiées et nomment la clause. Nous ne publions pas les questions ou réponses d’autres clients."
+    ],
+    "origin": "existing_pack"
+  },
+  "b01cfc186b3024d5": {
+    "forms": [
+      "%d question répondue",
+      "%d questions répondues"
+    ],
+    "origin": "existing_pack"
+  },
+  "dd369e5ef91f984d": {
+    "forms": [
+      "Résumé"
+    ],
+    "origin": "existing_pack"
+  },
+  "24275e81b4384578": {
+    "forms": [
+      "Points clés"
+    ],
+    "origin": "existing_pack"
+  },
+  "e651695671a6bdc4": {
+    "forms": [
+      "Spécifications"
+    ],
+    "origin": "existing_pack"
+  },
+  "5b1b98241909bd36": {
+    "forms": [
+      "Dans la boîte"
+    ],
+    "origin": "existing_pack"
+  },
+  "606e7f15d9fdc7c1": {
+    "forms": [
+      "Acheter"
+    ],
+    "origin": "existing_pack"
+  },
+  "f58e05da8490f124": {
+    "forms": [
+      "Sur cette page"
+    ],
+    "origin": "existing_pack"
+  },
+  "99cef1ec0dcaf315": {
+    "forms": [
+      "Seul vous pouvez voir cette note : le titre du produit n’est pas affiché aux acheteurs car il ne respecte pas le contrôle de contenu DMCC du thème (un nom de promotion, un prix, une évaluation, un classement ou une indication d’urgence, ou un nombre qui n’est lié à aucune unité). Les acheteurs voient le SKU comme titre et le produit est masqué des listes jusqu’à ce que le titre soit modifié."
+    ],
+    "origin": "existing_pack"
+  },
+  "5eafcd42bcd275bd": {
+    "forms": [
+      "par"
+    ],
+    "origin": "existing_pack"
+  },
+  "ae33652a624545af": {
+    "forms": [
+      "SKU"
+    ],
+    "origin": "existing_pack"
+  },
+  "1ef15a8fe9c79ad9": {
+    "forms": [
+      "En un coup d’œil"
+    ],
+    "origin": "existing_pack"
+  },
+  "5cf068d648ce1426": {
+    "forms": [
+      "À propos de cet article"
+    ],
+    "origin": "existing_pack"
+  },
+  "4e9e5bc43e112377": {
+    "forms": [
+      "Le %1$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "c891b4675b87b792": {
+    "forms": [
+      "(numéro de pièce %s)"
+    ],
+    "origin": "existing_pack"
+  },
+  "7152e5d23bf4b023": {
+    "forms": [
+      "est fabriqué par %s et"
+    ],
+    "origin": "existing_pack"
+  },
+  "bcaa3aa5292021b2": {
+    "forms": [
+      "Marques sur cette page"
+    ],
+    "origin": "existing_pack"
+  },
+  "9c08103ba6101980": {
+    "forms": [
+      "Départements sur cette page"
+    ],
+    "origin": "existing_pack"
+  },
+  "77d42fd3d0c2848d": {
+    "forms": [
+      "En stock sur cette page"
+    ],
+    "origin": "existing_pack"
+  },
+  "dcf461659d7b4e4a": {
+    "forms": [
+      "Rechercher %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "02ca3b76abbd5600": {
+    "forms": [
+      "Rechercher dans le département"
+    ],
+    "origin": "existing_pack"
+  },
+  "0cfcbdb3f796cca6": {
+    "forms": [
+      "Tous les départements"
+    ],
+    "origin": "existing_pack"
+  },
+  "87eea86828518f09": {
+    "forms": [
+      "Un thème de catalogue commercial pour WordPress et WooCommerce. L'architecture d'information éprouvée d'un grand marché – ceinture d'en-tête avec recherche par département, bande de département, résultats en ligne avec une barre latérale d'affinage, page produit de fiche technique avec une boîte d'achat collante, page d'accueil en ligne – rendue dans son propre système de conception turquoise et ambre. Prix sur demande par défaut avec une liste de devis côté client ; prix rendus par destination (TVA exclue avec TVA affichée séparément, un total TTC, ou plus les taxes de vente applicables, selon l'endroit où se trouve l'acheteur) et le panier WooCommerce lorsqu'il est activé. Pas de flash de vente, de prix barrés, de notes par étoiles, d'avis ou de badges de best-seller, jamais. Un assistant automatisé interne répond depuis la page et vos conditions générales publiées. Un graphique JSON-LD par page, les robots d'exploration AI autorisés dans robots.txt. Polices, scripts et styles sont tous locaux : aucune requête tierce au chargement de la page ; les documents du fabricant s'ouvrent à la demande sous forme de liens simples."
+    ],
+    "origin": "existing_pack"
+  },
+  "f6b4379102cb2b15": {
+    "forms": [
+      "Ouvrez un département dans la liste à gauche pour voir uniquement ce type de produit."
+    ],
+    "origin": "existing_pack"
+  },
+  "00f08b2c62224a28": {
+    "forms": [
+      "Vérifiez la disponibilité sur chaque ligne : En stock, ou Disponibilité sur demande, avec le délai de livraison lorsque le magasin le publie."
+    ],
+    "origin": "existing_pack"
+  },
+  "e4ee24cc654eca12": {
+    "forms": [
+      "J'ai besoin d'aide pour choisir parmi %s."
+    ],
+    "origin": "existing_pack"
+  },
+  "3ba116e4050a2ea7": {
+    "forms": [
+      "Acheter %s chez nous"
+    ],
+    "origin": "existing_pack"
+  },
+  "3aa308a3450c4bcc": {
+    "forms": [
+      "%1$s à %2$s : %3$s produits de %4$s marques"
+    ],
+    "origin": "existing_pack"
+  },
+  "889e371c40ed92d7": {
+    "forms": [
+      "%1$s à %2$s : %3$s produits"
+    ],
+    "origin": "existing_pack"
+  },
+  "2a2fafacf288291e": {
+    "forms": [
+      ". Parcourez par département ou par marque, ajoutez au panier, ou créez une liste de devis et nous vous répondrons avec les conditions commerciales."
+    ],
+    "origin": "existing_pack"
+  },
+  "a69ebda7530c342b": {
+    "forms": [
+      ", fourni au commerce avec des prix sur demande. Parcourez par département ou par marque, ajoutez ce dont vous avez besoin à une liste de devis, et nous vous répondrons avec les prix professionnels, la disponibilité et le délai de livraison."
+    ],
+    "origin": "existing_pack"
+  },
+  "2e1cf1c3b7ced879": {
+    "forms": [
+      "Produits"
+    ],
+    "origin": "existing_pack"
+  },
+  "7139ace8e9d24fd4": {
+    "forms": [
+      "Marques"
+    ],
+    "origin": "existing_pack"
+  },
+  "eac13ddc6286cfc6": {
+    "forms": [
+      "Liste mise à jour"
+    ],
+    "origin": "existing_pack"
+  },
+  "151f76189a3158d8": {
+    "forms": [
+      "résultats dans %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "c1c5cf4e158744e3": {
+    "forms": [
+      "est fourni au commerce, et des devis sont disponibles pour les quantités plus importantes."
+    ],
+    "origin": "existing_pack"
+  },
+  "877fd5e6323f4178": {
+    "forms": [
+      "est fourni au commerce avec des prix sur demande."
+    ],
+    "origin": "existing_pack"
+  },
+  "43d602c0431e87e6": {
+    "forms": [
+      "Selon les termes de %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "bdbd8b1151d71a93": {
+    "forms": [
+      "Copie du fabricant reproduite à partir des données produit de %s. Les allégations avec conditions et celles non étayées par le tableau des spécifications sont omises."
+    ],
+    "origin": "existing_pack"
+  },
+  "c8459e6bf3eca7db": {
+    "forms": [
+      "Description du produit"
+    ],
+    "origin": "existing_pack"
+  },
+  "0d6dd4f37dec1cc5": {
+    "forms": [
+      "Source : %s"
+    ]
+  },
+  "207ffa9573aa15f0": {
+    "forms": [
+      "%s articles pour acheteurs professionnels"
+    ],
+    "origin": "owner_approved_placeholder_repair",
+    "approval_note": "machine draft, placeholder safety corrected 2026-09-26"
+  },
+  "c9aa8f5915f7f782": {
+    "forms": [
+      "theme2exsel"
+    ]
+  },
+  "9f0aef70648ef8df": {
+    "forms": [
+      "Carte de réponse de la page d'accueil"
+    ]
+  },
+  "bef2541215e71221": {
+    "forms": [
+      "Conditions générales 10.1"
+    ]
+  },
+  "cda7150644d10883": {
+    "forms": [
+      "Catalogue professionnel"
+    ]
+  },
+  "afbbac97f1dccd7c": {
+    "forms": [
+      "Page :"
+    ]
+  },
+  "84e7e3f5b2132dd5": {
+    "forms": [
+      "Faire défiler vers la gauche"
+    ]
+  },
+  "e734b556640db014": {
+    "forms": [
+      "Faire défiler vers la droite"
+    ]
+  },
+  "e8a20c2b76259d6f": {
+    "forms": [
+      "%1$s – %2$s"
+    ]
+  },
+  "b69f0160c4eee538": {
+    "forms": [
+      "Total %s",
+      "Total %s"
+    ]
+  },
+  "14aa1980e1102191": {
+    "forms": [
+      "Dimensions",
+      "Dimensions"
+    ]
+  },
+  "d8fd86e47dd71be2": {
+    "forms": [
+      "Zoom",
+      "Zoom"
+    ]
+  },
+  "3a733658a9ab7fa3": {
+    "forms": [
+      "Produit",
+      "Produits"
+    ]
+  },
+  "5c0e00b52ebf4c3e": {
+    "forms": [
+      "Page",
+      "Pages"
+    ]
+  },
+  "e8cfdb2808f54a31": {
+    "forms": [
+      "Archive",
+      "Archives"
+    ]
+  },
+  "ab2346573fcf7e13": {
+    "forms": [
+      "MPN / SKU",
+      "MPN / SKU"
+    ]
+  },
+  "73aa99a469a84900": {
+    "forms": [
+      "Du plus récent au plus ancien",
+      "Du plus récent au plus ancien"
+    ]
+  },
+  "57b46a1e87bd909d": {
+    "forms": [
+      "Pagination",
+      "Pagination"
+    ]
+  },
+  "a3ec25f9fc1bc12c": {
+    "forms": [
+      "Dropshipping",
+      "Dropshipping"
+    ]
+  },
+  "01d764825b039be1": {
+    "forms": [
+      "Articles",
+      "Articles"
+    ]
+  },
+  "08430a50316c6b26": {
+    "forms": [
+      "Article",
+      "Articles"
+    ]
+  },
+  "724e8b02e8aaef5c": {
+    "forms": [
+      "Validation de la commande",
+      "Validations de la commande"
+    ]
+  },
+  "590de92c6d6e32d0": {
+    "forms": [
+      "Vous n'avez pas trouvé ce que vous cherchez ?",
+      "Vous n'avez pas trouvé ce que vous cherchez ?"
+    ]
+  },
+  "157ec9f879d3e0db": {
+    "forms": [
+      "Posez-nous une question concernant « %s »",
+      "Posez-nous une question concernant « %s »"
+    ]
+  },
+  "f0e504daa882fe85": {
+    "forms": [
+      "Demande d'informations sur le produit : %s",
+      "Demande d'informations sur le produit : %s"
+    ]
+  },
+  "cbd6a4d641c703c6": {
+    "forms": [
+      "%d fait",
+      "%d faits"
+    ],
+    "origin": "owner_approved_placeholder_repair",
+    "approval_note": "machine draft, placeholder safety corrected 2026-09-26"
+  },
+  "5cecacdd344a4e7f": {
+    "forms": [
+      "Question : %1$s (%2$s)",
+      "Question : %1$s (%2$s)"
+    ]
+  },
+  "3b8344caa5069e06": {
+    "forms": [
+      "Description",
+      "Descriptions"
+    ]
+  },
+  "1eb2489aed252b16": {
+    "forms": [
+      "Documents",
+      "Documents"
+    ]
+  },
+  "f9a0ba7c82b90bd9": {
+    "forms": [
+      "Questions",
+      "Questions"
+    ]
+  },
+  "fba2b731dcef3977": {
+    "forms": [
+      "Paiement"
+    ],
+    "origin": "curated_payment_label"
+  },
+  "4e0a23d1950a18c8": {
+    "forms": [
+      "Informations juridiques"
+    ],
+    "origin": "curated_footer_label"
+  },
+  "dd8e72662a7435fc": {
+    "forms": [
+      "spécification du fabricant"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "372357e94275f4b8": {
+    "forms": [
+      "%s article",
+      "%s articles"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "6e832edb4aa3e289": {
+    "forms": [
+      "Tous les rayons"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "e256d0402de5cc83": {
+    "forms": [
+      "Tarifs professionnels communiqués en réponse"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "d92fd15550568b1c": {
+    "forms": [
+      "Devis et commandes enregistrés"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "e560217af77ebe5b": {
+    "forms": [
+      "Livré à votre client"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "d60efedc049b95d9": {
+    "forms": [
+      "Politique et procédure"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "71fefa372269f18c": {
+    "forms": [
+      "Informations légales"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "d10f86f2002a8882": {
+    "forms": [
+      "Votre navigateur ne peut pas lire ce fichier."
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "2841719ee7541bfc": {
+    "forms": [
+      "Ouvrir directement le fichier vidéo"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "1f0f27f8bf429d82": {
+    "forms": [
+      "Vidéo",
+      "Vidéos"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "0582cd13e22ecdb4": {
+    "forms": [
+      "Lecture depuis le fichier du fabricant lui-même, uniquement lorsque vous appuyez sur Lecture. Aucune piste de sous-titres n’est fournie."
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "fbe64c9883164ced": {
+    "forms": [
+      "Vidéo produit propre à %s"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "0f9e02318283ba82": {
+    "forms": [
+      "À propos de ce produit"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "c1639feb6aa6b240": {
+    "forms": [
+      "Les réponses sur le produit reprennent la spécification du fabricant ; les réponses commerciales reprennent nos conditions publiées et citent la clause concernée. Nous ne publions pas les questions ni les réponses d’autres clients."
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "2481100e69922e18": {
+    "forms": [
+      "Les réponses reprennent la spécification du fabricant affichée sur cette page. Nous ne publions pas les questions ni les réponses d’autres clients."
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "7cb57de50a4ed3a3": {
+    "forms": [
+      "Produits similaires sur ce site"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "06a6e3be08c2a1a4": {
+    "forms": [
+      "Produits disposant de leur propre page ici, choisis par catégorie et par marque, sans correspondance avec ce modèle : comparez les spécifications avant de faire une demande."
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "7108198f2a38caf6": {
+    "forms": [
+      "Produits similaires"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "6d8622126378b825": {
+    "forms": [
+      "Commander en ligne"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e3d963fa8cc527f5": {
+    "forms": [
+      "Nouveautés de notre gamme"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "72d44836d9980275": {
+    "forms": [
+      "Accessoires et pièces détachées"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0cbb45f476973395": {
+    "forms": [
+      "Notre sélection dans %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "b30be08a43155f4c": {
+    "forms": [
+      "Notre sélection de %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "9ea3c756e94c4413": {
+    "forms": [
+      "Disponible en quantité"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "1a8201174688d92b": {
+    "forms": [
+      "À découvrir : %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c95afe5d4c27bd24": {
+    "forms": [
+      "Commande min. : %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "9f02a920344db98d": {
+    "forms": [
+      "En stock · %s disponibles"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d40f67db93e8c446": {
+    "forms": [
+      "Délai de livraison sur devis"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "fafe32c241ad02e7": {
+    "forms": [
+      "Réf. pièce : %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8e5d4f2698fccd2a": {
+    "forms": [
+      "Quantité minimale de commande : %1$s · %2$s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bc25fe4306ee61ce": {
+    "forms": [
+      "Frais de livraison indiqués à la validation de la commande ou dans votre devis"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e13a4ba888905f90": {
+    "forms": [
+      "Aucun produit ne correspond à ces filtres dans %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e89c1657791e0a07": {
+    "forms": [
+      "%1$s-%2$s sur %3$s résultats pour"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "62a7580eba1ffb0e": {
+    "forms": [
+      "pays"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2c601f61e09a7291": {
+    "forms": [
+      "Livraison dans toute la zone : %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8f5c21cdc63ee76e": {
+    "forms": [
+      "Les prix et les modalités d’affichage des taxes figurent sur chaque fiche produit et dans nos conditions générales."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c3ad1438705be74f": {
+    "forms": [
+      "Vous pouvez commander à l’unité. Pour des quantités plus importantes, contactez-nous."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "7b74e3a340a9eb99": {
+    "forms": [
+      "Les modes, délais et frais de livraison figurent à la validation de la commande et sur notre page consacrée à la livraison."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "125b0edb7745a6c3": {
+    "forms": [
+      "Les modalités et délais de retour d’un article figurent dans notre politique de retour."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c588c67bf336c2a3": {
+    "forms": [
+      "Vos droits de rétractation figurent dans nos conditions générales."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e417222059f3f691": {
+    "forms": [
+      "Les marchandises achetées pour la revente sont soumises à nos conditions commerciales."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d14a41ac6aef17b7": {
+    "forms": [
+      "Signalez-nous rapidement tout article reçu défectueux, endommagé ou ne correspondant pas à votre commande."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4fe9dbf30047c6b4": {
+    "forms": [
+      "Les garanties du fabricant s’appliquent selon les modalités de nos conditions générales."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2de7d5ba35b708ce": {
+    "forms": [
+      "Un compte gratuit regroupe vos commandes, devis et factures au même endroit."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "eb4342829caa360c": {
+    "forms": [
+      "Libellé de destination de livraison (en-tête, langues autres que l’anglais)"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "f4c952d4a12fa7da": {
+    "forms": [
+      "Zone de livraison (chaque mention indique : Livraison dans toute la zone…)"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "163b84627a0355b2": {
+    "forms": [
+      "Afficher les conditions commerciales"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "9fc7b7e1743218f7": {
+    "forms": [
+      "Désactivé tant que vous n’avez pas remplacé le texte de départ ci-dessous par vos propres conditions publiées."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "86998f7d82cc735a": {
+    "forms": [
+      "Ne pas créer de liens vers les pages de politique contenant"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4576941de358fbb6": {
+    "forms": [
+      "Mots séparés par des virgules. Le thème ne crée aucun lien vers une page de conditions générales, de retour ou de confidentialité dont le texte contient l’un de ces mots. Utile pendant la réécriture d’une politique héritée."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "f818ac5558e5ec54": {
+    "forms": [
+      "Afficher uniquement les produits avec un prix sur l’accueil"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "74ef4bdb41669d0b": {
+    "forms": [
+      "Désactivé (par défaut) : l’accueil présente vos rayons et vos produits les plus récents. Activé : les vignettes produit, les cartes de marque, la grande carte verticale et le bandeau de produits présentent uniquement des produits avec un prix, et les cartes avec un prix apparaissent en premier. L’option « Afficher les prix » doit être activée. Si moins de quatre produits disposent d’un prix et d’une photo, l’accueil habituel s’affiche."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "277c35d8faf0ebb6": {
+    "forms": [
+      "Rayons à exclure (identifiants de catégorie, séparés par des virgules)"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bf9f04c84f7a3017": {
+    "forms": [
+      "Ces catégories de produits et leurs sous-catégories sont exclues du bandeau principal, des cartes de l’accueil, de la barre des rayons et des listes de rayons en pied de page. Leurs produits et leurs pages de catégorie restent accessibles."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "f168468c0a8dc32e": {
+    "forms": [
+      "Acheter des produits %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2f993c60591827b2": {
+    "forms": [
+      "Produits avec un prix"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "1bb3a1f937912903": {
+    "forms": [
+      "Plus de produits avec un prix"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "f5178e20729c3b0d": {
+    "forms": [
+      "Voir les produits avec un prix"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "b2a8514dd5006e4a": {
+    "forms": [
+      "Produits avec un prix, du plus récent au plus ancien."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0b4c02c51a8a742a": {
+    "forms": [
+      "Prix professionnels affichés en ligne, devis pour les autres produits."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "45c38a1b5e983616": {
+    "forms": [
+      "Article"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "5d26af2a2d9bfdb2": {
+    "forms": [
+      "Détail"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "5647bf2b9bffd9b0": {
+    "forms": [
+      "Référence de pièce"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "631642c8aa418408": {
+    "forms": [
+      "Présentation du produit"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "86bf1da404aefd27": {
+    "forms": [
+      "Autres versions de cette famille de produits"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "cee8c90925a4b53e": {
+    "forms": [
+      "Versions et variantes"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "fddffe961b927c51": {
+    "forms": [
+      "Versions regroupées par le fabricant dans la même famille. Vérifiez la référence de pièce avant de commander : les caractéristiques varient selon les versions."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "cfa9a9209f582853": {
+    "forms": [
+      "Pièces répertoriées par le fabricant pour ce modèle. Les pièces que nous vendons renvoient vers leur fiche."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "760e7c1d9c75b40f": {
+    "forms": [
+      "Sécurité et conformité"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4977dedc37835d9b": {
+    "forms": [
+      "Informations sur la conformité, la sécurité et l’origine, telles que publiées par le fabricant."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "b796f1cdb6f0fc15": {
+    "forms": [
+      "Durabilité et réparation"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "124802d9cc482f03": {
+    "forms": [
+      "Uniquement les déclarations du fabricant concernant ce produit ou sa famille."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "445fee5785734ec1": {
+    "forms": [
+      "Garantie et assistance du fabricant"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ed1bdd8f5ad8f95a": {
+    "forms": [
+      "Nos conditions pour ce produit"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "326e94edc3a39e35": {
+    "forms": [
+      "Garantie, retours et assistance"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "87291951e0506137": {
+    "forms": [
+      "Nos conditions reprennent la clause citée ; le texte intégral est disponible sur la page liée."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "3a0520a6b6e84366": {
+    "forms": [
+      "Mises à jour de sécurité et durée de l’assistance"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "6cfc8a259049e114": {
+    "forms": [
+      "Sécurité et durée de l’assistance"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a95404c0b69a96e9": {
+    "forms": [
+      "Durée de l’assistance assurée par le fabricant pour ce produit et, pour les produits connectés, informations sur les mises à jour de sécurité et le signalement d’une vulnérabilité."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c1c65fff003bd285": {
+    "forms": [
+      "Licence et livraison"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "247b3f4ce15d7b71": {
+    "forms": [
+      "Par défaut, les listes de produits suivent l’ordre du catalogue de la boutique. Elles peuvent également être triées par nouveauté."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "67408689b55f7db8": {
+    "forms": [
+      "Aucune liste n’est classée par ventes ou popularité."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "3dccad5e4ba5306a": {
+    "forms": [
+      "Les produits similaires sont sélectionnés selon leur catégorie et leur marque, et non selon leurs ventes."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "f0bb42bb7be4cd29": {
+    "forms": [
+      "Comment nous classons les produits"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bde00fd2ae9c16e2": {
+    "forms": [
+      "Réservé au personnel : données Media-360"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "caae7c8280c7bd6d": {
+    "forms": [
+      "Aucun enregistrement 360 n’a été créé pour ce produit."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bffb626b52de5d61": {
+    "forms": [
+      "%1$d champs du contrat de données, dont %2$d renseignés. Lecture : %3$s."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2dc28ca2d006ae56": {
+    "forms": [
+      "%1$s : %2$d champs, dont %3$d renseignés"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8701727031adefbb": {
+    "forms": [
+      "Champ"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d6301363364aed8f": {
+    "forms": [
+      "Valeur ou raison de son absence"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "9d248607386abbdc": {
+    "forms": [
+      "Source"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ccc4f179fa23c298": {
+    "forms": [
+      "Niveau"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d9135ae8ae1d6fc9": {
+    "forms": [
+      "Affiché dans"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "05c23eed199c84d6": {
+    "forms": [
+      "Données de l’annonce sur la place de marché (saisies par le vendeur, non vérifiées, jamais présentées aux acheteurs)"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "94b38947f1436d8b": {
+    "forms": [
+      "Visible uniquement par le personnel connecté autorisé à modifier les produits. Ce panneau n’est jamais transmis aux acheteurs ni aux moteurs de recherche."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a7471303850e8527": {
+    "forms": [
+      "Conditions de livraison"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0f05f35e90a71581": {
+    "forms": [
+      "par ex. vitesse, tension, dimensions"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "5ea74f4016c7784d": {
+    "forms": [
+      "Caractéristiques techniques"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "acc1ebea2afdce73": {
+    "forms": [
+      "Informations complémentaires"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c1758ef26e7a6f1f": {
+    "forms": [
+      "Informations du fabricant"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d1cff8316afe24be": {
+    "forms": [
+      "Les mots de %s, issus de ses données produit, avec ses propres images. Les déclarations assorties de conditions ou non étayées par le tableau des caractéristiques sont omises."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d945c38bed2081c4": {
+    "forms": [
+      "Vidéo du produit"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "98a37d1e8df9f9d9": {
+    "forms": [
+      "Lire la vidéo : %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "918c02ffd430b5c3": {
+    "forms": [
+      "Vidéo du produit",
+      "Vidéos du produit"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a5f56fc160025982": {
+    "forms": [
+      "Depuis la chaîne YouTube du fabricant. Aucun contenu YouTube n’est chargé avant que vous ne lanciez la lecture."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "28db899bb71344b4": {
+    "forms": [
+      "Lecture depuis le fichier du fabricant, uniquement lorsque vous lancez la lecture."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bc4801e8f07800f3": {
+    "forms": [
+      "Connectez-vous ou ouvrez un compte professionnel pour commander en ligne."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "91a5c1d601b09a7f": {
+    "forms": [
+      "Créer un compte"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8da34a673d1454e0": {
+    "forms": [
+      "Consultés récemment"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ef17c035fcb0c807": {
+    "forms": [
+      "%s n’est pas vendu sur ce site"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e45a1d1684859175": {
+    "forms": [
+      "Conservé uniquement dans ce navigateur, pendant 30 jours."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "57f64bdc53ef996c": {
+    "forms": [
+      "Vider cette liste"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "07528144362efb24": {
+    "forms": [
+      "Versions"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ddd12de84f47e20d": {
+    "forms": [
+      "Cet article (%s)"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ef6c25cff77f724c": {
+    "forms": [
+      "Cet article"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "42204fb2639b64c3": {
+    "forms": [
+      "Les versions avec un lien sont vendues ici. Vérifiez la référence de pièce avant de commander."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ed76f8230cb973ca": {
+    "forms": [
+      "Vendu par"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2a0b3d66b38df7b9": {
+    "forms": [
+      "Acheter ce produit"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "dcd4013a2f634e73": {
+    "forms": [
+      "Livraison gratuite : le prix comprend la livraison."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "49e6ce6ae9ea58f9": {
+    "forms": [
+      "Créer un compte professionnel"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c2b73921b27f61b3": {
+    "forms": [
+      "Se connecter pour acheter"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "32f0650115a59d2e": {
+    "forms": [
+      "Demandez un devis : nous vous répondrons avec les prix professionnels, la disponibilité et le délai de livraison."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "67825cbf5795d044": {
+    "forms": [
+      "Référence du produit : %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "f6d5de42c53945be": {
+    "forms": [
+      "Acheter maintenant"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8fbc17df86fa2b5d": {
+    "forms": [
+      "Tous les produits"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e846a5ca60ce9674": {
+    "forms": [
+      "« %s »"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0619efeea8ec36cf": {
+    "forms": [
+      "Voir tous les résultats pour"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "78bc4e6d36c1b94c": {
+    "forms": [
+      "Aucun résultat pour le moment. Appuyez sur Entrée pour rechercher parmi tous les produits."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8cb40baab2fdb125": {
+    "forms": [
+      "Poser une question sur ce produit"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "6248bfd04cd65e51": {
+    "forms": [
+      "Deux ou trois phrases sur ce que vous vendez, à qui vous vous adressez et pourquoi vos clients peuvent vous faire confiance."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a736e44827ffd785": {
+    "forms": [
+      "Parcourir le catalogue"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e3b8fe8c8e83f392": {
+    "forms": [
+      "Étapes numérotées"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8dbc3c4e933483c7": {
+    "forms": [
+      "Trois cartes numérotées pour les pages expliquant le fonctionnement."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "5ac03de60dfb324c": {
+    "forms": [
+      "Trouver le bon produit"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "7501341182e7128c": {
+    "forms": [
+      "Recherchez par rayon, marque ou modèle."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "7b8d60e9be296fe4": {
+    "forms": [
+      "Se renseigner ou commander"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bf96b09b2c2cb548": {
+    "forms": [
+      "Achetez en ligne ou envoyez-nous les articles et les quantités souhaités pour obtenir un devis."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8e4cd8641603165d": {
+    "forms": [
+      "Livraison chez vous"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ce1e2de89215a58f": {
+    "forms": [
+      "Nous confirmons la livraison et vous envoyons les informations de suivi dès l’exp’dition."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d60b85c4156ac047": {
+    "forms": [
+      "Panneau d’appel à l’action"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "72c30546a0f43bb5": {
+    "forms": [
+      "Contacter notre équipe"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "aa612d3bb1b6ea04": {
+    "forms": [
+      "Vous avez un produit ou un projet précis à réaliser ? Envoyez-nous les détails et un membre de notre équipe vous répondra."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "49400cb02d311665": {
+    "forms": [
+      "theme2exsel fonctionne au mieux avec son extension associée, theme2exsel Core."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "43b602aeda43efdb": {
+    "forms": [
+      "Elle ajoute l’assistant de configuration, le contenu de démonstration, les factures, le consentement aux cookies, les demandes professionnelles et les fonctions de recherche."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8d36426f753d1a56": {
+    "forms": [
+      "Activer theme2exsel Core"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "adfc42449f1072a4": {
+    "forms": [
+      "Installer et activer theme2exsel Core"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "402987af378e75b4": {
+    "forms": [
+      "Masquer"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "63919913ce649571": {
+    "forms": [
+      "Vous n’avez pas l’autorisation d’installer des extensions."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "3cc104435ba5e6ba": {
+    "forms": [
+      "Le paquet de l’extension est absent du thème. Téléversez theme2exsel-core.zip depuis Extensions → Ajouter une extension."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "1baa9c41fbfe01f5": {
+    "forms": [
+      "L’extension n’a pas pu être installée. Téléversez theme2exsel-core.zip depuis Extensions → Ajouter une extension."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "41b9ddc09abe18e1": {
+    "forms": [
+      "Page juridique"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d4a2a0e9fbe70612": {
+    "forms": [
+      "Page centrée"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2b8b02000e56b781": {
+    "forms": [
+      "Bandeau de page"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c16ff36307742a09": {
+    "forms": [
+      "Une courte ligne au-dessus du titre, un grand titre, une introduction et deux boutons."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "18360ab219d81960": {
+    "forms": [
+      "Une courte promesse à vos clients"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c648a601567ab0af": {
+    "forms": [
+      "Livraison dans toute la zone"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "cfe94f087a3c5799": {
+    "forms": [
+      "%s : image pas encore disponible"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c6975942cfb98b52": {
+    "forms": [
+      "Image pas encore disponible"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "9a444e6b7e820732": {
+    "forms": [
+      "Toutes les marques"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "edf59ea6f42ba4da": {
+    "forms": [
+      "%1$s marques proposées aux professionnels. %2$s. Ouvrez une marque pour voir ses produits par rayon."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d7fd1d324a1514fc": {
+    "forms": [
+      "Marques avec le plus de produits"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "3fe83e015ddf3b83": {
+    "forms": [
+      "%s produit",
+      "%s produits"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "70c3b06e7e2a4e4f": {
+    "forms": [
+      "Marques par lettre"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "807827786cf50703": {
+    "forms": [
+      "Vérifiez les articles de votre panier."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "64cae0ee0661bd5a": {
+    "forms": [
+      "Vos coordonnées, la livraison et le paiement sur une seule page. Prix hors TVA ; la TVA est indiquée séparément à la validation de la commande. Les possibilités de livraison et le total final figurent ci-dessous."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "5a05b89c1b4813ad": {
+    "forms": [
+      "Vos coordonnées, la livraison et le paiement sur une seule page. La TVA est calculée à la validation de la commande. Les possibilités de livraison et le total final figurent ci-dessous."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "7803da9689c00835": {
+    "forms": [
+      "Vos coordonnées, la livraison et le paiement sur une seule page. Les prix toutes taxes comprises sont affichés. Les possibilités de livraison et le total final figurent ci-dessous."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ad6291934909e6ee": {
+    "forms": [
+      "Vos coordonnées, la livraison et le paiement sur une seule page. Vérifiez les possibilités de livraison et le total final ci-dessous."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "aa2b3e5894275058": {
+    "forms": [
+      "Dernière mise à jour : %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "aec2d07384bb25da": {
+    "forms": [
+      "90 derniers jours"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "80fbb5981727e4bb": {
+    "forms": [
+      "Stock"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "b51b20769960688b": {
+    "forms": [
+      "100 ou plus disponibles"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8abf771fdec1a9de": {
+    "forms": [
+      "Appliquer les filtres"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ede56c993b859179": {
+    "forms": [
+      "Effacer tous les filtres"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "96eecabad475aceb": {
+    "forms": [
+      "Découvrez notre gamme : %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2d6852b095fa589d": {
+    "forms": [
+      ", de %s et d’autres marques."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0c4d083f54676687": {
+    "forms": [
+      "%1$s produits proposés aux professionnels, avec prix sur demande. %2$s."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ff76a6730db11f92": {
+    "forms": [
+      "Équipez votre entreprise avec %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "853a93045073f4fe": {
+    "forms": [
+      "%s pour les professionnels"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "537d749a5e9bd374": {
+    "forms": [
+      "Catégories à découvrir"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "300c86dc0a8a5eec": {
+    "forms": [
+      "%1$s %2$s pour les professionnels. %3$s."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a00945780cb53eae": {
+    "forms": [
+      "Voir plus de résultats"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4ee6222553c002b1": {
+    "forms": [
+      "%1$s chez %2$s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ebeead1fef0835a0": {
+    "forms": [
+      "Notre gamme %1$s comprend %2$s produits destinés aux acheteurs professionnels. Chaque produit affiche son prix en ligne lorsqu’il est disponible, sinon la mention « Prix sur demande ». Ajoutez des produits à une liste de devis : nous vous répondrons avec les prix professionnels, la disponibilité et le délai de livraison. Lorsqu’une quantité minimale de commande est fixée par la boutique, elle figure sur chaque produit. %3$s, avec les frais de livraison indiqués à la validation de la commande ou dans votre devis."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d5ddc93066b72193": {
+    "forms": [
+      "Parcourir tous les produits"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2a99069588dd1e07": {
+    "forms": [
+      "Dernières nouveautés"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a95c111927cd11bd": {
+    "forms": [
+      "Nom de A à Z"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4103a49253dddb5b": {
+    "forms": [
+      "Afficher les résultats"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c418fb8dab53ce7a": {
+    "forms": [
+      "Rayons de cette marque"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "406df5ae0d7f9578": {
+    "forms": [
+      "Filtres"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "730bcbc49ed5f1ab": {
+    "forms": [
+      "Services aux professionnels"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "b93255482e019960": {
+    "forms": [
+      "Découvrir"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "1e899dff86f1f7d0": {
+    "forms": [
+      "Prêt à commander"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a6c7b34e906c5d7f": {
+    "forms": [
+      "Prix disponible en ligne"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "17f26f7f53906cb6": {
+    "forms": [
+      "Pays-Bas"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "28d312c3f5b411d9": {
+    "forms": [
+      "les frais de livraison sont indiqués à la validation de la commande ou dans votre devis."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bb8b05bd45a816c1": {
+    "forms": [
+      "Prix"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "63076dae83c509b8": {
+    "forms": [
+      "Prix minimum"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "afde3c23fafb0475": {
+    "forms": [
+      "Prix maximum"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "b5af0c564c04df2e": {
+    "forms": [
+      "pour filtrer par prix professionnel."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "03af4b73b5e178cf": {
+    "forms": [
+      "État"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c2f667a349d80fa5": {
+    "forms": [
+      "Neuf"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "3dc0c279c5062650": {
+    "forms": [
+      "Nouveautés"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4f22460797c27626": {
+    "forms": [
+      "30 derniers jours"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d7b06a6da559fdeb": {
+    "forms": [
+      "Meilleure correspondance"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bb28e76a041ed7b5": {
+    "forms": [
+      "Résultats pour %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0324d2dc68907e1a": {
+    "forms": [
+      "%1$s produit correspond à %2$s. Affinez les résultats à l’aide des filtres ou contactez-nous si vous ne trouvez pas ce que vous cherchez.",
+      "%1$s produits correspondent à %2$s. Affinez les résultats à l’aide des filtres ou contactez-nous si vous ne trouvez pas ce que vous cherchez."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "140d6042cf73f430": {
+    "forms": [
+      "Les réponses sur les produits reprennent les caractéristiques du fabricant ; les réponses commerciales reprennent nos conditions publiées. Nous ne publions pas les questions ni les réponses d’autres clients."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4f85eac06fa7165d": {
+    "forms": [
+      "Dans la même catégorie sur ce site. Comparez les caractéristiques avant de commander."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "5188c67dd64e7b34": {
+    "forms": [
+      "Plus de produits %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ae0552b537a833c6": {
+    "forms": [
+      "Détails"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a891e4e1b115e509": {
+    "forms": [
+      "Vidéos"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "41e9cfc33f8d9e2d": {
+    "forms": [
+      "Garantie et retours"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "dbc410fd9b805f2d": {
+    "forms": [
+      "Vidéos du produit"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "9470d81670a20bec": {
+    "forms": [
+      "Vidéo : %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0c48fc54d1a53cc1": {
+    "forms": [
+      "Marque : %s · plus de produits %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "60fb86e2e38b7095": {
+    "forms": [
+      "Voir plus de détails sur le produit"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c0a3847b901326a2": {
+    "forms": [
+      "Les clients ayant commandé cet article ont également commandé"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "64bb58d923aaa87d": {
+    "forms": [
+      "D’après nos propres commandes : affiché dès qu’au moins cinq clients différents ont commandé les deux produits."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e4dd91b5de56a3cb": {
+    "forms": [
+      "Les prix sont affichés pour les clients professionnels connectés."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "685d02c9af7cb4f5": {
+    "forms": [
+      "Documents du fabricant, consultables ici et chargés uniquement lorsque vous les ouvrez."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "fb5af9ee085db7b5": {
+    "forms": [
+      "Contenu de l’emballage pour cette référence de pièce."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  }
+}

@@ -1,0 +1,1 @@
+{"landingPage":"/","steps":[{"step":"installPlugin","pluginData":{"resource":"vfs","path":"/zips/woocommerce.11.3.0.zip"},"options":{"activate":true}},{"step":"setSiteOptions","options":{"permalink_structure":"/%postname%/"}}]}

@@ -1,0 +1,739 @@
+{
+  "run": "20261025T135351Z-0b101c",
+  "target": "https://dev.fairfields.shop",
+  "probe_url": "https://dev.fairfields.shop/xp-20261025T135351Z-0b101c",
+  "context": {
+    "active_plugins": "name,version\nadvanced-woo-search,3.67\nchatway-live-chat,1.5.0\nclassic-editor,1.7.0\ncontact-form-7,6.1.6\ncustomer-reviews-woocommerce,5.114.0\ndokan-lite,5.0.11\nrox-dynamic-cpt-fields-engine,1.0.4\nelementor,4.1.5\nelementskit-lite,3.10.02\nemailkit,1.6.7\nemail-template-customizer-for-woo,1.3.2\nenvato-market,2.0.14\ngetgenie,4.5.0\ngoogle-listings-and-ads,3.7.3\ngutenkit-blocks-addon,2.4.13\nkirki,6.1.1\nlitespeed-cache,7.8.1\nmailchimp-for-wp,4.13.1\nmeta-box,5.13.1\nfacebook-for-woocommerce,3.7.6\nmetform,4.1.7\nwc-min-max-quantities,2.3.0\nperfect-woocommerce-brands,3.6.14\nfacebook-conversion-pixel,3.4.0\npopup-builder-block,2.3.2\nproduct-import-export-for-woo,2.6.5\nrox-appointment-booking,1.0.7\nsmart-manager-for-wp-e-commerce,8.98.0\nwoocommerce,10.9.4\nwoocommerce-gateway-stripe,10.8.5\nwp-all-export,1.5.0\nwordpress-seo,28.1",
+    "lscache_esi_option": "",
+    "lscache_cache_rest_option": "1",
+    "htaccess_litespeed_lines": "1:# BEGIN LSCACHE\n2:## LITESPEED WP CACHE PLUGIN - Do not edit the contents of this block! ##\n5:RewriteRule litespeed/debug/.*\\.log$ - [F,L]\n6:RewriteRule \\.litespeed_conf\\.dat - [F,L]\n8:<IfModule LiteSpeed>\n9:CacheLookup on\n14:RewriteCond %{QUERY_STRING} action=async_litespeed\n26:## LITESPEED WP CACHE PLUGIN - Do not edit the contents of this block! ##\n27:# END LSCACHE\n28:# BEGIN NON_LSCACHE\n29:## LITESPEED WP CACHE PLUGIN - Do not edit the contents of this block! ##\n30:## LITESPEED WP CACHE PLUGIN - Do not edit the contents of this block! ##"
+  },
+  "info": {
+    "status": 200,
+    "elapsed_ms": 1857.6,
+    "headers": {
+      "x-litespeed-cache-control": "no-cache",
+      "x-hcdn-cache-status": "DYNAMIC",
+      "x-hcdn-upstream-rt": "0.289",
+      "content-type": "application/json"
+    },
+    "body": "{\"php\":\"8.2.34\",\"SERVER_SOFTWARE\":\"LiteSpeed\",\"X-LSCACHE\":\"on,crawler,esi,combine\",\"LSWS_EDITION\":null}"
+  },
+  "p2": {
+    "html_cached": true,
+    "json_cached": true,
+    "tag_purge_refreshed_slot": true,
+    "tag_purge_left_manifest_cached": true,
+    "slot_recached_after_purge": true,
+    "stale_purge_first_request_served": "stale copy",
+    "stale_purge_refreshed_by_second_request": true
+  },
+  "p1": {
+    "esi_tag_left_raw_in_html": true,
+    "outer_values": [
+      "1792936493.492437",
+      "1792936493.492437",
+      "1792936493.492437",
+      "1792936493.492437",
+      "1792936493.492437"
+    ],
+    "live_block_values": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "cached_block_values": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "outer_stayed_cached": true,
+    "live_block_rendered_per_request": false,
+    "cached_block_held_before_purge": false,
+    "cached_block_refreshed_alone_by_tag_purge": false
+  },
+  "p1b": {
+    "php_ini": "{\"zlib.output_compression\":\"\",\"output_buffering\":\"4096\"}",
+    "outer_plugin_form.php via cdn": {
+      "status": [
+        200,
+        200
+      ],
+      "esi_tag_left_raw": true,
+      "live_values": [
+        null,
+        null
+      ]
+    },
+    "outer_plugin_form.php via origin": {
+      "status": [
+        200,
+        200
+      ],
+      "esi_tag_left_raw": true,
+      "live_values": [
+        null,
+        null
+      ]
+    },
+    "outer_nocache.php via cdn": {
+      "status": [
+        200,
+        200
+      ],
+      "esi_tag_left_raw": true,
+      "live_values": [
+        null,
+        null
+      ]
+    },
+    "outer_nocache.php via origin": {
+      "status": [
+        200,
+        200
+      ],
+      "esi_tag_left_raw": false,
+      "live_values": [
+        "1792936525.932453",
+        "1792936527.802434"
+      ]
+    }
+  },
+  "p2b": {
+    "cdn_hits_while_warming": 2,
+    "cdn_cached_html": true,
+    "stale_copies_served_after_purge": 0,
+    "after_purge_cdn_status": [
+      "MISS",
+      "HIT",
+      "MISS",
+      "MISS",
+      "HIT",
+      "MISS"
+    ]
+  },
+  "p3": {
+    "samples": 30,
+    "edge_fn_health_default_region__cold": {
+      "n": 30,
+      "p50_ms": 167.2,
+      "p95_ms": 235.3,
+      "max_ms": 264.1,
+      "min_ms": 63.3,
+      "tls_handshake_p50_ms": 25.2,
+      "status_codes": {
+        "200": 30
+      },
+      "response_headers": {
+        "cf-ray": "a501b875bf0bd7da-ATL",
+        "server": "cloudflare",
+        "sb-gateway-version": "1",
+        "sb-project-ref": "xatuihgeerszhybqlzyn",
+        "sb-request-id": "01a17358-859b-7745-80e9-7554633b2b70",
+        "x-deno-execution-id": "e8750e74-4172-46a3-9fd3-4a7242419e73",
+        "x-sb-edge-region": "us-east-1",
+        "x-served-by": "supabase-edge-runtime"
+      }
+    },
+    "edge_fn_health_default_region__warm": {
+      "n": 30,
+      "p50_ms": 135,
+      "p95_ms": 168.7,
+      "max_ms": 170.5,
+      "min_ms": 42.3,
+      "tls_handshake_p50_ms": 0,
+      "status_codes": {
+        "200": 30
+      },
+      "response_headers": {
+        "cf-ray": "a501b893cc55bd23-ATL",
+        "server": "cloudflare",
+        "sb-gateway-version": "1",
+        "sb-project-ref": "xatuihgeerszhybqlzyn",
+        "sb-request-id": "01a17358-986e-717c-bff7-b63639c2a547",
+        "x-deno-execution-id": "7de61394-707a-4877-975e-375e62d18b49",
+        "x-sb-edge-region": "us-east-1",
+        "x-served-by": "supabase-edge-runtime"
+      }
+    },
+    "edge_fn_health_forced_tokyo__cold": {
+      "n": 30,
+      "p50_ms": 324.2,
+      "p95_ms": 650.4,
+      "max_ms": 669.7,
+      "min_ms": 224.4,
+      "tls_handshake_p50_ms": 24.9,
+      "status_codes": {
+        "200": 30
+      },
+      "response_headers": {
+        "cf-ray": "a501b8ab5f85bd3b-ATL",
+        "server": "cloudflare",
+        "sb-gateway-version": "1",
+        "sb-project-ref": "xatuihgeerszhybqlzyn",
+        "sb-request-id": "01a17358-a71b-77aa-a410-4194052d038e",
+        "x-deno-execution-id": "eb4cb7a0-1fb8-486b-b343-589011f7d673",
+        "x-sb-edge-region": "ap-northeast-1",
+        "x-served-by": "supabase-edge-runtime"
+      }
+    },
+    "edge_fn_health_forced_tokyo__warm": {
+      "n": 30,
+      "p50_ms": 270.6,
+      "p95_ms": 288.7,
+      "max_ms": 294.7,
+      "min_ms": 180.2,
+      "tls_handshake_p50_ms": 0,
+      "status_codes": {
+        "200": 30
+      },
+      "response_headers": {
+        "cf-ray": "a501b8ef4be497e2-ATL",
+        "server": "cloudflare",
+        "sb-gateway-version": "1",
+        "sb-project-ref": "xatuihgeerszhybqlzyn",
+        "sb-request-id": "01a17358-d194-74bb-832d-4ffdccb86579",
+        "x-deno-execution-id": "c4a6088c-b560-46aa-802c-ab1b42d8659b",
+        "x-sb-edge-region": "ap-northeast-1",
+        "x-served-by": "supabase-edge-runtime"
+      }
+    },
+    "rest_gateway_no_key__cold": {
+      "n": 30,
+      "p50_ms": 43.5,
+      "p95_ms": 52.9,
+      "max_ms": 86.2,
+      "min_ms": 32.5,
+      "tls_handshake_p50_ms": 22.6,
+      "status_codes": {
+        "401": 30
+      },
+      "response_headers": {
+        "sb-error-code": "UNAUTHORIZED_MISSING_API_KEY",
+        "sb-gateway-version": "1",
+        "sb-project-ref": "xatuihgeerszhybqlzyn",
+        "sb-request-id": "01a17358-f0ca-7907-96fc-b8b6ffe1c857",
+        "server": "cloudflare",
+        "cf-ray": "a501b9213868055a-ATL"
+      }
+    },
+    "rest_gateway_no_key__warm": {
+      "n": 30,
+      "p50_ms": 13.3,
+      "p95_ms": 23.9,
+      "max_ms": 43.8,
+      "min_ms": 12.2,
+      "tls_handshake_p50_ms": 0,
+      "status_codes": {
+        "401": 30
+      },
+      "response_headers": {
+        "sb-error-code": "UNAUTHORIZED_MISSING_API_KEY",
+        "sb-gateway-version": "1",
+        "sb-project-ref": "xatuihgeerszhybqlzyn",
+        "sb-request-id": "01a17358-f65e-7a40-be9c-4de4cfa0947e",
+        "server": "cloudflare",
+        "cf-ray": "a501b92a29153320-ATL"
+      }
+    },
+    "pooler_tcp_tokyo_dm_crm": {
+      "n": 30,
+      "p50_ms": 168.2,
+      "p95_ms": 185.5,
+      "max_ms": 189,
+      "min_ms": 162.8,
+      "connect_failures": 0
+    },
+    "pooler_tcp_us_east_1": {
+      "n": 30,
+      "p50_ms": 19.4,
+      "p95_ms": 20.5,
+      "max_ms": 20.8,
+      "min_ms": 18.3,
+      "connect_failures": 0
+    }
+  },
+  "cleanup": {
+    "purge_all": {
+      "status": 200,
+      "elapsed_ms": 1442.3,
+      "headers": {
+        "x-litespeed-cache-control": "no-cache",
+        "x-hcdn-cache-status": "DYNAMIC",
+        "x-hcdn-upstream-rt": "0.287",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "purged all probe tags"
+    },
+    "dirs_left": "done",
+    "after_delete": {
+      "/slot.php": 404,
+      "/manifest.php": 404,
+      "/outer.php": 404,
+      "/outer_plugin_form.php": 404,
+      "/cdn_slot.php": 404
+    }
+  },
+  "fetch_log": [
+    {
+      "step": "slot#1",
+      "status": 200,
+      "elapsed_ms": 1670.2,
+      "headers": {
+        "x-litespeed-cache": "miss",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "0.786",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "slot_a rendered=1792936474.387294"
+    },
+    {
+      "step": "slot#2",
+      "status": 200,
+      "elapsed_ms": 870.8,
+      "headers": {
+        "x-litespeed-cache": "hit",
+        "x-hcdn-cache-status": "HIT",
+        "age": "1",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "slot_a rendered=1792936474.387294"
+    },
+    {
+      "step": "slot#3",
+      "status": 200,
+      "elapsed_ms": 1352.1,
+      "headers": {
+        "x-litespeed-cache": "hit",
+        "x-hcdn-cache-status": "HIT",
+        "age": "2",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "slot_a rendered=1792936474.387294"
+    },
+    {
+      "step": "manifest#1",
+      "status": 200,
+      "elapsed_ms": 1558.5,
+      "headers": {
+        "x-litespeed-cache": "miss",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "0.275",
+        "content-type": "application/json"
+      },
+      "body": "{\"rendered\":\"1792936478.193184\"}"
+    },
+    {
+      "step": "manifest#2",
+      "status": 200,
+      "elapsed_ms": 1131.6,
+      "headers": {
+        "x-litespeed-cache": "hit",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "0.244",
+        "content-type": "application/json"
+      },
+      "body": "{\"rendered\":\"1792936478.193184\"}"
+    },
+    {
+      "step": "purge_slot",
+      "status": 200,
+      "elapsed_ms": 1178.3,
+      "headers": {
+        "x-litespeed-cache-control": "no-cache",
+        "x-hcdn-cache-status": "DYNAMIC",
+        "x-hcdn-upstream-rt": "0.269",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "purged slot_a"
+    },
+    {
+      "step": "slot#4 after tag purge",
+      "status": 200,
+      "elapsed_ms": 1070.9,
+      "headers": {
+        "x-litespeed-cache": "miss",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "0.280",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "slot_a rendered=1792936482.058379"
+    },
+    {
+      "step": "manifest#3 after slot purge",
+      "status": 200,
+      "elapsed_ms": 941.7,
+      "headers": {
+        "x-litespeed-cache": "hit",
+        "x-hcdn-cache-status": "HIT",
+        "age": "3",
+        "content-type": "application/json"
+      },
+      "body": "{\"rendered\":\"1792936478.193184\"}"
+    },
+    {
+      "step": "slot#5",
+      "status": 200,
+      "elapsed_ms": 1495.8,
+      "headers": {
+        "x-litespeed-cache": "hit",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "0.264",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "slot_a rendered=1792936482.058379"
+    },
+    {
+      "step": "purge_slot_stale",
+      "status": 200,
+      "elapsed_ms": 1083.9,
+      "headers": {
+        "x-litespeed-cache-control": "no-cache",
+        "x-hcdn-cache-status": "DYNAMIC",
+        "x-hcdn-upstream-rt": "0.275",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "stale-purged slot_a"
+    },
+    {
+      "step": "slot#6 after stale purge",
+      "status": 200,
+      "elapsed_ms": 1391.9,
+      "headers": {
+        "x-litespeed-cache": "hit",
+        "x-hcdn-cache-status": "HIT",
+        "age": "5",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "slot_a rendered=1792936482.058379"
+    },
+    {
+      "step": "slot#7",
+      "status": 200,
+      "elapsed_ms": 1967.0,
+      "headers": {
+        "x-litespeed-cache": "miss",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "0.282",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "slot_a rendered=1792936490.438145"
+    },
+    {
+      "step": "slot#8",
+      "status": 200,
+      "elapsed_ms": 1878.9,
+      "headers": {
+        "x-litespeed-cache": "hit",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "0.239",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "slot_a rendered=1792936490.438145"
+    },
+    {
+      "step": "outer#1",
+      "status": 200,
+      "elapsed_ms": 5304.5,
+      "headers": {
+        "x-litespeed-cache": "miss",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "4.413",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "<p>outer=1792936493.492437</p><p><esi:include src=\"/xp-20261025T135351Z-0b101c/frag_live.php\" /></p><p><esi:include src=\"/xp-20261025T135351Z-0b101c/frag_slot.php\" /></p>"
+    },
+    {
+      "step": "outer#2",
+      "status": 200,
+      "elapsed_ms": 1266.7,
+      "headers": {
+        "x-litespeed-cache": "hit",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "0.279",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "<p>outer=1792936493.492437</p><p><esi:include src=\"/xp-20261025T135351Z-0b101c/frag_live.php\" /></p><p><esi:include src=\"/xp-20261025T135351Z-0b101c/frag_slot.php\" /></p>"
+    },
+    {
+      "step": "outer#3",
+      "status": 200,
+      "elapsed_ms": 2115.7,
+      "headers": {
+        "x-litespeed-cache": "hit",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "0.237",
+        "age": "4",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "<p>outer=1792936493.492437</p><p><esi:include src=\"/xp-20261025T135351Z-0b101c/frag_live.php\" /></p><p><esi:include src=\"/xp-20261025T135351Z-0b101c/frag_slot.php\" /></p>"
+    },
+    {
+      "step": "purge_frag",
+      "status": 200,
+      "elapsed_ms": 2506.7,
+      "headers": {
+        "x-litespeed-cache-control": "no-cache",
+        "x-hcdn-cache-status": "DYNAMIC",
+        "x-hcdn-upstream-rt": "0.277",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "purged frag"
+    },
+    {
+      "step": "outer#4 after frag purge",
+      "status": 200,
+      "elapsed_ms": 1063.6,
+      "headers": {
+        "x-litespeed-cache": "hit",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "0.248",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "<p>outer=1792936493.492437</p><p><esi:include src=\"/xp-20261025T135351Z-0b101c/frag_live.php\" /></p><p><esi:include src=\"/xp-20261025T135351Z-0b101c/frag_slot.php\" /></p>"
+    },
+    {
+      "step": "outer#5 after frag purge",
+      "status": 200,
+      "elapsed_ms": 1063.6,
+      "headers": {
+        "x-litespeed-cache": "hit",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "0.238",
+        "age": "3",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "<p>outer=1792936493.492437</p><p><esi:include src=\"/xp-20261025T135351Z-0b101c/frag_live.php\" /></p><p><esi:include src=\"/xp-20261025T135351Z-0b101c/frag_slot.php\" /></p>"
+    },
+    {
+      "step": "p1b outer_plugin_form.php via cdn #1",
+      "status": 200,
+      "elapsed_ms": 1667.7,
+      "headers": {
+        "x-litespeed-cache": "miss",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "0.271",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "<p>outer=1792936513.941518</p><p><esi:include src='/xp-20261025T135351Z-0b101c/frag_live.php' cache-control='private,no-vary' /></p>"
+    },
+    {
+      "step": "p1b outer_plugin_form.php via cdn #2",
+      "status": 200,
+      "elapsed_ms": 811.1,
+      "headers": {
+        "x-litespeed-cache": "hit",
+        "x-hcdn-cache-status": "HIT",
+        "age": "1",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "<p>outer=1792936513.941518</p><p><esi:include src='/xp-20261025T135351Z-0b101c/frag_live.php' cache-control='private,no-vary' /></p>"
+    },
+    {
+      "step": "p1b outer_plugin_form.php via origin #1",
+      "status": 200,
+      "elapsed_ms": 740.1,
+      "headers": {
+        "content-type": "text/html; charset=UTF-8",
+        "x-litespeed-cache": "hit",
+        "server": "LiteSpeed"
+      },
+      "body": "<p>outer=1792936513.941518</p><p><esi:include src='/xp-20261025T135351Z-0b101c/frag_live.php' cache-control='private,no-vary' /></p>"
+    },
+    {
+      "step": "p1b outer_plugin_form.php via origin #2",
+      "status": 200,
+      "elapsed_ms": 683.4,
+      "headers": {
+        "content-type": "text/html; charset=UTF-8",
+        "x-litespeed-cache": "hit",
+        "server": "LiteSpeed"
+      },
+      "body": "<p>outer=1792936513.941518</p><p><esi:include src='/xp-20261025T135351Z-0b101c/frag_live.php' cache-control='private,no-vary' /></p>"
+    },
+    {
+      "step": "p1b outer_nocache.php via cdn #1",
+      "status": 200,
+      "elapsed_ms": 1079.7,
+      "headers": {
+        "x-litespeed-cache-control": "no-cache,esi=on",
+        "x-hcdn-cache-status": "DYNAMIC",
+        "x-hcdn-upstream-rt": "0.273",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "<p>outer=1792936521.657236</p><p><esi:include src=\"/xp-20261025T135351Z-0b101c/frag_live.php\" /></p>"
+    },
+    {
+      "step": "p1b outer_nocache.php via cdn #2",
+      "status": 200,
+      "elapsed_ms": 1256.3,
+      "headers": {
+        "x-litespeed-cache-control": "no-cache,esi=on",
+        "x-hcdn-cache-status": "DYNAMIC",
+        "x-hcdn-upstream-rt": "0.330",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "<p>outer=1792936523.955094</p><p><esi:include src=\"/xp-20261025T135351Z-0b101c/frag_live.php\" /></p>"
+    },
+    {
+      "step": "p1b outer_nocache.php via origin #1",
+      "status": 200,
+      "elapsed_ms": 757.5,
+      "headers": {
+        "x-litespeed-cache-control": "no-cache,esi=on",
+        "content-type": "text/html; charset=UTF-8",
+        "server": "LiteSpeed"
+      },
+      "body": "<p>outer=1792936525.898942</p><p>live=1792936525.932453</p>"
+    },
+    {
+      "step": "p1b outer_nocache.php via origin #2",
+      "status": 200,
+      "elapsed_ms": 772.9,
+      "headers": {
+        "x-litespeed-cache-control": "no-cache,esi=on",
+        "content-type": "text/html; charset=UTF-8",
+        "server": "LiteSpeed"
+      },
+      "body": "<p>outer=1792936527.780891</p><p>live=1792936527.802434</p>"
+    },
+    {
+      "step": "p2b warm#1",
+      "status": 200,
+      "elapsed_ms": 1145.7,
+      "headers": {
+        "x-litespeed-cache": "miss",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "0.266",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "cdn_slot rendered=1792936529.991110"
+    },
+    {
+      "step": "p2b warm#2",
+      "status": 200,
+      "elapsed_ms": 818.9,
+      "headers": {
+        "x-litespeed-cache": "hit",
+        "x-hcdn-cache-status": "HIT",
+        "age": "0",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "cdn_slot rendered=1792936529.991110"
+    },
+    {
+      "step": "p2b warm#3",
+      "status": 200,
+      "elapsed_ms": 1489.7,
+      "headers": {
+        "x-litespeed-cache": "miss",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "0.228",
+        "age": "3",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "cdn_slot rendered=1792936529.991110"
+    },
+    {
+      "step": "p2b warm#4",
+      "status": 200,
+      "elapsed_ms": 1167.5,
+      "headers": {
+        "x-litespeed-cache": "hit",
+        "x-hcdn-cache-status": "HIT",
+        "age": "1",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "cdn_slot rendered=1792936529.991110"
+    },
+    {
+      "step": "p2b purge_slot",
+      "status": 200,
+      "elapsed_ms": 1518.4,
+      "headers": {
+        "x-litespeed-cache-control": "no-cache",
+        "x-hcdn-cache-status": "DYNAMIC",
+        "x-hcdn-upstream-rt": "0.250",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "purged slot_a"
+    },
+    {
+      "step": "p2b after purge#1",
+      "status": 200,
+      "elapsed_ms": 1623.6,
+      "headers": {
+        "x-litespeed-cache": "miss",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "0.289",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "cdn_slot rendered=1792936536.282972"
+    },
+    {
+      "step": "p2b after purge#2",
+      "status": 200,
+      "elapsed_ms": 1010.3,
+      "headers": {
+        "x-litespeed-cache": "hit",
+        "x-hcdn-cache-status": "HIT",
+        "age": "1",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "cdn_slot rendered=1792936536.282972"
+    },
+    {
+      "step": "p2b after purge#3",
+      "status": 200,
+      "elapsed_ms": 1522.2,
+      "headers": {
+        "x-litespeed-cache": "hit",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "0.394",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "cdn_slot rendered=1792936536.282972"
+    },
+    {
+      "step": "p2b after purge#4",
+      "status": 200,
+      "elapsed_ms": 1435.4,
+      "headers": {
+        "x-litespeed-cache": "hit",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "0.225",
+        "age": "2",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "cdn_slot rendered=1792936536.282972"
+    },
+    {
+      "step": "p2b after purge#5",
+      "status": 200,
+      "elapsed_ms": 1123.8,
+      "headers": {
+        "x-litespeed-cache": "hit",
+        "x-hcdn-cache-status": "HIT",
+        "age": "5",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "cdn_slot rendered=1792936536.282972"
+    },
+    {
+      "step": "p2b after purge#6",
+      "status": 200,
+      "elapsed_ms": 1273.5,
+      "headers": {
+        "x-litespeed-cache": "hit",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-upstream-rt": "0.241",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body": "cdn_slot rendered=1792936536.282972"
+    }
+  ]
+}

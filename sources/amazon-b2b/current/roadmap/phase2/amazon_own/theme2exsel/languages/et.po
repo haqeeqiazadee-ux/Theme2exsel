@@ -1,0 +1,3338 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: theme2exsel 1.2.0-dev\n"
+"POT-Creation-Date: 2026-10-10 00:00+0000\n"
+"PO-Revision-Date: 2026-10-27 00:00+0000\n"
+"Last-Translator: Machine drafts, native review pending: RunPod Ollama draft history for rows present before 2026-10-27; agent:claude I008 machine drafts for the 19 rows whose origin comment is agent:claude/machine_draft/native_review_pending/I008/2026-10-27\n"
+"Language-Team: et native review pending\n"
+"Language: et\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Draft-Provenance: I008 2026-10-27: 19 entries appended by agent:claude as machine_draft; no native, legal, launch or production approval\n"
+"X-Generator: scripts/localisation/locale_pipeline.py\n"
+"X-Owner-Approval: 2026-09-26 machine wording applies only to rows present before 2026-10-27; the 19 agent:claude I008 rows of 2026-10-27 are not owner-approved; native review pending; rows added 2026-12-08 are Codex machine drafts and not owner-approved\n"
+"X-Register: formal (teie)\n"
+"X-Review-State: machine_draft_owner_approved_soft=5_blocked=0\n"
+"X-Soft-Count-Scope: owner_approved_soft counts the offline soft-warning pass mode. It includes 0 new agent:claude I008 entries that carry no owner approval.\n"
+
+# origin: existing_pack
+#: 404.php:15 inc/template-tags.php:370
+msgid "Page not found"
+msgstr "Leht ei leitud"
+
+# origin: existing_pack
+#: 404.php:16
+msgid "That address does not lead to a page on this store. Search the catalogue, start from a department, or ask a person."
+msgstr "See aadress ei viita selle poe lehele. Otsige kataloogist, alustage osakonnast või võtke ühendust klienditeenindusega."
+
+# origin: existing_pack
+#: 404.php:16
+msgid "That address does not lead to a page on this store. Search the catalogue or start from a department."
+msgstr "See aadress ei viita selle poe lehele. Otsige kataloogist või alustage osakonnast."
+
+# origin: existing_pack
+#: 404.php:19
+msgid "Find what you were looking for"
+msgstr "Leidke see, mida otsisite"
+
+# origin: existing_pack
+#: 404.php:21
+msgid "Search the catalogue"
+msgstr "Otsige kataloogist"
+
+# origin: existing_pack
+#: 404.php:24 search.php:216
+msgid "Largest departments by item count"
+msgstr "Suurimad osakonnad toodete arvu järgi"
+
+# origin: existing_pack
+#: 404.php:30 inc/assistant.php:49 inc/home.php:252
+msgid "Question from the website"
+msgstr "Küsimus veebisaidilt"
+
+# origin: existing_pack
+#: 404.php:32 404.php:32 inc/assistant.php:41 inc/home.php:254 inc/product.php:196 search.php:170
+msgid "Ask a person"
+msgstr "Küsige isikult"
+
+# origin: existing_pack
+#: 404.php:32 search.php:170 search.php:228
+msgid "Tell us what you need; a person replies."
+msgstr "Öelge meile, mida vajate; klienditeenindaja vastab."
+
+# origin: existing_pack
+#: front-page.php:69
+msgid "Shop by brand"
+msgstr "Ostke kaubamärgi järgi"
+
+# origin: existing_pack
+#: front-page.php:73
+msgid "See all departments"
+msgstr "Vaadake kõiki osakondi"
+
+# origin: existing_pack
+#: front-page.php:87 inc/customizer.php:118 inc/locale-home.php:21 inc/locale-home.php:37
+msgid "Shop by department"
+msgstr "Ostke osakonna järgi"
+
+# origin: existing_pack
+#: header.php:19
+msgid "Skip to product"
+msgstr "Hüppa tootesse"
+
+# origin: existing_pack
+#: header.php:19
+msgid "Skip to main content"
+msgstr "Hüppa põhisisusse"
+
+# origin: existing_pack
+#: inc/assistant.php:146 inc/home.php:222 inc/locale-home.php:13 inc/locale-home.php:49 inc/template-tags.php:253 inc/template-tags.php:786
+msgid "Find a product"
+msgstr "Otsi toodet"
+
+# origin: existing_pack
+#: inc/assistant.php:147 inc/customizer.php:39 inc/home.php:223 inc/template-tags.php:456 inc/template-tags.php:779
+msgid "Delivery"
+msgstr "Kohaletoimetamine"
+
+# origin: existing_pack
+#: inc/assistant.php:148 inc/customizer.php:45 inc/home.php:224 inc/template-tags.php:205 inc/template-tags.php:809
+msgid "Returns"
+msgstr "Tagastused"
+
+# origin: existing_pack
+#: inc/assistant.php:149 inc/customizer.php:69 inc/home.php:225
+msgid "Warranty"
+msgstr "Garantii"
+
+# origin: existing_pack
+#: inc/assistant.php:150 inc/home.php:226
+msgid "Getting a price"
+msgstr "Hinna saamine"
+
+# origin: existing_pack
+#: inc/assistant.php:151 inc/home.php:227
+msgid "Ordering as a business"
+msgstr "Tellimine ettevõttena"
+
+# origin: existing_pack
+#: inc/assistant.php:152 inc/home.php:251
+msgid "My quote list"
+msgstr "Minu pakkumiseloend"
+
+# origin: existing_pack
+#. translators: %s: clause link
+#: inc/assistant.php:193 inc/template-tags.php:1119 inc/template-tags.php:1145 inc/template-tags.php:1154
+#, php-format
+msgid "Source: %s"
+msgstr "Allikas: %s"
+
+# origin: existing_pack
+#: inc/assistant.php:210
+msgid "our contact page"
+msgstr "meie kontaktleht"
+
+# origin: existing_pack
+#. translators: %s: the site name (Settings > General)
+#: inc/assistant.php:25
+#, php-format
+msgid "Help from %s — automated"
+msgstr "Abi %s-lt — automatiseeritud"
+
+# origin: existing_pack
+#. translators: %s: the site name (Settings > General)
+#: inc/assistant.php:26
+msgid "This is an automated helper; it answers from this page and our published terms. A person replies to anything it can't:"
+msgstr "See on automatiseeritud abiline; see vastab sellel lehel ja meie avaldatud tingimustest. Klienditeenindaja vastab kõigele, mida see ei suuda:"
+
+# origin: existing_pack
+#. translators: %s: the site name (Settings > General)
+#: inc/assistant.php:27
+msgid "Help"
+msgstr "Abi"
+
+# origin: existing_pack
+#: inc/assistant.php:28
+msgid "Close help"
+msgstr "Sulge abi"
+
+# origin: existing_pack
+#: inc/assistant.php:29
+msgid "Common questions"
+msgstr "Levinud küsimused"
+
+# origin: existing_pack
+#: inc/assistant.php:30
+msgid "Ask a question about this page"
+msgstr "Esitage küsimus selle lehe kohta"
+
+# origin: existing_pack
+#: inc/assistant.php:31
+msgid "Ask"
+msgstr "Küsige"
+
+# origin: existing_pack
+#: inc/assistant.php:32
+msgid "You asked"
+msgstr "Te küsisite"
+
+# origin: existing_pack
+#: inc/assistant.php:33
+msgid "Automated answer from this page"
+msgstr "Automaatne vastus sellelt lehelt"
+
+# origin: existing_pack
+#: inc/assistant.php:34
+msgid "Automated answer from our published terms"
+msgstr "Automaatne vastus meie avaldatud tingimustest"
+
+# origin: existing_pack
+#: inc/assistant.php:35
+msgid "Automated answer"
+msgstr "Automaatne vastus"
+
+# origin: existing_pack
+#: inc/assistant.php:36
+msgid "Type what you are looking for: a product name, brand, part number or EAN."
+msgstr "Kirjutage, mida otsite: toote nimi, kaubamärk, osa number või EAN."
+
+# origin: existing_pack
+#: inc/assistant.php:37
+msgid "Matching products loaded on this page:"
+msgstr "Sobivad tooted on laaditud sellele lehele:"
+
+# origin: existing_pack
+#: inc/assistant.php:38
+msgid "Matching departments on this page:"
+msgstr "Sobivad osakonnad sellel lehel:"
+
+# origin: existing_pack
+#: inc/assistant.php:39
+msgid "Nothing loaded on this page matches that."
+msgstr "Sellel lehel pole midagi, mis vastaks sellele."
+
+# origin: existing_pack
+#: inc/assistant.php:40
+msgid "Search the whole catalogue for it"
+msgstr "Otsige seda kogu kataloogist"
+
+# origin: existing_pack
+#: inc/assistant.php:42
+msgid "Not what you needed? Ask a person"
+msgstr "Kas see polnud see, mida vajasite? Küsige inimeselt"
+
+# origin: existing_pack
+#: inc/assistant.php:43
+msgid "I can't answer that from this page or our terms, and I won't guess. A person can: send us the question and we reply."
+msgstr "Ma ei saa sellele vastata sellel lehel või meie tingimustest ja ma ei arva. Inimene saab: saatke meile küsimus ja me vastame."
+
+# origin: existing_pack
+#: inc/assistant.php:44
+msgid "Send your question to a person"
+msgstr "Saatke oma küsimus inimesele"
+
+# origin: existing_pack
+#: inc/assistant.php:45
+msgid "Your quote list holds"
+msgstr "Teie pakkumiseloend sisaldab"
+
+# origin: existing_pack
+#: inc/assistant.php:46
+msgid "Your quote list is empty. Use Add to quote list on any product."
+msgstr "Teie pakkumiseloend on tühi. Kasutage nuppu Lisa pakkumiseloendisse mis tahes toote juures."
+
+# origin: existing_pack
+#: inc/assistant.php:47
+msgid "It is saved in this browser only."
+msgstr "See on salvestatud ainult selles brauseris."
+
+# origin: existing_pack
+#: inc/assistant.php:48
+msgid "Open your quote list"
+msgstr "Ava oma pakkumiseloend"
+
+# origin: existing_pack
+#: inc/assistant.php:50
+msgid "Ask a person instead"
+msgstr "Küsige selle asemel inimeselt"
+
+# origin: existing_pack
+#. translators: %s: number of items
+#: inc/catalogue-data.php:552 inc/catalogue-data.php:760
+#, php-format
+msgid "%s items for trade buyers"
+msgstr "%s toodet hulgimüüjatele"
+
+# origin: existing_pack
+#: inc/catalogue-data.php:555 inc/home.php:34
+msgid "Shop now"
+msgstr "Osta kohe."
+
+# origin: existing_pack
+#: inc/catalogue-data.php:555 inc/home.php:313 inc/template-tags.php:766
+msgid "Open a trade account"
+msgstr "Avage äriklient."
+
+# origin: existing_pack
+#. translators: %s: billing country name
+#: inc/checkout-fields.php:100
+#, php-format
+msgid "Enter a VAT number valid for %s: 8 to 15 letters and digits."
+msgstr "Sisestage käibemaksunumber, mis on kehtiv %s jaoks: 8–15 tähte ja numbrit."
+
+# origin: existing_pack
+#: inc/checkout-fields.php:120
+msgid "Purchase order number"
+msgstr "Tellimuse number"
+
+# origin: existing_pack
+#: inc/checkout-fields.php:121
+msgid "Printed on our invoice so your accounts team can match it."
+msgstr "Trükitud meie arvele, et teie arvestuste meeskond saaks sellega sobitada."
+
+# origin: existing_pack
+#: inc/checkout-fields.php:130
+msgid "VAT number"
+msgstr "Käibemaksunumber"
+
+# origin: existing_pack
+#: inc/checkout-fields.php:131
+msgid "With the country prefix, for example NL123456789B01."
+msgstr "Riigi koodiga, näiteks NL123456789B01."
+
+# origin: existing_pack
+#: inc/checkout-fields.php:163
+msgid "This VAT number could not be confirmed with the EU VAT register (VIES). Check it, or leave the field empty and we will contact you."
+msgstr "Seda käibemaksunumbrit ei olnud võimalik kinnitada ELi käibemaksuregistris (VIES). Kontrollige seda või jätke väli tühjaks ja me võtame teiega ühendust."
+
+# origin: existing_pack
+#: inc/checkout-fields.php:169
+msgid "Use letters, numbers, spaces, dots, dashes and slashes only, up to 35 characters."
+msgstr "Kasutage ainult tähti, numbreid, tühikuid, punkte, kriipse ja kaldkriipse, kuni 35 tähemärki."
+
+# origin: existing_pack
+#. translators: 1: billing country name, 2: format example such as NL123456789B01
+#: inc/checkout-fields.php:97
+#, php-format
+msgid "Enter a VAT number valid for %1$s, for example %2$s."
+msgstr "Sisestage käibemaksunumber, mis on kehtiv %1$s jaoks, näiteks %2$s."
+
+# origin: existing_pack
+#: inc/customizer.php:109
+msgid "United Kingdom"
+msgstr "Ühendkuningriik"
+
+# origin: existing_pack
+#: inc/customizer.php:116
+msgid "Get to know us"
+msgstr "Tutvuge meiega"
+
+# origin: existing_pack
+#: inc/customizer.php:117
+msgid "Trade with us"
+msgstr "Kaubelda meiega"
+
+# origin: existing_pack
+#: inc/customizer.php:119
+msgid "Let us help you"
+msgstr "Laseme endil teid aidata"
+
+# origin: existing_pack
+#: inc/customizer.php:215
+msgid "theme2exsel shows prices only while WooCommerce calculates tax. Switch on WooCommerce > Settings > General > \"Enable tax rates and calculations\", then switch Show prices on. How each price is laid out (excluding VAT with VAT listed separately, one total price, or US sales tax) follows the destination and is set by the theme. Until then every page stays on price on enquiry."
+msgstr "theme2exsel näitab hindu ainult siis, kui WooCommerce arvutab maksu. Lülitage sisse WooCommerce > Seaded > Üldine > \"Luba maksumäärad ja arvutused\", seejärel lülitage sisse Hinnad. Iga hinna kujundus (KM-ta, eraldi KM-ga, üks koguhind või USA müügimaks) järgib sihtkohta ja on määratud teema poolt. Seni jääb iga leht hinnapäringule."
+
+# origin: existing_pack
+#: inc/customizer.php:224
+msgid "theme2exsel: prices are switched on, but no destination price presentation is available (the region layer is not active), so every page stays on price on enquiry and the basket, checkout and account pages are closed."
+msgstr "theme2exsel: hinnad on sisse lülitatud, kuid sihtkoha hinna esitlus puudub (piirkonna kiht pole aktiivne), seega jääb iga leht hinnapäringule ja ostukorvi, kassaja ning konto lehed on suletud."
+
+# origin: existing_pack
+#: inc/customizer.php:266
+msgid "theme2exsel: the basket, checkout and account pages are closed to shoppers (\"Basket unavailable until pricing is configured\"). Switch on WooCommerce > Settings > General > \"Enable tax rates and calculations\"."
+msgstr "theme2exsel: ostukorvi, kassaja ja konto lehed on ostjatele suletud (\"Ostukorv pole saadaval kuni hinna konfigureerimiseni\"). Lülitage sisse WooCommerce > Seaded > Üldine > \"Luba maksumäärad ja arvutused\"."
+
+# origin: existing_pack
+#: inc/customizer.php:27
+msgid "Pricing"
+msgstr "Hinnakiri"
+
+# origin: existing_pack
+#. translators: %s: minimum order quantity
+#: inc/customizer.php:33 inc/product.php:356
+msgid "Quantity"
+msgstr "Kogus"
+
+# origin: existing_pack
+#: inc/customizer.php:419 inc/template-tags.php:636 woocommerce/content-single-product.php:303
+msgid "This page carries no price: trade terms are quoted per customer."
+msgstr "Sellel lehel pole hinda: äritingimused on kliendi kaupa."
+
+# origin: existing_pack
+#: inc/customizer.php:420
+msgid "Trade terms are quoted per customer."
+msgstr "Äritingimused on kliendi kaupa."
+
+# origin: pod_machine_draft
+#: inc/customizer.php:502
+msgid "theme2exsel"
+msgstr "theme2exsel"
+
+# origin: existing_pack
+#: inc/customizer.php:503
+msgid "Store-wide options. Defaults are the certified theme2exsel values."
+msgstr "Kogu saidi valikud. Vaiked väärtused on sertifitseeritud theme2exsel väärtused."
+
+# origin: existing_pack
+#: inc/customizer.php:509
+msgid "Store and prices"
+msgstr "Kauplus ja hinnad"
+
+# origin: existing_pack
+#: inc/customizer.php:51
+msgid "Cancellation"
+msgstr "Tühistamine"
+
+# origin: existing_pack
+#: inc/customizer.php:523
+msgid "Show prices"
+msgstr "Hinnad"
+
+# origin: existing_pack
+#: inc/customizer.php:524
+msgid "Off (default): every catalogue and product page says \"Price on enquiry\" and offers the quote list. On: the price in the presentation of the destination (excluding VAT with VAT listed separately for the United Kingdom and the Netherlands, one total price elsewhere, US sales tax for the United States), the add-to-basket form, and Product structured data with an offer. Needs WooCommerce tax calculation enabled and a destination price presentation; otherwise it stays off."
+msgstr "Väljas (vaikimisi): iga kataloogi ja tooteleht ütleb \"Hinnapäring\" ja pakub pakkumisloendit. Sees: hinna kujundus sihtkoha jaoks (KM-ta, eraldi KM-ga Ühendkuningriigi ja Hollandi jaoks, üks koguhind mujal, USA müügimaks Ameerika Ühendriikide jaoks), lisamise vorm ostukorvi ja toote struktureeritud andmed pakkumisega. Vajab WooCommerce maksuarvutuse lubamist ja sihtkoha hinna esitlust; muidu jääb see välja."
+
+# origin: existing_pack
+#: inc/customizer.php:529
+msgid "Contact page (a human route for questions when there is no enquiry email; none = no automated helper without an email)"
+msgstr "Kontaktileht (inimlik tee küsimustele, kui päringu e-posti pole; puudub = puudub automatiseeritud abi ilma e-posti aadressita)."
+
+# origin: existing_pack
+#: inc/customizer.php:531
+msgid "Locale pills (footer, comma-separated)"
+msgstr "Keelpillid (jalaosa, komadega eraldatud)."
+
+# origin: existing_pack
+#: inc/customizer.php:532
+msgid "Automated helper endpoint (same-origin path, empty = answers from the page only)"
+msgstr "Automatiseeritud abiteenuse lõpp-punkt (sama päritoluga tee, tühi = vastused ainult lehelt)."
+
+# origin: existing_pack
+#: inc/customizer.php:543
+msgid "Trade terms (nine rows)"
+msgstr "Äritingimused (üheksa rida)."
+
+# origin: existing_pack
+#: inc/customizer.php:545
+msgid "Shown in the footer, the buy box, the trade FAQ and the automated helper. Restate your published terms only; cite the clause."
+msgstr "Näidatud jalaosas, ostukastis, äliküsimuste sagedasti esitatavates küsimustes ja automatiseeritud abis. Korrake ainult oma avaldatud tingimusi; viidake klauslit."
+
+# origin: existing_pack
+#. translators: 1: row number, 2: field name
+#: inc/customizer.php:565
+#, php-format
+msgid "Term %1$d: %2$s"
+msgstr "Tingimus %1$d: %2$s."
+
+# origin: existing_pack
+#: inc/customizer.php:57
+msgid "Resold goods"
+msgstr "Edasimüüdud kaubad."
+
+# origin: existing_pack
+#: inc/customizer.php:575
+msgid "Home hero tiles (six)"
+msgstr "Kodulehe kangelase plaatid (kuus)."
+
+# origin: existing_pack
+#: inc/customizer.php:577
+msgid "Leave a field empty to use the default: the six largest product categories that have a thumbnail, their item counts, links and product photos."
+msgstr "Jätke väli tühjaks, et kasutada vaikimisi: kuus suurimat tootekategooriat, millel on pildikäsikiri, nende esemete arv, lingid ja toote fotod."
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:586
+#, php-format
+msgid "Tile %d title"
+msgstr "Plaat %d pealkiri."
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:589
+#, php-format
+msgid "Tile %d line"
+msgstr "Plaat %d rida."
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:592
+#, php-format
+msgid "Tile %d ground colour"
+msgstr "Plaadi %d põhjavärv."
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:595
+#, php-format
+msgid "Tile %d link"
+msgstr "Plaadi %d link."
+
+# origin: existing_pack
+#. translators: 1: tile number, 2: image number
+#: inc/customizer.php:607
+#, php-format
+msgid "Tile %1$d image %2$d"
+msgstr "Plaadi %1$d pilt %2$d."
+
+# origin: existing_pack
+#: inc/customizer.php:615
+msgid "Home answer card"
+msgstr "Kodulehe vastuskaart."
+
+# origin: existing_pack
+#: inc/customizer.php:617
+msgid "Kicker"
+msgstr "Pealkiri."
+
+# origin: existing_pack
+#: inc/customizer.php:618
+msgid "Heading (H1; empty = site name and tagline)"
+msgstr "Pealkiri (H1; tühi = saidi nimi ja tunnuslause)"
+
+# origin: existing_pack
+#: inc/customizer.php:619
+msgid "Answer paragraph (empty = built from your largest departments)"
+msgstr "Vastuse lõik (tühi = ehitatud teie suurimatest osakondadest)"
+
+# origin: existing_pack
+#: inc/customizer.php:620
+msgid "New-in rail length (4 to 24)"
+msgstr "Uute toodete pikkus (4 kuni 24)"
+
+# origin: existing_pack
+#: inc/customizer.php:63
+msgid "Damage"
+msgstr "Kahjustus"
+
+# origin: existing_pack
+#: inc/customizer.php:631
+msgid "Footer link columns"
+msgstr "Jala veerud"
+
+# origin: existing_pack
+#: inc/customizer.php:633
+msgid "Each column shows the menu assigned to Footer column N; with no menu it lists the store pages that exist (shop, account, basket, privacy policy, terms)."
+msgstr "Iga veerg näitab menüüd, mis on määratud Jala veerule N; kui menüüd pole, loetleb see poe lehed, mis on olemas (pood, konto, ostukorv, privaatsuspoliitika, tingimused)."
+
+# origin: existing_pack
+#. translators: %d: column number
+#: inc/customizer.php:640
+#, php-format
+msgid "Column %d heading"
+msgstr "Veergu %d pealkiri"
+
+# origin: existing_pack
+#: inc/customizer.php:65 inc/template-tags.php:780 inc/template-tags.php:858
+msgid "Returns policy"
+msgstr "Tagastamispoliitika"
+
+# origin: existing_pack
+#: inc/customizer.php:75
+msgid "Account"
+msgstr "Konto"
+
+# origin: existing_pack
+#: inc/customizer.php:90
+msgid "Blue (white type)"
+msgstr "Sinine (valge tekst)"
+
+# origin: existing_pack
+#: inc/customizer.php:91
+msgid "Orange (ink type)"
+msgstr "Oranž (tindi tekst)"
+
+# origin: existing_pack
+#: inc/customizer.php:92
+msgid "Purple (white type)"
+msgstr "Lilla (valge tekst)"
+
+# origin: existing_pack
+#: inc/customizer.php:93
+msgid "Lilac (ink type)"
+msgstr "Lilla (tindi tekst)"
+
+# origin: existing_pack
+#: inc/customizer.php:94
+msgid "Lime (ink type)"
+msgstr "Laimi (tindi tekst)"
+
+# origin: existing_pack
+#: inc/customizer.php:95
+msgid "Ink (white type)"
+msgstr "Tind (valge tekst)"
+
+# origin: existing_pack
+#: inc/dmcc.php:151
+msgid "excl. VAT"
+msgstr "KM-ta"
+
+# origin: existing_pack
+#: inc/dmcc.php:157 inc/price-presentation.php:654 inc/price-presentation.php:657
+msgid "plus applicable sales tax"
+msgstr "pluss käibemaks"
+
+# origin: existing_pack
+#: inc/dmcc.php:373
+msgid "Trade catalogue"
+msgstr "Hulgikataloog"
+
+# origin: existing_pack
+#. translators: %d: product ID
+#: inc/dmcc.php:414
+#, php-format
+msgid "Product %d"
+msgstr "Toode %d"
+
+# origin: existing_pack
+#: inc/enqueue.php:100
+msgid "Quantity must be a whole number from 1 to 999."
+msgstr "Kogus peab olema täisarv vahemikus 1 kuni 999."
+
+# origin: existing_pack
+#: inc/enqueue.php:101
+msgid "Could not save in this browser (storage blocked). Use \"Ask a question\" instead."
+msgstr "Seda brauseris ei õnnestunud salvestada (salvestus blokeeritud). Kasutage selle asemel valikut \"Esita küsimus\"."
+
+# origin: existing_pack
+#: inc/enqueue.php:102
+#, php-format
+msgid "Removed %s."
+msgstr "Eemaldatud %s."
+
+# origin: existing_pack
+#: inc/enqueue.php:103
+#, php-format
+msgid "%d items left."
+msgstr "Jäänud %d eset."
+
+# origin: existing_pack
+#: inc/enqueue.php:104
+#, php-format
+msgid "Quantity for %1$s set to %2$d."
+msgstr "%1$s kogus on seatud väärtusele %2$d."
+
+# origin: existing_pack
+#: inc/enqueue.php:105
+msgid "Remove"
+msgstr "Eemalda"
+
+# origin: existing_pack
+#: inc/enqueue.php:106
+#, php-format
+msgid "Quantity for %s"
+msgstr "%s kogus"
+
+# origin: existing_pack
+#: inc/enqueue.php:107
+#, php-format
+msgid "Quote request (%d items)"
+msgstr "Pakkumistaotlus (%d toodet)"
+
+# origin: existing_pack
+#. translators: %d: number of lines
+#: inc/enqueue.php:108 page-cart.php:56
+msgid "Please quote trade pricing, availability and lead time."
+msgstr "Palun esitage hulgihind, saadavus ja tarneaeg."
+
+# origin: pod_machine_draft
+#. translators: %d: number of lines
+#: inc/enqueue.php:109 page-cart.php:57
+msgid ""
+"Company:\n"
+"Contact name:\n"
+"Delivery postcode:\n"
+"VAT number:\n"
+"Needed by:"
+msgstr ""
+"Ettevõte:\n"
+"Kontaktisik:\n"
+"Postiindeks:\n"
+"Käibemaksunumber:\n"
+"Vajalik hiljemalt:"
+
+# origin: existing_pack
+#: inc/enqueue.php:110
+#, php-format
+msgid "Loading page %1$d of %2$d..."
+msgstr "Lehe %1$d laadimine %2$d-st..."
+
+# origin: existing_pack
+#: inc/enqueue.php:111
+#, php-format
+msgid "Showing page %1$d of %2$d."
+msgstr "Lehe %1$d kuvamine %2$d-st."
+
+# origin: existing_pack
+#: inc/enqueue.php:112
+msgid "Could not load the next page. Use the button or the page links below."
+msgstr "Järgmist lehte ei õnnestunud laadida. Kasutage nuppu või lehelingid allpool."
+
+# origin: existing_pack
+#: inc/enqueue.php:113 inc/template-tags.php:600
+msgid "You have reached the end of the list."
+msgstr "Olete jõudnud nimekirja lõppu."
+
+# origin: existing_pack
+#: inc/enqueue.php:114
+#, php-format
+msgid "%1$d of %2$d loaded results match your filters."
+msgstr "%1$d-st %2$d-st laaditud tulemust vastab teie filtritele."
+
+# origin: existing_pack
+#: inc/enqueue.php:115
+#, php-format
+msgid "%1$d of %2$d rows match"
+msgstr "%1$d-st %2$d-st rida vastab"
+
+# origin: existing_pack
+#: inc/enqueue.php:116
+#, php-format
+msgid "%d answers on this page"
+msgstr "Sellel lehel %d vastust"
+
+# origin: existing_pack
+#: inc/enqueue.php:117
+msgid "Reference copied."
+msgstr "Viide kopeeritud."
+
+# origin: existing_pack
+#: inc/enqueue.php:118
+msgid "Reference selected - press Ctrl+C (Cmd+C on a Mac) to copy it."
+msgstr "Viide valitud – vajutage Ctrl+C (Macis Cmd+C), et see kopeerida."
+
+# origin: existing_pack
+#: inc/enqueue.php:120
+msgid "Nothing on this page answers that. The closest facts we hold are below - send us the question and we will answer it."
+msgstr "Sellel lehel pole vastuseid. Lähimad faktid, mida me omame, on allpool – saatke meile küsimus ja me vastame sellele."
+
+# origin: existing_pack
+#: inc/enqueue.php:120
+msgid "Nothing on this page answers that. The closest facts we hold are below."
+msgstr "Sellel lehel pole vastuseid. Lähimad faktid, mida me omame, on allpool."
+
+# origin: existing_pack
+#: inc/enqueue.php:121
+msgid "Nothing on this page answers that - send it to us below and we will."
+msgstr "Sellel lehel pole vastuseid – saatke see meile allpool ja me vastame."
+
+# origin: existing_pack
+#: inc/enqueue.php:121
+msgid "Nothing on this page answers that."
+msgstr "Sellel lehel pole vastuseid."
+
+# origin: existing_pack
+#: inc/enqueue.php:122 inc/home.php:45
+msgid "Pause slideshow"
+msgstr "Peata slaidiesitlus"
+
+# origin: existing_pack
+#: inc/enqueue.php:123
+msgid "Play slideshow"
+msgstr "Alusta slaidiesitlust"
+
+# origin: existing_pack
+#: inc/enqueue.php:124
+msgid "Continue with your quote list"
+msgstr "Jätkake pakkumisloendiga"
+
+# origin: existing_pack
+#: inc/enqueue.php:125
+#, php-format
+msgid "Open your quote list (%d)"
+msgstr "Avage oma pakkumisloend (%d)"
+
+# origin: existing_pack
+#: inc/enqueue.php:126
+#, php-format
+msgid "Qty %d"
+msgstr "Kogus %d"
+
+# origin: owner_approved_placeholder_repair
+#: inc/enqueue.php:127
+#, php-format
+msgid "%1$d of %2$d loaded results contain those words. Press Refine to search the whole catalogue."
+msgstr "Neid sõnu sisaldab %1$d tulemus %2$d laaditud tulemusest. Vajutage Täpsusta, et otsida kogu kataloogist."
+
+# origin: existing_pack
+#: inc/enqueue.php:97
+msgid "Added to your quote list"
+msgstr "Lisatud pakkumisloendisse"
+
+# origin: existing_pack
+#: inc/enqueue.php:98
+#, php-format
+msgid "Added %d to your quote list."
+msgstr "Lisatud %d pakkumisloendisse."
+
+# origin: existing_pack
+#: inc/enqueue.php:99
+#, php-format
+msgid "Your quote list already holds %d of this item; the maximum per line is 999."
+msgstr "Teie pakkumisloendis on juba %d sellest tootest; maksimaalne kogus rea kohta on 999."
+
+# origin: existing_pack
+#: inc/home.php:143 inc/template-tags.php:805
+msgid "Start a quote list"
+msgstr "Alustage pakkumisloendit"
+
+# origin: existing_pack
+#: inc/home.php:147 inc/home.php:245 inc/locale-home.php:16 inc/locale-home.php:22 inc/locale-home.php:50 inc/template-tags.php:254
+msgid "How trade buying works"
+msgstr "Kuidas hulgimüük toimib"
+
+# origin: existing_pack
+#: inc/home.php:174 inc/home.php:298
+msgid "New in"
+msgstr "Uued tooted"
+
+# origin: existing_pack
+#: inc/home.php:175
+msgid "See all new in"
+msgstr "Vaadake kõiki uusi tooteid"
+
+# origin: existing_pack
+#. translators: 1: number of items, 2: department
+#: inc/home.php:197
+#, php-format
+msgid "%1$s items in %2$s"
+msgstr "%1$s eset %2$s"
+
+# origin: existing_pack
+#. translators: 1: number of items, 2: department
+#: inc/home.php:199
+msgid "and"
+msgstr "ja"
+
+# origin: existing_pack
+#: inc/home.php:205
+msgid "Prices excl. VAT; VAT shown separately at checkout. Add to your basket, or build a quote list and we reply with trade terms."
+msgstr "Hinnad käibemaksuta; käibemaks lisandub eraldi kassas. Lisage ostukorvi või koostage pakkumisloend ja me vastame teile hulgitingimustega."
+
+# origin: existing_pack
+#: inc/home.php:208
+msgid "Sales tax calculated at checkout. Add to your basket, or build a quote list and we reply with trade terms."
+msgstr "Käibemaks arvutatakse kassas. Lisage ostukorvi või koostage pakkumisloend ja me vastame teile hulgitingimustega."
+
+# origin: existing_pack
+#: inc/home.php:211
+msgid "Total prices shown. Add to your basket, or build a quote list and we reply with trade terms."
+msgstr "Näidatud on koguhinnad. Lisage ostukorvi või koostage pakkumisloend ja me vastame teile hulgitingimustega."
+
+# origin: existing_pack
+#: inc/home.php:214 inc/locale-home.php:48
+msgid "Price on enquiry, single units welcome: build a quote list and we reply with trade pricing."
+msgstr "Hind päringul, üksikud ühikud on teretulnud: koostage pakkumisloend ja me vastame teile hulgihindadega."
+
+# origin: existing_pack
+#. translators: 1: site name, 2: department list, 3: closing sentence
+#: inc/home.php:217
+#, php-format
+msgid "%1$s supplies UK trade buyers: %2$s. %3$s"
+msgstr "%1$s tarnib Ühendkuningriigi hulgimüüjaid: %2$s. %3$s"
+
+# origin: existing_pack
+#. translators: %s: department
+#: inc/home.php:241
+#, php-format
+msgid "Browse %s"
+msgstr "Sirvige %s"
+
+# origin: existing_pack
+#: inc/home.php:247 inc/locale-home.php:51
+msgid "How can we help?"
+msgstr "Kuidas saame teid aidata?"
+
+# origin: existing_pack
+#: inc/home.php:247
+msgid "Answers come from our published terms; a person replies to anything else."
+msgstr "Vastused tulevad meie avaldatud tingimustest; isik vastab kõigele muule."
+
+# origin: existing_pack
+#: inc/home.php:247
+msgid "Answers come from our published terms."
+msgstr "Vastused tulevad meie avaldatud tingimustest."
+
+# origin: existing_pack
+#. translators: 1: slide number, 2: slide count, 3: title
+#: inc/home.php:25
+#, php-format
+msgid "Show slide %1$d of %2$d: %3$s"
+msgstr "Näita slaidi %1$d %2$d-st: %3$s"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: inc/home.php:252 search.php:166 search.php:224 template-parts/product-listing.php:113
+msgid "Page:"
+msgstr "Leht:"
+
+# origin: existing_pack
+#: inc/home.php:289 inc/price-presentation.php:699 inc/product.php:350 inc/template-tags.php:477 inc/template-tags.php:805
+msgid "Price on enquiry"
+msgstr "Hind päringul"
+
+# origin: existing_pack
+#: inc/home.php:296
+msgid "Recently added products, newest first."
+msgstr "Hiljuti lisatud tooted, uusimad esimesena."
+
+# origin: existing_pack
+#: inc/home.php:297
+msgid "Recently added products, newest first. Every item is priced on enquiry."
+msgstr "Hiljuti lisatud tooted, uusimad esimesena. Iga toote hind on küsitud."
+
+# origin: existing_pack
+#: inc/home.php:299
+msgid "Scroll left"
+msgstr "Kerige vasakule."
+
+# origin: existing_pack
+#: inc/home.php:300
+msgid "Scroll right"
+msgstr "Kerige paremale."
+
+# origin: existing_pack
+#: inc/home.php:313 inc/locale-home.php:15 inc/locale-home.php:23 inc/template-tags.php:263 inc/template-tags.php:282 inc/template-tags.php:807
+msgid "Trade account"
+msgstr "Äriklient."
+
+# origin: existing_pack
+#: inc/home.php:313
+msgid "Sign in for your saved quotes, orders and trade terms"
+msgstr "Logige sisse, et näha oma salvestatud pakkumisi, tellimusi ja äritingimusi."
+
+# origin: existing_pack
+#: inc/home.php:313 inc/template-tags.php:767
+msgid "Sign in"
+msgstr "Logige sisse."
+
+# origin: existing_pack
+#: inc/home.php:313
+msgid "New customer?"
+msgstr "Uus klient?"
+
+# origin: existing_pack
+#. translators: 1: slide number, 2: slide count, 3: title
+#: inc/home.php:40
+#, php-format
+msgid "%1$d of %2$d: %3$s"
+msgstr "%1$d / %2$d: %3$s"
+
+# origin: existing_pack
+#. translators: 1: slide number, 2: slide count, 3: title
+#: inc/home.php:41
+msgid "slide"
+msgstr "slaiid"
+
+# origin: existing_pack
+#: inc/home.php:44
+msgid "carousel"
+msgstr "karussell"
+
+# origin: existing_pack
+#: inc/home.php:44 inc/locale-home.php:28
+msgid "Featured departments"
+msgstr "Esiletoodud osakonnad"
+
+# origin: existing_pack
+#: inc/home.php:47
+msgid "Choose a slide"
+msgstr "Valige slaiid"
+
+# origin: existing_pack
+#: inc/home.php:48
+msgid "Previous slide"
+msgstr "Eelmine slaiid"
+
+# origin: existing_pack
+#: inc/home.php:49
+msgid "Next slide"
+msgstr "Järgmine slaiid"
+
+# origin: existing_pack
+#. translators: %s: card title
+#: inc/home.php:66 inc/home.php:84 inc/locale-home.php:31
+msgid "See more"
+msgstr "Vaadake rohkem"
+
+# origin: existing_pack
+#. translators: %s: number of items
+#: inc/home.php:78
+#, php-format
+msgid "%s items"
+msgstr "%s eset"
+
+# origin: existing_pack
+#. translators: %s: card title
+#: inc/home.php:86
+#, php-format
+msgid "in %s"
+msgstr "%s-s"
+
+# origin: existing_pack
+#: inc/locale-home.php:17 inc/locale-home.php:24 inc/locale-home.php:52 inc/template-tags.php:255 inc/template-tags.php:761
+msgid "About us"
+msgstr "Meist"
+
+# origin: existing_pack
+#: inc/locale-home.php:18 inc/locale-home.php:53 inc/template-tags.php:256 inc/template-tags.php:762
+msgid "Contact us"
+msgstr "Võta meiega ühendust"
+
+# origin: curated_payment_label
+#: inc/payment-presentation.php:14
+msgid "Payment"
+msgstr "Makse"
+
+# origin: pod_machine_draft
+#. translators: 1: lowest price, 2: highest price
+#: inc/price-presentation.php:611
+#, php-format
+msgid "%1$s – %2$s"
+msgstr "%1$s – %2$s"
+
+# origin: existing_pack
+#. translators: label after a single all-inclusive price; localise to the legal wording for the locale (for example "incl. VAT", "inkl. MwSt.", "TTC")
+#: inc/price-presentation.php:622
+msgid "total price"
+msgstr "koguhind"
+
+# origin: existing_pack
+#. translators: %s: price excluding VAT
+#: inc/price-presentation.php:638
+#, php-format
+msgid "%s excl. VAT"
+msgstr "%s käibemaksuta"
+
+# origin: existing_pack
+#. translators: %s: VAT amount
+#: inc/price-presentation.php:642
+#, php-format
+msgid "VAT %s"
+msgstr "Käibemaks %s"
+
+# origin: existing_pack
+#. translators: %s: price including VAT
+#: inc/price-presentation.php:645
+#, php-format
+msgid "Total incl. VAT %s"
+msgstr "Koguhind koos käibemaksuga %s"
+
+# origin: existing_pack
+#. translators: %s: sales tax amount
+#: inc/price-presentation.php:660
+#, php-format
+msgid "Sales tax %s"
+msgstr "Käibemaks %s"
+
+# origin: existing_pack
+#. translators: %s: total including sales tax
+#: inc/price-presentation.php:662
+#, php-format
+msgid "Total %s"
+msgstr "Kogu %s"
+
+# origin: existing_pack
+#: inc/price-presentation.php:669
+msgid "Reverse charge: VAT is accounted for by the buyer."
+msgstr "Ostja kulul: käibemaks arvestab ostja."
+
+# origin: existing_pack
+#: inc/price-presentation.php:714
+msgid "Prices are shown excluding VAT, with the VAT amount listed separately."
+msgstr "Hinnad on näidatud käibemaksuta, käibemaksu summa on eraldi loetletud."
+
+# origin: existing_pack
+#: inc/price-presentation.php:716
+msgid "Each price shown is the total price."
+msgstr "Iga näidatud hind on koguhind."
+
+# origin: existing_pack
+#: inc/price-presentation.php:718
+msgid "Prices exclude applicable sales tax, which is shown before you pay."
+msgstr "Hinnad ei sisalda kohaldatavat käibemaksu, mis näidatakse enne maksmist."
+
+# origin: existing_pack
+#: inc/product.php:116
+msgid "Weight"
+msgstr "Kaal"
+
+# origin: existing_pack
+#: inc/product.php:119
+msgid "Dimensions"
+msgstr "Mõõtmed"
+
+# origin: existing_pack
+#: inc/product.php:122
+msgid "Product details"
+msgstr "Toote detailid"
+
+# origin: existing_pack
+#: inc/product.php:188
+msgid "Not answered here? Send us the question with the product reference attached and we will answer it with your quotation."
+msgstr "Kas pole vastust siin? Saatke meile küsimus koos toote viitenumbriga ja me vastame sellele teie pakkumisega."
+
+# origin: existing_pack
+#: inc/product.php:189
+msgid "Email this question"
+msgstr "Saada see küsimus e-posti teel"
+
+# origin: existing_pack
+#. translators: %s: the product reference (EAN or SKU), shown as copyable code
+#: inc/product.php:193
+#, php-format
+msgid "Ask a person on our contact page - quote the product reference %s in your message."
+msgstr "Küsi isikut meie kontaktlehel – maini oma sõnumis toote viitenumbrit %s."
+
+# origin: existing_pack
+#. translators: %s: the product reference (EAN or SKU), shown as copyable code
+#: inc/product.php:194
+msgid "Copy reference"
+msgstr "Kopeeri viide"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/product.php:214
+msgid "manufacturer specification"
+msgstr "tootja spetsifikatsioon"
+
+# origin: existing_pack
+#. translators: 1: product name, 2: reference
+#: inc/product.php:333
+#, php-format
+msgid "Enquiry: %1$s (%2$s)"
+msgstr "Päring: %1$s (%2$s)"
+
+# origin: existing_pack
+#: inc/product.php:344 inc/template-tags.php:480 template-parts/product-listing.php:54
+msgid "In stock"
+msgstr "Laos"
+
+# origin: existing_pack
+#: inc/product.php:344 inc/template-tags.php:481
+msgid "Availability on request"
+msgstr "Saadavus on päringu alusel."
+
+# origin: existing_pack
+#. translators: %s: minimum order quantity
+#: inc/product.php:354
+#, php-format
+msgid "Minimum order: %s"
+msgstr "Miinimumtellimus: %s"
+
+# origin: existing_pack
+#: inc/product.php:361
+msgid "Ask a question"
+msgstr "Esitage küsimus."
+
+# origin: existing_pack
+#. translators: %s: EAN or SKU
+#: inc/product.php:368
+msgid "UK business supplier"
+msgstr "Ühendkuningriigi ettevõtte tarnija."
+
+# origin: existing_pack
+#. translators: %s: EAN or SKU
+#: inc/product.php:368
+msgid "Manufacturer-supplied specifications"
+msgstr "Tootja poolt esitatud spetsifikatsioonid."
+
+# origin: existing_pack
+#: inc/product.php:370 inc/template-tags.php:828
+msgid "Buying as a business"
+msgstr "Ostmine ettevõttena."
+
+# origin: existing_pack
+#: inc/product.php:388
+msgid "Quick actions"
+msgstr "Kiiretoimingud."
+
+# origin: existing_pack
+#. translators: 1: product name, 2: photo number, 3: photo count
+#: inc/product.php:39
+#, php-format
+msgid "%1$s, photo %2$d of %3$d"
+msgstr "%1$s, foto %2$d %3$d-st."
+
+# origin: existing_pack
+#: inc/product.php:394
+msgid "Full-size product photo"
+msgstr "Täissuuruses toote foto."
+
+# origin: existing_pack
+#: inc/product.php:395 inc/template-tags.php:903
+msgid "Close"
+msgstr "Sulge."
+
+# origin: existing_pack
+#: inc/product.php:397
+msgid "Previous photo"
+msgstr "Eelmine foto."
+
+# origin: existing_pack
+#: inc/product.php:398
+msgid "Next photo"
+msgstr "Järgmine foto."
+
+# origin: existing_pack
+#. translators: %s: image description
+#: inc/product.php:65
+#, php-format
+msgid "Show: %s"
+msgstr "Kuva: %s"
+
+# origin: existing_pack
+#: inc/product.php:70
+msgid "Product photos"
+msgstr "Toote fotod."
+
+# origin: existing_pack
+#: inc/product.php:73
+msgid "Zoom: open full-size photo"
+msgstr "Suumi: avage täissuuruses foto."
+
+# origin: existing_pack
+#: inc/product.php:73
+msgid "Zoom"
+msgstr "Suumi."
+
+# origin: existing_pack
+#: inc/quote.php:49
+msgid "Add to quote list"
+msgstr "Lisa pakkumisloendisse"
+
+# origin: existing_pack
+#. translators: 1: product name, 2: SKU suffix
+#: inc/quote.php:61
+#, php-format
+msgid "Quote request: %1$s%2$s"
+msgstr "Pakkumistaotlus: %1$s%2$s"
+
+# origin: existing_pack
+#: inc/quote.php:66
+msgid "Ask for a quote"
+msgstr "Paluge pakkumist"
+
+# origin: existing_pack
+#. translators: %s: product name
+#: inc/seo.php:117
+#, php-format
+msgid "%s: specifications, documents and trade terms. Pricing on enquiry."
+msgstr "%s: spetsifikatsioonid, dokumendid ja äritingimused. Hinnad päringu alusel."
+
+# origin: existing_pack
+#. translators: 1: department, 2: site name
+#: inc/seo.php:124
+#, php-format
+msgid "%1$s at %2$s: browse by department or brand and build a quote list; we reply with trade pricing, availability and lead time."
+msgstr "%1$s saidil %2$s: sirvige osakonna või kaubamärgi kaupa ja koostage pakkumisloend; me vastame teile hulgihindade, saadavuse ja tarneajaga."
+
+# origin: existing_pack
+#. translators: 1: department, 2: site name
+#: inc/seo.php:124 inc/template-tags.php:336 inc/template-tags.php:1053 template-parts/product-listing.php:15
+msgid "This department"
+msgstr "See osakond"
+
+# origin: existing_pack
+#: inc/setup.php:62
+msgid "Department strip (under the header belt)"
+msgstr "Osakonna riba (päise all)"
+
+# origin: existing_pack
+#: inc/setup.php:63
+msgid "Footer column 1"
+msgstr "Jalaosa veergu 1"
+
+# origin: existing_pack
+#: inc/setup.php:64
+msgid "Footer column 2"
+msgstr "Jalaosa veergu 2"
+
+# origin: existing_pack
+#: inc/setup.php:65
+msgid "Footer column 3"
+msgstr "Jalaosa veergu 3"
+
+# origin: existing_pack
+#: inc/setup.php:66
+msgid "Footer column 4"
+msgstr "Jalaosa veergu 4"
+
+# origin: existing_pack
+#: inc/setup.php:79 woocommerce/content-single-product.php:270
+msgid "At a glance"
+msgstr "Lühidalt"
+
+# origin: existing_pack
+#: inc/setup.php:83 inc/setup.php:84 woocommerce/content-single-product.php:135
+msgid "Product information"
+msgstr "Tooteinfo"
+
+# origin: existing_pack
+#: inc/setup.php:92 inc/template-tags.php:871
+msgid "Footer"
+msgstr "Alamtekst"
+
+# origin: existing_pack
+#: inc/template-tags.php:1024 inc/template-tags.php:1025 search.php:96 search.php:97
+msgid "Refine results"
+msgstr "Täpsusta tulemusi"
+
+# origin: existing_pack
+#: inc/template-tags.php:1026 search.php:99
+msgid "Department"
+msgstr "Osakond"
+
+# origin: existing_pack
+#: inc/template-tags.php:1069 search.php:116
+msgid "Availability"
+msgstr "Saadavus"
+
+# origin: existing_pack
+#: inc/template-tags.php:1070 search.php:117
+msgid "In stock now"
+msgstr "Laos kohe"
+
+# origin: existing_pack
+#: inc/template-tags.php:1073 search.php:119
+msgid "Filters narrow the results already loaded on this page; the links above open the full department lists."
+msgstr "Filtrid ahendavad juba sellel lehel laaditud tulemusi; ülaltoodud lingid avavad täielikud osakondade loendid."
+
+# origin: existing_pack
+#: inc/template-tags.php:1085
+msgid "this product"
+msgstr "see toode"
+
+# origin: existing_pack
+#. translators: %s: product or department
+#: inc/template-tags.php:1088
+#, php-format
+msgid "How do I get a price for %s?"
+msgstr "Kuidas saan toote %s hinnakirja?"
+
+# origin: existing_pack
+#. translators: %s: product or department
+#: inc/template-tags.php:1089
+msgid "Can I order a single unit?"
+msgstr "Kas ma saan tellida ühe ühiku?"
+
+# origin: existing_pack
+#. translators: %s: product or department
+#: inc/template-tags.php:1090
+msgid "Can you deliver direct to my customer?"
+msgstr "Kas te saate toimetada otse minu kliendile?"
+
+# origin: existing_pack
+#: inc/template-tags.php:1091
+msgid "How do I return an item?"
+msgstr "Kuidas saan toote tagastada?"
+
+# origin: existing_pack
+#: inc/template-tags.php:1092
+msgid "What warranty applies?"
+msgstr "Milline garantii kehtib?"
+
+# origin: existing_pack
+#: inc/template-tags.php:1093
+msgid "Do I need a trade account to order?"
+msgstr "Kas mul on vaja äriklient kontot tellimiseks?"
+
+# origin: existing_pack
+#: inc/template-tags.php:1133
+msgid "Who you are buying from"
+msgstr "Kellelt te ostate"
+
+# origin: existing_pack
+#. translators: 1: store name, 2: email link
+#: inc/template-tags.php:1136
+#, php-format
+msgid "You are buying from %1$s. Questions: %2$s."
+msgstr "Te ostate %1$s. Küsimused: %2$s."
+
+# origin: existing_pack
+#. translators: %s: store name
+#: inc/template-tags.php:1138
+#, php-format
+msgid "You are buying from %s."
+msgstr "Te ostate %s."
+
+# origin: existing_pack
+#: inc/template-tags.php:1143
+msgid "VAT"
+msgstr "Käibemaks"
+
+# origin: existing_pack
+#: inc/template-tags.php:1143
+msgid "VAT is shown on our VAT invoice."
+msgstr "Käibemaks on näidatud meie käibemaksuarvel."
+
+# origin: existing_pack
+#. translators: %s: clause link
+#: inc/template-tags.php:1156 woocommerce/content-single-product.php:191
+msgid "Buying from us"
+msgstr "Ostmise juures"
+
+# origin: existing_pack
+#: inc/template-tags.php:1185
+msgid "This page shows no prices until pricing is configured for your destination."
+msgstr "Sellel lehel ei näidata hindu, kuni hinnakiri on teie sihtkohale konfigureeritud."
+
+# origin: existing_pack
+#: inc/template-tags.php:1188
+msgid "Basket unavailable until pricing is configured"
+msgstr "Ostukorv on kättesaamatu, kuni hinnakiri on konfigureeritud."
+
+# origin: existing_pack
+#: inc/template-tags.php:1192
+msgid "Prices, VAT and delivery come from the store at the moment this page is shown."
+msgstr "Hinnad, käibemaks ja tarne tulevad poest hetkel, mil seda lehte näidatakse."
+
+# origin: curated_footer_label
+#: inc/template-tags.php:179
+msgid "Legal information"
+msgstr "Õigusteave"
+
+# origin: existing_pack
+#. translators: %s: customer's display name
+#: inc/template-tags.php:196
+#, php-format
+msgid "Hello, %s"
+msgstr "Tere, %s"
+
+# origin: existing_pack
+#. translators: %s: customer's display name
+#: inc/template-tags.php:197
+msgid "Hello, sign in"
+msgstr "Tere, logi sisse"
+
+# origin: existing_pack
+#: inc/template-tags.php:202
+msgid "Deliver to"
+msgstr "Kohaletoimetamine"
+
+# origin: existing_pack
+#: inc/template-tags.php:204
+msgid "Account & Lists"
+msgstr "Konto ja loendid"
+
+# origin: existing_pack
+#: inc/template-tags.php:205
+msgid "& Orders"
+msgstr "ja tellimused"
+
+# origin: existing_pack
+#: inc/template-tags.php:206
+msgid "Your"
+msgstr "Teie"
+
+# origin: existing_pack
+#: inc/template-tags.php:206
+msgid "Quote list"
+msgstr "Pakkumisloend"
+
+# origin: existing_pack
+#: inc/template-tags.php:208 inc/template-tags.php:769
+msgid "Basket"
+msgstr "Ostukorv"
+
+# origin: existing_pack
+#: inc/template-tags.php:211 template-parts/product-listing.php:52
+msgid "Departments"
+msgstr "Osakonnad"
+
+# origin: existing_pack
+#: inc/template-tags.php:249
+msgid "All"
+msgstr "Kõik"
+
+# origin: existing_pack
+#: inc/template-tags.php:306 inc/template-tags.php:307
+msgid "In this department"
+msgstr "Selles osakonnas"
+
+# origin: existing_pack
+#: inc/template-tags.php:316
+msgid "Home"
+msgstr "Avaleht"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: inc/template-tags.php:323 search.php:65 search.php:185
+#, php-format
+msgid "Results for “%s”"
+msgstr "Tulemused otsingule \"%s\""
+
+# origin: existing_pack
+#: inc/template-tags.php:341 inc/template-tags.php:777 template-parts/product-listing.php:15
+msgid "All departments"
+msgstr "Kõik osakonnad"
+
+# origin: existing_pack
+#: inc/template-tags.php:361
+msgid "Product"
+msgstr "Toode"
+
+# origin: existing_pack
+#: inc/template-tags.php:366 page.php:33 page.php:45
+msgid "Page"
+msgstr "Leht"
+
+# origin: existing_pack
+#: inc/template-tags.php:373 index.php:19
+msgid "Archive"
+msgstr "Arhiiv"
+
+# origin: existing_pack
+#: inc/template-tags.php:393
+msgid "Breadcrumb"
+msgstr "Leivapuru"
+
+# origin: existing_pack
+#: inc/template-tags.php:443 inc/template-tags.php:1062 search.php:110
+msgid "Brand"
+msgstr "Kaubamärk"
+
+# origin: pod_machine_draft
+#: inc/template-tags.php:446
+msgid "MPN / SKU"
+msgstr "MPN / SKU"
+
+# origin: existing_pack
+#: inc/template-tags.php:449 woocommerce/content-single-product.php:260
+msgid "EAN"
+msgstr "EAN"
+
+# origin: existing_pack
+#: inc/template-tags.php:452
+msgid "Available"
+msgstr "Saadaval"
+
+# origin: existing_pack
+#: inc/template-tags.php:460
+msgid "Min. order"
+msgstr "Minimaalne tellimus"
+
+# origin: existing_pack
+#: inc/template-tags.php:477
+msgid "Trade terms quoted per customer"
+msgstr "Hulgihind on kliendi kaupa"
+
+# origin: existing_pack
+#: inc/template-tags.php:484
+msgid "Add to basket"
+msgstr "Lisa ostukorvi"
+
+# origin: existing_pack
+#: inc/template-tags.php:498
+msgid "Full specification"
+msgstr "Täielik spetsifikatsioon"
+
+# origin: existing_pack
+#: inc/template-tags.php:529
+msgid "Featured"
+msgstr "Esiletoodud"
+
+# origin: existing_pack
+#: inc/template-tags.php:530
+msgid "Newest first"
+msgstr "Uusimad esimesena"
+
+# origin: existing_pack
+#: inc/template-tags.php:531
+msgid "Price: low to high"
+msgstr "Hind: madalaimast kõrgeimasse"
+
+# origin: existing_pack
+#: inc/template-tags.php:532
+msgid "Price: high to low"
+msgstr "Hind: kõrgeimast madalaimani"
+
+# origin: existing_pack
+#: inc/template-tags.php:536
+msgid "Relevance"
+msgstr "Asjakohasus"
+
+# origin: existing_pack
+#. translators: 1: first result number, 2: last result number, 3: total, 4: where
+#: inc/template-tags.php:545
+#, php-format
+msgid "%1$s of %2$s %3$s"
+msgstr "%1$s kohta %2$s %3$s"
+
+# origin: existing_pack
+#: inc/template-tags.php:549
+msgid "Sort by"
+msgstr "Sorteeri järgi"
+
+# origin: existing_pack
+#: inc/template-tags.php:557
+msgid "Go"
+msgstr "Mine"
+
+# origin: existing_pack
+#: inc/template-tags.php:576 index.php:62
+msgid "Previous"
+msgstr "Eelmine"
+
+# origin: existing_pack
+#: inc/template-tags.php:582 index.php:63
+msgid "Next"
+msgstr "Järgmine"
+
+# origin: existing_pack
+#. translators: 1: page number, 2: page count
+#: inc/template-tags.php:585
+#, php-format
+msgid "Page %1$s of %2$s"
+msgstr "Leht %1$s koguarvust %2$s"
+
+# origin: existing_pack
+#. translators: 1: page number, 2: page count
+#: inc/template-tags.php:586
+msgid "Pagination"
+msgstr "Lehtede jagamine"
+
+# origin: existing_pack
+#: inc/template-tags.php:606
+msgid "Load more"
+msgstr "Laadi rohkem"
+
+# origin: existing_pack
+#: inc/template-tags.php:606
+msgid "results"
+msgstr "tulemused"
+
+# origin: existing_pack
+#. translators: %s: date
+#: inc/template-tags.php:633 woocommerce/content-single-product.php:298
+#, php-format
+msgid "Page generated %s."
+msgstr "Leht genereeritud %s."
+
+# origin: existing_pack
+#. translators: %s: date
+#: inc/template-tags.php:634 woocommerce/content-single-product.php:300
+msgid "No ratings and no reviews of any kind are shown on this page."
+msgstr "Sellel lehel ei näidata hinnanguid ega arvustusi."
+
+# origin: existing_pack
+#: inc/template-tags.php:638 woocommerce/content-single-product.php:292
+msgid "Data provenance."
+msgstr "Andmete päritolu."
+
+# origin: existing_pack
+#: inc/template-tags.php:666
+msgid "Product data from our catalogue."
+msgstr "Tooteandmed meie kataloogist."
+
+# origin: existing_pack
+#. translators: %s: date
+#: inc/template-tags.php:669 woocommerce/content-single-product.php:295
+#, php-format
+msgid "Product data from our catalogue, last updated %s."
+msgstr "Tooteandmed meie kataloogist, viimati uuendatud %s."
+
+# origin: existing_pack
+#: inc/template-tags.php:755
+msgid "Quote request"
+msgstr "Pakkumistaotlus"
+
+# origin: existing_pack
+#: inc/template-tags.php:757 inc/template-tags.php:758
+msgid "Automated help"
+msgstr "Automaatne abi"
+
+# origin: pod_machine_draft
+#: inc/template-tags.php:763 inc/template-tags.php:808
+msgid "Dropshipping"
+msgstr "Dropshipping"
+
+# origin: existing_pack
+#: inc/template-tags.php:781
+msgid "Your orders"
+msgstr "Teie tellimused"
+
+# origin: existing_pack
+#: inc/template-tags.php:782 inc/template-tags.php:893
+msgid "Your quote list"
+msgstr "Teie pakkumiseloend"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#. translators: %s: number of items in a department
+#: inc/template-tags.php:798
+#, php-format
+msgid "%s item"
+msgid_plural "%s items"
+msgstr[0] "%s toode"
+msgstr[1] "%s toodet"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:804
+msgid "Every department"
+msgstr "Kõik kategooriad"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:806
+msgid "Trade pricing by reply"
+msgstr "Ärihinnad meie vastuses"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:807
+msgid "Saved quotes and orders"
+msgstr "Salvestatud pakkumised ja tellimused"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:808
+msgid "Delivered to your customer"
+msgstr "Tarnitakse teie kliendile"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:809
+msgid "Policy and process"
+msgstr "Põhimõtted ja protsess"
+
+# origin: existing_pack
+#: inc/template-tags.php:833
+msgid "Most stocked departments"
+msgstr "Kõige varustatumad osakonnad"
+
+# origin: existing_pack
+#: inc/template-tags.php:856
+msgid "Terms & conditions"
+msgstr "Kasutustingimused"
+
+# origin: existing_pack
+#: inc/template-tags.php:857
+msgid "Privacy policy"
+msgstr "Privaatsuspoliitika"
+
+# origin: existing_pack
+#: inc/template-tags.php:870
+msgid "Back to top"
+msgstr "Tagasi üles"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:876
+msgid "Legal"
+msgstr "Õigusteave"
+
+# origin: existing_pack
+#: inc/template-tags.php:895
+msgid "Nothing saved yet. Use \"Add to quote list\" on any product."
+msgstr "Midagi pole veel salvestatud. Kasutage nuppu \"Lisa pakkumiseloendisse\" mis tahes toote juures."
+
+# origin: existing_pack
+#: inc/template-tags.php:899
+msgid "Email this quote request"
+msgstr "Saada see pakkumistaotlus e-posti teel"
+
+# origin: existing_pack
+#. translators: %s: enquiry email address
+#: inc/template-tags.php:908
+#, php-format
+msgid "Saved in this browser only. The email goes to %s with your items listed; we reply with trade pricing and availability."
+msgstr "Salvestatud ainult selles veebilehitsejas. E-kiri saadetakse %s-le koos teie esemetega loetletud; me vastame teile hulgihindade ja saadavusega."
+
+# origin: existing_pack
+#. translators: %s: enquiry email address
+#: inc/template-tags.php:910
+msgid "Saved in this browser only."
+msgstr "Salvestatud ainult selles veebilehitsejas."
+
+# origin: existing_pack
+#: index.php:17
+msgid "Articles"
+msgstr "Artiklid"
+
+# origin: existing_pack
+#: index.php:21 index.php:45 search.php:135
+msgid "Article"
+msgstr "Artikkel"
+
+# origin: existing_pack
+#: index.php:46
+msgid "Published"
+msgstr "Avaldatud"
+
+# origin: existing_pack
+#: index.php:68
+msgid "Nothing is published here yet."
+msgstr "Siin pole veel midagi avaldatud."
+
+# origin: existing_pack
+#. translators: %s: customer's display name
+#: page-account.php:19
+#, php-format
+msgid "Signed in as %s. Orders, addresses and account details are on the tabs below."
+msgstr "Sisse logitud %s. Tellimused, aadressid ja kontoandmed on all olevatel vahelehtedel."
+
+# origin: existing_pack
+#: page-account.php:23
+msgid "Sign in, or register for a trade account, to see your orders, addresses and trade terms."
+msgstr "Logige sisse või registreeruge äriklient kontole, et näha teie tellimusi, aadresse ja äritingimusi."
+
+# origin: existing_pack
+#: page-account.php:26
+msgid "Your trade account"
+msgstr "Teie äriklient konto"
+
+# origin: existing_pack
+#: page-cart.php:24
+msgid "Prices excl. VAT; VAT shown separately at checkout, and delivery is shown here before checkout."
+msgstr "Hinnad käibemaksuta; käibemaks näidatakse eraldi kassas ning tarne näidatakse siin enne kassat."
+
+# origin: existing_pack
+#: page-cart.php:27
+msgid "Sales tax calculated at checkout, and delivery is shown here before checkout."
+msgstr "Käibemaks arvutatakse kassas ning tarne näidatakse siin enne kassat."
+
+# origin: existing_pack
+#: page-cart.php:30
+msgid "Total prices shown, and delivery is shown here before checkout."
+msgstr "Näidatud on koguhinnad ning tarne näidatakse siin enne kassat."
+
+# origin: existing_pack
+#: page-cart.php:33
+msgid "Delivery is shown here before checkout."
+msgstr "Tarne näidatakse siin enne kassat."
+
+# origin: existing_pack
+#: page-cart.php:37
+msgid "Your basket is empty. Add products from any department, or build a quote list instead."
+msgstr "Teie ostukorv on tühi. Lisage tooteid mis tahes osakonnast või koostage pakkumisloend."
+
+# origin: existing_pack
+#. translators: %d: number of lines
+#: page-cart.php:55
+#, php-format
+msgid "Quote request for basket (%d item)"
+msgid_plural "Quote request for basket (%d items)"
+msgstr[0] "Pakkumistaotlus ostukorvi jaoks (%d toode)"
+msgstr[1] "Pakkumistaotlus ostukorvi jaoks (%d toodet)"
+
+# origin: existing_pack
+#: page-cart.php:59
+msgid "Request a quote for this basket"
+msgstr "Esitage pakkumistaotlus sellele ostukorvile"
+
+# origin: existing_pack
+#: page-cart.php:59
+msgid "We reply by email with trade pricing, availability and lead time."
+msgstr "Vastame e-posti teel hulgihindade, saadavuse ja tarneajaga."
+
+# origin: existing_pack
+#: page-cart.php:62
+msgid "Your basket"
+msgstr "Teie ostukorv"
+
+# origin: existing_pack
+#: page-checkout.php:32
+msgid "Checkout"
+msgstr "Kassa"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:126
+#, php-format
+msgid "results for “%s”"
+msgstr "%s-i tulemused"
+
+# origin: existing_pack
+#: search.php:147
+msgid "Didn’t find it?"
+msgstr "Ei leitud?"
+
+# origin: existing_pack
+#: search.php:148
+msgid "Narrow these results, browse the department, or ask a person."
+msgstr "Piirake neid tulemeid, sirvige osakonda või küsige inimestelt."
+
+# origin: existing_pack
+#: search.php:148
+msgid "Narrow these results or browse the department."
+msgstr "Piirake neid tulemusi või sirvige osakonda."
+
+# origin: existing_pack
+#: search.php:150
+msgid "Refine within these results"
+msgstr "Täpsusta nende tulemuste piires."
+
+# origin: existing_pack
+#: search.php:151
+msgid "Add words to narrow these results"
+msgstr "Lisage sõnu nende tulemuste piiramiseks."
+
+# origin: existing_pack
+#: search.php:151
+msgid "Refine"
+msgstr "Täpsusta."
+
+# origin: existing_pack
+#: search.php:156
+msgid "Browse the department"
+msgstr "Sirvige osakonda."
+
+# origin: existing_pack
+#. translators: %s: department
+#: search.php:159
+#, php-format
+msgid "Browse all of %s"
+msgstr "Sirvige kõiki %s."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:166
+#, php-format
+msgid "I searched for “%s” and need help finding the right item."
+msgstr "Otsisin \"%s\" ja vajan abi õige toote leidmisel."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:174 search.php:232
+#, php-format
+msgid "Ask us about “%s”"
+msgstr "Küsige meilt \"%s\" kohta."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:176 search.php:234 template-parts/product-listing.php:108
+msgid "Ask the automated helper"
+msgstr "Küsige automatiseeritud abiliselt."
+
+# origin: existing_pack
+#. translators: 1: query, 2: site
+#: search.php:194
+#, php-format
+msgid "No products match “%1$s” at %2$s. Try different words or a department below, or ask a person: we reply."
+msgstr "Ükski toode ei vasta \"%1$s\" kohta saidil %2$s. Proovige erinevaid sõnu või allpool olevat osakonda või küsige isikult: me vastame."
+
+# origin: existing_pack
+#. translators: 1: query, 2: site
+#: search.php:196
+#, php-format
+msgid "No products match “%1$s” at %2$s. Try different words or a department below."
+msgstr "Ükski toode ei vasta \"%1$s\" kohta saidil %2$s. Proovige erinevaid sõnu või allpool olevat osakonda."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:206
+#, php-format
+msgid "Nothing matched “%s”"
+msgstr "Midagi ei vastanud \"%s\"."
+
+# origin: existing_pack
+#: search.php:209
+msgid "Try different words, start from a department, or ask a person."
+msgstr "Proovige erinevaid sõnu, alustage osakonnast või küsige isikult."
+
+# origin: existing_pack
+#: search.php:209
+msgid "Try different words or start from a department."
+msgstr "Proovige erinevaid sõnu või alustage osakonnast."
+
+# origin: existing_pack
+#: search.php:211
+msgid "Search again"
+msgstr "Otsige uuesti."
+
+# origin: existing_pack
+#: search.php:212
+msgid "Try fewer or different words"
+msgstr "Proovige vähem või erinevaid sõnu."
+
+# origin: existing_pack
+#: search.php:212 searchform.php:37
+msgid "Search"
+msgstr "Otsing."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:224
+#, php-format
+msgid "I searched for “%s” and could not find what I need."
+msgstr "Otsisin \"%s\" ja ei leidnud seda, mida vajan."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:55 template-parts/product-listing.php:111
+#, php-format
+msgid "Product enquiry: %s"
+msgstr "Toote küsimus: %s"
+
+# origin: existing_pack
+#. translators: 1: number of results, 2: query, 3: site
+#: search.php:71
+#, php-format
+msgid "%1$s result for “%2$s” at %3$s"
+msgid_plural "%1$s results for “%2$s” at %3$s"
+msgstr[0] "%1$s tulemus \"%2$s\" kohta saidil %3$s"
+msgstr[1] "%1$s tulemust \"%2$s\" kohta saidil %3$s"
+
+# origin: existing_pack
+#. translators: %s: brand names
+#: search.php:74
+#, php-format
+msgid ", led by %s"
+msgstr ", juhitud %s"
+
+# origin: existing_pack
+#: search.php:77
+msgid ". Add to your basket, or build a quote list and we reply with trade terms."
+msgstr ". Lisage ostukorvi või koostage pakkumisloend ja me vastame teile hulgitingimustega."
+
+# origin: existing_pack
+#: search.php:78
+msgid ". Pricing is on enquiry: add items to a quote list and we reply with trade pricing."
+msgstr ". Hinnad on päringul: lisage tooted pakkumisloendisse ja me vastame teile hulgihindadega."
+
+# origin: existing_pack
+#: search.php:82 template-parts/product-listing.php:46
+msgid "Key facts"
+msgstr "Põhifaktid"
+
+# origin: existing_pack
+#: search.php:83 search.php:123 search.php:201 template-parts/product-listing.php:62
+msgid "Results"
+msgstr "Tulemused"
+
+# origin: existing_pack
+#: search.php:85
+msgid "Brands on this page"
+msgstr "Kaubamärgid sellel lehel"
+
+# origin: existing_pack
+#: search.php:88
+msgid "Departments on this page"
+msgstr "Osakonnad sellel lehel"
+
+# origin: existing_pack
+#: search.php:91
+msgid "In stock on this page"
+msgstr "Laos sellel lehel"
+
+# origin: existing_pack
+#. translators: %s: site host or name
+#: searchform.php:18
+#, php-format
+msgid "Search %s"
+msgstr "%s otsing"
+
+# origin: existing_pack
+#: searchform.php:24
+msgid "Search in department"
+msgstr "Otsing osakonnast"
+
+# origin: existing_pack
+#: searchform.php:24
+msgid "All Departments"
+msgstr "Kõik osakonnad"
+
+# origin: existing_pack
+#. Description of the theme
+#: style.css
+msgid "A trade-catalogue theme for WordPress and WooCommerce. The proven information architecture of a large marketplace - header belt with department search, department strip, list-row results with a refinement sidebar, a datasheet product page with a sticky buy box, card-row home page - rendered in its own teal and amber design system. Price on enquiry by default with a client-side quote list; prices rendered per destination (excluding VAT with VAT shown separately, one VAT-inclusive total, or plus applicable sales tax, depending on where the buyer is) and the WooCommerce basket when switched on. No sale flashes, was-prices, star ratings, reviews or best-seller badges, ever. A first-party automated helper answers from the page and your published terms. One JSON-LD graph per page, AI search crawlers allowed in robots.txt. Fonts, scripts and styles are all local: no third-party request at page load; manufacturer documents open on demand as plain links."
+msgstr "Ärikataloogi teema WordPressi ja WooCommerce jaoks. Suure turu tõestatud teabe arhitektuur – päise vöö osakonna otsinguga, osakonna riba, loereaga tulemid täiendusribaga, kleepuva ostukasti andmelehe tootepõhine leht, kaardireaga avaleht – renderdatud oma türkiis- ja merevaiguse disainsüsteemis. Hind on päringul, pakkumisloendiga kliendipoolselt; hinnad renderdatakse sihtkoha kaupa (käibemaksuta, käibemaks eraldi näidatud, üks käibemaksuga summa või kohaldatav müügimaks, sõltuvalt ostja asukohast) ja WooCommerce'i ostukorv, kui see on sisse lülitatud. Mitte kunagi müügipuhkuseid, vanahindasid, tähtreitinguid, arvustusi või parim müüja märke. Esimene osapool automatiseeritud abiline vastab lehelt ja teie avaldatud tingimustest. Üks JSON-LD graafik lehe kohta, AI-otsingu roomikud lubatud robots.txt-is. Fondid, skriptid ja stiilid on kõik kohalikud: puudub kolmanda osapoole taotlus lehe laadimisel; tootja dokumendid avanevad nõudmisel tavalinkidena."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:103
+msgid "Open a department in the list on the left to see only that kind of product."
+msgstr "Avage loendis vasakul olev osakond, et näha ainult seda tüüpi tooteid."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:105
+msgid "Check availability on each row: In stock, or Availability on request, with the delivery time where the store publishes it."
+msgstr "Kontrollige iga rea saadavust: laos või Saadavus on päringul, koos tarneajaga, kui pood selle avaldab."
+
+# origin: existing_pack
+#. translators: %s: department
+#: template-parts/product-listing.php:113
+#, php-format
+msgid "I need help choosing from %s."
+msgstr "Vajan abi %s valimisel."
+
+# origin: existing_pack
+#. translators: %s: department
+#: template-parts/product-listing.php:129
+#, php-format
+msgid "Buying %s from us"
+msgstr "%s ostmine meilt"
+
+# origin: existing_pack
+#. translators: 1: department, 2: site, 3: products, 4: brands
+#: template-parts/product-listing.php:25
+#, php-format
+msgid "%1$s at %2$s: %3$s products from %4$s brands"
+msgstr "%1$s saidil %2$s: %3$s toodet %4$s kaubamärgilt"
+
+# origin: existing_pack
+#. translators: 1: department, 2: site, 3: products
+#: template-parts/product-listing.php:28
+#, php-format
+msgid "%1$s at %2$s: %3$s products"
+msgstr "%1$s saidil %2$s: %3$s toodet"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:31
+msgid ". Browse by department or brand, add to your basket, or build a quote list and we reply with trade terms."
+msgstr ". Sirvige osakonna või kaubamärgi järgi, lisage ostukorvi või koostage pakkumisloend ja me vastame teile hulgitingimustega."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:32
+msgid ", supplied to trade with pricing on enquiry. Browse by department or brand, add what you need to a quote list, and we reply with trade pricing, availability and lead time."
+msgstr ", tarnitakse kaubandusega hinnapäringul. Sirvige osakonna või kaubamärgi kaupa, lisage vajalik pakkumisloendisse ja me vastame teile hulgihindade, saadavuse ja tarneajaga."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:47
+msgid "Products"
+msgstr "Tooted"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:49
+msgid "Brands"
+msgstr "Kaubamärgid"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:56
+msgid "List updated"
+msgstr "Loend on värskendatud"
+
+# origin: existing_pack
+#. translators: %s: department
+#: template-parts/product-listing.php:69
+#, php-format
+msgid "results in %s"
+msgstr "%s tulemust"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:85
+msgid "No products are listed in this department yet. Ask us: we source trade products on request."
+msgstr "Selles osakonnas pole veel tooteid loetletud. Küsige meilt: hankime kaubandustooteid tellimuse alusel."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:90
+msgid "Need help choosing?"
+msgstr "Kas vajate abi valimisel?"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:91
+msgid "A short guide built only from the facts listed on this page."
+msgstr "Lühike juhend, mis põhineb ainult sellel lehel loetletud faktidel."
+
+# origin: existing_pack
+#. translators: %s: brand names
+#: template-parts/product-listing.php:98
+#, php-format
+msgid "Narrow by brand under Refine results: this page lists %s and others."
+msgstr "Täpsustage kaubamärgi järgi jaotises Refine results: sellel lehel on loetletud %s ja teised."
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:115
+#, php-format
+msgid "%s’s own product video"
+msgstr "%s enda tootevideo"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:132
+msgid "Filter specifications"
+msgstr "Filtri spetsifikatsioonid"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:137
+msgid "Specifications as listed in our catalogue. Rows naming a price, rating, review or rank are never shown."
+msgstr "Spetsifikatsioonid, nagu on loetletud meie kataloogis. Read, mis näitavad hinda, reitingut, arvustust või kohta, ei näidata kunagi."
+
+# origin: existing_pack
+#. translators: %s: document name
+#: woocommerce/content-single-product.php:151
+#, php-format
+msgid "Open %s in a new tab"
+msgstr "Ava %s uuel vahelehel"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:161
+msgid "Product guides & documents"
+msgstr "Tootejuhendid ja dokumendid"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:174
+msgid "What’s in the box"
+msgstr "Mis on karbis"
+
+# origin: existing_pack
+#. translators: 1: product name, 2: reference
+#: woocommerce/content-single-product.php:180
+#, php-format
+msgid "Question: %1$s (%2$s)"
+msgstr "Küsimus: %1$s (%2$s)"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:186
+msgid "About this product"
+msgstr "Teave selle toote kohta"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:187
+msgid "Ask the automated helper about this product"
+msgstr "Küsimusi selle toote kohta saate esitada automatiseeritud abiliselt."
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:188
+msgid "e.g. which interfaces, can you deliver to my customer"
+msgstr "nt millised liidesed, kas saate toimetada minu kliendile"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:195
+msgid "Questions and answers"
+msgstr "Küsimused ja vastused"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:232
+msgid "Questions"
+msgstr "Küsimused"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:233
+msgid "Similar products"
+msgstr "Sarnased tooted"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:248 woocommerce/content-single-product.php:248
+msgid "On this page"
+msgstr "Sellel lehel"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:253
+msgid "Only you can see this note: the product title is not shown to shoppers because it fails the theme’s DMCC content gate (a promotion name, a price, rating, rank or urgency claim, or a number that binds to no unit). Shoppers see the SKU as the heading and the product is hidden from listings until the title is edited."
+msgstr "Ainult teie saate seda märkust näha: toote pealkiri ei ole ostjatele nähtav, kuna see ei vasta teema DMCC sisuväravale (tutvustuse nimi, hind, hinnang, järjestus või kiireloomulisusväide või number, mis ei ole seotud ühikuga). Ostjad näevad pealkirjana SKU-d ja toode on pealkirja redigeerimiseni loenditest peidetud."
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:277
+msgid "About this item"
+msgstr "Selle toote kohta"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:96
+msgid "Product description"
+msgstr "Toote kirjeldus"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/category-v2.php:486 template-parts/category-v2.php:48
+msgid "Ready to order online"
+msgstr "Valmis veebis tellimiseks"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/category-v2.php:487 template-parts/category-v2.php:47
+msgid "New to our range"
+msgstr "Uus meie valikus"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/category-v2.php:488 inc/m360.php:391 inc/m360.php:393
+msgid "Accessories and spares"
+msgstr "Tarvikud ja varuosad"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: department or brand
+#: inc/category-v2.php:490
+#, php-format
+msgid "Our picks in %s"
+msgstr "Meie valik kategoorias %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: department or brand
+#: inc/category-v2.php:490
+#, php-format
+msgid "Our picks from %s"
+msgstr "Meie valik tootjalt %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: department or brand
+#: inc/category-v2.php:491
+msgid "Available in quantity"
+msgstr "Saadaval suuremas koguses"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: sub-department
+#: inc/category-v2.php:493
+#, php-format
+msgid "Spotlight: %s"
+msgstr "Fookuses: %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: minimum order quantity
+#: inc/category-v2.php:565
+#, php-format
+msgid "Min order %s"
+msgstr "Minimaalne tellimus %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: units
+#: inc/category-v2.php:591
+#, php-format
+msgid "In stock · %s available"
+msgstr "Laos · saadaval %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/category-v2.php:594
+msgid "Lead time on quote"
+msgstr "Ettevalmistusaeg märgitakse pakkumises"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: part number
+#: inc/category-v2.php:598
+#, php-format
+msgid "Part no. %s"
+msgstr "Tootekood %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: minimum order quantity, 2: the delivery sentence
+#: inc/category-v2.php:601
+#, php-format
+msgid "Min order %1$s · %2$s"
+msgstr "Minimaalne tellimus %1$s · %2$s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/category-v2.php:607
+msgid "Delivery priced at checkout or with your quote"
+msgstr "Tarne hind esitatakse kassas või pakkumises"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: department or brand
+#: inc/category-v2.php:745
+#, php-format
+msgid "No products match these filters in %s"
+msgstr "Ükski toode ei vasta nendele filtritele kategoorias %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: first, 2: last, 3: total
+#: inc/category-v2.php:748
+#, php-format
+msgid "%1$s-%2$s of %3$s results for"
+msgstr "%1$s-%2$s tulemust %3$s-st otsingule"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:132
+msgid "country"
+msgstr "riik"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: delivery region, for example "UK and the Netherlands"
+#: inc/customizer.php:142
+#, php-format
+msgid "Delivers across the whole %s"
+msgstr "Tarne kogu piirkonnas: %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:27
+msgid "Prices and how tax is shown are set out on each product page and in our terms."
+msgstr "Hinnad ja maksude kuvamise viis on esitatud igal tootelehel ning meie tingimustes."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:28
+msgid "Single units are welcome; ask us for larger quantities."
+msgstr "Tellida võib ka Üksikuid tooteid; suuremate koguste kohta küsige meilt."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:29
+msgid "Delivery options, times and charges are shown at checkout and on our delivery page."
+msgstr "Tarneviisid, tarneajad ja tasud on esitatud kassas ning meie tarnelehel."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:30
+msgid "How to return an item, and the time limits, are set out in our returns policy."
+msgstr "Eseme tagastamise kord ja tähtajad on esitatud meie tagastustingimustes."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:31
+msgid "Your cancellation rights are set out in our terms."
+msgstr "Teie taganemisõigused on esitatud meie tingimustes."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:32
+msgid "Goods bought for resale follow our trade terms."
+msgstr "Edasimüügiks ostetud kaupadele kehtivad meie Äritingimused."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:33
+msgid "Tell us promptly about any item that arrives faulty, damaged or wrong."
+msgstr "Teatage meile viivitamata, kui saabunud ese on rikkis, kahjustatud või vale."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:34
+msgid "Manufacturer warranties apply as set out in our terms."
+msgstr "Tootjagarantiid kehtivad meie tingimustes kirjeldatud viisil."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:35
+msgid "A free account keeps your orders, quotes and invoices in one place."
+msgstr "Tasuta konto koondab teie tellimused, pakkumised ja arved Ühte kohta."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:559
+msgid "Deliver-to label (header, languages other than English)"
+msgstr "Tarnekoha silt (päis, muud keeled peale inglise keele)"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:560
+msgid "Delivery region (every delivery statement reads: Delivers across the whole ...)"
+msgstr "Tarnepiirkond (kõik tarnetekstid on kujul: Tarne kogu piirkonnas: ...)"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:584
+msgid "Show the trade terms"
+msgstr "Kuva Äritingimused"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:585
+msgid "Off until you have replaced the starting wording below with your own published terms."
+msgstr "Välja lülitatud, kuni olete asendanud alloleva algteksti enda avaldatud tingimustega."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:594
+msgid "Do not link policy pages containing"
+msgstr "Ära lingi tingimuste lehtedele, mis sisaldavad"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:595
+msgid "Comma-separated words. A terms, returns or privacy page whose text contains one of them is not linked from the theme (useful while an inherited policy is being rewritten)."
+msgstr "Komadega eraldatud sõnad. Tingimuste, tagastuse või privaatsuse lehele, mille tekst sisaldab mõnda neist sõnadest, teemas ei lingita (kasulik varasemate tingimuste Ümberkirjutamise ajal)."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:688
+msgid "Home shows priced products only"
+msgstr "Avaleht näitab ainult hinnaga tooteid"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:689
+msgid "Off (default): the home shows your departments and newest products. On: product tiles, brand cards, the tall card and the rail show only products with a price, and cards with prices come first. Needs \"Show prices\" on. With fewer than four priced products that have a photo, the normal home is shown."
+msgstr "Väljas (vaikimisi): Avalehel kuvatakse teie osakonnad ja uusimad tooted. Sees: Tootepaanidel, kaubamärgikaartidel, kõrgel kaardil ja tootereal kuvatakse ainult hinnaga tooted ning hinnaga kaardid on eespool. Eeldab, et \"Kuva hinnad\" on sisse lülitatud. Kui foto ja hinnaga tooteid on vähem kui neli, kuvatakse tavaline avaleht."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:704
+msgid "Departments to leave out (category slugs, comma-separated)"
+msgstr "Väljajäetavad osakonnad (kategooriate püsiviitetunnused, komadega eraldatud)"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:705
+msgid "These product categories and their sub-categories are left out of the hero, the home cards, the department bar and the footer department lists. Their products and category pages stay available."
+msgstr "Need tootekategooriad ja nende alamkategooriad jäetakse välja päise põhiplokist, avalehe kaartidelt, osakonnaribalt ning jaluse osakonnaloenditest. Nende tooted ja kategoorialehed jäävad kättesaadavaks."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: brand name
+#: inc/home.php:686 template-parts/category-v2.php:176
+#, php-format
+msgid "Shop %s"
+msgstr "Vaata %s tooteid"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/home.php:723 inc/home.php:784
+msgid "Priced products"
+msgstr "Hinnaga tooted"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/home.php:723
+msgid "More priced products"
+msgstr "Veel hinnaga tooteid"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/home.php:748
+msgid "See priced products"
+msgstr "Vaata hinnaga tooteid"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/home.php:784
+msgid "Products with a price, newest first."
+msgstr "Hinnaga tooted, uusimad eespool."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/home.php:857
+msgid "Trade prices shown online, with a quote for anything else."
+msgstr "Äriklientide hinnad on veebis nähtavad, Ülejäänud toodetele koostame pakkumise."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:304
+msgid "Item"
+msgstr "Ese"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:304
+msgid "Detail"
+msgstr "Üksikasi"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:352 inc/pdp-v2.php:358 woocommerce/content-single-product.php:173
+msgid "Part number"
+msgstr "Tootekood"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:352
+msgid "What it is"
+msgstr "Toote kirjeldus"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:387
+msgid "Other versions in this product family"
+msgstr "Selle tooteperekonna muud versioonid"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:389
+msgid "Versions and variants"
+msgstr "Versioonid ja variandid"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:389
+msgid "Versions the manufacturer lists in the same family. Check the part number before you order: specifications differ between versions."
+msgstr "Tootja loetletud sama tooteperekonna versioonid. Kontrollige enne tellimist tootekoodi: Tehnilised andmed erinevad versiooniti."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:393
+msgid "Parts the manufacturer lists for this model. Parts we sell link to their page."
+msgstr "Tootja loetletud osad sellele mudelile. Meie müüdavatel osadel on link nende lehele."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:396
+msgid "Safety and compliance"
+msgstr "Ohutus ja nõuetele vastavus"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:396
+msgid "Conformity, safety and origin details as the manufacturer publishes them."
+msgstr "Vastavus-, ohutus- ja päritoluandmed tootja avaldatud kujul."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:397
+msgid "Sustainability and repair"
+msgstr "Kestlikkus ja remont"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:397
+msgid "Only statements the manufacturer makes for this product or its family."
+msgstr "Ainult tootja väited selle toote või tooteperekonna kohta."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:407
+msgid "Manufacturer warranty and support"
+msgstr "Tootja garantii ja tugi"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:423
+msgid "Our terms for this product"
+msgstr "Meie tingimused sellele tootele"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:457
+msgid "Warranty, returns and support"
+msgstr "Garantii, tagastus ja tugi"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:457
+msgid "Our terms restate the clause they cite; the full text is on the linked page."
+msgstr "Meie tingimustes korratakse viidatud sätte sisu; täistekst on lingitud lehel."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:460
+msgid "Security updates and support life"
+msgstr "Turvauuendused ja toe kestus"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:462
+msgid "Security and support life"
+msgstr "Turvalisus ja toe kestus"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:462
+msgid "How long the manufacturer supports this product and, for connected products, its security updates and how to report a vulnerability."
+msgstr "Kui kaua tootja seda toodet toetab ning võrku Ühendatavate toodete puhul ka turvauuendused ja haavatavusest teatamise kord."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:464 inc/m360.php:466
+msgid "Licence and delivery"
+msgstr "Litsents ja tarne"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:471
+msgid "Product lists use the store’s own catalogue order by default, and can also be sorted by newest."
+msgstr "Tooteloendites kasutatakse vaikimisi poe enda kataloogijärjestust, samuti saab kuvada uusimad eespool."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:472
+msgid "No list is ordered by sales or popularity."
+msgstr "Ühtki loendit ei järjestata müügi ega populaarsuse järgi."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:473
+msgid "Similar products are chosen by category and brand, not by sales."
+msgstr "Sarnased tooted valitakse kategooria ja kaubamärgi, mitte müügi põhjal."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:475
+msgid "How we rank products"
+msgstr "Kuidas me tooteid järjestame"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:496 inc/m360.php:496 inc/m360.php:542
+msgid "Staff only: Media-360 data"
+msgstr "Ainult töötajatele: Media-360 andmed"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:496
+msgid "No 360 record has been written for this product."
+msgstr "Selle toote kohta pole 360-kirjet salvestatud."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: fields, 2: with a value, 3: read time
+#: inc/m360.php:501
+#, php-format
+msgid "%1$d contract fields, %2$d with a value. Read %3$s."
+msgstr "%1$d lepinguvälja, neist %2$d väärtusega. Lugege %3$s."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: dimension, 2: fields, 3: with a value
+#: inc/m360.php:529
+#, php-format
+msgid "%1$s: %2$d fields, %3$d with a value"
+msgstr "%1$s: %2$d välja, neist %3$d väärtusega"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: dimension, 2: fields, 3: with a value
+#: inc/m360.php:530
+msgid "Field"
+msgstr "Väli"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: dimension, 2: fields, 3: with a value
+#: inc/m360.php:530
+msgid "Value, or why there is none"
+msgstr "Väärtus või selle puudumise põhjus"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: dimension, 2: fields, 3: with a value
+#: inc/m360.php:530
+msgid "Source"
+msgstr "Allikas"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: dimension, 2: fields, 3: with a value
+#: inc/m360.php:530
+msgid "Tier"
+msgstr "Tase"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: dimension, 2: fields, 3: with a value
+#: inc/m360.php:530
+msgid "Shown in"
+msgstr "Kuvamiskoht"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:540
+msgid "Marketplace listing facts (seller-entered, unverified, never shown to buyers)"
+msgstr "Turuplatsi kuulutuse andmed (müüja sisestatud, kontrollimata, ostjatele ei kuvata kunagi)"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:543
+msgid "Visible only to signed-in staff who can edit products. Buyers and search engines never receive this panel."
+msgstr "Nähtav ainult sisselogitud töötajatele, kes saavad tooteid muuta. Ostjatele ja otsingumootoritele seda paneeli kunagi ei edastata."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:104
+msgid "Delivery terms"
+msgstr "Tarnetingimused"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:389
+msgid "e.g. speed, voltage, size"
+msgstr "nt kiirus, pinge, suurus"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:391
+msgid "Technical details"
+msgstr "Tehnilised andmed"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:392
+msgid "Additional information"
+msgstr "Lisateave"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:463 woocommerce/content-single-product.php:128
+msgid "From the manufacturer"
+msgstr "Tootjalt"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: brand
+#: inc/pdp-v2.php:466
+#, php-format
+msgid "In %s’s words, from its product data, with its own images. Claims with conditions attached, and any not supported by the specification table, are omitted."
+msgstr "Tootja %s enda sõnadega, tema tooteandmetest ja tema piltidega. Tingimuslikud väited ja väited, mida tehniliste andmete tabel ei toeta, jäetakse välja."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:488 inc/pdp-v2.php:508
+msgctxt "video title"
+msgid "Product video"
+msgstr "Tootevideo"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: video title
+#: inc/pdp-v2.php:494 inc/pdp-v2.php:497 inc/pdp-v2.php:510
+#, php-format
+msgid "Play video: %s"
+msgstr "Esita video: %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:518
+msgid "Product video"
+msgid_plural "Product videos"
+msgstr[0] "Tootevideo"
+msgstr[1] "Tootevideod"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:520
+msgid "From the manufacturer’s own YouTube channel. Nothing loads from YouTube until you press play."
+msgstr "Tootja enda YouTube'i kanalilt. YouTube'ist ei laadita midagi enne, kui käivitate taasesituse."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:520
+msgid "Played from the manufacturer’s own file, only when you press play."
+msgstr "Esitatakse tootja enda failist alles siis, kui käivitate taasesituse."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:536
+msgid "Sign in or open a trade account to order online."
+msgstr "Veebis tellimiseks logige sisse või avage Ärikliendikonto."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:537
+msgid "Create an account"
+msgstr "Loo konto"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:609
+msgid "Recently viewed"
+msgstr "Hiljuti vaadatud"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: part number
+#: inc/pdp-v2.php:61
+#, php-format
+msgid "%s is not sold on this site"
+msgstr "Toodet %s sellel saidil ei müüda"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:610
+msgid "Kept in this browser only, for 30 days."
+msgstr "Salvestatakse ainult sellesse brauserisse 30 päevaks."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:610
+msgid "Clear this list"
+msgstr "Tühjenda loend"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:67
+msgid "Versions"
+msgstr "Versioonid"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: part number
+#: inc/pdp-v2.php:69
+#, php-format
+msgid "This item (%s)"
+msgstr "See ese (%s)"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: part number
+#: inc/pdp-v2.php:69
+msgid "This item"
+msgstr "See ese"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: part number
+#: inc/pdp-v2.php:70
+msgid "Versions with a link are sold here. Check the part number before you order."
+msgstr "Lingiga versioonid on siin müügil. Kontrollige enne tellimist tootekoodi."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:99
+msgid "Sold by"
+msgstr "Müüja"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/product.php:406
+msgid "Buy this product"
+msgstr "Osta see toode"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/product.php:411
+msgid "Free delivery: the price includes delivery."
+msgstr "Tasuta tarne: Hind sisaldab tarnet."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/product.php:434 inc/product.php:439
+msgid "Create a trade account"
+msgstr "Loo Ärikliendikonto"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/product.php:438 inc/product.php:503
+msgid "Sign in to buy"
+msgstr "Ostmiseks logi sisse"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/product.php:446
+msgid "Ask for a quote and we reply with trade pricing, availability and lead time."
+msgstr "Küsige pakkumist ja vastame Ärikliendi hindade, saadavuse ning ettevalmistusajaga."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: EAN or SKU
+#: inc/product.php:466
+#, php-format
+msgid "Product reference: %s"
+msgstr "Toote viide: %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/product.php:501
+msgid "Buy now"
+msgstr "Osta kohe"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/results-v2.php:128 inc/results-v2.php:184
+msgid "All products"
+msgstr "Kõik tooted"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: search words
+#: inc/results-v2.php:91
+#, php-format
+msgid "“%s”"
+msgstr "“%s”"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/search-ai.php:610
+msgid "See all results for"
+msgstr "Vaata kõiki tulemusi otsingule"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/search-ai.php:611
+msgid "No match yet. Press Enter to search every product."
+msgstr "Vasteid veel pole. Kõigist toodetest otsimiseks vajutage Enter."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/seo.php:328
+msgid "Ask about this product"
+msgstr "Küsi selle toote kohta"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:100
+msgid "Two or three sentences on what you sell, who you sell to and why they can rely on you."
+msgstr "Kaks või kolm lauset sellest, mida müüte, kellele müüte ja miks teid saab usaldada."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:102
+msgid "Browse the catalogue"
+msgstr "Sirvi kataloogi"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:113
+msgid "Numbered steps"
+msgstr "Nummerdatud sammud"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:114
+msgid "Three numbered cards, for \"how it works\" pages."
+msgstr "Kolm nummerdatud kaarti tööpõhimõtet selgitavatele lehtedele."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:117
+msgid "Find the right product"
+msgstr "Leia sobiv toode"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:117
+msgid "Search by department, brand or model."
+msgstr "Otsige osakonna, kaubamärgi või mudeli järgi."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:118
+msgid "Ask or order"
+msgstr "Küsi või telli"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:118
+msgid "Buy online, or send us the items and quantities for a quote."
+msgstr "Ostke veebis või saatke meile pakkumise saamiseks esemed ja kogused."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:119
+msgid "Delivered to you"
+msgstr "Tarne teile"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:119
+msgid "We confirm delivery and send tracking as soon as it ships."
+msgstr "Kinnitame tarne ja saadame jälgimisandmed kohe pärast väljasaatmist."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:123
+msgid "Call-to-action panel"
+msgstr "Tegevuskutse paneel"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:126
+msgid "Talk to our team"
+msgstr "Võta Ühendust meie meeskonnaga"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:127
+msgid "Have a specific product or project in mind? Send us the details and a person will reply."
+msgstr "Kas teil on mõttes kindel toode või projekt? Saatke meile Üksikasjad ja meie töötaja vastab."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:162
+msgid "theme2exsel works best with its companion plugin, theme2exsel Core."
+msgstr "theme2exsel töötab kõige paremini koos kaasplugina theme2exsel Core'iga."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:163
+msgid "It adds the setup wizard, demo content, invoices, cookie consent, trade enquiries and search features."
+msgstr "See lisab seadistusviisardi, näidissisu, arved, küpsisenõusoleku, Äripäringud ja otsingufunktsioonid."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:164
+msgid "Activate theme2exsel Core"
+msgstr "Aktiveeri theme2exsel Core"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:164
+msgid "Install and activate theme2exsel Core"
+msgstr "Paigalda ja aktiveeri theme2exsel Core"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:165
+msgid "Dismiss"
+msgstr "Sulge"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:172
+msgid "You are not allowed to install plugins."
+msgstr "Teil ei ole Õigust pluginaid paigaldada."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:185
+msgid "The plugin package is missing from the theme. Upload theme2exsel-core.zip from Plugins → Add New."
+msgstr "Pluginapakett puudub teemast. Laadige theme2exsel-core.zip Üles menüüst Pluginad → Lisa uus."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:191
+msgid "The plugin could not be installed. Upload theme2exsel-core.zip from Plugins → Add New."
+msgstr "Pluginat ei saanud paigaldada. Laadige theme2exsel-core.zip Üles menüüst Pluginad → Lisa uus."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:211
+msgid "Legal page"
+msgstr "Õigusteabe leht"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:212
+msgid "Centred page"
+msgstr "Keskjoondatud leht"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:94
+msgid "Page hero"
+msgstr "Lehe päise põhiplokk"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:95
+msgid "An eyebrow line, a large heading, an introduction and two buttons."
+msgstr "Väike eelpealkiri, suur pealkiri, sissejuhatus ja kaks nuppu."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:99
+msgid "A short promise to your customers"
+msgstr "Lühike lubadus teie klientidele"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/template-tags.php:211
+msgid "Delivers across the whole"
+msgstr "Tarne kogu piirkonnas:"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: product name
+#: inc/template-tags.php:498
+#, php-format
+msgid "%s: image not available yet"
+msgstr "%s: Pilt pole veel saadaval"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: product name
+#: inc/template-tags.php:498 inc/template-tags.php:499
+msgid "Image not available yet"
+msgstr "Pilt pole veel saadaval"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/template-tags.php:891
+msgid "All brands"
+msgstr "Kõik kaubamärgid"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: number of brands
+#: page-brands.php:41
+#, php-format
+msgid "%1$s brands supplied to trade. %2$s. Open a brand to see its products by department."
+msgstr "%1$s kaubamärki Äriklientidele. %2$s. Avage kaubamärk, et näha selle tooteid osakondade kaupa."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: page-brands.php:46
+msgid "Brands with the most products"
+msgstr "Kõige rohkemate toodetega kaubamärgid"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: products
+#: page-brands.php:52
+#, php-format
+msgid "%s product"
+msgid_plural "%s products"
+msgstr[0] "%s toode"
+msgstr[1] "%s toodet"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: page-brands.php:59
+msgid "Brands by letter"
+msgstr "Kaubamärgid tähestiku järgi"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: page-cart.php:17
+msgid "Review the items in your basket."
+msgstr "Vaadake Üle ostukorvis olevad esemed."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: page-checkout.php:20
+msgid "Your details, delivery and payment on one page. Prices excl. VAT; VAT shown separately at checkout, and delivery availability and the final total are shown below."
+msgstr "Teie andmed, tarne ja makse Ühel lehel. Hinnad ei sisalda käibemaksu; käibemaks kuvatakse kassas eraldi ning tarne saadavus ja lõppsumma on näidatud allpool."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: page-checkout.php:23
+msgid "Your details, delivery and payment on one page. Sales tax calculated at checkout, and delivery availability and the final total are shown below."
+msgstr "Teie andmed, tarne ja makse Ühel lehel. Käibemaks arvutatakse kassas ning tarne saadavus ja lõppsumma on näidatud allpool."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: page-checkout.php:26
+msgid "Your details, delivery and payment on one page. Total prices shown, and delivery availability and the final total are shown below."
+msgstr "Teie andmed, tarne ja makse Ühel lehel. Kuvatakse koguhinnad ning tarne saadavus ja lõppsumma on näidatud allpool."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: page-checkout.php:29
+msgid "Your details, delivery and payment on one page. Review delivery availability and the final total below."
+msgstr "Teie andmed, tarne ja makse Ühel lehel. Vaadake allpool Üle tarne saadavus ja lõppsumma."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: date the page was last changed
+#: page.php:38
+#, php-format
+msgid "Last updated %s"
+msgstr "Viimati uuendatud %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:100 template-parts/results-v2.php:94
+msgid "Last 90 days"
+msgstr "Viimased 90 päeva"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:102 template-parts/results-v2.php:96
+msgid "Stock"
+msgstr "Laoseis"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:104 template-parts/results-v2.php:98
+msgid "100 or more available"
+msgstr "Saadaval vähemalt 100"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:105 template-parts/results-v2.php:99
+msgid "Apply filters"
+msgstr "Rakenda filtrid"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:106 template-parts/results-v2.php:100
+msgid "Clear all filters"
+msgstr "Tühjenda kõik filtrid"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: linked departments
+#: template-parts/category-v2.php:120
+#, php-format
+msgid "Browse our range of %s"
+msgstr "Sirvi meie valikut: %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: brands
+#: template-parts/category-v2.php:123
+#, php-format
+msgid ", from %s and more."
+msgstr ", muu hulgas kaubamärgilt %s."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: product count
+#: template-parts/category-v2.php:130 template-parts/results-v2.php:36
+#, php-format
+msgid "%1$s products, supplied to trade with pricing on enquiry. %2$s."
+msgstr "%1$s toodet Äriklientidele, hind päringul. %2$s."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: department, lower case
+#: template-parts/category-v2.php:143
+#, php-format
+msgid "Kit out your business with %s"
+msgstr "Varusta oma ettevõte toodetega: %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: brand
+#: template-parts/category-v2.php:145
+#, php-format
+msgid "%s, supplied to trade"
+msgstr "%s Äriklientidele"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:157
+msgid "Featured categories"
+msgstr "Esiletõstetud kategooriad"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: brand, 2: department
+#: template-parts/category-v2.php:174
+#, php-format
+msgid "%1$s %2$s, supplied to trade. %3$s."
+msgstr "%1$s %2$s Äriklientidele. %3$s."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:196 template-parts/results-v2.php:119
+msgid "See more results"
+msgstr "Vaata rohkem tulemusi"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: department or brand, 2: site
+#: template-parts/category-v2.php:203
+#, php-format
+msgid "%1$s at %2$s"
+msgstr "%1$s – %2$s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: department or brand, 2: product count
+#: template-parts/category-v2.php:207
+#, php-format
+msgid "Our %1$s range lists %2$s products for trade buyers. Each product shows its online price where one exists, otherwise Price on enquiry. Add products to a quote list and we reply with trade pricing, availability and lead time; where the store sets a minimum order it is shown on each product. %3$s, with delivery priced at checkout or in your quote."
+msgstr "Meie %1$s valikus on %2$s toodet Äriklientidele. Iga toote juures kuvatakse selle veebihind, kui see on olemas, muul juhul Hind päringul. Lisage tooted pakkumisloendisse ning vastame Ärikliendi hindade, saadavuse ja ettevalmistusajaga; kui pood on määranud minimaalse tellimuse, on see näidatud iga toote juures. %3$s, tarne hind esitatakse kassas või pakkumises."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: department or brand, 2: product count
+#: template-parts/category-v2.php:209
+msgid "Browse every product"
+msgstr "Sirvi kõiki tooteid"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:26 template-parts/results-v2.php:25
+msgid "Newest arrivals"
+msgstr "Uusimad tooted"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:27 template-parts/results-v2.php:26
+msgid "Name A to Z"
+msgstr "Nimi A–Z"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:31 template-parts/results-v2.php:40
+msgid "Show results"
+msgstr "Kuva tulemused"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:33
+msgid "Departments for this brand"
+msgstr "Selle kaubamärgi osakonnad"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:42 template-parts/category-v2.php:110 template-parts/results-v2.php:44 template-parts/results-v2.php:104
+msgid "Filters"
+msgstr "Filtrid"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:43 template-parts/results-v2.php:45
+msgid "Trade services"
+msgstr "Äriteenused"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:46
+msgid "Discover"
+msgstr "Avasta"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:64 template-parts/results-v2.php:60
+msgid "Ready to order"
+msgstr "Valmis tellimiseks"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:65 template-parts/results-v2.php:61
+msgid "Online price available"
+msgstr "Veebihind saadaval"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:68 template-parts/results-v2.php:64
+msgid "Netherlands"
+msgstr "Madalmaad"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:69 template-parts/results-v2.php:65
+msgid "delivery is priced at checkout or with your quote."
+msgstr "tarne hind esitatakse kassas või pakkumises."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:86 template-parts/results-v2.php:83
+msgid "Price"
+msgstr "Hind"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:89 template-parts/results-v2.php:85
+msgid "Minimum price"
+msgstr "Miinimumhind"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:90 template-parts/results-v2.php:86
+msgid "Maximum price"
+msgstr "Maksimumhind"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:93
+msgid "to filter by trade price."
+msgstr "Ärikliendi hinna järgi filtreerimiseks."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:95 template-parts/results-v2.php:89
+msgid "Condition"
+msgstr "Seisukord"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:96 template-parts/results-v2.php:90
+msgid "New"
+msgstr "Uus"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:98 template-parts/results-v2.php:92
+msgid "New arrivals"
+msgstr "Uued tooted"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:99 template-parts/results-v2.php:93
+msgid "Last 30 days"
+msgstr "Viimased 30 päeva"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/results-v2.php:24
+msgid "Best match"
+msgstr "Parim vaste"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: search words
+#: template-parts/results-v2.php:30
+#, php-format
+msgid "Results for %s"
+msgstr "Otsingu %s tulemused"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: number of products, 2: search words
+#: template-parts/results-v2.php:32
+#, php-format
+msgid "%1$s product matches %2$s. Narrow them with the filters, or ask us for anything you cannot find."
+msgid_plural "%1$s products match %2$s. Narrow them with the filters, or ask us for anything you cannot find."
+msgstr[0] "%1$s toode vastab otsingule %2$s. Kitsendage tulemusi filtritega või küsige meilt, kui te otsitavat ei leia."
+msgstr[1] "%1$s toodet vastab otsingule %2$s. Kitsendage tulemusi filtritega või küsige meilt, kui te otsitavat ei leia."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:104
+msgid "Product answers restate the manufacturer’s specification; trade answers restate our published terms. We do not publish other customers’ questions or answers."
+msgstr "Tootevastustes korratakse tootja tehnilisi andmeid; Äriküsimuste vastustes korratakse meie avaldatud tingimusi. Me ei avalda teiste klientide küsimusi ega vastuseid."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:117
+msgid "From the same category on this site. Compare the specifications before you order."
+msgstr "Selle saidi samast kategooriast. Võrrelge enne tellimist tehnilisi andmeid."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:119
+#, php-format
+msgid "More from %s"
+msgstr "Veel kaubamärgilt %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:127
+msgid "Details"
+msgstr "Üksikasjad"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:129
+msgid "Videos"
+msgstr "Videod"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:131
+msgid "Warranty and returns"
+msgstr "Garantii ja tagastus"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:152
+msgid "Product videos"
+msgstr "Tootevideod"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: video title
+#: woocommerce/content-single-product.php:154
+#, php-format
+msgid "Video: %s"
+msgstr "Video: %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:162
+#, php-format
+msgid "Brand: %s · more from %s"
+msgstr "Kaubamärk: %s · veel kaubamärgilt %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:188
+msgid "See more product details"
+msgstr "Vaata rohkem tooteteavet"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:213
+msgid "Customers who ordered this also ordered"
+msgstr "Selle tellinud kliendid tellisid ka"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:213
+msgid "From our own orders: shown once at least five different customers have ordered both products."
+msgstr "Meie enda tellimuste põhjal: Kuvatakse, kui vähemalt viis eri klienti on tellinud mõlemad tooted."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:231
+msgid "Prices are shown to signed-in business customers."
+msgstr "Hinnad kuvatakse sisselogitud ettevõtte klientidele."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:77
+msgid "Manufacturer documents, opened here and loaded only when you open them."
+msgstr "Tootja dokumendid avanevad siin ja laaditakse alles siis, kui need avate."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:84
+msgid "Package contents for this part number."
+msgstr "Selle tootekoodi pakendi sisu."

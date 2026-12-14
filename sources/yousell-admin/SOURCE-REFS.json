@@ -1,0 +1,623 @@
+{
+  "repository": "haqeeqiazadee-ux/yousell-admin",
+  "refs": [
+    {
+      "ref": "refs/heads/ADMIN_TESTING_SCOPE.md",
+      "source_object": "87294619968ed33207113331cc4ce687f167a3cb",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/backup/phase-0-approved-2026-04-17",
+      "source_object": "d296fb0f64e3725090a7b3bfa1bc9ce7a650d8b8",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/backup/upi-archive-inert-test-20261205",
+      "source_object": "d064cff1ef5e9560df72dc46641516d6416e8d34",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/chore/upi-join-lint",
+      "source_object": "c4a3feb21337f4f2ae8be5024f202bea7dbbbd76",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/chore/upi-m18-operator-tooling-parked-20261201",
+      "source_object": "692aa9727e4ddd37a91182bbfb4464e88bfd92ca",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/chore/you-72-cleanup",
+      "source_object": "98456ab74ac44cc58b2117ead2e1dc11e2678372",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/chore/you-72-l5-simplify-aliases",
+      "source_object": "70dbb96ef42e19455e0d8c4ffa2bb3dc37af5d3d",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/ci/actions-safe-wins",
+      "source_object": "8b56b38baf8a3e543945126f0b80e018a6f27b79",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/ci/pin-runner-sarif-artifacts-20261129",
+      "source_object": "49619f0c76cd44a0741de4ade858928b8823b30e",
+      "filtered_history_object": "ca778255ca65347b60065804e5631ca05c779a93",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/ci/project-wiki-index-clear-stale-check-20261129",
+      "source_object": "a40a83e212063f343ace6cadd3679e2d7fee3832",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/ci/reduce-actions-spend",
+      "source_object": "0d81293fe6b2c1e96ef72d9d9a129e18c271d4d9",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/claude/code-yz070p",
+      "source_object": "a3eea80efd19726ba9b99e380f1e594d62a5f6ea",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/claude/confident-satoshi",
+      "source_object": "b69bd54bb4b8a5d776a25eb329a9531ab246cc38",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/claude/crazy-almeida-b406a8",
+      "source_object": "fddcc196592cc114312dcbfd71e2c2de7f3d1587",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/claude/dazzling-poitras",
+      "source_object": "a66dc64c836ff5fc8b66a488210e3105706dd9ec",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/claude/distracted-vaughan",
+      "source_object": "3e0d3e7037d23782d5a3e2b15e00c39752c6f23f",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/claude/eloquent-leakey",
+      "source_object": "a7c275591099525a68a3b67511c3a2bfff352f03",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/claude/eloquent-wozniak-ea21f5",
+      "source_object": "665b0247ad662cfe668286634b566f158c66288f",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/claude/flamboyant-turing-1dd715",
+      "source_object": "c4f64beecbf8c89a1ca5f10e538b2e397b18633e",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/claude/funny-saha",
+      "source_object": "ff4d8eaba0349edd37a113b8631144372996472d",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/claude/hello-eyphsm",
+      "source_object": "f13997c66a5a2b33911996d7351697958fbcae88",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/claude/implement-todo-item-NRn77",
+      "source_object": "8f300d0faf8d85587dbea013f7ab5ae0a91dcbcb",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/claude/loving-banach",
+      "source_object": "d296fb0f64e3725090a7b3bfa1bc9ce7a650d8b8",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/claude/mystifying-meitner-1479c7",
+      "source_object": "7673cef3564539b083e99806adace2e4090ecf36",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/claude/practical-bassi-454b8c",
+      "source_object": "d62e1157028977097e05b772e355395cdc46a318",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/claude/review-pr-179-r6fzH",
+      "source_object": "c7fd38f9c72b8941d1d688af69ec4649bb6782a7",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/claude/stoic-montalcini-b789c4",
+      "source_object": "8ff0a6f0da880af3a0b8389b6cdd7c0c326a2a5f",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/claude/strange-antonelli",
+      "source_object": "dc8fd8ec4d4158eec27d4a968d00cb429291bb2c",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/claude/you-70-tcos-wiring",
+      "source_object": "689dcb99394a5991dcc42d817974cffc11bd745f",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/claude/you-71-phase5-research",
+      "source_object": "a77a24f97389ac356d1dba100d736e4422b97d89",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/codex/branded-password-reset-admin-email",
+      "source_object": "70d986d48860d85847864b306b9c2b732514be37",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/codex/checkpoint-last-todo-ecommerce-2026-04-27",
+      "source_object": "f2690ad353da1c3cf5d597a43970ea1793540102",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/codex/delete-duplicate-modal-workflow",
+      "source_object": "6263400a8b8e476c816b2f0e5255592e3f9813a8",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/codex/exsel-home-visual-rebuild-20260803",
+      "source_object": "fb150cc778a046c51b0f17fc9753aad3fb777292",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/codex/fms-rough-data-neutralization",
+      "source_object": "35482910bf53981560497c6892879369e1c15481",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/codex/netlify-scraper-submodule-20260925",
+      "source_object": "f8841e959b2a0f7c02f13ebcb6bd4474c66879e6",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/codex/netlify-staging-fix-20260803",
+      "source_object": "629b68e588f09d8ff2e399f8d33031cd0bf362d2",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/codex/preserve-main-update-dirty-20260519-0919",
+      "source_object": "d95625e4bde3c167801ef93f347fd36a59027dc1",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/docs/langsmith-smithdb-curriculum-20261129",
+      "source_object": "b976a3337cb4efeebb80c037225dd81767ada022",
+      "filtered_history_object": "90fff04e27881714c1baacb5308f0556acd20b97",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/docs/realistic-readme-git-truth-770790898644765881",
+      "source_object": "4421091b1cb6090d1185172f06f693333c36d15c",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/feat-g58-skill-first",
+      "source_object": "14137fd55258364f8301fb2f7a56fa75a852b467",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/feat/envision-assistant-media-20261117",
+      "source_object": "3e5615656cc07a8e272776cf487cd5dce341ccbc",
+      "filtered_history_object": "4caec92ecc9c74c22f2417c876c86ea6faa8ab35",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/feat/envision-assistant-p2-tools-20261114",
+      "source_object": "79cbb25b501d90a4309c722cd0696ca40335169c",
+      "filtered_history_object": "30bcfb4b6ca1e732c4c00efc067540868fe657c4",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/feat/envision-assistant-service-20261114",
+      "source_object": "f0969c8c140b8e63ff2f5bbe413753f9080215d9",
+      "filtered_history_object": "fefbd3b60dcfd285c1c55d1565da0030e8e2cb28",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/feat/page-content-wiring",
+      "source_object": "abc1c87218084b5feb40da965a726107ce34c822",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/feat/upi-m18-backfill-mgmt-api-20261130",
+      "source_object": "97ed1217e3f6dcf254d3f865d5488fe34393a200",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/feat/upi-m18-code-bundle-20261130",
+      "source_object": "11d1ac7c8c727154d98162c9eaba8d71dcfe07d5",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/feat/upi-m18a-product-upi-key-20261130",
+      "source_object": "4d8546b702467b03982f2ff5ea8062d306a053a3",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/feat/upi-m18b-identifiers-view-20261130",
+      "source_object": "c33055f8b570c711200f77e35beba358d3aadec9",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/feat/upi-m18c-canonical-upi-key-20261130",
+      "source_object": "e02d1aa85c10bf97ab0c2b9073cd16bf7ec5c26f",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/feat/upi-m18e-inventory-upi-key-20261130",
+      "source_object": "845789d0f7fa283399f9bc42922e93bf2b993f69",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/feat/upi-m18f-absent-tables-20261130",
+      "source_object": "4289b0771699c4a5518b4d1bd8a7518bf4eb75b6",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/feat/upi-text-w1",
+      "source_object": "58d1ee87b7b729115e89f465ff0451eadce11d7a",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/feat/upi-text-w3",
+      "source_object": "3efc71bf4b2c18de2419bba0e3fd820623b4ba74",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/feat/you-72-consolidate-routing",
+      "source_object": "7e44b6e8134043b83c4caa72330df3623954307e",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/feat/you-74-circuit-breakers",
+      "source_object": "f68f4c15f2a1ac75f367147845b25e0bd764dd31",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/feat/you-75-queue-backed-cost",
+      "source_object": "1b6f59d35ea51cb691e0263612cc35ae29b03e0a",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/feature/git-tree-viewer-5275937440743374120",
+      "source_object": "c47fa73cd6157352fccbe7666beee4b0ed5b9538",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/fix/backup-age-pq-recipient-20261209",
+      "source_object": "0ed5da0bb24f68074a078027a5abc64c19f68f7c",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/fix/backup-encrypt-sensitive-parts-20261209",
+      "source_object": "273a62df22e468103c6593b83cadf269d2a36a9d",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/fix/backup-partial-still-uploads-20261204",
+      "source_object": "2fcfa5a1ea2a8ce24a480df3d8448b6fd7671717",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/fix/backup-railway-workspace-and-empty-tier-20261209",
+      "source_object": "d7c5d2577d79c55871833417970eee7960466ca5",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/fix/e2e-29",
+      "source_object": "6b5cebeb1510de7b3edcf0abd090d237ac1b7455",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/fix/e2e-stale-specs-and-missing-creds-20261209",
+      "source_object": "227e9794775f49a69f7e6c87a72aa4337bc0524c",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/fix/envision-assistant-embed-fallback-20261114",
+      "source_object": "0cf1009e0ab0c02d394c7e9416bb2cd8f9399e4d",
+      "filtered_history_object": "31f4c88e6732bdf06616487121f5b7a5f63e4a75",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/fix/envision-assistant-eval-quality-20261114",
+      "source_object": "9d12eca56e2a9c813e3fe792df62f4a8f463a534",
+      "filtered_history_object": "789b9710ecc8ff90fc0c95e5dcbd6e1f4b609c89",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/fix/envision-backlog-pacing-overlap-20261129",
+      "source_object": "6aec4f9e2cdaf846df8b70a8872f783bee9af75c",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/fix/envision-backlog-quality-20261129",
+      "source_object": "d5e3e2a8ead0a0698da0a2679d9831bbf3a8e375",
+      "filtered_history_object": "90fff04e27881714c1baacb5308f0556acd20b97",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/fix/envision-ingest-cli-headers-timeout-20261128",
+      "source_object": "85461d31ea888b63f02710817e1d36cc4a81f7e6",
+      "filtered_history_object": "71eaa478f99f04c01bd704be7ebb9e966890f9a8",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/fix/envision-ingest-stage-retry-20261129",
+      "source_object": "72419f4ddc65af30fb3529d1bb5c8c4796ee470d",
+      "filtered_history_object": "fb95718c85e10a24720666669556b05a69eab174",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/fix/exsel-ai-security-headers-20261128",
+      "source_object": "7a1efce7c72f17b68c0099e2aa6220019e7f06a3",
+      "filtered_history_object": "90fff04e27881714c1baacb5308f0556acd20b97",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/fix/langfuse-otlp-ingestion-20261114",
+      "source_object": "8048a3a716f5b16566f630cd6ff9542dd57d36ca",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/fix/netlify-build-types",
+      "source_object": "be98c3f2f5c502e338d59ea8bd783ef453f27a52",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/fix/netlify-tsc-ignore",
+      "source_object": "52d9c43f8e7d4cc7c750f70275f14b07f45c6a95",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/fix/oneshot-langfuse-otlp-20261114",
+      "source_object": "4e2770ad4c9ed4ae4b6acd40c77c744e23c80164",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/fix/profiles-guard",
+      "source_object": "f0f970968b91706f254332d87912e5e5778b8086",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/fix/project-wiki-index-check-20261129",
+      "source_object": "a346738e647cc33487df42adb3794fbdb0b32ece",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/fix/project-wiki-index-redact-google-ids-20261129",
+      "source_object": "092dddd9b3f3f80af4845ace07b67ca15e4aae35",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/fix/qafix-archive-inert-fileio-20261203",
+      "source_object": "97d958eee8b8e78276faf2fefd88393e1bad9d1f",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/fix/read-only-routes-generic-errors-20261129",
+      "source_object": "ec7829d8c98e6046a2175acb0a3d95016278d3d0",
+      "filtered_history_object": "90fff04e27881714c1baacb5308f0556acd20b97",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/fix/remove-broken-submodules",
+      "source_object": "0fb55eab19aa18129ea66454f926bcb08f179e1b",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/fix/upi-m18-final-qa-20261201",
+      "source_object": "9c2cd21862fbb1fd65d27a15869a7b0fbf5de0d1",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/fix/upi-m18-final-qa-r2-20261201",
+      "source_object": "de97dd1b72b67e1a956ed6f72123b4c0a4b40610",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/fix/upi-m18-final-qa-r3-20261201",
+      "source_object": "0a00d5491cbdf508b42ede7f08410855ae93ed8f",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/fix/upi-m18a-products-upsert-key-20261130",
+      "source_object": "5e1bf900c6aa651e32444103a735baeeaa3b285e",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/hotfix/backend-tsc-665b024",
+      "source_object": "706d9d728d4eda1e5e13d0fc16c3923e9b65bb99",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/jules-map-verification-scripts-17949037597979070053",
+      "source_object": "a63801f335f99b8ae833128e0e624e9b20327bdd",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/jules/workitem-56-prescriptive-ai-10775040161000317559",
+      "source_object": "5e707650a5b6ed466f44850003a5b0e534fdd399",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/main",
+      "source_object": "fa44880b2584762b0c3700f8d15b88b237ed497a",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/p5/site-truth-batch1",
+      "source_object": "501f059c4376cef6436e6c3bfc974fc5e26f2305",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/railway/fix-deploy-e898b2",
+      "source_object": "02364549d844280d4778075d585dcdf91fe7b63f",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/refactor/you-73-enum-dedup",
+      "source_object": "bc0716573179e1b114e230b03783f464c95e9176",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/remove-skills-to-roshni-pins",
+      "source_object": "bdbd39ffe3a043fd78596cb931908da772839375",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/skills-webhook-upgrade",
+      "source_object": "9ba2df28052c20e1971f35b938a0e70b9344fffa",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/sprint-0-build-green",
+      "source_object": "5d66380e14ce049db08295a7f91906c5a5ab16ad",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/heads/sync/cw-training-embedder-20261208",
+      "source_object": "8d5ec2be39773db36995a3454b2b5e177b185e31",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/test/upi-m18-final-qa-r4-20261201",
+      "source_object": "96a8f682b74a5ae2760431aed07f8a42eee393d1",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/test/upi-m18-final-qa-r5-p3-20261201",
+      "source_object": "ac9bd8a30fa0ed41a98f05077bbfc0b4867c4b92",
+      "filtered_history_object": "9313aafb80d7805a2a5f3f7a0ca97eba4293e68f",
+      "note": null
+    },
+    {
+      "ref": "refs/heads/workitem-56-jules-prescriptive-stack-14753666514193569296",
+      "source_object": "1d288872bb4b6267479ae283640bdc5581aae83d",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/tags/freeze-2026-06-20-all-layer-baseline",
+      "source_object": "e95afd4d819002807ee92b8c857312677341bd60",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/tags/last-fully-deployed-2026-05-18-ui-baseline",
+      "source_object": "19b6159bef3584708ae7efdd98be966ccde81979",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/tags/phase-0-approved-2026-04-17",
+      "source_object": "5e30753cb95df75979e6670ce915cbe9b1a39a3c",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    },
+    {
+      "ref": "refs/tags/v1.0.0-phase-complete",
+      "source_object": "7ee14aad4325831ee65d77f05ec732019c0f8567",
+      "filtered_history_object": null,
+      "note": "No selected file history on this ref"
+    }
+  ]
+}

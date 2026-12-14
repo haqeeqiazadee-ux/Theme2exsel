@@ -1,0 +1,14 @@
+{
+ "note": "Facts about the manufacturer's media files that only the files themselves can tell us - duration, pixel dimensions, whether an audio track exists. Probed once and snapshotted here so the builder stays offline (it reads local stores only). Re-probe with scripts probe_mp4.py if the feed changes the file.",
+ "probed_utc": "2026-09-22",
+ "method": "ISO-BMFF box parse of the first 512 KB (tkhd for dimensions, mvhd for duration, hdlr for tracks); no ffprobe on this machine",
+ "videos": {
+  "https://objects.icecat.biz/objects/110258742_66739808.mp4": {
+   "width": 1920,
+   "height": 1080,
+   "duration_s": 73.514,
+   "has_audio": true,
+   "bytes": 30278663
+  }
+ }
+}

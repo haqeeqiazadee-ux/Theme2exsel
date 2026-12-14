@@ -1,0 +1,65 @@
+# pod-001 EXPLICIT COMMIT PATH MANIFEST
+# Codex QA R3-6: the working tree carries 65 staged files, most of them the
+# concurrent storefront-parity work of other lanes. pod-001 must be committed
+# as an ISOLATED batch, never by `git commit -a` or a bare staged-set commit.
+#
+# Commit exactly these paths (pathspec-scoped, so unrelated staged work is
+# untouched and stays staged for its own lane). PowerShell:
+#
+#   $paths = Get-Content .control-room/cards/pod-001-commit-manifest.txt |
+#     Where-Object { $_ -and -not $_.StartsWith('#') }
+#   git commit -- $paths
+#
+# NOTE ON PROVENANCE: every `git add` performed by this batch named a path
+# below explicitly. The remaining ~50 staged files were already staged when
+# pod-001 began and belong to other lanes (parity/, prototype/, chrome_build/,
+# OMNIFORGE-CHECKPOINT.md, single-product.php, ...). They were deliberately NOT
+# unstaged -- destroying another lane's staging state is not this batch's call.
+#
+# CONCURRENT-WRITER CONFLICT RESOLVED (Codex QA R4): WP-O's measured 3px
+# my-account overflow rule was moved from the thin wrapper into the shared Woo
+# shell, scoped to `.ffo-woo--account`. The wrapper returned to its committed
+# thin state and the original verifier ceiling was preserved unchanged.
+
+# --- theme layer -------------------------------------------------------------
+roadmap/phase2/amazon_own/ff-amz-pod.php
+roadmap/phase2/amazon_own/functions.php
+roadmap/phase2/amazon_own/POD_INTEGRATION.md
+
+# --- CARRIED FROM THE R4 CONFLICT RESOLUTION -- CODEX TO CONFIRM OWNERSHIP ----
+# ff-amz-woo-page-shell.php is staged-MODIFIED because the R4 resolution moved
+# WP-O wpo-002's measured 3px my-account overflow rule out of the thin wrapper
+# and into this shared shell (scoped to .ffo-woo--account, so it cannot reach
+# the protected cart/checkout surfaces).
+#
+# It was NOT in this manifest. Committing the manifest without it would have
+# left page-my-account.php restored to its thin committed state while the rule
+# lives ONLY in an uncommitted working tree -- i.e. the 3px overflow silently
+# returns on the next clean checkout and WP-O's measured fix is lost. That is
+# the C1 defect class again, one level up: an artifact the outcome depends on,
+# missing from the manifest that governs it.
+#
+# Listed here as the safe default (do not lose work). If WP-O should carry it
+# in its own batch instead, remove this line and commit it there -- but it must
+# be committed by SOMEONE in the same change as the wrapper's restoration.
+roadmap/phase2/amazon_own/ff-amz-woo-page-shell.php
+
+# --- deploy/verify manifests (parity fix C1 + R2-5 + R3-4) -------------------
+roadmap/phase2/amazon_own/deploy_amazon_own.py
+roadmap/phase2/amazon_own/verify_amazon_own_build.py
+tests/test_manifest_parity.py
+tests/test_pod_theme_contract.py
+
+# --- engine service ----------------------------------------------------------
+services/pod-engine/.gitignore
+services/pod-engine/app.py
+services/pod-engine/engine.py
+services/pod-engine/config/ro.yaml
+services/pod-engine/requirements.txt
+services/pod-engine/requirements.lock.txt
+services/pod-engine/tests/test_engine.py
+services/pod-engine/tests/test_app.py
+
+# --- governance --------------------------------------------------------------
+.control-room/cards/pod-001-theme2exsel-pod-integration.md
+.control-room/cards/pod-001-commit-manifest.txt

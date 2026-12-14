@@ -1,0 +1,247 @@
+{
+  "task_id": "CODEX-FUNNEL-CLAUDE-QA-PDF-20261025",
+  "pdf": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\output\\pdf\\Funnel-Platform-Spine-Claude-QA-Handoff-2026-10-25.pdf",
+  "pages": 33,
+  "bytes": 838829,
+  "sha256": "0edc7f127b0c36558baff71890261022ca82551ec1088d22533f12614a174ed9",
+  "all_48_unique": true,
+  "attachment_hashes_verified": 11,
+  "diagram_box_checks": [
+    {
+      "diagram": "system",
+      "box": "Keepa",
+      "text_height": 32.400000000000006,
+      "available": 35
+    },
+    {
+      "diagram": "system",
+      "box": "Apify",
+      "text_height": 32.400000000000006,
+      "available": 35
+    },
+    {
+      "diagram": "system",
+      "box": "TikHub",
+      "text_height": 32.400000000000006,
+      "available": 35
+    },
+    {
+      "diagram": "system",
+      "box": "DataForSEO",
+      "text_height": 32.400000000000006,
+      "available": 35
+    },
+    {
+      "diagram": "system",
+      "box": "Rainforest",
+      "text_height": 32.400000000000006,
+      "available": 35
+    },
+    {
+      "diagram": "system",
+      "box": "Ingress + full physical data matrix",
+      "text_height": 21.6,
+      "available": 38
+    },
+    {
+      "diagram": "system",
+      "box": "Existing Funnel boundary",
+      "text_height": 21.6,
+      "available": 37
+    },
+    {
+      "diagram": "system",
+      "box": "TabFM",
+      "text_height": 32.400000000000006,
+      "available": 47
+    },
+    {
+      "diagram": "system",
+      "box": "Chronos-2 / AutoGluon",
+      "text_height": 32.400000000000006,
+      "available": 47
+    },
+    {
+      "diagram": "system",
+      "box": "DoWhy",
+      "text_height": 32.400000000000006,
+      "available": 47
+    },
+    {
+      "diagram": "system",
+      "box": "EDMC",
+      "text_height": 32.400000000000006,
+      "available": 47
+    },
+    {
+      "diagram": "system",
+      "box": "Theme2Exsel",
+      "text_height": 32.400000000000006,
+      "available": 47
+    },
+    {
+      "diagram": "system",
+      "box": "WooCommerce",
+      "text_height": 21.6,
+      "available": 47
+    },
+    {
+      "diagram": "matrix",
+      "box": "Sources",
+      "text_height": 64.80000000000001,
+      "available": 210
+    },
+    {
+      "diagram": "matrix",
+      "box": "Physical matrix catalogue",
+      "text_height": 75.60000000000001,
+      "available": 210
+    },
+    {
+      "diagram": "matrix",
+      "box": "Features",
+      "text_height": 64.80000000000001,
+      "available": 210
+    },
+    {
+      "diagram": "matrix",
+      "box": "Consumers",
+      "text_height": 64.80000000000001,
+      "available": 210
+    },
+    {
+      "diagram": "matrix",
+      "box": "Coverage is an equation, not a box",
+      "text_height": 21.6,
+      "available": 60
+    },
+    {
+      "diagram": "spine",
+      "box": "Receive",
+      "text_height": 21.6,
+      "available": 56
+    },
+    {
+      "diagram": "spine",
+      "box": "Admit",
+      "text_height": 21.6,
+      "available": 56
+    },
+    {
+      "diagram": "spine",
+      "box": "Persist",
+      "text_height": 21.6,
+      "available": 56
+    },
+    {
+      "diagram": "spine",
+      "box": "Schedule",
+      "text_height": 21.6,
+      "available": 56
+    },
+    {
+      "diagram": "spine",
+      "box": "Claim",
+      "text_height": 21.6,
+      "available": 56
+    },
+    {
+      "diagram": "spine",
+      "box": "Execute",
+      "text_height": 21.6,
+      "available": 56
+    },
+    {
+      "diagram": "spine",
+      "box": "Project",
+      "text_height": 21.6,
+      "available": 56
+    },
+    {
+      "diagram": "spine",
+      "box": "Acknowledge",
+      "text_height": 21.6,
+      "available": 56
+    },
+    {
+      "diagram": "spine",
+      "box": "Typed failure path",
+      "text_height": 32.400000000000006,
+      "available": 54
+    },
+    {
+      "diagram": "spine",
+      "box": "Recovery path",
+      "text_height": 32.400000000000006,
+      "available": 54
+    },
+    {
+      "diagram": "spine",
+      "box": "Control and observation across every transition",
+      "text_height": 21.6,
+      "available": 48
+    }
+  ],
+  "required_terms_missing": [],
+  "prompt_validation": "PASS",
+  "substantive_claude_qa": "NOT_RUN",
+  "visual_review": "PASS: all 33 pages reviewed in contact sheets; all 3 diagrams inspected at larger resolution; final modified pages rechecked",
+  "rendered_pages": 33,
+  "page_text_lengths": [
+    1590,
+    1997,
+    2148,
+    2632,
+    1904,
+    1283,
+    1634,
+    2256,
+    2528,
+    1800,
+    1914,
+    2139,
+    1509,
+    2507,
+    1828,
+    1397,
+    4763,
+    3672,
+    2206,
+    2820,
+    2631,
+    3411,
+    4550,
+    4657,
+    1835,
+    3759,
+    3913,
+    3899,
+    3937,
+    3935,
+    2222,
+    4009,
+    537
+  ],
+  "text_outside_bounds": [],
+  "contact_sheets": [
+    "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\qa\\platform-architecture\\20261025-claude-handoff-pdf\\render\\pages-01-06.png",
+    "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\qa\\platform-architecture\\20261025-claude-handoff-pdf\\render\\pages-07-12.png",
+    "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\qa\\platform-architecture\\20261025-claude-handoff-pdf\\render\\pages-13-18.png",
+    "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\qa\\platform-architecture\\20261025-claude-handoff-pdf\\render\\pages-19-24.png",
+    "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\qa\\platform-architecture\\20261025-claude-handoff-pdf\\render\\pages-25-30.png",
+    "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\qa\\platform-architecture\\20261025-claude-handoff-pdf\\render\\pages-31-33.png"
+  ],
+  "diagram_pages": [
+    7,
+    10,
+    15
+  ],
+  "source_hashes_rechecked": 16,
+  "independent_codex_prompt_sanity": {
+    "verdict": "PASS",
+    "reviewer": "/root/pdf_prompt_sanity",
+    "scope": "Semantic sanity of the QA prompt only",
+    "limits": "No code, actual model wiring, runtime/deployment or substantive Claude audit certified"
+  },
+  "preparation_disposition": "READY_FOR_CLAUDE_REVIEW"
+}

@@ -1,0 +1,198 @@
+/* ============================================================================
+   theme2exsel catalogue pages (category · search results · home) — layout only.
+   Tokens, base, header, breadcrumb, buttons, quote panel, footer and the DMCC
+   backstops are sliced from pdp_v2_styles.css at build time (catalogue_shell.
+   shared_css). This file adds the catalogue anatomy: Amazon's list-row search
+   results and department finder, in the frozen datasheet-editorial look.
+   ========================================================================== */
+
+/* ---- page frame: 286px refinements · results ------------------------------ */
+.cat{display:grid;gap:var(--s-5);grid-template-columns:minmax(0,1fr);padding-bottom:var(--s-6)}
+@media (min-width:1100px){.cat{grid-template-columns:286px minmax(0,1fr);gap:var(--s-6)}}
+.cat--no-ref{grid-template-columns:minmax(0,1fr)}
+.cat__head{grid-column:1/-1}
+.ttl{font:800 var(--fs-h1)/1.15 var(--display);letter-spacing:-.02em;color:var(--ink);margin:0 0 var(--s-2)}
+.answer{font-size:var(--fs-3);line-height:1.6;color:var(--ink-2);max-width:70ch;margin:0 0 var(--s-4)}
+.answer b{color:var(--ink)}
+.kf{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:var(--s-3) var(--s-5);margin:0 0 var(--s-5);padding:var(--s-4) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.kf div{min-width:0}
+.kf small{display:block;font:700 var(--fs-0)/1.2 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted-aa);margin-bottom:2px}
+.kf b{display:block;font:800 var(--fs-4)/1.2 var(--display);font-feature-settings:var(--num);color:var(--ink)}
+
+/* ---- refinements ------------------------------------------------------------ */
+.ref{min-width:0}
+.ref__h{font:800 var(--fs-1)/1.3 var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin:0 0 var(--s-3)}
+.ref__grp{border-top:1px solid var(--line);padding:var(--s-4) 0}
+.ref__grp:first-of-type{border-top:0;padding-top:0}
+.ref__grp summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;min-height:var(--tap);font:700 var(--fs-1)/1.3 var(--body);color:var(--ink)}
+.ref__grp summary::-webkit-details-marker{display:none}
+.ref__grp summary::after{content:"";width:8px;height:8px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform var(--t) var(--ease)}
+.ref__grp[open] summary::after{transform:rotate(-135deg)}
+.tree{list-style:none;padding:0;margin:var(--s-2) 0 0}
+.tree li{margin:0}
+.tree a,.tree span{display:flex;justify-content:space-between;gap:8px;min-height:36px;align-items:center;padding:4px 0;font-size:var(--fs-1);color:var(--ink-2)}
+.tree a:hover{color:var(--link);text-decoration:underline}
+.tree [aria-current]{font-weight:700;color:var(--ink)}
+.tree small{color:var(--muted);font-feature-settings:var(--num)}
+.tree ul{list-style:none;padding-left:14px;margin:0;border-left:1px solid var(--div)}
+.tree .tree__up{color:var(--muted)}
+.facet{list-style:none;padding:0;margin:var(--s-2) 0 0}
+.facet li{margin:0}
+.facet label{display:flex;gap:10px;align-items:center;min-height:36px;font-size:var(--fs-1);color:var(--ink-2);cursor:pointer}
+.facet input{width:18px;height:18px;margin:0;accent-color:var(--link)}
+.facet small{margin-left:auto;color:var(--muted);font-feature-settings:var(--num)}
+.ref__note{font-size:var(--fs-0);color:var(--muted);line-height:1.5;margin-top:var(--s-3)}
+.ref__toggle{display:none}
+@media (max-width:1099px){
+  .ref__toggle{display:flex;width:auto;min-width:160px;margin:0 0 var(--s-4)}
+  .ref{display:none}
+  .ref[open]{display:block;border:1px solid var(--line);border-radius:var(--r);padding:var(--s-4);background:var(--surface)}
+}
+
+/* ---- results strip ---------------------------------------------------------- */
+.strip{display:flex;justify-content:space-between;align-items:center;gap:var(--s-3);min-height:42px;padding:0 0 var(--s-3);border-bottom:1px solid var(--line);flex-wrap:wrap}
+.strip__count{font-size:var(--fs-1);color:var(--muted);font-feature-settings:var(--num)}
+.strip__count b{color:var(--ink)}
+.strip__sort{display:flex;align-items:center;gap:8px;font-size:var(--fs-1);color:var(--muted)}
+.strip__sort select{min-height:40px;border:1.5px solid var(--line-strong);border-radius:var(--r-s);padding:0 10px;font:inherit;color:var(--ink);background:var(--surface)}
+.strip__sort select:focus{border-color:var(--link)}
+
+/* ---- result rows: LIST, not cards ------------------------------------------ */
+.rows{list-style:none;padding:0;margin:0}
+/* content-visibility skips layout for off-screen rows; the intrinsic placeholder must be
+   close to the real row height or unrendered rows overlap the next row's geometry - axe then
+   reads the amber button as the facts' background (Lighthouse mobile a11y 96, 2026-09-23). */
+.row{display:grid;grid-template-columns:96px minmax(0,1fr);gap:var(--s-4);padding:var(--s-4) 0;border-bottom:1px solid var(--line);content-visibility:auto;contain-intrinsic-size:auto 440px}
+@media (min-width:768px){.row{grid-template-columns:175px minmax(0,1fr) 240px;gap:var(--s-5);padding:var(--s-5) 0;contain-intrinsic-size:auto 228px}}
+.row__imglink{display:block;align-self:start}
+/* product photos carry their own white ground: the box is white too, so a 4:3 photo in a
+   square slot shows no bars and no tint (the mean-colour placeholder read as grey) */
+.row__img{display:block;aspect-ratio:1/1;border-radius:var(--r-s);overflow:hidden;background:#fff;border:1px solid var(--div)}
+.row__img img{width:100%;height:100%;object-fit:contain}
+.row__img--none{background:var(--surface-2) repeating-linear-gradient(45deg,transparent 0 10px,rgba(15,23,42,.03) 10px 20px)}
+.row__body{min-width:0}
+.row__ttl{font:400 var(--fs-3)/1.35 var(--body);margin:0 0 var(--s-2);letter-spacing:-.005em}
+@media (min-width:768px){.row__ttl{font-size:18px;line-height:24px}}
+.row__ttl a{color:var(--ink)}
+.row__ttl a:hover{color:var(--link);text-decoration:underline}
+.row__facts{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0;font-size:var(--fs-0);color:var(--ink-2)}
+.row__facts span{display:inline-flex;flex-direction:column;gap:1px;min-width:0}
+.row__facts small{font:700 10px/1.2 var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--muted-aa)}
+.row__facts b{font-weight:600;font-feature-settings:var(--num);white-space:nowrap}
+/* manufacturer facts read as datasheet cells: teal label, numerals in the display face */
+.row__fact--spec small{color:var(--link)}
+.row__fact--spec b{font:800 var(--fs-1)/1.3 var(--display);font-feature-settings:var(--num)}
+.row__sum{margin:var(--s-2) 0 0;font-size:var(--fs-1);color:var(--muted);line-height:1.5;max-width:70ch}
+.row__side{grid-column:1/-1;display:grid;gap:var(--s-2);align-content:start}
+@media (min-width:768px){.row__side{grid-column:auto;border-left:1px solid var(--div);padding-left:var(--s-5)}}
+.row__price{margin:0}
+.row__price b{display:block;font:800 var(--fs-4)/1.2 var(--display);color:var(--ink);font-feature-settings:var(--num)}
+.row__price small{display:block;font-size:var(--fs-0);color:var(--muted);margin-top:2px}
+.row__avail{font-size:var(--fs-0);color:var(--muted)}
+.row__avail.is-in{color:var(--green);font-weight:600}
+.row__avail.is-in::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--green);margin-right:6px;vertical-align:1px}
+.row .btn{margin-top:var(--s-1)}
+.row__more{font-size:var(--fs-1);text-decoration:underline;justify-self:start}
+
+/* ---- pager · unlimited scroll ---------------------------------------------- */
+.pager{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:var(--s-5) 0;font-size:var(--fs-1)}
+.pager__of{width:100%;color:var(--muted);margin:0 0 var(--s-2)}
+.pager a,.pager span{display:inline-flex;min-width:var(--tap);min-height:var(--tap);align-items:center;justify-content:center;padding:0 12px;border:1px solid var(--line);border-radius:var(--r-pill);color:var(--ink-2)}
+.pager a:hover{border-color:var(--link);color:var(--link);text-decoration:none}
+.pager [aria-current]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.scroll{padding:var(--s-5) 0 var(--s-6);text-align:center}
+.scroll__more{width:auto;min-width:220px;margin:0 auto}
+.scroll__status{font-size:var(--fs-1);color:var(--muted);margin:var(--s-3) 0 0;min-height:1.4em}
+.scroll__sentinel{height:1px}
+.scroll__end{font-size:var(--fs-1);color:var(--muted);text-align:center;padding:var(--s-5) 0 var(--s-6)}
+
+/* ---- toast (page-level, one live region) ---------------------------------- */
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,16px);z-index:70;background:var(--ink);color:#fff;padding:12px 18px;border-radius:var(--r-pill);font-size:var(--fs-1);box-shadow:var(--shadow-2);opacity:0;pointer-events:none;transition:opacity var(--t) var(--ease),transform var(--t) var(--ease);margin:0;max-width:calc(100% - 32px)}
+.toast.is-on{opacity:1;transform:translate(-50%,0)}
+.toast.is-err{background:var(--red)}
+
+/* ---- category FAQ / trade notes (answer-first) ----------------------------- */
+.faq{margin:0}
+.faq dt{font:700 var(--fs-2)/1.4 var(--body);color:var(--ink);margin-top:var(--s-4)}
+.faq dt:first-of-type{margin-top:0}
+.faq dd{margin:4px 0 0;font-size:var(--fs-1);line-height:1.6;color:var(--ink-2);max-width:70ch}
+.faq__src{display:block;font-size:var(--fs-0);color:var(--muted);margin-top:2px}
+
+/* ---- bands shared by the commerce pages (trust band) ------------------------------
+   The home page's own classes (hero strip, cards, rail, sign-in strip) live in
+   home_styles.css since home v4 (card SITE-F) and load on the home page only. */
+/* the shared .btn is a full-width block with no side padding (it fills a buy-box column);
+   an auto-width button needs its own breathing room or the label touches the pill edge */
+.btn{padding:0 var(--s-5)}
+.band{padding:var(--s-6) 0 var(--s-5);border-top:1px solid var(--line)}
+.band:first-of-type{border-top:0}
+.band__h{font:800 var(--fs-5)/1.2 var(--display);letter-spacing:-.02em;margin:0 0 var(--s-2)}
+.band__sub{font-size:var(--fs-1);color:var(--muted);margin:0 0 var(--s-5);max-width:70ch}
+.trade{display:grid;gap:var(--s-4);grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.trade div{border-top:3px solid var(--cta);padding-top:var(--s-3)}
+.trade b{display:block;font:800 var(--fs-2)/1.3 var(--display);margin-bottom:4px}
+.trade p{font-size:var(--fs-1);color:var(--ink-2);line-height:1.5;margin:0}
+.trade small{display:block;font-size:var(--fs-0);color:var(--muted);margin-top:4px}
+
+/* ---- assistant ---- */
+/* First-party shopper helper (catalogue_shell.assistant_html/assistant_js) and the engagement
+   bands. Launcher: fixed bottom-right, lifted above the mobile quote bar when a page has one.
+   Panel: NON-modal region (no scrim, no focus trap). Bands: hairline, no cards. */
+html{scroll-padding-bottom:88px}
+@media (max-width:767px){.ft__legal-band{padding-bottom:80px}}   /* the fixed Help launcher must not cover the legal row */
+.as-launch{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:65;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:var(--tap);min-width:var(--tap);padding:0 18px 0 14px;border:1px solid var(--ink);border-radius:var(--r-pill);background:var(--ink);color:#fff;font:700 var(--fs-1)/1 var(--body);box-shadow:var(--shadow-2);cursor:pointer}
+.as-launch svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.as-launch[aria-expanded="true"]{background:var(--surface);color:var(--ink)}
+.as-launch[hidden],.as[hidden],[data-as-open][hidden]{display:none}
+.as{position:fixed;right:16px;bottom:calc(72px + env(safe-area-inset-bottom));z-index:66;width:min(400px,calc(100vw - 32px));max-height:min(72vh,600px);display:flex;flex-direction:column;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-top:4px solid var(--link);border-radius:var(--r);box-shadow:var(--shadow-2)}
+@media (max-width:1099px){
+  body:has(.sticky) .as-launch{bottom:calc(var(--bar-h) + 16px + env(safe-area-inset-bottom))}
+  body:has(.sticky) .as{bottom:calc(var(--bar-h) + 72px + env(safe-area-inset-bottom))}
+}
+@media (max-width:767px){.as,body:has(.sticky) .as{left:0;right:0;bottom:0;width:auto;max-height:85vh;border-radius:var(--r) var(--r) 0 0;padding-bottom:env(safe-area-inset-bottom)}}
+.as__head{display:flex;align-items:flex-start;justify-content:space-between;gap:var(--s-3);padding:var(--s-4) var(--s-4) var(--s-2)}
+.as__head h2{font:800 var(--fs-3)/1.3 var(--display);letter-spacing:-.01em;margin:0}
+.as__x{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:var(--tap);height:var(--tap);margin:-6px -6px 0 0;border:1px solid var(--line);border-radius:var(--r-pill);background:var(--surface);color:var(--ink);font-size:22px;line-height:1;cursor:pointer}
+.as__x:hover{border-color:var(--link);color:var(--link)}
+.as__disc{margin:0;padding:0 var(--s-4) var(--s-3);font-size:var(--fs-0);line-height:1.5;color:var(--muted-aa);border-bottom:1px solid var(--line)}
+.as a{text-decoration:underline}
+.as__intents{display:flex;flex-wrap:wrap;gap:6px;padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--div)}
+.as__chip,.help__chip{display:inline-flex;align-items:center;min-height:var(--tap);padding:0 14px;border:1px solid var(--line-strong);border-radius:var(--r-pill);background:var(--surface);color:var(--ink);font:600 var(--fs-1)/1.2 var(--body);cursor:pointer;text-decoration:none}
+.as__chip:hover,.help__chip:hover{border-color:var(--link);color:var(--link);text-decoration:none}
+.as__log{flex:1 1 auto;min-height:48px;overflow-y:auto;overscroll-behavior:contain;padding:var(--s-3) var(--s-4);font-size:var(--fs-1);line-height:1.55}
+.as__log:empty{display:none}
+.as__log p{margin:0 0 var(--s-2)}
+.as__q{font-weight:700;color:var(--ink);border-top:1px solid var(--div);padding-top:var(--s-3)}
+.as__log>.as__q:first-child{border-top:0;padding-top:0}
+.as__who{font:700 var(--fs-0)/1.3 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--link)}
+.as__term{background:var(--tint);border-left:4px solid var(--link);padding:var(--s-2) var(--s-3);margin:0 0 var(--s-2)}
+.as__term p{margin:0 0 4px}
+.as__cite{font-size:var(--fs-0);color:var(--muted-aa)}
+.as__list{list-style:none;padding:0;margin:0 0 var(--s-2)}
+.as__list li{border-top:1px solid var(--div)}
+.as__list a{display:flex;align-items:center;min-height:var(--tap);padding:6px 0;color:var(--ink)}
+.as__btn{width:auto;margin:var(--s-1) 0 var(--s-2)}
+.as__form{padding:var(--s-3) var(--s-4) var(--s-2);border-top:1px solid var(--line)}
+.as__form label,.help__form label{display:block;font:700 var(--fs-0)/1.3 var(--body);color:var(--ink-2);margin-bottom:4px}
+.as__row{display:flex;gap:8px}
+.as__row input{flex:1 1 auto;min-width:0;min-height:var(--tap);border:1.5px solid var(--line-strong);border-radius:var(--r-s);padding:0 12px;font:inherit;font-size:16px;color:var(--ink);background:var(--surface)}
+.as__row input:focus{border-color:var(--link)}
+.as__row .btn{width:auto;flex:0 0 auto;min-width:72px}
+.as__foot{margin:0;padding:0 var(--s-4) var(--s-3);font-size:var(--fs-1)}
+.as__foot a{display:inline-flex;align-items:center;min-height:var(--tap)}
+/* engagement bands: hairline datasheet bands, never cards */
+.help{padding:var(--s-6) 0 var(--s-5);border-top:1px solid var(--line)}
+.help h3{font:800 var(--fs-2)/1.3 var(--display);margin:0 0 var(--s-2)}
+.help p{font-size:var(--fs-1);line-height:1.55;color:var(--ink-2);margin:0 0 var(--s-3);max-width:70ch}
+.help__list{list-style:none;padding:0;margin:0 0 var(--s-4);max-width:80ch}
+.help__list li{padding:var(--s-3) 0 var(--s-3) var(--s-4);border-top:1px solid var(--div);border-left:4px solid var(--link);font-size:var(--fs-2);line-height:1.5;color:var(--ink-2)}
+.help__list li+li{border-left-color:var(--div)}
+.help__grid{display:grid;gap:var(--s-5);grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.help__grid>div{border-top:1px solid var(--line);padding-top:var(--s-3);min-width:0}
+.help__acts,.help__chips{display:flex;flex-wrap:wrap;gap:var(--s-3);align-items:center}
+.help__chips{gap:8px;margin-bottom:var(--s-3)}
+.help .btn{width:auto;padding:0 24px}
+.help .tree{margin:0}
+.help__status{min-height:1.4em;font-size:var(--fs-0);color:var(--muted-aa);margin:var(--s-2) 0 0}
+.help--strip{padding:var(--s-5) 0 var(--s-4)}
+.row[data-refine-out]{display:none}

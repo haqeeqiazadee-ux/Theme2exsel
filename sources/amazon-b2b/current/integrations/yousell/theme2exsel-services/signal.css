@@ -1,0 +1,86 @@
+/* Signal: a dedicated services identity. Locally hosted OFL variable fonts. */
+@font-face{font-family:YS Space;src:url('/wp-content/themes/theme2exsel-services/assets/fonts/SpaceGrotesk.ttf') format('truetype');font-weight:300 700;font-display:swap}
+@font-face{font-family:YS Manrope;src:url('/wp-content/themes/theme2exsel-services/assets/fonts/Manrope.ttf') format('truetype');font-weight:200 800;font-display:swap}
+body.ys-services-edition{--display:'YS Space',sans-serif;--body:'YS Manrope',sans-serif;--brand:#385215;background:#f6f7f2;color:#172019;font-family:var(--body)}
+.ys-services-edition .ys{--display:'YS Space',sans-serif;--body:'YS Manrope',sans-serif;--brand:#385215;--ink:#172019;--muted:#586358;font-family:var(--body);color:#172019}
+.ys-services-edition :is(h1,h2,h3,h4,.ys-wordmark,.ys-offer-price b){font-family:'YS Space',sans-serif!important;font-weight:500!important;letter-spacing:-.045em}
+.ys-services-edition :is(button,input,select,textarea,.ys-desktop-nav,.ys-mobile-nav,.ys-site-footer){font-family:'YS Manrope',sans-serif!important}
+.ys-services-edition .ys-topline{background:#d7ff64;color:#172019;border:0;font-size:10px;letter-spacing:.13em}
+.ys-services-edition .ys-topline a{color:#172019}
+.ys-services-edition .ys-site-header{background:#101713;border-color:#354138;color:#fff}
+.ys-services-edition .ys-wordmark{color:#f6f7f2;font-size:31px;font-weight:600!important;letter-spacing:-.06em}
+.ys-services-edition .ys-wordmark span{color:#d7ff64}
+.ys-services-edition .ys-wordmark small{font-family:'YS Manrope',sans-serif;color:#b9c3b8;letter-spacing:.13em;font-size:9px;font-weight:500}
+.ys-services-edition .ys-desktop-nav>a{color:#e8eee5;font-size:13px}
+.ys-services-edition .ys-nav-cta{background:#d7ff64!important;border:1px solid #d7ff64;color:#172019!important;border-radius:8px;box-shadow:none}
+.ys-services-edition .ys-mobile-menu summary{background:#263128;color:#f6f7f2;border-color:#586358;border-radius:8px}
+.ys-services-edition .ys-mobile-nav{background:#18221b;border-color:#3b493e}.ys-services-edition .ys-mobile-nav a{color:#f6f7f2}
+.ys-services-edition .ys-search-hero{background:#101713;background-image:radial-gradient(#b5ccaa18 .8px,transparent .8px);background-size:24px 24px;color:#f6f7f2;border-bottom:1px solid #334332}
+.ys-services-edition .ys-search-aura{display:none}
+.ys-services-edition .ys-search-heading h1{font-size:clamp(48px,5.8vw,86px);font-weight:500!important;line-height:1.04;letter-spacing:-.065em;color:#f6f7f2}
+.ys-services-edition .ys-search-heading h1 span{color:#d7ff64}
+.ys-services-edition .ys-search-heading>p{color:#b8c5b7;font-size:18px;line-height:1.8;max-width:690px}
+.ys-services-edition .ys-eyebrow{font-family:'YS Manrope',sans-serif;color:#769457;letter-spacing:.14em;font-size:10px;font-weight:700}
+.ys-services-edition .ys-search-hero .ys-eyebrow{color:#d7ff64}.ys-services-edition .ys-eyebrow:before{background:currentColor}
+.ys-services-edition .ys-tool span{background:#1c2720;border-color:#405044;color:#d0ddce;font-weight:500;border-radius:8px;padding:11px 17px}
+.ys-services-edition .ys-tool input:checked+span{background:#d7ff64;color:#172019;border-color:#d7ff64}
+.ys-services-edition .ys-tool:hover span{border-color:#d7ff64}
+.ys-services-edition .ys-search-app>p,.ys-services-edition .ys-search-hint,.ys-services-edition .ys-extra-products,.ys-services-edition .ys-search-steps{color:#abbba8}
+.ys-services-edition .ys-search-pill{border-color:#b4c4ac;box-shadow:0 12px 45px #0003;padding:10px 11px 10px 24px}
+.ys-services-edition .ys-search-pill:focus-within{border-color:#d7ff64;box-shadow:0 0 0 4px #d7ff6430}
+.ys-services-edition .ys-search-pill input{color:#172019;font-weight:500}.ys-services-edition .ys-search-pill button{background:#d7ff64;color:#172019;border-radius:40px;font-weight:750}
+.ys-services-edition .ys-search-pill button:hover{background:#c4ed4f}.ys-services-edition .ys-search-options label{color:#bbcbb6}
+.ys-services-edition .ys-search-options :is(select,input),.ys-services-edition .ys-extra-products textarea{background:#1b271e;border-color:#435440;color:#f6f7f2;border-radius:8px}
+.ys-services-edition .ys-search-steps b{color:#d7ff64}.ys-services-edition .ys-search-response{background:#f4f8ec;border-color:#cbdab9;color:#172019;border-radius:12px}
+.ys-services-edition .ys-search-response :is(h3,p){color:#172019}.ys-services-edition .ys-data-heading :is(h2,h3){color:#f6f7f2}.ys-services-edition .ys-data-heading p{color:#aabda5}
+.ys-services-edition .ys-data-stack .ys-offer{background:#1b261e;border:1px solid #3c4b3d;border-radius:12px;box-shadow:none;border-top:2px solid #d7ff64}
+.ys-services-edition .ys-data-stack .ys-offer h3{color:#f6f7f2;font-size:22px}.ys-services-edition .ys-data-stack .ys-offer :is(p,li,summary){color:#b9c9b3}.ys-services-edition .ys-data-stack .ys-offer-price b{color:#f6f7f2}.ys-services-edition .ys-data-stack .ys-offer-price small{color:#aabda5}
+.ys-services-edition .ys-select-report{background:#2a3a26;color:#d7ff64;border:1px solid #4d6442;border-radius:7px}.ys-services-edition .ys-select-report:hover{background:#3b4e30}
+.ys-services-edition .ys-availability{background:#e9f2d8;color:#385215;border-color:#c4d4ac;border-radius:4px;letter-spacing:.08em}
+.ys-services-edition .ys-data-stack .ys-availability{background:#263922;color:#d7ff64;border-color:#4a6541}
+.ys-services-edition .ys #services{background:#f6f7f2;border:0}.ys-services-edition .ys-group-heading{border-left-color:#769457}
+.ys-services-edition .ys :is(h2,h3){color:#172019}.ys-services-edition .ys h2{font-size:clamp(34px,4vw,54px);line-height:1.1}
+.ys-services-edition .ys-group-heading h3{font-size:32px}.ys-services-edition .ys :is(.ys-offer-grid>.ys-offer,.ys-faq-grid details){background:#fff;border-color:#d4dccb;border-radius:10px;box-shadow:none}
+.ys-services-edition .ys-offer-grid>.ys-offer:hover{box-shadow:0 10px 0 #d7ff64;transform:translateY(-3px);border-color:#7c9465}
+.ys-services-edition .ys-offer-grid .ys-offer h3{font-size:25px}.ys-services-edition .ys :is(p,li){color:#586358}.ys-services-edition .ys :is(.ys-btn,.ys-go){background:#d7ff64;border-color:#d7ff64;color:#172019!important;border-radius:7px;font-weight:750}
+.ys-services-edition .ys .ys-btn.ghost{background:transparent;border-color:#798b68;color:#385215!important}.ys-services-edition .ys a:not(.ys-btn):not(.ys-go){color:#385215}
+.ys-services-edition .ys :is(.ys-peach,.ys-lilac,.ys-search-band){background:#edf1e5}.ys-services-edition .ys :is(.ys-contact-panel,.ys-warehouse-inline,.ys-callout){background:#e7eddb;border-color:#c4d1b1;border-radius:12px}
+.ys-services-edition .ys .ys-contact-email{color:#385215}.ys-services-edition .ys .ys-offer-price b{color:#172019}.ys-services-edition .ys .ys-example-drawer>summary{color:#385215}
+.ys-services-edition .ys-site-footer{background:#101713;color:#b9c9b3;border-color:#334332}.ys-services-edition .ys-site-footer :is(a,p,small){color:#b9c9b3}.ys-services-edition .ys-site-footer .ys-wordmark{color:#fff}
+.ys-services-edition .ys-commerce{font-family:'YS Manrope',sans-serif}.ys-services-edition .ys-commerce :is(button.button,.wc-block-components-checkout-place-order-button){background:#d7ff64!important;color:#172019!important;border-radius:7px}.ys-services-edition .ys-account-reports{background:#e9f2dc}.ys-services-edition .ys-account-reports a.button{background:#385215!important}
+.ys-services-edition :is(a,button,input,summary,select,textarea):focus-visible{outline:3px solid #85a734;outline-offset:4px}.ys-services-edition .ys-search-hero :is(button,input,summary,select,textarea):focus-visible{outline-color:#d7ff64}
+@media(max-width:540px){.ys-services-edition .ys-search-heading h1{font-size:43px;letter-spacing:-.055em}.ys-services-edition .ys-search-heading>p{font-size:15px}.ys-services-edition .ys-tool span{padding:9px 11px;font-size:11px}.ys-services-edition .ys-search-pill{padding:7px 8px 7px 14px}.ys-services-edition .ys-search-pill button{padding:13px 16px}.ys-services-edition .ys-wordmark{font-size:27px}.ys-services-edition .ys h2{font-size:34px}}
+@media(prefers-reduced-motion:reduce){.ys-services-edition *{transition:none!important}}
+
+/* Dark surface text overrides the shared light-section prose rules. */
+.ys-services-edition .ys .ys-search-hero :is(p,li){color:#bac9b4}.ys-services-edition .ys .ys-search-hero .ys-search-response :is(p,li){color:#586358}.ys-services-edition .ys .ys-search-hero .ys-search-steps b{color:#d7ff64}
+
+/* Prices are decision points: prominent, tabular and explicit on both surfaces. */
+.ys-services-edition .ys .ys-offer .ys-offer-price b{font-size:44px;line-height:1.1;font-weight:600!important;font-variant-numeric:tabular-nums;letter-spacing:-.05em;color:#172019}
+.ys-services-edition .ys .ys-data-stack .ys-offer .ys-offer-price b{color:#f6f7f2}
+.ys-services-edition .ys .ys-offer .ys-offer-price small{font-size:13px;line-height:1.5;color:#586358}
+.ys-services-edition .ys .ys-data-stack .ys-offer .ys-offer-price small{color:#bac9b4}
+.ys-services-edition .ys .ys-value-hook{font-size:13px;font-weight:650;line-height:1.65;margin:-7px 0 21px;color:#385215}
+.ys-services-edition .ys .ys-data-stack .ys-value-hook{color:#d7ff64}
+.ys-services-edition .ys .ys-next-step{border-top:1px solid #d4dccb;margin-top:22px;padding-top:17px}
+.ys-services-edition .ys .ys-next-step p{font-size:12px;line-height:1.7;margin:0 0 8px}
+.ys-services-edition .ys .ys-next-step a{font-size:12px;font-weight:750;line-height:1.7;text-decoration:underline;text-underline-offset:4px}
+.ys-services-edition .ys .ys-data-stack .ys-next-step{border-color:#435440}
+.ys-services-edition .ys .ys-data-stack .ys-next-step a{color:#d7ff64}
+.ys-services-edition .ys .ys-free-upgrade{background:#e9f2d8;border-left:3px solid #385215;padding:15px 18px;font-size:15px;line-height:1.8}
+@media(max-width:540px){.ys-services-edition .ys .ys-offer .ys-offer-price b{font-size:42px}}
+
+.ys-services-edition .ys :is(#research,[id^="service-"]){scroll-margin-top:130px}
+@media(min-width:1000px){.ys-services-edition .ys .ys-data-stack .ys-offer-intro{min-height:190px}}
+/* Secure report intake follows the search rather than creating a separate form page. */
+.ys-workflow-fields{margin:24px auto 0;padding:24px;max-width:940px;text-align:left;border:1px solid #435244;border-radius:22px;background:#172119;color:#f3f6ee}
+.ys-search-app [hidden]{display:none!important}
+.ys-workflow-intro,.ys-workflow-field p{color:#b6c6b7;font-size:14px;line-height:1.65}
+.ys-workflow-field{margin:18px 0}
+.ys-workflow-field label{display:block;font-size:15px;font-weight:650;color:#f3f6ee}
+.ys-workflow-field input,.ys-workflow-field textarea,.ys-workflow-field select{display:block;box-sizing:border-box;width:100%;margin-top:8px;padding:13px 15px;border:1px solid #52644e;border-radius:12px;background:#0e1711;color:#f3f6ee;font:inherit;min-height:48px}
+.ys-workflow-field input[type=file]::file-selector-button{margin-right:12px;padding:8px 12px;border:0;border-radius:8px;background:#d8ff57;color:#152016;font:inherit;cursor:pointer}
+.ys-workflow-field a{display:inline-block;margin-top:8px;color:#d8ff57;font-size:13px;text-underline-offset:4px}
+.ys-workflow-field :is(input,textarea,select):focus-visible{outline:3px solid #d8ff57;outline-offset:3px}
+.ys-workflow-fields select[multiple]{min-height:160px}
+@media(max-width:600px){.ys-workflow-fields{padding:18px;border-radius:16px}.ys-workflow-field input[type=file]{font-size:13px}}

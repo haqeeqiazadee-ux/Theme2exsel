@@ -1,0 +1,35 @@
+{
+ "_about": "Reviewed table (controller 2026-11-30): full Amazon UK breadcrumb (lower case, ' > ' joined) -> one store leaf. Used by assign_cats.py only as the LAST step before HOLD, so it places products nothing else could place. One entry per breadcrumb, never per product. A breadcrumb without exactly one clear store leaf is not listed (the product stays held). Store leaves: 32635 Health & Beauty (Consumer & Other); store precedent 'baby care' -> 32635 in category_learned.json.",
+ "held_on_purpose": {
+  "beauty > grocery > home care & cleaning > kitchen roll, toilet roll & tissues > moist wipes": "path says both Beauty and Home Care",
+  "home & kitchen > grocery > home care & cleaning > cleaning tools > wet & dry mops > flat mops": "no household-goods leaf (Appliances is for appliances)",
+  "electronics & photo > mobile phones & communication > accessories > cases & covers > basic cases": "no phone-accessories leaf (Mobile Phones is handsets, Laptop & Tablet Accessories is not phones)",
+  "stationery & office supplies > computers & accessories > accessories > usb gadgets": "a USB gadget can be many things; no one leaf",
+  "all departments": "not a category"
+ },
+ "map": {
+  "beauty > bath & body > cleansers > hand wash": 32635,
+  "beauty > bath & body > deodorants & anti-perspirants > antiperspirants": 32635,
+  "beauty > hair care > styling products > pomades": 32635,
+  "beauty > hair care > styling products > putty, clay & wax": 32635,
+  "beauty > hair care > styling products > waxes": 32635,
+  "beauty > health & personal care > medication & treatments > over-the-counter medication > skin condition remedies": 32635,
+  "beauty > health & personal care > shaving & hair removal > hair removal > tweezers": 32635,
+  "beauty > make-up > eyes > eyebrow colours": 32635,
+  "beauty > make-up > face > powders": 32635,
+  "beauty > manicure & pedicure > nail design > polish": 32635,
+  "beauty > skin care > face > treatments": 32635,
+  "beauty > skin care > lips > balms": 32635,
+  "health & personal care > baby products > health & baby care > wipes & accessories > wet wipes": 32635,
+  "health & personal care > baby products > health & baby care > wipes & accessories > wipes & refills": 32635,
+  "health & personal care > beauty > make-up > eyes > eyebrow colours": 32635,
+  "health & personal care > beauty > make-up > face > powders": 32635,
+  "health & personal care > dental care > denture care > adhesives": 32635,
+  "health & personal care > dental care > mouthwashes": 32635,
+  "health & personal care > intimate hygiene > pantyliners": 32635,
+  "health & personal care > intimate hygiene > towels": 32635,
+  "health & personal care > medication & treatments > over-the-counter medication > pain relief rubs": 32635,
+  "health & personal care > shaving & hair removal > manual shaving > men's > razor blades & cartridges > cartridges": 32635,
+  "health & personal care > vitamins, minerals & supplements > minerals > iron": 32635
+ }
+}

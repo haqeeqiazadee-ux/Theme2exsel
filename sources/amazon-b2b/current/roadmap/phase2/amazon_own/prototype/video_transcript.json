@@ -1,0 +1,26 @@
+{
+ "note": "Text description of the manufacturer's product video, written by us from the video's own frames (73 sampled at one per second, read and then independently re-checked frame by frame). The video has no narration, so this description - not a caption file - is what carries its content to anyone who cannot see it, and it is also the only form in which that content is readable by a search or answer engine.",
+ "why_descriptive_not_verbatim": "The on-screen words are HP's marketing copy. Reproducing them verbatim would republish claims we deliberately do not carry on this page and would copy HP's text; describing what is shown gives the same information without doing either. Where the video states a fact - the product name - it is quoted.",
+ "written_utc": "2026-09-22",
+ "checked": "No price, discount, star, rating, review count or 'save' wording appears anywhere in the 73 sampled frames; verified independently across three separate passes.",
+ "videos": {
+  "https://objects.icecat.biz/objects/110258742_66739808.mp4": {
+   "duration": "1 min 14 s",
+   "audio": "Instrumental music throughout. No speech.",
+   "scenes": [
+    {"t": "00:00", "d": "The HP logo mark appears on a pale green background."},
+    {"t": "00:06", "d": "A single word is drawn on screen in green handwriting."},
+    {"t": "00:11", "d": "The printer is shown head-on, standing on a green pedestal against a rippling green backdrop, then from a three-quarter angle with the scanner lid, control panel and paper tray visible."},
+    {"t": "00:12", "d": "A caption in the lower right names the product: “HP DeskJet 4200e series”."},
+    {"t": "00:15", "d": "A top-down view shows the closed scanner lid with the HP logo, and the control-panel icons along the front edge."},
+    {"t": "00:20", "d": "A green badge numbered 1 introduces a short numbered sequence."},
+    {"t": "00:23", "d": "Close-up of the control panel: information, wireless and wireless-setup icons, a small display, colour and mono copy buttons, and the power button."},
+    {"t": "00:24", "d": "Short marketing phrases animate on screen a word or two at a time, covering setting the printer up, scanning and copying, and connecting it wirelessly. A Wi-Fi icon and a tick accompany them. The substantiated specifications behind these phrases are in the specification table on this page."},
+    {"t": "00:50", "d": "The HP logo appears flanked by four coloured pills representing the cyan, magenta, yellow and black inks, and an on-screen notification refers to ink refills."},
+    {"t": "01:00", "d": "The words “printing” and “copying” appear in turn over a lit green backdrop."},
+    {"t": "01:05", "d": "The printer is shown once more, its moulded “HP DeskJet” label visible on the body."},
+    {"t": "01:09", "d": "The video closes on a green wipe."}
+   ]
+  }
+ }
+}

@@ -1,0 +1,60 @@
+# DRAFT - requires native + legal review. Not for publication. See research/localisation/qa/NL-LOC-M2-QA-20260925-verdict.md (NLQ2-009) and research/localisation/content-drafts/receipt.json.
+key,en,nl_draft,status,gate_flags,needs_review
+t2x_deliver_to,United Kingdom,Verenigd Koninkrijk,DRAFT,,False
+t2x_locale_pills,"United Kingdom, English","Verenigd Koninkrijk, Engels",DRAFT,,False
+t2x_answer_kicker,Trade supply · UK,Zakelijke levering · VK,DRAFT,,False
+t2x_footer_h1,Get to know us,Leer ons kennen,DRAFT,,False
+t2x_footer_h2,Trade with us,Zakelijk met ons,DRAFT,,False
+t2x_footer_h3,Shop by department,Winkel per categorie,DRAFT,,False
+t2x_footer_h4,Let us help you,Laten we je helpen,DRAFT,,False
+t2x_term_0_label,Pricing,Prijsopgave,DRAFT,length-overrun: draft is 1.57x the source length (budget 1.4x),True
+t2x_term_0_text,"This page carries no price: trade terms are quoted per customer. A quoted price is exclusive of VAT, and VAT is charged on our VAT invoice.","Deze pagina toont geen prijzen: zakelijke voorwaarden worden per klant opgevraagd. Een offerte is exclusief btw, en btw wordt vermeld op onze factuur.",DRAFT,,False
+t2x_term_1_label,Quantity,Hoeveelheid,DRAFT,,False
+t2x_term_1_text,Single units welcome; any quantity quoted.,Ook losse stuks mogelijk; elke hoeveelheid op aanvraag.,DRAFT,,False
+t2x_term_2_label,Delivery,Levering,DRAFT,,False
+t2x_term_2_text,"To your address, or direct to your end customer. The contract forms when we email a Dispatch Confirmation - or, for goods sent straight to your customer, a Reservation Confirmation.","Naar jouw adres, of rechtstreeks naar jouw eindklant. De overeenkomst ontstaat wanneer we een Verzendbevestiging e-mailen – of, voor goederen die rechtstreeks naar jouw klant worden verzonden, een Reserveringsbevestiging.",DRAFT,"manual-fallback-pod-unreachable: applied already-approved termbase/legal-draft wording (pod timed out, NLQ2-009 repair)",True
+t2x_term_3_label,Returns,Retouren,DRAFT,,True
+t2x_term_3_text,"Request a return within 14 days of delivery, by email, quoting the invoice number. Authorised hardware returns must be unused and complete in unopened original packaging, returned at your cost within 28 business days of authorisation.","Vraag binnen 14 dagen na levering een retour aan per e-mail, met vermelding van het factuurnummer. Geautoriseerde hardware retourneren moet ongebruikt en compleet in de ongeopende originele verpakking, en binnen 28 werkdagen na autorisatie op jouw kosten worden teruggestuurd.",DRAFT,,False
+t2x_term_4_label,Cancellation,Annulering,DRAFT,,False
+t2x_term_4_text,An order cancelled after dispatch carries a restocking fee; the amount is set out in the terms.,Een geannuleerde bestelling na verzending is onderhevig aan herinslagkosten; het bedrag staat vermeld in de voorwaarden.,DRAFT,"manual-fallback-pod-unreachable: applied already-approved termbase/legal-draft wording (pod timed out, NLQ2-009 repair)",True
+t2x_term_5_label,Resold goods,Herverkochte producten,DRAFT,length-overrun: draft is 1.83x the source length (budget 1.4x),True
+t2x_term_5_text,"Once you have resold an item you cannot return it, unless it is found defective within 7 days of delivery.","Zodra je een artikel hebt doorverkocht, kun je het niet meer retourneren, tenzij het binnen 7 dagen na levering defect wordt geconstateerd.",DRAFT,,False
+t2x_term_6_label,Damage,Schade,DRAFT,,False
+t2x_term_6_text,"Report faulty, damaged or wrong items within 3 working days of receipt.","Meld defecte, beschadigde of verkeerde artikelen binnen 3 werkdagen na ontvangst.",DRAFT,,False
+t2x_term_7_label,Warranty,Garantie,DRAFT,,False
+t2x_term_7_text,We assign to you whatever guarantee or warranty rights we hold against the manufacturer. That transfers our rights; it does not add to them.,We dragen aan jou alle garantie- of waarborgrechten over die we hebben ten opzichte van de fabrikant. Dit draagt onze rechten over; het voegt er niets aan toe.,DRAFT,"manual-fallback-pod-unreachable: applied already-approved termbase/legal-draft wording (pod timed out, NLQ2-009 repair)",True
+t2x_term_8_label,Account,Account,DRAFT,,False
+t2x_term_8_text,You must register an account and pass our credit checks before you can place an order; a credit account can be applied for and may be refused.,"Je moet een account aanmaken en onze kredietcontrole doorlopen voordat je een bestelling kunt plaatsen; een zakelijk account kun je aanvragen, maar kan worden geweigerd.",DRAFT,,False
+t2x_term_0_cite,Terms 9.3,,DRAFT,,"not translated: clause reference, kept as in the source (style guide sec 5)"
+t2x_term_0_url,/terms-and-conditions/,,DRAFT,,"not translated: site-relative path, not language content"
+t2x_term_1_cite,Dropshipping page,,DRAFT,,"not translated: clause reference, kept as in the source (style guide sec 5)"
+t2x_term_1_url,/dropshipping/,,DRAFT,,"not translated: site-relative path, not language content"
+t2x_term_2_cite,"Terms 5.4, 5.5 and 6.1",,DRAFT,,"not translated: clause reference, kept as in the source (style guide sec 5)"
+t2x_term_2_url,/terms-and-conditions/,,DRAFT,,"not translated: site-relative path, not language content"
+t2x_term_3_cite,Returns policy and Terms 12,,DRAFT,,"not translated: clause reference, kept as in the source (style guide sec 5)"
+t2x_term_3_url,/refund-and-returns-policy/,,DRAFT,,"not translated: site-relative path, not language content"
+t2x_term_4_cite,Terms 6,,DRAFT,,"not translated: clause reference, kept as in the source (style guide sec 5)"
+t2x_term_4_url,/terms-and-conditions/,,DRAFT,,"not translated: site-relative path, not language content"
+t2x_term_5_cite,Terms 12,,DRAFT,,"not translated: clause reference, kept as in the source (style guide sec 5)"
+t2x_term_5_url,/terms-and-conditions/,,DRAFT,,"not translated: site-relative path, not language content"
+t2x_term_6_cite,Returns policy,,DRAFT,,"not translated: clause reference, kept as in the source (style guide sec 5)"
+t2x_term_6_url,/refund-and-returns-policy/,,DRAFT,,"not translated: site-relative path, not language content"
+t2x_term_7_cite,Terms 10.1,,DRAFT,,"not translated: clause reference, kept as in the source (style guide sec 5)"
+t2x_term_7_url,/terms-and-conditions/,,DRAFT,,"not translated: site-relative path, not language content"
+t2x_term_8_cite,Terms 4.1 and 9.8,,DRAFT,,"not translated: clause reference, kept as in the source (style guide sec 5)"
+t2x_term_8_url,/terms-and-conditions/,,DRAFT,,"not translated: site-relative path, not language content"
+t2x_answer_heading,,,DRAFT,,not translated: no static default - home.php derives this from live category/product data at render time
+t2x_answer_text,,,DRAFT,,not translated: no static default - home.php derives this from live category/product data at render time
+t2x_hero_0_title,,,DRAFT,,not translated: no static default - home.php derives this from live category/product data at render time
+t2x_hero_0_sub,,,DRAFT,,not translated: no static default - home.php derives this from live category/product data at render time
+t2x_hero_1_title,,,DRAFT,,not translated: no static default - home.php derives this from live category/product data at render time
+t2x_hero_1_sub,,,DRAFT,,not translated: no static default - home.php derives this from live category/product data at render time
+t2x_hero_2_title,,,DRAFT,,not translated: no static default - home.php derives this from live category/product data at render time
+t2x_hero_2_sub,,,DRAFT,,not translated: no static default - home.php derives this from live category/product data at render time
+t2x_hero_3_title,,,DRAFT,,not translated: no static default - home.php derives this from live category/product data at render time
+t2x_hero_3_sub,,,DRAFT,,not translated: no static default - home.php derives this from live category/product data at render time
+t2x_hero_4_title,,,DRAFT,,not translated: no static default - home.php derives this from live category/product data at render time
+t2x_hero_4_sub,,,DRAFT,,not translated: no static default - home.php derives this from live category/product data at render time
+t2x_hero_5_title,,,DRAFT,,not translated: no static default - home.php derives this from live category/product data at render time
+t2x_hero_5_sub,,,DRAFT,,not translated: no static default - home.php derives this from live category/product data at render time
+department labels (catalogue-data.php),,,DRAFT,,not translated: not a theme_mod - live WooCommerce/Icecat category names; nothing static to draft at the theme layer

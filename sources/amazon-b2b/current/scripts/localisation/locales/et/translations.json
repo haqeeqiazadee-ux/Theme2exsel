@@ -1,0 +1,4040 @@
+{
+  "c0746e5a607815d0": {
+    "forms": [
+      "Hüppa tootesse"
+    ],
+    "origin": "existing_pack"
+  },
+  "2cbd69858a888b2f": {
+    "forms": [
+      "Otsi toodet"
+    ],
+    "origin": "existing_pack"
+  },
+  "49aa96618bbb5092": {
+    "forms": [
+      "Kohaletoimetamine"
+    ],
+    "origin": "existing_pack"
+  },
+  "41b31ee9ed0ba391": {
+    "forms": [
+      "Tagastused"
+    ],
+    "origin": "existing_pack"
+  },
+  "239cc0504adedea4": {
+    "forms": [
+      "Hinna saamine"
+    ],
+    "origin": "existing_pack"
+  },
+  "a834c64becbc4d79": {
+    "forms": [
+      "Tellimine ettevõttena"
+    ],
+    "origin": "existing_pack"
+  },
+  "a81342df4f5c4947": {
+    "forms": [
+      "Minu pakkumiseloend"
+    ],
+    "origin": "existing_pack"
+  },
+  "2474e4b39bc31640": {
+    "forms": [
+      "Kirjutage, mida otsite: toote nimi, kaubamärk, osa number või EAN."
+    ],
+    "origin": "existing_pack"
+  },
+  "a9cf1025e9681ce9": {
+    "forms": [
+      "Sobivad tooted on laaditud sellele lehele:"
+    ],
+    "origin": "existing_pack"
+  },
+  "91b392a0ee7b4b42": {
+    "forms": [
+      "Teie pakkumiseloend sisaldab"
+    ],
+    "origin": "existing_pack"
+  },
+  "bec09538e853049e": {
+    "forms": [
+      "Teie pakkumiseloend on tühi. Kasutage nuppu Lisa pakkumiseloendisse mis tahes toote juures."
+    ],
+    "origin": "existing_pack"
+  },
+  "5c43d046cf5c7586": {
+    "forms": [
+      "Ava oma pakkumiseloend"
+    ],
+    "origin": "existing_pack"
+  },
+  "e36ec8d50af8a53d": {
+    "forms": [
+      "Sisestage käibemaksunumber, mis on kehtiv %s jaoks: 8–15 tähte ja numbrit."
+    ],
+    "origin": "existing_pack"
+  },
+  "5f5852e2244d270b": {
+    "forms": [
+      "Tellimuse number"
+    ],
+    "origin": "existing_pack"
+  },
+  "5c457a779bac1f4e": {
+    "forms": [
+      "Trükitud meie arvele, et teie arvestuste meeskond saaks sellega sobitada."
+    ],
+    "origin": "existing_pack"
+  },
+  "105f87244979b055": {
+    "forms": [
+      "Käibemaksunumber"
+    ],
+    "origin": "existing_pack"
+  },
+  "e1a6f12180abfb62": {
+    "forms": [
+      "Sisestage käibemaksunumber, mis on kehtiv %1$s jaoks, näiteks %2$s."
+    ],
+    "origin": "existing_pack"
+  },
+  "669101cb03da98b3": {
+    "forms": [
+      "Üksikud ühikud on teretulnud; hinnatakse mis tahes kogust."
+    ],
+    "origin": "existing_pack"
+  },
+  "87e642c7e47f70d8": {
+    "forms": [
+      "Sellel lehel pole hinda: äritingimused on kliendi kaupa."
+    ],
+    "origin": "existing_pack"
+  },
+  "fb58e28b6ad36113": {
+    "forms": [
+      "Äritingimused on kliendi kaupa."
+    ],
+    "origin": "existing_pack"
+  },
+  "6acf60a6ea159b96": {
+    "forms": [
+      "Tagastamispoliitika ja tingimused 12"
+    ],
+    "origin": "existing_pack"
+  },
+  "828816a1f7e39e9b": {
+    "forms": [
+      "Kauplus ja hinnad"
+    ],
+    "origin": "existing_pack"
+  },
+  "eefc9b16c80c5798": {
+    "forms": [
+      "Hinnad"
+    ],
+    "origin": "existing_pack"
+  },
+  "46d0bbd16ecfcf35": {
+    "forms": [
+      "Pärast saatmist tühistatud tellimusel on täiendustasu; summa on sätestatud tingimustes."
+    ],
+    "origin": "existing_pack"
+  },
+  "4b016dfb3551f49f": {
+    "forms": [
+      "Kui olete toote edasi müünud, ei saa te seda tagastada, välja arvatud juhul, kui see on leitud defektseks 7 päeva jooksul pärast kohaletoimetamist."
+    ],
+    "origin": "existing_pack"
+  },
+  "8379b3d0b73887d1": {
+    "forms": [
+      "Tagastamispoliitika"
+    ],
+    "origin": "existing_pack"
+  },
+  "cbfd0409ed89e395": {
+    "forms": [
+      "Konto"
+    ],
+    "origin": "existing_pack"
+  },
+  "9a04dd714b4acdf3": {
+    "forms": [
+      "KM-ta"
+    ],
+    "origin": "existing_pack"
+  },
+  "0ab912203a153a54": {
+    "forms": [
+      "Toode %d"
+    ],
+    "origin": "existing_pack"
+  },
+  "a0668dee58245a2b": {
+    "forms": [
+      "Pakkumistaotlus (%d toodet)"
+    ],
+    "origin": "existing_pack"
+  },
+  "9517cf31d56cac76": {
+    "forms": [
+      "Palun esitage hulgihind, saadavus ja tarneaeg."
+    ],
+    "origin": "existing_pack"
+  },
+  "59771ba7959663f7": {
+    "forms": [
+      "Jätkake pakkumisloendiga"
+    ],
+    "origin": "existing_pack"
+  },
+  "6dbc6f071a7add05": {
+    "forms": [
+      "Avage oma pakkumisloend (%d)"
+    ],
+    "origin": "existing_pack"
+  },
+  "5f151b4732ccc668": {
+    "forms": [
+      "Lisatud pakkumisloendisse"
+    ],
+    "origin": "existing_pack"
+  },
+  "659fa9fa2b051efd": {
+    "forms": [
+      "Lisatud %d pakkumisloendisse."
+    ],
+    "origin": "existing_pack"
+  },
+  "621dbf31175601e0": {
+    "forms": [
+      "Teie pakkumisloendis on juba %d sellest tootest; maksimaalne kogus rea kohta on 999."
+    ],
+    "origin": "existing_pack"
+  },
+  "2ce96781fb17e007": {
+    "forms": [
+      "Alustage pakkumisloendit"
+    ],
+    "origin": "existing_pack"
+  },
+  "03454937bb9c6b24": {
+    "forms": [
+      "Käibemaks arvutatakse kassas. Lisage ostukorvi või koostage pakkumisloend ja me vastame teile hulgitingimustega."
+    ],
+    "origin": "existing_pack"
+  },
+  "772002278c8cf944": {
+    "forms": [
+      "Näidatud on koguhinnad. Lisage ostukorvi või koostage pakkumisloend ja me vastame teile hulgitingimustega."
+    ],
+    "origin": "existing_pack"
+  },
+  "796c9ddac0bf6a6d": {
+    "forms": [
+      "Ühendkuningriik, inglise keel"
+    ],
+    "origin": "existing_pack"
+  },
+  "5e26708bd0d596bf": {
+    "forms": [
+      "Hulgimüük · Ühendkuningriik"
+    ],
+    "origin": "existing_pack"
+  },
+  "e4f80c3d14005ec9": {
+    "forms": [
+      "Tutvuge meiega"
+    ],
+    "origin": "existing_pack"
+  },
+  "ff6e4cd7bffee7fa": {
+    "forms": [
+      "Kaubelda meiega"
+    ],
+    "origin": "existing_pack"
+  },
+  "aed07c573d497b64": {
+    "forms": [
+      "Laseme endil teid aidata"
+    ],
+    "origin": "existing_pack"
+  },
+  "0bf67c9c8c3bc597": {
+    "forms": [
+      "theme2exsel näitab hindu ainult siis, kui WooCommerce arvutab maksu. Lülitage sisse WooCommerce > Seaded > Üldine > \"Luba maksumäärad ja arvutused\", seejärel lülitage sisse Hinnad. Iga hinna kujundus (KM-ta, eraldi KM-ga, üks koguhind või USA müügimaks) järgib sihtkohta ja on määratud teema poolt. Seni jääb iga leht hinnapäringule."
+    ],
+    "origin": "existing_pack"
+  },
+  "2c93e5c1a588c5ed": {
+    "forms": [
+      "theme2exsel: hinnad on sisse lülitatud, kuid sihtkoha hinna esitlus puudub (piirkonna kiht pole aktiivne), seega jääb iga leht hinnapäringule ja ostukorvi, kassaja ning konto lehed on suletud."
+    ],
+    "origin": "existing_pack"
+  },
+  "103976938026ec68": {
+    "forms": [
+      "theme2exsel: ostukorvi, kassaja ja konto lehed on ostjatele suletud (\"Ostukorv pole saadaval kuni hinna konfigureerimiseni\"). Lülitage sisse WooCommerce > Seaded > Üldine > \"Luba maksumäärad ja arvutused\"."
+    ],
+    "origin": "existing_pack"
+  },
+  "d6114a3b8af2d93c": {
+    "forms": [
+      "Hinnakiri"
+    ],
+    "origin": "existing_pack"
+  },
+  "65738f476a9e8237": {
+    "forms": [
+      "Sellel lehel pole hinda: äritingimused on kliendi kaupa. Pakutav hind ei sisalda käibemaksu ja käibemaks lisatakse meie käibemaksuarvele."
+    ],
+    "origin": "existing_pack"
+  },
+  "90c8499b67f6485e": {
+    "forms": [
+      "Tingimused 9.3"
+    ],
+    "origin": "existing_pack"
+  },
+  "a8d91131f648a1b5": {
+    "forms": [
+      "Kogus"
+    ],
+    "origin": "existing_pack"
+  },
+  "1d22c40d77bac991": {
+    "forms": [
+      "Dropshippingi leht"
+    ],
+    "origin": "existing_pack"
+  },
+  "4d98195ada48db71": {
+    "forms": [
+      "Teie aadressile või otse teie lõppkliendile. Leping jõustub, kui saadame saatmise kinnituse – või, kui kaubad saadetakse otse teie kliendile, broneeringu kinnituse."
+    ],
+    "origin": "existing_pack"
+  },
+  "525aaee1da14f800": {
+    "forms": [
+      "Tingimused 5.4, 5.5 ja 6.1"
+    ],
+    "origin": "existing_pack"
+  },
+  "5ee16c2e42df5fb1": {
+    "forms": [
+      "Taotlege tagastust 14 päeva jooksul pärast kohaletoimetamist, e-posti teel, viidates arvenumbrile. Autoriseeritud riistvara tagastused peavad olema kasutamata ja täielikud avamata originaalpakendis, tagastatavad teie kulul 28 tööpäeva jooksul pärast autoriseerimist."
+    ],
+    "origin": "existing_pack"
+  },
+  "083600097c9f5f69": {
+    "forms": [
+      "Kogu saidi valikud. Vaiked väärtused on sertifitseeritud theme2exsel väärtused."
+    ],
+    "origin": "existing_pack"
+  },
+  "8e64f0179e97350b": {
+    "forms": [
+      "Tühistamine"
+    ],
+    "origin": "existing_pack"
+  },
+  "8cdd028a9fce5efc": {
+    "forms": [
+      "Väljas (vaikimisi): iga kataloogi ja tooteleht ütleb \"Hinnapäring\" ja pakub pakkumisloendit. Sees: hinna kujundus sihtkoha jaoks (KM-ta, eraldi KM-ga Ühendkuningriigi ja Hollandi jaoks, üks koguhind mujal, USA müügimaks Ameerika Ühendriikide jaoks), lisamise vorm ostukorvi ja toote struktureeritud andmed pakkumisega. Vajab WooCommerce maksuarvutuse lubamist ja sihtkoha hinna esitlust; muidu jääb see välja."
+    ],
+    "origin": "existing_pack"
+  },
+  "2375264ed8f73fa4": {
+    "forms": [
+      "Levinud küsimused"
+    ],
+    "origin": "existing_pack"
+  },
+  "b4416c4dc461519d": {
+    "forms": [
+      "Esitage küsimus selle lehe kohta"
+    ],
+    "origin": "existing_pack"
+  },
+  "63656fe48a33c9f5": {
+    "forms": [
+      "Küsige"
+    ],
+    "origin": "existing_pack"
+  },
+  "93bf4ca2b18471ac": {
+    "forms": [
+      "Te küsisite"
+    ],
+    "origin": "existing_pack"
+  },
+  "e805a3ccc1fb1fe9": {
+    "forms": [
+      "Automaatne vastus sellelt lehelt"
+    ],
+    "origin": "existing_pack"
+  },
+  "5a85d8fd342d776d": {
+    "forms": [
+      "Automaatne vastus meie avaldatud tingimustest"
+    ],
+    "origin": "existing_pack"
+  },
+  "b6ac140993f64ade": {
+    "forms": [
+      "Automaatne vastus"
+    ],
+    "origin": "existing_pack"
+  },
+  "f2b59787e5adaa85": {
+    "forms": [
+      "Sobivad osakonnad sellel lehel:"
+    ],
+    "origin": "existing_pack"
+  },
+  "586ad14856967467": {
+    "forms": [
+      "Sellel lehel pole midagi, mis vastaks sellele."
+    ],
+    "origin": "existing_pack"
+  },
+  "1c981ff1a1853f9f": {
+    "forms": [
+      "Otsige seda kogu kataloogist"
+    ],
+    "origin": "existing_pack"
+  },
+  "2e167081eb5b95ae": {
+    "forms": [
+      "Kas see polnud see, mida vajasite? Küsige inimeselt"
+    ],
+    "origin": "existing_pack"
+  },
+  "484548b35fc667e8": {
+    "forms": [
+      "Ma ei saa sellele vastata sellel lehel või meie tingimustest ja ma ei arva. Inimene saab: saatke meile küsimus ja me vastame."
+    ],
+    "origin": "existing_pack"
+  },
+  "6627714914ba179c": {
+    "forms": [
+      "Saatke oma küsimus inimesele"
+    ],
+    "origin": "existing_pack"
+  },
+  "988bb3c889e3e434": {
+    "forms": [
+      "See on salvestatud ainult selles brauseris."
+    ],
+    "origin": "existing_pack"
+  },
+  "455a31a879a706c5": {
+    "forms": [
+      "Küsige selle asemel inimeselt"
+    ],
+    "origin": "existing_pack"
+  },
+  "207ffa9573aa15f0": {
+    "forms": [
+      "%s toodet hulgimüüjatele"
+    ],
+    "origin": "existing_pack"
+  },
+  "5031b1390bb93b25": {
+    "forms": [
+      "Riigi koodiga, näiteks NL123456789B01."
+    ],
+    "origin": "existing_pack"
+  },
+  "2676e5f73de48ef6": {
+    "forms": [
+      "Seda käibemaksunumbrit ei olnud võimalik kinnitada ELi käibemaksuregistris (VIES). Kontrollige seda või jätke väli tühjaks ja me võtame teiega ühendust."
+    ],
+    "origin": "existing_pack"
+  },
+  "9bdf60dde37d804d": {
+    "forms": [
+      "Kasutage ainult tähti, numbreid, tühikuid, punkte, kriipse ja kaldkriipse, kuni 35 tähemärki."
+    ],
+    "origin": "existing_pack"
+  },
+  "28a4168933a97fce": {
+    "forms": [
+      "Ühendkuningriik"
+    ],
+    "origin": "existing_pack"
+  },
+  "6482177de4c4e69e": {
+    "forms": [
+      "Leht ei leitud"
+    ],
+    "origin": "existing_pack"
+  },
+  "85552995b9019a2a": {
+    "forms": [
+      "See aadress ei viita selle poe lehele. Otsige kataloogist, alustage osakonnast või võtke ühendust klienditeenindusega."
+    ],
+    "origin": "existing_pack"
+  },
+  "60c8d18dc0ed3685": {
+    "forms": [
+      "See aadress ei viita selle poe lehele. Otsige kataloogist või alustage osakonnast."
+    ],
+    "origin": "existing_pack"
+  },
+  "1466c8d301ff485a": {
+    "forms": [
+      "Leidke see, mida otsisite"
+    ],
+    "origin": "existing_pack"
+  },
+  "127016a964515e16": {
+    "forms": [
+      "Otsige kataloogist"
+    ],
+    "origin": "existing_pack"
+  },
+  "7d3bf7fff5a8b8fc": {
+    "forms": [
+      "Suurimad osakonnad toodete arvu järgi"
+    ],
+    "origin": "existing_pack"
+  },
+  "7c46ae627fcf7223": {
+    "forms": [
+      "Küsimus veebisaidilt"
+    ],
+    "origin": "existing_pack"
+  },
+  "439aac70363945d2": {
+    "forms": [
+      "Küsige isikult"
+    ],
+    "origin": "existing_pack"
+  },
+  "f1b4af0ad10468ad": {
+    "forms": [
+      "Öelge meile, mida vajate; klienditeenindaja vastab."
+    ],
+    "origin": "existing_pack"
+  },
+  "7fb277602567a89d": {
+    "forms": [
+      "Ostke kaubamärgi järgi"
+    ],
+    "origin": "existing_pack"
+  },
+  "a97bd1ebbc2dd56f": {
+    "forms": [
+      "Vaadake kõiki osakondi"
+    ],
+    "origin": "existing_pack"
+  },
+  "c22ddfd34915c0d5": {
+    "forms": [
+      "Ostke osakonna järgi"
+    ],
+    "origin": "existing_pack"
+  },
+  "f52255522fb386d0": {
+    "forms": [
+      "Hüppa põhisisusse"
+    ],
+    "origin": "existing_pack"
+  },
+  "283ef3c90bc3855d": {
+    "forms": [
+      "Garantii"
+    ],
+    "origin": "existing_pack"
+  },
+  "0d6dd4f37dec1cc5": {
+    "forms": [
+      "Allikas: %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "148607b73fb89b63": {
+    "forms": [
+      "meie kontaktleht"
+    ],
+    "origin": "existing_pack"
+  },
+  "aa7dfd8ee9df710e": {
+    "forms": [
+      "Abi %s-lt — automatiseeritud"
+    ],
+    "origin": "existing_pack"
+  },
+  "e8c96716a5373b47": {
+    "forms": [
+      "See on automatiseeritud abiline; see vastab sellel lehel ja meie avaldatud tingimustest. Klienditeenindaja vastab kõigele, mida see ei suuda:"
+    ],
+    "origin": "existing_pack"
+  },
+  "e5cf4ed5b1946e40": {
+    "forms": [
+      "Abi"
+    ],
+    "origin": "existing_pack"
+  },
+  "01c704397f007197": {
+    "forms": [
+      "Sulge abi"
+    ],
+    "origin": "existing_pack"
+  },
+  "70fdb2a5c192080a": {
+    "forms": [
+      "Eemaldatud %s."
+    ],
+    "origin": "existing_pack"
+  },
+  "9897fb36a83d0385": {
+    "forms": [
+      "Jäänud %d eset."
+    ],
+    "origin": "existing_pack"
+  },
+  "47cda6c913f37917": {
+    "forms": [
+      "%1$s kogus on seatud väärtusele %2$d."
+    ],
+    "origin": "existing_pack"
+  },
+  "3b823bca83751d64": {
+    "forms": [
+      "Eemalda"
+    ],
+    "origin": "existing_pack"
+  },
+  "611e54807c2d8ddf": {
+    "forms": [
+      "%s kogus"
+    ],
+    "origin": "existing_pack"
+  },
+  "13c772db870d6b7a": {
+    "forms": [
+      "Lehe %1$d laadimine %2$d-st..."
+    ],
+    "origin": "existing_pack"
+  },
+  "5d2f3f5c98d7e015": {
+    "forms": [
+      "Lehe %1$d kuvamine %2$d-st."
+    ],
+    "origin": "existing_pack"
+  },
+  "872086fdcb8beca5": {
+    "forms": [
+      "Järgmist lehte ei õnnestunud laadida. Kasutage nuppu või lehelingid allpool."
+    ],
+    "origin": "existing_pack"
+  },
+  "cea2b1e3fb0d571f": {
+    "forms": [
+      "Olete jõudnud nimekirja lõppu."
+    ],
+    "origin": "existing_pack"
+  },
+  "830d178db5bf2414": {
+    "forms": [
+      "%1$d-st %2$d-st laaditud tulemust vastab teie filtritele."
+    ],
+    "origin": "existing_pack"
+  },
+  "dd5d29b173dbd905": {
+    "forms": [
+      "%1$d-st %2$d-st rida vastab"
+    ],
+    "origin": "existing_pack"
+  },
+  "e87d34f4570255f3": {
+    "forms": [
+      "Sellel lehel %d vastust"
+    ],
+    "origin": "existing_pack"
+  },
+  "e9a4d9a91824daba": {
+    "forms": [
+      "Viide kopeeritud."
+    ],
+    "origin": "existing_pack"
+  },
+  "8f9f14859620df8e": {
+    "forms": [
+      "Viide valitud – vajutage Ctrl+C (Macis Cmd+C), et see kopeerida."
+    ],
+    "origin": "existing_pack"
+  },
+  "e793931199386edc": {
+    "forms": [
+      "Sellel lehel pole vastuseid. Lähimad faktid, mida me omame, on allpool – saatke meile küsimus ja me vastame sellele."
+    ],
+    "origin": "existing_pack"
+  },
+  "90168683916886b4": {
+    "forms": [
+      "Sellel lehel pole vastuseid. Lähimad faktid, mida me omame, on allpool."
+    ],
+    "origin": "existing_pack"
+  },
+  "7015c58784ddbc02": {
+    "forms": [
+      "Sellel lehel pole vastuseid – saatke see meile allpool ja me vastame."
+    ],
+    "origin": "existing_pack"
+  },
+  "170c4f4738025da2": {
+    "forms": [
+      "Sellel lehel pole vastuseid."
+    ],
+    "origin": "existing_pack"
+  },
+  "2f25ec491f3805e4": {
+    "forms": [
+      "Peata slaidiesitlus"
+    ],
+    "origin": "existing_pack"
+  },
+  "218616dbc97cb77c": {
+    "forms": [
+      "Kontaktileht (inimlik tee küsimustele, kui päringu e-posti pole; puudub = puudub automatiseeritud abi ilma e-posti aadressita)."
+    ],
+    "origin": "existing_pack"
+  },
+  "97f62fac151a22c5": {
+    "forms": [
+      "Kohaletoimetamise silt (päis)."
+    ],
+    "origin": "existing_pack"
+  },
+  "c648c7253d4074a0": {
+    "forms": [
+      "Keelpillid (jalaosa, komadega eraldatud)."
+    ],
+    "origin": "existing_pack"
+  },
+  "ebccb6ae55f3cdd8": {
+    "forms": [
+      "Automatiseeritud abiteenuse lõpp-punkt (sama päritoluga tee, tühi = vastused ainult lehelt)."
+    ],
+    "origin": "existing_pack"
+  },
+  "b0ff080cd4cded49": {
+    "forms": [
+      "Tingimused 6."
+    ],
+    "origin": "existing_pack"
+  },
+  "644b76ef489eef93": {
+    "forms": [
+      "Äritingimused (üheksa rida)."
+    ],
+    "origin": "existing_pack"
+  },
+  "30a9151fadf19905": {
+    "forms": [
+      "Näidatud jalaosas, ostukastis, äliküsimuste sagedasti esitatavates küsimustes ja automatiseeritud abis. Korrake ainult oma avaldatud tingimusi; viidake klauslit."
+    ],
+    "origin": "existing_pack"
+  },
+  "9d94400ff06d816c": {
+    "forms": [
+      "Tingimus %1$d: %2$s."
+    ],
+    "origin": "existing_pack"
+  },
+  "3f9b0b2916dd93d0": {
+    "forms": [
+      "Kodulehe kangelase plaatid (kuus)."
+    ],
+    "origin": "existing_pack"
+  },
+  "db3e5ba069f31677": {
+    "forms": [
+      "Jätke väli tühjaks, et kasutada vaikimisi: kuus suurimat tootekategooriat, millel on pildikäsikiri, nende esemete arv, lingid ja toote fotod."
+    ],
+    "origin": "existing_pack"
+  },
+  "32e6343f0646e77f": {
+    "forms": [
+      "Edasimüüdud kaubad."
+    ],
+    "origin": "existing_pack"
+  },
+  "df9ecc7aa0d0cdac": {
+    "forms": [
+      "Plaat %d pealkiri."
+    ],
+    "origin": "existing_pack"
+  },
+  "31359081278b091d": {
+    "forms": [
+      "Plaat %d rida."
+    ],
+    "origin": "existing_pack"
+  },
+  "5b511ae75bb5694f": {
+    "forms": [
+      "Plaadi %d põhjavärv."
+    ],
+    "origin": "existing_pack"
+  },
+  "bf35f3514778bb7e": {
+    "forms": [
+      "Plaadi %d link."
+    ],
+    "origin": "existing_pack"
+  },
+  "0a379f42f7d629f7": {
+    "forms": [
+      "Tingimused 12."
+    ],
+    "origin": "existing_pack"
+  },
+  "034931520765bef3": {
+    "forms": [
+      "Plaadi %1$d pilt %2$d."
+    ],
+    "origin": "existing_pack"
+  },
+  "9f0aef70648ef8df": {
+    "forms": [
+      "Kodulehe vastuskaart."
+    ],
+    "origin": "existing_pack"
+  },
+  "85bbbd18dcc5c15c": {
+    "forms": [
+      "Pealkiri."
+    ],
+    "origin": "existing_pack"
+  },
+  "9c34d61dd383f4ab": {
+    "forms": [
+      "Pealkiri (H1; tühi = saidi nimi ja tunnuslause)"
+    ],
+    "origin": "existing_pack"
+  },
+  "bad52f63886cb78c": {
+    "forms": [
+      "Vastuse lõik (tühi = ehitatud teie suurimatest osakondadest)"
+    ],
+    "origin": "existing_pack"
+  },
+  "9f36f4a96abbcdae": {
+    "forms": [
+      "Uute toodete pikkus (4 kuni 24)"
+    ],
+    "origin": "existing_pack"
+  },
+  "104e7308810e4493": {
+    "forms": [
+      "Jala veerud"
+    ],
+    "origin": "existing_pack"
+  },
+  "5b92bb49c788f1be": {
+    "forms": [
+      "Iga veerg näitab menüüd, mis on määratud Jala veerule N; kui menüüd pole, loetleb see poe lehed, mis on olemas (pood, konto, ostukorv, privaatsuspoliitika, tingimused)."
+    ],
+    "origin": "existing_pack"
+  },
+  "7bc87553841da549": {
+    "forms": [
+      "Kahjustus"
+    ],
+    "origin": "existing_pack"
+  },
+  "7ba87a39211bb777": {
+    "forms": [
+      "Veergu %d pealkiri"
+    ],
+    "origin": "existing_pack"
+  },
+  "4ad407b33ab32fcc": {
+    "forms": [
+      "Teatage defektsetest, kahjustatud või valedest toodetest 3 tööpäeva jooksul pärast kättesaamist."
+    ],
+    "origin": "existing_pack"
+  },
+  "a0e2246ae99e43f8": {
+    "forms": [
+      "Me määrame teile kõik garantiid või garantiitingimused, mida me tootja vastu omame. See annab üle meie õigused; see ei lisa neid."
+    ],
+    "origin": "existing_pack"
+  },
+  "bef2541215e71221": {
+    "forms": [
+      "Tingimused 10.1"
+    ],
+    "origin": "existing_pack"
+  },
+  "d80ed4cd9a04fb71": {
+    "forms": [
+      "Peate registreerima konto ja läbima meie krediidikontrolli enne tellimuse esitamist; krediidikonto taotlust saab esitada ja see võib olla tagasi lükatud."
+    ],
+    "origin": "existing_pack"
+  },
+  "a82e390ea168a8d9": {
+    "forms": [
+      "Tingimused 4.1 ja 9.8"
+    ],
+    "origin": "existing_pack"
+  },
+  "8a4eb04d06a85932": {
+    "forms": [
+      "Sinine (valge tekst)"
+    ],
+    "origin": "existing_pack"
+  },
+  "408823b97df15bc9": {
+    "forms": [
+      "Oranž (tindi tekst)"
+    ],
+    "origin": "existing_pack"
+  },
+  "04cc9e6e43c790d7": {
+    "forms": [
+      "Lilla (valge tekst)"
+    ],
+    "origin": "existing_pack"
+  },
+  "ddd9686976ff492f": {
+    "forms": [
+      "Lilla (tindi tekst)"
+    ],
+    "origin": "existing_pack"
+  },
+  "012575f8a4974e6c": {
+    "forms": [
+      "Laimi (tindi tekst)"
+    ],
+    "origin": "existing_pack"
+  },
+  "1f293f46d9fbc0cf": {
+    "forms": [
+      "Tind (valge tekst)"
+    ],
+    "origin": "existing_pack"
+  },
+  "9c49e1d0e5c6b89a": {
+    "forms": [
+      "pluss käibemaks"
+    ],
+    "origin": "existing_pack"
+  },
+  "1e1b754ee80d8a48": {
+    "forms": [
+      "Seda brauseris ei õnnestunud salvestada (salvestus blokeeritud). Kasutage selle asemel valikut \"Esita küsimus\"."
+    ],
+    "origin": "existing_pack"
+  },
+  "41914b21d49a1635": {
+    "forms": [
+      "Hiljuti lisatud tooted, uusimad esimesena. Iga toote hind on küsitud."
+    ],
+    "origin": "existing_pack"
+  },
+  "84e7e3f5b2132dd5": {
+    "forms": [
+      "Kerige vasakule."
+    ],
+    "origin": "existing_pack"
+  },
+  "e734b556640db014": {
+    "forms": [
+      "Kerige paremale."
+    ],
+    "origin": "existing_pack"
+  },
+  "06b54c6341cbcab1": {
+    "forms": [
+      "Äriklient."
+    ],
+    "origin": "existing_pack"
+  },
+  "7c58d89ab318560e": {
+    "forms": [
+      "Logige sisse, et näha oma salvestatud pakkumisi, tellimusi ja äritingimusi."
+    ],
+    "origin": "existing_pack"
+  },
+  "186a460939f102ca": {
+    "forms": [
+      "Logige sisse."
+    ],
+    "origin": "existing_pack"
+  },
+  "9a5b71c882f5e270": {
+    "forms": [
+      "Uus klient?"
+    ],
+    "origin": "existing_pack"
+  },
+  "8f604f1e5b4e7e0b": {
+    "forms": [
+      "Avage äriklient."
+    ],
+    "origin": "existing_pack"
+  },
+  "55f2c187407e8c44": {
+    "forms": [
+      "Osta kohe."
+    ],
+    "origin": "existing_pack"
+  },
+  "915053aed3597448": {
+    "forms": [
+      "%1$d / %2$d: %3$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "b1353b4c614a2018": {
+    "forms": [
+      "slaiid"
+    ],
+    "origin": "existing_pack"
+  },
+  "3ca9f8b653e9c371": {
+    "forms": [
+      "karussell"
+    ],
+    "origin": "existing_pack"
+  },
+  "cf9483c24c14efce": {
+    "forms": [
+      "Esiletoodud osakonnad"
+    ],
+    "origin": "existing_pack"
+  },
+  "f1cb30a2dea59708": {
+    "forms": [
+      "Valige slaiid"
+    ],
+    "origin": "existing_pack"
+  },
+  "6ea69d845316fdaa": {
+    "forms": [
+      "Eelmine slaiid"
+    ],
+    "origin": "existing_pack"
+  },
+  "6fa56d19fd4e0536": {
+    "forms": [
+      "Järgmine slaiid"
+    ],
+    "origin": "existing_pack"
+  },
+  "ed94b1b90b677f5a": {
+    "forms": [
+      "Vaadake rohkem"
+    ],
+    "origin": "existing_pack"
+  },
+  "0068b17ec3220ef0": {
+    "forms": [
+      "%s eset"
+    ],
+    "origin": "existing_pack"
+  },
+  "4d34d21f2a80d635": {
+    "forms": [
+      "%s-s"
+    ],
+    "origin": "existing_pack"
+  },
+  "7fbf318104be3aa4": {
+    "forms": [
+      "koguhind"
+    ],
+    "origin": "existing_pack"
+  },
+  "7669a8ed4d0d51a7": {
+    "forms": [
+      "%s käibemaksuta"
+    ],
+    "origin": "existing_pack"
+  },
+  "4dcabb4c813f5cce": {
+    "forms": [
+      "Käibemaks %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "c1931b676ca38cdd": {
+    "forms": [
+      "Koguhind koos käibemaksuga %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "a8e7bd5dc2ce1eef": {
+    "forms": [
+      "Käibemaks %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "b69f0160c4eee538": {
+    "forms": [
+      "Kogu %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "db5b2b39965cf5c9": {
+    "forms": [
+      "Ostja kulul: käibemaks arvestab ostja."
+    ],
+    "origin": "existing_pack"
+  },
+  "5b294244a17331fe": {
+    "forms": [
+      "Hinnad on näidatud käibemaksuta, käibemaksu summa on eraldi loetletud."
+    ],
+    "origin": "existing_pack"
+  },
+  "613c440082da908f": {
+    "forms": [
+      "Iga näidatud hind on koguhind."
+    ],
+    "origin": "existing_pack"
+  },
+  "88162b38c0a845fb": {
+    "forms": [
+      "Hinnad ei sisalda kohaldatavat käibemaksu, mis näidatakse enne maksmist."
+    ],
+    "origin": "existing_pack"
+  },
+  "ae5e6667fe773cc2": {
+    "forms": [
+      "Kaal"
+    ],
+    "origin": "existing_pack"
+  },
+  "14aa1980e1102191": {
+    "forms": [
+      "Mõõtmed"
+    ],
+    "origin": "existing_pack"
+  },
+  "5d731f18c4ac2452": {
+    "forms": [
+      "Toote detailid"
+    ],
+    "origin": "existing_pack"
+  },
+  "a5e8306c834b3da5": {
+    "forms": [
+      "Kas pole vastust siin? Saatke meile küsimus koos toote viitenumbriga ja me vastame sellele teie pakkumisega."
+    ],
+    "origin": "existing_pack"
+  },
+  "be879cef805fde4c": {
+    "forms": [
+      "Saada see küsimus e-posti teel"
+    ],
+    "origin": "existing_pack"
+  },
+  "1666f7aba1925da7": {
+    "forms": [
+      "Küsi isikut meie kontaktlehel – maini oma sõnumis toote viitenumbrit %s."
+    ],
+    "origin": "existing_pack"
+  },
+  "95db262a8684618b": {
+    "forms": [
+      "Kopeeri viide"
+    ],
+    "origin": "existing_pack"
+  },
+  "e81ec1e56ec06007": {
+    "forms": [
+      "Päring: %1$s (%2$s)"
+    ],
+    "origin": "existing_pack"
+  },
+  "f39a010e6f06e0e2": {
+    "forms": [
+      "Küsige selle toote kohta"
+    ],
+    "origin": "existing_pack"
+  },
+  "64ec3ba00d0fd490": {
+    "forms": [
+      "Laos"
+    ],
+    "origin": "existing_pack"
+  },
+  "0f439dd0d0b34f5d": {
+    "forms": [
+      "Alusta slaidiesitlust"
+    ],
+    "origin": "existing_pack"
+  },
+  "3e63d36d3864769b": {
+    "forms": [
+      "Kogus %d"
+    ],
+    "origin": "existing_pack"
+  },
+  "8ff412c7b176afad": {
+    "forms": [
+      "Kogus peab olema täisarv vahemikus 1 kuni 999."
+    ],
+    "origin": "existing_pack"
+  },
+  "00fd69cfc459f538": {
+    "forms": [
+      "Kuidas hulgimüük toimib"
+    ],
+    "origin": "existing_pack"
+  },
+  "15d2f617c7eaf031": {
+    "forms": [
+      "Uued tooted"
+    ],
+    "origin": "existing_pack"
+  },
+  "e720e2425c96f393": {
+    "forms": [
+      "Vaadake kõiki uusi tooteid"
+    ],
+    "origin": "existing_pack"
+  },
+  "69aa1473de65006f": {
+    "forms": [
+      "%1$s eset %2$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "02cfee03c68270c3": {
+    "forms": [
+      "ja"
+    ],
+    "origin": "existing_pack"
+  },
+  "325d761ae02db88d": {
+    "forms": [
+      "Hinnad käibemaksuta; käibemaks lisandub eraldi kassas. Lisage ostukorvi või koostage pakkumisloend ja me vastame teile hulgitingimustega."
+    ],
+    "origin": "existing_pack"
+  },
+  "81dde6784fee22f4": {
+    "forms": [
+      "Hind päringul, üksikud ühikud on teretulnud: koostage pakkumisloend ja me vastame teile hulgihindadega."
+    ],
+    "origin": "existing_pack"
+  },
+  "a2f456658f5931e9": {
+    "forms": [
+      "%1$s tarnib Ühendkuningriigi hulgimüüjaid: %2$s. %3$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "17d7c25799a1adb3": {
+    "forms": [
+      "Sirvige %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "301366e7582442c1": {
+    "forms": [
+      "Kuidas saame teid aidata?"
+    ],
+    "origin": "existing_pack"
+  },
+  "52b8fbad86ed629c": {
+    "forms": [
+      "Vastused tulevad meie avaldatud tingimustest; isik vastab kõigele muule."
+    ],
+    "origin": "existing_pack"
+  },
+  "a7be3ac20e5af8d7": {
+    "forms": [
+      "Vastused tulevad meie avaldatud tingimustest."
+    ],
+    "origin": "existing_pack"
+  },
+  "afbbac97f1dccd7c": {
+    "forms": [
+      "Leht:"
+    ],
+    "origin": "existing_pack"
+  },
+  "50027feed801f1d7": {
+    "forms": [
+      "Näita slaidi %1$d %2$d-st: %3$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "95cd886e7482450e": {
+    "forms": [
+      "Hind päringul"
+    ],
+    "origin": "existing_pack"
+  },
+  "1ce5200afd6e5e17": {
+    "forms": [
+      "Hiljuti lisatud tooted, uusimad esimesena."
+    ],
+    "origin": "existing_pack"
+  },
+  "7408577c907a8793": {
+    "forms": [
+      "Saadavus on päringu alusel."
+    ],
+    "origin": "existing_pack"
+  },
+  "27f556ec3e8c9ea3": {
+    "forms": [
+      "Saadavus: kinnitatud pakkumisel."
+    ],
+    "origin": "existing_pack"
+  },
+  "08c23f181f982441": {
+    "forms": [
+      "Miinimumtellimus: %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "dc715e4d9b735f8c": {
+    "forms": [
+      "Esitage küsimus."
+    ],
+    "origin": "existing_pack"
+  },
+  "3f166ed77fbd241e": {
+    "forms": [
+      "Päringu viitenumber: %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "2d414de829a01adc": {
+    "forms": [
+      "Ühendkuningriigi ettevõtte tarnija."
+    ],
+    "origin": "existing_pack"
+  },
+  "5d27f3e8a9487a01": {
+    "forms": [
+      "Tootja poolt esitatud spetsifikatsioonid."
+    ],
+    "origin": "existing_pack"
+  },
+  "444a77ce2d4c382c": {
+    "forms": [
+      "Ostmine ettevõttena."
+    ],
+    "origin": "existing_pack"
+  },
+  "dc1d729f753951b7": {
+    "forms": [
+      "Kiiretoimingud."
+    ],
+    "origin": "existing_pack"
+  },
+  "6fda51a1f9625430": {
+    "forms": [
+      "Lisa pakkumisloendisse."
+    ],
+    "origin": "existing_pack"
+  },
+  "852a058ef453d31d": {
+    "forms": [
+      "Täissuuruses toote foto."
+    ],
+    "origin": "existing_pack"
+  },
+  "3445f4690e9b43b3": {
+    "forms": [
+      "Sulge."
+    ],
+    "origin": "existing_pack"
+  },
+  "5a76f06319c690b9": {
+    "forms": [
+      "Eelmine foto."
+    ],
+    "origin": "existing_pack"
+  },
+  "90af490d5dcade21": {
+    "forms": [
+      "Järgmine foto."
+    ],
+    "origin": "existing_pack"
+  },
+  "b2eed3cddfe38951": {
+    "forms": [
+      "%1$s, foto %2$d %3$d-st."
+    ],
+    "origin": "existing_pack"
+  },
+  "a08255e3f120c6cb": {
+    "forms": [
+      "Kuva: %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "0f4573d103507ed7": {
+    "forms": [
+      "Toote fotod."
+    ],
+    "origin": "existing_pack"
+  },
+  "72a87bdbf89fdbb9": {
+    "forms": [
+      "Suumi: avage täissuuruses foto."
+    ],
+    "origin": "existing_pack"
+  },
+  "d8fd86e47dd71be2": {
+    "forms": [
+      "Suumi."
+    ],
+    "origin": "existing_pack"
+  },
+  "da9f36f5552d5ad9": {
+    "forms": [
+      "Lisa pakkumisloendisse"
+    ],
+    "origin": "existing_pack"
+  },
+  "a90833fc38cdf8f5": {
+    "forms": [
+      "Selles osakonnas"
+    ],
+    "origin": "existing_pack"
+  },
+  "e4bcbd847955f824": {
+    "forms": [
+      "Avaleht"
+    ],
+    "origin": "existing_pack"
+  },
+  "15b15cfa4dc16214": {
+    "forms": [
+      "Tulemused otsingule \"%s\""
+    ],
+    "origin": "existing_pack"
+  },
+  "93806d0ea809f62a": {
+    "forms": [
+      "Kõik osakonnad"
+    ],
+    "origin": "existing_pack"
+  },
+  "d544fa95b71c4c1c": {
+    "forms": [
+      "Leivapuru"
+    ],
+    "origin": "existing_pack"
+  },
+  "6d2ee1a990bdeb7b": {
+    "forms": [
+      "Kaubamärk"
+    ],
+    "origin": "existing_pack"
+  },
+  "c5f9cda0ff7ad7a1": {
+    "forms": [
+      "EAN"
+    ],
+    "origin": "existing_pack"
+  },
+  "f1a07dd9b5a65c2d": {
+    "forms": [
+      "Saadaval"
+    ],
+    "origin": "existing_pack"
+  },
+  "f16ca176ce6b9b76": {
+    "forms": [
+      "Minimaalne tellimus"
+    ],
+    "origin": "existing_pack"
+  },
+  "8b25e256519deae2": {
+    "forms": [
+      "Hulgihind on kliendi kaupa"
+    ],
+    "origin": "existing_pack"
+  },
+  "858d931ce7a034de": {
+    "forms": [
+      "Lisa ostukorvi"
+    ],
+    "origin": "existing_pack"
+  },
+  "162fe3312f5a137c": {
+    "forms": [
+      "Täielik spetsifikatsioon"
+    ],
+    "origin": "existing_pack"
+  },
+  "474026d2e5576cf8": {
+    "forms": [
+      "Esiletoodud"
+    ],
+    "origin": "existing_pack"
+  },
+  "73aa99a469a84900": {
+    "forms": [
+      "Uusimad esimesena"
+    ],
+    "origin": "existing_pack"
+  },
+  "7af97bc02dbc97b8": {
+    "forms": [
+      "Hind: madalaimast kõrgeimasse"
+    ],
+    "origin": "existing_pack"
+  },
+  "b972a3f86a75d2f7": {
+    "forms": [
+      "Hind: kõrgeimast madalaimani"
+    ],
+    "origin": "existing_pack"
+  },
+  "e95c2a52ae696167": {
+    "forms": [
+      "Asjakohasus"
+    ],
+    "origin": "existing_pack"
+  },
+  "d94376cd3d07b399": {
+    "forms": [
+      "%1$s kohta %2$s %3$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "bec706d1920ecce1": {
+    "forms": [
+      "Sorteeri järgi"
+    ],
+    "origin": "existing_pack"
+  },
+  "0f5b1ce7bb08f9d6": {
+    "forms": [
+      "Pakkumistaotlus: %1$s%2$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "8d837895967e9a19": {
+    "forms": [
+      "Paluge pakkumist"
+    ],
+    "origin": "existing_pack"
+  },
+  "8429e96826b193e9": {
+    "forms": [
+      "%s: spetsifikatsioonid, dokumendid ja äritingimused. Hinnad päringu alusel."
+    ],
+    "origin": "existing_pack"
+  },
+  "bac2090945a9b655": {
+    "forms": [
+      "%1$s saidil %2$s: sirvige osakonna või kaubamärgi kaupa ja koostage pakkumisloend; me vastame teile hulgihindade, saadavuse ja tarneajaga."
+    ],
+    "origin": "existing_pack"
+  },
+  "00ff3a0fc23e8292": {
+    "forms": [
+      "See osakond"
+    ],
+    "origin": "existing_pack"
+  },
+  "7be099185738a896": {
+    "forms": [
+      "Osakonna riba (päise all)"
+    ],
+    "origin": "existing_pack"
+  },
+  "b0dea387c018be13": {
+    "forms": [
+      "Jalaosa veergu 1"
+    ],
+    "origin": "existing_pack"
+  },
+  "d7244f143f9c5e70": {
+    "forms": [
+      "Jalaosa veergu 2"
+    ],
+    "origin": "existing_pack"
+  },
+  "08bba592ac3e454b": {
+    "forms": [
+      "Jalaosa veergu 3"
+    ],
+    "origin": "existing_pack"
+  },
+  "f23125dba13203df": {
+    "forms": [
+      "Jalaosa veergu 4"
+    ],
+    "origin": "existing_pack"
+  },
+  "5c88f1b763f4d5ba": {
+    "forms": [
+      "Tere, %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "946c2ff4c2b65a26": {
+    "forms": [
+      "Tere, logi sisse"
+    ],
+    "origin": "existing_pack"
+  },
+  "04ebaa1b1c7e494b": {
+    "forms": [
+      "Kohaletoimetamine"
+    ],
+    "origin": "existing_pack"
+  },
+  "175e9be1c603c876": {
+    "forms": [
+      "Konto ja loendid"
+    ],
+    "origin": "existing_pack"
+  },
+  "1ecfcb1a05da0a53": {
+    "forms": [
+      "ja tellimused"
+    ],
+    "origin": "existing_pack"
+  },
+  "0cb8346e4c98b3f2": {
+    "forms": [
+      "Teie"
+    ],
+    "origin": "existing_pack"
+  },
+  "37f86a94714b4b06": {
+    "forms": [
+      "Pakkumisloend"
+    ],
+    "origin": "existing_pack"
+  },
+  "f6e1539fb40d9118": {
+    "forms": [
+      "Ostukorv"
+    ],
+    "origin": "existing_pack"
+  },
+  "80d82332fde02e78": {
+    "forms": [
+      "Osakonnad"
+    ],
+    "origin": "existing_pack"
+  },
+  "01f2523fca72b1c8": {
+    "forms": [
+      "Kõik"
+    ],
+    "origin": "existing_pack"
+  },
+  "4e84ba2e9fb4e9f0": {
+    "forms": [
+      "Privaatsuspoliitika"
+    ],
+    "origin": "existing_pack"
+  },
+  "6c011d16def3725f": {
+    "forms": [
+      "Kasutustingimused"
+    ],
+    "origin": "existing_pack"
+  },
+  "f58a016cd4467b6d": {
+    "forms": [
+      "esemed"
+    ],
+    "origin": "existing_pack"
+  },
+  "33e0e2b95495dd31": {
+    "forms": [
+      "Kõige varustatumad osakonnad"
+    ],
+    "origin": "existing_pack"
+  },
+  "4566ef3030ced14b": {
+    "forms": [
+      "Tagasi üles"
+    ],
+    "origin": "existing_pack"
+  },
+  "3161135746d50cac": {
+    "forms": [
+      "Alamtekst"
+    ],
+    "origin": "existing_pack"
+  },
+  "06917a4d5cea07e8": {
+    "forms": [
+      "Midagi pole veel salvestatud. Kasutage nuppu \"Lisa pakkumiseloendisse\" mis tahes toote juures."
+    ],
+    "origin": "existing_pack"
+  },
+  "f82815087a9eac7d": {
+    "forms": [
+      "Saada see pakkumistaotlus e-posti teel"
+    ],
+    "origin": "existing_pack"
+  },
+  "934334b159b6a22e": {
+    "forms": [
+      "Salvestatud ainult selles veebilehitsejas. E-kiri saadetakse %s-le koos teie esemetega loetletud; me vastame teile hulgihindade ja saadavusega."
+    ],
+    "origin": "existing_pack"
+  },
+  "207aeb83ca64ac87": {
+    "forms": [
+      "Salvestatud ainult selles veebilehitsejas."
+    ],
+    "origin": "existing_pack"
+  },
+  "a8448311020e252b": {
+    "forms": [
+      "Täpsusta tulemusi"
+    ],
+    "origin": "existing_pack"
+  },
+  "d379916bb5af6a14": {
+    "forms": [
+      "Osakond"
+    ],
+    "origin": "existing_pack"
+  },
+  "45067f35a854da92": {
+    "forms": [
+      "Saadavus"
+    ],
+    "origin": "existing_pack"
+  },
+  "2a9a192b4e17ec92": {
+    "forms": [
+      "Laos kohe"
+    ],
+    "origin": "existing_pack"
+  },
+  "c3efb9efcd653abb": {
+    "forms": [
+      "Filtrid ahendavad juba sellel lehel laaditud tulemusi; ülaltoodud lingid avavad täielikud osakondade loendid."
+    ],
+    "origin": "existing_pack"
+  },
+  "296c8e0c68f823fd": {
+    "forms": [
+      "see toode"
+    ],
+    "origin": "existing_pack"
+  },
+  "76d7bffcf8017864": {
+    "forms": [
+      "Kuidas saan toote %s hinnakirja?"
+    ],
+    "origin": "existing_pack"
+  },
+  "859aced843584b64": {
+    "forms": [
+      "Kas ma saan tellida ühe ühiku?"
+    ],
+    "origin": "existing_pack"
+  },
+  "4ebc8fcf2ccfebfb": {
+    "forms": [
+      "Kas te saate toimetada otse minu kliendile?"
+    ],
+    "origin": "existing_pack"
+  },
+  "404229397c6c12d6": {
+    "forms": [
+      "Kuidas saan toote tagastada?"
+    ],
+    "origin": "existing_pack"
+  },
+  "6c1b33343bd7e0e7": {
+    "forms": [
+      "Mine"
+    ],
+    "origin": "existing_pack"
+  },
+  "351acbe33a76ecce": {
+    "forms": [
+      "Eelmine"
+    ],
+    "origin": "existing_pack"
+  },
+  "7e4e8da770968702": {
+    "forms": [
+      "Järgmine"
+    ],
+    "origin": "existing_pack"
+  },
+  "b5400087c55aa6cb": {
+    "forms": [
+      "Leht %1$s koguarvust %2$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "57b46a1e87bd909d": {
+    "forms": [
+      "Lehtede jagamine"
+    ],
+    "origin": "existing_pack"
+  },
+  "140a6c089deba3ca": {
+    "forms": [
+      "Laadi rohkem"
+    ],
+    "origin": "existing_pack"
+  },
+  "9bf8514dfc21c026": {
+    "forms": [
+      "tulemused"
+    ],
+    "origin": "existing_pack"
+  },
+  "6e4d9fdf981ab59b": {
+    "forms": [
+      "Leht genereeritud %s."
+    ],
+    "origin": "existing_pack"
+  },
+  "6be9663633d2624f": {
+    "forms": [
+      "Sellel lehel ei näidata hinnanguid ega arvustusi."
+    ],
+    "origin": "existing_pack"
+  },
+  "c06be57752a4e97a": {
+    "forms": [
+      "Andmete päritolu."
+    ],
+    "origin": "existing_pack"
+  },
+  "3bdef46e81cd496b": {
+    "forms": [
+      "Tooteandmed meie kataloogist."
+    ],
+    "origin": "existing_pack"
+  },
+  "e93b8c59b92133ba": {
+    "forms": [
+      "Tooteandmed meie kataloogist, viimati uuendatud %s."
+    ],
+    "origin": "existing_pack"
+  },
+  "dacc18f328aa582a": {
+    "forms": [
+      "Pakkumistaotlus"
+    ],
+    "origin": "existing_pack"
+  },
+  "9c271b119ec0417f": {
+    "forms": [
+      "Automaatne abi"
+    ],
+    "origin": "existing_pack"
+  },
+  "9af5eb680c30f909": {
+    "forms": [
+      "Meist"
+    ],
+    "origin": "existing_pack"
+  },
+  "d53993fa5441906e": {
+    "forms": [
+      "Võta meiega ühendust"
+    ],
+    "origin": "existing_pack"
+  },
+  "61a6c82db60b0917": {
+    "forms": [
+      "Esitage pakkumistaotlus"
+    ],
+    "origin": "existing_pack"
+  },
+  "c9fbe61a5512451d": {
+    "forms": [
+      "Teie tellimused"
+    ],
+    "origin": "existing_pack"
+  },
+  "6f026990bb818cb5": {
+    "forms": [
+      "Teie pakkumiseloend"
+    ],
+    "origin": "existing_pack"
+  },
+  "ff7c782e15338347": {
+    "forms": [
+      "Milline garantii kehtib?"
+    ],
+    "origin": "existing_pack"
+  },
+  "0b2ac7b89ec5a805": {
+    "forms": [
+      "Kas mul on vaja äriklient kontot tellimiseks?"
+    ],
+    "origin": "existing_pack"
+  },
+  "2a68cdfb30ea3b37": {
+    "forms": [
+      "Kellelt te ostate"
+    ],
+    "origin": "existing_pack"
+  },
+  "c0d36c106c8b227d": {
+    "forms": [
+      "Te ostate %1$s. Küsimused: %2$s."
+    ],
+    "origin": "existing_pack"
+  },
+  "4e98bddb0b38463e": {
+    "forms": [
+      "Te ostate %s."
+    ],
+    "origin": "existing_pack"
+  },
+  "f1d999d3fb702dcf": {
+    "forms": [
+      "Käibemaks"
+    ],
+    "origin": "existing_pack"
+  },
+  "b604c2d5cb8c39ce": {
+    "forms": [
+      "Käibemaks on näidatud meie käibemaksuarvel."
+    ],
+    "origin": "existing_pack"
+  },
+  "9cd8c1c6d29c4ff1": {
+    "forms": [
+      "Ostmise juures"
+    ],
+    "origin": "existing_pack"
+  },
+  "2b1b3f1e11377b57": {
+    "forms": [
+      "Sellel lehel ei näidata hindu, kuni hinnakiri on teie sihtkohale konfigureeritud."
+    ],
+    "origin": "existing_pack"
+  },
+  "2d8c074218827208": {
+    "forms": [
+      "Ostukorv on kättesaamatu, kuni hinnakiri on konfigureeritud."
+    ],
+    "origin": "existing_pack"
+  },
+  "9c6e48cc7e0a841f": {
+    "forms": [
+      "Hinnad, käibemaks ja tarne tulevad poest hetkel, mil seda lehte näidatakse."
+    ],
+    "origin": "existing_pack"
+  },
+  "c42ae48b2fc95efb": {
+    "forms": [
+      "Avaldatud"
+    ],
+    "origin": "existing_pack"
+  },
+  "3dc0a320beb95a6f": {
+    "forms": [
+      "Siin pole veel midagi avaldatud."
+    ],
+    "origin": "existing_pack"
+  },
+  "8cd40b541e6b3393": {
+    "forms": [
+      "Sisse logitud %s. Tellimused, aadressid ja kontoandmed on all olevatel vahelehtedel."
+    ],
+    "origin": "existing_pack"
+  },
+  "f24469364b13d98a": {
+    "forms": [
+      "Logige sisse või registreeruge äriklient kontole, et näha teie tellimusi, aadresse ja äritingimusi."
+    ],
+    "origin": "existing_pack"
+  },
+  "9fbc82119b2952ea": {
+    "forms": [
+      "Teie äriklient konto"
+    ],
+    "origin": "existing_pack"
+  },
+  "3211411d7222d73d": {
+    "forms": [
+      "Teie ostukorvis on %d toode.",
+      "Teie ostukorvis on %d toodet."
+    ],
+    "origin": "existing_pack"
+  },
+  "b8276828c5dc91d7": {
+    "forms": [
+      "Hinnad käibemaksuta; käibemaks näidatakse eraldi kassas ning tarne näidatakse siin enne kassat."
+    ],
+    "origin": "existing_pack"
+  },
+  "20293aaa1bcf6253": {
+    "forms": [
+      "Käibemaks arvutatakse kassas ning tarne näidatakse siin enne kassat."
+    ],
+    "origin": "existing_pack"
+  },
+  "1df3a8b65007c733": {
+    "forms": [
+      "Näidatud on koguhinnad ning tarne näidatakse siin enne kassat."
+    ],
+    "origin": "existing_pack"
+  },
+  "07e6af78eaf0a3f7": {
+    "forms": [
+      "Tarne näidatakse siin enne kassat."
+    ],
+    "origin": "existing_pack"
+  },
+  "9d15bf2337b29074": {
+    "forms": [
+      "Teie ostukorv on tühi. Lisage tooteid mis tahes osakonnast või koostage pakkumisloend."
+    ],
+    "origin": "existing_pack"
+  },
+  "c17cc78837a75da2": {
+    "forms": [
+      "Pakkumistaotlus ostukorvi jaoks (%d toode)",
+      "Pakkumistaotlus ostukorvi jaoks (%d toodet)"
+    ],
+    "origin": "existing_pack"
+  },
+  "8c1a913303108960": {
+    "forms": [
+      "Esitage pakkumistaotlus sellele ostukorvile"
+    ],
+    "origin": "existing_pack"
+  },
+  "19c181c93853eca7": {
+    "forms": [
+      "Vastame e-posti teel hulgihindade, saadavuse ja tarneajaga."
+    ],
+    "origin": "existing_pack"
+  },
+  "a13068b797ee8940": {
+    "forms": [
+      "Teie ostukorv"
+    ],
+    "origin": "existing_pack"
+  },
+  "8ac392072faca1cb": {
+    "forms": [
+      "Teie andmed, tarne ja makse ühel lehel. Hinnad käibemaksuta; käibemaks näidatakse eraldi kassas ning tellimuse kogusumma sisaldab tarnet."
+    ],
+    "origin": "existing_pack"
+  },
+  "14242103aaba6a7f": {
+    "forms": [
+      "Teie andmed, tarne ja makse ühel lehel. Käibemaks arvutatakse kassas ning tellimuse kogusumma sisaldab tarnet."
+    ],
+    "origin": "existing_pack"
+  },
+  "639039e6df4ae979": {
+    "forms": [
+      "Teie andmed, tarne ja makse ühel lehel. Näidatud on koguhinnad ning tellimuse kogusumma sisaldab tarnet."
+    ],
+    "origin": "existing_pack"
+  },
+  "9c5afeed2fa1aa2e": {
+    "forms": [
+      "Teie andmed, tarne ja makse ühel lehel. Tellimuse kogusumma sisaldab tarnet."
+    ],
+    "origin": "existing_pack"
+  },
+  "724e8b02e8aaef5c": {
+    "forms": [
+      "Kassa"
+    ],
+    "origin": "existing_pack"
+  },
+  "5c0e00b52ebf4c3e": {
+    "forms": [
+      "Leht"
+    ],
+    "origin": "existing_pack"
+  },
+  "890c7d4597fafe2a": {
+    "forms": [
+      "%s-i tulemused"
+    ],
+    "origin": "existing_pack"
+  },
+  "590de92c6d6e32d0": {
+    "forms": [
+      "Ei leitud?"
+    ],
+    "origin": "existing_pack"
+  },
+  "92760df8f7ed1ecd": {
+    "forms": [
+      "Piirake neid tulemeid, sirvige osakonda või küsige inimestelt."
+    ],
+    "origin": "existing_pack"
+  },
+  "03ad7e25c75d3798": {
+    "forms": [
+      "Piirake neid tulemusi või sirvige osakonda."
+    ],
+    "origin": "existing_pack"
+  },
+  "bfda690802568247": {
+    "forms": [
+      "Täpsusta nende tulemuste piires."
+    ],
+    "origin": "existing_pack"
+  },
+  "bc019c7a62fa82da": {
+    "forms": [
+      "Lisage sõnu nende tulemuste piiramiseks."
+    ],
+    "origin": "existing_pack"
+  },
+  "1a9057677b13822e": {
+    "forms": [
+      "Täpsusta."
+    ],
+    "origin": "existing_pack"
+  },
+  "818127d7a9e90471": {
+    "forms": [
+      "Sirvige osakonda."
+    ],
+    "origin": "existing_pack"
+  },
+  "5e7b7452ae3cc57d": {
+    "forms": [
+      "Sirvige kõiki %s."
+    ],
+    "origin": "existing_pack"
+  },
+  "067eb1cfb513db7f": {
+    "forms": [
+      "Otsisin \"%s\" ja vajan abi õige toote leidmisel."
+    ],
+    "origin": "existing_pack"
+  },
+  "157ec9f879d3e0db": {
+    "forms": [
+      "Küsige meilt \"%s\" kohta."
+    ],
+    "origin": "existing_pack"
+  },
+  "c5f0867433bb2c5b": {
+    "forms": [
+      "Küsige automatiseeritud abiliselt."
+    ],
+    "origin": "existing_pack"
+  },
+  "f240a533cf662030": {
+    "forms": [
+      "Ükski toode ei vasta \"%1$s\" kohta saidil %2$s. Proovige erinevaid sõnu või allpool olevat osakonda või küsige isikult: me vastame."
+    ],
+    "origin": "existing_pack"
+  },
+  "45a96462a0a6a34b": {
+    "forms": [
+      "Ükski toode ei vasta \"%1$s\" kohta saidil %2$s. Proovige erinevaid sõnu või allpool olevat osakonda."
+    ],
+    "origin": "existing_pack"
+  },
+  "47c6d1dec4292bdd": {
+    "forms": [
+      "Midagi ei vastanud \"%s\"."
+    ],
+    "origin": "existing_pack"
+  },
+  "dd0939427c0c3f53": {
+    "forms": [
+      "Proovige erinevaid sõnu, alustage osakonnast või küsige isikult."
+    ],
+    "origin": "existing_pack"
+  },
+  "bf991c96958ab92c": {
+    "forms": [
+      "Proovige erinevaid sõnu või alustage osakonnast."
+    ],
+    "origin": "existing_pack"
+  },
+  "d9ad2c0b900da90d": {
+    "forms": [
+      "Otsige uuesti."
+    ],
+    "origin": "existing_pack"
+  },
+  "b63cf8eec99762b4": {
+    "forms": [
+      "Proovige vähem või erinevaid sõnu."
+    ],
+    "origin": "existing_pack"
+  },
+  "c8ab478e913b40d7": {
+    "forms": [
+      "Otsing."
+    ],
+    "origin": "existing_pack"
+  },
+  "184a51ab80096026": {
+    "forms": [
+      "Otsisin \"%s\" ja ei leidnud seda, mida vajan."
+    ],
+    "origin": "existing_pack"
+  },
+  "f0e504daa882fe85": {
+    "forms": [
+      "Toote küsimus: %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "fbaef773a043246b": {
+    "forms": [
+      "%1$s tulemus \"%2$s\" kohta saidil %3$s",
+      "%1$s tulemust \"%2$s\" kohta saidil %3$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "23b876b656e193bd": {
+    "forms": [
+      ", juhitud %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "7f7e920ea0aa604e": {
+    "forms": [
+      ". Lisage ostukorvi või koostage pakkumisloend ja me vastame teile hulgitingimustega."
+    ],
+    "origin": "existing_pack"
+  },
+  "b7f807da94507496": {
+    "forms": [
+      ". Hinnad on päringul: lisage tooted pakkumisloendisse ja me vastame teile hulgihindadega."
+    ],
+    "origin": "existing_pack"
+  },
+  "b672ca2a41520b19": {
+    "forms": [
+      "Põhifaktid"
+    ],
+    "origin": "existing_pack"
+  },
+  "357fd39983d19301": {
+    "forms": [
+      "Tulemused"
+    ],
+    "origin": "existing_pack"
+  },
+  "bcaa3aa5292021b2": {
+    "forms": [
+      "Kaubamärgid sellel lehel"
+    ],
+    "origin": "existing_pack"
+  },
+  "9c08103ba6101980": {
+    "forms": [
+      "Osakonnad sellel lehel"
+    ],
+    "origin": "existing_pack"
+  },
+  "77d42fd3d0c2848d": {
+    "forms": [
+      "Laos sellel lehel"
+    ],
+    "origin": "existing_pack"
+  },
+  "dcf461659d7b4e4a": {
+    "forms": [
+      "%s otsing"
+    ],
+    "origin": "existing_pack"
+  },
+  "02ca3b76abbd5600": {
+    "forms": [
+      "Otsing osakonnast"
+    ],
+    "origin": "existing_pack"
+  },
+  "0cfcbdb3f796cca6": {
+    "forms": [
+      "Kõik osakonnad"
+    ],
+    "origin": "existing_pack"
+  },
+  "87eea86828518f09": {
+    "forms": [
+      "Ärikataloogi teema WordPressi ja WooCommerce jaoks. Suure turu tõestatud teabe arhitektuur – päise vöö osakonna otsinguga, osakonna riba, loereaga tulemid täiendusribaga, kleepuva ostukasti andmelehe tootepõhine leht, kaardireaga avaleht – renderdatud oma türkiis- ja merevaiguse disainsüsteemis. Hind on päringul, pakkumisloendiga kliendipoolselt; hinnad renderdatakse sihtkoha kaupa (käibemaksuta, käibemaks eraldi näidatud, üks käibemaksuga summa või kohaldatav müügimaks, sõltuvalt ostja asukohast) ja WooCommerce'i ostukorv, kui see on sisse lülitatud. Mitte kunagi müügipuhkuseid, vanahindasid, tähtreitinguid, arvustusi või parim müüja märke. Esimene osapool automatiseeritud abiline vastab lehelt ja teie avaldatud tingimustest. Üks JSON-LD graafik lehe kohta, AI-otsingu roomikud lubatud robots.txt-is. Fondid, skriptid ja stiilid on kõik kohalikud: puudub kolmanda osapoole taotlus lehe laadimisel; tootja dokumendid avanevad nõudmisel tavalinkidena."
+    ],
+    "origin": "existing_pack"
+  },
+  "f6b4379102cb2b15": {
+    "forms": [
+      "Avage loendis vasakul olev osakond, et näha ainult seda tüüpi tooteid."
+    ],
+    "origin": "existing_pack"
+  },
+  "00f08b2c62224a28": {
+    "forms": [
+      "Kontrollige iga rea saadavust: laos või Saadavus on päringul, koos tarneajaga, kui pood selle avaldab."
+    ],
+    "origin": "existing_pack"
+  },
+  "e4ee24cc654eca12": {
+    "forms": [
+      "Vajan abi %s valimisel."
+    ],
+    "origin": "existing_pack"
+  },
+  "3ba116e4050a2ea7": {
+    "forms": [
+      "%s ostmine meilt"
+    ],
+    "origin": "existing_pack"
+  },
+  "3aa308a3450c4bcc": {
+    "forms": [
+      "%1$s saidil %2$s: %3$s toodet %4$s kaubamärgilt"
+    ],
+    "origin": "existing_pack"
+  },
+  "889e371c40ed92d7": {
+    "forms": [
+      "%1$s saidil %2$s: %3$s toodet"
+    ],
+    "origin": "existing_pack"
+  },
+  "2a2fafacf288291e": {
+    "forms": [
+      ". Sirvige osakonna või kaubamärgi järgi, lisage ostukorvi või koostage pakkumisloend ja me vastame teile hulgitingimustega."
+    ],
+    "origin": "existing_pack"
+  },
+  "a69ebda7530c342b": {
+    "forms": [
+      ", tarnitakse kaubandusega hinnapäringul. Sirvige osakonna või kaubamärgi kaupa, lisage vajalik pakkumisloendisse ja me vastame teile hulgihindade, saadavuse ja tarneajaga."
+    ],
+    "origin": "existing_pack"
+  },
+  "2e1cf1c3b7ced879": {
+    "forms": [
+      "Tooted"
+    ],
+    "origin": "existing_pack"
+  },
+  "7139ace8e9d24fd4": {
+    "forms": [
+      "Kaubamärgid"
+    ],
+    "origin": "existing_pack"
+  },
+  "eac13ddc6286cfc6": {
+    "forms": [
+      "Loend on värskendatud"
+    ],
+    "origin": "existing_pack"
+  },
+  "151f76189a3158d8": {
+    "forms": [
+      "%s tulemust"
+    ],
+    "origin": "existing_pack"
+  },
+  "fd3a7e2776c3189b": {
+    "forms": [
+      "Küsimused ja vastused"
+    ],
+    "origin": "existing_pack"
+  },
+  "5319c8a300727a1d": {
+    "forms": [
+      "Ärge vastake meie avaldatud tingimustele ja nimetage klauslit. Me ei avalda teiste klientide küsimusi ega vastuseid."
+    ],
+    "origin": "existing_pack"
+  },
+  "b01cfc186b3024d5": {
+    "forms": [
+      "%d küsimusele on vastatud",
+      "%d küsimusele on vastatud"
+    ],
+    "origin": "existing_pack"
+  },
+  "dd369e5ef91f984d": {
+    "forms": [
+      "Kokkuvõte"
+    ],
+    "origin": "existing_pack"
+  },
+  "24275e81b4384578": {
+    "forms": [
+      "Peamised punktid"
+    ],
+    "origin": "existing_pack"
+  },
+  "3b8344caa5069e06": {
+    "forms": [
+      "Kirjeldus"
+    ],
+    "origin": "existing_pack"
+  },
+  "e651695671a6bdc4": {
+    "forms": [
+      "Tehnilised andmed"
+    ],
+    "origin": "existing_pack"
+  },
+  "1eb2489aed252b16": {
+    "forms": [
+      "Dokumendid"
+    ],
+    "origin": "existing_pack"
+  },
+  "5b1b98241909bd36": {
+    "forms": [
+      "Karbis"
+    ],
+    "origin": "existing_pack"
+  },
+  "f9a0ba7c82b90bd9": {
+    "forms": [
+      "Küsimused"
+    ],
+    "origin": "existing_pack"
+  },
+  "606e7f15d9fdc7c1": {
+    "forms": [
+      "Osta"
+    ],
+    "origin": "existing_pack"
+  },
+  "f58e05da8490f124": {
+    "forms": [
+      "Sellel lehel"
+    ],
+    "origin": "existing_pack"
+  },
+  "99cef1ec0dcaf315": {
+    "forms": [
+      "Ainult teie saate seda märkust näha: toote pealkiri ei ole ostjatele nähtav, kuna see ei vasta teema DMCC sisuväravale (tutvustuse nimi, hind, hinnang, järjestus või kiireloomulisusväide või number, mis ei ole seotud ühikuga). Ostjad näevad pealkirjana SKU-d ja toode on pealkirja redigeerimiseni loenditest peidetud."
+    ],
+    "origin": "existing_pack"
+  },
+  "5eafcd42bcd275bd": {
+    "forms": [
+      "autor"
+    ],
+    "origin": "existing_pack"
+  },
+  "ae33652a624545af": {
+    "forms": [
+      "SKU"
+    ],
+    "origin": "existing_pack"
+  },
+  "1ef15a8fe9c79ad9": {
+    "forms": [
+      "Lühidalt"
+    ],
+    "origin": "existing_pack"
+  },
+  "5cf068d648ce1426": {
+    "forms": [
+      "Selle toote kohta"
+    ],
+    "origin": "existing_pack"
+  },
+  "4e9e5bc43e112377": {
+    "forms": [
+      "%1$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "c891b4675b87b792": {
+    "forms": [
+      "(osa number %s)"
+    ],
+    "origin": "existing_pack"
+  },
+  "7152e5d23bf4b023": {
+    "forms": [
+      "on valmistatud %s poolt ja"
+    ],
+    "origin": "existing_pack"
+  },
+  "d17acbe8bf9b1232": {
+    "forms": [
+      "Selles osakonnas pole veel tooteid loetletud. Küsige meilt: hankime kaubandustooteid tellimuse alusel."
+    ],
+    "origin": "existing_pack"
+  },
+  "146b2d560cddd07e": {
+    "forms": [
+      "Kas vajate abi valimisel?"
+    ],
+    "origin": "existing_pack"
+  },
+  "798ecbd6e3cffb63": {
+    "forms": [
+      "Lühike juhend, mis põhineb ainult sellel lehel loetletud faktidel."
+    ],
+    "origin": "existing_pack"
+  },
+  "3ae8073dbb190831": {
+    "forms": [
+      "Täpsustage kaubamärgi järgi jaotises Refine results: sellel lehel on loetletud %s ja teised."
+    ],
+    "origin": "existing_pack"
+  },
+  "cbd6a4d641c703c6": {
+    "forms": [
+      "%d fakt",
+      "%d fakti"
+    ],
+    "origin": "existing_pack"
+  },
+  "a3099f559fb88134": {
+    "forms": [
+      "Filtri spetsifikatsioonid"
+    ],
+    "origin": "existing_pack"
+  },
+  "464cc389e902a960": {
+    "forms": [
+      "nt kaal, värv, garantii"
+    ],
+    "origin": "existing_pack"
+  },
+  "906cf77222fe3591": {
+    "forms": [
+      "Tooteinfo"
+    ],
+    "origin": "existing_pack"
+  },
+  "a9b6680d3afac9f6": {
+    "forms": [
+      "Spetsifikatsioonid, nagu on loetletud meie kataloogis. Read, mis näitavad hinda, reitingut, arvustust või kohta, ei näidata kunagi."
+    ],
+    "origin": "existing_pack"
+  },
+  "6cb6cfeebe437284": {
+    "forms": [
+      "%1$d fakti %2$d grupis"
+    ],
+    "origin": "existing_pack"
+  },
+  "5b6d50e60f8f14b3": {
+    "forms": [
+      "Ava %s uuel vahelehel"
+    ],
+    "origin": "existing_pack"
+  },
+  "35a546b3e743cf69": {
+    "forms": [
+      "avab tootja saidi"
+    ],
+    "origin": "existing_pack"
+  },
+  "2997905503ef3be2": {
+    "forms": [
+      "Tootejuhendid ja dokumendid"
+    ],
+    "origin": "existing_pack"
+  },
+  "c0580c350686e300": {
+    "forms": [
+      "Tootja dokumendid · avaneb siin, laaditakse ainult siis, kui te selle avate"
+    ],
+    "origin": "existing_pack"
+  },
+  "514ff9b831440ddd": {
+    "forms": [
+      "Tootja dokumendid · lingib tootja saidile"
+    ],
+    "origin": "existing_pack"
+  },
+  "c06344f2c77e714f": {
+    "forms": [
+      "Mis on karbis"
+    ],
+    "origin": "existing_pack"
+  },
+  "26184f7fb162e047": {
+    "forms": [
+      "Nagu tootja on loetlenud."
+    ],
+    "origin": "existing_pack"
+  },
+  "5cecacdd344a4e7f": {
+    "forms": [
+      "Küsimus: %1$s (%2$s)"
+    ],
+    "origin": "existing_pack"
+  },
+  "67d35fc3c69f7cb0": {
+    "forms": [
+      "Küsimusi selle toote kohta saate esitada automatiseeritud abiliselt."
+    ],
+    "origin": "existing_pack"
+  },
+  "7262f4db56e0a492": {
+    "forms": [
+      "nt millised liidesed, kas saate toimetada minu kliendile"
+    ],
+    "origin": "existing_pack"
+  },
+  "c1c5cf4e158744e3": {
+    "forms": [
+      "on tarnitud kaupmeestele ja pakkumised on saadaval suuremate koguste jaoks."
+    ],
+    "origin": "existing_pack"
+  },
+  "877fd5e6323f4178": {
+    "forms": [
+      "on tarnitud kaupmeestele koos hinnakonsultatsiooniga."
+    ],
+    "origin": "existing_pack"
+  },
+  "43d602c0431e87e6": {
+    "forms": [
+      "%s sõnul"
+    ],
+    "origin": "existing_pack"
+  },
+  "bdbd8b1151d71a93": {
+    "forms": [
+      "Tootja koopia, mis on reprodutseeritud %s tooteandmetest. Tingimustega seotud väited ja need, mida spetsifikatsioonitabel ei toeta, on jäetud välja."
+    ],
+    "origin": "existing_pack"
+  },
+  "c8459e6bf3eca7db": {
+    "forms": [
+      "Toote kirjeldus"
+    ],
+    "origin": "existing_pack"
+  },
+  "cda7150644d10883": {
+    "forms": [
+      "Hulgikataloog"
+    ],
+    "origin": "existing_pack"
+  },
+  "3a733658a9ab7fa3": {
+    "forms": [
+      "Toode"
+    ],
+    "origin": "existing_pack"
+  },
+  "e8cfdb2808f54a31": {
+    "forms": [
+      "Arhiiv"
+    ],
+    "origin": "existing_pack"
+  },
+  "01d764825b039be1": {
+    "forms": [
+      "Artiklid"
+    ],
+    "origin": "existing_pack"
+  },
+  "08430a50316c6b26": {
+    "forms": [
+      "Artikkel"
+    ],
+    "origin": "existing_pack"
+  },
+  "c9aa8f5915f7f782": {
+    "forms": [
+      "theme2exsel"
+    ]
+  },
+  "b2ee4cb4d26be286": {
+    "forms": [
+      "Ettevõte:\nKontaktisik:\nPostiindeks:\nKäibemaksunumber:\nVajalik hiljemalt:"
+    ]
+  },
+  "7cd4825c783472e0": {
+    "forms": [
+      "Neid sõnu sisaldab %1$d tulemus %2$d laaditud tulemusest. Vajutage Täpsusta, et otsida kogu kataloogist."
+    ],
+    "origin": "owner_approved_placeholder_repair",
+    "approval_note": "machine draft, placeholder safety corrected 2026-09-26"
+  },
+  "e8a20c2b76259d6f": {
+    "forms": [
+      "%1$s – %2$s"
+    ]
+  },
+  "ab2346573fcf7e13": {
+    "forms": [
+      "MPN / SKU"
+    ]
+  },
+  "a3ec25f9fc1bc12c": {
+    "forms": [
+      "Dropshipping"
+    ]
+  },
+  "fba2b731dcef3977": {
+    "forms": [
+      "Makse"
+    ],
+    "origin": "curated_payment_label"
+  },
+  "4e0a23d1950a18c8": {
+    "forms": [
+      "Õigusteave"
+    ],
+    "origin": "curated_footer_label"
+  },
+  "dd8e72662a7435fc": {
+    "forms": [
+      "tootja spetsifikatsioon"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "372357e94275f4b8": {
+    "forms": [
+      "%s toode",
+      "%s toodet"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "6e832edb4aa3e289": {
+    "forms": [
+      "Kõik kategooriad"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "e256d0402de5cc83": {
+    "forms": [
+      "Ärihinnad meie vastuses"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "d92fd15550568b1c": {
+    "forms": [
+      "Salvestatud pakkumised ja tellimused"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "e560217af77ebe5b": {
+    "forms": [
+      "Tarnitakse teie kliendile"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "d60efedc049b95d9": {
+    "forms": [
+      "Põhimõtted ja protsess"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "71fefa372269f18c": {
+    "forms": [
+      "Õigusteave"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "d10f86f2002a8882": {
+    "forms": [
+      "Teie brauser ei saa seda faili esitada."
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "2841719ee7541bfc": {
+    "forms": [
+      "Avage videofail otse"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "1f0f27f8bf429d82": {
+    "forms": [
+      "Videoklipp",
+      "Videoklipid"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "0582cd13e22ecdb4": {
+    "forms": [
+      "Esitatakse tootja enda failist ainult siis, kui vajutate esitusnuppu. Subtiitreid sellega kaasa ei anta."
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "fbe64c9883164ced": {
+    "forms": [
+      "%s enda tootevideo"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "0f9e02318283ba82": {
+    "forms": [
+      "Teave selle toote kohta"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "c1639feb6aa6b240": {
+    "forms": [
+      "Tootevastused kordavad tootja spetsifikatsiooni; ärivastused kordavad meie avaldatud tingimusi ja nimetavad asjakohase punkti. Me ei avalda teiste klientide küsimusi ega vastuseid."
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "2481100e69922e18": {
+    "forms": [
+      "Vastused kordavad sellel lehel näidatud tootja spetsifikatsiooni. Me ei avalda teiste klientide küsimusi ega vastuseid."
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "7cb57de50a4ed3a3": {
+    "forms": [
+      "Sarnased tooted sellel saidil"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "06a6e3be08c2a1a4": {
+    "forms": [
+      "Tooted, millel on siin oma leht, valitud kategooria ja kaubamärgi järgi, mitte sobitatud selle mudeliga: enne päringu esitamist võrrelge spetsifikatsioone."
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "7108198f2a38caf6": {
+    "forms": [
+      "Sarnased tooted"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "6d8622126378b825": {
+    "forms": [
+      "Valmis veebis tellimiseks"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e3d963fa8cc527f5": {
+    "forms": [
+      "Uus meie valikus"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "72d44836d9980275": {
+    "forms": [
+      "Tarvikud ja varuosad"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0cbb45f476973395": {
+    "forms": [
+      "Meie valik kategoorias %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "b30be08a43155f4c": {
+    "forms": [
+      "Meie valik tootjalt %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "9ea3c756e94c4413": {
+    "forms": [
+      "Saadaval suuremas koguses"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "1a8201174688d92b": {
+    "forms": [
+      "Fookuses: %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c95afe5d4c27bd24": {
+    "forms": [
+      "Minimaalne tellimus %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "9f02a920344db98d": {
+    "forms": [
+      "Laos · saadaval %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d40f67db93e8c446": {
+    "forms": [
+      "Ettevalmistusaeg märgitakse pakkumises"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "fafe32c241ad02e7": {
+    "forms": [
+      "Tootekood %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8e5d4f2698fccd2a": {
+    "forms": [
+      "Minimaalne tellimus %1$s · %2$s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bc25fe4306ee61ce": {
+    "forms": [
+      "Tarne hind esitatakse kassas või pakkumises"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e13a4ba888905f90": {
+    "forms": [
+      "Ükski toode ei vasta nendele filtritele kategoorias %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e89c1657791e0a07": {
+    "forms": [
+      "%1$s-%2$s tulemust %3$s-st otsingule"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "62a7580eba1ffb0e": {
+    "forms": [
+      "riik"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2c601f61e09a7291": {
+    "forms": [
+      "Tarne kogu piirkonnas: %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8f5c21cdc63ee76e": {
+    "forms": [
+      "Hinnad ja maksude kuvamise viis on esitatud igal tootelehel ning meie tingimustes."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c3ad1438705be74f": {
+    "forms": [
+      "Tellida võib ka Üksikuid tooteid; suuremate koguste kohta küsige meilt."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "7b74e3a340a9eb99": {
+    "forms": [
+      "Tarneviisid, tarneajad ja tasud on esitatud kassas ning meie tarnelehel."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "125b0edb7745a6c3": {
+    "forms": [
+      "Eseme tagastamise kord ja tähtajad on esitatud meie tagastustingimustes."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c588c67bf336c2a3": {
+    "forms": [
+      "Teie taganemisõigused on esitatud meie tingimustes."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e417222059f3f691": {
+    "forms": [
+      "Edasimüügiks ostetud kaupadele kehtivad meie Äritingimused."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d14a41ac6aef17b7": {
+    "forms": [
+      "Teatage meile viivitamata, kui saabunud ese on rikkis, kahjustatud või vale."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4fe9dbf30047c6b4": {
+    "forms": [
+      "Tootjagarantiid kehtivad meie tingimustes kirjeldatud viisil."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2de7d5ba35b708ce": {
+    "forms": [
+      "Tasuta konto koondab teie tellimused, pakkumised ja arved Ühte kohta."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "eb4342829caa360c": {
+    "forms": [
+      "Tarnekoha silt (päis, muud keeled peale inglise keele)"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "f4c952d4a12fa7da": {
+    "forms": [
+      "Tarnepiirkond (kõik tarnetekstid on kujul: Tarne kogu piirkonnas: ...)"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "163b84627a0355b2": {
+    "forms": [
+      "Kuva Äritingimused"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "9fc7b7e1743218f7": {
+    "forms": [
+      "Välja lülitatud, kuni olete asendanud alloleva algteksti enda avaldatud tingimustega."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "86998f7d82cc735a": {
+    "forms": [
+      "Ära lingi tingimuste lehtedele, mis sisaldavad"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4576941de358fbb6": {
+    "forms": [
+      "Komadega eraldatud sõnad. Tingimuste, tagastuse või privaatsuse lehele, mille tekst sisaldab mõnda neist sõnadest, teemas ei lingita (kasulik varasemate tingimuste Ümberkirjutamise ajal)."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "f818ac5558e5ec54": {
+    "forms": [
+      "Avaleht näitab ainult hinnaga tooteid"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "74ef4bdb41669d0b": {
+    "forms": [
+      "Väljas (vaikimisi): Avalehel kuvatakse teie osakonnad ja uusimad tooted. Sees: Tootepaanidel, kaubamärgikaartidel, kõrgel kaardil ja tootereal kuvatakse ainult hinnaga tooted ning hinnaga kaardid on eespool. Eeldab, et \"Kuva hinnad\" on sisse lülitatud. Kui foto ja hinnaga tooteid on vähem kui neli, kuvatakse tavaline avaleht."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "277c35d8faf0ebb6": {
+    "forms": [
+      "Väljajäetavad osakonnad (kategooriate püsiviitetunnused, komadega eraldatud)"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bf9f04c84f7a3017": {
+    "forms": [
+      "Need tootekategooriad ja nende alamkategooriad jäetakse välja päise põhiplokist, avalehe kaartidelt, osakonnaribalt ning jaluse osakonnaloenditest. Nende tooted ja kategoorialehed jäävad kättesaadavaks."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "f168468c0a8dc32e": {
+    "forms": [
+      "Vaata %s tooteid"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2f993c60591827b2": {
+    "forms": [
+      "Hinnaga tooted"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "1bb3a1f937912903": {
+    "forms": [
+      "Veel hinnaga tooteid"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "f5178e20729c3b0d": {
+    "forms": [
+      "Vaata hinnaga tooteid"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "b2a8514dd5006e4a": {
+    "forms": [
+      "Hinnaga tooted, uusimad eespool."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0b4c02c51a8a742a": {
+    "forms": [
+      "Äriklientide hinnad on veebis nähtavad, Ülejäänud toodetele koostame pakkumise."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "45c38a1b5e983616": {
+    "forms": [
+      "Ese"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "5d26af2a2d9bfdb2": {
+    "forms": [
+      "Üksikasi"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "5647bf2b9bffd9b0": {
+    "forms": [
+      "Tootekood"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "631642c8aa418408": {
+    "forms": [
+      "Toote kirjeldus"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "86bf1da404aefd27": {
+    "forms": [
+      "Selle tooteperekonna muud versioonid"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "cee8c90925a4b53e": {
+    "forms": [
+      "Versioonid ja variandid"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "fddffe961b927c51": {
+    "forms": [
+      "Tootja loetletud sama tooteperekonna versioonid. Kontrollige enne tellimist tootekoodi: Tehnilised andmed erinevad versiooniti."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "cfa9a9209f582853": {
+    "forms": [
+      "Tootja loetletud osad sellele mudelile. Meie müüdavatel osadel on link nende lehele."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "760e7c1d9c75b40f": {
+    "forms": [
+      "Ohutus ja nõuetele vastavus"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4977dedc37835d9b": {
+    "forms": [
+      "Vastavus-, ohutus- ja päritoluandmed tootja avaldatud kujul."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "b796f1cdb6f0fc15": {
+    "forms": [
+      "Kestlikkus ja remont"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "124802d9cc482f03": {
+    "forms": [
+      "Ainult tootja väited selle toote või tooteperekonna kohta."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "445fee5785734ec1": {
+    "forms": [
+      "Tootja garantii ja tugi"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ed1bdd8f5ad8f95a": {
+    "forms": [
+      "Meie tingimused sellele tootele"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "326e94edc3a39e35": {
+    "forms": [
+      "Garantii, tagastus ja tugi"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "87291951e0506137": {
+    "forms": [
+      "Meie tingimustes korratakse viidatud sätte sisu; täistekst on lingitud lehel."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "3a0520a6b6e84366": {
+    "forms": [
+      "Turvauuendused ja toe kestus"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "6cfc8a259049e114": {
+    "forms": [
+      "Turvalisus ja toe kestus"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a95404c0b69a96e9": {
+    "forms": [
+      "Kui kaua tootja seda toodet toetab ning võrku Ühendatavate toodete puhul ka turvauuendused ja haavatavusest teatamise kord."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c1c65fff003bd285": {
+    "forms": [
+      "Litsents ja tarne"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "247b3f4ce15d7b71": {
+    "forms": [
+      "Tooteloendites kasutatakse vaikimisi poe enda kataloogijärjestust, samuti saab kuvada uusimad eespool."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "67408689b55f7db8": {
+    "forms": [
+      "Ühtki loendit ei järjestata müügi ega populaarsuse järgi."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "3dccad5e4ba5306a": {
+    "forms": [
+      "Sarnased tooted valitakse kategooria ja kaubamärgi, mitte müügi põhjal."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "f0bb42bb7be4cd29": {
+    "forms": [
+      "Kuidas me tooteid järjestame"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bde00fd2ae9c16e2": {
+    "forms": [
+      "Ainult töötajatele: Media-360 andmed"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "caae7c8280c7bd6d": {
+    "forms": [
+      "Selle toote kohta pole 360-kirjet salvestatud."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bffb626b52de5d61": {
+    "forms": [
+      "%1$d lepinguvälja, neist %2$d väärtusega. Lugege %3$s."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2dc28ca2d006ae56": {
+    "forms": [
+      "%1$s: %2$d välja, neist %3$d väärtusega"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8701727031adefbb": {
+    "forms": [
+      "Väli"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d6301363364aed8f": {
+    "forms": [
+      "Väärtus või selle puudumise põhjus"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "9d248607386abbdc": {
+    "forms": [
+      "Allikas"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ccc4f179fa23c298": {
+    "forms": [
+      "Tase"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d9135ae8ae1d6fc9": {
+    "forms": [
+      "Kuvamiskoht"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "05c23eed199c84d6": {
+    "forms": [
+      "Turuplatsi kuulutuse andmed (müüja sisestatud, kontrollimata, ostjatele ei kuvata kunagi)"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "94b38947f1436d8b": {
+    "forms": [
+      "Nähtav ainult sisselogitud töötajatele, kes saavad tooteid muuta. Ostjatele ja otsingumootoritele seda paneeli kunagi ei edastata."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a7471303850e8527": {
+    "forms": [
+      "Tarnetingimused"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0f05f35e90a71581": {
+    "forms": [
+      "nt kiirus, pinge, suurus"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "5ea74f4016c7784d": {
+    "forms": [
+      "Tehnilised andmed"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "acc1ebea2afdce73": {
+    "forms": [
+      "Lisateave"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c1758ef26e7a6f1f": {
+    "forms": [
+      "Tootjalt"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d1cff8316afe24be": {
+    "forms": [
+      "Tootja %s enda sõnadega, tema tooteandmetest ja tema piltidega. Tingimuslikud väited ja väited, mida tehniliste andmete tabel ei toeta, jäetakse välja."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d945c38bed2081c4": {
+    "forms": [
+      "Tootevideo"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "98a37d1e8df9f9d9": {
+    "forms": [
+      "Esita video: %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "918c02ffd430b5c3": {
+    "forms": [
+      "Tootevideo",
+      "Tootevideod"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a5f56fc160025982": {
+    "forms": [
+      "Tootja enda YouTube'i kanalilt. YouTube'ist ei laadita midagi enne, kui käivitate taasesituse."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "28db899bb71344b4": {
+    "forms": [
+      "Esitatakse tootja enda failist alles siis, kui käivitate taasesituse."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bc4801e8f07800f3": {
+    "forms": [
+      "Veebis tellimiseks logige sisse või avage Ärikliendikonto."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "91a5c1d601b09a7f": {
+    "forms": [
+      "Loo konto"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8da34a673d1454e0": {
+    "forms": [
+      "Hiljuti vaadatud"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ef17c035fcb0c807": {
+    "forms": [
+      "Toodet %s sellel saidil ei müüda"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e45a1d1684859175": {
+    "forms": [
+      "Salvestatakse ainult sellesse brauserisse 30 päevaks."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "57f64bdc53ef996c": {
+    "forms": [
+      "Tühjenda loend"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "07528144362efb24": {
+    "forms": [
+      "Versioonid"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ddd12de84f47e20d": {
+    "forms": [
+      "See ese (%s)"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ef6c25cff77f724c": {
+    "forms": [
+      "See ese"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "42204fb2639b64c3": {
+    "forms": [
+      "Lingiga versioonid on siin müügil. Kontrollige enne tellimist tootekoodi."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ed76f8230cb973ca": {
+    "forms": [
+      "Müüja"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2a0b3d66b38df7b9": {
+    "forms": [
+      "Osta see toode"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "dcd4013a2f634e73": {
+    "forms": [
+      "Tasuta tarne: Hind sisaldab tarnet."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "49e6ce6ae9ea58f9": {
+    "forms": [
+      "Loo Ärikliendikonto"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c2b73921b27f61b3": {
+    "forms": [
+      "Ostmiseks logi sisse"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "32f0650115a59d2e": {
+    "forms": [
+      "Küsige pakkumist ja vastame Ärikliendi hindade, saadavuse ning ettevalmistusajaga."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "67825cbf5795d044": {
+    "forms": [
+      "Toote viide: %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "f6d5de42c53945be": {
+    "forms": [
+      "Osta kohe"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8fbc17df86fa2b5d": {
+    "forms": [
+      "Kõik tooted"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e846a5ca60ce9674": {
+    "forms": [
+      "“%s”"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0619efeea8ec36cf": {
+    "forms": [
+      "Vaata kõiki tulemusi otsingule"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "78bc4e6d36c1b94c": {
+    "forms": [
+      "Vasteid veel pole. Kõigist toodetest otsimiseks vajutage Enter."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8cb40baab2fdb125": {
+    "forms": [
+      "Küsi selle toote kohta"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "6248bfd04cd65e51": {
+    "forms": [
+      "Kaks või kolm lauset sellest, mida müüte, kellele müüte ja miks teid saab usaldada."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a736e44827ffd785": {
+    "forms": [
+      "Sirvi kataloogi"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e3b8fe8c8e83f392": {
+    "forms": [
+      "Nummerdatud sammud"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8dbc3c4e933483c7": {
+    "forms": [
+      "Kolm nummerdatud kaarti tööpõhimõtet selgitavatele lehtedele."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "5ac03de60dfb324c": {
+    "forms": [
+      "Leia sobiv toode"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "7501341182e7128c": {
+    "forms": [
+      "Otsige osakonna, kaubamärgi või mudeli järgi."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "7b8d60e9be296fe4": {
+    "forms": [
+      "Küsi või telli"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bf96b09b2c2cb548": {
+    "forms": [
+      "Ostke veebis või saatke meile pakkumise saamiseks esemed ja kogused."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8e4cd8641603165d": {
+    "forms": [
+      "Tarne teile"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ce1e2de89215a58f": {
+    "forms": [
+      "Kinnitame tarne ja saadame jälgimisandmed kohe pärast väljasaatmist."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d60b85c4156ac047": {
+    "forms": [
+      "Tegevuskutse paneel"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "72c30546a0f43bb5": {
+    "forms": [
+      "Võta Ühendust meie meeskonnaga"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "aa612d3bb1b6ea04": {
+    "forms": [
+      "Kas teil on mõttes kindel toode või projekt? Saatke meile Üksikasjad ja meie töötaja vastab."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "49400cb02d311665": {
+    "forms": [
+      "theme2exsel töötab kõige paremini koos kaasplugina theme2exsel Core'iga."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "43b602aeda43efdb": {
+    "forms": [
+      "See lisab seadistusviisardi, näidissisu, arved, küpsisenõusoleku, Äripäringud ja otsingufunktsioonid."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8d36426f753d1a56": {
+    "forms": [
+      "Aktiveeri theme2exsel Core"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "adfc42449f1072a4": {
+    "forms": [
+      "Paigalda ja aktiveeri theme2exsel Core"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "402987af378e75b4": {
+    "forms": [
+      "Sulge"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "63919913ce649571": {
+    "forms": [
+      "Teil ei ole Õigust pluginaid paigaldada."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "3cc104435ba5e6ba": {
+    "forms": [
+      "Pluginapakett puudub teemast. Laadige theme2exsel-core.zip Üles menüüst Pluginad → Lisa uus."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "1baa9c41fbfe01f5": {
+    "forms": [
+      "Pluginat ei saanud paigaldada. Laadige theme2exsel-core.zip Üles menüüst Pluginad → Lisa uus."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "41b9ddc09abe18e1": {
+    "forms": [
+      "Õigusteabe leht"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d4a2a0e9fbe70612": {
+    "forms": [
+      "Keskjoondatud leht"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2b8b02000e56b781": {
+    "forms": [
+      "Lehe päise põhiplokk"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c16ff36307742a09": {
+    "forms": [
+      "Väike eelpealkiri, suur pealkiri, sissejuhatus ja kaks nuppu."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "18360ab219d81960": {
+    "forms": [
+      "Lühike lubadus teie klientidele"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c648a601567ab0af": {
+    "forms": [
+      "Tarne kogu piirkonnas:"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "cfe94f087a3c5799": {
+    "forms": [
+      "%s: Pilt pole veel saadaval"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c6975942cfb98b52": {
+    "forms": [
+      "Pilt pole veel saadaval"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "9a444e6b7e820732": {
+    "forms": [
+      "Kõik kaubamärgid"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "edf59ea6f42ba4da": {
+    "forms": [
+      "%1$s kaubamärki Äriklientidele. %2$s. Avage kaubamärk, et näha selle tooteid osakondade kaupa."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d7fd1d324a1514fc": {
+    "forms": [
+      "Kõige rohkemate toodetega kaubamärgid"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "3fe83e015ddf3b83": {
+    "forms": [
+      "%s toode",
+      "%s toodet"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "70c3b06e7e2a4e4f": {
+    "forms": [
+      "Kaubamärgid tähestiku järgi"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "807827786cf50703": {
+    "forms": [
+      "Vaadake Üle ostukorvis olevad esemed."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "64cae0ee0661bd5a": {
+    "forms": [
+      "Teie andmed, tarne ja makse Ühel lehel. Hinnad ei sisalda käibemaksu; käibemaks kuvatakse kassas eraldi ning tarne saadavus ja lõppsumma on näidatud allpool."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "5a05b89c1b4813ad": {
+    "forms": [
+      "Teie andmed, tarne ja makse Ühel lehel. Käibemaks arvutatakse kassas ning tarne saadavus ja lõppsumma on näidatud allpool."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "7803da9689c00835": {
+    "forms": [
+      "Teie andmed, tarne ja makse Ühel lehel. Kuvatakse koguhinnad ning tarne saadavus ja lõppsumma on näidatud allpool."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ad6291934909e6ee": {
+    "forms": [
+      "Teie andmed, tarne ja makse Ühel lehel. Vaadake allpool Üle tarne saadavus ja lõppsumma."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "aa2b3e5894275058": {
+    "forms": [
+      "Viimati uuendatud %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "aec2d07384bb25da": {
+    "forms": [
+      "Viimased 90 päeva"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "80fbb5981727e4bb": {
+    "forms": [
+      "Laoseis"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "b51b20769960688b": {
+    "forms": [
+      "Saadaval vähemalt 100"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8abf771fdec1a9de": {
+    "forms": [
+      "Rakenda filtrid"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ede56c993b859179": {
+    "forms": [
+      "Tühjenda kõik filtrid"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "96eecabad475aceb": {
+    "forms": [
+      "Sirvi meie valikut: %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2d6852b095fa589d": {
+    "forms": [
+      ", muu hulgas kaubamärgilt %s."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0c4d083f54676687": {
+    "forms": [
+      "%1$s toodet Äriklientidele, hind päringul. %2$s."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ff76a6730db11f92": {
+    "forms": [
+      "Varusta oma ettevõte toodetega: %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "853a93045073f4fe": {
+    "forms": [
+      "%s Äriklientidele"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "537d749a5e9bd374": {
+    "forms": [
+      "Esiletõstetud kategooriad"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "300c86dc0a8a5eec": {
+    "forms": [
+      "%1$s %2$s Äriklientidele. %3$s."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a00945780cb53eae": {
+    "forms": [
+      "Vaata rohkem tulemusi"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4ee6222553c002b1": {
+    "forms": [
+      "%1$s – %2$s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ebeead1fef0835a0": {
+    "forms": [
+      "Meie %1$s valikus on %2$s toodet Äriklientidele. Iga toote juures kuvatakse selle veebihind, kui see on olemas, muul juhul Hind päringul. Lisage tooted pakkumisloendisse ning vastame Ärikliendi hindade, saadavuse ja ettevalmistusajaga; kui pood on määranud minimaalse tellimuse, on see näidatud iga toote juures. %3$s, tarne hind esitatakse kassas või pakkumises."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d5ddc93066b72193": {
+    "forms": [
+      "Sirvi kõiki tooteid"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2a99069588dd1e07": {
+    "forms": [
+      "Uusimad tooted"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a95c111927cd11bd": {
+    "forms": [
+      "Nimi A–Z"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4103a49253dddb5b": {
+    "forms": [
+      "Kuva tulemused"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c418fb8dab53ce7a": {
+    "forms": [
+      "Selle kaubamärgi osakonnad"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "406df5ae0d7f9578": {
+    "forms": [
+      "Filtrid"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "730bcbc49ed5f1ab": {
+    "forms": [
+      "Äriteenused"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "b93255482e019960": {
+    "forms": [
+      "Avasta"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "1e899dff86f1f7d0": {
+    "forms": [
+      "Valmis tellimiseks"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a6c7b34e906c5d7f": {
+    "forms": [
+      "Veebihind saadaval"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "17f26f7f53906cb6": {
+    "forms": [
+      "Madalmaad"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "28d312c3f5b411d9": {
+    "forms": [
+      "tarne hind esitatakse kassas või pakkumises."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bb8b05bd45a816c1": {
+    "forms": [
+      "Hind"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "63076dae83c509b8": {
+    "forms": [
+      "Miinimumhind"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "afde3c23fafb0475": {
+    "forms": [
+      "Maksimumhind"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "b5af0c564c04df2e": {
+    "forms": [
+      "Ärikliendi hinna järgi filtreerimiseks."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "03af4b73b5e178cf": {
+    "forms": [
+      "Seisukord"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c2f667a349d80fa5": {
+    "forms": [
+      "Uus"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "3dc0c279c5062650": {
+    "forms": [
+      "Uued tooted"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4f22460797c27626": {
+    "forms": [
+      "Viimased 30 päeva"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d7b06a6da559fdeb": {
+    "forms": [
+      "Parim vaste"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bb28e76a041ed7b5": {
+    "forms": [
+      "Otsingu %s tulemused"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0324d2dc68907e1a": {
+    "forms": [
+      "%1$s toode vastab otsingule %2$s. Kitsendage tulemusi filtritega või küsige meilt, kui te otsitavat ei leia.",
+      "%1$s toodet vastab otsingule %2$s. Kitsendage tulemusi filtritega või küsige meilt, kui te otsitavat ei leia."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "140d6042cf73f430": {
+    "forms": [
+      "Tootevastustes korratakse tootja tehnilisi andmeid; Äriküsimuste vastustes korratakse meie avaldatud tingimusi. Me ei avalda teiste klientide küsimusi ega vastuseid."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4f85eac06fa7165d": {
+    "forms": [
+      "Selle saidi samast kategooriast. Võrrelge enne tellimist tehnilisi andmeid."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "5188c67dd64e7b34": {
+    "forms": [
+      "Veel kaubamärgilt %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ae0552b537a833c6": {
+    "forms": [
+      "Üksikasjad"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a891e4e1b115e509": {
+    "forms": [
+      "Videod"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "41e9cfc33f8d9e2d": {
+    "forms": [
+      "Garantii ja tagastus"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "dbc410fd9b805f2d": {
+    "forms": [
+      "Tootevideod"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "9470d81670a20bec": {
+    "forms": [
+      "Video: %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0c48fc54d1a53cc1": {
+    "forms": [
+      "Kaubamärk: %s · veel kaubamärgilt %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "60fb86e2e38b7095": {
+    "forms": [
+      "Vaata rohkem tooteteavet"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c0a3847b901326a2": {
+    "forms": [
+      "Selle tellinud kliendid tellisid ka"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "64bb58d923aaa87d": {
+    "forms": [
+      "Meie enda tellimuste põhjal: Kuvatakse, kui vähemalt viis eri klienti on tellinud mõlemad tooted."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e4dd91b5de56a3cb": {
+    "forms": [
+      "Hinnad kuvatakse sisselogitud ettevõtte klientidele."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "685d02c9af7cb4f5": {
+    "forms": [
+      "Tootja dokumendid avanevad siin ja laaditakse alles siis, kui need avate."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "fb5af9ee085db7b5": {
+    "forms": [
+      "Selle tootekoodi pakendi sisu."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  }
+}

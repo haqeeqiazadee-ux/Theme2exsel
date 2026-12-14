@@ -1,0 +1,27 @@
+theme2exsel WordPress theme
+Copyright (C) 2026 Exsel AI Inc.
+
+SPDX-License-Identifier: GPL-2.0-or-later
+
+This program is free software; you can redistribute it and/or modify it under the terms of the
+GNU GENERAL PUBLIC LICENSE as published by the Free Software Foundation; either version 2 of the
+License, or (at your option) any later version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without
+even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+General Public License for more details.
+
+The full licence text: https://www.gnu.org/licenses/gpl-2.0.html
+(GNU GENERAL PUBLIC LICENSE, Version 2, June 1991, Free Software Foundation, Inc.)
+
+Bundled resources
+-----------------
+- Mulish (assets/fonts/mulish-400.woff2, mulish-800.woff2) - SIL Open Font License 1.1,
+  https://openfontlicense.org/ ; copyright The Mulish Project Authors.
+- Icons (inline SVG paths in inc/template-tags.php) - drawn for this theme, GPL-2.0-or-later.
+- MiniSearch 7.2.0 (assets/vendor/minisearch.min.js) - MIT License, copyright Luca Ongaro;
+  https://github.com/lucaong/minisearch
+- screenshot.png - a capture of this theme's own home page with its demo content (original drawings,
+  fictional brands), GPL-2.0-or-later.
+
+No font service, analytics or other third-party request is made by the theme.

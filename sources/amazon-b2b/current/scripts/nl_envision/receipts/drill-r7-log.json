@@ -1,0 +1,454 @@
+[
+ [
+  "A clean rollback of the previous drill state",
+  [
+   0,
+   [
+    "Success: polish rolled back"
+   ]
+  ]
+ ],
+ [
+  "B TRUE BASELINE (unpolished, mu-plugin off)",
+  {
+   "/nl/": {
+    "code": 301,
+    "location": "<base>/nl/home-nl/",
+    "title": "",
+    "canonical": "",
+    "has_5000": false,
+    "has_en_ph": false,
+    "has_nl_ph": false,
+    "hreflang": []
+   },
+   "/nl/home-nl/": {
+    "code": 200,
+    "location": "",
+    "title": "Trade IT Hardware Supplier � UK &amp; Netherlands | Envision Connect",
+    "canonical": "",
+    "has_5000": false,
+    "has_en_ph": false,
+    "has_nl_ph": false,
+    "hreflang": [
+     [
+      "en",
+      "<base>/"
+     ],
+     [
+      "nl",
+      "<base>/nl/home-nl/"
+     ]
+    ]
+   },
+   "/nl/over-ons/": {
+    "code": 200,
+    "location": "",
+    "title": "Over ons - Envision Connect",
+    "canonical": "",
+    "has_5000": false,
+    "has_en_ph": false,
+    "has_nl_ph": false,
+    "hreflang": [
+     [
+      "en",
+      "<base>/about-us/"
+     ],
+     [
+      "nl",
+      "<base>/nl/over-ons/"
+     ]
+    ]
+   },
+   "/nl/retourbeleid/": {
+    "code": 200,
+    "location": "",
+    "title": "Retour- en RMA-beleid - Envision Connect",
+    "canonical": "",
+    "has_5000": false,
+    "has_en_ph": true,
+    "has_nl_ph": false,
+    "hreflang": [
+     [
+      "en",
+      "<base>/returns-policy/"
+     ],
+     [
+      "nl",
+      "<base>/nl/retourbeleid/"
+     ]
+    ]
+   },
+   "/": {
+    "code": 200,
+    "location": "",
+    "title": "Trade IT Hardware Supplier � UK &amp; Netherlands | Envision Connect",
+    "canonical": "",
+    "has_5000": false,
+    "has_en_ph": false,
+    "has_nl_ph": false,
+    "hreflang": [
+     [
+      "en",
+      "<base>/"
+     ],
+     [
+      "nl",
+      "<base>/nl/home-nl/"
+     ]
+    ]
+   }
+  }
+ ],
+ [
+  "C polish",
+  [
+   0,
+   [
+    "nl home_url now: https://envision-connect.com/stg-nl/nl/",
+    "Success: polished 4 pages"
+   ]
+  ]
+ ],
+ [
+  "   probe after polish",
+  {
+   "/nl/": {
+    "code": 200,
+    "location": "",
+    "title": "IT-hardware voor de zakelijke markt | Envision Connect",
+    "canonical": "",
+    "has_5000": false,
+    "has_en_ph": false,
+    "has_nl_ph": false,
+    "hreflang": [
+     [
+      "en",
+      "<base>/"
+     ],
+     [
+      "nl",
+      "<base>/nl/"
+     ]
+    ]
+   },
+   "/nl/home-nl/": {
+    "code": 301,
+    "location": "<base>/nl/",
+    "title": "",
+    "canonical": "",
+    "has_5000": false,
+    "has_en_ph": false,
+    "has_nl_ph": false,
+    "hreflang": []
+   },
+   "/nl/over-ons/": {
+    "code": 200,
+    "location": "",
+    "title": "Over ons - Envision Connect",
+    "canonical": "",
+    "has_5000": true,
+    "has_en_ph": false,
+    "has_nl_ph": false,
+    "hreflang": [
+     [
+      "en",
+      "<base>/about-us/"
+     ],
+     [
+      "nl",
+      "<base>/nl/over-ons/"
+     ]
+    ]
+   },
+   "/nl/retourbeleid/": {
+    "code": 200,
+    "location": "",
+    "title": "Retour- en RMA-beleid - Envision Connect",
+    "canonical": "",
+    "has_5000": false,
+    "has_en_ph": false,
+    "has_nl_ph": true,
+    "hreflang": [
+     [
+      "en",
+      "<base>/returns-policy/"
+     ],
+     [
+      "nl",
+      "<base>/nl/retourbeleid/"
+     ]
+    ]
+   },
+   "/": {
+    "code": 200,
+    "location": "",
+    "title": "Trade IT Hardware Supplier � UK &amp; Netherlands | Envision Connect",
+    "canonical": "",
+    "has_5000": false,
+    "has_en_ph": false,
+    "has_nl_ph": false,
+    "hreflang": [
+     [
+      "en",
+      "<base>/"
+     ],
+     [
+      "nl",
+      "<base>/nl/"
+     ]
+    ]
+   }
+  }
+ ],
+ [
+  "   flags",
+  {
+   "polish_entries": 24,
+   "undone": 21,
+   "redirect_lang_prev": 0,
+   "redirect_lang_undone": false
+  }
+ ],
+ [
+  "D forced restore failure: exit and message",
+  [
+   1,
+   "Error: restore failed for page 137408: forced failure"
+  ]
+ ],
+ [
+  "   flags (undone must stay 0)",
+  {
+   "polish_entries": 24,
+   "undone": 21,
+   "redirect_lang_prev": 0,
+   "redirect_lang_undone": false
+  }
+ ],
+ [
+  "   state still polished",
+  true
+ ],
+ [
+  "E clean polish-rollback",
+  [
+   0,
+   [
+    "Success: polish rolled back"
+   ]
+  ]
+ ],
+ [
+  "   probe after rollback (mu-plugin off)",
+  {
+   "/nl/": {
+    "code": 301,
+    "location": "<base>/nl/home-nl/",
+    "title": "",
+    "canonical": "",
+    "has_5000": false,
+    "has_en_ph": false,
+    "has_nl_ph": false,
+    "hreflang": []
+   },
+   "/nl/home-nl/": {
+    "code": 200,
+    "location": "",
+    "title": "Trade IT Hardware Supplier � UK &amp; Netherlands | Envision Connect",
+    "canonical": "",
+    "has_5000": false,
+    "has_en_ph": false,
+    "has_nl_ph": false,
+    "hreflang": [
+     [
+      "en",
+      "<base>/"
+     ],
+     [
+      "nl",
+      "<base>/nl/home-nl/"
+     ]
+    ]
+   },
+   "/nl/over-ons/": {
+    "code": 200,
+    "location": "",
+    "title": "Over ons - Envision Connect",
+    "canonical": "",
+    "has_5000": false,
+    "has_en_ph": false,
+    "has_nl_ph": false,
+    "hreflang": [
+     [
+      "en",
+      "<base>/about-us/"
+     ],
+     [
+      "nl",
+      "<base>/nl/over-ons/"
+     ]
+    ]
+   },
+   "/nl/retourbeleid/": {
+    "code": 200,
+    "location": "",
+    "title": "Retour- en RMA-beleid - Envision Connect",
+    "canonical": "",
+    "has_5000": false,
+    "has_en_ph": true,
+    "has_nl_ph": false,
+    "hreflang": [
+     [
+      "en",
+      "<base>/returns-policy/"
+     ],
+     [
+      "nl",
+      "<base>/nl/retourbeleid/"
+     ]
+    ]
+   },
+   "/": {
+    "code": 200,
+    "location": "",
+    "title": "Trade IT Hardware Supplier � UK &amp; Netherlands | Envision Connect",
+    "canonical": "",
+    "has_5000": false,
+    "has_en_ph": false,
+    "has_nl_ph": false,
+    "hreflang": [
+     [
+      "en",
+      "<base>/"
+     ],
+     [
+      "nl",
+      "<base>/nl/home-nl/"
+     ]
+    ]
+   }
+  }
+ ],
+ [
+  "   rollback equals the true baseline",
+  true
+ ],
+ [
+  "   flags",
+  {
+   "polish_entries": 24,
+   "undone": 24,
+   "redirect_lang_prev": 0,
+   "redirect_lang_undone": true
+  }
+ ],
+ [
+  "F final polish",
+  [
+   0,
+   [
+    "nl home_url now: https://envision-connect.com/stg-nl/nl/",
+    "Success: polished 4 pages"
+   ]
+  ]
+ ],
+ [
+  "   probe final",
+  {
+   "/nl/": {
+    "code": 200,
+    "location": "",
+    "title": "IT-hardware voor de zakelijke markt | Envision Connect",
+    "canonical": "",
+    "has_5000": false,
+    "has_en_ph": false,
+    "has_nl_ph": false,
+    "hreflang": [
+     [
+      "en",
+      "<base>/"
+     ],
+     [
+      "nl",
+      "<base>/nl/"
+     ]
+    ]
+   },
+   "/nl/home-nl/": {
+    "code": 301,
+    "location": "<base>/nl/",
+    "title": "",
+    "canonical": "",
+    "has_5000": false,
+    "has_en_ph": false,
+    "has_nl_ph": false,
+    "hreflang": []
+   },
+   "/nl/over-ons/": {
+    "code": 200,
+    "location": "",
+    "title": "Over ons - Envision Connect",
+    "canonical": "",
+    "has_5000": true,
+    "has_en_ph": false,
+    "has_nl_ph": false,
+    "hreflang": [
+     [
+      "en",
+      "<base>/about-us/"
+     ],
+     [
+      "nl",
+      "<base>/nl/over-ons/"
+     ]
+    ]
+   },
+   "/nl/retourbeleid/": {
+    "code": 200,
+    "location": "",
+    "title": "Retour- en RMA-beleid - Envision Connect",
+    "canonical": "",
+    "has_5000": false,
+    "has_en_ph": false,
+    "has_nl_ph": true,
+    "hreflang": [
+     [
+      "en",
+      "<base>/returns-policy/"
+     ],
+     [
+      "nl",
+      "<base>/nl/retourbeleid/"
+     ]
+    ]
+   },
+   "/": {
+    "code": 200,
+    "location": "",
+    "title": "Trade IT Hardware Supplier � UK &amp; Netherlands | Envision Connect",
+    "canonical": "",
+    "has_5000": false,
+    "has_en_ph": false,
+    "has_nl_ph": false,
+    "hreflang": [
+     [
+      "en",
+      "<base>/"
+     ],
+     [
+      "nl",
+      "<base>/nl/"
+     ]
+    ]
+   }
+  }
+ ],
+ [
+  "   final equals the first polished probe",
+  true
+ ],
+ [
+  "G verify rc",
+  0
+ ]
+]

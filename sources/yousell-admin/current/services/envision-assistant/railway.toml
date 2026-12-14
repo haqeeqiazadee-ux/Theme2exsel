@@ -1,0 +1,15 @@
+# Railway service config (pattern: yousell backend/railway.toml). D9: project `envision-assistant`,
+# EU region, services assistant + redis (Redis 8+, for the RedisJSON/RediSearch checkpointer) + qdrant.
+# Point the Railway service at this file (Settings > Config-as-code path) and keep the root directory
+# at the repository root: the Dockerfile reads src/lib from the repo.
+[build]
+builder = "dockerfile"
+dockerfilePath = "services/envision-assistant/Dockerfile"
+watchPatterns = ["services/envision-assistant/**", "src/lib/**"]
+
+[deploy]
+startCommand = "node dist/bootstrap.mjs"
+healthcheckPath = "/health"
+healthcheckTimeout = 60
+restartPolicyType = "on_failure"
+sleepApplication = false

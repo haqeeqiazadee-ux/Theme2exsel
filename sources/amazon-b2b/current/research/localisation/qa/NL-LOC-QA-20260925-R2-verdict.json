@@ -1,0 +1,334 @@
+{
+  "audit_id": "NL-LOC-QA-20260925-R2",
+  "date": "2026-09-25",
+  "cycle": 2,
+  "authority": "Codex independent R&D audit and final QA",
+  "source_plan": "research/localisation/Exsel-Shop-EU-Localisation-Strategy-v2.md",
+  "final_verdict": "APPROVED",
+  "decision": "All five bounded R2 amendments are applied. The updated v2.1 strategy is approved as the sole execution plan; no cycle-3 full re-audit is required. Implementation remains subject to the plan's named evidence and contract gates.",
+  "criteria": {
+    "SYNTAX": {
+      "verdict": "N/A",
+      "reason": "Strategy audit; v2 and the evidence/verdict JSON inputs parse."
+    },
+    "SEMANTIC": {
+      "verdict": "PASS WITH AMENDMENTS",
+      "reason": "One authoritative plan now exists and language, content, audience and surface responsibilities are coherent after the listed precision fixes."
+    },
+    "LOGIC": {
+      "verdict": "PASS WITH AMENDMENTS",
+      "reason": "The dependency chain is valid except for commerce arithmetic, feed landing consistency and D6 ordering, which have bounded amendments."
+    },
+    "SECURITY": {
+      "verdict": "PASS WITH AMENDMENTS",
+      "reason": "Cookie behavior is fail-closed and counsel-gated; destination cache isolation must be included in the feed/landing tests."
+    },
+    "BUSINESS_RELEVANCE": {
+      "verdict": "PASS WITH AMENDMENTS",
+      "reason": "Scope, tooling, budget and staged launch now match exsel.shop; the Icecat licence decision must follow measured coverage."
+    }
+  },
+  "claims_summary": {
+    "verified": 42,
+    "refuted": 6,
+    "unverifiable": 12,
+    "total": 60,
+    "basis": "Round-1 claims register retained; cycle 2 did not re-open unchanged external claims."
+  },
+  "theme_verification": {
+    "pass": 10,
+    "fail": 0,
+    "total": 10,
+    "zip_entries": 50,
+    "pot_msgids_including_header": 424,
+    "basis": "Round-1 theme verification retained; cycle 2 rechecked only the requested repo citations."
+  },
+  "resolution_counts": {
+    "RESOLVED": 14,
+    "PARTIALLY RESOLVED": 5,
+    "NOT RESOLVED": 0,
+    "total": 19
+  },
+  "resolution_table": [
+    {
+      "id": "NLQ-001",
+      "prior_severity": "CRITICAL",
+      "resolution": "RESOLVED",
+      "evidence": "V1 begins with a dated SUPERSEDED banner; v2 title and section 1 make v2 the sole authoritative execution plan and retain Envision only as history.",
+      "gate_assessment": "No gate required; authority is unambiguous."
+    },
+    {
+      "id": "NLQ-002",
+      "prior_severity": "CRITICAL",
+      "resolution": "PARTIALLY RESOLVED",
+      "evidence": "Section 3.2 assigns amazon-b2b sole commerce authority, names fields/fail-closed cases, and section 9 orders the contract before storefront use, but exact money/rounding, shipping tax, supply facts and response-level errors are not fixed.",
+      "gate_assessment": "The gate is correctly placed but not arithmetically complete; see NLQ-020."
+    },
+    {
+      "id": "NLQ-003",
+      "prior_severity": "HIGH",
+      "resolution": "RESOLVED",
+      "evidence": "Section 3.1 makes URL locale the sole language authority, removes language from destination state, and names a regression test proving country state cannot alter /nl/.",
+      "gate_assessment": "Executable code/test prerequisite; it does not hide a design choice."
+    },
+    {
+      "id": "NLQ-004",
+      "prior_severity": "HIGH",
+      "resolution": "PARTIALLY RESOLVED",
+      "evidence": "Section 3.3 defines the no-cookie default offer, canonical JSON-LD, destination cache key and crawler test, but non-default destination feeds have no destination-stable landing offer or price-match test.",
+      "gate_assessment": "Crawler/cache test is executable; Merchant Center acceptance remains incomplete; see NLQ-021."
+    },
+    {
+      "id": "NLQ-005",
+      "prior_severity": "HIGH",
+      "resolution": "RESOLVED",
+      "evidence": "Section 3.4 records storage, purpose, writer, retention, data, basis and no-cookie behavior; persistent preference requires counsel/DPO approval or degrades to session-only.",
+      "gate_assessment": "Precise fail-closed counsel gate, not a hidden design decision."
+    },
+    {
+      "id": "NLQ-006",
+      "prior_severity": "HIGH",
+      "resolution": "PARTIALLY RESOLVED",
+      "evidence": "Section 4.1 specifies a locale-by-brand-by-GTIN-by-field audit, evidence artifact, provenance/rights flags and publication rules, but lacks catalogue thresholds and section 9 signs D6 before the audit.",
+      "gate_assessment": "Audit is executable, but its decision rule and sequence are incomplete; see NLQ-022."
+    },
+    {
+      "id": "NLQ-007",
+      "prior_severity": "HIGH",
+      "resolution": "RESOLVED",
+      "evidence": "Section 4.2 validates check digits, zero-pads GTIN-8/12/13/14, preserves non-zero indicators, and constrains secondary brand+MPN joins with collisions, confidence, review and receipts.",
+      "gate_assessment": "Executable identity contract."
+    },
+    {
+      "id": "NLQ-008",
+      "prior_severity": "HIGH",
+      "resolution": "PARTIALLY RESOLVED",
+      "evidence": "Section 3.5 specifies ten representative spike tests before lock-in, but test 10 has no numeric performance budget and the custom fallback is not required to pass the same suite.",
+      "gate_assessment": "Tests 1-9 are precise; performance and fallback selection are not deterministic."
+    },
+    {
+      "id": "NLQ-009",
+      "prior_severity": "HIGH",
+      "resolution": "PARTIALLY RESOLVED",
+      "evidence": "D2 must be signed before build and section 8 specifies identity, VIES, manual review and consumer refusal, but the pending-business order hold/release/reject lifecycle is undefined.",
+      "gate_assessment": "Audience choice is explicit; pending eligibility must be made fail-closed."
+    },
+    {
+      "id": "NLQ-010",
+      "prior_severity": "HIGH",
+      "resolution": "RESOLVED",
+      "evidence": "Section 5 covers email, invoice, account, checkout, commerce wording, feeds, schema, sitemap, search, assistant, legal, accessibility and formatting surfaces with mechanism, owner and test.",
+      "gate_assessment": "Executable surface matrix."
+    },
+    {
+      "id": "NLQ-011",
+      "prior_severity": "HIGH",
+      "resolution": "RESOLVED",
+      "evidence": "Section 6 removes GPU/QE from MVP and permits re-entry only at measured scale or demonstrated predictive value.",
+      "gate_assessment": "Measured re-entry rule; no hidden MVP dependency."
+    },
+    {
+      "id": "NLQ-012",
+      "prior_severity": "HIGH",
+      "resolution": "RESOLVED",
+      "evidence": "Section 4.3 requires an ingestion allowlist, pre-storage dropping, row provenance, a build-failing schema test and counsel/provider-contract approval before first ingest.",
+      "gate_assessment": "Executable and ordered before ingest."
+    },
+    {
+      "id": "NLQ-013",
+      "prior_severity": "HIGH",
+      "resolution": "RESOLVED",
+      "evidence": "Section 9 uses one permanent-URL staged foundation and keeps locale output noindex until QA.",
+      "gate_assessment": "No obsolete migration remains."
+    },
+    {
+      "id": "NLQ-014",
+      "prior_severity": "MEDIUM",
+      "resolution": "RESOLVED",
+      "evidence": "The n=260 JSON recomputes to 163/260 empty long descriptions (62.7%) and means 10.4/25.0/96.9; section 11 distinguishes API totals from sitemap URL counts.",
+      "gate_assessment": "Reproducible evidence supplied."
+    },
+    {
+      "id": "NLQ-015",
+      "prior_severity": "MEDIUM",
+      "resolution": "RESOLVED",
+      "evidence": "Section 11 withdraws exact iDEAL/Wero dates and retains only the verified Q1 2026/end-2027 wording.",
+      "gate_assessment": "No unsupported date remains operative."
+    },
+    {
+      "id": "NLQ-016",
+      "prior_severity": "MEDIUM",
+      "resolution": "RESOLVED",
+      "evidence": "Section 2 treats je as proposed and gates lock on native-reviewer validation with 3-5 representative buyer types.",
+      "gate_assessment": "Small but executable validation before lock."
+    },
+    {
+      "id": "NLQ-017",
+      "prior_severity": "MEDIUM",
+      "resolution": "RESOLVED",
+      "evidence": "Section 10 supplies owned one-off/recurring work packages, quote-needed items, per-locale cost and 20% effort contingency.",
+      "gate_assessment": "Unknown vendor prices are honestly quote-gated."
+    },
+    {
+      "id": "NLQ-018",
+      "prior_severity": "MEDIUM",
+      "resolution": "RESOLVED",
+      "evidence": "Section 7 withdraws MetricX/3% bars, pre-registers defects, calibrates from a 100%-reviewed pilot, and keeps reviewer/Codex launch gates.",
+      "gate_assessment": "Calibration precedes future thresholds; the prior unsupported claim is gone."
+    },
+    {
+      "id": "NLQ-019",
+      "prior_severity": "LOW",
+      "resolution": "RESOLVED",
+      "evidence": "D4 makes ccTLDs optional and conditional on RDAP/trademark checks rather than a launch dependency.",
+      "gate_assessment": "Optional check is proportionate."
+    }
+  ],
+  "repo_citation_verification": {
+    "method": "Python UTF-8 read/grep with one-based line numbering and JSON parse",
+    "overall": "PASS",
+    "pass": 6,
+    "fail": 0,
+    "checks": [
+      {
+        "citation": "roadmap/phase2/amazon_own/ff-amz-region.php:132",
+        "result": "PASS",
+        "observed": "FF_REGION_CONVERSION_ENABLED is defined false."
+      },
+      {
+        "citation": "roadmap/phase2/amazon_own/ff-amz-region.php:173-208",
+        "result": "PASS",
+        "observed": "All shown market records carry language => en; this range is the market table, not the ff_region_bundle body."
+      },
+      {
+        "citation": "roadmap/phase2/amazon_own/ff-amz-region.php:508",
+        "result": "PASS",
+        "observed": "The bundle output hardcodes language => en."
+      },
+      {
+        "citation": "roadmap/phase2/amazon_own/ff-amz-region.php:567",
+        "result": "PASS",
+        "observed": "Preference parsing overwrites out[language] to en."
+      },
+      {
+        "citation": "roadmap/phase2/amazon_own/ff-amz-region.php:1397",
+        "result": "PASS",
+        "observed": "The function begins at 1397; its unconditional return true is at line 1418."
+      },
+      {
+        "citation": "config/exsel_region_contract.json:currency_policy.conversion.enabled",
+        "result": "PASS",
+        "observed": true
+      }
+    ]
+  },
+  "new_material_logic": [
+    {
+      "section": "3.2",
+      "result": "AMEND",
+      "finding": "Commerce authority and fail-closed scenarios are sound, but exact money/tax representations and response errors are incomplete.",
+      "issue": "NLQ-020"
+    },
+    {
+      "section": "3.3",
+      "result": "AMEND",
+      "finding": "Default crawler output is coherent, but non-default destination feeds lack stable matching landing offers; default destination must not be described as shipping origin.",
+      "issue": "NLQ-021"
+    },
+    {
+      "section": "3.4",
+      "result": "PASS",
+      "finding": "Storage is bounded, hints are not persisted, no-cookie behavior is explicit and persistent preference is fail-closed on counsel review."
+    },
+    {
+      "section": "3.5",
+      "result": "AMEND",
+      "finding": "Tests 1-9 are concrete; test 10 needs numeric budgets and any fallback must pass the same suite.",
+      "issue": "NLQ-008"
+    },
+    {
+      "section": "4.2",
+      "result": "PASS",
+      "finding": "GTIN canonicalisation prevents unsafe identifier collapse."
+    },
+    {
+      "section": "4.3",
+      "result": "PASS",
+      "finding": "Allowlist, pre-storage drop, provenance, test and rights gate are enforceable before ingest."
+    },
+    {
+      "section": "5",
+      "result": "PASS",
+      "finding": "Material localization surfaces have mechanisms, owners and tests."
+    },
+    {
+      "section": "8",
+      "result": "AMEND",
+      "finding": "B2B pending validation needs an explicit fail-closed order lifecycle.",
+      "issue": "NLQ-009"
+    },
+    {
+      "section": "9",
+      "result": "AMEND",
+      "finding": "D6 is signed before the Icecat audit that should inform it.",
+      "issue": "NLQ-022"
+    }
+  ],
+  "issues": [
+    {
+      "id": "NLQ-020",
+      "severity": "HIGH",
+      "section": "3.2",
+      "finding": "The commerce contract is not arithmetically executable: amount types/exponents/rounding and shipping-tax splits are absent; no-offer errors cannot live in a per-offer field; auditable supply facts are not exposed.",
+      "evidence": [
+        "V2 section 3.2 required-field list",
+        "V2 section 3.2 missing-offer case"
+      ],
+      "required_amendment": "Version the schema; use exact ISO-4217 money; split item/shipping net, VAT and gross with invariants; expose seller/ship-from tax evidence or its receipt; move status/errors to the response envelope."
+    },
+    {
+      "id": "NLQ-021",
+      "severity": "HIGH",
+      "section": "3.3",
+      "finding": "A locale-by-destination Merchant Center feed can advertise a price/currency that its shared locale URL never exposes as the stable no-cookie/default landing offer.",
+      "evidence": [
+        "V2 section 3.3 default-destination offer",
+        "V2 section 3.3 one feed per locale by destination"
+      ],
+      "required_amendment": "Provide a stable crawlable destination-qualified offer landing state matching feed price, availability, currency and JSON-LD, or publish only locale-default feeds; add feed-match and A-B-A cache-isolation tests."
+    },
+    {
+      "id": "NLQ-022",
+      "severity": "HIGH",
+      "section": "2 D6, 4.1, 9",
+      "finding": "Sequence step 1 signs Open-vs-Full D6 before step 4 runs the Icecat coverage/rights audit meant to determine that decision.",
+      "evidence": [
+        "V2 section 2 D6",
+        "V2 section 4.1",
+        "V2 section 9 steps 1 and 4"
+      ],
+      "required_amendment": "Run a versioned representative Icecat audit first, apply explicit per-locale coverage/rights thresholds, then sign D6 before any ingest or fixture load."
+    }
+  ],
+  "ranked_amendments": [
+    "Complete the destination commerce wire schema with exact money, shipping tax, supply evidence, invariants and response-level errors.",
+    "Make each destination feed price match a stable crawlable landing offer and add feed-to-page plus cache-isolation tests.",
+    "Move D6 after a versioned Icecat audit and add explicit per-locale Open/Full/launch thresholds.",
+    "Give the Polylang performance spike numeric budgets and run the same acceptance suite against any fallback.",
+    "Make B2B pending validation fail closed with explicit hold, approval, rejection, expiry and audit states."
+  ],
+  "evidence_recheck": {
+    "path": "research/localisation/evidence/envision-product-sample-260.json",
+    "n": 260,
+    "unique_ids": 260,
+    "unique_skus": 260,
+    "no_long_description": 163,
+    "pct_no_long": 62.7,
+    "mean_name_w": 10.4,
+    "mean_short_w": 25.0,
+    "mean_long_w_nonempty": 96.9,
+    "metadata_matches_recomputation": true,
+    "sha256": "f9d84c09b34d6b1e2f25d6d9d4a049fdc3240a3eabcc9dcbf5a05206fb4cd4f8"
+  },
+  "mutation_statement": "Only research/localisation/qa/NL-LOC-QA-20260925-R2-verdict.md and its JSON twin were written. No strategy, packet, evidence, theme, runtime, workbook or git state was modified."
+}

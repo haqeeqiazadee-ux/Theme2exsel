@@ -1,0 +1,3338 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: theme2exsel 1.2.0-dev\n"
+"POT-Creation-Date: 2026-10-10 00:00+0000\n"
+"PO-Revision-Date: 2026-10-27 00:00+0000\n"
+"Last-Translator: Machine drafts, native review pending: RunPod Ollama draft history for rows present before 2026-10-27; agent:claude I008 machine drafts for the 19 rows whose origin comment is agent:claude/machine_draft/native_review_pending/I008/2026-10-27\n"
+"Language-Team: nl_BE native review pending\n"
+"Language: nl_BE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Draft-Provenance: I008 2026-10-27: 19 entries appended by agent:claude as machine_draft; no native, legal, launch or production approval\n"
+"X-Generator: scripts/localisation/locale_pipeline.py\n"
+"X-Owner-Approval: 2026-09-26 machine wording applies only to rows present before 2026-10-27; the 19 agent:claude I008 rows of 2026-10-27 are not owner-approved; native review pending; rows added 2026-12-08 are Codex machine drafts and not owner-approved\n"
+"X-Register: informal (je)\n"
+"X-Review-State: machine_draft_owner_approved_soft=18_blocked=0\n"
+"X-Soft-Count-Scope: owner_approved_soft counts the offline soft-warning pass mode. It includes 1 new agent:claude I008 entry that carry no owner approval.\n"
+
+# origin: existing_pack
+#: 404.php:15 inc/template-tags.php:370
+msgid "Page not found"
+msgstr "Pagina niet gevonden"
+
+# origin: existing_pack
+#: 404.php:16
+msgid "That address does not lead to a page on this store. Search the catalogue, start from a department, or ask a person."
+msgstr "Dat adres leidt niet naar een pagina op deze winkel. Zoek in de catalogus, begin bij een afdeling, of vraag een persoon."
+
+# origin: existing_pack
+#: 404.php:16
+msgid "That address does not lead to a page on this store. Search the catalogue or start from a department."
+msgstr "Dat adres leidt niet naar een pagina op deze winkel. Zoek in de catalogus of begin bij een afdeling."
+
+# origin: existing_pack
+#: 404.php:19
+msgid "Find what you were looking for"
+msgstr "Vind wat je zocht"
+
+# origin: existing_pack
+#: 404.php:21
+msgid "Search the catalogue"
+msgstr "Zoek in de catalogus"
+
+# origin: existing_pack
+#: 404.php:24 search.php:216
+msgid "Largest departments by item count"
+msgstr "Grootste afdelingen op basis van het aantal artikelen"
+
+# origin: existing_pack
+#: 404.php:30 inc/assistant.php:49 inc/home.php:252
+msgid "Question from the website"
+msgstr "Vraag van de website"
+
+# origin: existing_pack
+#: 404.php:32 404.php:32 inc/assistant.php:41 inc/home.php:254 inc/product.php:196 search.php:170
+msgid "Ask a person"
+msgstr "Vraag een persoon"
+
+# origin: existing_pack
+#: 404.php:32 search.php:170 search.php:228
+msgid "Tell us what you need; a person replies."
+msgstr "Vertel ons wat je nodig hebt; een persoon antwoordt."
+
+# origin: existing_pack
+#: front-page.php:69
+msgid "Shop by brand"
+msgstr "Winkel per merk"
+
+# origin: existing_pack
+#: front-page.php:73
+msgid "See all departments"
+msgstr "Bekijk alle afdelingen"
+
+# origin: existing_pack
+#: front-page.php:87 inc/customizer.php:118 inc/locale-home.php:21 inc/locale-home.php:37
+msgid "Shop by department"
+msgstr "Winkel per afdeling"
+
+# origin: existing_pack
+#: header.php:19
+msgid "Skip to product"
+msgstr "Ga naar het product"
+
+# origin: existing_pack
+#: header.php:19
+msgid "Skip to main content"
+msgstr "Ga naar de hoofdinhoud"
+
+# origin: existing_pack
+#: inc/assistant.php:146 inc/home.php:222 inc/locale-home.php:13 inc/locale-home.php:49 inc/template-tags.php:253 inc/template-tags.php:786
+msgid "Find a product"
+msgstr "Zoek een product"
+
+# origin: existing_pack
+#: inc/assistant.php:147 inc/customizer.php:39 inc/home.php:223 inc/template-tags.php:456 inc/template-tags.php:779
+msgid "Delivery"
+msgstr "Levering"
+
+# origin: existing_pack
+#: inc/assistant.php:148 inc/customizer.php:45 inc/home.php:224 inc/template-tags.php:205 inc/template-tags.php:809
+msgid "Returns"
+msgstr "Retourneren"
+
+# origin: existing_pack
+#: inc/assistant.php:149 inc/customizer.php:69 inc/home.php:225
+msgid "Warranty"
+msgstr "Garantie"
+
+# origin: existing_pack
+#: inc/assistant.php:150 inc/home.php:226
+msgid "Getting a price"
+msgstr "Een prijs aanvragen"
+
+# origin: existing_pack
+#: inc/assistant.php:151 inc/home.php:227
+msgid "Ordering as a business"
+msgstr "Bestellen als bedrijf"
+
+# origin: existing_pack
+#: inc/assistant.php:152 inc/home.php:251
+msgid "My quote list"
+msgstr "Mijn offerte lijst"
+
+# origin: existing_pack
+#. translators: %s: clause link
+#: inc/assistant.php:193 inc/template-tags.php:1119 inc/template-tags.php:1145 inc/template-tags.php:1154
+#, php-format
+msgid "Source: %s"
+msgstr "Bron: %s"
+
+# origin: existing_pack
+#: inc/assistant.php:210
+msgid "our contact page"
+msgstr "onze contactpagina"
+
+# origin: existing_pack
+#. translators: %s: the site name (Settings > General)
+#: inc/assistant.php:25
+#, php-format
+msgid "Help from %s — automated"
+msgstr "Hulp van %s — geautomatiseerd"
+
+# origin: existing_pack
+#. translators: %s: the site name (Settings > General)
+#: inc/assistant.php:26
+msgid "This is an automated helper; it answers from this page and our published terms. A person replies to anything it can't:"
+msgstr "Dit is een geautomatiseerde helper; deze antwoordt vanaf deze pagina en onze gepubliceerde voorwaarden. Een persoon antwoordt op alles wat het niet kan:"
+
+# origin: existing_pack
+#. translators: %s: the site name (Settings > General)
+#: inc/assistant.php:27
+msgid "Help"
+msgstr "Hulp"
+
+# origin: existing_pack
+#: inc/assistant.php:28
+msgid "Close help"
+msgstr "Sluit hulp"
+
+# origin: existing_pack
+#: inc/assistant.php:29
+msgid "Common questions"
+msgstr "Veelgestelde vragen"
+
+# origin: existing_pack
+#: inc/assistant.php:30
+msgid "Ask a question about this page"
+msgstr "Stel een vraag over deze pagina"
+
+# origin: existing_pack
+#: inc/assistant.php:31
+msgid "Ask"
+msgstr "Vraag"
+
+# origin: existing_pack
+#: inc/assistant.php:32
+msgid "You asked"
+msgstr "Je hebt gevraagd"
+
+# origin: existing_pack
+#: inc/assistant.php:33
+msgid "Automated answer from this page"
+msgstr "Geautomatiseerd antwoord van deze pagina"
+
+# origin: existing_pack
+#: inc/assistant.php:34
+msgid "Automated answer from our published terms"
+msgstr "Geautomatiseerd antwoord uit onze gepubliceerde voorwaarden"
+
+# origin: existing_pack
+#: inc/assistant.php:35
+msgid "Automated answer"
+msgstr "Geautomatiseerd antwoord"
+
+# origin: pod_machine_draft
+#: inc/assistant.php:36
+msgid "Type what you are looking for: a product name, brand, part number or EAN."
+msgstr "Typ wat je zoekt: een productnaam, merk, onderdeelnummer of EAN."
+
+# origin: existing_pack
+#: inc/assistant.php:37
+msgid "Matching products loaded on this page:"
+msgstr "Overeenkomende producten werden geladen op deze pagina:"
+
+# origin: existing_pack
+#: inc/assistant.php:38
+msgid "Matching departments on this page:"
+msgstr "Overeenkomende afdelingen op deze pagina:"
+
+# origin: existing_pack
+#: inc/assistant.php:39
+msgid "Nothing loaded on this page matches that."
+msgstr "Niets op deze pagina komt overeen met je zoekopdracht."
+
+# origin: existing_pack
+#: inc/assistant.php:40
+msgid "Search the whole catalogue for it"
+msgstr "Zoek het in de volledige catalogus"
+
+# origin: existing_pack
+#: inc/assistant.php:42
+msgid "Not what you needed? Ask a person"
+msgstr "Niet wat je zocht? Stel een vraag aan een persoon"
+
+# origin: existing_pack
+#: inc/assistant.php:43
+msgid "I can't answer that from this page or our terms, and I won't guess. A person can: send us the question and we reply."
+msgstr "Ik kan dat niet beantwoorden vanuit deze pagina of onze voorwaarden, en ik ga niet gissen. Een persoon kan: stuur ons de vraag en wij antwoorden."
+
+# origin: existing_pack
+#: inc/assistant.php:44
+msgid "Send your question to a person"
+msgstr "Stuur je vraag naar een persoon"
+
+# origin: pod_machine_draft
+#: inc/assistant.php:45
+msgid "Your quote list holds"
+msgstr "Je offerte lijst bevat"
+
+# origin: pod_machine_draft
+#: inc/assistant.php:46
+msgid "Your quote list is empty. Use Add to quote list on any product."
+msgstr "Je offerte lijst is leeg. Gebruik 'Toevoegen aan offerte lijst' bij elk product."
+
+# origin: existing_pack
+#: inc/assistant.php:47
+msgid "It is saved in this browser only."
+msgstr "Het is alleen opgeslagen in deze browser."
+
+# origin: pod_machine_draft
+#: inc/assistant.php:48
+msgid "Open your quote list"
+msgstr "Open je offerte lijst"
+
+# origin: existing_pack
+#: inc/assistant.php:50
+msgid "Ask a person instead"
+msgstr "Vraag het liever aan een persoon"
+
+# origin: existing_pack
+#. translators: %s: number of items
+#: inc/catalogue-data.php:552 inc/catalogue-data.php:760
+#, php-format
+msgid "%s items for trade buyers"
+msgstr "%s artikelen voor zakelijke kopers"
+
+# origin: existing_pack
+#: inc/catalogue-data.php:555 inc/home.php:34
+msgid "Shop now"
+msgstr "Shop nu"
+
+# origin: existing_pack
+#: inc/catalogue-data.php:555 inc/home.php:313 inc/template-tags.php:766
+msgid "Open a trade account"
+msgstr "Open een handelsaccount"
+
+# origin: pod_machine_draft
+#. translators: %s: billing country name
+#: inc/checkout-fields.php:100
+#, php-format
+msgid "Enter a VAT number valid for %s: 8 to 15 letters and digits."
+msgstr "Voer een BTW-nummer in dat geldig is voor %s: 8 tot 15 letters en cijfers."
+
+# origin: existing_pack
+#: inc/checkout-fields.php:120
+msgid "Purchase order number"
+msgstr "Bestelnummer"
+
+# origin: pod_machine_draft
+#: inc/checkout-fields.php:121
+msgid "Printed on our invoice so your accounts team can match it."
+msgstr "Gedrukt op onze factuur zodat je administratie het kan matchen."
+
+# origin: pod_machine_draft
+#: inc/checkout-fields.php:130
+msgid "VAT number"
+msgstr "BTW-nummer"
+
+# origin: existing_pack
+#: inc/checkout-fields.php:131
+msgid "With the country prefix, for example NL123456789B01."
+msgstr "Met het landprefix, bijvoorbeeld NL123456789B01."
+
+# origin: pod_machine_draft
+#: inc/checkout-fields.php:163
+msgid "This VAT number could not be confirmed with the EU VAT register (VIES). Check it, or leave the field empty and we will contact you."
+msgstr "Dit BTW-nummer kon niet worden bevestigd met het EU BTW-register (VIES). Controleer het, of laat het veld leeg en wij nemen contact met je op."
+
+# origin: existing_pack
+#: inc/checkout-fields.php:169
+msgid "Use letters, numbers, spaces, dots, dashes and slashes only, up to 35 characters."
+msgstr "Gebruik alleen letters, cijfers, spaties, punten, streepjes en schuine strepen, tot 35 tekens."
+
+# origin: pod_machine_draft
+#. translators: 1: billing country name, 2: format example such as NL123456789B01
+#: inc/checkout-fields.php:97
+#, php-format
+msgid "Enter a VAT number valid for %1$s, for example %2$s."
+msgstr "Voer een BTW-nummer in dat geldig is voor %1$s, bijvoorbeeld %2$s."
+
+# origin: existing_pack
+#: inc/customizer.php:109
+msgid "United Kingdom"
+msgstr "Verenigd Koninkrijk"
+
+# origin: existing_pack
+#: inc/customizer.php:116
+msgid "Get to know us"
+msgstr "Leer ons kennen"
+
+# origin: existing_pack
+#: inc/customizer.php:117
+msgid "Trade with us"
+msgstr "Werk met ons"
+
+# origin: existing_pack
+#: inc/customizer.php:119
+msgid "Let us help you"
+msgstr "Laat ons je helpen"
+
+# origin: existing_pack
+#: inc/customizer.php:215
+msgid "theme2exsel shows prices only while WooCommerce calculates tax. Switch on WooCommerce > Settings > General > \"Enable tax rates and calculations\", then switch Show prices on. How each price is laid out (excluding VAT with VAT listed separately, one total price, or US sales tax) follows the destination and is set by the theme. Until then every page stays on price on enquiry."
+msgstr "theme2exsel toont prijzen terwijl WooCommerce de belasting berekent. Schakel WooCommerce > Instellingen > Algemeen > \"Belastingtarieven en -berekeningen\" in, schakel vervolgens \"Prijzen tonen\" in. Hoe elke prijs wordt weergegeven (exclusief BTW met BTW apart vermeld, één totaalbedrag, of Amerikaanse omzetbelasting) volgt de bestemming en wordt ingesteld door het thema. Tot die tijd blijft elke pagina op prijs op aanvraag staan."
+
+# origin: existing_pack
+#: inc/customizer.php:224
+msgid "theme2exsel: prices are switched on, but no destination price presentation is available (the region layer is not active), so every page stays on price on enquiry and the basket, checkout and account pages are closed."
+msgstr "theme2exsel: prijzen zijn ingeschakeld, maar er is geen prijsweergave voor de bestemming beschikbaar (de regio-laag is niet actief), dus elke pagina blijft op prijs op aanvraag staan en de winkelwagen, afrekenpagina en accountpagina's zijn gesloten."
+
+# origin: existing_pack
+#: inc/customizer.php:266
+msgid "theme2exsel: the basket, checkout and account pages are closed to shoppers (\"Basket unavailable until pricing is configured\"). Switch on WooCommerce > Settings > General > \"Enable tax rates and calculations\"."
+msgstr "theme2exsel: de winkelwagen, afrekenpagina en accountpagina's zijn gesloten voor shoppers (\"Winkelwagen niet beschikbaar totdat de prijzen zijn geconfigureerd\"). Schakel WooCommerce > Instellingen > Algemeen > \"Belastingtarieven en -berekeningen\" in."
+
+# origin: existing_pack
+#: inc/customizer.php:27
+msgid "Pricing"
+msgstr "Prijzen"
+
+# origin: existing_pack
+#. translators: %s: minimum order quantity
+#: inc/customizer.php:33 inc/product.php:356
+msgid "Quantity"
+msgstr "Hoeveelheid"
+
+# origin: existing_pack
+#: inc/customizer.php:419 inc/template-tags.php:636 woocommerce/content-single-product.php:303
+msgid "This page carries no price: trade terms are quoted per customer."
+msgstr "Deze pagina bevat geen prijs: handelsvoorwaarden worden per klant geciteerd."
+
+# origin: existing_pack
+#: inc/customizer.php:420
+msgid "Trade terms are quoted per customer."
+msgstr "Handelsvoorwaarden worden per klant geciteerd."
+
+# origin: pod_machine_draft
+#: inc/customizer.php:502
+msgid "theme2exsel"
+msgstr "theme2exsel"
+
+# origin: existing_pack
+#: inc/customizer.php:503
+msgid "Store-wide options. Defaults are the certified theme2exsel values."
+msgstr "Winkelbrede opties. Standaardwaarden zijn de gecertificeerde theme2exsel-waarden."
+
+# origin: existing_pack
+#: inc/customizer.php:509
+msgid "Store and prices"
+msgstr "Winkel en prijzen"
+
+# origin: existing_pack
+#: inc/customizer.php:51
+msgid "Cancellation"
+msgstr "Annulering"
+
+# origin: existing_pack
+#: inc/customizer.php:523
+msgid "Show prices"
+msgstr "Prijzen tonen"
+
+# origin: existing_pack
+#: inc/customizer.php:524
+msgid "Off (default): every catalogue and product page says \"Price on enquiry\" and offers the quote list. On: the price in the presentation of the destination (excluding VAT with VAT listed separately for the United Kingdom and the Netherlands, one total price elsewhere, US sales tax for the United States), the add-to-basket form, and Product structured data with an offer. Needs WooCommerce tax calculation enabled and a destination price presentation; otherwise it stays off."
+msgstr "Uit (standaard): elke catalogus- en productpagina toont \"Prijs op aanvraag\" en biedt de offertelijst. Aan: de prijs in de presentatie van de bestemming (exclusief BTW met BTW apart vermeld voor het Verenigd Koninkrijk en Nederland, één totaalbedrag elders, Amerikaanse omzetbelasting voor de Verenigde Staten), het toevoegen aan de winkelwagen-formulier, en Product gestructureerde data met een aanbieding. Vereist dat WooCommerce belastingberekening is ingeschakeld en een prijsweergave voor de bestemming; anders blijft het uit."
+
+# origin: existing_pack
+#: inc/customizer.php:529
+msgid "Contact page (a human route for questions when there is no enquiry email; none = no automated helper without an email)"
+msgstr "Contactpagina (een menselijke route voor vragen wanneer er geen contact e-mail is; geen = geen geautomatiseerde hulp zonder e-mail)"
+
+# origin: existing_pack
+#: inc/customizer.php:531
+msgid "Locale pills (footer, comma-separated)"
+msgstr "Locale pills (voetnoot, komma-gescheiden)"
+
+# origin: existing_pack
+#: inc/customizer.php:532
+msgid "Automated helper endpoint (same-origin path, empty = answers from the page only)"
+msgstr "Geautomatiseerde helper endpoint (zelfde oorsprong pad, leeg = antwoorden alleen van de pagina)"
+
+# origin: existing_pack
+#: inc/customizer.php:543
+msgid "Trade terms (nine rows)"
+msgstr "Handelsvoorwaarden (negen rijen)"
+
+# origin: pod_machine_draft
+#: inc/customizer.php:545
+msgid "Shown in the footer, the buy box, the trade FAQ and the automated helper. Restate your published terms only; cite the clause."
+msgstr "Wordt weergegeven in de voettekst, de koopbox, de handels FAQ en de geautomatiseerde helper. Herhaal alleen je gepubliceerde voorwaarden; citeer de clausule."
+
+# origin: existing_pack
+#. translators: 1: row number, 2: field name
+#: inc/customizer.php:565
+#, php-format
+msgid "Term %1$d: %2$s"
+msgstr "Voorwaarde %1$d: %2$s"
+
+# origin: existing_pack
+#: inc/customizer.php:57
+msgid "Resold goods"
+msgstr "Doorgeverkochte goederen"
+
+# origin: existing_pack
+#: inc/customizer.php:575
+msgid "Home hero tiles (six)"
+msgstr "Home hero tiles (zes)"
+
+# origin: existing_pack
+#: inc/customizer.php:577
+msgid "Leave a field empty to use the default: the six largest product categories that have a thumbnail, their item counts, links and product photos."
+msgstr "Laat een veld leeg om de standaardwaarde te gebruiken: de zes grootste productcategorieën die een thumbnail hebben, hun itemaantallen, links en productfoto's."
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:586
+#, php-format
+msgid "Tile %d title"
+msgstr "Tegel %d titel"
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:589
+#, php-format
+msgid "Tile %d line"
+msgstr "Tegel %d regel"
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:592
+#, php-format
+msgid "Tile %d ground colour"
+msgstr "Tegel %d achtergrondkleur"
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:595
+#, php-format
+msgid "Tile %d link"
+msgstr "Tegel %d link"
+
+# origin: existing_pack
+#. translators: 1: tile number, 2: image number
+#: inc/customizer.php:607
+#, php-format
+msgid "Tile %1$d image %2$d"
+msgstr "Tegel %1$d afbeelding %2$d"
+
+# origin: existing_pack
+#: inc/customizer.php:615
+msgid "Home answer card"
+msgstr "Home antwoordkaart"
+
+# origin: existing_pack
+#: inc/customizer.php:617
+msgid "Kicker"
+msgstr "Kopregel"
+
+# origin: existing_pack
+#: inc/customizer.php:618
+msgid "Heading (H1; empty = site name and tagline)"
+msgstr "Kop (H1; leeg = sitenaam en slogan)"
+
+# origin: existing_pack
+#: inc/customizer.php:619
+msgid "Answer paragraph (empty = built from your largest departments)"
+msgstr "Antwoordparagraaf (leeg = gebaseerd op je grootste afdelingen)"
+
+# origin: existing_pack
+#: inc/customizer.php:620
+msgid "New-in rail length (4 to 24)"
+msgstr "Lengte van nieuwe-in rail (4 tot 24)"
+
+# origin: existing_pack
+#: inc/customizer.php:63
+msgid "Damage"
+msgstr "Schade"
+
+# origin: existing_pack
+#: inc/customizer.php:631
+msgid "Footer link columns"
+msgstr "Voetkolom links"
+
+# origin: existing_pack
+#: inc/customizer.php:633
+msgid "Each column shows the menu assigned to Footer column N; with no menu it lists the store pages that exist (shop, account, basket, privacy policy, terms)."
+msgstr "Elke kolom toont het menu dat is toegewezen aan Voetkolom N; zonder menu worden de winkelpagina's weergegeven die bestaan (winkel, account, winkelwagen, privacybeleid, voorwaarden)."
+
+# origin: existing_pack
+#. translators: %d: column number
+#: inc/customizer.php:640
+#, php-format
+msgid "Column %d heading"
+msgstr "Kolom %d kop"
+
+# origin: existing_pack
+#: inc/customizer.php:65 inc/template-tags.php:780 inc/template-tags.php:858
+msgid "Returns policy"
+msgstr "Retourbeleid"
+
+# origin: pod_machine_draft
+#: inc/customizer.php:75
+msgid "Account"
+msgstr "Account"
+
+# origin: existing_pack
+#: inc/customizer.php:90
+msgid "Blue (white type)"
+msgstr "Blauw (witte tekst)"
+
+# origin: existing_pack
+#: inc/customizer.php:91
+msgid "Orange (ink type)"
+msgstr "Oranje (inkt tekst)"
+
+# origin: existing_pack
+#: inc/customizer.php:92
+msgid "Purple (white type)"
+msgstr "Paars (witte tekst)"
+
+# origin: existing_pack
+#: inc/customizer.php:93
+msgid "Lilac (ink type)"
+msgstr "Lila (inkt tekst)"
+
+# origin: existing_pack
+#: inc/customizer.php:94
+msgid "Lime (ink type)"
+msgstr "Limoen (inkt tekst)"
+
+# origin: existing_pack
+#: inc/customizer.php:95
+msgid "Ink (white type)"
+msgstr "Inkt (witte tekst)"
+
+# origin: existing_pack
+#: inc/dmcc.php:151
+msgid "excl. VAT"
+msgstr "excl. BTW"
+
+# origin: existing_pack
+#: inc/dmcc.php:157 inc/price-presentation.php:654 inc/price-presentation.php:657
+msgid "plus applicable sales tax"
+msgstr "plus toepasselijke omzetbelasting"
+
+# origin: pod_machine_draft
+#: inc/dmcc.php:373
+msgid "Trade catalogue"
+msgstr "Handelscatalogus"
+
+# origin: pod_machine_draft
+#. translators: %d: product ID
+#: inc/dmcc.php:414
+#, php-format
+msgid "Product %d"
+msgstr "Product %d"
+
+# origin: existing_pack
+#: inc/enqueue.php:100
+msgid "Quantity must be a whole number from 1 to 999."
+msgstr "De hoeveelheid moet een geheel getal zijn van 1 tot 999."
+
+# origin: existing_pack
+#: inc/enqueue.php:101
+msgid "Could not save in this browser (storage blocked). Use \"Ask a question\" instead."
+msgstr "Kon niet opslaan in deze browser (opslag geblokkeerd). Gebruik \"Stel een vraag\" in plaats daarvan."
+
+# origin: existing_pack
+#: inc/enqueue.php:102
+#, php-format
+msgid "Removed %s."
+msgstr "Verwijderd %s."
+
+# origin: existing_pack
+#: inc/enqueue.php:103
+#, php-format
+msgid "%d items left."
+msgstr "%d items over."
+
+# origin: existing_pack
+#: inc/enqueue.php:104
+#, php-format
+msgid "Quantity for %1$s set to %2$d."
+msgstr "Hoeveelheid voor %1$s ingesteld op %2$d."
+
+# origin: existing_pack
+#: inc/enqueue.php:105
+msgid "Remove"
+msgstr "Verwijderen"
+
+# origin: existing_pack
+#: inc/enqueue.php:106
+#, php-format
+msgid "Quantity for %s"
+msgstr "Hoeveelheid voor %s"
+
+# origin: existing_pack
+#: inc/enqueue.php:107
+#, php-format
+msgid "Quote request (%d items)"
+msgstr "Offerteaanvraag (%d items)"
+
+# origin: existing_pack
+#. translators: %d: number of lines
+#: inc/enqueue.php:108 page-cart.php:56
+msgid "Please quote trade pricing, availability and lead time."
+msgstr "Gelieve een prijsopgave te doen voor de handelsprijzen, beschikbaarheid en levertijd."
+
+# origin: pod_machine_draft
+#. translators: %d: number of lines
+#: inc/enqueue.php:109 page-cart.php:57
+msgid ""
+"Company:\n"
+"Contact name:\n"
+"Delivery postcode:\n"
+"VAT number:\n"
+"Needed by:"
+msgstr ""
+"Bedrijf:\n"
+"Contactpersoon:\n"
+"Bezorgpostcode:\n"
+"BTW-nummer:\n"
+"Benodigd tegen:"
+
+# origin: existing_pack
+#: inc/enqueue.php:110
+#, php-format
+msgid "Loading page %1$d of %2$d..."
+msgstr "Pagina %1$d van %2$d wordt geladen..."
+
+# origin: existing_pack
+#: inc/enqueue.php:111
+#, php-format
+msgid "Showing page %1$d of %2$d."
+msgstr "Pagina %1$d van %2$d wordt weergegeven."
+
+# origin: existing_pack
+#: inc/enqueue.php:112
+msgid "Could not load the next page. Use the button or the page links below."
+msgstr "Kon de volgende pagina niet laden. Gebruik de knop of de paginalinks hieronder."
+
+# origin: existing_pack
+#: inc/enqueue.php:113 inc/template-tags.php:600
+msgid "You have reached the end of the list."
+msgstr "Je hebt het einde van de lijst bereikt."
+
+# origin: existing_pack
+#: inc/enqueue.php:114
+#, php-format
+msgid "%1$d of %2$d loaded results match your filters."
+msgstr "%1$d van %2$d geladen resultaten komen overeen met je filters."
+
+# origin: existing_pack
+#: inc/enqueue.php:115
+#, php-format
+msgid "%1$d of %2$d rows match"
+msgstr "%1$d van %2$d rijen komen overeen"
+
+# origin: existing_pack
+#: inc/enqueue.php:116
+#, php-format
+msgid "%d answers on this page"
+msgstr "%d antwoorden op deze pagina"
+
+# origin: existing_pack
+#: inc/enqueue.php:117
+msgid "Reference copied."
+msgstr "Referentie gekopieerd."
+
+# origin: existing_pack
+#: inc/enqueue.php:118
+msgid "Reference selected - press Ctrl+C (Cmd+C on a Mac) to copy it."
+msgstr "Referentie geselecteerd - druk op Ctrl+C (Cmd+C op een Mac) om het te kopiëren."
+
+# origin: existing_pack
+#: inc/enqueue.php:120
+msgid "Nothing on this page answers that. The closest facts we hold are below - send us the question and we will answer it."
+msgstr "Niets op deze pagina beantwoordt dat. De dichtstbijzijnde feiten die we hebben staan hieronder - stuur ons de vraag en we beantwoorden het."
+
+# origin: existing_pack
+#: inc/enqueue.php:120
+msgid "Nothing on this page answers that. The closest facts we hold are below."
+msgstr "Niets op deze pagina beantwoordt dat. De dichtstbijzijnde feiten die we hebben staan hieronder."
+
+# origin: existing_pack
+#: inc/enqueue.php:121
+msgid "Nothing on this page answers that - send it to us below and we will."
+msgstr "Niets op deze pagina beantwoordt dat - stuur het hieronder en we zullen het doen."
+
+# origin: existing_pack
+#: inc/enqueue.php:121
+msgid "Nothing on this page answers that."
+msgstr "Niets op deze pagina beantwoordt dat."
+
+# origin: existing_pack
+#: inc/enqueue.php:122 inc/home.php:45
+msgid "Pause slideshow"
+msgstr "Pauzeer diavoorstelling"
+
+# origin: existing_pack
+#: inc/enqueue.php:123
+msgid "Play slideshow"
+msgstr "Bekijk diavoorstelling"
+
+# origin: pod_machine_draft
+#: inc/enqueue.php:124
+msgid "Continue with your quote list"
+msgstr "Ga verder met je offerte lijst"
+
+# origin: pod_machine_draft
+#: inc/enqueue.php:125
+#, php-format
+msgid "Open your quote list (%d)"
+msgstr "Open je offerte lijst (%d)"
+
+# origin: existing_pack
+#: inc/enqueue.php:126
+#, php-format
+msgid "Qty %d"
+msgstr "Hoeveelheid %d"
+
+# origin: existing_pack
+#: inc/enqueue.php:127
+#, php-format
+msgid "%1$d of %2$d loaded results contain those words. Press Refine to search the whole catalogue."
+msgstr "%1$d van %2$d geladen resultaten bevatten die woorden. Druk op 'Verfijnen' om de hele catalogus te doorzoeken."
+
+# origin: pod_machine_draft
+#: inc/enqueue.php:97
+msgid "Added to your quote list"
+msgstr "Toegevoegd aan je offerte lijst"
+
+# origin: pod_machine_draft
+#: inc/enqueue.php:98
+#, php-format
+msgid "Added %d to your quote list."
+msgstr "Toegevoegd %d aan je offerte lijst."
+
+# origin: pod_machine_draft
+#: inc/enqueue.php:99
+#, php-format
+msgid "Your quote list already holds %d of this item; the maximum per line is 999."
+msgstr "Je offerte lijst bevat al %d van dit item; het maximum per regel is 999."
+
+# origin: existing_pack
+#: inc/home.php:143 inc/template-tags.php:805
+msgid "Start a quote list"
+msgstr "Start een offerte lijst"
+
+# origin: existing_pack
+#: inc/home.php:147 inc/home.php:245 inc/locale-home.php:16 inc/locale-home.php:22 inc/locale-home.php:50 inc/template-tags.php:254
+msgid "How trade buying works"
+msgstr "Hoe zakelijk inkopen werkt"
+
+# origin: existing_pack
+#: inc/home.php:174 inc/home.php:298
+msgid "New in"
+msgstr "Nieuw binnen"
+
+# origin: existing_pack
+#: inc/home.php:175
+msgid "See all new in"
+msgstr "Bekijk alles wat nieuw is"
+
+# origin: pod_machine_draft
+#. translators: 1: number of items, 2: department
+#: inc/home.php:197
+#, php-format
+msgid "%1$s items in %2$s"
+msgstr "%1$s items in %2$s"
+
+# origin: existing_pack
+#. translators: 1: number of items, 2: department
+#: inc/home.php:199
+msgid "and"
+msgstr "en"
+
+# origin: pod_machine_draft
+#: inc/home.php:205
+msgid "Prices excl. VAT; VAT shown separately at checkout. Add to your basket, or build a quote list and we reply with trade terms."
+msgstr "Prijzen excl. BTW; BTW wordt apart weergegeven bij het afrekenen. Voeg toe aan je winkelwagen, of maak een offerte lijst en wij antwoorden met handelstermen."
+
+# origin: pod_machine_draft
+#: inc/home.php:208
+msgid "Sales tax calculated at checkout. Add to your basket, or build a quote list and we reply with trade terms."
+msgstr "Omzetbelasting wordt berekend bij het afrekenen. Voeg toe aan je winkelwagen, of maak een offerte lijst en wij antwoorden met handelstermen."
+
+# origin: pod_machine_draft
+#: inc/home.php:211
+msgid "Total prices shown. Add to your basket, or build a quote list and we reply with trade terms."
+msgstr "Totale prijzen worden weergegeven. Voeg toe aan je winkelwagen, of maak een offerte lijst en wij antwoorden met handelstermen."
+
+# origin: existing_pack
+#: inc/home.php:214 inc/locale-home.php:48
+msgid "Price on enquiry, single units welcome: build a quote list and we reply with trade pricing."
+msgstr "Prijs op aanvraag, losse eenheden zijn welkom: maak een offerte lijst en wij antwoorden met handelsprijzen."
+
+# origin: existing_pack
+#. translators: 1: site name, 2: department list, 3: closing sentence
+#: inc/home.php:217
+#, php-format
+msgid "%1$s supplies UK trade buyers: %2$s. %3$s"
+msgstr "%1$s levert Britse zakelijke kopers: %2$s. %3$s"
+
+# origin: existing_pack
+#. translators: %s: department
+#: inc/home.php:241
+#, php-format
+msgid "Browse %s"
+msgstr "Bekijk %s"
+
+# origin: existing_pack
+#: inc/home.php:247 inc/locale-home.php:51
+msgid "How can we help?"
+msgstr "Hoe kunnen we je helpen?"
+
+# origin: existing_pack
+#: inc/home.php:247
+msgid "Answers come from our published terms; a person replies to anything else."
+msgstr "Antwoorden komen uit onze gepubliceerde voorwaarden; een persoon reageert op alles anders."
+
+# origin: existing_pack
+#: inc/home.php:247
+msgid "Answers come from our published terms."
+msgstr "Antwoorden komen uit onze gepubliceerde voorwaarden."
+
+# origin: existing_pack
+#. translators: 1: slide number, 2: slide count, 3: title
+#: inc/home.php:25
+#, php-format
+msgid "Show slide %1$d of %2$d: %3$s"
+msgstr "Toon dia %1$d van %2$d: %3$s"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: inc/home.php:252 search.php:166 search.php:224 template-parts/product-listing.php:113
+msgid "Page:"
+msgstr "Pagina:"
+
+# origin: existing_pack
+#: inc/home.php:289 inc/price-presentation.php:699 inc/product.php:350 inc/template-tags.php:477 inc/template-tags.php:805
+msgid "Price on enquiry"
+msgstr "Prijs op aanvraag"
+
+# origin: existing_pack
+#: inc/home.php:296
+msgid "Recently added products, newest first."
+msgstr "Recent toegevoegde producten, nieuwste eerst."
+
+# origin: existing_pack
+#: inc/home.php:297
+msgid "Recently added products, newest first. Every item is priced on enquiry."
+msgstr "Recent toegevoegde producten, nieuwste eerst. Voor elke artikel is een prijsopgave vereist."
+
+# origin: existing_pack
+#: inc/home.php:299
+msgid "Scroll left"
+msgstr "Scroll naar links"
+
+# origin: existing_pack
+#: inc/home.php:300
+msgid "Scroll right"
+msgstr "Scroll naar rechts"
+
+# origin: existing_pack
+#: inc/home.php:313 inc/locale-home.php:15 inc/locale-home.php:23 inc/template-tags.php:263 inc/template-tags.php:282 inc/template-tags.php:807
+msgid "Trade account"
+msgstr "Handelsaccount"
+
+# origin: existing_pack
+#: inc/home.php:313
+msgid "Sign in for your saved quotes, orders and trade terms"
+msgstr "Meld je aan voor je opgeslagen offertes, bestellingen en handelstermen"
+
+# origin: existing_pack
+#: inc/home.php:313 inc/template-tags.php:767
+msgid "Sign in"
+msgstr "Aanmelden"
+
+# origin: existing_pack
+#: inc/home.php:313
+msgid "New customer?"
+msgstr "Nieuwe klant?"
+
+# origin: existing_pack
+#. translators: 1: slide number, 2: slide count, 3: title
+#: inc/home.php:40
+#, php-format
+msgid "%1$d of %2$d: %3$s"
+msgstr "%1$d van %2$d: %3$s"
+
+# origin: existing_pack
+#. translators: 1: slide number, 2: slide count, 3: title
+#: inc/home.php:41
+msgid "slide"
+msgstr "dia"
+
+# origin: existing_pack
+#: inc/home.php:44
+msgid "carousel"
+msgstr "carrousel"
+
+# origin: existing_pack
+#: inc/home.php:44 inc/locale-home.php:28
+msgid "Featured departments"
+msgstr "Uitgelichte afdelingen"
+
+# origin: existing_pack
+#: inc/home.php:47
+msgid "Choose a slide"
+msgstr "Kies een dia"
+
+# origin: existing_pack
+#: inc/home.php:48
+msgid "Previous slide"
+msgstr "Vorige dia"
+
+# origin: existing_pack
+#: inc/home.php:49
+msgid "Next slide"
+msgstr "Volgende dia"
+
+# origin: existing_pack
+#. translators: %s: card title
+#: inc/home.php:66 inc/home.php:84 inc/locale-home.php:31
+msgid "See more"
+msgstr "Bekijk meer"
+
+# origin: existing_pack
+#. translators: %s: number of items
+#: inc/home.php:78
+#, php-format
+msgid "%s items"
+msgstr "%s artikelen"
+
+# origin: existing_pack
+#. translators: %s: card title
+#: inc/home.php:86
+#, php-format
+msgid "in %s"
+msgstr "in %s"
+
+# origin: existing_pack
+#: inc/locale-home.php:17 inc/locale-home.php:24 inc/locale-home.php:52 inc/template-tags.php:255 inc/template-tags.php:761
+msgid "About us"
+msgstr "Over ons"
+
+# origin: existing_pack
+#: inc/locale-home.php:18 inc/locale-home.php:53 inc/template-tags.php:256 inc/template-tags.php:762
+msgid "Contact us"
+msgstr "Contacteer ons"
+
+# origin: curated_payment_label
+#: inc/payment-presentation.php:14
+msgid "Payment"
+msgstr "Betaling"
+
+# origin: pod_machine_draft
+#. translators: 1: lowest price, 2: highest price
+#: inc/price-presentation.php:611
+#, php-format
+msgid "%1$s – %2$s"
+msgstr "%1$s – %2$s"
+
+# origin: existing_pack
+#. translators: label after a single all-inclusive price; localise to the legal wording for the locale (for example "incl. VAT", "inkl. MwSt.", "TTC")
+#: inc/price-presentation.php:622
+msgid "total price"
+msgstr "totale prijs"
+
+# origin: existing_pack
+#. translators: %s: price excluding VAT
+#: inc/price-presentation.php:638
+#, php-format
+msgid "%s excl. VAT"
+msgstr "%s exclusief BTW"
+
+# origin: existing_pack
+#. translators: %s: VAT amount
+#: inc/price-presentation.php:642
+#, php-format
+msgid "VAT %s"
+msgstr "BTW %s"
+
+# origin: existing_pack
+#. translators: %s: price including VAT
+#: inc/price-presentation.php:645
+#, php-format
+msgid "Total incl. VAT %s"
+msgstr "Totaal inclusief BTW %s"
+
+# origin: existing_pack
+#. translators: %s: sales tax amount
+#: inc/price-presentation.php:660
+#, php-format
+msgid "Sales tax %s"
+msgstr "Omzetbelasting %s"
+
+# origin: existing_pack
+#. translators: %s: total including sales tax
+#: inc/price-presentation.php:662
+#, php-format
+msgid "Total %s"
+msgstr "Totaal %s"
+
+# origin: existing_pack
+#: inc/price-presentation.php:669
+msgid "Reverse charge: VAT is accounted for by the buyer."
+msgstr "Reverse charge: de BTW wordt door de koper verantwoord."
+
+# origin: existing_pack
+#: inc/price-presentation.php:714
+msgid "Prices are shown excluding VAT, with the VAT amount listed separately."
+msgstr "Prijzen worden getoond exclusief BTW, waarbij het BTW-bedrag afzonderlijk wordt vermeld."
+
+# origin: existing_pack
+#: inc/price-presentation.php:716
+msgid "Each price shown is the total price."
+msgstr "Elke getoonde prijs is de totale prijs."
+
+# origin: existing_pack
+#: inc/price-presentation.php:718
+msgid "Prices exclude applicable sales tax, which is shown before you pay."
+msgstr "Prijzen zijn exclusief toepasselijke omzetbelasting, die wordt weergegeven voordat je betaalt."
+
+# origin: existing_pack
+#: inc/product.php:116
+msgid "Weight"
+msgstr "Gewicht"
+
+# origin: existing_pack
+#: inc/product.php:119
+msgid "Dimensions"
+msgstr "Afmetingen"
+
+# origin: pod_machine_draft
+#: inc/product.php:122
+msgid "Product details"
+msgstr "Productdetails"
+
+# origin: existing_pack
+#: inc/product.php:188
+msgid "Not answered here? Send us the question with the product reference attached and we will answer it with your quotation."
+msgstr "Niet beantwoord hier? Stuur ons de vraag met de productreferentie als bijlage en we beantwoorden deze met je offerte."
+
+# origin: existing_pack
+#: inc/product.php:189
+msgid "Email this question"
+msgstr "E-mail deze vraag"
+
+# origin: existing_pack
+#. translators: %s: the product reference (EAN or SKU), shown as copyable code
+#: inc/product.php:193
+#, php-format
+msgid "Ask a person on our contact page - quote the product reference %s in your message."
+msgstr "Stel een vraag aan een persoon op onze contactpagina - vermeld de productreferentie %s in je bericht."
+
+# origin: existing_pack
+#. translators: %s: the product reference (EAN or SKU), shown as copyable code
+#: inc/product.php:194
+msgid "Copy reference"
+msgstr "Referentie kopiëren"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/product.php:214
+msgid "manufacturer specification"
+msgstr "specificatie van de fabrikant"
+
+# origin: existing_pack
+#. translators: 1: product name, 2: reference
+#: inc/product.php:333
+#, php-format
+msgid "Enquiry: %1$s (%2$s)"
+msgstr "Vraag: %1$s (%2$s)"
+
+# origin: existing_pack
+#: inc/product.php:344 inc/template-tags.php:480 template-parts/product-listing.php:54
+msgid "In stock"
+msgstr "Op voorraad"
+
+# origin: existing_pack
+#: inc/product.php:344 inc/template-tags.php:481
+msgid "Availability on request"
+msgstr "Beschikbaarheid op aanvraag"
+
+# origin: existing_pack
+#. translators: %s: minimum order quantity
+#: inc/product.php:354
+#, php-format
+msgid "Minimum order: %s"
+msgstr "Minimum bestelling: %s"
+
+# origin: existing_pack
+#: inc/product.php:361
+msgid "Ask a question"
+msgstr "Stel een vraag"
+
+# origin: existing_pack
+#. translators: %s: EAN or SKU
+#: inc/product.php:368
+msgid "UK business supplier"
+msgstr "Britse zakelijke leverancier"
+
+# origin: existing_pack
+#. translators: %s: EAN or SKU
+#: inc/product.php:368
+msgid "Manufacturer-supplied specifications"
+msgstr "Specificaties geleverd door de fabrikant"
+
+# origin: existing_pack
+#: inc/product.php:370 inc/template-tags.php:828
+msgid "Buying as a business"
+msgstr "Zakelijk inkopen"
+
+# origin: existing_pack
+#: inc/product.php:388
+msgid "Quick actions"
+msgstr "Snelle acties"
+
+# origin: existing_pack
+#. translators: 1: product name, 2: photo number, 3: photo count
+#: inc/product.php:39
+#, php-format
+msgid "%1$s, photo %2$d of %3$d"
+msgstr "%1$s, foto %2$d van %3$d"
+
+# origin: existing_pack
+#: inc/product.php:394
+msgid "Full-size product photo"
+msgstr "Productfoto op ware grootte"
+
+# origin: existing_pack
+#: inc/product.php:395 inc/template-tags.php:903
+msgid "Close"
+msgstr "Sluiten"
+
+# origin: existing_pack
+#: inc/product.php:397
+msgid "Previous photo"
+msgstr "Vorige foto"
+
+# origin: existing_pack
+#: inc/product.php:398
+msgid "Next photo"
+msgstr "Volgende foto"
+
+# origin: existing_pack
+#. translators: %s: image description
+#: inc/product.php:65
+#, php-format
+msgid "Show: %s"
+msgstr "Toon: %s"
+
+# origin: existing_pack
+#: inc/product.php:70
+msgid "Product photos"
+msgstr "Productfoto's"
+
+# origin: existing_pack
+#: inc/product.php:73
+msgid "Zoom: open full-size photo"
+msgstr "Zoom: open foto op ware grootte"
+
+# origin: pod_machine_draft
+#: inc/product.php:73
+msgid "Zoom"
+msgstr "Zoom"
+
+# origin: existing_pack
+#: inc/quote.php:49
+msgid "Add to quote list"
+msgstr "Toevoegen aan offertelijst"
+
+# origin: existing_pack
+#. translators: 1: product name, 2: SKU suffix
+#: inc/quote.php:61
+#, php-format
+msgid "Quote request: %1$s%2$s"
+msgstr "Offerteaanvraag: %1$s%2$s"
+
+# origin: existing_pack
+#: inc/quote.php:66
+msgid "Ask for a quote"
+msgstr "Vraag een offerte aan"
+
+# origin: existing_pack
+#. translators: %s: product name
+#: inc/seo.php:117
+#, php-format
+msgid "%s: specifications, documents and trade terms. Pricing on enquiry."
+msgstr "%s: specificaties, documenten en handelstermen. Prijzen op aanvraag."
+
+# origin: existing_pack
+#. translators: 1: department, 2: site name
+#: inc/seo.php:124
+#, php-format
+msgid "%1$s at %2$s: browse by department or brand and build a quote list; we reply with trade pricing, availability and lead time."
+msgstr "%1$s op %2$s: blader door afdeling of merk en maak een offerte lijst; wij antwoorden met handelsprijzen, beschikbaarheid en levertijd."
+
+# origin: existing_pack
+#. translators: 1: department, 2: site name
+#: inc/seo.php:124 inc/template-tags.php:336 inc/template-tags.php:1053 template-parts/product-listing.php:15
+msgid "This department"
+msgstr "Deze afdeling"
+
+# origin: existing_pack
+#: inc/setup.php:62
+msgid "Department strip (under the header belt)"
+msgstr "Afdelingsstrip (onder de headerband)"
+
+# origin: existing_pack
+#: inc/setup.php:63
+msgid "Footer column 1"
+msgstr "Voetkolom 1"
+
+# origin: existing_pack
+#: inc/setup.php:64
+msgid "Footer column 2"
+msgstr "Voetkolom 2"
+
+# origin: existing_pack
+#: inc/setup.php:65
+msgid "Footer column 3"
+msgstr "Voetkolom 3"
+
+# origin: existing_pack
+#: inc/setup.php:66
+msgid "Footer column 4"
+msgstr "Voetkolom 4"
+
+# origin: existing_pack
+#: inc/setup.php:79 woocommerce/content-single-product.php:270
+msgid "At a glance"
+msgstr "In een oogopslag"
+
+# origin: existing_pack
+#: inc/setup.php:83 inc/setup.php:84 woocommerce/content-single-product.php:135
+msgid "Product information"
+msgstr "Productinformatie"
+
+# origin: existing_pack
+#: inc/setup.php:92 inc/template-tags.php:871
+msgid "Footer"
+msgstr "Voetnoot"
+
+# origin: existing_pack
+#: inc/template-tags.php:1024 inc/template-tags.php:1025 search.php:96 search.php:97
+msgid "Refine results"
+msgstr "Verfijn resultaten"
+
+# origin: existing_pack
+#: inc/template-tags.php:1026 search.php:99
+msgid "Department"
+msgstr "Afdeling"
+
+# origin: existing_pack
+#: inc/template-tags.php:1069 search.php:116
+msgid "Availability"
+msgstr "Beschikbaarheid"
+
+# origin: existing_pack
+#: inc/template-tags.php:1070 search.php:117
+msgid "In stock now"
+msgstr "Nu op voorraad"
+
+# origin: existing_pack
+#: inc/template-tags.php:1073 search.php:119
+msgid "Filters narrow the results already loaded on this page; the links above open the full department lists."
+msgstr "Filters verkleinen de resultaten die al op deze pagina zijn geladen; de links hierboven openen de volledige afdelingslijsten."
+
+# origin: existing_pack
+#: inc/template-tags.php:1085
+msgid "this product"
+msgstr "dit product"
+
+# origin: existing_pack
+#. translators: %s: product or department
+#: inc/template-tags.php:1088
+#, php-format
+msgid "How do I get a price for %s?"
+msgstr "Hoe krijg ik een prijs voor %s?"
+
+# origin: existing_pack
+#. translators: %s: product or department
+#: inc/template-tags.php:1089
+msgid "Can I order a single unit?"
+msgstr "Kan ik een enkel exemplaar bestellen?"
+
+# origin: existing_pack
+#. translators: %s: product or department
+#: inc/template-tags.php:1090
+msgid "Can you deliver direct to my customer?"
+msgstr "Kan je rechtstreeks aan mijn klant leveren?"
+
+# origin: existing_pack
+#: inc/template-tags.php:1091
+msgid "How do I return an item?"
+msgstr "Hoe retourneer ik een artikel?"
+
+# origin: existing_pack
+#: inc/template-tags.php:1092
+msgid "What warranty applies?"
+msgstr "Welke garantie is van toepassing?"
+
+# origin: existing_pack
+#: inc/template-tags.php:1093
+msgid "Do I need a trade account to order?"
+msgstr "Heb ik een handelsaccount nodig om te bestellen?"
+
+# origin: existing_pack
+#: inc/template-tags.php:1133
+msgid "Who you are buying from"
+msgstr "Van wie je koopt"
+
+# origin: existing_pack
+#. translators: 1: store name, 2: email link
+#: inc/template-tags.php:1136
+#, php-format
+msgid "You are buying from %1$s. Questions: %2$s."
+msgstr "Je koopt bij %1$s. Vragen: %2$s."
+
+# origin: existing_pack
+#. translators: %s: store name
+#: inc/template-tags.php:1138
+#, php-format
+msgid "You are buying from %s."
+msgstr "Je koopt bij %s."
+
+# origin: existing_pack
+#: inc/template-tags.php:1143
+msgid "VAT"
+msgstr "BTW"
+
+# origin: existing_pack
+#: inc/template-tags.php:1143
+msgid "VAT is shown on our VAT invoice."
+msgstr "De BTW wordt vermeld op onze BTW-factuur."
+
+# origin: existing_pack
+#. translators: %s: clause link
+#: inc/template-tags.php:1156 woocommerce/content-single-product.php:191
+msgid "Buying from us"
+msgstr "Bij ons kopen"
+
+# origin: existing_pack
+#: inc/template-tags.php:1185
+msgid "This page shows no prices until pricing is configured for your destination."
+msgstr "Deze pagina toont geen prijzen totdat de prijzen zijn geconfigureerd voor jouw bestemming."
+
+# origin: existing_pack
+#: inc/template-tags.php:1188
+msgid "Basket unavailable until pricing is configured"
+msgstr "Winkelwagen niet beschikbaar totdat de prijzen zijn geconfigureerd."
+
+# origin: existing_pack
+#: inc/template-tags.php:1192
+msgid "Prices, VAT and delivery come from the store at the moment this page is shown."
+msgstr "Prijzen, BTW en levering komen van de winkel op het moment dat deze pagina wordt weergegeven."
+
+# origin: curated_footer_label
+#: inc/template-tags.php:179
+msgid "Legal information"
+msgstr "Juridische informatie"
+
+# origin: existing_pack
+#. translators: %s: customer's display name
+#: inc/template-tags.php:196
+#, php-format
+msgid "Hello, %s"
+msgstr "Hallo, %s"
+
+# origin: existing_pack
+#. translators: %s: customer's display name
+#: inc/template-tags.php:197
+msgid "Hello, sign in"
+msgstr "Hallo, aanmelden"
+
+# origin: existing_pack
+#: inc/template-tags.php:202
+msgid "Deliver to"
+msgstr "Leveren aan"
+
+# origin: existing_pack
+#: inc/template-tags.php:204
+msgid "Account & Lists"
+msgstr "Account & Lijsten"
+
+# origin: existing_pack
+#: inc/template-tags.php:205
+msgid "& Orders"
+msgstr "& Bestellingen"
+
+# origin: existing_pack
+#: inc/template-tags.php:206
+msgid "Your"
+msgstr "Je"
+
+# origin: existing_pack
+#: inc/template-tags.php:206
+msgid "Quote list"
+msgstr "Offertelijst"
+
+# origin: existing_pack
+#: inc/template-tags.php:208 inc/template-tags.php:769
+msgid "Basket"
+msgstr "Winkelwagen"
+
+# origin: existing_pack
+#: inc/template-tags.php:211 template-parts/product-listing.php:52
+msgid "Departments"
+msgstr "Afdelingen"
+
+# origin: existing_pack
+#: inc/template-tags.php:249
+msgid "All"
+msgstr "Alle"
+
+# origin: existing_pack
+#: inc/template-tags.php:306 inc/template-tags.php:307
+msgid "In this department"
+msgstr "In deze afdeling"
+
+# origin: pod_machine_draft
+#: inc/template-tags.php:316
+msgid "Home"
+msgstr "Home"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: inc/template-tags.php:323 search.php:65 search.php:185
+#, php-format
+msgid "Results for “%s”"
+msgstr "Resultaten voor “%s”"
+
+# origin: existing_pack
+#: inc/template-tags.php:341 inc/template-tags.php:777 template-parts/product-listing.php:15
+msgid "All departments"
+msgstr "Alle afdelingen"
+
+# origin: pod_machine_draft
+#: inc/template-tags.php:361
+msgid "Product"
+msgstr "Product"
+
+# origin: existing_pack
+#: inc/template-tags.php:366 page.php:33 page.php:45
+msgid "Page"
+msgstr "Pagina"
+
+# origin: pod_machine_draft
+#: inc/template-tags.php:373 index.php:19
+msgid "Archive"
+msgstr "Archief"
+
+# origin: pod_machine_draft
+#: inc/template-tags.php:393
+msgid "Breadcrumb"
+msgstr "Kruimelspoor"
+
+# origin: existing_pack
+#: inc/template-tags.php:443 inc/template-tags.php:1062 search.php:110
+msgid "Brand"
+msgstr "Merk"
+
+# origin: pod_machine_draft
+#: inc/template-tags.php:446
+msgid "MPN / SKU"
+msgstr "MPN / SKU"
+
+# origin: existing_pack
+#: inc/template-tags.php:449 woocommerce/content-single-product.php:260
+msgid "EAN"
+msgstr "EAN"
+
+# origin: existing_pack
+#: inc/template-tags.php:452
+msgid "Available"
+msgstr "Beschikbaar"
+
+# origin: existing_pack
+#: inc/template-tags.php:460
+msgid "Min. order"
+msgstr "Min. bestelling"
+
+# origin: existing_pack
+#: inc/template-tags.php:477
+msgid "Trade terms quoted per customer"
+msgstr "Handelsvoorwaarden per klant geciteerd"
+
+# origin: existing_pack
+#: inc/template-tags.php:484
+msgid "Add to basket"
+msgstr "Toevoegen aan winkelwagen"
+
+# origin: existing_pack
+#: inc/template-tags.php:498
+msgid "Full specification"
+msgstr "Volledige specificatie"
+
+# origin: existing_pack
+#: inc/template-tags.php:529
+msgid "Featured"
+msgstr "Aanbevolen"
+
+# origin: existing_pack
+#: inc/template-tags.php:530
+msgid "Newest first"
+msgstr "Nieuwste eerst"
+
+# origin: existing_pack
+#: inc/template-tags.php:531
+msgid "Price: low to high"
+msgstr "Prijs: laag naar hoog"
+
+# origin: existing_pack
+#: inc/template-tags.php:532
+msgid "Price: high to low"
+msgstr "Prijs: hoog naar laag"
+
+# origin: existing_pack
+#: inc/template-tags.php:536
+msgid "Relevance"
+msgstr "Relevantie"
+
+# origin: existing_pack
+#. translators: 1: first result number, 2: last result number, 3: total, 4: where
+#: inc/template-tags.php:545
+#, php-format
+msgid "%1$s of %2$s %3$s"
+msgstr "%1$s van %2$s %3$s"
+
+# origin: existing_pack
+#: inc/template-tags.php:549
+msgid "Sort by"
+msgstr "Sorteer op"
+
+# origin: existing_pack
+#: inc/template-tags.php:557
+msgid "Go"
+msgstr "Ga"
+
+# origin: existing_pack
+#: inc/template-tags.php:576 index.php:62
+msgid "Previous"
+msgstr "Vorige"
+
+# origin: existing_pack
+#: inc/template-tags.php:582 index.php:63
+msgid "Next"
+msgstr "Volgende"
+
+# origin: existing_pack
+#. translators: 1: page number, 2: page count
+#: inc/template-tags.php:585
+#, php-format
+msgid "Page %1$s of %2$s"
+msgstr "Pagina %1$s van %2$s"
+
+# origin: existing_pack
+#. translators: 1: page number, 2: page count
+#: inc/template-tags.php:586
+msgid "Pagination"
+msgstr "Pagina-indeling"
+
+# origin: existing_pack
+#: inc/template-tags.php:606
+msgid "Load more"
+msgstr "Meer laden"
+
+# origin: existing_pack
+#: inc/template-tags.php:606
+msgid "results"
+msgstr "resultaten"
+
+# origin: existing_pack
+#. translators: %s: date
+#: inc/template-tags.php:633 woocommerce/content-single-product.php:298
+#, php-format
+msgid "Page generated %s."
+msgstr "Pagina gegenereerd op %s."
+
+# origin: existing_pack
+#. translators: %s: date
+#: inc/template-tags.php:634 woocommerce/content-single-product.php:300
+msgid "No ratings and no reviews of any kind are shown on this page."
+msgstr "Er worden geen beoordelingen of recensies op deze pagina weergegeven."
+
+# origin: existing_pack
+#: inc/template-tags.php:638 woocommerce/content-single-product.php:292
+msgid "Data provenance."
+msgstr "Gegevensbron."
+
+# origin: existing_pack
+#: inc/template-tags.php:666
+msgid "Product data from our catalogue."
+msgstr "Productgegevens uit onze catalogus."
+
+# origin: existing_pack
+#. translators: %s: date
+#: inc/template-tags.php:669 woocommerce/content-single-product.php:295
+#, php-format
+msgid "Product data from our catalogue, last updated %s."
+msgstr "Productgegevens uit onze catalogus, laatst bijgewerkt op %s."
+
+# origin: existing_pack
+#: inc/template-tags.php:755
+msgid "Quote request"
+msgstr "Offerteaanvraag"
+
+# origin: existing_pack
+#: inc/template-tags.php:757 inc/template-tags.php:758
+msgid "Automated help"
+msgstr "Automatische hulp"
+
+# origin: pod_machine_draft
+#: inc/template-tags.php:763 inc/template-tags.php:808
+msgid "Dropshipping"
+msgstr "Dropshipping"
+
+# origin: existing_pack
+#: inc/template-tags.php:781
+msgid "Your orders"
+msgstr "Je bestellingen"
+
+# origin: existing_pack
+#: inc/template-tags.php:782 inc/template-tags.php:893
+msgid "Your quote list"
+msgstr "Je offerte lijst"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#. translators: %s: number of items in a department
+#: inc/template-tags.php:798
+#, php-format
+msgid "%s item"
+msgid_plural "%s items"
+msgstr[0] "%s artikel"
+msgstr[1] "%s artikelen"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:804
+msgid "Every department"
+msgstr "Alle categorieën"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:806
+msgid "Trade pricing by reply"
+msgstr "Zakelijke prijzen in ons antwoord"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:807
+msgid "Saved quotes and orders"
+msgstr "Opgeslagen offertes en bestellingen"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:808
+msgid "Delivered to your customer"
+msgstr "Geleverd aan je klant"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:809
+msgid "Policy and process"
+msgstr "Beleid en werkwijze"
+
+# origin: existing_pack
+#: inc/template-tags.php:833
+msgid "Most stocked departments"
+msgstr "Meest gevulde afdelingen"
+
+# origin: existing_pack
+#: inc/template-tags.php:856
+msgid "Terms & conditions"
+msgstr "Algemene voorwaarden"
+
+# origin: existing_pack
+#: inc/template-tags.php:857
+msgid "Privacy policy"
+msgstr "Privacybeleid"
+
+# origin: existing_pack
+#: inc/template-tags.php:870
+msgid "Back to top"
+msgstr "Terug naar boven"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:876
+msgid "Legal"
+msgstr "Juridisch"
+
+# origin: existing_pack
+#: inc/template-tags.php:895
+msgid "Nothing saved yet. Use \"Add to quote list\" on any product."
+msgstr "Nog niets opgeslagen. Gebruik 'Toevoegen aan offerte lijst' bij elk product."
+
+# origin: existing_pack
+#: inc/template-tags.php:899
+msgid "Email this quote request"
+msgstr "E-mail deze offerteaanvraag"
+
+# origin: existing_pack
+#. translators: %s: enquiry email address
+#: inc/template-tags.php:908
+#, php-format
+msgid "Saved in this browser only. The email goes to %s with your items listed; we reply with trade pricing and availability."
+msgstr "Opgeslagen in deze browser. De e-mail gaat naar %s met je artikelen; we antwoorden met handelsprijzen en beschikbaarheid."
+
+# origin: existing_pack
+#. translators: %s: enquiry email address
+#: inc/template-tags.php:910
+msgid "Saved in this browser only."
+msgstr "Opgeslagen in deze browser."
+
+# origin: pod_machine_draft
+#: index.php:17
+msgid "Articles"
+msgstr "Artikelen"
+
+# origin: pod_machine_draft
+#: index.php:21 index.php:45 search.php:135
+msgid "Article"
+msgstr "Artikel"
+
+# origin: existing_pack
+#: index.php:46
+msgid "Published"
+msgstr "Gepubliceerd"
+
+# origin: existing_pack
+#: index.php:68
+msgid "Nothing is published here yet."
+msgstr "Er is hier nog niets gepubliceerd."
+
+# origin: existing_pack
+#. translators: %s: customer's display name
+#: page-account.php:19
+#, php-format
+msgid "Signed in as %s. Orders, addresses and account details are on the tabs below."
+msgstr "Ingelogd als %s. Bestellingen, adressen en accountgegevens vind je op de tabbladen hieronder."
+
+# origin: existing_pack
+#: page-account.php:23
+msgid "Sign in, or register for a trade account, to see your orders, addresses and trade terms."
+msgstr "Meld je aan, of registreer je voor een handelsaccount, om je bestellingen, adressen en handelstermen te bekijken."
+
+# origin: existing_pack
+#: page-account.php:26
+msgid "Your trade account"
+msgstr "Je handelsaccount"
+
+# origin: existing_pack
+#: page-cart.php:24
+msgid "Prices excl. VAT; VAT shown separately at checkout, and delivery is shown here before checkout."
+msgstr "Prijzen excl. BTW; BTW wordt apart weergegeven bij het afrekenen, en de levering wordt hier getoond vóór het afrekenen."
+
+# origin: existing_pack
+#: page-cart.php:27
+msgid "Sales tax calculated at checkout, and delivery is shown here before checkout."
+msgstr "Omzetbelasting wordt berekend bij het afrekenen, en de levering wordt hier getoond vóór het afrekenen."
+
+# origin: existing_pack
+#: page-cart.php:30
+msgid "Total prices shown, and delivery is shown here before checkout."
+msgstr "Totale prijzen worden weergegeven, en de levering wordt hier getoond vóór het afrekenen."
+
+# origin: existing_pack
+#: page-cart.php:33
+msgid "Delivery is shown here before checkout."
+msgstr "De levering wordt hier getoond voor het afrekenen."
+
+# origin: existing_pack
+#: page-cart.php:37
+msgid "Your basket is empty. Add products from any department, or build a quote list instead."
+msgstr "Je winkelwagen is leeg. Voeg producten toe uit elke afdeling, of maak een offerte lijst in plaats daarvan."
+
+# origin: existing_pack
+#. translators: %d: number of lines
+#: page-cart.php:55
+#, php-format
+msgid "Quote request for basket (%d item)"
+msgid_plural "Quote request for basket (%d items)"
+msgstr[0] "Offerteaanvraag voor winkelwagen (%d item)"
+msgstr[1] "Offerteaanvraag voor winkelwagen (%d items)"
+
+# origin: existing_pack
+#: page-cart.php:59
+msgid "Request a quote for this basket"
+msgstr "Vraag een offerte aan voor deze winkelwagen"
+
+# origin: existing_pack
+#: page-cart.php:59
+msgid "We reply by email with trade pricing, availability and lead time."
+msgstr "We antwoorden per e-mail met handelsprijzen, beschikbaarheid en levertijd."
+
+# origin: existing_pack
+#: page-cart.php:62
+msgid "Your basket"
+msgstr "Je winkelwagen"
+
+# origin: existing_pack
+#: page-checkout.php:32
+msgid "Checkout"
+msgstr "Afrekenen"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:126
+#, php-format
+msgid "results for “%s”"
+msgstr "resultaten voor “%s”"
+
+# origin: existing_pack
+#: search.php:147
+msgid "Didn’t find it?"
+msgstr "Niet gevonden?"
+
+# origin: existing_pack
+#: search.php:148
+msgid "Narrow these results, browse the department, or ask a person."
+msgstr "Verfijn deze resultaten, bekijk de afdeling, of vraag een persoon."
+
+# origin: existing_pack
+#: search.php:148
+msgid "Narrow these results or browse the department."
+msgstr "Verfijn deze resultaten of bekijk de afdeling."
+
+# origin: existing_pack
+#: search.php:150
+msgid "Refine within these results"
+msgstr "Verfijn binnen deze resultaten"
+
+# origin: existing_pack
+#: search.php:151
+msgid "Add words to narrow these results"
+msgstr "Voeg woorden toe om deze resultaten te verfijnen"
+
+# origin: existing_pack
+#: search.php:151
+msgid "Refine"
+msgstr "Verfijnen"
+
+# origin: existing_pack
+#: search.php:156
+msgid "Browse the department"
+msgstr "Bekijk de afdeling"
+
+# origin: existing_pack
+#. translators: %s: department
+#: search.php:159
+#, php-format
+msgid "Browse all of %s"
+msgstr "Bekijk alles van %s"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:166
+#, php-format
+msgid "I searched for “%s” and need help finding the right item."
+msgstr "Ik heb gezocht naar “%s” en heb hulp nodig bij het vinden van het juiste artikel."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:174 search.php:232
+#, php-format
+msgid "Ask us about “%s”"
+msgstr "Vraag ons over “%s”"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:176 search.php:234 template-parts/product-listing.php:108
+msgid "Ask the automated helper"
+msgstr "Vraag de geautomatiseerde helper"
+
+# origin: existing_pack
+#. translators: 1: query, 2: site
+#: search.php:194
+#, php-format
+msgid "No products match “%1$s” at %2$s. Try different words or a department below, or ask a person: we reply."
+msgstr "Er zijn geen producten gevonden die overeenkomen met “%1$s” op %2$s. Probeer andere woorden of een categorie hieronder, of vraag een persoon: we antwoorden."
+
+# origin: existing_pack
+#. translators: 1: query, 2: site
+#: search.php:196
+#, php-format
+msgid "No products match “%1$s” at %2$s. Try different words or a department below."
+msgstr "Er zijn geen producten gevonden die overeenkomen met “%1$s” op %2$s. Probeer andere woorden of een categorie hieronder."
+
+# origin: pod_machine_draft
+#. translators: %s: search query
+#: search.php:206
+#, php-format
+msgid "Nothing matched “%s”"
+msgstr "Er is niets gevonden dat overeenkomt met “%s”"
+
+# origin: existing_pack
+#: search.php:209
+msgid "Try different words, start from a department, or ask a person."
+msgstr "Probeer andere woorden, begin bij een categorie, of vraag een persoon."
+
+# origin: existing_pack
+#: search.php:209
+msgid "Try different words or start from a department."
+msgstr "Probeer andere woorden of begin bij een categorie."
+
+# origin: existing_pack
+#: search.php:211
+msgid "Search again"
+msgstr "Opnieuw zoeken"
+
+# origin: existing_pack
+#: search.php:212
+msgid "Try fewer or different words"
+msgstr "Probeer minder of andere woorden"
+
+# origin: existing_pack
+#: search.php:212 searchform.php:37
+msgid "Search"
+msgstr "Zoeken"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:224
+#, php-format
+msgid "I searched for “%s” and could not find what I need."
+msgstr "Ik heb gezocht naar “%s” en kon niet vinden wat ik nodig had."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:55 template-parts/product-listing.php:111
+#, php-format
+msgid "Product enquiry: %s"
+msgstr "Productaanvraag: %s"
+
+# origin: existing_pack
+#. translators: 1: number of results, 2: query, 3: site
+#: search.php:71
+#, php-format
+msgid "%1$s result for “%2$s” at %3$s"
+msgid_plural "%1$s results for “%2$s” at %3$s"
+msgstr[0] "%1$s resultaat voor “%2$s” op %3$s"
+msgstr[1] "%1$s resultaten voor “%2$s” op %3$s"
+
+# origin: existing_pack
+#. translators: %s: brand names
+#: search.php:74
+#, php-format
+msgid ", led by %s"
+msgstr ", geleid door %s"
+
+# origin: pod_machine_draft
+#: search.php:77
+msgid ". Add to your basket, or build a quote list and we reply with trade terms."
+msgstr ". Voeg toe aan je winkelwagen, of maak een offerte lijst en wij antwoorden met handelstermen."
+
+# origin: existing_pack
+#: search.php:78
+msgid ". Pricing is on enquiry: add items to a quote list and we reply with trade pricing."
+msgstr ". De prijs is op aanvraag: voeg artikelen toe aan een offerte lijst en wij antwoorden met handelsprijzen."
+
+# origin: existing_pack
+#: search.php:82 template-parts/product-listing.php:46
+msgid "Key facts"
+msgstr "Belangrijke feiten"
+
+# origin: existing_pack
+#: search.php:83 search.php:123 search.php:201 template-parts/product-listing.php:62
+msgid "Results"
+msgstr "Resultaten"
+
+# origin: existing_pack
+#: search.php:85
+msgid "Brands on this page"
+msgstr "Merken op deze pagina"
+
+# origin: existing_pack
+#: search.php:88
+msgid "Departments on this page"
+msgstr "Afdelingen op deze pagina"
+
+# origin: existing_pack
+#: search.php:91
+msgid "In stock on this page"
+msgstr "Op voorraad op deze pagina"
+
+# origin: existing_pack
+#. translators: %s: site host or name
+#: searchform.php:18
+#, php-format
+msgid "Search %s"
+msgstr "Zoek %s"
+
+# origin: existing_pack
+#: searchform.php:24
+msgid "Search in department"
+msgstr "Zoek in afdeling"
+
+# origin: existing_pack
+#: searchform.php:24
+msgid "All Departments"
+msgstr "Alle Afdelingen"
+
+# origin: existing_pack
+#. Description of the theme
+#: style.css
+msgid "A trade-catalogue theme for WordPress and WooCommerce. The proven information architecture of a large marketplace - header belt with department search, department strip, list-row results with a refinement sidebar, a datasheet product page with a sticky buy box, card-row home page - rendered in its own teal and amber design system. Price on enquiry by default with a client-side quote list; prices rendered per destination (excluding VAT with VAT shown separately, one VAT-inclusive total, or plus applicable sales tax, depending on where the buyer is) and the WooCommerce basket when switched on. No sale flashes, was-prices, star ratings, reviews or best-seller badges, ever. A first-party automated helper answers from the page and your published terms. One JSON-LD graph per page, AI search crawlers allowed in robots.txt. Fonts, scripts and styles are all local: no third-party request at page load; manufacturer documents open on demand as plain links."
+msgstr "Een thema voor een handels-catalogus voor WordPress en WooCommerce. De bewezen informatiearchitectuur van een grote marktplaats - headerband met afdelingszoekopdracht, afdelingsstrip, resultaten in lijstvorm met een verfijningszijbalk, een datasheet-productpagina met een vastgezet koopvak, startpagina met kaartrij - weergegeven in zijn eigen turquoise en amber-ontwerpsysteem. Prijs op aanvraag als standaard met een client-side offerte lijst; prijzen weergegeven per bestemming (exclusief BTW met BTW apart vermeld, één BTW-inclusief totaal, of plus toepasselijke omzetbelasting, afhankelijk van waar de koper zich bevindt) en de WooCommerce winkelwagen wanneer ingeschakeld. Geen uitverkoopflitsen, oude prijzen, sterbeoordelingen, recensies of best verkochte badges, ooit. Een first-party geautomatiseerde helper beantwoordt vanaf de pagina en je gepubliceerde voorwaarden. Eén JSON-LD-grafiek per pagina, AI-zoekcrawlers toegestaan in robots.txt. Lettertypen, scripts en stijlen zijn allemaal lokaal: geen externe aanvraag bij het laden van de pagina; fabrikantdocumenten openen op aanvraag als platte links."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:103
+msgid "Open a department in the list on the left to see only that kind of product."
+msgstr "Open een afdeling in de lijst aan de linkerkant om alleen dat soort product te zien."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:105
+msgid "Check availability on each row: In stock, or Availability on request, with the delivery time where the store publishes it."
+msgstr "Controleer de beschikbaarheid op elke rij: Op voorraad, of Beschikbaarheid op aanvraag, met de levertijd waar de winkel deze publiceert."
+
+# origin: existing_pack
+#. translators: %s: department
+#: template-parts/product-listing.php:113
+#, php-format
+msgid "I need help choosing from %s."
+msgstr "Ik heb hulp nodig bij het kiezen uit %s."
+
+# origin: existing_pack
+#. translators: %s: department
+#: template-parts/product-listing.php:129
+#, php-format
+msgid "Buying %s from us"
+msgstr "Het kopen van %s van ons"
+
+# origin: existing_pack
+#. translators: 1: department, 2: site, 3: products, 4: brands
+#: template-parts/product-listing.php:25
+#, php-format
+msgid "%1$s at %2$s: %3$s products from %4$s brands"
+msgstr "%1$s op %2$s: %3$s producten van %4$s merken"
+
+# origin: existing_pack
+#. translators: 1: department, 2: site, 3: products
+#: template-parts/product-listing.php:28
+#, php-format
+msgid "%1$s at %2$s: %3$s products"
+msgstr "%1$s op %2$s: %3$s producten"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:31
+msgid ". Browse by department or brand, add to your basket, or build a quote list and we reply with trade terms."
+msgstr ". Blader door afdeling of merk, voeg toe aan je winkelwagen, of maak een offerte lijst en wij antwoorden met handelstermen."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:32
+msgid ", supplied to trade with pricing on enquiry. Browse by department or brand, add what you need to a quote list, and we reply with trade pricing, availability and lead time."
+msgstr ", geleverd aan de handel met prijsopgave op aanvraag. Blader door afdeling of merk, voeg toe wat je nodig hebt aan een offerte lijst, en wij antwoorden met handelsprijzen, beschikbaarheid en levertijd."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:47
+msgid "Products"
+msgstr "Producten"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:49
+msgid "Brands"
+msgstr "Merken"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:56
+msgid "List updated"
+msgstr "Lijst bijgewerkt"
+
+# origin: existing_pack
+#. translators: %s: department
+#: template-parts/product-listing.php:69
+#, php-format
+msgid "results in %s"
+msgstr "resultaten in %s"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:85
+msgid "No products are listed in this department yet. Ask us: we source trade products on request."
+msgstr "Er zijn nog geen producten in deze afdeling vermeld. Vraag het ons: we sourcen handelsartikelen op aanvraag."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:90
+msgid "Need help choosing?"
+msgstr "Hulp nodig bij het kiezen?"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:91
+msgid "A short guide built only from the facts listed on this page."
+msgstr "Een korte gids gebouwd uitsluitend op basis van de feiten die op deze pagina staan vermeld."
+
+# origin: existing_pack
+#. translators: %s: brand names
+#: template-parts/product-listing.php:98
+#, php-format
+msgid "Narrow by brand under Refine results: this page lists %s and others."
+msgstr "Verfijn op merk onder 'Verfijn resultaten': deze pagina toont %s en andere."
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:115
+#, php-format
+msgid "%s’s own product video"
+msgstr "Eigen productvideo van %s"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:132
+msgid "Filter specifications"
+msgstr "Filterspecificaties"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:137
+msgid "Specifications as listed in our catalogue. Rows naming a price, rating, review or rank are never shown."
+msgstr "Specificaties zoals vermeld in onze catalogus. Rijen met een prijs, beoordeling, recensie of rang worden nooit weergegeven."
+
+# origin: existing_pack
+#. translators: %s: document name
+#: woocommerce/content-single-product.php:151
+#, php-format
+msgid "Open %s in a new tab"
+msgstr "Open %s in een nieuw tabblad"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:161
+msgid "Product guides & documents"
+msgstr "Producthandleidingen & documenten"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:174
+msgid "What’s in the box"
+msgstr "Wat zit er in de doos"
+
+# origin: existing_pack
+#. translators: 1: product name, 2: reference
+#: woocommerce/content-single-product.php:180
+#, php-format
+msgid "Question: %1$s (%2$s)"
+msgstr "Vraag: %1$s (%2$s)"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:186
+msgid "About this product"
+msgstr "Over dit product"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:187
+msgid "Ask the automated helper about this product"
+msgstr "Stel de geautomatiseerde helper een vraag over dit product"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:188
+msgid "e.g. which interfaces, can you deliver to my customer"
+msgstr "bijv. welke interfaces, kan je leveren aan mijn klant"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:195
+msgid "Questions and answers"
+msgstr "Vragen en antwoorden"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:232
+msgid "Questions"
+msgstr "Vragen"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:233
+msgid "Similar products"
+msgstr "Vergelijkbare producten"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:248 woocommerce/content-single-product.php:248
+msgid "On this page"
+msgstr "Op deze pagina"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:253
+msgid "Only you can see this note: the product title is not shown to shoppers because it fails the theme’s DMCC content gate (a promotion name, a price, rating, rank or urgency claim, or a number that binds to no unit). Shoppers see the SKU as the heading and the product is hidden from listings until the title is edited."
+msgstr "Alleen jij kunt deze notitie zien: de producttitel wordt niet aan shoppers getoond omdat deze niet voldoet aan de DMCC-contentgate van het thema (een promotienaam, een prijs, beoordeling, rang of urgentieclaim, of een getal dat niet aan een eenheid is gebonden). Shoppers zien de SKU als de kop en het product is verborgen in lijsten totdat de titel is bewerkt."
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:277
+msgid "About this item"
+msgstr "Over dit item"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:96
+msgid "Product description"
+msgstr "Productbeschrijving"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/category-v2.php:486 template-parts/category-v2.php:48
+msgid "Ready to order online"
+msgstr "Direct online te bestellen"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/category-v2.php:487 template-parts/category-v2.php:47
+msgid "New to our range"
+msgstr "Nieuw in ons assortiment"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/category-v2.php:488 inc/m360.php:391 inc/m360.php:393
+msgid "Accessories and spares"
+msgstr "Accessoires en reserveonderdelen"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: department or brand
+#: inc/category-v2.php:490
+#, php-format
+msgid "Our picks in %s"
+msgstr "Onze selectie in %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: department or brand
+#: inc/category-v2.php:490
+#, php-format
+msgid "Our picks from %s"
+msgstr "Onze selectie van %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: department or brand
+#: inc/category-v2.php:491
+msgid "Available in quantity"
+msgstr "Beschikbaar in grotere hoeveelheden"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: sub-department
+#: inc/category-v2.php:493
+#, php-format
+msgid "Spotlight: %s"
+msgstr "Uitgelicht: %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: minimum order quantity
+#: inc/category-v2.php:565
+#, php-format
+msgid "Min order %s"
+msgstr "Minimaal te bestellen: %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: units
+#: inc/category-v2.php:591
+#, php-format
+msgid "In stock · %s available"
+msgstr "Op voorraad · %s beschikbaar"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/category-v2.php:594
+msgid "Lead time on quote"
+msgstr "Levertijd in de offerte"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: part number
+#: inc/category-v2.php:598
+#, php-format
+msgid "Part no. %s"
+msgstr "Onderdeelnr. %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: minimum order quantity, 2: the delivery sentence
+#: inc/category-v2.php:601
+#, php-format
+msgid "Min order %1$s · %2$s"
+msgstr "Minimaal te bestellen: %1$s · %2$s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/category-v2.php:607
+msgid "Delivery priced at checkout or with your quote"
+msgstr "Leveringskosten bij het afrekenen of in je offerte"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: department or brand
+#: inc/category-v2.php:745
+#, php-format
+msgid "No products match these filters in %s"
+msgstr "Geen producten in %s voldoen aan deze filters"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: first, 2: last, 3: total
+#: inc/category-v2.php:748
+#, php-format
+msgid "%1$s-%2$s of %3$s results for"
+msgstr "%1$s-%2$s van %3$s resultaten voor"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:132
+msgid "country"
+msgstr "land"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: delivery region, for example "UK and the Netherlands"
+#: inc/customizer.php:142
+#, php-format
+msgid "Delivers across the whole %s"
+msgstr "Levert in heel %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:27
+msgid "Prices and how tax is shown are set out on each product page and in our terms."
+msgstr "Prijzen en de weergave van belastingen staan op elke productpagina en in onze voorwaarden."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:28
+msgid "Single units are welcome; ask us for larger quantities."
+msgstr "Je kunt ook losse stuks bestellen. Neem contact met ons op voor grotere hoeveelheden."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:29
+msgid "Delivery options, times and charges are shown at checkout and on our delivery page."
+msgstr "Leveringsopties, levertijden en kosten staan bij het afrekenen en op onze leveringspagina."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:30
+msgid "How to return an item, and the time limits, are set out in our returns policy."
+msgstr "In ons retourbeleid lees je hoe je een artikel retourneert en welke termijnen gelden."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:31
+msgid "Your cancellation rights are set out in our terms."
+msgstr "Je rechten bij annulering staan in onze voorwaarden."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:32
+msgid "Goods bought for resale follow our trade terms."
+msgstr "Voor goederen die je voor wederverkoop koopt, gelden onze zakelijke voorwaarden."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:33
+msgid "Tell us promptly about any item that arrives faulty, damaged or wrong."
+msgstr "Meld het ons zo snel mogelijk als een artikel defect, beschadigd of verkeerd wordt geleverd."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:34
+msgid "Manufacturer warranties apply as set out in our terms."
+msgstr "Fabrieksgaranties gelden zoals beschreven in onze voorwaarden."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:35
+msgid "A free account keeps your orders, quotes and invoices in one place."
+msgstr "Met een gratis account staan je bestellingen, offertes en facturen op één plaats."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:559
+msgid "Deliver-to label (header, languages other than English)"
+msgstr "Label voor leveringsbestemming (koptekst, andere talen dan Engels)"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:560
+msgid "Delivery region (every delivery statement reads: Delivers across the whole ...)"
+msgstr "Leveringsgebied (elke leveringstekst luidt: Levert in heel ...)"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:584
+msgid "Show the trade terms"
+msgstr "Toon de zakelijke voorwaarden"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:585
+msgid "Off until you have replaced the starting wording below with your own published terms."
+msgstr "Uitgeschakeld totdat je de voorbeeldtekst hieronder hebt vervangen door je eigen gepubliceerde voorwaarden."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:594
+msgid "Do not link policy pages containing"
+msgstr "Geen links naar beleidspagina’s met deze woorden"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:595
+msgid "Comma-separated words. A terms, returns or privacy page whose text contains one of them is not linked from the theme (useful while an inherited policy is being rewritten)."
+msgstr "Woorden gescheiden door komma’s. Het thema linkt niet naar pagina’s met voorwaarden, retourbeleid of privacybeleid als de tekst een van deze woorden bevat. Handig wanneer je bestaand beleid herschrijft."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:688
+msgid "Home shows priced products only"
+msgstr "Op de homepage alleen producten met een prijs tonen"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:689
+msgid "Off (default): the home shows your departments and newest products. On: product tiles, brand cards, the tall card and the rail show only products with a price, and cards with prices come first. Needs \"Show prices\" on. With fewer than four priced products that have a photo, the normal home is shown."
+msgstr "Uit (standaard): de homepage toont je categorieën en nieuwste producten. Aan: producttegels, merkkaarten, de hoge kaart en de productstrook tonen alleen producten met een prijs. Kaarten met prijzen komen eerst. Hiervoor moet 'Prijzen tonen' aanstaan. Zijn er minder dan vier producten met een prijs en een foto, dan verschijnt de normale homepage."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:704
+msgid "Departments to leave out (category slugs, comma-separated)"
+msgstr "Categorieën uitsluiten (categorieslugs, gescheiden door komma’s)"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:705
+msgid "These product categories and their sub-categories are left out of the hero, the home cards, the department bar and the footer department lists. Their products and category pages stay available."
+msgstr "Deze productcategorieën en hun subcategorieën verschijnen niet in het hoofdblok, de kaarten op de homepage, de categoriebalk en de categorielijsten in de voettekst. Hun producten en categoriepagina’s blijven beschikbaar."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: brand name
+#: inc/home.php:686 template-parts/category-v2.php:176
+#, php-format
+msgid "Shop %s"
+msgstr "Bekijk %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/home.php:723 inc/home.php:784
+msgid "Priced products"
+msgstr "Producten met een prijs"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/home.php:723
+msgid "More priced products"
+msgstr "Meer producten met een prijs"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/home.php:748
+msgid "See priced products"
+msgstr "Bekijk producten met een prijs"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/home.php:784
+msgid "Products with a price, newest first."
+msgstr "Producten met een prijs, de nieuwste eerst."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/home.php:857
+msgid "Trade prices shown online, with a quote for anything else."
+msgstr "Zakelijke prijzen online, met een offerte voor de overige producten."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:304
+msgid "Item"
+msgstr "Artikel"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:304
+msgid "Detail"
+msgstr "Detail"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:352 inc/pdp-v2.php:358 woocommerce/content-single-product.php:173
+msgid "Part number"
+msgstr "Onderdeelnummer"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:352
+msgid "What it is"
+msgstr "Productomschrijving"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:387
+msgid "Other versions in this product family"
+msgstr "Andere uitvoeringen in deze productfamilie"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:389
+msgid "Versions and variants"
+msgstr "Uitvoeringen en varianten"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:389
+msgid "Versions the manufacturer lists in the same family. Check the part number before you order: specifications differ between versions."
+msgstr "Uitvoeringen die de fabrikant tot dezelfde productfamilie rekent. Controleer het onderdeelnummer voordat je bestelt: de specificaties verschillen per uitvoering."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:393
+msgid "Parts the manufacturer lists for this model. Parts we sell link to their page."
+msgstr "Onderdelen die de fabrikant voor dit model vermeldt. Onderdelen die we verkopen, linken naar hun productpagina."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:396
+msgid "Safety and compliance"
+msgstr "Veiligheid en conformiteit"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:396
+msgid "Conformity, safety and origin details as the manufacturer publishes them."
+msgstr "Informatie over conformiteit, veiligheid en herkomst zoals de fabrikant die publiceert."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:397
+msgid "Sustainability and repair"
+msgstr "Duurzaamheid en herstelling"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:397
+msgid "Only statements the manufacturer makes for this product or its family."
+msgstr "Alleen verklaringen van de fabrikant over dit product of de bijbehorende productfamilie."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:407
+msgid "Manufacturer warranty and support"
+msgstr "Garantie en ondersteuning van de fabrikant"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:423
+msgid "Our terms for this product"
+msgstr "Onze voorwaarden voor dit product"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:457
+msgid "Warranty, returns and support"
+msgstr "Garantie, retouren en ondersteuning"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:457
+msgid "Our terms restate the clause they cite; the full text is on the linked page."
+msgstr "Onze voorwaarden geven de aangehaalde bepaling weer. De volledige tekst staat op de gelinkte pagina."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:460
+msgid "Security updates and support life"
+msgstr "Beveiligingsupdates en ondersteuningsduur"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:462
+msgid "Security and support life"
+msgstr "Beveiliging en ondersteuningsduur"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:462
+msgid "How long the manufacturer supports this product and, for connected products, its security updates and how to report a vulnerability."
+msgstr "Hoelang de fabrikant dit product ondersteunt en, bij verbonden producten, informatie over beveiligingsupdates en het melden van een kwetsbaarheid."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:464 inc/m360.php:466
+msgid "Licence and delivery"
+msgstr "Licentie en levering"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:471
+msgid "Product lists use the store’s own catalogue order by default, and can also be sorted by newest."
+msgstr "Productlijsten volgen standaard de catalogusvolgorde van de winkel. Je kunt ze ook op nieuwste producten sorteren."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:472
+msgid "No list is ordered by sales or popularity."
+msgstr "Geen enkele lijst is gesorteerd op verkoopcijfers of populariteit."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:473
+msgid "Similar products are chosen by category and brand, not by sales."
+msgstr "Vergelijkbare producten worden geselecteerd op categorie en merk, niet op verkoopcijfers."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:475
+msgid "How we rank products"
+msgstr "Hoe we producten rangschikken"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:496 inc/m360.php:496 inc/m360.php:542
+msgid "Staff only: Media-360 data"
+msgstr "Alleen voor medewerkers: Media-360-gegevens"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:496
+msgid "No 360 record has been written for this product."
+msgstr "Voor dit product is nog geen 360-record opgeslagen."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: fields, 2: with a value, 3: read time
+#: inc/m360.php:501
+#, php-format
+msgid "%1$d contract fields, %2$d with a value. Read %3$s."
+msgstr "%1$d contractvelden, waarvan %2$d met een waarde. Gelezen op %3$s."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: dimension, 2: fields, 3: with a value
+#: inc/m360.php:529
+#, php-format
+msgid "%1$s: %2$d fields, %3$d with a value"
+msgstr "%1$s: %2$d velden, waarvan %3$d met een waarde"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: dimension, 2: fields, 3: with a value
+#: inc/m360.php:530
+msgid "Field"
+msgstr "Veld"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: dimension, 2: fields, 3: with a value
+#: inc/m360.php:530
+msgid "Value, or why there is none"
+msgstr "Waarde of reden waarom die ontbreekt"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: dimension, 2: fields, 3: with a value
+#: inc/m360.php:530
+msgid "Source"
+msgstr "Bron"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: dimension, 2: fields, 3: with a value
+#: inc/m360.php:530
+msgid "Tier"
+msgstr "Niveau"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: dimension, 2: fields, 3: with a value
+#: inc/m360.php:530
+msgid "Shown in"
+msgstr "Getoond in"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:540
+msgid "Marketplace listing facts (seller-entered, unverified, never shown to buyers)"
+msgstr "Gegevens uit marktplaatsvermeldingen (ingevoerd door de verkoper, niet geverifieerd, nooit getoond aan klanten)"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:543
+msgid "Visible only to signed-in staff who can edit products. Buyers and search engines never receive this panel."
+msgstr "Alleen zichtbaar voor ingelogde medewerkers die producten mogen bewerken. Klanten en zoekmachines krijgen dit paneel nooit te zien."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:104
+msgid "Delivery terms"
+msgstr "Leveringsvoorwaarden"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:389
+msgid "e.g. speed, voltage, size"
+msgstr "bijv. snelheid, spanning, afmetingen"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:391
+msgid "Technical details"
+msgstr "Technische gegevens"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:392
+msgid "Additional information"
+msgstr "Aanvullende informatie"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:463 woocommerce/content-single-product.php:128
+msgid "From the manufacturer"
+msgstr "Van de fabrikant"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: brand
+#: inc/pdp-v2.php:466
+#, php-format
+msgid "In %s’s words, from its product data, with its own images. Claims with conditions attached, and any not supported by the specification table, are omitted."
+msgstr "In de woorden van %s, op basis van de eigen productgegevens en met eigen afbeeldingen. Claims waaraan voorwaarden verbonden zijn en claims die niet door de specificatietabel worden onderbouwd, worden weggelaten."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:488 inc/pdp-v2.php:508
+msgctxt "video title"
+msgid "Product video"
+msgstr "Productvideo"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: video title
+#: inc/pdp-v2.php:494 inc/pdp-v2.php:497 inc/pdp-v2.php:510
+#, php-format
+msgid "Play video: %s"
+msgstr "Speel video af: %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:518
+msgid "Product video"
+msgid_plural "Product videos"
+msgstr[0] "Productvideo"
+msgstr[1] "Productvideo’s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:520
+msgid "From the manufacturer’s own YouTube channel. Nothing loads from YouTube until you press play."
+msgstr "Van het eigen YouTube-kanaal van de fabrikant. Er wordt niets van YouTube geladen totdat je op afspelen drukt."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:520
+msgid "Played from the manufacturer’s own file, only when you press play."
+msgstr "Afgespeeld vanuit het eigen bestand van de fabrikant, pas wanneer je op afspelen drukt."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:536
+msgid "Sign in or open a trade account to order online."
+msgstr "Log in of maak een handelsaccount aan om online te bestellen."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:537
+msgid "Create an account"
+msgstr "Maak een account aan"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:609
+msgid "Recently viewed"
+msgstr "Onlangs bekeken"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: part number
+#: inc/pdp-v2.php:61
+#, php-format
+msgid "%s is not sold on this site"
+msgstr "%s wordt niet op deze site verkocht"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:610
+msgid "Kept in this browser only, for 30 days."
+msgstr "Alleen in deze browser bewaard, gedurende 30 dagen."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:610
+msgid "Clear this list"
+msgstr "Wis deze lijst"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:67
+msgid "Versions"
+msgstr "Uitvoeringen"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: part number
+#: inc/pdp-v2.php:69
+#, php-format
+msgid "This item (%s)"
+msgstr "Dit artikel (%s)"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: part number
+#: inc/pdp-v2.php:69
+msgid "This item"
+msgstr "Dit artikel"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: part number
+#: inc/pdp-v2.php:70
+msgid "Versions with a link are sold here. Check the part number before you order."
+msgstr "Uitvoeringen met een link worden hier verkocht. Controleer het onderdeelnummer voordat je bestelt."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:99
+msgid "Sold by"
+msgstr "Verkocht door"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/product.php:406
+msgid "Buy this product"
+msgstr "Koop dit product"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/product.php:411
+msgid "Free delivery: the price includes delivery."
+msgstr "Gratis levering: de levering is bij de prijs inbegrepen."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/product.php:434 inc/product.php:439
+msgid "Create a trade account"
+msgstr "Maak een handelsaccount aan"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/product.php:438 inc/product.php:503
+msgid "Sign in to buy"
+msgstr "Log in om te kopen"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/product.php:446
+msgid "Ask for a quote and we reply with trade pricing, availability and lead time."
+msgstr "Vraag een offerte aan. Je ontvangt onze zakelijke prijzen, beschikbaarheid en levertijd."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: EAN or SKU
+#: inc/product.php:466
+#, php-format
+msgid "Product reference: %s"
+msgstr "Productreferentie: %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/product.php:501
+msgid "Buy now"
+msgstr "Koop nu"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/results-v2.php:128 inc/results-v2.php:184
+msgid "All products"
+msgstr "Alle producten"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: search words
+#: inc/results-v2.php:91
+#, php-format
+msgid "“%s”"
+msgstr "“%s”"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/search-ai.php:610
+msgid "See all results for"
+msgstr "Bekijk alle resultaten voor"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/search-ai.php:611
+msgid "No match yet. Press Enter to search every product."
+msgstr "Nog geen resultaat. Druk op Enter om alle producten te doorzoeken."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/seo.php:328
+msgid "Ask about this product"
+msgstr "Stel een vraag over dit product"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:100
+msgid "Two or three sentences on what you sell, who you sell to and why they can rely on you."
+msgstr "Twee of drie zinnen over wat je verkoopt, aan wie je verkoopt en waarom klanten op je kunnen rekenen."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:102
+msgid "Browse the catalogue"
+msgstr "Bekijk de catalogus"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:113
+msgid "Numbered steps"
+msgstr "Genummerde stappen"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:114
+msgid "Three numbered cards, for \"how it works\" pages."
+msgstr "Drie genummerde kaarten voor pagina’s die uitleggen hoe het werkt."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:117
+msgid "Find the right product"
+msgstr "Vind het juiste product"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:117
+msgid "Search by department, brand or model."
+msgstr "Zoek op categorie, merk of model."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:118
+msgid "Ask or order"
+msgstr "Vraag aan of bestel"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:118
+msgid "Buy online, or send us the items and quantities for a quote."
+msgstr "Koop online of stuur ons de artikelen en hoeveelheden voor een offerte."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:119
+msgid "Delivered to you"
+msgstr "Bij je geleverd"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:119
+msgid "We confirm delivery and send tracking as soon as it ships."
+msgstr "We bevestigen de levering en sturen je de trackinggegevens zodra de bestelling is verstuurd."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:123
+msgid "Call-to-action panel"
+msgstr "Actiepaneel"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:126
+msgid "Talk to our team"
+msgstr "Neem contact op met ons team"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:127
+msgid "Have a specific product or project in mind? Send us the details and a person will reply."
+msgstr "Heb je een specifiek product of project in gedachten? Stuur ons de details en een medewerker neemt contact met je op."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:162
+msgid "theme2exsel works best with its companion plugin, theme2exsel Core."
+msgstr "theme2exsel werkt het best met de bijbehorende plugin, theme2exsel Core."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:163
+msgid "It adds the setup wizard, demo content, invoices, cookie consent, trade enquiries and search features."
+msgstr "Deze voegt de installatiewizard, voorbeeldinhoud, facturen, cookietoestemming, zakelijke aanvragen en zoekfuncties toe."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:164
+msgid "Activate theme2exsel Core"
+msgstr "Activeer theme2exsel Core"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:164
+msgid "Install and activate theme2exsel Core"
+msgstr "Installeer en activeer theme2exsel Core"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:165
+msgid "Dismiss"
+msgstr "Sluiten"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:172
+msgid "You are not allowed to install plugins."
+msgstr "Je hebt geen toestemming om plugins te installeren."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:185
+msgid "The plugin package is missing from the theme. Upload theme2exsel-core.zip from Plugins → Add New."
+msgstr "Het pluginpakket ontbreekt in het thema. Upload theme2exsel-core.zip via Plugins → Nieuwe plugin toevoegen."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:191
+msgid "The plugin could not be installed. Upload theme2exsel-core.zip from Plugins → Add New."
+msgstr "De plugin kon niet worden geïnstalleerd. Upload theme2exsel-core.zip via Plugins → Nieuwe plugin toevoegen."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:211
+msgid "Legal page"
+msgstr "Juridische pagina"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:212
+msgid "Centred page"
+msgstr "Gecentreerde pagina"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:94
+msgid "Page hero"
+msgstr "Hoofdblok van de pagina"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:95
+msgid "An eyebrow line, a large heading, an introduction and two buttons."
+msgstr "Een korte bovenregel, een grote kop, een inleiding en twee knoppen."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:99
+msgid "A short promise to your customers"
+msgstr "Een korte belofte aan je klanten"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/template-tags.php:211
+msgid "Delivers across the whole"
+msgstr "Levert in heel"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: product name
+#: inc/template-tags.php:498
+#, php-format
+msgid "%s: image not available yet"
+msgstr "%s: afbeelding nog niet beschikbaar"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: product name
+#: inc/template-tags.php:498 inc/template-tags.php:499
+msgid "Image not available yet"
+msgstr "Afbeelding nog niet beschikbaar"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/template-tags.php:891
+msgid "All brands"
+msgstr "Alle merken"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: number of brands
+#: page-brands.php:41
+#, php-format
+msgid "%1$s brands supplied to trade. %2$s. Open a brand to see its products by department."
+msgstr "%1$s merken voor zakelijke klanten. %2$s. Open een merk om de producten per categorie te bekijken."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: page-brands.php:46
+msgid "Brands with the most products"
+msgstr "Merken met de meeste producten"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: products
+#: page-brands.php:52
+#, php-format
+msgid "%s product"
+msgid_plural "%s products"
+msgstr[0] "%s product"
+msgstr[1] "%s producten"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: page-brands.php:59
+msgid "Brands by letter"
+msgstr "Merken op alfabet"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: page-cart.php:17
+msgid "Review the items in your basket."
+msgstr "Controleer de artikelen in je winkelwagen."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: page-checkout.php:20
+msgid "Your details, delivery and payment on one page. Prices excl. VAT; VAT shown separately at checkout, and delivery availability and the final total are shown below."
+msgstr "Je gegevens, levering en betaling op één pagina. Prijzen excl. BTW. De BTW wordt apart getoond bij het afrekenen. Hieronder zie je of levering mogelijk is en wat het eindtotaal is."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: page-checkout.php:23
+msgid "Your details, delivery and payment on one page. Sales tax calculated at checkout, and delivery availability and the final total are shown below."
+msgstr "Je gegevens, levering en betaling op één pagina. De omzetbelasting wordt berekend bij het afrekenen. Hieronder zie je of levering mogelijk is en wat het eindtotaal is."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: page-checkout.php:26
+msgid "Your details, delivery and payment on one page. Total prices shown, and delivery availability and the final total are shown below."
+msgstr "Je gegevens, levering en betaling op één pagina. De getoonde prijzen zijn totaalprijzen. Hieronder zie je of levering mogelijk is en wat het eindtotaal is."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: page-checkout.php:29
+msgid "Your details, delivery and payment on one page. Review delivery availability and the final total below."
+msgstr "Je gegevens, levering en betaling op één pagina. Controleer hieronder of levering mogelijk is en wat het eindtotaal is."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: date the page was last changed
+#: page.php:38
+#, php-format
+msgid "Last updated %s"
+msgstr "Laatst bijgewerkt op %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:100 template-parts/results-v2.php:94
+msgid "Last 90 days"
+msgstr "Afgelopen 90 dagen"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:102 template-parts/results-v2.php:96
+msgid "Stock"
+msgstr "Voorraad"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:104 template-parts/results-v2.php:98
+msgid "100 or more available"
+msgstr "100 of meer beschikbaar"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:105 template-parts/results-v2.php:99
+msgid "Apply filters"
+msgstr "Pas filters toe"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:106 template-parts/results-v2.php:100
+msgid "Clear all filters"
+msgstr "Wis alle filters"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: linked departments
+#: template-parts/category-v2.php:120
+#, php-format
+msgid "Browse our range of %s"
+msgstr "Bekijk ons assortiment %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: brands
+#: template-parts/category-v2.php:123
+#, php-format
+msgid ", from %s and more."
+msgstr ", van onder meer %s."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: product count
+#: template-parts/category-v2.php:130 template-parts/results-v2.php:36
+#, php-format
+msgid "%1$s products, supplied to trade with pricing on enquiry. %2$s."
+msgstr "%1$s producten voor zakelijke klanten, met prijs op aanvraag. %2$s."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: department, lower case
+#: template-parts/category-v2.php:143
+#, php-format
+msgid "Kit out your business with %s"
+msgstr "Richt je bedrijf in met %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: brand
+#: template-parts/category-v2.php:145
+#, php-format
+msgid "%s, supplied to trade"
+msgstr "%s voor zakelijke klanten"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:157
+msgid "Featured categories"
+msgstr "Uitgelichte categorieën"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: brand, 2: department
+#: template-parts/category-v2.php:174
+#, php-format
+msgid "%1$s %2$s, supplied to trade. %3$s."
+msgstr "%1$s %2$s voor zakelijke klanten. %3$s."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:196 template-parts/results-v2.php:119
+msgid "See more results"
+msgstr "Bekijk meer resultaten"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: department or brand, 2: site
+#: template-parts/category-v2.php:203
+#, php-format
+msgid "%1$s at %2$s"
+msgstr "%1$s bij %2$s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: department or brand, 2: product count
+#: template-parts/category-v2.php:207
+#, php-format
+msgid "Our %1$s range lists %2$s products for trade buyers. Each product shows its online price where one exists, otherwise Price on enquiry. Add products to a quote list and we reply with trade pricing, availability and lead time; where the store sets a minimum order it is shown on each product. %3$s, with delivery priced at checkout or in your quote."
+msgstr "Ons assortiment %1$s omvat %2$s producten voor zakelijke klanten. Elk product toont de online prijs als die beschikbaar is, anders staat er 'Prijs op aanvraag'. Voeg producten toe aan een offertelijst. Je ontvangt onze zakelijke prijzen, beschikbaarheid en levertijd. Als de winkel een minimale bestelhoeveelheid hanteert, staat dat bij elk product. %3$s, met leveringskosten bij het afrekenen of in je offerte."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: department or brand, 2: product count
+#: template-parts/category-v2.php:209
+msgid "Browse every product"
+msgstr "Bekijk alle producten"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:26 template-parts/results-v2.php:25
+msgid "Newest arrivals"
+msgstr "Nieuwste producten"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:27 template-parts/results-v2.php:26
+msgid "Name A to Z"
+msgstr "Naam A tot Z"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:31 template-parts/results-v2.php:40
+msgid "Show results"
+msgstr "Toon resultaten"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:33
+msgid "Departments for this brand"
+msgstr "Categorieën voor dit merk"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:42 template-parts/category-v2.php:110 template-parts/results-v2.php:44 template-parts/results-v2.php:104
+msgid "Filters"
+msgstr "Filters"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:43 template-parts/results-v2.php:45
+msgid "Trade services"
+msgstr "Zakelijke diensten"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:46
+msgid "Discover"
+msgstr "Ontdek"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:64 template-parts/results-v2.php:60
+msgid "Ready to order"
+msgstr "Direct te bestellen"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:65 template-parts/results-v2.php:61
+msgid "Online price available"
+msgstr "Online prijs beschikbaar"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:68 template-parts/results-v2.php:64
+msgid "Netherlands"
+msgstr "Nederland"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:69 template-parts/results-v2.php:65
+msgid "delivery is priced at checkout or with your quote."
+msgstr "de leveringskosten worden vermeld bij het afrekenen of in je offerte."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:86 template-parts/results-v2.php:83
+msgid "Price"
+msgstr "Prijs"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:89 template-parts/results-v2.php:85
+msgid "Minimum price"
+msgstr "Minimumprijs"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:90 template-parts/results-v2.php:86
+msgid "Maximum price"
+msgstr "Maximumprijs"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:93
+msgid "to filter by trade price."
+msgstr "om op zakelijke prijs te filteren."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:95 template-parts/results-v2.php:89
+msgid "Condition"
+msgstr "Staat"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:96 template-parts/results-v2.php:90
+msgid "New"
+msgstr "Nieuw"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:98 template-parts/results-v2.php:92
+msgid "New arrivals"
+msgstr "Nieuw binnen"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:99 template-parts/results-v2.php:93
+msgid "Last 30 days"
+msgstr "Afgelopen 30 dagen"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/results-v2.php:24
+msgid "Best match"
+msgstr "Beste overeenkomst"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: search words
+#: template-parts/results-v2.php:30
+#, php-format
+msgid "Results for %s"
+msgstr "Resultaten voor %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: number of products, 2: search words
+#: template-parts/results-v2.php:32
+#, php-format
+msgid "%1$s product matches %2$s. Narrow them with the filters, or ask us for anything you cannot find."
+msgid_plural "%1$s products match %2$s. Narrow them with the filters, or ask us for anything you cannot find."
+msgstr[0] "%1$s product komt overeen met %2$s. Verfijn de resultaten met de filters of vraag ons naar wat je niet kunt vinden."
+msgstr[1] "%1$s producten komen overeen met %2$s. Verfijn de resultaten met de filters of vraag ons naar wat je niet kunt vinden."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:104
+msgid "Product answers restate the manufacturer’s specification; trade answers restate our published terms. We do not publish other customers’ questions or answers."
+msgstr "Antwoorden over producten geven de specificaties van de fabrikant weer. Antwoorden over zakelijke voorwaarden geven onze gepubliceerde voorwaarden weer. We publiceren geen vragen of antwoorden van andere klanten."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:117
+msgid "From the same category on this site. Compare the specifications before you order."
+msgstr "Uit dezelfde categorie op deze site. Vergelijk de specificaties voordat je bestelt."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:119
+#, php-format
+msgid "More from %s"
+msgstr "Meer van %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:127
+msgid "Details"
+msgstr "Details"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:129
+msgid "Videos"
+msgstr "Video’s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:131
+msgid "Warranty and returns"
+msgstr "Garantie en retouren"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:152
+msgid "Product videos"
+msgstr "Productvideo’s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: video title
+#: woocommerce/content-single-product.php:154
+#, php-format
+msgid "Video: %s"
+msgstr "Video: %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:162
+#, php-format
+msgid "Brand: %s · more from %s"
+msgstr "Merk: %s · meer van %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:188
+msgid "See more product details"
+msgstr "Bekijk meer productgegevens"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:213
+msgid "Customers who ordered this also ordered"
+msgstr "Klanten die dit bestelden, bestelden ook"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:213
+msgid "From our own orders: shown once at least five different customers have ordered both products."
+msgstr "Op basis van onze eigen bestellingen: getoond zodra minstens vijf verschillende klanten beide producten hebben besteld."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:231
+msgid "Prices are shown to signed-in business customers."
+msgstr "Prijzen zijn zichtbaar voor ingelogde zakelijke klanten."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:77
+msgid "Manufacturer documents, opened here and loaded only when you open them."
+msgstr "Documenten van de fabrikant, die hier openen en pas worden geladen wanneer je ze opent."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:84
+msgid "Package contents for this part number."
+msgstr "Inhoud van de verpakking voor dit onderdeelnummer."

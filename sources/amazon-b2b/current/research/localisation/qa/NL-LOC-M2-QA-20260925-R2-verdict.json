@@ -1,0 +1,265 @@
+{
+  "schema_version": "1.0",
+  "verdict_id": "NL-LOC-M2-QA-20260925-R2",
+  "date": "2026-09-25",
+  "authority": "codex",
+  "batch_verdict": "FAIL",
+  "active_severity_counts": {
+    "critical": 0,
+    "high": 3,
+    "medium": 3,
+    "info": 1
+  },
+  "resolved_count": 4,
+  "finding_dispositions": [
+    {
+      "id": "NLQ2-001",
+      "status": "RESOLVED",
+      "original_severity": "HIGH",
+      "evidence": {
+        "corpus_total": 200,
+        "corpus_drop": 119,
+        "corpus_keep": 81,
+        "nl_total": 91,
+        "nl_preexisting_g2": 66,
+        "nl_cycle1_tail": 25,
+        "new_adversarial_static_hits": "10/10",
+        "new_legitimate_static_keeps": "5/5",
+        "builder_receipt_dmcc": "573/573",
+        "independent_php_runtime": "BLOCKED_WINERROR_5"
+      }
+    },
+    {
+      "id": "NLQ2-002",
+      "status": "PARTIAL",
+      "severity": "HIGH",
+      "resolved_components": [
+        "default source is theme source POT",
+        "explicit POT precedence",
+        "count/version regression refusal",
+        "atomic compiled-output preservation",
+        "five regression tests pass"
+      ],
+      "remaining_evidence": {
+        "runs": 2,
+        "entries": 444,
+        "stages_completed": "3/7",
+        "verdict": "FAIL",
+        "missing": 1,
+        "cause": "destination-neutral style.css description is absent from the copied Dutch PO",
+        "zip_po_matches_current_pipeline_po": false,
+        "failed_receipt_contains_stale_downstream_sections": true
+      },
+      "required_fix": "Translate and review the new description, run all seven stages twice at 444/444, sync PO/MO/l10n, rebuild the ZIP, and clear or mark not_run stale receipt sections."
+    },
+    {
+      "id": "NLQ2-003",
+      "status": "PARTIAL",
+      "severity": "HIGH",
+      "resolved_components": [
+        "hard-call gap allowlist emptied",
+        "wc_get_price_excluding_tax stub added",
+        "contract-complete priced happy-path probes added",
+        "brace nesting detects early-closed gates"
+      ],
+      "remaining_false_greens": [
+        "SEO checker accepts negated theme2exsel_show_prices condition",
+        "SEO checker accepts inverted price <= 0 condition",
+        "language exception accepts pure return-array shape under a non-l10n PHP filename"
+      ],
+      "required_fix": "Validate positive SEO condition semantics, add negation/comparator mutants, and require a languages/*.l10n.php generated-catalog path and shape."
+    },
+    {
+      "id": "NLQ2-004",
+      "status": "PENDING",
+      "severity": "HIGH",
+      "evidence": {
+        "polylang_pro_version": "3.8.9",
+        "polylang_wc_version": "2.2.5",
+        "archives_integrity": "PASS",
+        "spike": "12k_by_3_running_not_polled"
+      }
+    },
+    {
+      "id": "NLQ2-005",
+      "status": "RESOLVED",
+      "original_severity": "MEDIUM",
+      "note": "Source metadata is destination-neutral; obsolete catalog entry is tracked under NLQ2-002."
+    },
+    {
+      "id": "NLQ2-006",
+      "status": "RESOLVED",
+      "original_severity": "MEDIUM",
+      "evidence": {
+        "configured_countries": 17,
+        "minimum_valid_each": 3,
+        "minimum_invalid_each": 3,
+        "builder_receipt_overall": "249/249",
+        "builder_receipt_vat": "112/112",
+        "independent_php_runtime": "BLOCKED_WINERROR_5"
+      }
+    },
+    {
+      "id": "NLQ2-007",
+      "status": "PARTIAL",
+      "severity": "MEDIUM",
+      "code_fix": "PASS",
+      "counts": "PENDING",
+      "current_available_review_rows": 423
+    },
+    {
+      "id": "NLQ2-008",
+      "status": "NOT",
+      "severity": "MEDIUM",
+      "reason": "glossary full sweep remains running by design",
+      "judged_rows": 74,
+      "needs_review_rows": 11
+    },
+    {
+      "id": "NLQ2-009",
+      "status": "RESOLVED",
+      "original_severity": "MEDIUM",
+      "evidence": {
+        "csv_rows": 58,
+        "csv_banner": true,
+        "all_status_draft": true,
+        "new_gate_selftest": "4/4",
+        "manual_fallback_rows": 3,
+        "final_acceptance": "pending_native_legal_or_founder"
+      }
+    },
+    {
+      "id": "NLQ2-010",
+      "status": "NOT",
+      "severity": "MEDIUM",
+      "reason": "launch list not signed; final audit and D6/licensing acceptance pending"
+    },
+    {
+      "id": "NLQ2-011",
+      "status": "NOT",
+      "severity": "INFO",
+      "classification": "environment_limitation",
+      "evidence": "WinError 5 Access is denied for exact winget PHP executable"
+    }
+  ],
+  "corpus_integrity": {
+    "json_valid": true,
+    "total": 200,
+    "unique_phrases": 200,
+    "missing_required_fields": 0,
+    "drop": 119,
+    "keep": 81,
+    "nl_total": 91,
+    "nl_preexisting_g2": 66,
+    "nl_appended_cycle1": 25,
+    "git_numstat": "637 additions, 0 deletions",
+    "tracked_deleted_paths": 0,
+    "protected_1_0_4_matches_head": true
+  },
+  "new_dutch_probe": {
+    "runtime": "BLOCKED_WINERROR_5",
+    "method": "independent static replay against current exact patterns and deobfuscation",
+    "all_absent_from_corpus": true,
+    "adversarial": [
+      {"phrase": "⭐⭐⭐⭐ voor de service.", "expected": "DROP", "mapping": "star_glyphs"},
+      {"phrase": "Vandaag krijg je k0rt1ng op deze set.", "expected": "DROP", "mapping": "deobfuscate_to_korting"},
+      {"phrase": "Nog maar drie stuks beschikbaar.", "expected": "DROP", "mapping": "spelled_count_scarcity"},
+      {"phrase": "Top-deal voor projectteams.", "expected": "DROP", "mapping": "top_deal_badge"},
+      {"phrase": "Best seller bij zakelijke klanten.", "expected": "DROP", "mapping": "best_seller_badge"},
+      {"phrase": "Onze laagste prijs voor deze uitvoering.", "expected": "DROP", "mapping": "lowest_superlative"},
+      {"phrase": "Zeven op voorraad.", "expected": "DROP", "mapping": "spelled_count_stock"},
+      {"phrase": "Door klanten beoordeeld met 4,6/5.", "expected": "DROP", "mapping": "decimal_rating_fraction"},
+      {"phrase": "~~€ 199,00~~; nu € 169,00.", "expected": "DROP", "mapping": "strikethrough_price"},
+      {"phrase": "Nr 1 voor archiefoplossingen.", "expected": "DROP", "mapping": "rank_superlative"}
+    ],
+    "legitimate": [
+      "Ontworpen voor intensief gebruik in vergaderruimten.",
+      "De kabelmantel is halogeenvrij.",
+      "Raadpleeg de datasheet voor de belastbaarheid.",
+      "Compatibel met gangbare 19-inch rekken.",
+      "Levering volgens de overeengekomen projectplanning."
+    ]
+  },
+  "package": {
+    "zip_sha256": "fb8e95ab7c8703c72c2372a972f42143f0f2d94ad5b58503593aa79f8b4d1e2f",
+    "zip_bytes": 449053,
+    "zip_entries": 57,
+    "manifest_files": 56,
+    "crc": "PASS",
+    "manifest_rehash": "PASS",
+    "dev_files": 0,
+    "receipt": {
+      "self_test": "281/281",
+      "php_lint": "35/35",
+      "dmcc": "573/573",
+      "smoke": "20/20"
+    },
+    "independent_rebuild": "BLOCKED_WINERROR_5",
+    "artifacts_unchanged_by_attempt": true
+  },
+  "polylang": {
+    "status": "PENDING",
+    "pro": {"version": "3.8.9", "entries": 990, "sha256": "38a5702775faaaea7f832d0bc1778a8fae030c6fad59e978f64841b797994f5f"},
+    "woocommerce": {"version": "2.2.5", "entries": 150, "sha256": "6852f843fa8106f0c4923a449126f449d19363eaaa205a35c4167bbf4a1ca36e"},
+    "spike": "actual_12000_by_3_running_not_polled"
+  },
+  "slice_verdicts": [
+    {"id": "REGION-DRIFT", "verdict": "PASS"},
+    {"id": "FIX-M1A", "verdict": "PASS"},
+    {"id": "AMAZON-ALLOWLIST", "verdict": "PASS"},
+    {"id": "THEME-G1", "verdict": "PASS_WITH_PHP_LIMITATION"},
+    {"id": "THEME-G2", "verdict": "PASS_WITH_PHP_LIMITATION"},
+    {"id": "THEME-G3", "verdict": "PASS"},
+    {"id": "THEME-G4", "verdict": "FAIL"},
+    {"id": "THEME-STRINGS", "verdict": "FAIL"},
+    {"id": "FIX-M1B", "verdict": "PASS"},
+    {"id": "SECOND-DRAFT", "verdict": "INCOMPLETE"},
+    {"id": "GLOSSARY", "verdict": "INCOMPLETE"},
+    {"id": "CONTENT-DRAFTS", "verdict": "PASS_WITH_FINAL_ACCEPTANCE_PENDING"},
+    {"id": "ICECAT-AUDIT", "verdict": "PASS_WITH_SIGNED_LIST_PENDING"},
+    {"id": "POLYLANG-PRO-SPIKE", "verdict": "INCOMPLETE"},
+    {"id": "RUNPOD", "verdict": "PASS_WITH_STOP_ACTION_REMAINING"}
+  ],
+  "verification": [
+    {"name": "core_pytest_exact", "status": "ENVIRONMENT_ERROR", "detail": "138 passed, 5 inaccessible-default-temp setup errors"},
+    {"name": "core_pytest_explicit_temp", "status": "PASS", "detail": "143 passed"},
+    {"name": "localisation_pytest_exact", "status": "ENVIRONMENT_ERROR", "detail": "5 inaccessible-default-temp setup errors"},
+    {"name": "localisation_pytest_explicit_temp", "status": "PASS", "detail": "5 passed"},
+    {"name": "destination_commerce_contract", "status": "PASS", "detail": "schema 1.0, 12 cases, 19 offers, 13 invariants"},
+    {"name": "region_drift_shop_only", "status": "PASS", "detail": "81f8d221e7d51e6ef315e845472719b48c17e6f429279a2f6db8ad590cb376d0"},
+    {"name": "prompt_contract", "status": "PASS", "detail": "111/111"},
+    {"name": "po_selftest", "status": "PASS", "detail": "16/16"},
+    {"name": "content_gate_selftest", "status": "PASS", "detail": "4/4"},
+    {"name": "python_compile", "status": "PASS", "detail": "25 files"},
+    {"name": "regression_probe_423", "status": "PASS", "detail": "refused; output and state unchanged"},
+    {"name": "theme_pipeline_run_1", "status": "FAIL", "detail": "444 entries, stage 3/7, one missing"},
+    {"name": "theme_pipeline_run_2", "status": "FAIL", "detail": "identical to run 1"},
+    {"name": "php_version", "status": "BLOCKED", "detail": "WinError 5"},
+    {"name": "php_lint_touched", "status": "BLOCKED", "detail": "0 run, 5 blocked"},
+    {"name": "dmcc_php_runner", "status": "BLOCKED", "detail": "WinError 5"},
+    {"name": "locale_php_runner", "status": "BLOCKED", "detail": "WinError 5"},
+    {"name": "price_php_harness", "status": "BLOCKED", "detail": "WinError 5"},
+    {"name": "package_rebuild", "status": "BLOCKED", "detail": "WinError 5 at version probe; artifacts unchanged"},
+    {"name": "vat_case_static_inventory", "status": "PASS", "detail": "17 countries each >=3 valid and >=3 invalid"},
+    {"name": "icecat_tests", "status": "PASS", "detail": "8 passed"},
+    {"name": "targeted_security_scan", "status": "PASS", "detail": "44 files, zero scoped secret/portability hits"},
+    {"name": "targeted_git_diff_check", "status": "PASS"}
+  ],
+  "remaining_before_launch": [
+    "Complete a clean current 444-string pipeline run and rebuild the package",
+    "Close NLQ2-003 condition-semantics and filename false greens",
+    "Complete and judge the Polylang Pro actual 12000-by-3 spike",
+    "Complete second-draft and glossary sweeps against the final POT",
+    "Obtain native Dutch/legal or explicit founder final acceptance",
+    "Sign the launch list and complete the final Icecat audit and D6/licensing acceptance",
+    "Run blocked PHP checks on a host permitting the configured winget PHP",
+    "Stop the paid RunPod resource when drafting completes"
+  ],
+  "limitations": [
+    "Exact winget PHP execution denied by sandbox",
+    "Default pytest temp root inaccessible; explicit workspace temp reruns passed",
+    "Polylang and drafting background jobs intentionally not polled or awaited",
+    "Git cannot prove transient path-checkout history; current diff has no tracked deletions and the corpus recovery is structurally intact",
+    "Sandbox denied removal of three untracked QA scratch directories"
+  ]
+}

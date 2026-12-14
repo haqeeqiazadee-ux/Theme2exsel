@@ -1,0 +1,460 @@
+{"msgid": "Page not found", "msgctxt": null, "msgstr": "Pagina niet gevonden"}
+{"msgid": "That address does not lead to a page on this store. Search the catalogue, start from a department, or ask a person.", "msgctxt": null, "msgstr": "Dit adres leidt niet naar een pagina in deze winkel. Doorzoek de catalogus, begin bij een categorie of vraag het een medewerker."}
+{"msgid": "That address does not lead to a page on this store. Search the catalogue or start from a department.", "msgctxt": null, "msgstr": "Dit adres leidt niet naar een pagina in deze winkel. Doorzoek de catalogus of begin bij een categorie."}
+{"msgid": "Find what you were looking for", "msgctxt": null, "msgstr": "Vind wat je zoekt"}
+{"msgid": "Search the catalogue", "msgctxt": null, "msgstr": "Doorzoek de catalogus"}
+{"msgid": "Largest departments by item count", "msgctxt": null, "msgstr": "Grootste categorieën op aantal artikelen"}
+{"msgid": "Question from the website", "msgctxt": null, "msgstr": "Vraag via de website"}
+{"msgid": "Ask a person", "msgctxt": null, "msgstr": "Vraag een medewerker", "note": "Verb-first CTA that keeps \"a person\" (the human route beside the automated helper). Shorter options lose the meaning (\"Vraag het ons\") or the verb (\"Medewerker vragen\").", "length_waiver": "Label is 20 chars against an 18-char budget; every verb-first form that keeps \"medewerker\" is longer."}
+{"msgid": "Tell us what you need; a person replies.", "msgctxt": null, "msgstr": "Vertel wat je nodig hebt; een medewerker antwoordt."}
+{"msgid": "Shop by brand", "msgctxt": null, "msgstr": "Bekijk per merk"}
+{"msgid": "See all departments", "msgctxt": null, "msgstr": "Bekijk alle categorieën"}
+{"msgid": "Shop by department", "msgctxt": null, "msgstr": "Bekijk per categorie"}
+{"msgid": "Skip to product", "msgctxt": null, "msgstr": "Ga naar het product", "note": "Skip link. Uses the same \"Ga naar ...\" pattern as 13."}
+{"msgid": "Skip to main content", "msgctxt": null, "msgstr": "Ga naar de inhoud", "note": "Skip link. Uses the WordPress core nl_NL convention \"Ga naar de inhoud\"."}
+{"msgid": "Source: %s", "msgctxt": null, "msgstr": "Bron: %s"}
+{"msgid": "our contact page", "msgctxt": null, "msgstr": "onze contactpagina"}
+{"msgid": "Help from %s — automated", "msgctxt": null, "msgstr": "Hulp van %s – automatisch"}
+{"msgid": "This is an automated helper; it answers from this page and our published terms. A person replies to anything it can't:", "msgctxt": null, "msgstr": "Dit is een automatische assistent: hij antwoordt op basis van deze pagina en onze gepubliceerde voorwaarden. Wat hij niet kan beantwoorden, beantwoordt een medewerker:", "note": "\"hij\" refers to \"de assistent\". The sentence ends in a colon because the PHP appends the contact link."}
+{"msgid": "Help", "msgctxt": null, "msgstr": "Hulp"}
+{"msgid": "Close help", "msgctxt": null, "msgstr": "Sluit hulp", "note": "verb-first CTA (2026-09-25 CTA sweep, NL-LOC-FIX-M1B); was noun-first \"Hulp sluiten\"."}
+{"msgid": "Common questions", "msgctxt": null, "msgstr": "Veelgestelde vragen"}
+{"msgid": "Ask a question about this page", "msgctxt": null, "msgstr": "Stel een vraag over deze pagina"}
+{"msgid": "Ask", "msgctxt": null, "msgstr": "Vraag"}
+{"msgid": "You asked", "msgctxt": null, "msgstr": "Je vroeg"}
+{"msgid": "Automated answer from this page", "msgctxt": null, "msgstr": "Automatisch antwoord uit deze pagina"}
+{"msgid": "Automated answer from our published terms", "msgctxt": null, "msgstr": "Automatisch antwoord uit onze gepubliceerde voorwaarden"}
+{"msgid": "Automated answer", "msgctxt": null, "msgstr": "Automatisch antwoord"}
+{"msgid": "Type what you are looking for: a product name, brand, part number or EAN.", "msgctxt": null, "msgstr": "Typ wat je zoekt: een productnaam, merk, fabrikantnummer of EAN."}
+{"msgid": "Matching products loaded on this page:", "msgctxt": null, "msgstr": "Passende producten die op deze pagina zijn geladen:"}
+{"msgid": "Matching departments on this page:", "msgctxt": null, "msgstr": "Passende categorieën op deze pagina:"}
+{"msgid": "Nothing loaded on this page matches that.", "msgctxt": null, "msgstr": "Niets wat op deze pagina is geladen, komt daarmee overeen."}
+{"msgid": "Search the whole catalogue for it", "msgctxt": null, "msgstr": "Zoek ernaar in de hele catalogus"}
+{"msgid": "Not what you needed? Ask a person", "msgctxt": null, "msgstr": "Niet wat je nodig had? Vraag een medewerker"}
+{"msgid": "I can't answer that from this page or our terms, and I won't guess. A person can: send us the question and we reply.", "msgctxt": null, "msgstr": "Dat kan ik niet beantwoorden op basis van deze pagina of onze voorwaarden, en ik ga niet gokken. Een medewerker kan het wel: stuur ons je vraag en we antwoorden."}
+{"msgid": "Send your question to a person", "msgctxt": null, "msgstr": "Stuur je vraag naar een medewerker"}
+{"msgid": "Your quote list holds", "msgctxt": null, "msgstr": "Je offertelijst bevat", "flags": ["fragment-concatenation"], "note": "The JavaScript appends the item count (\"Je offertelijst bevat 3 artikelen\")."}
+{"msgid": "Your quote list is empty. Use Add to quote list on any product.", "msgctxt": null, "msgstr": "Je offertelijst is leeg. Gebruik \"Zet op offertelijst\" bij elk product.", "note": "Quotes the button label of 221/211 (now \"Zet op offertelijst\", B-HIGH-001 fix)."}
+{"msgid": "It is saved in this browser only.", "msgctxt": null, "msgstr": "De lijst wordt alleen in deze browser bewaard."}
+{"msgid": "Open your quote list", "msgctxt": null, "msgstr": "Open je offertelijst"}
+{"msgid": "Ask a person instead", "msgctxt": null, "msgstr": "Vraag liever een medewerker"}
+{"msgid": "Find a product", "msgctxt": null, "msgstr": "Zoek een product"}
+{"msgid": "Delivery", "msgctxt": null, "msgstr": "Levering"}
+{"msgid": "Returns", "msgctxt": null, "msgstr": "Retourneren", "flags": ["fragment-concatenation"], "note": "The TM seed \"Retourneren\" is also rendered in the header as the small line above \"& bestellingen\" (236). Check the header pair on the rendered page."}
+{"msgid": "Warranty", "msgctxt": null, "msgstr": "Garantie"}
+{"msgid": "Getting a price", "msgctxt": null, "msgstr": "Prijs aanvragen", "flags": ["source-i18n-defect"], "note": "Intent label. The helper's intent keywords are hard-coded English in inc/assistant.php ('price', 'quote', 'vat', ...). Dutch questions will not match any intent until the theme localises that keyword list. This needs a code change and cannot be fixed in the .po."}
+{"msgid": "Ordering as a business", "msgctxt": null, "msgstr": "Zakelijk bestellen"}
+{"msgid": "My quote list", "msgctxt": null, "msgstr": "Mijn offertelijst"}
+{"msgid": "%s items for trade buyers", "msgctxt": null, "msgstr": "%s artikelen voor zakelijke klanten", "flags": ["source-i18n-defect"], "note": "The count is not passed through _n(). \"1 artikelen\" is possible, as it is in English."}
+{"msgid": "Purchase order number", "msgctxt": null, "msgstr": "Inkoopordernummer"}
+{"msgid": "Printed on our invoice so your accounts team can match it.", "msgctxt": null, "msgstr": "We vermelden het op onze factuur, zodat je administratie de factuur kan koppelen.", "note": "The source says \"so your accounts team can match it\". Rendered as: we print it on our invoice so your administration can match the invoice."}
+{"msgid": "VAT number", "msgctxt": null, "msgstr": "Btw-nummer"}
+{"msgid": "GB followed by 9 or 12 digits.", "msgctxt": null, "msgstr": "GB gevolgd door 9 of 12 cijfers."}
+{"msgid": "Enter a UK VAT number: GB followed by 9 or 12 digits.", "msgctxt": null, "msgstr": "Vul een Brits btw-nummer in: GB gevolgd door 9 of 12 cijfers."}
+{"msgid": "Use letters, numbers, spaces, dots, dashes and slashes only, up to 35 characters.", "msgctxt": null, "msgstr": "Gebruik alleen letters, cijfers, spaties, punten, streepjes en schuine strepen, maximaal 35 tekens."}
+{"msgid": "United Kingdom", "msgctxt": null, "msgstr": "Verenigd Koninkrijk"}
+{"msgid": "United Kingdom, English", "msgctxt": null, "msgstr": "Verenigd Koninkrijk, Engels"}
+{"msgid": "Trade supply · UK", "msgctxt": null, "msgstr": "Zakelijke levering · VK", "note": "UK is rendered \"VK\". Also the default kicker in the Customizer."}
+{"msgid": "Get to know us", "msgctxt": null, "msgstr": "Maak kennis met ons"}
+{"msgid": "Trade with us", "msgctxt": null, "msgstr": "Zakendoen met ons"}
+{"msgid": "Let us help you", "msgctxt": null, "msgstr": "Wij helpen je"}
+{"msgid": "theme2exsel shows prices only including VAT. Switch on WooCommerce > Settings > General > \"Enable tax rates and calculations\", and set WooCommerce > Settings > Tax > \"Display prices in the shop\" and \"Display prices during cart and checkout\" to \"Including tax\", then switch Show prices on. Until then every page stays on price on enquiry.", "msgctxt": null, "msgstr": "theme2exsel toont prijzen alleen inclusief btw. Schakel WooCommerce > Instellingen > Algemeen > \"Belastingtarieven en -berekeningen inschakelen\" in en zet onder WooCommerce > Instellingen > Btw zowel \"Prijzen weergeven in de winkel\" als \"Prijzen weergeven tijdens winkelwagen en afrekenen\" op \"Inclusief btw\". Zet daarna Prijzen tonen aan. Tot dan blijft elke pagina op prijs op aanvraag.", "flags": ["woo-label-verify"], "note": "The quoted WooCommerce setting names must match the installed nl_NL WooCommerce language pack word for word. They were written from memory of the pack and not checked against it."}
+{"msgid": "theme2exsel: the basket, checkout and account pages are closed to shoppers (\"Basket unavailable until pricing is configured for VAT-inclusive display\"). Switch on WooCommerce > Settings > General > \"Enable tax rates and calculations\", and set WooCommerce > Settings > Tax > \"Display prices during cart and checkout\" and \"Display prices in the shop\" to \"Including tax\".", "msgctxt": null, "msgstr": "theme2exsel: de winkelwagen, het afrekenen en de accountpagina's zijn gesloten voor bezoekers (\"Winkelwagen niet beschikbaar totdat de prijzen inclusief btw worden weergegeven\"). Schakel WooCommerce > Instellingen > Algemeen > \"Belastingtarieven en -berekeningen inschakelen\" in en zet onder WooCommerce > Instellingen > Btw zowel \"Prijzen weergeven tijdens winkelwagen en afrekenen\" als \"Prijzen weergeven in de winkel\" op \"Inclusief btw\".", "flags": ["woo-label-verify"], "note": "The quoted WooCommerce setting names must match the installed nl_NL WooCommerce pack. The quoted notice must equal 311."}
+{"msgid": "Pricing", "msgctxt": null, "msgstr": "Prijzen"}
+{"msgid": "This page carries no price: trade terms are quoted per customer. A quoted price is exclusive of VAT, and VAT is charged on our VAT invoice.", "msgctxt": null, "msgstr": "Deze pagina toont geen prijs: zakelijke voorwaarden stellen we per klant op. Een geoffreerde prijs is exclusief btw; de btw brengen we in rekening op onze btw-factuur.", "note": "Reverse charge: for an intra-EU B2B sale with a valid VAT id, btw is reverse-charged (\"btw verlegd\"), not \"charged on our VAT invoice\". The source sentence is wrong for cross-border B2B. It needs a destination-aware string."}
+{"msgid": "Terms 9.3", "msgctxt": null, "msgstr": "Voorwaarden 9.3"}
+{"msgid": "Quantity", "msgctxt": null, "msgstr": "Aantal"}
+{"msgid": "Single units welcome; any quantity quoted.", "msgctxt": null, "msgstr": "Losse stuks welkom; we offreren elk aantal.", "note": "\"offreren\" is standard Dutch B2B usage."}
+{"msgid": "Dropshipping page", "msgctxt": null, "msgstr": "Dropshippingpagina"}
+{"msgid": "This page carries no price: trade terms are quoted per customer.", "msgctxt": null, "msgstr": "Deze pagina toont geen prijs: zakelijke voorwaarden stellen we per klant op."}
+{"msgid": "Trade terms are quoted per customer.", "msgctxt": null, "msgstr": "Zakelijke voorwaarden stellen we per klant op."}
+{"msgid": "To your address, or direct to your end customer. The contract forms when we email a Dispatch Confirmation - or, for goods sent straight to your customer, a Reservation Confirmation.", "msgctxt": null, "msgstr": "Naar je eigen adres of rechtstreeks naar je eindklant. De overeenkomst komt tot stand zodra we een Verzendbevestiging mailen, of bij levering rechtstreeks aan je klant een Reserveringsbevestiging.", "flags": ["legal-terms"], "note": "Capitalised as defined contract terms (Verzendbevestiging, Reserveringsbevestiging), mirroring the source. The NL terms must define them."}
+{"msgid": "Terms 5.4, 5.5 and 6.1", "msgctxt": null, "msgstr": "Voorwaarden 5.4, 5.5 en 6.1"}
+{"msgid": "Request a return within 14 days of delivery, by email, quoting the invoice number. Authorised hardware returns must be unused and complete in unopened original packaging, returned at your cost within 28 business days of authorisation.", "msgctxt": null, "msgstr": "Meld een retour binnen 14 dagen na levering per e-mail aan en vermeld het factuurnummer. Goedgekeurde hardwareretouren moeten ongebruikt en compleet zijn, in de ongeopende originele verpakking, en op jouw kosten binnen 28 werkdagen na goedkeuring worden teruggestuurd.", "flags": ["legal-terms"], "note": "Restates UK trade terms (14 days, 28 business days). Counsel must confirm them against the NL algemene voorwaarden."}
+{"msgid": "Returns policy and Terms 12", "msgctxt": null, "msgstr": "Retourbeleid en Voorwaarden 12"}
+{"msgid": "theme2exsel", "msgctxt": null, "msgstr": "theme2exsel"}
+{"msgid": "Store-wide options. Defaults are the certified theme2exsel values.", "msgctxt": null, "msgstr": "Opties voor de hele winkel. De standaardwaarden zijn de gecertificeerde waarden van theme2exsel."}
+{"msgid": "Store and prices", "msgctxt": null, "msgstr": "Winkel en prijzen"}
+{"msgid": "Show prices", "msgctxt": null, "msgstr": "Prijzen tonen"}
+{"msgid": "Off (default): every catalogue and product page says \"Price on enquiry\" and offers the quote list. On: the VAT-inclusive price and the add-to-basket form, and Product structured data with an offer. Needs WooCommerce tax calculation enabled and both tax-display settings on \"Including tax\"; otherwise it stays off.", "msgctxt": null, "msgstr": "Uit (standaard): elke catalogus- en productpagina toont \"Prijs op aanvraag\" en biedt de offertelijst aan. Aan: de prijs inclusief btw, het formulier om in de winkelwagen te leggen en gestructureerde productgegevens (Product) met een aanbod. Vereist dat de btw-berekening in WooCommerce aan staat en dat beide instellingen voor btw-weergave op \"Inclusief btw\" staan; anders blijft dit uit.", "flags": ["woo-label-verify"], "note": "Setting names must match the nl_NL WooCommerce pack. \"Prijzen tonen\" must equal 77."}
+{"msgid": "Enquiry email (empty = the site admin email; no valid address = no enquiry links)", "msgctxt": null, "msgstr": "E-mailadres voor aanvragen (leeg = het beheerdersadres van de site; geen geldig adres = geen aanvraaglinks)"}
+{"msgid": "Contact page (a human route for questions when there is no enquiry email; none = no automated helper without an email)", "msgctxt": null, "msgstr": "Contactpagina (een route naar een medewerker voor vragen als er geen aanvraag-e-mailadres is; geen = geen automatische assistent zonder e-mailadres)"}
+{"msgid": "Deliver-to label (header)", "msgctxt": null, "msgstr": "Label 'Leveren aan' (header)", "note": "Admin label. The quoted value is the front-end string 234."}
+{"msgid": "Locale pills (footer, comma-separated)", "msgctxt": null, "msgstr": "Taalknoppen (footer, gescheiden door komma's)"}
+{"msgid": "Automated helper endpoint (same-origin path, empty = answers from the page only)", "msgctxt": null, "msgstr": "Endpoint van de automatische assistent (pad op hetzelfde domein; leeg = alleen antwoorden uit de pagina)"}
+{"msgid": "Cancellation", "msgctxt": null, "msgstr": "Annulering"}
+{"msgid": "Trade terms (nine rows)", "msgctxt": null, "msgstr": "Voorwaarden (negen rijen)", "note": "\"Trade\" dropped to fit the budget. Admin-only section title."}
+{"msgid": "An order cancelled after dispatch carries a restocking fee; the amount is set out in the terms.", "msgctxt": null, "msgstr": "Voor een bestelling die na verzending wordt geannuleerd, rekenen we herinslagkosten; het bedrag staat in de voorwaarden.", "flags": ["legal-terms"], "note": "\"herinslagkosten\" (restocking fee) is a proposed term (termbase G28). The reviewer must confirm it against the NL terms."}
+{"msgid": "Shown in the footer, the buy box, the trade FAQ and the automated helper. Restate your published terms only; cite the clause.", "msgctxt": null, "msgstr": "Getoond in de footer, de koopbox, de zakelijke veelgestelde vragen en de automatische assistent. Geef alleen je gepubliceerde voorwaarden weer en noem het artikel."}
+{"msgid": "Terms 6", "msgctxt": null, "msgstr": "Voorwaarden 6"}
+{"msgid": "Term %1$d: %2$s", "msgctxt": null, "msgstr": "Voorwaarde %1$d: %2$s"}
+{"msgid": "Home hero tiles (six)", "msgctxt": null, "msgstr": "Hero-tegels homepage (zes)"}
+{"msgid": "Leave a field empty to use the default: the six largest product categories that have a thumbnail, their item counts, links and product photos.", "msgctxt": null, "msgstr": "Laat een veld leeg voor de standaardwaarde: de zes grootste productcategorieën met een miniatuur, hun aantallen artikelen, links en productfoto's."}
+{"msgid": "Tile %d title", "msgctxt": null, "msgstr": "Titel tegel %d"}
+{"msgid": "Tile %d line", "msgctxt": null, "msgstr": "Regel tegel %d"}
+{"msgid": "Tile %d ground colour", "msgctxt": null, "msgstr": "Achtergrondkleur tegel %d"}
+{"msgid": "Resold goods", "msgctxt": null, "msgstr": "Doorverkoop", "note": "Short row label \"Doorverkoop\" (resale). \"Doorverkochte goederen\" breaks the label budget."}
+{"msgid": "Tile %d link", "msgctxt": null, "msgstr": "Link tegel %d"}
+{"msgid": "Once you have resold an item you cannot return it, unless it is found defective within 7 days of delivery.", "msgctxt": null, "msgstr": "Heb je een artikel doorverkocht, dan kun je het niet meer retourneren, tenzij het binnen 7 dagen na levering defect blijkt."}
+{"msgid": "Tile %1$d image %2$d", "msgctxt": null, "msgstr": "Tegel %1$d afbeelding %2$d"}
+{"msgid": "Terms 12", "msgctxt": null, "msgstr": "Voorwaarden 12"}
+{"msgid": "Home answer card", "msgctxt": null, "msgstr": "Antwoordkaart homepage"}
+{"msgid": "Kicker", "msgctxt": null, "msgstr": "Bovenkop", "note": "Customizer label for the small line above the H1 (\"kicker\"). \"Bovenkop\" is the Dutch editorial term."}
+{"msgid": "Heading (H1; empty = site name and tagline)", "msgctxt": null, "msgstr": "Kop (H1; leeg = sitenaam en slogan)"}
+{"msgid": "Answer paragraph (empty = built from your largest departments)", "msgctxt": null, "msgstr": "Antwoordalinea (leeg = opgebouwd uit je grootste categorieën)"}
+{"msgid": "New-in rail length (4 to 24)", "msgctxt": null, "msgstr": "Lengte rij Nieuw binnen (4 t/m 24)"}
+{"msgid": "Footer link columns", "msgctxt": null, "msgstr": "Linkkolommen footer"}
+{"msgid": "Each column shows the menu assigned to Footer column N; with no menu it lists the store pages that exist (shop, account, basket, privacy policy, terms).", "msgctxt": null, "msgstr": "Elke kolom toont het menu dat is toegewezen aan Footerkolom N; zonder menu toont hij de bestaande winkelpagina's (winkel, account, winkelwagen, privacyverklaring, voorwaarden)."}
+{"msgid": "Column %d heading", "msgctxt": null, "msgstr": "Kop kolom %d"}
+{"msgid": "Damage", "msgctxt": null, "msgstr": "Schade"}
+{"msgid": "Report faulty, damaged or wrong items within 3 working days of receipt.", "msgctxt": null, "msgstr": "Meld defecte, beschadigde of verkeerde artikelen binnen 3 werkdagen na ontvangst."}
+{"msgid": "Returns policy", "msgctxt": null, "msgstr": "Retourbeleid"}
+{"msgid": "We assign to you whatever guarantee or warranty rights we hold against the manufacturer. That transfers our rights; it does not add to them.", "msgctxt": null, "msgstr": "We dragen alle garantierechten die we tegenover de fabrikant hebben aan je over. Zo gaan onze rechten op je over; ze worden daarmee niet uitgebreid.", "flags": ["legal-terms"], "note": "Assignment of manufacturer warranty rights. Counsel must confirm the Dutch legal wording (cessie van garantierechten)."}
+{"msgid": "Terms 10.1", "msgctxt": null, "msgstr": "Voorwaarden 10.1"}
+{"msgid": "Account", "msgctxt": null, "msgstr": "Account"}
+{"msgid": "You must register an account and pass our credit checks before you can place an order; a credit account can be applied for and may be refused.", "msgctxt": null, "msgstr": "Om te bestellen moet je een account registreren en onze kredietcontrole doorstaan. Kopen op rekening kun je aanvragen; we kunnen een aanvraag weigeren.", "flags": ["legal-terms"], "note": "\"kopen op rekening\" renders \"credit account\". Counsel must confirm."}
+{"msgid": "Terms 4.1 and 9.8", "msgctxt": null, "msgstr": "Voorwaarden 4.1 en 9.8"}
+{"msgid": "Blue (white type)", "msgctxt": null, "msgstr": "Blauw (witte tekst)"}
+{"msgid": "Orange (ink type)", "msgctxt": null, "msgstr": "Oranje (donkere tekst)"}
+{"msgid": "Purple (white type)", "msgctxt": null, "msgstr": "Paars (witte tekst)"}
+{"msgid": "Lilac (ink type)", "msgctxt": null, "msgstr": "Lila (donkere tekst)"}
+{"msgid": "Lime (ink type)", "msgctxt": null, "msgstr": "Lime (donkere tekst)", "note": "Colour-swatch name. \"Lime\" is kept because Dutch uses it for this colour (\"limegroen\")."}
+{"msgid": "Ink (white type)", "msgctxt": null, "msgstr": "Inkt (witte tekst)", "note": "\"Ink\" is the theme's dark navy colour name, rendered literally as \"Inkt\"."}
+{"msgid": "(inc. VAT)", "msgctxt": null, "msgstr": "(incl. btw)"}
+{"msgid": "Product %d", "msgctxt": null, "msgstr": "Product %d"}
+{"msgid": "Could not save in this browser (storage blocked). Use \"Ask a question\" instead.", "msgctxt": null, "msgstr": "Opslaan in deze browser is niet gelukt (opslag geblokkeerd). Gebruik in plaats daarvan \"Stel een vraag\".", "note": "Quotes the button label 205 (\"Stel een vraag\")."}
+{"msgid": "Removed %s.", "msgctxt": null, "msgstr": "%s verwijderd."}
+{"msgid": "%d items left.", "msgctxt": null, "msgstr": "Nog %d artikelen.", "flags": ["source-i18n-defect"], "note": "The count is not passed through _n(). \"Nog 1 artikelen.\" is possible."}
+{"msgid": "Quantity for %1$s set to %2$d.", "msgctxt": null, "msgstr": "Aantal voor %1$s ingesteld op %2$d."}
+{"msgid": "Remove", "msgctxt": null, "msgstr": "Verwijderen"}
+{"msgid": "Quantity for %s", "msgctxt": null, "msgstr": "Aantal voor %s"}
+{"msgid": "Quote request (%d items)", "msgctxt": null, "msgstr": "Offerteaanvraag (%d artikelen)", "flags": ["source-i18n-defect"], "note": "The count is not passed through _n()."}
+{"msgid": "Please quote trade pricing, availability and lead time.", "msgctxt": null, "msgstr": "Graag ontvang ik een offerte met zakelijke prijzen, beschikbaarheid en levertijd.", "note": "Email body written by the customer to the shop (first person \"ik\")."}
+{"msgid": "Company:\nContact name:\nDelivery postcode:\nVAT number:\nNeeded by:", "msgctxt": null, "msgstr": "Bedrijf:\nContactpersoon:\nPostcode afleveradres:\nBtw-nummer:\nGewenste leverdatum:", "note": "Email form scaffold written by the customer. \"Needed by\" is rendered \"Gewenste leverdatum\". Line breaks are preserved (4)."}
+{"msgid": "Loading page %1$d of %2$d...", "msgctxt": null, "msgstr": "Pagina %1$d van %2$d laden..."}
+{"msgid": "Showing page %1$d of %2$d.", "msgctxt": null, "msgstr": "Pagina %1$d van %2$d."}
+{"msgid": "Could not load the next page. Use the button or the page links below.", "msgctxt": null, "msgstr": "De volgende pagina kon niet worden geladen. Gebruik de knop of de paginalinks hieronder."}
+{"msgid": "You have reached the end of the list.", "msgctxt": null, "msgstr": "Je bent aan het einde van de lijst."}
+{"msgid": "%1$d of %2$d loaded results match your filters.", "msgctxt": null, "msgstr": "%1$d van %2$d geladen resultaten passen bij je filters."}
+{"msgid": "%1$d of %2$d rows match", "msgctxt": null, "msgstr": "%1$d van %2$d rijen gevonden"}
+{"msgid": "%d answers on this page", "msgctxt": null, "msgstr": "%d antwoorden op deze pagina", "flags": ["source-i18n-defect"], "note": "The count is not passed through _n()."}
+{"msgid": "Reference copied.", "msgctxt": null, "msgstr": "Referentie gekopieerd."}
+{"msgid": "Reference selected - press Ctrl+C (Cmd+C on a Mac) to copy it.", "msgctxt": null, "msgstr": "Referentie geselecteerd: druk op Ctrl+C (Cmd+C op een Mac) om te kopiëren."}
+{"msgid": "Nothing on this page answers that. The closest facts we hold are below - send us the question and we will answer it.", "msgctxt": null, "msgstr": "Deze pagina geeft daar geen antwoord op. De meest relevante gegevens die we hebben, staan hieronder. Stuur ons je vraag, dan beantwoorden we die."}
+{"msgid": "Nothing on this page answers that. The closest facts we hold are below.", "msgctxt": null, "msgstr": "Deze pagina geeft daar geen antwoord op. De meest relevante gegevens die we hebben, staan hieronder."}
+{"msgid": "Nothing on this page answers that - send it to us below and we will.", "msgctxt": null, "msgstr": "Deze pagina geeft daar geen antwoord op. Stuur je vraag hieronder naar ons, dan beantwoorden we die."}
+{"msgid": "Nothing on this page answers that.", "msgctxt": null, "msgstr": "Deze pagina geeft daar geen antwoord op."}
+{"msgid": "Pause slideshow", "msgctxt": null, "msgstr": "Pauzeer diashow"}
+{"msgid": "Play slideshow", "msgctxt": null, "msgstr": "Speel diashow af"}
+{"msgid": "Continue with your quote list", "msgctxt": null, "msgstr": "Ga verder met je offertelijst"}
+{"msgid": "Open your quote list (%d)", "msgctxt": null, "msgstr": "Open je offertelijst (%d)", "flags": ["source-i18n-defect"], "note": "The count in brackets is fine in both forms."}
+{"msgid": "Qty %d", "msgctxt": null, "msgstr": "Aantal %d"}
+{"msgid": "%1$d of %2$d loaded results contain those words. Press Refine to search the whole catalogue.", "msgctxt": null, "msgstr": "%1$d van %2$d geladen resultaten bevatten die woorden. Druk op Verfijnen om de hele catalogus te doorzoeken.", "note": "\"Verfijnen\" quotes the button label 336."}
+{"msgid": "Added to your quote list", "msgctxt": null, "msgstr": "Toegevoegd aan je offertelijst"}
+{"msgid": "Added %d to your quote list.", "msgctxt": null, "msgstr": "%d toegevoegd aan je offertelijst."}
+{"msgid": "Your quote list already holds %d of this item; the maximum per line is 999.", "msgctxt": null, "msgstr": "Je offertelijst bevat al %d stuks van dit artikel; per regel is het maximum 999."}
+{"msgid": "Quantity must be a whole number from 1 to 999.", "msgctxt": null, "msgstr": "Het aantal moet een heel getal van 1 t/m 999 zijn."}
+{"msgid": "Start a quote list", "msgctxt": null, "msgstr": "Start een offertelijst"}
+{"msgid": "How trade buying works", "msgctxt": null, "msgstr": "Zo werkt zakelijk inkopen"}
+{"msgid": "New in", "msgctxt": null, "msgstr": "Nieuw binnen"}
+{"msgid": "See all new in", "msgctxt": null, "msgstr": "Bekijk nieuwkomers", "note": "\"nieuwkomers\" is used to stay within the label budget. The alternative \"Alle nieuwe producten\" is 1 char over."}
+{"msgid": "%1$s items in %2$s", "msgctxt": null, "msgstr": "%1$s artikelen in %2$s", "flags": ["source-i18n-defect"], "note": "The count is not passed through _n(). This is part of the home sentence built by 164."}
+{"msgid": "and", "msgctxt": null, "msgstr": "en"}
+{"msgid": "Prices include VAT; add to your basket, or build a quote list and we reply with trade terms.", "msgctxt": null, "msgstr": "Prijzen zijn inclusief btw. Leg artikelen in je winkelwagen of stel een offertelijst samen, dan sturen we je onze zakelijke voorwaarden."}
+{"msgid": "Price on enquiry, single units welcome: build a quote list and we reply with trade pricing.", "msgctxt": null, "msgstr": "Prijs op aanvraag, losse stuks welkom: stel een offertelijst samen, dan sturen we je zakelijke prijzen."}
+{"msgid": "%1$s supplies UK trade buyers: %2$s. %3$s", "msgctxt": null, "msgstr": "%1$s levert aan zakelijke klanten in het VK: %2$s. %3$s", "note": "The sentence is joined from 160, 161 and the tail 162/163. Check the rendered home page."}
+{"msgid": "Browse %s", "msgctxt": null, "msgstr": "Bekijk %s"}
+{"msgid": "How can we help?", "msgctxt": null, "msgstr": "Hoe kunnen we helpen?"}
+{"msgid": "Answers come from our published terms; a person replies to anything else.", "msgctxt": null, "msgstr": "Antwoorden komen uit onze gepubliceerde voorwaarden; op al het andere antwoordt een medewerker."}
+{"msgid": "Answers come from our published terms.", "msgctxt": null, "msgstr": "Antwoorden komen uit onze gepubliceerde voorwaarden."}
+{"msgid": "Page:", "msgctxt": null, "msgstr": "Pagina:"}
+{"msgid": "Show slide %1$d of %2$d: %3$s", "msgctxt": null, "msgstr": "Toon dia %1$d van %2$d: %3$s"}
+{"msgid": "Price on enquiry", "msgctxt": null, "msgstr": "Prijs op aanvraag"}
+{"msgid": "Recently added products, newest first.", "msgctxt": null, "msgstr": "Recent toegevoegde producten, nieuwste eerst."}
+{"msgid": "Recently added products, newest first. Every item is priced on enquiry.", "msgctxt": null, "msgstr": "Recent toegevoegde producten, nieuwste eerst. Voor elk artikel geldt prijs op aanvraag."}
+{"msgid": "Scroll left", "msgctxt": null, "msgstr": "Scroll naar links"}
+{"msgid": "Scroll right", "msgctxt": null, "msgstr": "Scroll naar rechts"}
+{"msgid": "Trade account", "msgctxt": null, "msgstr": "Zakelijk account"}
+{"msgid": "Sign in for your saved quotes, orders and trade terms", "msgctxt": null, "msgstr": "Log in voor je opgeslagen offertes, bestellingen en zakelijke voorwaarden"}
+{"msgid": "Sign in", "msgctxt": null, "msgstr": "Inloggen"}
+{"msgid": "New customer?", "msgctxt": null, "msgstr": "Nieuwe klant?"}
+{"msgid": "Open a trade account", "msgctxt": null, "msgstr": "Open een zakelijk account"}
+{"msgid": "Shop now", "msgctxt": null, "msgstr": "Bekijk nu", "note": "Hero-tile CTA. The shop is price-on-enquiry by default, so \"Bekijk nu\" is used instead of a buy verb."}
+{"msgid": "%1$d of %2$d: %3$s", "msgctxt": null, "msgstr": "%1$d van %2$d: %3$s"}
+{"msgid": "slide", "msgctxt": null, "msgstr": "dia"}
+{"msgid": "carousel", "msgctxt": null, "msgstr": "carrousel"}
+{"msgid": "Featured departments", "msgctxt": null, "msgstr": "Uitgelichte categorieën"}
+{"msgid": "Choose a slide", "msgctxt": null, "msgstr": "Kies een dia"}
+{"msgid": "Previous slide", "msgctxt": null, "msgstr": "Vorige dia"}
+{"msgid": "Next slide", "msgctxt": null, "msgstr": "Volgende dia"}
+{"msgid": "See more", "msgctxt": null, "msgstr": "Bekijk meer", "flags": ["fragment-concatenation"], "note": "A visually hidden \" in %s\" (191) follows it: \"Bekijk meer in Servers\"."}
+{"msgid": "%s items", "msgctxt": null, "msgstr": "%s artikelen", "flags": ["source-i18n-defect"], "note": "The count is not passed through _n()."}
+{"msgid": "in %s", "msgctxt": null, "msgstr": "in %s"}
+{"msgid": "Weight", "msgctxt": null, "msgstr": "Gewicht"}
+{"msgid": "Dimensions", "msgctxt": null, "msgstr": "Afmetingen"}
+{"msgid": "Product details", "msgctxt": null, "msgstr": "Productgegevens"}
+{"msgid": "Not answered here? Send us the question with the product reference attached and we will answer it with your quotation.", "msgctxt": null, "msgstr": "Staat je antwoord er niet bij? Stuur ons je vraag met de productreferentie erbij, dan beantwoorden we die bij je offerte."}
+{"msgid": "Email this question", "msgctxt": null, "msgstr": "Mail deze vraag"}
+{"msgid": "Ask a person on our contact page - quote the product reference %s in your message.", "msgctxt": null, "msgstr": "Vraag het een medewerker via onze contactpagina en vermeld productreferentie %s in je bericht."}
+{"msgid": "Copy reference", "msgctxt": null, "msgstr": "Kopieer referentie"}
+{"msgid": "Enquiry: %1$s (%2$s)", "msgctxt": null, "msgstr": "Aanvraag: %1$s (%2$s)"}
+{"msgid": "Enquire about this product", "msgctxt": null, "msgstr": "Informeer naar dit product", "note": "\"Informeer naar\" is the natural Dutch CTA for \"Enquire about\"."}
+{"msgid": "In stock", "msgctxt": null, "msgstr": "Op voorraad"}
+{"msgid": "Availability on request", "msgctxt": null, "msgstr": "Beschikbaarheid op aanvraag"}
+{"msgid": "Availability: confirmed on quotation", "msgctxt": null, "msgstr": "Beschikbaarheid: bevestigd in de offerte"}
+{"msgid": "Minimum order: %s", "msgctxt": null, "msgstr": "Minimumafname: %s", "note": "\"Minimumafname\" is Dutch B2B usage for minimum order quantity."}
+{"msgid": "Ask a question", "msgctxt": null, "msgstr": "Stel een vraag"}
+{"msgid": "Enquiry reference: %s", "msgctxt": null, "msgstr": "Aanvraagreferentie: %s"}
+{"msgid": "UK business supplier", "msgctxt": null, "msgstr": "B2B-leverancier in het VK"}
+{"msgid": "Manufacturer-supplied specifications", "msgctxt": null, "msgstr": "Specificaties van de fabrikant"}
+{"msgid": "Buying as a business", "msgctxt": null, "msgstr": "Zakelijk kopen"}
+{"msgid": "Quick actions", "msgctxt": null, "msgstr": "Snelle acties"}
+{"msgid": "Add to quote", "msgctxt": null, "msgstr": "Zet op offertelijst", "length_waiver": "Same label as \"Add to quote list\" (B-HIGH-001 fix), so the two quote buttons read the same; 19 chars > this msgid's own 18-char budget.", "note": "Same label as 221, so the two quote buttons read the same."}
+{"msgid": "Full-size product photo", "msgctxt": null, "msgstr": "Productfoto op volledige grootte"}
+{"msgid": "Close", "msgctxt": null, "msgstr": "Sluiten"}
+{"msgid": "Previous photo", "msgctxt": null, "msgstr": "Vorige foto"}
+{"msgid": "Next photo", "msgctxt": null, "msgstr": "Volgende foto"}
+{"msgid": "%1$s, photo %2$d of %3$d", "msgctxt": null, "msgstr": "%1$s, foto %2$d van %3$d"}
+{"msgid": "Show: %s", "msgctxt": null, "msgstr": "Toon: %s"}
+{"msgid": "Product photos", "msgctxt": null, "msgstr": "Productfoto's"}
+{"msgid": "Zoom: open full-size photo", "msgctxt": null, "msgstr": "Zoom: open foto op volledige grootte"}
+{"msgid": "Zoom", "msgctxt": null, "msgstr": "Inzoomen"}
+{"msgid": "Add to quote list", "msgctxt": null, "msgstr": "Zet op offertelijst", "override_tm": "TM seed 6 \"Toevoegen aan offertelijst\" (26 chars) breaks the 1.4 label budget (23.8). \"Zet op offertelijst\" (19 chars) is verb-first per the CTA style rule (Codex NL-LOC-M1-QA-20260925 B-HIGH-001); the prior \"In offertelijst\" override wrongly claimed TM seed 2 \"In winkelwagen\" as precedent - that is a founder-approved market-standard noun exception, not a general licence for noun-first CTAs."}
+{"msgid": "Quote request: %1$s%2$s", "msgctxt": null, "msgstr": "Offerteaanvraag: %1$s%2$s"}
+{"msgid": "Ask for a quote", "msgctxt": null, "msgstr": "Vraag een offerte aan"}
+{"msgid": "%s: specifications, documents and trade terms. Pricing on enquiry.", "msgctxt": null, "msgstr": "%s: specificaties, documenten en zakelijke voorwaarden. Prijs op aanvraag."}
+{"msgid": "%1$s at %2$s: browse by department or brand and build a quote list; we reply with trade pricing, availability and lead time.", "msgctxt": null, "msgstr": "%1$s bij %2$s: zoek op categorie of merk en stel een offertelijst samen. We antwoorden met zakelijke prijzen, beschikbaarheid en levertijd."}
+{"msgid": "This department", "msgctxt": null, "msgstr": "Deze categorie"}
+{"msgid": "Department strip (under the header belt)", "msgctxt": null, "msgstr": "Categoriebalk (onder de headerbalk)"}
+{"msgid": "Footer column 1", "msgctxt": null, "msgstr": "Footerkolom 1"}
+{"msgid": "Footer column 2", "msgctxt": null, "msgstr": "Footerkolom 2"}
+{"msgid": "Footer column 3", "msgctxt": null, "msgstr": "Footerkolom 3"}
+{"msgid": "Footer column 4", "msgctxt": null, "msgstr": "Footerkolom 4"}
+{"msgid": "Hello, %s", "msgctxt": null, "msgstr": "Hallo, %s"}
+{"msgid": "Hello, sign in", "msgctxt": null, "msgstr": "Hallo, log in", "note": "Amazon.nl uses \"Hallo, inloggen\". The imperative \"log in\" follows the verb-first CTA rule."}
+{"msgid": "Deliver to", "msgctxt": null, "msgstr": "Leveren aan"}
+{"msgid": "Account & Lists", "msgctxt": null, "msgstr": "Account en lijsten", "flags": ["fragment-concatenation"], "note": "Header pair with 232/233 (small line) above this bold line."}
+{"msgid": "& Orders", "msgctxt": null, "msgstr": "& bestellingen", "flags": ["fragment-concatenation"], "note": "Header bold line under 42 \"Retourneren\". Renders \"Retourneren / & bestellingen\"."}
+{"msgid": "Your", "msgctxt": null, "msgstr": "Jouw", "flags": ["fragment-concatenation"], "note": "Header small line above 238 \"Offertelijst\". Renders \"Jouw / Offertelijst\"."}
+{"msgid": "Quote list", "msgctxt": null, "msgstr": "Offertelijst"}
+{"msgid": "Basket", "msgctxt": null, "msgstr": "Winkelwagen"}
+{"msgid": "Departments", "msgctxt": null, "msgstr": "Categorieën"}
+{"msgid": "All", "msgctxt": null, "msgstr": "Alle"}
+{"msgid": "In this department", "msgctxt": null, "msgstr": "In deze categorie"}
+{"msgid": "Home", "msgctxt": null, "msgstr": "Home"}
+{"msgid": "Results for “%s”", "msgctxt": null, "msgstr": "Resultaten voor “%s”"}
+{"msgid": "All departments", "msgctxt": null, "msgstr": "Alle categorieën"}
+{"msgid": "Breadcrumb", "msgctxt": null, "msgstr": "Kruimelpad"}
+{"msgid": "Brand", "msgctxt": null, "msgstr": "Merk"}
+{"msgid": "MPN / SKU", "msgctxt": null, "msgstr": "MPN / art.nr.", "note": "MPN is kept (international). \"art.nr.\" is lowercase after the slash to fit the code row."}
+{"msgid": "EAN", "msgctxt": null, "msgstr": "EAN"}
+{"msgid": "Available", "msgctxt": null, "msgstr": "Beschikbaar"}
+{"msgid": "Min. order", "msgctxt": null, "msgstr": "Min. afname"}
+{"msgid": "Trade terms quoted per customer", "msgctxt": null, "msgstr": "Zakelijke voorwaarden per klant"}
+{"msgid": "Add to basket", "msgctxt": null, "msgstr": "In winkelwagen"}
+{"msgid": "Full specification", "msgctxt": null, "msgstr": "Volledige specificaties"}
+{"msgid": "Featured", "msgctxt": null, "msgstr": "Uitgelicht"}
+{"msgid": "Newest first", "msgctxt": null, "msgstr": "Nieuwste eerst"}
+{"msgid": "Price: low to high", "msgctxt": null, "msgstr": "Prijs: laag naar hoog"}
+{"msgid": "Price: high to low", "msgctxt": null, "msgstr": "Prijs: hoog naar laag"}
+{"msgid": "Relevance", "msgctxt": null, "msgstr": "Relevantie"}
+{"msgid": "%1$s of %2$s %3$s", "msgctxt": null, "msgstr": "%1$s van %2$s %3$s", "flags": ["fragment-concatenation"], "note": "Rendered as \"<b>1–24</b> van <b>109</b> resultaten\"."}
+{"msgid": "Sort by", "msgctxt": null, "msgstr": "Sorteer op"}
+{"msgid": "Go", "msgctxt": null, "msgstr": "Sorteer", "note": "No-JS submit button of the sort form, so \"Sorteer\" is used instead of a literal \"Ga\"."}
+{"msgid": "Previous", "msgctxt": null, "msgstr": "Vorige"}
+{"msgid": "Next", "msgctxt": null, "msgstr": "Volgende"}
+{"msgid": "Page %1$s of %2$s", "msgctxt": null, "msgstr": "Pagina %1$s van %2$s"}
+{"msgid": "Pagination", "msgctxt": null, "msgstr": "Paginering"}
+{"msgid": "Load more", "msgctxt": null, "msgstr": "Laad meer"}
+{"msgid": "results", "msgctxt": null, "msgstr": "resultaten", "flags": ["fragment-concatenation"], "note": "Visually hidden suffix of \"Laad meer\" (267)."}
+{"msgid": "Page generated %s.", "msgctxt": null, "msgstr": "Pagina gegenereerd op %s."}
+{"msgid": "No ratings and no reviews of any kind are shown on this page.", "msgctxt": null, "msgstr": "Op deze pagina staan geen beoordelingen of reviews van welke aard ook."}
+{"msgid": "Data provenance.", "msgctxt": null, "msgstr": "Herkomst van gegevens."}
+{"msgid": "Product data from our catalogue.", "msgctxt": null, "msgstr": "Productgegevens uit onze catalogus."}
+{"msgid": "Product data from our catalogue, last updated %s.", "msgctxt": null, "msgstr": "Productgegevens uit onze catalogus, laatst bijgewerkt op %s."}
+{"msgid": "Quote request", "msgctxt": null, "msgstr": "Offerteaanvraag"}
+{"msgid": "Automated help", "msgctxt": null, "msgstr": "Automatische hulp"}
+{"msgid": "About us", "msgctxt": null, "msgstr": "Over ons"}
+{"msgid": "Contact us", "msgctxt": null, "msgstr": "Neem contact op"}
+{"msgid": "Dropshipping", "msgctxt": null, "msgstr": "Dropshipping"}
+{"msgid": "Request a quote", "msgctxt": null, "msgstr": "Vraag een offerte aan", "override_tm": "TM seed 5 \"Offerte aanvragen\" is noun-first, breaking the CTA verb-first rule (section 1; Codex NL-LOC-M1-QA-20260925 B-HIGH-001 sweep). The seed text traces to the playbook and is out of this card's mutation boundary, so this msgid is overridden to match the already-correct \"Ask for a quote\" -> \"Vraag een offerte aan\" CTA."}
+{"msgid": "Your orders", "msgctxt": null, "msgstr": "Je bestellingen"}
+{"msgid": "Your quote list", "msgctxt": null, "msgstr": "Je offertelijst"}
+{"msgid": "Privacy policy", "msgctxt": null, "msgstr": "Privacyverklaring"}
+{"msgid": "Terms & conditions", "msgctxt": null, "msgstr": "Algemene voorwaarden"}
+{"msgid": "items", "msgctxt": null, "msgstr": "artikelen", "flags": ["fragment-concatenation"], "note": "Visually hidden suffix after a count in the footer."}
+{"msgid": "Most stocked departments", "msgctxt": null, "msgstr": "Best gevulde categorieën"}
+{"msgid": "Back to top", "msgctxt": null, "msgstr": "Terug naar boven"}
+{"msgid": "Footer", "msgctxt": null, "msgstr": "Voettekst", "note": "ARIA landmark label for the footer. \"Voettekst\" is used instead of the English \"Footer\"."}
+{"msgid": "Nothing saved yet. Use \"Add to quote list\" on any product.", "msgctxt": null, "msgstr": "Nog niets bewaard. Gebruik \"Zet op offertelijst\" bij elk product.", "note": "Quotes the button label (now \"Zet op offertelijst\", B-HIGH-001 fix)."}
+{"msgid": "Email this quote request", "msgctxt": null, "msgstr": "Mail deze offerteaanvraag"}
+{"msgid": "Saved in this browser only. The email goes to %s with your items listed; we reply with trade pricing and availability.", "msgctxt": null, "msgstr": "Alleen in deze browser bewaard. De e-mail gaat naar %s met je artikelen erin; we antwoorden met zakelijke prijzen en beschikbaarheid."}
+{"msgid": "Saved in this browser only.", "msgctxt": null, "msgstr": "Alleen in deze browser bewaard."}
+{"msgid": "Refine results", "msgctxt": null, "msgstr": "Resultaten verfijnen"}
+{"msgid": "Department", "msgctxt": null, "msgstr": "Categorie"}
+{"msgid": "Availability", "msgctxt": null, "msgstr": "Beschikbaarheid"}
+{"msgid": "In stock now", "msgctxt": null, "msgstr": "Nu op voorraad"}
+{"msgid": "Filters narrow the results already loaded on this page; the links above open the full department lists.", "msgctxt": null, "msgstr": "Filters verfijnen de resultaten die al op deze pagina zijn geladen; via de links hierboven open je de volledige categorielijsten."}
+{"msgid": "this product", "msgctxt": null, "msgstr": "dit product"}
+{"msgid": "How do I get a price for %s?", "msgctxt": null, "msgstr": "Hoe krijg ik een prijs voor %s?", "note": "FAQ question in the buyer's voice (\"ik\"). The shop's answers use \"je\"."}
+{"msgid": "Can I order a single unit?", "msgctxt": null, "msgstr": "Kan ik één stuk bestellen?"}
+{"msgid": "Can you deliver direct to my customer?", "msgctxt": null, "msgstr": "Kunnen jullie rechtstreeks aan mijn klant leveren?", "note": "The buyer's voice addresses the shop as \"jullie\". This is correct in the je register."}
+{"msgid": "How do I return an item?", "msgctxt": null, "msgstr": "Hoe retourneer ik een artikel?"}
+{"msgid": "What warranty applies?", "msgctxt": null, "msgstr": "Welke garantie geldt?"}
+{"msgid": "Do I need a trade account to order?", "msgctxt": null, "msgstr": "Is een zakelijk account nodig om te bestellen?"}
+{"msgid": "Who you are buying from", "msgctxt": null, "msgstr": "Van wie je koopt"}
+{"msgid": "You are buying from %1$s. Questions: %2$s.", "msgctxt": null, "msgstr": "Je koopt bij %1$s. Vragen: %2$s."}
+{"msgid": "You are buying from %s.", "msgctxt": null, "msgstr": "Je koopt bij %s."}
+{"msgid": "VAT", "msgctxt": null, "msgstr": "Btw"}
+{"msgid": "Every price here includes VAT, and VAT is shown on our VAT invoice.", "msgctxt": null, "msgstr": "Alle prijzen hier zijn inclusief btw, en de btw staat op onze btw-factuur."}
+{"msgid": "Buying from us", "msgctxt": null, "msgstr": "Kopen bij ons"}
+{"msgid": "This page shows no prices until they are configured to include VAT.", "msgctxt": null, "msgstr": "Deze pagina toont geen prijzen totdat ze inclusief btw zijn ingesteld."}
+{"msgid": "Basket unavailable until pricing is configured for VAT-inclusive display", "msgctxt": null, "msgstr": "Winkelwagen niet beschikbaar totdat de prijzen inclusief btw worden weergegeven"}
+{"msgid": "Prices, VAT and delivery come from the store at the moment this page is shown.", "msgctxt": null, "msgstr": "Prijzen, btw en levering komen uit de winkel op het moment dat deze pagina wordt getoond."}
+{"msgid": "Published", "msgctxt": null, "msgstr": "Gepubliceerd"}
+{"msgid": "Nothing is published here yet.", "msgctxt": null, "msgstr": "Hier is nog niets gepubliceerd."}
+{"msgid": "Signed in as %s. Orders, addresses and account details are on the tabs below.", "msgctxt": null, "msgstr": "Ingelogd als %s. Bestellingen, adressen en accountgegevens vind je op de tabbladen hieronder."}
+{"msgid": "Sign in, or register for a trade account, to see your orders, addresses and trade terms.", "msgctxt": null, "msgstr": "Log in of registreer een zakelijk account om je bestellingen, adressen en zakelijke voorwaarden te zien."}
+{"msgid": "Your trade account", "msgctxt": null, "msgstr": "Je zakelijke account", "note": "Uses \"je zakelijke account\" (possessive with inflected adjective). 176 uses \"Zakelijk account\" (het-word, no article)."}
+{"msgid": "Your basket holds %d item.", "msgctxt": null, "msgstr_plural": ["Je winkelwagen bevat %d artikel.", "Je winkelwagen bevat %d artikelen."]}
+{"msgid": "Every price includes VAT, and delivery is shown here before checkout.", "msgctxt": null, "msgstr": "Alle prijzen zijn inclusief btw; de verzendkosten zie je hier voordat je afrekent."}
+{"msgid": "Delivery is shown here before checkout.", "msgctxt": null, "msgstr": "De verzendkosten zie je hier voordat je afrekent."}
+{"msgid": "Your basket is empty. Add products from any department, or build a quote list instead.", "msgctxt": null, "msgstr": "Je winkelwagen is leeg. Voeg producten toe uit een categorie of stel in plaats daarvan een offertelijst samen."}
+{"msgid": "Quote request for basket (%d item)", "msgctxt": null, "msgstr_plural": ["Offerteaanvraag voor winkelwagen (%d artikel)", "Offerteaanvraag voor winkelwagen (%d artikelen)"]}
+{"msgid": "Request a quote for this basket", "msgctxt": null, "msgstr": "Vraag een offerte aan voor deze winkelwagen"}
+{"msgid": "We reply by email with trade pricing, availability and lead time.", "msgctxt": null, "msgstr": "We antwoorden per e-mail met zakelijke prijzen, beschikbaarheid en levertijd."}
+{"msgid": "Your basket", "msgctxt": null, "msgstr": "Je winkelwagen"}
+{"msgid": "Your details, delivery and payment on one page. The order total includes VAT and delivery.", "msgctxt": null, "msgstr": "Je gegevens, levering en betaling op één pagina. Het totaalbedrag is inclusief btw en verzendkosten."}
+{"msgid": "Your details, delivery and payment on one page. The order total includes delivery.", "msgctxt": null, "msgstr": "Je gegevens, levering en betaling op één pagina. Het totaalbedrag is inclusief verzendkosten."}
+{"msgid": "Checkout", "msgctxt": null, "msgstr": "Afrekenen"}
+{"msgid": "Page", "msgctxt": null, "msgstr": "Pagina"}
+{"msgid": "results for “%s”", "msgctxt": null, "msgstr": "resultaten voor “%s”"}
+{"msgid": "Didn’t find it?", "msgctxt": null, "msgstr": "Niet gevonden?"}
+{"msgid": "Narrow these results, browse the department, or ask a person.", "msgctxt": null, "msgstr": "Verfijn deze resultaten, bekijk de categorie of vraag het een medewerker."}
+{"msgid": "Narrow these results or browse the department.", "msgctxt": null, "msgstr": "Verfijn deze resultaten of bekijk de categorie."}
+{"msgid": "Refine within these results", "msgctxt": null, "msgstr": "Verfijn binnen deze resultaten"}
+{"msgid": "Add words to narrow these results", "msgctxt": null, "msgstr": "Verfijn met extra zoekwoorden"}
+{"msgid": "Refine", "msgctxt": null, "msgstr": "Verfijnen"}
+{"msgid": "Browse the department", "msgctxt": null, "msgstr": "Bekijk de categorie"}
+{"msgid": "Browse all of %s", "msgctxt": null, "msgstr": "Bekijk alles in %s"}
+{"msgid": "I searched for “%s” and need help finding the right item.", "msgctxt": null, "msgstr": "Ik heb gezocht naar “%s” en heb hulp nodig bij het vinden van het juiste artikel."}
+{"msgid": "Ask us about “%s”", "msgctxt": null, "msgstr": "Vraag ons naar “%s”"}
+{"msgid": "Ask the automated helper", "msgctxt": null, "msgstr": "Vraag de automatische hulp"}
+{"msgid": "No products match “%1$s” at %2$s. Try different words or a department below, or ask a person: we reply.", "msgctxt": null, "msgstr": "Geen producten gevonden voor “%1$s” bij %2$s. Probeer andere woorden of een categorie hieronder, of vraag het een medewerker: we antwoorden."}
+{"msgid": "No products match “%1$s” at %2$s. Try different words or a department below.", "msgctxt": null, "msgstr": "Geen producten gevonden voor “%1$s” bij %2$s. Probeer andere woorden of een categorie hieronder."}
+{"msgid": "Nothing matched “%s”", "msgctxt": null, "msgstr": "Niets gevonden voor “%s”"}
+{"msgid": "Try different words, start from a department, or ask a person.", "msgctxt": null, "msgstr": "Probeer andere woorden, begin bij een categorie of vraag het een medewerker."}
+{"msgid": "Try different words or start from a department.", "msgctxt": null, "msgstr": "Probeer andere woorden of begin bij een categorie."}
+{"msgid": "Search again", "msgctxt": null, "msgstr": "Zoek opnieuw"}
+{"msgid": "Try fewer or different words", "msgctxt": null, "msgstr": "Probeer minder of andere woorden"}
+{"msgid": "Search", "msgctxt": null, "msgstr": "Zoeken"}
+{"msgid": "I searched for “%s” and could not find what I need.", "msgctxt": null, "msgstr": "Ik heb gezocht naar “%s” en kon niet vinden wat ik nodig heb."}
+{"msgid": "Product enquiry: %s", "msgctxt": null, "msgstr": "Productaanvraag: %s"}
+{"msgid": "%1$s result for “%2$s” at %3$s", "msgctxt": null, "msgstr_plural": ["%1$s resultaat voor “%2$s” bij %3$s", "%1$s resultaten voor “%2$s” bij %3$s"]}
+{"msgid": ", led by %s", "msgctxt": null, "msgstr": ", vooral van %s", "flags": ["fragment-concatenation"], "note": "Appended to 352: \"12 resultaten voor “ssd” bij X, vooral van Samsung, Kingston\"."}
+{"msgid": ". Prices include VAT: add to your basket, or build a quote list and we reply with trade terms.", "msgctxt": null, "msgstr": ". Prijzen zijn inclusief btw: leg artikelen in je winkelwagen of stel een offertelijst samen, dan sturen we je onze zakelijke voorwaarden."}
+{"msgid": ". Pricing is on enquiry: add items to a quote list and we reply with trade pricing.", "msgctxt": null, "msgstr": ". Prijs op aanvraag: zet artikelen op een offertelijst, dan sturen we je zakelijke prijzen."}
+{"msgid": "Key facts", "msgctxt": null, "msgstr": "Kerngegevens"}
+{"msgid": "Results", "msgctxt": null, "msgstr": "Resultaten"}
+{"msgid": "Brands on this page", "msgctxt": null, "msgstr": "Merken op deze pagina"}
+{"msgid": "Departments on this page", "msgctxt": null, "msgstr": "Categorieën op deze pagina"}
+{"msgid": "In stock on this page", "msgctxt": null, "msgstr": "Op voorraad op deze pagina"}
+{"msgid": "Search %s", "msgctxt": null, "msgstr": "Zoek in %s"}
+{"msgid": "Search in department", "msgctxt": null, "msgstr": "Zoek in categorie"}
+{"msgid": "All Departments", "msgctxt": null, "msgstr": "Alle categorieën"}
+{"msgid": "A trade-catalogue theme for WordPress and WooCommerce. The proven information architecture of a large marketplace - header belt with department search, department strip, list-row results with a refinement sidebar, a datasheet product page with a sticky buy box, card-row home page - rendered in its own teal and amber design system. Price on enquiry by default with a client-side quote list; VAT-inclusive prices and the WooCommerce basket when switched on. No sale flashes, was-prices, star ratings, reviews or best-seller badges, ever. A first-party automated helper answers from the page and your published terms. One JSON-LD graph per page, AI search crawlers allowed in robots.txt. Fonts, scripts and styles are all local: no third-party request at page load; manufacturer documents open on demand as plain links.", "msgctxt": null, "msgstr": "Een B2B-catalogusthema voor WordPress en WooCommerce. De beproefde informatiearchitectuur van een grote marktplaats – headerbalk met zoeken per categorie, categoriebalk, resultaten in lijstrijen met een verfijningsbalk, een productpagina als datasheet met een vaste koopbox, een homepage met kaartrijen – in een eigen ontwerpsysteem in petrol en amber. Standaard prijs op aanvraag met een offertelijst in de browser; prijzen inclusief btw en de WooCommerce-winkelwagen wanneer je die inschakelt. Nooit kortingsacties, van-prijzen, sterrenbeoordelingen, reviews of bestsellerlabels. Een eigen automatische assistent antwoordt op basis van de pagina en je gepubliceerde voorwaarden. Eén JSON-LD-graph per pagina; AI-zoekcrawlers zijn toegestaan in robots.txt. Lettertypen, scripts en stijlen staan allemaal lokaal: geen verzoeken aan derden bij het laden van de pagina; documenten van fabrikanten openen op verzoek als gewone links."}
+{"msgid": "Fairfields / Exsel", "msgctxt": null, "msgstr": "Fairfields / Exsel"}
+{"msgid": "Open a department in the list on the left to see only that kind of product.", "msgctxt": null, "msgstr": "Open een categorie in de lijst links om alleen dat soort product te zien."}
+{"msgid": "Check availability on each row: In stock, or Availability on request, with the delivery time where the store publishes it.", "msgctxt": null, "msgstr": "Bekijk de beschikbaarheid per rij: Op voorraad of Beschikbaarheid op aanvraag, met de levertijd als de winkel die publiceert."}
+{"msgid": "I need help choosing from %s.", "msgctxt": null, "msgstr": "Ik heb hulp nodig bij het kiezen uit %s."}
+{"msgid": "Buying %s from us", "msgctxt": null, "msgstr": "%s bij ons kopen"}
+{"msgid": "%1$s at %2$s: %3$s products from %4$s brands", "msgctxt": null, "msgstr": "%1$s bij %2$s: %3$s producten van %4$s merken"}
+{"msgid": "%1$s at %2$s: %3$s products", "msgctxt": null, "msgstr": "%1$s bij %2$s: %3$s producten"}
+{"msgid": ", with VAT-inclusive prices. Browse by department or brand, add to your basket, or build a quote list and we reply with trade terms.", "msgctxt": null, "msgstr": ", met prijzen inclusief btw. Zoek op categorie of merk, leg artikelen in je winkelwagen of stel een offertelijst samen, dan sturen we je onze zakelijke voorwaarden."}
+{"msgid": ", supplied to trade with pricing on enquiry. Browse by department or brand, add what you need to a quote list, and we reply with trade pricing, availability and lead time.", "msgctxt": null, "msgstr": ", voor zakelijke klanten met prijs op aanvraag. Zoek op categorie of merk, zet wat je nodig hebt op een offertelijst, dan antwoorden we met zakelijke prijzen, beschikbaarheid en levertijd."}
+{"msgid": "Products", "msgctxt": null, "msgstr": "Producten"}
+{"msgid": "Brands", "msgctxt": null, "msgstr": "Merken"}
+{"msgid": "List updated", "msgctxt": null, "msgstr": "Lijst bijgewerkt"}
+{"msgid": "results in %s", "msgctxt": null, "msgstr": "resultaten in %s"}
+{"msgid": "No products are listed in this department yet. Ask us: we source trade products on request.", "msgctxt": null, "msgstr": "In deze categorie staan nog geen producten. Vraag het ons: we zoeken zakelijke producten op aanvraag voor je."}
+{"msgid": "Need help choosing?", "msgctxt": null, "msgstr": "Hulp nodig bij het kiezen?"}
+{"msgid": "A short guide built only from the facts listed on this page.", "msgctxt": null, "msgstr": "Een korte gids, alleen gebaseerd op de gegevens op deze pagina."}
+{"msgid": "Narrow by brand under Refine results: this page lists %s and others.", "msgctxt": null, "msgstr": "Verfijn op merk onder Resultaten verfijnen: deze pagina toont %s en andere merken."}
+{"msgid": "%d fact", "msgctxt": null, "msgstr_plural": ["%d kenmerk", "%d kenmerken"], "note": "\"facts\" (spec rows) is counted as kenmerk/kenmerken. The heading 356 uses \"Kerngegevens\"."}
+{"msgid": "Filter specifications", "msgctxt": null, "msgstr": "Specificaties filteren"}
+{"msgid": "e.g. weight, colour, warranty", "msgctxt": null, "msgstr": "bijv. gewicht, kleur, garantie"}
+{"msgid": "Product information", "msgctxt": null, "msgstr": "Productinformatie"}
+{"msgid": "Specifications as listed in our catalogue. Rows naming a price, rating, review or rank are never shown.", "msgctxt": null, "msgstr": "Specificaties zoals ze in onze catalogus staan. Rijen met een prijs, beoordeling, review of ranking tonen we nooit."}
+{"msgid": "%1$d facts in %2$d groups", "msgctxt": null, "msgstr": "%1$d kenmerken in %2$d groepen"}
+{"msgid": "Open %s in a new tab", "msgctxt": null, "msgstr": "Open %s in een nieuw tabblad"}
+{"msgid": "opens the manufacturer’s site", "msgctxt": null, "msgstr": "opent de website van de fabrikant"}
+{"msgid": "Product guides & documents", "msgctxt": null, "msgstr": "Handleidingen en documenten"}
+{"msgid": "Manufacturer documents · opens here, loaded only when you open it", "msgctxt": null, "msgstr": "Documenten van de fabrikant · openen hier en laden pas als je ze opent"}
+{"msgid": "Manufacturer documents · links to the manufacturer’s site", "msgctxt": null, "msgstr": "Documenten van de fabrikant · links naar de website van de fabrikant"}
+{"msgid": "What’s in the box", "msgctxt": null, "msgstr": "Wat zit er in de doos"}
+{"msgid": "As listed by the manufacturer.", "msgctxt": null, "msgstr": "Zoals opgegeven door de fabrikant."}
+{"msgid": "Question: %1$s (%2$s)", "msgctxt": null, "msgstr": "Vraag: %1$s (%2$s)"}
+{"msgid": "Ask the automated helper about this product", "msgctxt": null, "msgstr": "Vraag de automatische assistent naar dit product"}
+{"msgid": "e.g. which interfaces, can you deliver to my customer", "msgctxt": null, "msgstr": "bijv. welke aansluitingen, kunnen jullie aan mijn klant leveren", "note": "Placeholder example in the buyer's voice (\"jullie\")."}
+{"msgid": "Questions and answers", "msgctxt": null, "msgstr": "Vragen en antwoorden"}
+{"msgid": "Trade answers restate our published terms and name the clause. We do not publish other customers’ questions or answers.", "msgctxt": null, "msgstr": "Zakelijke antwoorden geven onze gepubliceerde voorwaarden weer en noemen het artikel. We publiceren geen vragen of antwoorden van andere klanten."}
+{"msgid": "%d question answered", "msgctxt": null, "msgstr_plural": ["%d vraag beantwoord", "%d vragen beantwoord"]}
+{"msgid": "Summary", "msgctxt": null, "msgstr": "Samenvatting"}
+{"msgid": "Key points", "msgctxt": null, "msgstr": "Hoofdpunten"}
+{"msgid": "Description", "msgctxt": null, "msgstr": "Omschrijving"}
+{"msgid": "Specifications", "msgctxt": null, "msgstr": "Specificaties"}
+{"msgid": "Documents", "msgctxt": null, "msgstr": "Documenten"}
+{"msgid": "In the box", "msgctxt": null, "msgstr": "In de doos"}
+{"msgid": "Questions", "msgctxt": null, "msgstr": "Vragen"}
+{"msgid": "Buy", "msgctxt": null, "msgstr": "Kopen"}
+{"msgid": "On this page", "msgctxt": null, "msgstr": "Op deze pagina"}
+{"msgid": "Only you can see this note: the product title is not shown to shoppers because it fails the theme’s DMCC content gate (a promotion name, a price, rating, rank or urgency claim, or a number that binds to no unit). Shoppers see the SKU as the heading and the product is hidden from listings until the title is edited.", "msgctxt": null, "msgstr": "Alleen jij ziet deze melding: de producttitel wordt niet aan bezoekers getoond, omdat hij niet door de DMCC-contentcontrole van het thema komt (een actienaam, een prijs, beoordeling, ranking of urgentieclaim, of een getal zonder eenheid). Bezoekers zien het artikelnummer als kop, en het product is verborgen in overzichten tot je de titel aanpast.", "note": "Admin-only note (visible to shop managers). Names the UK DMCC content gate."}
+{"msgid": "by", "msgctxt": null, "msgstr": "van", "flags": ["fragment-concatenation"], "note": "Byline before the brand link: \"van Samsung\"."}
+{"msgid": "SKU", "msgctxt": null, "msgstr": "Art.nr.", "override_tm": "TM seed 21 \"Artikelnummer\" (13 chars) breaks the short-label budget (9) in the product code row. It is abbreviated to \"Art.nr.\" (Dutch convention)."}
+{"msgid": "At a glance", "msgctxt": null, "msgstr": "In het kort"}
+{"msgid": "About this item", "msgctxt": null, "msgstr": "Over dit artikel"}
+{"msgid": "The %1$s", "msgctxt": null, "msgstr": "%1$s", "flags": ["fragment-concatenation"], "note": "The English article \"The\" is dropped: the Dutch article (de/het) depends on the product noun, and a brand-led product name reads correctly without one. The full sentence is 415 + 416 + 417 + 418/419: \"<b>Naam</b> (fabrikantnummer X) is gemaakt door Merk en wordt zakelijk geleverd ...\"."}
+{"msgid": "(part number %s)", "msgctxt": null, "msgstr": "(fabrikantnummer %s)", "flags": ["fragment-concatenation"], "note": "The PHP passes the SKU into this \"part number\" slot. It is rendered with the termbase \"fabrikantnummer\" as in the source. The reviewer should decide whether it should say \"artikelnummer\"."}
+{"msgid": "is made by %s and", "msgctxt": null, "msgstr": "is gemaakt door %s en", "flags": ["fragment-concatenation"], "note": "See 415."}
+{"msgid": "is supplied to trade: the price shown includes VAT, and quotes are available for larger quantities.", "msgctxt": null, "msgstr": "wordt zakelijk geleverd: de getoonde prijs is inclusief btw, en voor grotere aantallen kun je een offerte aanvragen."}
+{"msgid": "is supplied to trade with pricing on enquiry.", "msgctxt": null, "msgstr": "wordt zakelijk geleverd, met prijs op aanvraag."}
+{"msgid": "In %s’s words", "msgctxt": null, "msgstr": "Volgens %s", "note": "\"Volgens %s\" (according to Brand) is used because \"In de woorden van %s\" breaks the budget."}
+{"msgid": "Manufacturer copy reproduced from %s’s product data. Claims with conditions attached, and any not supported by the specification table, are omitted.", "msgctxt": null, "msgstr": "Fabrikantentekst overgenomen uit de productgegevens van %s. Claims waaraan voorwaarden verbonden zijn, en claims die de specificatietabel niet onderbouwt, zijn weggelaten."}
+{"msgid": "Product description", "msgctxt": null, "msgstr": "Productbeschrijving"}
+{"msgid": "Enter a VAT number valid for %s: 8 to 15 letters and digits.", "msgctxt": null, "msgstr": "Voer een btw-nummer in dat geldig is voor %s: 8 tot 15 letters en cijfers."}
+{"msgid": "With the country prefix, for example NL123456789B01.", "msgctxt": null, "msgstr": "Met de landcode voorin, bijvoorbeeld NL123456789B01."}
+{"msgid": "This VAT number could not be confirmed with the EU VAT register (VIES). Check it, or leave the field empty and we will contact you.", "msgctxt": null, "msgstr": "Dit btw-nummer kon niet worden bevestigd in het EU-btw-register (VIES). Controleer het nummer, of laat het veld leeg, dan nemen we contact met je op."}
+{"msgid": "Enter a VAT number valid for %1$s, for example %2$s.", "msgctxt": null, "msgstr": "Voer een btw-nummer in dat geldig is voor %1$s, bijvoorbeeld %2$s."}
+{"msgid": "theme2exsel shows prices only while WooCommerce calculates tax. Switch on WooCommerce > Settings > General > \"Enable tax rates and calculations\", then switch Show prices on. How each price is laid out (excluding VAT with VAT listed separately, one total price, or US sales tax) follows the destination and is set by the theme. Until then every page stays on price on enquiry.", "msgctxt": null, "msgstr": "theme2exsel toont prijzen alleen als WooCommerce btw berekent. Schakel WooCommerce > Instellingen > Algemeen > \"Belastingtarieven en -berekeningen inschakelen\" in en zet Prijzen tonen aan. Hoe elke prijs wordt weergegeven (exclusief btw met btw apart vermeld, één totaalprijs, of Amerikaanse sales tax) volgt de bestemming en wordt bepaald door het thema. Tot die tijd blijft elke pagina op prijs op aanvraag staan."}
+{"msgid": "theme2exsel: prices are switched on, but no destination price presentation is available (the region layer is not active), so every page stays on price on enquiry and the basket, checkout and account pages are closed.", "msgctxt": null, "msgstr": "theme2exsel: prijzen staan aan, maar er is geen prijsweergave voor de bestemming beschikbaar (de regiolaag is niet actief), dus elke pagina blijft op prijs op aanvraag staan en de winkelwagen, het afrekenen en de accountpagina's zijn gesloten."}
+{"msgid": "theme2exsel: the basket, checkout and account pages are closed to shoppers (\"Basket unavailable until pricing is configured\"). Switch on WooCommerce > Settings > General > \"Enable tax rates and calculations\".", "msgctxt": null, "msgstr": "theme2exsel: de winkelwagen, het afrekenen en de accountpagina's zijn gesloten voor bezoekers (\"Winkelwagen niet beschikbaar totdat de prijzen zijn ingesteld\"). Schakel WooCommerce > Instellingen > Algemeen > \"Belastingtarieven en -berekeningen inschakelen\" in."}
+{"msgid": "Off (default): every catalogue and product page says \"Price on enquiry\" and offers the quote list. On: the price in the presentation of the destination (excluding VAT with VAT listed separately for the United Kingdom and the Netherlands, one total price elsewhere, US sales tax for the United States), the add-to-basket form, and Product structured data with an offer. Needs WooCommerce tax calculation enabled and a destination price presentation; otherwise it stays off.", "msgctxt": null, "msgstr": "Uit (standaard): elke catalogus- en productpagina toont \"Prijs op aanvraag\" en biedt de offertelijst aan. Aan: de prijs in de weergave van de bestemming (exclusief btw met btw apart vermeld voor het Verenigd Koninkrijk en Nederland, één totaalprijs voor overige bestemmingen, Amerikaanse sales tax voor de Verenigde Staten), het formulier om toe te voegen aan de winkelwagen, en gestructureerde productdata met een aanbieding. Vereist dat WooCommerce btw berekent en een prijsweergave voor de bestemming; anders blijft de optie uit."}
+{"msgid": "excl. VAT", "msgctxt": null, "msgstr": "excl. btw"}
+{"msgid": "plus applicable sales tax", "msgctxt": null, "msgstr": "plus toepasselijke sales tax"}
+{"msgid": "Prices excl. VAT; VAT shown separately at checkout. Add to your basket, or build a quote list and we reply with trade terms.", "msgctxt": null, "msgstr": "Prijzen excl. btw; btw wordt apart getoond bij het afrekenen. Leg artikelen in je winkelwagen, of stel een offertelijst samen, dan sturen we je onze zakelijke voorwaarden."}
+{"msgid": "Sales tax calculated at checkout. Add to your basket, or build a quote list and we reply with trade terms.", "msgctxt": null, "msgstr": "Sales tax wordt berekend bij het afrekenen. Leg artikelen in je winkelwagen, of stel een offertelijst samen, dan sturen we je onze zakelijke voorwaarden."}
+{"msgid": "Total prices shown. Add to your basket, or build a quote list and we reply with trade terms.", "msgctxt": null, "msgstr": "Totaalprijzen getoond. Leg artikelen in je winkelwagen, of stel een offertelijst samen, dan sturen we je onze zakelijke voorwaarden."}
+{"msgid": "%1$s – %2$s", "msgctxt": null, "msgstr": "%1$s – %2$s"}
+{"msgid": "total price", "msgctxt": null, "msgstr": "totaalprijs"}
+{"msgid": "%s excl. VAT", "msgctxt": null, "msgstr": "%s excl. btw"}
+{"msgid": "VAT %s", "msgctxt": null, "msgstr": "Btw %s"}
+{"msgid": "Total incl. VAT %s", "msgctxt": null, "msgstr": "Totaal incl. btw %s"}
+{"msgid": "Sales tax %s", "msgctxt": null, "msgstr": "Sales tax %s"}
+{"msgid": "Total %s", "msgctxt": null, "msgstr": "Totaal %s"}
+{"msgid": "Reverse charge: VAT is accounted for by the buyer.", "msgctxt": null, "msgstr": "Btw verlegd: de btw wordt door de afnemer aangegeven."}
+{"msgid": "Prices are shown excluding VAT, with the VAT amount listed separately.", "msgctxt": null, "msgstr": "Prijzen worden getoond exclusief btw, met het btw-bedrag apart vermeld."}
+{"msgid": "Each price shown is the total price.", "msgctxt": null, "msgstr": "Elke getoonde prijs is de totaalprijs."}
+{"msgid": "Prices exclude applicable sales tax, which is shown before you pay.", "msgctxt": null, "msgstr": "Prijzen zijn exclusief geldende sales tax, die wordt getoond voordat je betaalt."}
+{"msgid": "VAT is shown on our VAT invoice.", "msgctxt": null, "msgstr": "De btw staat op onze btw-factuur."}
+{"msgid": "This page shows no prices until pricing is configured for your destination.", "msgctxt": null, "msgstr": "Deze pagina toont geen prijzen totdat de prijsweergave voor je bestemming is ingesteld."}
+{"msgid": "Basket unavailable until pricing is configured", "msgctxt": null, "msgstr": "Winkelwagen niet beschikbaar totdat de prijzen zijn ingesteld"}
+{"msgid": "Prices excl. VAT; VAT shown separately at checkout, and delivery is shown here before checkout.", "msgctxt": null, "msgstr": "Prijzen excl. btw; btw wordt apart getoond bij het afrekenen, en de verzendkosten zie je hier voordat je afrekent."}
+{"msgid": "Sales tax calculated at checkout, and delivery is shown here before checkout.", "msgctxt": null, "msgstr": "Sales tax wordt berekend bij het afrekenen, en de verzendkosten zie je hier voordat je afrekent."}
+{"msgid": "Total prices shown, and delivery is shown here before checkout.", "msgctxt": null, "msgstr": "Totaalprijzen getoond, en de verzendkosten zie je hier voordat je afrekent."}
+{"msgid": "Your details, delivery and payment on one page. Prices excl. VAT; VAT shown separately at checkout, and the order total includes delivery.", "msgctxt": null, "msgstr": "Je gegevens, verzending en betaling op één pagina. Prijzen excl. btw; btw wordt apart getoond bij het afrekenen, en het totaalbedrag van de bestelling is inclusief verzendkosten."}
+{"msgid": "Your details, delivery and payment on one page. Sales tax calculated at checkout, and the order total includes delivery.", "msgctxt": null, "msgstr": "Je gegevens, verzending en betaling op één pagina. Sales tax wordt berekend bij het afrekenen, en het totaalbedrag van de bestelling is inclusief verzendkosten."}
+{"msgid": "Your details, delivery and payment on one page. Total prices shown, and the order total includes delivery.", "msgctxt": null, "msgstr": "Je gegevens, verzending en betaling op één pagina. Totaalprijzen getoond, en het totaalbedrag van de bestelling is inclusief verzendkosten."}
+{"msgid": ". Add to your basket, or build a quote list and we reply with trade terms.", "msgctxt": null, "msgstr": ". Leg artikelen in je winkelwagen, of stel een offertelijst samen, dan sturen we je onze zakelijke voorwaarden."}
+{"msgid": ". Browse by department or brand, add to your basket, or build a quote list and we reply with trade terms.", "msgctxt": null, "msgstr": ". Blader per categorie of merk, leg artikelen in je winkelwagen, of stel een offertelijst samen, dan sturen we je onze zakelijke voorwaarden."}
+{"msgid": "is supplied to trade, and quotes are available for larger quantities.", "msgctxt": null, "msgstr": "wordt zakelijk geleverd, en voor grotere aantallen kun je een offerte aanvragen."}
+{"msgid": "A trade-catalogue theme for WordPress and WooCommerce. The proven information architecture of a large marketplace - header belt with department search, department strip, list-row results with a refinement sidebar, a datasheet product page with a sticky buy box, card-row home page - rendered in its own teal and amber design system. Price on enquiry by default with a client-side quote list; prices rendered per destination (excluding VAT with VAT shown separately, one VAT-inclusive total, or plus applicable sales tax, depending on where the buyer is) and the WooCommerce basket when switched on. No sale flashes, was-prices, star ratings, reviews or best-seller badges, ever. A first-party automated helper answers from the page and your published terms. One JSON-LD graph per page, AI search crawlers allowed in robots.txt. Fonts, scripts and styles are all local: no third-party request at page load; manufacturer documents open on demand as plain links.", "msgctxt": null, "msgstr": "Een handelscatalogusthema voor WordPress en WooCommerce. De bewezen informatiearchitectuur van een grote marktplaats - een headerbalk met zoeken per afdeling, een afdelingenstrook, resultaten in lijstrijen met een verfijningszijbalk, een productpagina als datasheet met een vaste bestelbox en een homepage van kaartrijen - weergegeven in een eigen ontwerpsysteem in teal en amber. Standaard prijs op aanvraag met een offertelijst in de browser; prijzen worden per bestemming weergegeven (exclusief btw met de btw apart vermeld, één totaalprijs inclusief btw, of vermeerderd met de geldende sales tax, afhankelijk van waar de koper zich bevindt) en de WooCommerce-winkelwagen zodra die is ingeschakeld. Nooit uitverkoopmeldingen, van-voor-prijzen, sterrenbeoordelingen, reviews of bestsellerbadges. Een automatische hulpfunctie van de site zelf antwoordt op basis van de pagina en je gepubliceerde voorwaarden. Eén JSON-LD-graaf per pagina; AI-zoekcrawlers toegestaan in robots.txt. Lettertypen, scripts en stijlen staan allemaal lokaal: geen verzoek aan derden bij het laden van de pagina; documenten van fabrikanten openen op verzoek als gewone links."}

@@ -1,0 +1,100 @@
+{
+  "note": "Alt text WRITTEN BY US from the image itself (vision pass, 2026-09-22). Icecat supplies no per-image captions, and 'photo N of 15' tells a screen-reader user nothing about an infographic that carries the product's specifications. Text-bearing images are described by the information their text carries, not by their layout. 'has_text'/'text_transcript' record what is rendered inside the image - the DMCC scrub cannot reach pixels, so an image whose text carries a price, discount or rating is EXCLUDED from the gallery instead (see GALLERY_EXCLUDE in build_pdp_v2.py).",
+  "written_utc": "2026-09-22",
+  "method": "each 400px asset read and described; transcripts verbatim",
+  "products": {
+    "0196337379985": {
+      "images": {
+        "1": {
+          "alt": "Front view of the white HP DeskJet 4220e printer with the output tray closed",
+          "has_text": false,
+          "kind": "product-shot"
+        },
+        "2": {
+          "alt": "Front view of the printer with a card in the output tray advertising an ink subscription offer",
+          "has_text": true,
+          "kind": "infographic",
+          "text_transcript": "3 months of Instant Ink included with HP+",
+          "excluded": "subscription offer rendered in the image; HP+ terms are set by HP and are not reproduced on this page"
+        },
+        "3": {
+          "alt": "Three-quarter angle view of the closed white printer with the document feeder tray on top",
+          "has_text": false,
+          "kind": "product-shot"
+        },
+        "4": {
+          "alt": "Labelled diagram: 60-sheet input tray, 35-page automatic document feeder, Wi-Fi, control panel, up to 8.5 and 5.5 ppm",
+          "has_text": true,
+          "kind": "diagram",
+          "text_transcript": "Product walkaround. 60-sheet input tray. 35-page automatic document feeder. Wi-Fi that automatically reconnects. Connect wirelessly or via USB. Easy-to-use control panel with buttons. Up to 8.5/5.5 ppm (black/colour). Made of 60% recycled plastic"
+        },
+        "5": {
+          "alt": "Diagram of the box contents: the printer, HP 305 setup black and tri-colour cartridges, setup flyer and reference guide, and power cord",
+          "has_text": true,
+          "kind": "infographic",
+          "text_transcript": "What's included. HP DeskJet 4220e All-in-One Printer. HP 305 Setup Black and Tri-colour Cartridges. Setup flyer and reference guide. Power cord"
+        },
+        "6": {
+          "alt": "Close-up of the printer's top corner showing the Wi-Fi symbol above the control panel buttons",
+          "has_text": true,
+          "kind": "infographic",
+          "text_transcript": "Stay connected with our most reliable Wi-Fi"
+        },
+        "7": {
+          "alt": "Hands opening a cardboard ink subscription box on a desk",
+          "has_text": true,
+          "kind": "lifestyle",
+          "text_transcript": "Save up to 70% on ink and never run out",
+          "excluded": "discount claim rendered in the image (Codex PDP2-02)"
+        },
+        "8": {
+          "alt": "Close-up of crushed plastic bottles, the recycled material the printer body is made from",
+          "has_text": true,
+          "kind": "infographic",
+          "text_transcript": "Driving innovation with 60% recycled plastic"
+        },
+        "9": {
+          "alt": "A woman shows a printed document to a seated man beside the printer in a living room",
+          "has_text": true,
+          "kind": "lifestyle",
+          "text_transcript": "The leader for simple, stress-free printing. Perfect for basic home printing."
+        },
+        "10": {
+          "alt": "Front view of the printer with the output tray closed",
+          "has_text": false,
+          "kind": "product-shot"
+        },
+        "11": {
+          "alt": "Close-up of the control panel showing the cancel, copy, information, Wi-Fi and power buttons",
+          "has_text": false,
+          "kind": "product-shot"
+        },
+        "12": {
+          "alt": "Close-up of the control panel display with the colour ink level icons and power button",
+          "has_text": false,
+          "kind": "product-shot"
+        },
+        "13": {
+          "alt": "Angled view with the feeder lid open and two printed photographs in the output tray",
+          "has_text": false,
+          "kind": "product-shot"
+        },
+        "14": {
+          "alt": "Top-down view showing the HP logo, the closed scanner lid, the control panel and the extended paper tray",
+          "has_text": false,
+          "kind": "product-shot"
+        },
+        "15": {
+          "alt": "Rear view showing the power connector and the USB port",
+          "has_text": false,
+          "kind": "product-shot"
+        },
+        "16": {
+          "alt": "Rear three-quarter view of the closed printer",
+          "has_text": false,
+          "kind": "product-shot"
+        }
+      }
+    }
+  }
+}

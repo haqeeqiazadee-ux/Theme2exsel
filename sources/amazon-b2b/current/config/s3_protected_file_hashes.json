@@ -1,0 +1,155 @@
+{
+  "contract_name": "s3_protected_file_hashes",
+  "schema_version": "1.0",
+  "purpose": "Integrity baseline for the four payment/POD/policy files that slice S3 is forbidden to modify. tests/test_s3_storefront_convergence.py asserts the current sha256 of each file equals the value recorded here, replacing the earlier no-op placeholder assertion that proved nothing.",
+  "recorded_at_utc": "2026-08-02",
+  "recorded_by": "S3 revision-2 corrections (Codex finding: MEDIUM, placeholder assert True); ff-amz-pod.php re-recorded by S3P revision-2 corrections (Codex finding S3P-R2, HIGH)",
+  "git_state_note": "Reconciled 2026-10-26 for the three entries with integrity_reconciliation records: POD/prepaid match committed sources byte-for-byte; country policy matches committed content after CRLF normalization. Raw worktree hashes remain exact. Historical authorization chains and prior inconsistent metadata are retained per entry. Other entries retain their prior snapshot metadata.",
+  "authorization_note": "Changing any of these four files requires explicit founder/Codex authorization AND an update to this baseline in the SAME reviewed change. A test failure here means either an unauthorized edit or an authorized edit whose baseline was not updated.",
+  "files": {
+    "roadmap/phase2/amazon_own/ff-amz-pod.php": {
+      "sha256": "688b0d94b6abf7a9dfe57cd5dc7d68af887e248b27a33f950de93f4ab1eb8dd4",
+      "size_bytes": 37775,
+      "git_state": "tracked",
+      "git_blob": {
+        "head_blob_sha1": "e9b3b13994dd9e1c461e0770fc1ae6e4002ced67",
+        "worktree_blob_sha1": "e9b3b13994dd9e1c461e0770fc1ae6e4002ced67",
+        "worktree_matches_head": true,
+        "comparison": "Canonical Git content; raw CRLF worktree bytes are pinned separately by sha256.",
+        "canonical_sha256": "688b0d94b6abf7a9dfe57cd5dc7d68af887e248b27a33f950de93f4ab1eb8dd4"
+      },
+      "authorized_change": {
+        "finding": "G7-VAT-REACHABILITY",
+        "severity": "HIGH",
+        "authorized_by": "integrity harness gate G7, under the founder's 2026-08-11 authorisation for the harness to take money-gate decisions (capped at US$10)",
+        "recorded_at_utc": "2026-08-11",
+        "rationale": "G7-VAT-REACHABILITY: the VAT-ID checkout field is strategy section 7's ONLY mandated B2B build, and it is PRE-TREATMENT evidence -- the section-7 reactivation trigger counts VAT-registered buyers placing repeat orders BEFORE anyone is exposed to credit terms. It was gated behind ff_pod_configured(), so on the recommended PREPAID-ONLY storefront it never rendered and the evidence the trigger depends on was never collected: a feature built, mandated, and unreachable in the intended deployment posture. The edit removes that coupling and replaces it with an explicit FF_VAT_FIELD_DISABLED off switch, so absence of POD configuration is no longer an ACCIDENTAL off switch. Risk assessment: the field is an optional, inert text input -- it changes no price, no gateway, no fee and no decision, so it carries none of the risk the POD dark-switch exists to contain. PROCESS DEFECT RECORDED WITH THE FIX: this change shipped in commit c6d48fc4 WITHOUT updating this baseline, so the hash pin sat broken until tests/test_s3p_payment_presentation.py failed on 2026-08-11. The pin worked exactly as designed -- it is the harness's declaration discipline that failed, not the gate. Any future edit to a file in this baseline must land the re-pin IN THE SAME COMMIT.",
+        "supersedes": {
+          "finding": "S3P-R4",
+          "severity": "CRITICAL",
+          "authorized_by": "Codex response-S3P revision 3 (required_fixes[0]), founder-relayed",
+          "recorded_at_utc": "2026-08-02",
+          "rationale": "S3P-R4: the S3P-R3 gate was consulted only from is_available() -- get_description(), process_payment() and ff_pod_apply_fee() all call ff_pod_eligibility() directly, so a stale/forged chosen POD method could still transmit PII to the engine for a refused destination, and process_payment() could accept an engine SHOW/CONFIRM answer without ever rechecking country policy. Three routes existed around a gate that was only ever wired into one caller. Discovery: every one of those callers converges on the same function, ff_pod_eligibility(), so the affirmative country-policy check belongs INSIDE it rather than being restated at each call site (which would drift the moment a new caller is added, exactly as R4 itself demonstrates). The edit is narrow: the SAME ff_pod_country_policy_permits() gate S3P-R3 introduced is called again, this time as the first substantive step inside ff_pod_eligibility() -- after the existing master-switch/empty-cart guard, but before the cart-hash computation, the session cache read, payload construction and the signed POST. A refusal returns the SAME canonical $hide shape every other fail-safe branch of this function already returns, with zero wp_remote_post and zero session write. The is_available() early return from S3P-R3 is left in place as a cheap short-circuit -- it still saves the function-call overhead on the common render path and its own regressions still hold -- but it is no longer the only enforcement point; the check inside ff_pod_eligibility() is now authoritative and covers every present and future caller by construction. No money logic (scoring, caps, fee bands) was added or restated. Regressions: tests/test_s3p_payment_presentation.py section 19 (direct get_description(), forced process_payment(), and chosen-method fee-hook regressions, each asserting zero engine calls for a refused destination, plus an allowed-destination control proving normal engine-call counts are unaffected, and a no-cache-write assertion for the policy-HIDE path).",
+          "previous_baseline": {
+            "sha256": "58b7fece1b7edf17b063572df7c13a1877939fbbe652cab349b4656321bd4af9",
+            "size_bytes": 32565
+          },
+          "supersedes": {
+            "finding": "S3P-R3",
+            "severity": "MEDIUM",
+            "authorized_by": "Codex response-S3P revision 2 (required_fixes[0]), founder-relayed",
+            "recorded_at_utc": "2026-08-02",
+            "rationale": "S3P-R3: with POD constants configured but country policy disabled or rejecting the resolved shipping destination, is_available() called ff_pod_eligibility() unconditionally -- one signed POST to /pod/eligibility carrying destination and billing contact fields -- and only the LATER priority-100 presentation filter (ff-amz-payment-presentation.php) discarded the result once it was already off the browser boundary and consumed by a rail that could never render. Discovery: is_available() is the earliest point at which admin-context availability (settings screens, returned true unconditionally before this fix) and the eligibility network call diverge, so gating any earlier (ff_pod_enabled(), used by is_available/get_description/apply_fee/send_event alike) would also have blocked admin settings-screen availability, which was never part of this finding and would have been an unauthorized behavior change. The edit is narrow and additive: a new ff_pod_country_policy_permits() function composes the EXISTING ff-amz-country-policy.php authority (ff_country_policy_configured(), ff_country_policy_allows()) with the S3P-R2 ff_pod_destination_address() helper -- duplicating none of their allow/deny logic -- and is_available() calls it after its existing is_admin() early return and before the only line that reaches the network. No money logic (scoring, caps, fee bands) was added or restated. Regressions: tests/test_s3p_payment_presentation.py sections 11 and 17-18 (see test_r3_* and the updated test_r1_the_restore_on_empty_branch_is_what_makes_the_bypass_reachable, whose DE+POD_ONLY reproduction is now closed one stage earlier than the priority-100 layer it originally exercised, and the R2 divergence tests that were exercising a since-closed disallowed shipping lane).",
+            "previous_baseline": {
+              "sha256": "b4a97d4ab62f14c2301894771332ac76a2c6860fa2e201b178e9ef7c278986f2",
+              "size_bytes": 29520
+            },
+            "supersedes": {
+              "finding": "S3P-R2",
+              "severity": "HIGH",
+              "authorized_by": "Codex QA response-S3P revision 1 (required_fixes[1]), founder-relayed",
+              "recorded_at_utc": "2026-08-02",
+              "rationale": "S3P-R2: POD engine eligibility sent the BILLING country/postcode while the storefront and founder policy make the SHIPPING destination authoritative, so a divergent billing/shipping order was scored, capped and fee-banded for the wrong geography. Discovery established there was no non-invasive route: ff-amz-pod.php contains no apply_filters() call, so the eligibility payload passes through no hook a later-loading presentation file could take, and the only alternative (redefining ff_pod_eligibility from an earlier-loading file) would duplicate money-path logic. The edit is narrow and additive in shape: a new ff_pod_destination_address() helper returns country and postcode together from one address (shipping, falling back to billing ONLY when the cart needs no shipping at all or no shipping country has been entered), ff_pod_eligibility() reads geography from it, and ff_pod_cart_hash() keys the decision cache on it so a shipping-address change re-scores. Identity fields (billing phone/email) are deliberately unchanged so Codex QA C2's single identity_key still resolves, and the engine payload gained no new field: services/pod-engine is untouched. Regressions: tests/test_s3p_payment_presentation.py section 17.",
+              "previous_baseline": {
+                "sha256": "619680730626a4cdfb22c1ef57b11b71cb8cfa45eb8c1d1c8f51b87b581c4ded",
+                "size_bytes": 25271
+              }
+            }
+          }
+        }
+      },
+      "integrity_reconciliation": {
+        "recorded_at_utc": "2026-10-26",
+        "agent": "codex",
+        "authority": "Founder-requested existing integration staging; independent Codex review accepted targeted re-pin before packaging only. Activation prohibited.",
+        "source_commit": "14cb31b7",
+        "deployment_receipt": "reports/qa/theme2exsel_payment_integration_20260928.md",
+        "rationale": "Reconcile stale baseline to committed sources: POD/prepaid HUF boundary fixes; country policy unchanged modulo line endings. Existing authorization chain retained. No payment source edited.",
+        "previous_baseline": {
+          "sha256": "4b355289729a1dce2e7fa9bc1897ebb919ddf06cb8d2a008407c29ffcac86a16",
+          "size_bytes": 37232,
+          "git_state": "tracked",
+          "git_blob": {
+            "head_blob_sha1": "94c4837657f6e66aff50dba2fb48de9479b0fc89",
+            "worktree_blob_sha1": "94c4837657f6e66aff50dba2fb48de9479b0fc89",
+            "worktree_matches_head": true
+          }
+        },
+        "historical_inconsistency": "Old recorded Git blob did not reproduce the old recorded SHA-256. Both are preserved above; previous consistency is not asserted."
+      }
+    },
+    "roadmap/phase2/amazon_own/ff-amz-prepaid.php": {
+      "sha256": "485e3e7f8aedc19011503a402708182af9a5896ed27e5e8ab6d5b5d3b1a7d8e0",
+      "size_bytes": 25551,
+      "git_state": "tracked",
+      "git_blob": {
+        "head_blob_sha1": "cae4a1201677ad8d7a2e6d391adc1b0a05dc4d75",
+        "worktree_blob_sha1": "cae4a1201677ad8d7a2e6d391adc1b0a05dc4d75",
+        "worktree_matches_head": true,
+        "comparison": "Canonical Git content; raw CRLF worktree bytes are pinned separately by sha256.",
+        "canonical_sha256": "485e3e7f8aedc19011503a402708182af9a5896ed27e5e8ab6d5b5d3b1a7d8e0"
+      },
+      "integrity_reconciliation": {
+        "recorded_at_utc": "2026-10-26",
+        "agent": "codex",
+        "authority": "Founder-requested existing integration staging; independent Codex review accepted targeted re-pin before packaging only. Activation prohibited.",
+        "source_commit": "14cb31b7",
+        "deployment_receipt": "reports/qa/theme2exsel_payment_integration_20260928.md",
+        "rationale": "Reconcile stale baseline to committed sources: POD/prepaid HUF boundary fixes; country policy unchanged modulo line endings. Existing authorization chain retained. No payment source edited.",
+        "previous_baseline": {
+          "sha256": "d1a689dfabedd540985e645822be73cfbedc091a215f63b494579b3cf1320317",
+          "size_bytes": 25452,
+          "git_state": "tracked",
+          "git_blob": {
+            "head_blob_sha1": "d1fb65b953a690a22e6e790c19e0eed61e3ddcc2",
+            "worktree_blob_sha1": "d1fb65b953a690a22e6e790c19e0eed61e3ddcc2",
+            "worktree_matches_head": true
+          }
+        }
+      }
+    },
+    "roadmap/phase2/amazon_own/ff-amz-country-policy.php": {
+      "sha256": "25bc40c19f6cd2a48e491e088ea82c6a218d0fa89b740c7beeb575c44ef31ff7",
+      "size_bytes": 18356,
+      "git_state": "tracked",
+      "git_blob": {
+        "head_blob_sha1": "9e6f354330383f9c83a7d18f4a88825be1491dc8",
+        "worktree_blob_sha1": "9e6f354330383f9c83a7d18f4a88825be1491dc8",
+        "worktree_matches_head": true,
+        "comparison": "Canonical Git content; raw CRLF worktree bytes are pinned separately by sha256.",
+        "canonical_sha256": "0d7a1559291e91b0fc84799ef47a6643f1b5ec4c53b34b1239083727ca3e6ce9"
+      },
+      "authorized_change": {
+        "finding": "commerce-final-review-country-policy-fail-open",
+        "severity": "HIGH",
+        "authorized_by": "Codex final staged-boundary review under founder main-update authority",
+        "recorded_at_utc": "2026-08-03",
+        "rationale": "The previous zero-method fallback restored every rejected payment gateway, re-enabling country-disallowed bank, BNPL and other conditional rails. The reviewed correction fails closed with an empty gateway set, logs the policy mismatch, and presents a checkout error notice.",
+        "previous_baseline": {
+          "sha256": "7b30d318b01176267722de0e536384ae23ce486b7be2ded874be25adfb973baa",
+          "size_bytes": 18249
+        }
+      },
+      "integrity_reconciliation": {
+        "recorded_at_utc": "2026-10-26",
+        "agent": "codex",
+        "authority": "Founder-requested existing integration staging; independent Codex review accepted targeted re-pin before packaging only. Activation prohibited.",
+        "source_commit": "14cb31b7",
+        "deployment_receipt": "reports/qa/theme2exsel_payment_integration_20260928.md",
+        "rationale": "Reconcile stale baseline to committed sources: POD/prepaid HUF boundary fixes; country policy unchanged modulo line endings. Existing authorization chain retained. No payment source edited.",
+        "previous_baseline": {
+          "sha256": "5acc34931c5fab58386b2cc4b939b18d48ad7c5d0c61a40904c2ab6866bf1400",
+          "size_bytes": 18344,
+          "git_state": "untracked",
+          "git_blob": null
+        }
+      }
+    },
+    "roadmap/phase2/amazon_own/ff-amz-checkout-policy.php": {
+      "sha256": "79e02789f12fb9ed6390c72edd6ea3ff337cfc28b9eeb8c381b16758fe496eb9",
+      "size_bytes": 11098,
+      "git_state": "untracked",
+      "git_blob": null
+    }
+  }
+}

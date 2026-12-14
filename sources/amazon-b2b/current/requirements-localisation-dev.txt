@@ -1,0 +1,38 @@
+# Localisation build/QA toolchain dependencies.
+#
+# NOT an adapter or provider runtime dependency file, and not a theme runtime
+# dependency file. The shipped theme reads the already-generated
+# roadmap/phase2/amazon_own/theme2exsel/inc/locale-registry.php and
+# docs/locale-registry.json, so nothing in production imports these packages.
+# They are needed only to rebuild or to verify the localisation artifacts:
+#
+#   scripts/localisation/build_locale_registry.py:15-25
+#       babel.Locale, babel.dates.get_date_format/get_time_format,
+#       babel.numbers.get_currency_precision/get_currency_symbol/
+#       get_decimal_symbol/get_group_symbol  (exits hard when Babel is absent)
+#   scripts/localisation/tests/test_eu_locales.py:9-11
+#       polib, babel.Locale, babel.numbers.get_currency_precision/
+#       get_decimal_symbol/get_group_symbol
+#
+# This file exists because no other requirements*.txt in the repository
+# declared either package, which is how the build/QA environment drifted:
+# the audited interpreter C:/Users/PC/.browser-use-env/Scripts/python.exe
+# (Python 3.14.4) has polib 1.2.0 but no Babel, so the 9 test functions in
+# test_eu_locales.py stop at module import with
+# "ModuleNotFoundError: No module named 'babel'" and are never collected.
+# See reports/claude_sequential_fixes_20261027/I009/ENVIRONMENT_BEFORE.json.
+
+# Candidate compatible pin, to be confirmed against the downloaded
+# distribution metadata and against the unchanged CLDR oracle in
+# test_eu_locales.py. This pin makes no claim about being the newest release
+# and no claim about which version generated the committed registry. If the
+# CLDR assertions fail under it, the failure is kept and the pin is corrected
+# - the registry data, expected values and tests are not adjusted to suit a
+# package version.
+Babel==2.17.0
+
+# Already installed at exactly this version in the audited interpreter
+# (ENVIRONMENT_BEFORE.json: polib_version 1.2.0). Declared here so the
+# dependency is recorded rather than incidental; it must not be reinstalled
+# or upgraded as part of this repair.
+polib==1.2.0

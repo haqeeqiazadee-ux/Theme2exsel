@@ -1,0 +1,32 @@
+{
+ "mode": "dry-run",
+ "utc": "20261027T114421Z",
+ "rows": [
+  {
+   "post_id": 21156,
+   "source_url": "https://digital-mindset.co/fulfilment/",
+   "target": "https://yousell.online/third-party-logistics-services/",
+   "before": {
+    "title": "Fulfilment",
+    "url": "https://digital-mindset.co/fulfilment/",
+    "status": "publish",
+    "canonical": "https://yousell.online/third-party-logistics-services/"
+   },
+   "precheck_ok": true,
+   "applied": false
+  },
+  {
+   "post_id": 37628,
+   "source_url": "https://digital-mindset.co/tiktok-shop/",
+   "target": "https://yousell.online/",
+   "before": {
+    "title": "TikTok Shop",
+    "url": "https://digital-mindset.co/tiktok-shop/",
+    "status": "publish",
+    "canonical": ""
+   },
+   "precheck_ok": true,
+   "applied": false
+  }
+ ]
+}

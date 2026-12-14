@@ -1,0 +1,195 @@
+{
+ "why": "Founder 2026-11-14: Amazon reference prices, prices and stock updated hourly for these 18 go-live products ONLY (Envision_Go_Live_18_Products_20261113.xlsx). set_prices_hourly.py prices exactly this list. Founder 2026-11-19: \"add everything to Hourly pricing job (price, stock and MOQ, every hour at :20)\" - the 18 listings of the hourly stock job (C:/q/envision-hourly-stock/scope.json) join, 36 products; that stock job stops so each product has one stock writer. Founder 2026-11-24: \"Yes, add them\" - the 6 Media360 T0-T2 batch 1 listings (Garmin Venu 3, Garmin fenix 8, INSTAX mini 41, Brother TN-248XLC, 2 ELEMIS) join, 42 products. Founder 2026-11-25: T0-T2 pages follow the defined protocol (T0 hourly, T1/T2 daily or weekly by PSS); the 4 T1 batch-1 listings (INSTAX mini 41, Brother TN-248XLC, 2 ELEMIS) move to the daily lane, 38 products.",
+ "products": [
+  {
+   "store_id": 82370,
+   "ean13": "0730143315555",
+   "sku": "100-100000719WOF"
+  },
+  {
+   "store_id": 53215,
+   "ean13": "0730143314190",
+   "sku": "100-100000927BOX"
+  },
+  {
+   "store_id": 75013,
+   "ean13": "0730143315289",
+   "sku": "100-100001084WOF"
+  },
+  {
+   "store_id": 82914,
+   "ean13": "0730143315609",
+   "sku": "100-100001405WOF"
+  },
+  {
+   "store_id": 71185,
+   "ean13": "4549292096392",
+   "sku": "2182C002"
+  },
+  {
+   "store_id": 71046,
+   "ean13": "4549292136210",
+   "sku": "3008C002"
+  },
+  {
+   "store_id": 67062,
+   "ean13": "0734646641692",
+   "sku": "51B2000"
+  },
+  {
+   "store_id": 72382,
+   "ean13": "0097855170002",
+   "sku": "952-000085"
+  },
+  {
+   "store_id": 111308,
+   "ean13": "5032037279178",
+   "sku": "BX8071514500"
+  },
+  {
+   "store_id": 54346,
+   "ean13": "8715946673028",
+   "sku": "C13T05H64010"
+  },
+  {
+   "store_id": 79676,
+   "ean13": "0649528905635",
+   "sku": "CT32G48C40U5"
+  },
+  {
+   "store_id": 73856,
+   "ean13": "4711174725045",
+   "sku": "E10G30-F2"
+  },
+  {
+   "store_id": 71292,
+   "ean13": "4025112095344",
+   "sku": "JD-9100DE-1"
+  },
+  {
+   "store_id": 73863,
+   "ean13": "0810084691090",
+   "sku": "U6+"
+  },
+  {
+   "store_id": 52910,
+   "ean13": "0810084693650",
+   "sku": "U7-Pro"
+  },
+  {
+   "store_id": 82494,
+   "ean13": "0810177160212",
+   "sku": "UDR7"
+  },
+  {
+   "store_id": 67224,
+   "ean13": "0817882028554",
+   "sku": "USW-24-PoE"
+  },
+  {
+   "store_id": 81847,
+   "ean13": "0718037899817",
+   "sku": "WD80EFPX"
+  },
+  {
+   "store_id": 81723,
+   "ean13": "0810010071156",
+   "sku": "USW-Lite-8-PoE"
+  },
+  {
+   "store_id": 59823,
+   "ean13": "6935364084233",
+   "sku": "OC200"
+  },
+  {
+   "store_id": 67150,
+   "ean13": "8719706009812",
+   "sku": "ST8000VN004"
+  },
+  {
+   "store_id": 59819,
+   "ean13": "8806094215038",
+   "sku": "MZ-V9P2T0BW"
+  },
+  {
+   "store_id": 111265,
+   "ean13": "0730143314930",
+   "sku": "100-100000910WOF"
+  },
+  {
+   "store_id": 52728,
+   "ean13": "0888793376744",
+   "sku": "C2P05AE#UUS"
+  },
+  {
+   "store_id": 71649,
+   "ean13": "0888793376768",
+   "sku": "C2P05AE"
+  },
+  {
+   "store_id": 52446,
+   "ean13": "8715946708034",
+   "sku": "C13T10H44010"
+  },
+  {
+   "store_id": 52074,
+   "ean13": "4549292169058",
+   "sku": "4430C001"
+  },
+  {
+   "store_id": 56623,
+   "ean13": "0889296154778",
+   "sku": "CF226X"
+  },
+  {
+   "store_id": 71822,
+   "ean13": "0829160319551",
+   "sku": "Q5949A"
+  },
+  {
+   "store_id": 66909,
+   "ean13": "4549292136289",
+   "sku": "3010C002"
+  },
+  {
+   "store_id": 57487,
+   "ean13": "4038986110723",
+   "sku": "U34E2M"
+  },
+  {
+   "store_id": 74037,
+   "ean13": "0810084698747",
+   "sku": "U7-LITE"
+  },
+  {
+   "store_id": 82244,
+   "ean13": "0810010076830",
+   "sku": "U6-PRO"
+  },
+  {
+   "store_id": 51286,
+   "ean13": "0810084695203",
+   "sku": "UCG-Ultra"
+  },
+  {
+   "store_id": 52792,
+   "ean13": "0817882029698",
+   "sku": "USW-FLEX-MINI"
+  },
+  {
+   "store_id": 73973,
+   "ean13": "0810084693575",
+   "sku": "UVC-G5-TURRET-ULTRA"
+  },
+  {
+   "store_id": 112767,
+   "ean13": "0753759314743",
+   "sku": "010-02784-01"
+  },
+  {
+   "store_id": 112776,
+   "ean13": "0753759338152",
+   "sku": "010-02905-00"
+  }
+ ]
+}

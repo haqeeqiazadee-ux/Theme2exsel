@@ -1,0 +1,18 @@
+# envision-connect.com Dutch phase 1: plan, evidence, limits (9 Dec 2026)
+
+## What goes live (inside the founder's approval)
+13 Dutch pages (12 + landing) created as Polylang translations of English originals (privacy 17024, returns 17026, terms 47791, about 17030, request-quote 69636, thank-you 83037, contact 60733, faqs 60856, my-account 3854, cart 3134, checkout 3135, track-your-order 2181, and a landing page translating the front page 111226), the `nl` language switched on. The envision 2.0.0 Dutch theme packs were NOT deployed (live keeps its current nl packs; replacing them risks losing translations).py deploy --tree`, R5 lock + R31 guard). Dutch text = faithful machine translation of the live English pages (`envision-content/nl`, parity checked by `check_nl.py`: tags, shortcodes, numbers, URLs, emails). The landing page uses only the headings of the live home page.
+Not touched: French content (stays inactive), products, menus, the Elementor home page, any English page, orders, customers, plugins, theme files (no theme pack was deployed).
+Provenance "accepted for publication by the founder, 9 Dec 2026; machine draft, no external review" is stored in post meta `_nl_load_20261209` on each page and in the receipts, never shown to visitors.
+
+## Known limits (accepted)
+Menus, footer labels and the contact/quote form field labels stay English; the catalogue and shop stay English (Dutch pages link to the English shop); (the Dutch landing title/description/canonical are supplied by `envision-nl-seo.php` since the polish batch); no Dutch blog page (skipped). The Dutch `hreflang` alternates are emitted by Polylang for translated pages.
+
+## Gates and steps
+Staging done (`/stg-nl/`): plan, apply, verify (`receipts/envision-nlpages-stg-verify.json`: all Dutch pages 200, lang nl-NL, no PHP errors, no visible provenance, noindex, fr still 404, hreflang nl), rollback drilled (13 pages = 12 + landing, removed; language switched back to its original state; interruption at each boundary drilled).
+Live: 1) acquire the deploy lock; 2) `live_ops.py backup` and the Dutch-pages backup (`backup2.py`, orders checksums unchanged); 3) (theme packs: not deployed); 4) `run_loader.py live apply` (idempotent, receipt = rollback list); 5) LiteSpeed purge; 6) `verify_nl_env.py live`; 7) release the lock; 8) tear staging down.
+Rollback: `run_loader.py live rollback` (deletes exactly the created pages, removes the SEO strings, switches `nl` back off if it was off) and `backup2.py restore-files envision <stamp> --paths themes/theme2exsel/languages`.
+
+## Polish batch (9 Dec 2026, Codex ACCEPT round 6)
+Live steps: (1) `envision-nl-seo.php` into `wp-content/mu-plugins/` (php -l first); (2) `python run_loader.py live polish "(landing),about-us,returns-policy,@redirect_lang"`; (3) purge LiteSpeed; (4) `python probe.py live /nl/ /nl/home-nl/ /nl/over-ons/ /nl/retourbeleid/ /` and assert: `/nl/` 200 with the Dutch title, canonical `<base>/nl/`, hreflang en `/` <-> nl `/nl/`; `/nl/home-nl/` 301 to `/nl/`; `/` canonical `<base>/`; about-us shows `5.000`; returns shows `[datum]`; (5) `python verify_nl_env.py live` exit 0. The staging copy emits no canonical (noindex mode), so canonical is asserted on live only.
+Complete polish rollback: `python run_loader.py live polish-rollback "(landing),about-us,returns-policy,@redirect_lang"` (restores page text, restores the Polylang `redirect_lang` option; note: the option is restored BEFORE the pages, so a failure part-way leaves the option restored and the failing page still polished; re-run retries only the pages not yet undone), then delete `wp-content/mu-plugins/envision-nl-seo.php`.

@@ -1,0 +1,116 @@
+[
+  {
+    "page": "home",
+    "zones": 26,
+    "rail_like": 17,
+    "clipped": 0,
+    "container": {
+      "left_margin_px": 189,
+      "right_margin_px": 156,
+      "content_width_px": 1567,
+      "content_width_normalized": 0.819561,
+      "evidence_bands": 13,
+      "confidence": 0.5
+    },
+    "card_width_clusters": [
+      {
+        "value": 160,
+        "count": 48,
+        "spread": 22
+      },
+      {
+        "value": 99,
+        "count": 36,
+        "spread": 22
+      },
+      {
+        "value": 136,
+        "count": 24,
+        "spread": 14
+      },
+      {
+        "value": 61,
+        "count": 4,
+        "spread": 3
+      }
+    ],
+    "manifest": "roadmap/phase2/amazon_own/prototype/shots/parity/reference/reference-manifest-home.json",
+    "overlay": "roadmap/phase2/amazon_own/prototype/shots/parity/reference/overlay-home.png"
+  },
+  {
+    "page": "category",
+    "zones": 28,
+    "rail_like": 15,
+    "clipped": 0,
+    "container": {
+      "left_margin_px": 465,
+      "right_margin_px": 18,
+      "content_width_px": 1429,
+      "content_width_normalized": 0.747385,
+      "evidence_bands": 5,
+      "confidence": 0.179
+    },
+    "card_width_clusters": [
+      {
+        "value": 232,
+        "count": 45,
+        "spread": 24
+      },
+      {
+        "value": 92,
+        "count": 15,
+        "spread": 22
+      },
+      {
+        "value": 19,
+        "count": 8,
+        "spread": 2
+      },
+      {
+        "value": 148,
+        "count": 5,
+        "spread": 0
+      }
+    ],
+    "manifest": "roadmap/phase2/amazon_own/prototype/shots/parity/reference/reference-manifest-category.json",
+    "overlay": "roadmap/phase2/amazon_own/prototype/shots/parity/reference/overlay-category.png"
+  },
+  {
+    "page": "pdp",
+    "zones": 86,
+    "rail_like": 17,
+    "clipped": 0,
+    "container": {
+      "left_margin_px": 610,
+      "right_margin_px": 208,
+      "content_width_px": 926,
+      "content_width_normalized": 0.530963,
+      "evidence_bands": 20,
+      "confidence": 0.233
+    },
+    "card_width_clusters": [
+      {
+        "value": 78,
+        "count": 20,
+        "spread": 18
+      },
+      {
+        "value": 136,
+        "count": 19,
+        "spread": 21
+      },
+      {
+        "value": 23,
+        "count": 13,
+        "spread": 1
+      },
+      {
+        "value": 255,
+        "count": 7,
+        "spread": 0
+      }
+    ],
+    "manifest": "roadmap/phase2/amazon_own/prototype/shots/parity/reference/reference-manifest-pdp.json",
+    "overlay": "roadmap/phase2/amazon_own/prototype/shots/parity/reference/overlay-pdp.png"
+  }
+]

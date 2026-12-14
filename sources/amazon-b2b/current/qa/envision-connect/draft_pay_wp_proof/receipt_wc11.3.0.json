@@ -1,0 +1,1207 @@
+{
+ "wp": "7.1.5",
+ "wc": "11.3.0",
+ "synthetic": true,
+ "checks": [
+  {
+   "check": "old storeapi: refused checkout left a draft left NL-delivered with GB-priced or zero lines",
+   "ok": true
+  },
+  {
+   "check": "old storeapi: the draft was paid (exploit reproduces)",
+   "ok": true
+  },
+  {
+   "check": "new storeapi: the draft was not paid",
+   "ok": true
+  },
+  {
+   "check": "old orderpay: refused checkout left a draft left NL-delivered with GB-priced or zero lines",
+   "ok": true
+  },
+  {
+   "check": "old orderpay: the draft was paid (exploit reproduces)",
+   "ok": true
+  },
+  {
+   "check": "new orderpay: the draft was not paid",
+   "ok": true
+  },
+  {
+   "check": "old exploit_orderpay_nonce: NL-delivered order paid (exploit reproduces)",
+   "ok": true
+  },
+  {
+   "check": "new exploit_orderpay_nonce: not paid",
+   "ok": true
+  },
+  {
+   "check": "old gb: checkout pays",
+   "ok": true
+  },
+  {
+   "check": "old nl: checkout pays",
+   "ok": true
+  },
+  {
+   "check": "old gb_coupon: checkout pays",
+   "ok": true
+  },
+  {
+   "check": "old retry_storeapi: pays",
+   "ok": true
+  },
+  {
+   "check": "old retry_orderpay: pays",
+   "ok": true
+  },
+  {
+   "check": "old admin_storeapi: pays",
+   "ok": true
+  },
+  {
+   "check": "old admin_orderpay: pays",
+   "ok": true
+  },
+  {
+   "check": "new gb: checkout pays",
+   "ok": true
+  },
+  {
+   "check": "new nl: checkout pays",
+   "ok": true
+  },
+  {
+   "check": "new gb_coupon: checkout pays",
+   "ok": true
+  },
+  {
+   "check": "new retry_storeapi: pays",
+   "ok": true
+  },
+  {
+   "check": "new retry_orderpay: pays",
+   "ok": true
+  },
+  {
+   "check": "new admin_storeapi: pays",
+   "ok": true
+  },
+  {
+   "check": "new admin_orderpay: pays",
+   "ok": true
+  },
+  {
+   "check": "old classic_gb: classic checkout pays",
+   "ok": true
+  },
+  {
+   "check": "old classic_gb: create-order hook saw the line items",
+   "ok": true
+  },
+  {
+   "check": "old classic_nl: classic checkout pays",
+   "ok": true
+  },
+  {
+   "check": "old classic_nl: create-order hook saw the line items",
+   "ok": true
+  },
+  {
+   "check": "old classic_nl_no_nl_price: refused, no order",
+   "ok": true
+  },
+  {
+   "check": "new classic_gb: classic checkout pays",
+   "ok": true
+  },
+  {
+   "check": "new classic_gb: create-order hook saw the line items",
+   "ok": true
+  },
+  {
+   "check": "new classic_gb: order stamped by the create-order check",
+   "ok": true
+  },
+  {
+   "check": "new classic_nl: classic checkout pays",
+   "ok": true
+  },
+  {
+   "check": "new classic_nl: create-order hook saw the line items",
+   "ok": true
+  },
+  {
+   "check": "new classic_nl: order stamped by the create-order check",
+   "ok": true
+  },
+  {
+   "check": "new classic_nl_no_nl_price: refused, no order",
+   "ok": true
+  },
+  {
+   "check": "old classic_gb_cart_fault: wrong-priced basket order placed (no order-level check on main)",
+   "ok": true
+  },
+  {
+   "check": "new classic_gb_cart_fault: refused by the create-order price check",
+   "ok": true
+  },
+  {
+   "check": "new in-process eu_de_at_proven_price: accepted",
+   "ok": true
+  },
+  {
+   "check": "new in-process eu_de_at_uk_price: refused",
+   "ok": true
+  },
+  {
+   "check": "new in-process eu_de_zero: refused",
+   "ok": true
+  },
+  {
+   "check": "new in-process eu_de_unproven_product: refused",
+   "ok": true
+  },
+  {
+   "check": "new in-process nl_at_nl_price: accepted",
+   "ok": true
+  },
+  {
+   "check": "new in-process nl_at_uk_price: refused",
+   "ok": true
+  },
+  {
+   "check": "new in-process nl_no_nl_price: refused",
+   "ok": true
+  },
+  {
+   "check": "new in-process gb_at_uk_price: accepted",
+   "ok": true
+  },
+  {
+   "check": "new in-process gb_below_uk_price: refused",
+   "ok": true
+  },
+  {
+   "check": "new in-process admin_order_any_price: accepted",
+   "ok": true
+  }
+ ],
+ "failed": [],
+ "cases": [
+  {
+   "set": "old",
+   "case": "exploit_storeapi",
+   "refused_checkout": "400 woocommerce_rest_missing_email_address",
+   "put_status": 200,
+   "pay": "200 -",
+   "order_before": {
+    "id": 16,
+    "status": "checkout-draft",
+    "created_via": "store-api",
+    "country": "NL",
+    "total": "1367.30",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ],
+     [
+      "D_uk_priced_no_nl",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_BiXEZqxUBbxL7",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/16/?pay_for_order=true&key=wc_order_BiXEZqxUBbxL7",
+    "lines_at_create": "",
+    "stamped": false
+   },
+   "order_after": {
+    "id": 16,
+    "status": "processing",
+    "created_via": "store-api",
+    "country": "NL",
+    "total": "2904.00",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ],
+     [
+      "D_uk_priced_no_nl",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_BiXEZqxUBbxL7",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/16/?pay_for_order=true&key=wc_order_BiXEZqxUBbxL7",
+    "lines_at_create": "",
+    "stamped": false
+   }
+  },
+  {
+   "set": "old",
+   "case": "exploit_orderpay",
+   "refused_checkout": "400 woocommerce_rest_missing_email_address",
+   "put_status": 200,
+   "pay": "302 -",
+   "order_before": {
+    "id": 17,
+    "status": "checkout-draft",
+    "created_via": "store-api",
+    "country": "NL",
+    "total": "1367.30",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ],
+     [
+      "D_uk_priced_no_nl",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_yrg5bXMZWC0jx",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/17/?pay_for_order=true&key=wc_order_yrg5bXMZWC0jx",
+    "lines_at_create": "",
+    "stamped": false
+   },
+   "order_after": {
+    "id": 17,
+    "status": "processing",
+    "created_via": "store-api",
+    "country": "NL",
+    "total": "1367.30",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ],
+     [
+      "D_uk_priced_no_nl",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_yrg5bXMZWC0jx",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/17/?pay_for_order=true&key=wc_order_yrg5bXMZWC0jx",
+    "lines_at_create": "",
+    "stamped": false
+   }
+  },
+  {
+   "set": "old",
+   "case": "exploit_orderpay_nonce",
+   "refused_checkout": "400 woocommerce_rest_missing_email_address",
+   "put_status": 200,
+   "pay": "302 -",
+   "order_before": {
+    "id": 18,
+    "status": "checkout-draft",
+    "created_via": "store-api",
+    "country": "NL",
+    "total": "1367.30",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ],
+     [
+      "D_uk_priced_no_nl",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_wExHYU1PlWVa3",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/18/?pay_for_order=true&key=wc_order_wExHYU1PlWVa3",
+    "lines_at_create": "",
+    "stamped": false
+   },
+   "order_after": {
+    "id": 18,
+    "status": "processing",
+    "created_via": "store-api",
+    "country": "NL",
+    "total": "1367.30",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ],
+     [
+      "D_uk_priced_no_nl",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_wExHYU1PlWVa3",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/18/?pay_for_order=true&key=wc_order_wExHYU1PlWVa3",
+    "lines_at_create": "",
+    "stamped": false
+   }
+  },
+  {
+   "set": "old",
+   "case": "gb",
+   "checkout": "200 -",
+   "order_before": null,
+   "order_after": {
+    "id": 20,
+    "status": "processing",
+    "created_via": "store-api",
+    "country": "GB",
+    "total": "1440.00",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_InXIYlrhfo04q",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/20/?pay_for_order=true&key=wc_order_InXIYlrhfo04q",
+    "lines_at_create": "",
+    "stamped": false
+   }
+  },
+  {
+   "set": "old",
+   "case": "nl",
+   "checkout": "200 -",
+   "order_before": null,
+   "order_after": {
+    "id": 21,
+    "status": "processing",
+    "created_via": "store-api",
+    "country": "NL",
+    "total": "1367.30",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1130"
+     ]
+    ],
+    "key": "wc_order_XMiPXf9btq8xU",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/21/?pay_for_order=true&key=wc_order_XMiPXf9btq8xU",
+    "lines_at_create": "",
+    "stamped": false
+   }
+  },
+  {
+   "set": "old",
+   "case": "gb_coupon",
+   "checkout": "200 -",
+   "order_before": null,
+   "order_after": {
+    "id": 22,
+    "status": "processing",
+    "created_via": "store-api",
+    "country": "GB",
+    "total": "1296.00",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_scaqlmuSdTNbu",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/22/?pay_for_order=true&key=wc_order_scaqlmuSdTNbu",
+    "lines_at_create": "",
+    "stamped": false
+   }
+  },
+  {
+   "set": "old",
+   "case": "retry_storeapi",
+   "first_checkout": "200",
+   "pay": "200 -",
+   "order_before": {
+    "id": 23,
+    "status": "failed",
+    "created_via": "store-api",
+    "country": "GB",
+    "total": "1440.00",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_RZxUtk8zgRMQ5",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/23/?pay_for_order=true&key=wc_order_RZxUtk8zgRMQ5",
+    "lines_at_create": "",
+    "stamped": false
+   },
+   "order_after": {
+    "id": 23,
+    "status": "processing",
+    "created_via": "store-api",
+    "country": "GB",
+    "total": "1440.00",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_RZxUtk8zgRMQ5",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/23/?pay_for_order=true&key=wc_order_RZxUtk8zgRMQ5",
+    "lines_at_create": "",
+    "stamped": false
+   }
+  },
+  {
+   "set": "old",
+   "case": "retry_orderpay",
+   "first_checkout": "200",
+   "pay": "302 -",
+   "order_before": {
+    "id": 24,
+    "status": "failed",
+    "created_via": "store-api",
+    "country": "GB",
+    "total": "1440.00",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_LjZcueBPIWsKi",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/24/?pay_for_order=true&key=wc_order_LjZcueBPIWsKi",
+    "lines_at_create": "",
+    "stamped": false
+   },
+   "order_after": {
+    "id": 24,
+    "status": "processing",
+    "created_via": "store-api",
+    "country": "GB",
+    "total": "1440.00",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_LjZcueBPIWsKi",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/24/?pay_for_order=true&key=wc_order_LjZcueBPIWsKi",
+    "lines_at_create": "",
+    "stamped": false
+   }
+  },
+  {
+   "set": "old",
+   "case": "admin_storeapi",
+   "pay": "200 -",
+   "order_before": {
+    "id": 25,
+    "status": "pending",
+    "created_via": "admin",
+    "country": "GB",
+    "total": "1440.00",
+    "paid_method": "",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_uPvEHCOzZxXVt",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/25/?pay_for_order=true&key=wc_order_uPvEHCOzZxXVt",
+    "lines_at_create": "",
+    "stamped": false
+   },
+   "order_after": {
+    "id": 25,
+    "status": "processing",
+    "created_via": "admin",
+    "country": "GB",
+    "total": "1440.00",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_uPvEHCOzZxXVt",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/25/?pay_for_order=true&key=wc_order_uPvEHCOzZxXVt",
+    "lines_at_create": "",
+    "stamped": false
+   }
+  },
+  {
+   "set": "old",
+   "case": "admin_orderpay",
+   "pay": "302 -",
+   "order_before": {
+    "id": 26,
+    "status": "pending",
+    "created_via": "admin",
+    "country": "GB",
+    "total": "1440.00",
+    "paid_method": "",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_hwHwLWHfNppo2",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/26/?pay_for_order=true&key=wc_order_hwHwLWHfNppo2",
+    "lines_at_create": "",
+    "stamped": false
+   },
+   "order_after": {
+    "id": 26,
+    "status": "processing",
+    "created_via": "admin",
+    "country": "GB",
+    "total": "1440.00",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_hwHwLWHfNppo2",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/26/?pay_for_order=true&key=wc_order_hwHwLWHfNppo2",
+    "lines_at_create": "",
+    "stamped": false
+   }
+  },
+  {
+   "set": "old",
+   "case": "classic_gb",
+   "country": "GB",
+   "result": "success",
+   "message": "",
+   "order_before": null,
+   "order_after": {
+    "id": 27,
+    "status": "processing",
+    "created_via": "checkout",
+    "country": "GB",
+    "total": "1440.00",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_mL25YCJM5KgL4",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/27/?pay_for_order=true&key=wc_order_mL25YCJM5KgL4",
+    "lines_at_create": "1",
+    "stamped": false
+   }
+  },
+  {
+   "set": "old",
+   "case": "classic_nl",
+   "country": "NL",
+   "result": "success",
+   "message": "",
+   "order_before": null,
+   "order_after": {
+    "id": 28,
+    "status": "processing",
+    "created_via": "checkout",
+    "country": "NL",
+    "total": "1367.30",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1130"
+     ]
+    ],
+    "key": "wc_order_667aAfx7ek0sP",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/28/?pay_for_order=true&key=wc_order_667aAfx7ek0sP",
+    "lines_at_create": "1",
+    "stamped": false
+   }
+  },
+  {
+   "set": "old",
+   "case": "classic_nl_no_nl_price",
+   "country": "NL",
+   "result": "failure",
+   "message": "D_uk_priced_no_nl is not available at a listed price for delivery to the Netherlands. Please request a quote. 10 \u00d7 \u201cD_uk_priced_no_nl\u201d have been added to your cart. View cart",
+   "order_before": null,
+   "order_after": null
+  },
+  {
+   "set": "old",
+   "case": "classic_gb_cart_fault",
+   "country": "GB",
+   "result": "success",
+   "message": "",
+   "order_before": null,
+   "order_after": {
+    "id": 29,
+    "status": "processing",
+    "created_via": "checkout",
+    "country": "GB",
+    "total": "12.00",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "10"
+     ]
+    ],
+    "key": "wc_order_7kvFRyt4KdYKb",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/29/?pay_for_order=true&key=wc_order_7kvFRyt4KdYKb",
+    "lines_at_create": "1",
+    "stamped": false
+   }
+  },
+  {
+   "set": "new",
+   "case": "exploit_storeapi",
+   "refused_checkout": "400 woocommerce_rest_missing_email_address",
+   "put_status": 200,
+   "pay": "500 invalid_order_update_status",
+   "order_before": {
+    "id": 30,
+    "status": "checkout-draft",
+    "created_via": "store-api",
+    "country": "NL",
+    "total": "1367.30",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ],
+     [
+      "D_uk_priced_no_nl",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_0Iq91JTZ4FmVb",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/30/?pay_for_order=true&key=wc_order_0Iq91JTZ4FmVb",
+    "lines_at_create": "",
+    "stamped": false
+   },
+   "order_after": {
+    "id": 30,
+    "status": "checkout-draft",
+    "created_via": "store-api",
+    "country": "NL",
+    "total": "1367.30",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ],
+     [
+      "D_uk_priced_no_nl",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_0Iq91JTZ4FmVb",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/30/?pay_for_order=true&key=wc_order_0Iq91JTZ4FmVb",
+    "lines_at_create": "",
+    "stamped": false
+   }
+  },
+  {
+   "set": "new",
+   "case": "exploit_orderpay",
+   "refused_checkout": "400 woocommerce_rest_missing_email_address",
+   "put_status": 200,
+   "pay": "page_no_form ",
+   "order_before": {
+    "id": 31,
+    "status": "checkout-draft",
+    "created_via": "store-api",
+    "country": "NL",
+    "total": "1367.30",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ],
+     [
+      "D_uk_priced_no_nl",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_H4L5owEUpuf46",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/31/?pay_for_order=true&key=wc_order_H4L5owEUpuf46",
+    "lines_at_create": "",
+    "stamped": false
+   },
+   "order_after": {
+    "id": 31,
+    "status": "checkout-draft",
+    "created_via": "store-api",
+    "country": "NL",
+    "total": "1367.30",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ],
+     [
+      "D_uk_priced_no_nl",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_H4L5owEUpuf46",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/31/?pay_for_order=true&key=wc_order_H4L5owEUpuf46",
+    "lines_at_create": "",
+    "stamped": false
+   }
+  },
+  {
+   "set": "new",
+   "case": "exploit_orderpay_nonce",
+   "refused_checkout": "400 woocommerce_rest_missing_email_address",
+   "put_status": 200,
+   "pay": "200 -",
+   "order_before": {
+    "id": 32,
+    "status": "checkout-draft",
+    "created_via": "store-api",
+    "country": "NL",
+    "total": "1367.30",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ],
+     [
+      "D_uk_priced_no_nl",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_y1D0OfMIN5jS7",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/32/?pay_for_order=true&key=wc_order_y1D0OfMIN5jS7",
+    "lines_at_create": "",
+    "stamped": false
+   },
+   "order_after": {
+    "id": 32,
+    "status": "checkout-draft",
+    "created_via": "store-api",
+    "country": "NL",
+    "total": "1367.30",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ],
+     [
+      "D_uk_priced_no_nl",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_y1D0OfMIN5jS7",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/32/?pay_for_order=true&key=wc_order_y1D0OfMIN5jS7",
+    "lines_at_create": "",
+    "stamped": false
+   }
+  },
+  {
+   "set": "new",
+   "case": "gb",
+   "checkout": "200 -",
+   "order_before": null,
+   "order_after": {
+    "id": 34,
+    "status": "processing",
+    "created_via": "store-api",
+    "country": "GB",
+    "total": "1440.00",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_4vxAnta2pU0il",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/34/?pay_for_order=true&key=wc_order_4vxAnta2pU0il",
+    "lines_at_create": "",
+    "stamped": true
+   }
+  },
+  {
+   "set": "new",
+   "case": "nl",
+   "checkout": "200 -",
+   "order_before": null,
+   "order_after": {
+    "id": 35,
+    "status": "processing",
+    "created_via": "store-api",
+    "country": "NL",
+    "total": "1367.30",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1130"
+     ]
+    ],
+    "key": "wc_order_1qVlH2VkBmnmv",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/35/?pay_for_order=true&key=wc_order_1qVlH2VkBmnmv",
+    "lines_at_create": "",
+    "stamped": true
+   }
+  },
+  {
+   "set": "new",
+   "case": "gb_coupon",
+   "checkout": "200 -",
+   "order_before": null,
+   "order_after": {
+    "id": 36,
+    "status": "processing",
+    "created_via": "store-api",
+    "country": "GB",
+    "total": "1296.00",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_9KpjXscrZdABv",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/36/?pay_for_order=true&key=wc_order_9KpjXscrZdABv",
+    "lines_at_create": "",
+    "stamped": true
+   }
+  },
+  {
+   "set": "new",
+   "case": "retry_storeapi",
+   "first_checkout": "200",
+   "pay": "200 -",
+   "order_before": {
+    "id": 37,
+    "status": "failed",
+    "created_via": "store-api",
+    "country": "GB",
+    "total": "1440.00",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_rGYQk4Qe7RQvR",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/37/?pay_for_order=true&key=wc_order_rGYQk4Qe7RQvR",
+    "lines_at_create": "",
+    "stamped": true
+   },
+   "order_after": {
+    "id": 37,
+    "status": "processing",
+    "created_via": "store-api",
+    "country": "GB",
+    "total": "1440.00",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_rGYQk4Qe7RQvR",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/37/?pay_for_order=true&key=wc_order_rGYQk4Qe7RQvR",
+    "lines_at_create": "",
+    "stamped": true
+   }
+  },
+  {
+   "set": "new",
+   "case": "retry_orderpay",
+   "first_checkout": "200",
+   "pay": "302 -",
+   "order_before": {
+    "id": 38,
+    "status": "failed",
+    "created_via": "store-api",
+    "country": "GB",
+    "total": "1440.00",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_XLTbCQD3NiWJe",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/38/?pay_for_order=true&key=wc_order_XLTbCQD3NiWJe",
+    "lines_at_create": "",
+    "stamped": true
+   },
+   "order_after": {
+    "id": 38,
+    "status": "processing",
+    "created_via": "store-api",
+    "country": "GB",
+    "total": "1440.00",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_XLTbCQD3NiWJe",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/38/?pay_for_order=true&key=wc_order_XLTbCQD3NiWJe",
+    "lines_at_create": "",
+    "stamped": true
+   }
+  },
+  {
+   "set": "new",
+   "case": "admin_storeapi",
+   "pay": "200 -",
+   "order_before": {
+    "id": 39,
+    "status": "pending",
+    "created_via": "admin",
+    "country": "GB",
+    "total": "1440.00",
+    "paid_method": "",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_UnYKOxjyYZiX8",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/39/?pay_for_order=true&key=wc_order_UnYKOxjyYZiX8",
+    "lines_at_create": "",
+    "stamped": false
+   },
+   "order_after": {
+    "id": 39,
+    "status": "processing",
+    "created_via": "admin",
+    "country": "GB",
+    "total": "1440.00",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_UnYKOxjyYZiX8",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/39/?pay_for_order=true&key=wc_order_UnYKOxjyYZiX8",
+    "lines_at_create": "",
+    "stamped": false
+   }
+  },
+  {
+   "set": "new",
+   "case": "admin_orderpay",
+   "pay": "302 -",
+   "order_before": {
+    "id": 40,
+    "status": "pending",
+    "created_via": "admin",
+    "country": "GB",
+    "total": "1440.00",
+    "paid_method": "",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_Ni8UwlojsJ3r8",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/40/?pay_for_order=true&key=wc_order_Ni8UwlojsJ3r8",
+    "lines_at_create": "",
+    "stamped": false
+   },
+   "order_after": {
+    "id": 40,
+    "status": "processing",
+    "created_via": "admin",
+    "country": "GB",
+    "total": "1440.00",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_Ni8UwlojsJ3r8",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/40/?pay_for_order=true&key=wc_order_Ni8UwlojsJ3r8",
+    "lines_at_create": "",
+    "stamped": false
+   }
+  },
+  {
+   "set": "new",
+   "case": "classic_gb",
+   "country": "GB",
+   "result": "success",
+   "message": "",
+   "order_before": null,
+   "order_after": {
+    "id": 41,
+    "status": "processing",
+    "created_via": "checkout",
+    "country": "GB",
+    "total": "1440.00",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1200"
+     ]
+    ],
+    "key": "wc_order_DTX8uqyTonjwa",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/41/?pay_for_order=true&key=wc_order_DTX8uqyTonjwa",
+    "lines_at_create": "1",
+    "stamped": true
+   }
+  },
+  {
+   "set": "new",
+   "case": "classic_nl",
+   "country": "NL",
+   "result": "success",
+   "message": "",
+   "order_before": null,
+   "order_after": {
+    "id": 42,
+    "status": "processing",
+    "created_via": "checkout",
+    "country": "NL",
+    "total": "1367.30",
+    "paid_method": "cod",
+    "lines": [
+     [
+      "B_uk_and_nl_priced",
+      10,
+      "1130"
+     ]
+    ],
+    "key": "wc_order_w27hikKIVKn7R",
+    "pay_url": "http://127.0.0.1:9481/checkout/order-pay/42/?pay_for_order=true&key=wc_order_w27hikKIVKn7R",
+    "lines_at_create": "1",
+    "stamped": true
+   }
+  },
+  {
+   "set": "new",
+   "case": "classic_nl_no_nl_price",
+   "country": "NL",
+   "result": "failure",
+   "message": "D_uk_priced_no_nl is not available at a listed price for delivery to the Netherlands. Please request a quote. 10 \u00d7 \u201cD_uk_priced_no_nl\u201d have been added to your cart. View cart",
+   "order_before": null,
+   "order_after": null
+  },
+  {
+   "set": "new",
+   "case": "classic_gb_cart_fault",
+   "country": "GB",
+   "result": "failure",
+   "message": "The price of B_uk_and_nl_priced in this order is not the listed price for delivery to GB. Please place the order again. 10 \u00d7 \u201cB_uk_and_nl_priced\u201d have been added to your cart. View cart",
+   "order_before": null,
+   "order_after": null
+  }
+ ],
+ "unit": {
+  "old": {
+   "set": "old",
+   "unit": {
+    "skipped": "no pay validator in this plugin set"
+   }
+  },
+  "new": {
+   "set": "new",
+   "unit": {
+    "eu_de_at_proven_price": "accepted",
+    "eu_de_at_uk_price": "refused",
+    "eu_de_zero": "refused",
+    "eu_de_unproven_product": "refused",
+    "nl_at_nl_price": "accepted",
+    "nl_at_uk_price": "refused",
+    "nl_no_nl_price": "refused",
+    "gb_at_uk_price": "accepted",
+    "gb_below_uk_price": "refused",
+    "admin_order_any_price": "accepted"
+   }
+  }
+ }
+}

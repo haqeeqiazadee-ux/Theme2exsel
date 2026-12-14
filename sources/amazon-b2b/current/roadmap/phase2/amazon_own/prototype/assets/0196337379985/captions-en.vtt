@@ -1,0 +1,35 @@
+WEBVTT
+Kind: captions
+Language: en-GB
+
+NOTE
+This video contains no speech. Its audio is a continuous instrumental music bed, so there is
+no dialogue to caption. Established by transcribing the file locally (faster-whisper
+medium.en returned no speech; with voice detection disabled it produced only non-speech
+artefacts with no-speech probabilities of 0.51, 0.86 and 0.72) and by measuring the track
+directly: continuous level throughout at a median of -11.8 dBFS with a spectral flatness of
+0.24, which is tonal rather than speech-like.
+
+Everything the video communicates, it communicates visually. The text description beneath
+the player carries that content, and the specifications it illustrates are in the table on
+this page.
+
+1
+00:00:00.000 --> 00:00:06.000
+[instrumental music begins]
+
+2
+00:00:06.000 --> 00:00:24.000
+[instrumental music continues - no speech]
+
+3
+00:00:24.000 --> 00:00:48.000
+[instrumental music continues - on-screen captions only]
+
+4
+00:00:48.000 --> 00:01:08.000
+[instrumental music continues - no speech]
+
+5
+00:01:08.000 --> 00:01:13.514
+[instrumental music ends]

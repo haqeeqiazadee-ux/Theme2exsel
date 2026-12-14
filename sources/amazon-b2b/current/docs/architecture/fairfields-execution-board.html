@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fairfields Execution Board</title>
+<style>
+  :root{--bg:#0C1319;--panel:#121B23;--line:#243240;--ink:#E8EEF4;--mut:#8FA1B0;
+  --teal:#2DD4BF;--amber:#F4B942;--red:#E5484D;--green:#3DD68C;--navy:#173F4D;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+  font:14px/1.5 "Inter","Segoe UI",system-ui,sans-serif;padding:28px 26px 60px}
+  h1{font:800 34px/1.05 "Archivo","Arial Narrow",sans-serif;letter-spacing:.5px;
+  text-transform:uppercase;margin:0}
+  .lock{float:right;border:2px solid var(--amber);color:var(--amber);
+  font:700 12px/1 var(--mono);letter-spacing:.18em;padding:7px 12px;transform:rotate(1.5deg)}
+  .meta{font:11.5px/1.7 var(--mono);color:var(--mut);border-bottom:1px solid var(--line);
+  padding:10px 0 14px;margin-bottom:18px}
+  .rules{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--red);
+  padding:12px 16px;margin-bottom:22px;font-size:12.5px;color:var(--mut)}
+  .rules b{color:var(--ink)}
+  h2{font:700 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;
+  color:var(--teal);margin:26px 0 8px}
+  h2 small{color:var(--mut);letter-spacing:0;text-transform:none;font-weight:400}
+  table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line)}
+  td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top;font-size:12.5px}
+  tr:last-child td{border-bottom:0}
+  .id{font:700 11px var(--mono);color:var(--mut);white-space:nowrap;width:44px}
+  .box{width:30px;text-align:center;font-size:15px}
+  .done .box{color:var(--green)} .done .t{color:var(--mut);text-decoration:line-through 1px solid #3a4a58}
+  .prog .box{color:var(--amber)} .gate .box{color:var(--red)}
+  .pend .box{color:#54播668;color:#546878}
+  .t b{font-weight:600}
+  .ev{font:10.5px/1.5 var(--mono);color:var(--mut);display:block;margin-top:2px;word-break:break-all}
+  .gate td.t b{color:var(--amber)}
+  .tag{font:700 9.5px var(--mono);letter-spacing:.1em;padding:1px 6px;border:1px solid var(--line);
+  color:var(--mut);margin-left:6px;white-space:nowrap}
+  .chg{margin-top:26px;border-top:1px solid var(--line);padding-top:10px;
+  font:11px/1.7 var(--mono);color:var(--mut)}
+</style></head><body>
+
+<span class="lock">LOCKED · V1.0</span>
+<h1>Fairfields Execution Board</h1>
+<div class="meta">founder-locked 2026-08-25 · repo C:\Users\PC\Projects\amazon-dropship-scoring ·
+canonical ledger E:\Downloads\Unique ASIN Ledger.xlsx (60,815 × 36 · 54.21%) ·
+contracts THEME2EXSEL_PDP_FINAL_CONTRACT + MEDIA_360_CAPTURE_HARNESS (both 111/111) ·
+board file docs\architecture\fairfields-execution-board.html</div>
+
+<div class="rules"><b>Board law.</b> Items and their order are LOCKED — additions, removals or
+reordering require a founder-approved entry in the change log and a version bump.
+An item may be checked <b>only</b> with a named on-disk evidence artifact (receipt / harness JSON /
+commit / backup path) recorded beside it with a UTC stamp. No evidence → no check. Work proceeds
+strictly top-to-bottom <b>within each track</b>; tracks run in parallel. <span style="color:var(--red)">◆</span> = founder gate — nothing below it in that track moves until the gate clears.
+☑ done · ◐ in progress · ◆ founder gate · ☐ pending.</div>
+
+<h2>Track F — Foundation <small>(completed this session — evidence on disk)</small></h2>
+<table>
+<tr class="done"><td class="box">☑</td><td class="id">F1</td><td class="t"><b>36-element ledger built & filled 17.85→54.21%</b>
+<span class="ev">unique_asin_ledger_tab_receipt.json · 2026-08-25</span></td></tr>
+<tr class="done"><td class="box">☑</td><td class="id">F2</td><td class="t"><b>Media archive mirrored to Drive — 351,827 files / 149.2 GB, 0 unaccounted</b>
+<span class="ev">drive_mirror_receipt.json · folder 1SpTviAWlk9wzRpFMget5uD4fgg6sY_VT</span></td></tr>
+<tr class="done"><td class="box">☑</td><td class="id">F3</td><td class="t"><b>Amazon HLS cracked → real MP4 pipeline; WP video upload working</b>
+<span class="ev">crack_hls_videos.py · wp_video_urls.json · auth itsprime.seemab</span></td></tr>
+<tr class="done"><td class="box">☑</td><td class="id">F4</td><td class="t"><b>Two live replica pilots (Jabra 190758 · HP301 193849, videos playing, 0px overflow)</b>
+<span class="ev">amazon_replica_receipt.json · live_product_backups/</span></td></tr>
+<tr class="done"><td class="box">☑</td><td class="id">F5</td><td class="t"><b>Both execution contracts validated 111/111 + roadmap in Drive</b>
+<span class="ev">qa/prompt-validation/2026-08-25/ · THEME_COMPLETION_ROADMAP</span></td></tr>
+</table>
+
+<h2>Track A — Data integrity & writeback <small>(M0→M1→M3)</small></h2>
+<table>
+<tr class="pend"><td class="box">☐</td><td class="id">A1</td><td class="t"><b>ff_specs shape census</b> across live catalogue (read-only; regression vs never-fixed vs 976 July set)<span class="tag">S</span></td></tr>
+<tr class="pend"><td class="box">☐</td><td class="id">A2</td><td class="t"><b>One canonical spec normalizer</b>; others become wrappers<span class="tag">S–M</span></td></tr>
+<tr class="gate"><td class="box">◆</td><td class="id">A3</td><td class="t"><b>FOUNDER GATE — approve scoped live repair</b> (count from A1)</td></tr>
+<tr class="pend"><td class="box">☐</td><td class="id">A4</td><td class="t"><b>Bulk repair + litespeed-purge + rendered readback</b>; Codex QA<span class="tag">M</span></td></tr>
+<tr class="pend"><td class="box">☐</td><td class="id">A5</td><td class="t"><b>Meta v2 writeback — rich-48 + video-131</b> (keys per B-gate d: ff_bundles/ff_docs)<span class="tag">S</span></td></tr>
+<tr class="pend"><td class="box">☐</td><td class="id">A6</td><td class="t"><b>Wave A: all 2,993 ASIN-SKU live products</b>, band order, batch receipts<span class="tag">M</span></td></tr>
+<tr class="pend"><td class="box">☐</td><td class="id">A7</td><td class="t"><b>Wave B: EAN-join expansion</b> to non-ASIN-SKU live products<span class="tag">M</span></td></tr>
+<tr class="gate"><td class="box">◆</td><td class="id">A8</td><td class="t"><b>FOUNDER GATE — Wave C store expansion</b> (54,172 batch-ready rows) — optional</td></tr>
+</table>
+
+<h2>Track B — theme2exsel PDP <small>(OmniForge

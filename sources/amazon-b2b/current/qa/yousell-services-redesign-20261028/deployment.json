@@ -1,0 +1,668 @@
+{
+  "utc": "20261028T113924Z",
+  "server_backup": "ys_services_20261028T113924Z",
+  "previous_theme": "reliable",
+  "result": "Success: Purged all caches successfully.\nSuccess: Purged all caches successfully.\nSuccess: Purged all caches successfully.\n{\"theme\":\"theme2exsel-services\",\"parent\":\"theme2exsel\",\"pages\":6,\"products\":15,\"gates_preserved\":true}",
+  "files": [
+    {
+      "path": "theme2exsel/404.php",
+      "sha256": "88acea2cb3ac94a2ab0d0787a3e850bd53d0b2239595e733e3e77e26de10bf3f"
+    },
+    {
+      "path": "theme2exsel/archive-product.php",
+      "sha256": "a65d28879e8eebee7599f3bdf51cb1723c1335d5707c2640d2778a8ef31cc698"
+    },
+    {
+      "path": "theme2exsel/assets/css/critical.min.css",
+      "sha256": "7bca93a0c8d9c04b4b7881b638ca32a2fcaba531147104d3f98c40e6601113ed"
+    },
+    {
+      "path": "theme2exsel/assets/css/editor.css",
+      "sha256": "9441962dc3f947e0339a915696cbb12547d450d78fb7ce831249db06c1694341"
+    },
+    {
+      "path": "theme2exsel/assets/css/src/theme-extra.css",
+      "sha256": "63e8f66cc8319c07a1d4498942b05882756d36c3320444ed9760e244d4c45e3c"
+    },
+    {
+      "path": "theme2exsel/assets/css/theme.css",
+      "sha256": "0463a280399970fe175cf1c2ba04860ee3a8324194c8c46d07309ef922e2b5e7"
+    },
+    {
+      "path": "theme2exsel/assets/css/theme.min.css",
+      "sha256": "f8b061de436a8f712c185450d8ebd63cd8907c936c4b7cc2d8309dc43443ba40"
+    },
+    {
+      "path": "theme2exsel/assets/fonts/mulish-400.woff2",
+      "sha256": "c285686f65d8f3f14852671a5e5a486ef7f12db6b1ab3ef8237161a1345df732"
+    },
+    {
+      "path": "theme2exsel/assets/fonts/mulish-800.woff2",
+      "sha256": "f8cc14fa711e427eaa392d192c3c2d2d0352fb24289ec94cd47655d940168c26"
+    },
+    {
+      "path": "theme2exsel/assets/img/exsel-site-icon.png",
+      "sha256": "b4192baa2465407f6cd73ac7b02bc123ba3efe76772f1c033808c30dc36ec5a9"
+    },
+    {
+      "path": "theme2exsel/assets/js/theme.js",
+      "sha256": "5abc48ed3be0f6d38abeb32325f1793a34ae08f5796ac2f949ff7f891560f5a9"
+    },
+    {
+      "path": "theme2exsel/assets/js/theme.min.js",
+      "sha256": "3fdd04dea6e8117364df77a4a7ceb2cbdecd9f5a7b3fa445cfeb066b5f3c5bb8"
+    },
+    {
+      "path": "theme2exsel/comments.php",
+      "sha256": "78e09a8ca9743583ed58d07d4c97a605d47d2dd0a576bed5ab5ca653e906ac0b"
+    },
+    {
+      "path": "theme2exsel/docs/content-output-map.json",
+      "sha256": "e5505f490e416bba13d970dc7cbe470235a18a9ebe14304103a452d0c98c147c"
+    },
+    {
+      "path": "theme2exsel/docs/dmcc-corpus.json",
+      "sha256": "102b61f25ae3ef2f20424b771eb0922f07985dbb94c5caca5751eb710e04cdfb"
+    },
+    {
+      "path": "theme2exsel/docs/locale-content.json",
+      "sha256": "6d3e5a096fb29ec803c0d439a1257c1f3aaa974bc5462b0bbb78991ec15444c0"
+    },
+    {
+      "path": "theme2exsel/docs/locale-registry.json",
+      "sha256": "c23ea61356835898eb0267e98ca268e87cd7682bd9c63c5e2f6bc3a0d28400af"
+    },
+    {
+      "path": "theme2exsel/footer.php",
+      "sha256": "c8fa9c54ea72dda60c8d9cc6be150d0194ec4e28669223a271512d71359617c4"
+    },
+    {
+      "path": "theme2exsel/front-page.php",
+      "sha256": "a798daa0fc4c77ecf1254e47823c3a5fe97e2d6285cf65c0706968f82d16a01c"
+    },
+    {
+      "path": "theme2exsel/functions.php",
+      "sha256": "0dc692b8fd9853c0dfdc3e85ac65c04d9f715e0dbc11486964dc7d2a47cd3456"
+    },
+    {
+      "path": "theme2exsel/header.php",
+      "sha256": "0350139b889933abc9fc15d0aea1346cde7f2f63d4446c81c6eebc73da6c8438"
+    },
+    {
+      "path": "theme2exsel/inc/assistant.php",
+      "sha256": "9e32e28133f6218fc8de608c0157f0bf46e5692ec5aa2f6591384d744b2a94d8"
+    },
+    {
+      "path": "theme2exsel/inc/catalogue-data.php",
+      "sha256": "69ac6de442d83c0c27f8ea0b464a21289463069992bb8ee6a462f332625b8a1a"
+    },
+    {
+      "path": "theme2exsel/inc/checkout-fields.php",
+      "sha256": "fe347255b5e117014ee562110092db1edf65e2574b3baf9a25c439a65838cf34"
+    },
+    {
+      "path": "theme2exsel/inc/customizer.php",
+      "sha256": "0c5e145d6883aecfdcebdcd0b383f314d9f415acc26af000ecfd9782ebe63219"
+    },
+    {
+      "path": "theme2exsel/inc/dmcc-gate.php",
+      "sha256": "aa5c451730522db0b248b2e1c2d3b2f339d4b90c5408db0703103f2d0453d79d"
+    },
+    {
+      "path": "theme2exsel/inc/dmcc-tests.php",
+      "sha256": "722bf3ff4526a3975d3ad57b54e6abaa77af6e704366dd200e79009d9747ab11"
+    },
+    {
+      "path": "theme2exsel/inc/dmcc.php",
+      "sha256": "13bba6d3f1b31df48b537acfdfec687540cd0ab34d28f6aa36f85d1820167c56"
+    },
+    {
+      "path": "theme2exsel/inc/enqueue.php",
+      "sha256": "e207b55a299057e5d80eb641945338631f999f0ac13fdb543d00124e758aadc6"
+    },
+    {
+      "path": "theme2exsel/inc/home.php",
+      "sha256": "e88c69fa20331adcd81f47c1abb0441a25433f68da15092d4aa8b4dc78f6905e"
+    },
+    {
+      "path": "theme2exsel/inc/legal-review-notices.php",
+      "sha256": "a82e5a476556ac4f127a0126f7b8e8faf527d7948cf39e3eac5f63ae0375d115"
+    },
+    {
+      "path": "theme2exsel/inc/locale-content.php",
+      "sha256": "5728a4bbc3eefc53cdd782181ad44d40020dcb1afc056fbb18d43bd0515b5166"
+    },
+    {
+      "path": "theme2exsel/inc/locale-home.php",
+      "sha256": "7270f12039f35c18b816280307be7fa96e7b5884fc7254a1284bc72941e79af2"
+    },
+    {
+      "path": "theme2exsel/inc/locale-registry.php",
+      "sha256": "cc66e192cc51e25e5cd0931c3520538ad070777b5bfebb93c4939dffc82d892f"
+    },
+    {
+      "path": "theme2exsel/inc/payment-presentation.php",
+      "sha256": "fdcca1f88ff36330e0959cb626e9f2f01d254e3ab6eda99d4c096cf0de1155a5"
+    },
+    {
+      "path": "theme2exsel/inc/price-presentation.php",
+      "sha256": "f2a475146c7b2f445c515719040ce75d72907f99ea519e29a80f87c5ff6a4721"
+    },
+    {
+      "path": "theme2exsel/inc/product.php",
+      "sha256": "78cd2b0131ab56bdd2760b7705b59fa9aaacb71f31d47786fc68b03cf9f106e0"
+    },
+    {
+      "path": "theme2exsel/inc/quote.php",
+      "sha256": "945f9a9dbc46666e42f6975a4bd702f72e04f1ad8c5be1b8e6fe477f2ebf742c"
+    },
+    {
+      "path": "theme2exsel/inc/seo.php",
+      "sha256": "55dc62d9e103f915640221b6790d39e114b492a4477e5636cb6fc5a3cc1a74aa"
+    },
+    {
+      "path": "theme2exsel/inc/setup.php",
+      "sha256": "89cc8c51d813bd96c0d9b27e1a2256782f256182d4ff16df0c65e100eaf95704"
+    },
+    {
+      "path": "theme2exsel/inc/template-tags.php",
+      "sha256": "beb111a3befe81a35bd6dbf3576bfef1d0a2a3abe0816948eda251a16b4a97ad"
+    },
+    {
+      "path": "theme2exsel/index.php",
+      "sha256": "7dc72587652abfd428a31b3af5e658c3e6493159ce16d87c7ddd2d8fb4630cc5"
+    },
+    {
+      "path": "theme2exsel/languages/bg_BG.l10n.php",
+      "sha256": "3ec2e8ae185b98a27c54863abb366ea78fbb0e2ec70b58d2e95772dc75567d7f"
+    },
+    {
+      "path": "theme2exsel/languages/bg_BG.mo",
+      "sha256": "9da1278aa732346cb9d3391919b9bc1853e74f21819867b4a3d0596153f0420e"
+    },
+    {
+      "path": "theme2exsel/languages/bg_BG.po",
+      "sha256": "91048295785041e8854f02ee2d8b4b10571664edf86a90c73e31e33fd26eefab"
+    },
+    {
+      "path": "theme2exsel/languages/cs_CZ.l10n.php",
+      "sha256": "4b3290e3be64ffdd19bfc02d8c7c9f81434596b6d75f9cb335bd15ccb7b4d8c8"
+    },
+    {
+      "path": "theme2exsel/languages/cs_CZ.mo",
+      "sha256": "fc22486ea60ce0624b301f1e19bc511bb7b9363056efa7c0646f8186a54f64d1"
+    },
+    {
+      "path": "theme2exsel/languages/cs_CZ.po",
+      "sha256": "e0716d0982ba57fa387701a7b3571bdea5ebe3b3d9be5e05d4d93ee794f5cae6"
+    },
+    {
+      "path": "theme2exsel/languages/da_DK.l10n.php",
+      "sha256": "892187a34fceed519aca6b636c0163a4af71df514b4c4426ad2d8056ad4e04af"
+    },
+    {
+      "path": "theme2exsel/languages/da_DK.mo",
+      "sha256": "854484928efdb48a50554cc8f4b161cd5466acdfd03ad7b73ba8b7cdb9e5ca97"
+    },
+    {
+      "path": "theme2exsel/languages/da_DK.po",
+      "sha256": "72372ddd4ef992dfdfaaf8f56d923e2d817120f294ef223ee97286d598fd68c9"
+    },
+    {
+      "path": "theme2exsel/languages/de_AT.l10n.php",
+      "sha256": "c37f2117c40338018557f312749c4eb04099be2d705a0c954d00f4527d4f969c"
+    },
+    {
+      "path": "theme2exsel/languages/de_AT.mo",
+      "sha256": "1a3d4b6158e06b35d906dba0af459d9b9e373e674503eac345360792f860d5b5"
+    },
+    {
+      "path": "theme2exsel/languages/de_AT.po",
+      "sha256": "bb1e83b2c1ad26e9bbf2b5301bb1c83359387c2151241ad2d8c838eb18fa9d48"
+    },
+    {
+      "path": "theme2exsel/languages/de_CH.l10n.php",
+      "sha256": "4ff795c16d39b31983921cf4bb5f30bdd9b3f34a6190b3ab15d951dc6938dc7f"
+    },
+    {
+      "path": "theme2exsel/languages/de_CH.mo",
+      "sha256": "a652038000cb5d249402ed216ff05570071c515df4f2ee76dbe318c92e2a8366"
+    },
+    {
+      "path": "theme2exsel/languages/de_CH.po",
+      "sha256": "7c441f6fa126b435da6a0500859b4e22b5871b6047442dba42eebec1fdfdff5b"
+    },
+    {
+      "path": "theme2exsel/languages/de_DE.l10n.php",
+      "sha256": "76c8fb6b0bf85ffb71836b8dd123fa1babaed38d9dbd4f92fbda814e4a1eec24"
+    },
+    {
+      "path": "theme2exsel/languages/de_DE.mo",
+      "sha256": "303126f9915ccc1f9b55d14c2ed680630f82e6fcb71567cd4580366a022855e9"
+    },
+    {
+      "path": "theme2exsel/languages/de_DE.po",
+      "sha256": "8c701f50a3607c57b34b913a4bfcc297cad96c815dce5db8f73c4d044e78d8e4"
+    },
+    {
+      "path": "theme2exsel/languages/el.l10n.php",
+      "sha256": "4f3873a7295c5ae36d877a2deebae6101a7e88c6a57c5413933aed58036731e7"
+    },
+    {
+      "path": "theme2exsel/languages/el.mo",
+      "sha256": "616b95e36f5302ca69459e2674a66e8f181d3cd3ecc0742deeb29ebd5d46e615"
+    },
+    {
+      "path": "theme2exsel/languages/el.po",
+      "sha256": "253d288746f2e4adaa40107e28d62c9816176b5ae18e6032421d73b25937b6cd"
+    },
+    {
+      "path": "theme2exsel/languages/en_IE.l10n.php",
+      "sha256": "3123032254fd415192917452ec4a315b80cad583e544bcc26b16527e31b56865"
+    },
+    {
+      "path": "theme2exsel/languages/en_IE.mo",
+      "sha256": "062086509b0994ad13d3ebff7e3ba58ec19cf11856e58f898e2eb31ebfbe4d94"
+    },
+    {
+      "path": "theme2exsel/languages/en_IE.po",
+      "sha256": "599a1783b88013c9498f916fb5adc3f3f300772d4e041f8847bec3d7382b46fc"
+    },
+    {
+      "path": "theme2exsel/languages/es_ES.l10n.php",
+      "sha256": "f95707012d30adacc8a86455dc91113cb2f46593de81d475da00b33c0c1f7199"
+    },
+    {
+      "path": "theme2exsel/languages/es_ES.mo",
+      "sha256": "2e235f2d76ed9d72faac14f21eb4c6252ecf43c4a94c7fa6ab70516134978dd8"
+    },
+    {
+      "path": "theme2exsel/languages/es_ES.po",
+      "sha256": "c500199fb256e942788da9041d7d08aef411c79b337694ddff22b222fcc092f9"
+    },
+    {
+      "path": "theme2exsel/languages/et.l10n.php",
+      "sha256": "abb0a4b49e57be4ae5ee3b984c5e6cb264dba4a5bdb66e9bdc4ddd70896e2140"
+    },
+    {
+      "path": "theme2exsel/languages/et.mo",
+      "sha256": "41641f841ffdc6d61b947a19028fc605e6d8dc0e18a887e2bbca3f13fe8e110d"
+    },
+    {
+      "path": "theme2exsel/languages/et.po",
+      "sha256": "66718edd9e312249223fadc204b791fee746dbc2aa219ee43c6e598b14cdbae8"
+    },
+    {
+      "path": "theme2exsel/languages/fi.l10n.php",
+      "sha256": "8ae36dfd9f1f8636d5a7c9ffef6fed0246f7dfc2bfa443574779e8c92ff2799a"
+    },
+    {
+      "path": "theme2exsel/languages/fi.mo",
+      "sha256": "40a57c1f3ded6355972de0b5e567ae5330ad3170c37fca1374a753655bf35049"
+    },
+    {
+      "path": "theme2exsel/languages/fi.po",
+      "sha256": "d40c6ff9a1fcc35e4fa800de26b6a0a545cbed93196fbc831d17a86d8b31ee63"
+    },
+    {
+      "path": "theme2exsel/languages/fr_BE.l10n.php",
+      "sha256": "75712bcea1f9b038fdb03e347945878394fee3c79994d2d518cdbc5496ec1e08"
+    },
+    {
+      "path": "theme2exsel/languages/fr_BE.mo",
+      "sha256": "721c2deddc35c7490176fda9d8cc031f8484fd1cf7fcc5ff4870ca150f212079"
+    },
+    {
+      "path": "theme2exsel/languages/fr_BE.po",
+      "sha256": "25c6d5f249b578bed284f1617052f6ae0b8a0b0dd3f9076cd44cb96aac3b1b6d"
+    },
+    {
+      "path": "theme2exsel/languages/fr_FR.l10n.php",
+      "sha256": "661c76f0bf66fb31fe72d5a515105c5fe49f6f5a47b2b72ac2f64e2786d68c82"
+    },
+    {
+      "path": "theme2exsel/languages/fr_FR.mo",
+      "sha256": "dc9cd987e15e33065830a3c28ed41529b52a997c6268ec40481fdaed6894c31a"
+    },
+    {
+      "path": "theme2exsel/languages/fr_FR.po",
+      "sha256": "21e6cabc19cafb15b9bd34b70f744c81d2492d7b398f7dd942b4809b60eaf1a3"
+    },
+    {
+      "path": "theme2exsel/languages/ga.l10n.php",
+      "sha256": "8c89c2d1a09fbf6c4805001f918050bdbc457665f2246cc00a7628eaefc426bd"
+    },
+    {
+      "path": "theme2exsel/languages/ga.mo",
+      "sha256": "3ccef3e7d77ebc599f8441fa186e02c985df063979263584f801ebac80684df6"
+    },
+    {
+      "path": "theme2exsel/languages/ga.po",
+      "sha256": "01357c8d0a36c81da10906944a62a3922baf0b0ac445f99a7077b00b4e46c4fb"
+    },
+    {
+      "path": "theme2exsel/languages/hr.l10n.php",
+      "sha256": "a24f6e41665bcbfc9a8ae488f245a76d34bc541ffc7be3ff88da2655c07ebc84"
+    },
+    {
+      "path": "theme2exsel/languages/hr.mo",
+      "sha256": "cd25f3059d2fea251a86201eab756e7db26002f7c355f5eec7c83ec79b399462"
+    },
+    {
+      "path": "theme2exsel/languages/hr.po",
+      "sha256": "ed628e4b6227aa59a08e6cbfe237a7c9a88bb1b46873238327b745ea3979dbd8"
+    },
+    {
+      "path": "theme2exsel/languages/hu_HU.l10n.php",
+      "sha256": "43bfc0264852fc1744291254713ad45885212c812ca69a0a1024375b2cb2d9e2"
+    },
+    {
+      "path": "theme2exsel/languages/hu_HU.mo",
+      "sha256": "c31583d74d883ce52979ee9dddf32b847c24346ae80e8745d6cffae400e4c782"
+    },
+    {
+      "path": "theme2exsel/languages/hu_HU.po",
+      "sha256": "01b40f66fa776dc5775b7f678ca6ca2a32ca6d67e6ebc1e83277e532b8c66841"
+    },
+    {
+      "path": "theme2exsel/languages/it_IT.l10n.php",
+      "sha256": "5380006023b4d9e5bb3c1a9feee2e386cbf2a816bc5432dfa446d8f53752dd04"
+    },
+    {
+      "path": "theme2exsel/languages/it_IT.mo",
+      "sha256": "6be43be146e82564c5bb1a8929994db1b748bd1870ba20fdd866571d7ce764bb"
+    },
+    {
+      "path": "theme2exsel/languages/it_IT.po",
+      "sha256": "b20623548704dd0b65bff05294b49f6a954456159516300a1bb1f0cbed9d4455"
+    },
+    {
+      "path": "theme2exsel/languages/lt_LT.l10n.php",
+      "sha256": "6b462c12233952e421c29c2122f74ba3fefd0402c3b9337cd49eb5eab7c8abbc"
+    },
+    {
+      "path": "theme2exsel/languages/lt_LT.mo",
+      "sha256": "4a6e7cba5d9972884f41eb3468407a4735989986fb38a1c384c15c80e85f0da5"
+    },
+    {
+      "path": "theme2exsel/languages/lt_LT.po",
+      "sha256": "695aefe2f39129f3a4a57b77a996c47dcd0e81d748093e6b521d988d882f22b8"
+    },
+    {
+      "path": "theme2exsel/languages/lv.l10n.php",
+      "sha256": "09bfdbf0bcc16bdda55070612f6fe629b539350d3699189cdbca5dfe0b3defc1"
+    },
+    {
+      "path": "theme2exsel/languages/lv.mo",
+      "sha256": "180aefa0c5306ccb682c39649a80718dda02b05364d1d5b705b715fb491c2443"
+    },
+    {
+      "path": "theme2exsel/languages/lv.po",
+      "sha256": "2c3f91657da6242ddeba509f95087fbbc53d278b88739dbb4ee4675548e9dc86"
+    },
+    {
+      "path": "theme2exsel/languages/mt_MT.l10n.php",
+      "sha256": "e1cc0024a780b341b3c4e64ebe009cf6a6d7cee166887852fe293db13662ec51"
+    },
+    {
+      "path": "theme2exsel/languages/mt_MT.mo",
+      "sha256": "ec8746927757d6a22ff14ffa962b8f159434b4b83262792ecf1f539ccb7e99af"
+    },
+    {
+      "path": "theme2exsel/languages/mt_MT.po",
+      "sha256": "c9683799d22ab12d2b64f00888cb93512a54a215d9cd3bba3007fd85f922201d"
+    },
+    {
+      "path": "theme2exsel/languages/nb_NO.l10n.php",
+      "sha256": "6a327482cd721cdd225875dcb4db1725668ac07784a3e5d85e3ba63cdf1eca2d"
+    },
+    {
+      "path": "theme2exsel/languages/nb_NO.mo",
+      "sha256": "f82088b992b516d1017f0654286071156d83707e0099423932f66ddce4f45eab"
+    },
+    {
+      "path": "theme2exsel/languages/nb_NO.po",
+      "sha256": "5eb79f25e014cf7849d326ba8078fd2c719dff3cd4b3fbc8ab916e56d645c1a8"
+    },
+    {
+      "path": "theme2exsel/languages/nl_BE.l10n.php",
+      "sha256": "a2054cec1af85b369d5ae01446b5bb0f9ff28f83ed061dc094dfe281b54c8040"
+    },
+    {
+      "path": "theme2exsel/languages/nl_BE.mo",
+      "sha256": "7ba6289f40f9fb31bdfd72fd796891e29ba1f33d2be6bcb5049c88ce1343c462"
+    },
+    {
+      "path": "theme2exsel/languages/nl_BE.po",
+      "sha256": "5be2bfb769cc54c05b8eea2a24f9a76db7b2606e7f34f88827ddf014728ff0fe"
+    },
+    {
+      "path": "theme2exsel/languages/nl_NL.l10n.php",
+      "sha256": "f640a736f02b4195b4ee0c9f79610b7c94c80c74a3213b132bef8379113eac52"
+    },
+    {
+      "path": "theme2exsel/languages/nl_NL.mo",
+      "sha256": "678a1ff12e15fdd8cb38dac83d1a43c0713d05eda6d4079df8969a24b9fab482"
+    },
+    {
+      "path": "theme2exsel/languages/nl_NL.po",
+      "sha256": "26883a9849cab84f9f83313709326ee37c524d992e4bf522e7de12cda34a5210"
+    },
+    {
+      "path": "theme2exsel/languages/pl_PL.l10n.php",
+      "sha256": "f04635ffc3525718c7166d699dddb6f1b64f7958491e5182b509322ae32e7218"
+    },
+    {
+      "path": "theme2exsel/languages/pl_PL.mo",
+      "sha256": "61b6e7b475fe5d6a3829ee81f27a808b113e13384a0449bb17c68588e312e839"
+    },
+    {
+      "path": "theme2exsel/languages/pl_PL.po",
+      "sha256": "008e09138bfc18e7f774ac55e6e3eccd7a7f0517b0b26573d8e7ab6ae33fe0bf"
+    },
+    {
+      "path": "theme2exsel/languages/pt_PT.l10n.php",
+      "sha256": "614d65c60b447b18dfe59b49939acba28861cd325b3c3bc756abb337a69058e1"
+    },
+    {
+      "path": "theme2exsel/languages/pt_PT.mo",
+      "sha256": "4b1e7daf3a7cba8925d6a839a8c8ac8a0a515cc63f058799c50fdf80e4fba398"
+    },
+    {
+      "path": "theme2exsel/languages/pt_PT.po",
+      "sha256": "f090679ce672ed5101eade99fd5156405977c7eed3384d8cfcbba74a25119814"
+    },
+    {
+      "path": "theme2exsel/languages/ro_RO.l10n.php",
+      "sha256": "a9e68431b595c8c0c69e15a4d60785cafaf84b878c73bdb2fdd2fc98f0d71ef9"
+    },
+    {
+      "path": "theme2exsel/languages/ro_RO.mo",
+      "sha256": "4aac7cf631d18f1f437db139f686a7c6ea4923a9290909c164d9e5742eb10687"
+    },
+    {
+      "path": "theme2exsel/languages/ro_RO.po",
+      "sha256": "522c350782dc89f134c95c3b56fa6f3eec422c64487ea4680401e916380c15f3"
+    },
+    {
+      "path": "theme2exsel/languages/sk_SK.l10n.php",
+      "sha256": "06691bc0a7bd54a4ff0664196688bee5cd84972f4687836e502b880b2cffe6e8"
+    },
+    {
+      "path": "theme2exsel/languages/sk_SK.mo",
+      "sha256": "5c76c46caccab5c75453a2c611152c113b4d27b34184897f4dbd8664af051629"
+    },
+    {
+      "path": "theme2exsel/languages/sk_SK.po",
+      "sha256": "ea411493008e027d9938a50b95193c905823000c7ef1a54f02edc561752e0c00"
+    },
+    {
+      "path": "theme2exsel/languages/sl_SI.l10n.php",
+      "sha256": "726d19cf1ecde94df4a036502cf116875957fe51f9cd07aa7bbddaa4393ae19d"
+    },
+    {
+      "path": "theme2exsel/languages/sl_SI.mo",
+      "sha256": "a346ca720b11cb89c8a3e9d871537614986ec351c2e57853082074d5f64ce276"
+    },
+    {
+      "path": "theme2exsel/languages/sl_SI.po",
+      "sha256": "f03467e57fa4af3da80bb896cd70dadca1a31a6e4ee29cab15d678e32024bf7e"
+    },
+    {
+      "path": "theme2exsel/languages/sv_SE.l10n.php",
+      "sha256": "9d7cc52a9622bdf233522da0c441db9b4172dc602415ac2292c38b0bc51730d8"
+    },
+    {
+      "path": "theme2exsel/languages/sv_SE.mo",
+      "sha256": "3de891b22bf5fd5e386eb5e6a21c9e0df756668ce10d6a4a652d89bbab6f9773"
+    },
+    {
+      "path": "theme2exsel/languages/sv_SE.po",
+      "sha256": "2edf79e2c174def2e272f5a17b07a21c33cf3577efe3f3725b6f0879bd351811"
+    },
+    {
+      "path": "theme2exsel/manifest.json",
+      "sha256": "d9422c5ad55ca408a3e35e3935dc99164598bd41a7137fe296760ca38412c5d7"
+    },
+    {
+      "path": "theme2exsel/page-account.php",
+      "sha256": "fd461baa7b8397a566292ff5aef02a8c422e7d6c69540286d5790399df394d38"
+    },
+    {
+      "path": "theme2exsel/page-cart.php",
+      "sha256": "d54076b87b1b618c90efcf723494d7f70fe39d4c9a1aaf204cae18270824f241"
+    },
+    {
+      "path": "theme2exsel/page-checkout.php",
+      "sha256": "530fac84ee6be19ab0cc4bee242450fe013fb7d98545f56d55645f8faaa8c29a"
+    },
+    {
+      "path": "theme2exsel/page-uk.php",
+      "sha256": "dc65c722523d1f5eb3870e5a8eaef8e852f44817ab972da7138d6722577514a8"
+    },
+    {
+      "path": "theme2exsel/page.php",
+      "sha256": "25f30f4d9c8fcfd2cefccb880bcd090ab84587b7cb24f01bd4abd4c855b6f1bf"
+    },
+    {
+      "path": "theme2exsel/readme.txt",
+      "sha256": "e2da2b4c279c27428de5a3b5f5d398ad1d6a3a27e924cf0e18a2f991aa4b550b"
+    },
+    {
+      "path": "theme2exsel/screenshot.png",
+      "sha256": "956368130f33909626935e34328be69b4137076d1039fd17a3c5f096a085455f"
+    },
+    {
+      "path": "theme2exsel/search.php",
+      "sha256": "161dcc62f5ffb3f02f9cce9729bbc854979408b2b2c20f8db79f5ac04d938b31"
+    },
+    {
+      "path": "theme2exsel/searchform.php",
+      "sha256": "11d42c34ab7d2067788b57d1968fe96aa25a587285d8dc61e92071d41438b0e3"
+    },
+    {
+      "path": "theme2exsel/style.css",
+      "sha256": "451ab3063e3f200b00eb97d541c175b6fa923dc6fade37a7d3170e8c8ede8465"
+    },
+    {
+      "path": "theme2exsel/taxonomy-product_cat.php",
+      "sha256": "e79795ecb85979876ef9ab2db71f519a507820414e88e4a404054c34748f1c2d"
+    },
+    {
+      "path": "theme2exsel/template-parts/product-listing.php",
+      "sha256": "00782dc67224166d76779da3378e11e45feeffd60ae1ae5ee69b5698428d38f3"
+    },
+    {
+      "path": "theme2exsel/tests/fixtures/locale_price_golden.json",
+      "sha256": "2988500b06176cddd5c3fbf85e92fd7fdfa9f5ec93091a22b0dfa67caa8b9ed6"
+    },
+    {
+      "path": "theme2exsel/tests/locale/run.php",
+      "sha256": "ed6a84b779e07066ea893a0db0cd3206b0a037f1ce10f3de4b6eb3bb9a70d3b8"
+    },
+    {
+      "path": "theme2exsel/tests/locale/stubs.php",
+      "sha256": "967afbbce5b41c83e2fe1346a25a2511a959f9eabb753bf4efc2cfddff73c9cb"
+    },
+    {
+      "path": "theme2exsel/tests/locale_cache_harness.php",
+      "sha256": "ab0d7e855ea8c07bb9228ca33088ca82547877ec256df2af2fa12714f38f917b"
+    },
+    {
+      "path": "theme2exsel/tests/localized_page_routes.php",
+      "sha256": "88f2694285d597cab5708e9e135944535206e180c36438d383f30f76e30f6566"
+    },
+    {
+      "path": "theme2exsel/tests/price_presentation_harness.php",
+      "sha256": "b0f94c0f48ec01af13cb73c4f23cb3262ad143000ac5ccf57f2d161278db72fb"
+    },
+    {
+      "path": "theme2exsel/tests/production_probe_harness.php",
+      "sha256": "ee98a1689d1cc7eb5af006eda9aab8a86f97e14e4a900d86b398e12ebe19eb39"
+    },
+    {
+      "path": "theme2exsel/tests/production_scrub_harness.php",
+      "sha256": "b56763dd6675cc2d40c657aa6cfc96fd9659dd51cc97548f0c51c64e6aa1a23d"
+    },
+    {
+      "path": "theme2exsel/woocommerce/content-product.php",
+      "sha256": "73304ba75e5b92b653af4c0752f08545ddb7fded02ad7fd29eae73b10015616d"
+    },
+    {
+      "path": "theme2exsel/woocommerce/content-single-product.php",
+      "sha256": "79912170a64ba5c3d14bae6977d44720414bb1bd789eec222e46c7f91e3b4f0c"
+    },
+    {
+      "path": "theme2exsel/woocommerce/single-product.php",
+      "sha256": "f552e0db2d0db20d5b5f9d0e72c440c194817b932c4b9e8bfb4c77494f472a25"
+    },
+    {
+      "path": "theme2exsel-services/404.php",
+      "sha256": "07a01d025f88b4361957a6835fa88349e1c342df9568e2d1e9ca2bde6e98436a"
+    },
+    {
+      "path": "theme2exsel-services/archive-product.php",
+      "sha256": "464be383fb933370afb7adcf99eb1607b70302c6b042afb811a08439cb8b4034"
+    },
+    {
+      "path": "theme2exsel-services/footer.php",
+      "sha256": "5387a103ba95d9d0498f8889d4cb7ad16338c2481087031fd15aecc8117e0f2f"
+    },
+    {
+      "path": "theme2exsel-services/front-page.php",
+      "sha256": "32970b348e4f3b5abee0674cbaadd19bd784850c5216e6eeb4d8bba35a2ea526"
+    },
+    {
+      "path": "theme2exsel-services/functions.php",
+      "sha256": "4e207589a6f1270caea36f223be1fa992abdcb48600b45745a4625e52d7736c7"
+    },
+    {
+      "path": "theme2exsel-services/header.php",
+      "sha256": "46f2e2a8690b88e5a5f7417451a5e3675f9aaa13ab6292dd3a31f268bd078108"
+    },
+    {
+      "path": "theme2exsel-services/index.php",
+      "sha256": "1f2ae723b36afd766da921b0965615f8d8fa851c797162057aecd2ef9ac42f02"
+    },
+    {
+      "path": "theme2exsel-services/page.php",
+      "sha256": "fa8fc762064d43c022438f3c396f994ac0743595363dee0a1b8f38ccdd12e542"
+    },
+    {
+      "path": "theme2exsel-services/search.php",
+      "sha256": "7943085602c83697b3c0ae1082af6c20cddc37eef4f71edd67151c573db0d7d1"
+    },
+    {
+      "path": "theme2exsel-services/single.php",
+      "sha256": "e0e5bee0074006289ad2302da85743a7b5a2443652be25e9a216ef1f5f4bf182"
+    },
+    {
+      "path": "theme2exsel-services/style.css",
+      "sha256": "9a59c3f18ed4652cb974f5ed95649aae8e413804c93de8fe9b858d95d985de66"
+    },
+    {
+      "path": "theme2exsel-services/woocommerce/single-product.php",
+      "sha256": "be4269bb37c70f60da6565686a7bdb3526dea0d0868a86eb81bb9124b75a9405"
+    }
+  ]
+}

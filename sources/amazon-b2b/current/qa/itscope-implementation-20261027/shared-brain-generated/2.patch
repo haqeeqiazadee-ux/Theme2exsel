@@ -1,0 +1,176 @@
+--- C:\Users\PC\second-brain\graph\graph.json
++++ C:\Users\PC\second-brain\graph\graph.json
+@@ -1814,6 +1814,20 @@
+       "val": 2
+     },
+     {
++      "id": "20261027-itscope-component-ties-and-staging-proof",
++      "label": "ITScope component ties and commercial staging proof",
++      "group": "lesson",
++      "project": "scraper-app",
++      "val": 3
++    },
++    {
++      "id": "20261027-itscope-evidence-storage-sequential-qa",
++      "label": "ITScope evidence persistence sequential QA",
++      "group": "lesson",
++      "project": "scraper-app",
++      "val": 2
++    },
++    {
+       "id": "20261027-itscope-fms-media360-integration-boundaries",
+       "label": "ITScope integration must preserve FMS offer grain and Media360 admission boundaries",
+       "group": "lesson",
+@@ -1821,11 +1835,60 @@
+       "val": 3
+     },
+     {
++      "id": "20261027-itscope-original-clock-sealed-replay-and-authority-locks",
++      "label": "ITScope original clocks, sealed replay and authority locks",
++      "group": "lesson",
++      "project": "global",
++      "val": 3
++    },
++    {
++      "id": "20261027-itscope-original-identity-proof-and-catalog-lock",
++      "label": "ITScope original identity proof and catalog concurrency",
++      "group": "lesson",
++      "project": "scraper-app",
++      "val": 2
++    },
++    {
++      "id": "20261027-itscope-source-lanes-raw-lineage-and-bounded-replay",
++      "label": "ITScope source lanes, raw provenance and bounded replay",
++      "group": "lesson",
++      "project": "scraper-app",
++      "val": 2
++    },
++    {
++      "id": "20261027-native-bacs-settings-verification-without-orders",
++      "label": "Native BACS settings verification without orders",
++      "group": "lesson",
++      "project": "envision-connect",
++      "val": 2
++    },
++    {
++      "id": "20261027-sequential-repairs-require-effective-negative-fixtures",
++      "label": "Sequential repairs require effective negative fixtures",
++      "group": "lesson",
++      "project": "amazon-dropship-scoring",
++      "val": 2
++    },
++    {
++      "id": "20261027-trade-price-gates-cover-store-api-and-native-nonce",
++      "label": "Trade price gates must cover Store API and native nonce clients",
++      "group": "lesson",
++      "project": "envision-connect",
++      "val": 2
++    },
++    {
+       "id": "20261027-wordpress-editor-save-and-domain-backup-preservation",
+       "label": "WordPress editor save verification and preserving hosting backups",
+       "group": "lesson",
+       "project": "global",
+       "val": 3
++    },
++    {
++      "id": "20261028-itscope-history-coverage-and-effective-regressions",
++      "label": "ITScope history coverage and effective regression controls",
++      "group": "lesson",
++      "project": "global",
++      "val": 4
+     },
+     {
+       "id": "a-codex-session-blocked-by-a-hook-is-not-dead-check-the-log-before-relaunching",
+@@ -2903,7 +2966,7 @@
+       "label": "Index",
+       "group": "index",
+       "project": "global",
+-      "val": 414
++      "val": 423
+     }
+   ],
+   "links": [
+@@ -5304,6 +5367,14 @@
+       "target": "theme2exsel"
+     },
+     {
++      "source": "20261028-itscope-history-coverage-and-effective-regressions",
++      "target": "20261027-itscope-component-ties-and-staging-proof"
++    },
++    {
++      "source": "20261028-itscope-history-coverage-and-effective-regressions",
++      "target": "20261027-itscope-original-clock-sealed-replay-and-authority-locks"
++    },
++    {
+       "source": "a-codex-session-blocked-by-a-hook-is-not-dead-check-the-log-before-relaunching",
+       "target": "amazon-b2b"
+     },
+@@ -7757,10 +7828,34 @@
+     },
+     {
+       "source": "index",
++      "target": "20261027-itscope-component-ties-and-staging-proof"
++    },
++    {
++      "source": "index",
++      "target": "20261027-itscope-evidence-storage-sequential-qa"
++    },
++    {
++      "source": "index",
++      "target": "20261028-itscope-history-coverage-and-effective-regressions"
++    },
++    {
++      "source": "index",
+       "target": "20261027-itscope-fms-media360-integration-boundaries"
+     },
+     {
+       "source": "index",
++      "target": "20261027-itscope-original-clock-sealed-replay-and-authority-locks"
++    },
++    {
++      "source": "index",
++      "target": "20261027-itscope-original-identity-proof-and-catalog-lock"
++    },
++    {
++      "source": "index",
++      "target": "20261027-itscope-source-lanes-raw-lineage-and-bounded-replay"
++    },
++    {
++      "source": "index",
+       "target": "20260909-keepa-allowance-stops-after-progress-are-clean-partials"
+     },
+     {
+@@ -7833,6 +7928,10 @@
+     },
+     {
+       "source": "index",
++      "target": "20261027-native-bacs-settings-verification-without-orders"
++    },
++    {
++      "source": "index",
+       "target": "nested-codex-exec-sessions-must-name-the-supported-model"
+     },
+     {
+@@ -8237,6 +8336,10 @@
+     },
+     {
+       "source": "index",
++      "target": "20261027-sequential-repairs-require-effective-negative-fixtures"
++    },
++    {
++      "source": "index",
+       "target": "serverless-pool-reuse-never-end-a-borrowed-pool-prepare-false-blocks-pipelining"
+     },
+     {
+@@ -8362,6 +8465,10 @@
+     {
+       "source": "index",
+       "target": "0098-tikhub-cloudflare-ua-budget-boundary"
++    },
++    {
++      "source": "index",
++      "target": "20261027-trade-price-gates-cover-store-api-and-native-nonce"
+     },
+     {
+       "source": "index",

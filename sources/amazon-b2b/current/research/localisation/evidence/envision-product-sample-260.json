@@ -1,0 +1,2093 @@
+{
+"meta": {
+"method": "Store API /wc/v3/store/v1/products per_page=10, pages 1..1170 step 45, fetched 2026-09-25",
+"n": 260,
+"no_long_description": 163,
+"pct_no_long": 62.7,
+"mean_name_w": 10.4,
+"mean_short_w": 25.0,
+"mean_long_w_nonempty": 96.9
+},
+"rows": [
+{
+"id": 82977,
+"sku": "D4ES04-4G",
+"name_w": 6,
+"short_w": 34,
+"desc_w": 104,
+"page": 1
+},
+{
+"id": 82976,
+"sku": "DS1825+",
+"name_w": 5,
+"short_w": 22,
+"desc_w": 0,
+"page": 1
+},
+{
+"id": 82975,
+"sku": "BC800Z",
+"name_w": 4,
+"short_w": 16,
+"desc_w": 0,
+"page": 1
+},
+{
+"id": 82974,
+"sku": "HAT5310-20T",
+"name_w": 6,
+"short_w": 33,
+"desc_w": 97,
+"page": 1
+},
+{
+"id": 82973,
+"sku": "F4-3200C16D-32GIS",
+"name_w": 10,
+"short_w": 30,
+"desc_w": 0,
+"page": 1
+},
+{
+"id": 82972,
+"sku": "MTC8C1084S1SC48BA1",
+"name_w": 7,
+"short_w": 21,
+"desc_w": 0,
+"page": 1
+},
+{
+"id": 82971,
+"sku": "2305000-R",
+"name_w": 4,
+"short_w": 32,
+"desc_w": 96,
+"page": 1
+},
+{
+"id": 82970,
+"sku": "27G610A-B.AEUQ",
+"name_w": 5,
+"short_w": 31,
+"desc_w": 93,
+"page": 1
+},
+{
+"id": 82969,
+"sku": "TS-464EU-8G",
+"name_w": 4,
+"short_w": 30,
+"desc_w": 92,
+"page": 1
+},
+{
+"id": 82968,
+"sku": "BG035",
+"name_w": 9,
+"short_w": 29,
+"desc_w": 91,
+"page": 1
+},
+{
+"id": 82031,
+"sku": "DELL-CG7325L",
+"name_w": 3,
+"short_w": 29,
+"desc_w": 91,
+"page": 46
+},
+{
+"id": 82030,
+"sku": "B230V_DNI",
+"name_w": 4,
+"short_w": 19,
+"desc_w": 0,
+"page": 46
+},
+{
+"id": 82029,
+"sku": "345B1C/00",
+"name_w": 11,
+"short_w": 0,
+"desc_w": 0,
+"page": 46
+},
+{
+"id": 82028,
+"sku": "MN16GSD54800-BLK",
+"name_w": 9,
+"short_w": 24,
+"desc_w": 0,
+"page": 46
+},
+{
+"id": 82027,
+"sku": "100-000000719",
+"name_w": 6,
+"short_w": 33,
+"desc_w": 98,
+"page": 46
+},
+{
+"id": 82026,
+"sku": "100-000000926",
+"name_w": 6,
+"short_w": 33,
+"desc_w": 98,
+"page": 46
+},
+{
+"id": 82025,
+"sku": "20002906",
+"name_w": 8,
+"short_w": 28,
+"desc_w": 90,
+"page": 46
+},
+{
+"id": 82024,
+"sku": "WD2003FYYS",
+"name_w": 7,
+"short_w": 34,
+"desc_w": 100,
+"page": 46
+},
+{
+"id": 82023,
+"sku": "GV-N710D3-2GL",
+"name_w": 9,
+"short_w": 25,
+"desc_w": 0,
+"page": 46
+},
+{
+"id": 82022,
+"sku": "DAP-1620/E",
+"name_w": 6,
+"short_w": 32,
+"desc_w": 94,
+"page": 46
+},
+{
+"id": 81127,
+"sku": "S26361-F3934-L511",
+"name_w": 9,
+"short_w": 36,
+"desc_w": 105,
+"page": 91
+},
+{
+"id": 81126,
+"sku": "S26361-F3934-E515",
+"name_w": 9,
+"short_w": 25,
+"desc_w": 0,
+"page": 91
+},
+{
+"id": 81125,
+"sku": "S26361-F3934-E512",
+"name_w": 10,
+"short_w": 37,
+"desc_w": 106,
+"page": 91
+},
+{
+"id": 81124,
+"sku": "S26361-F3926-L100",
+"name_w": 9,
+"short_w": 33,
+"desc_w": 99,
+"page": 91
+},
+{
+"id": 81123,
+"sku": "S26361-F3909-L716",
+"name_w": 9,
+"short_w": 36,
+"desc_w": 105,
+"page": 91
+},
+{
+"id": 81122,
+"sku": "S26361-F3843-L517",
+"name_w": 9,
+"short_w": 36,
+"desc_w": 105,
+"page": 91
+},
+{
+"id": 81121,
+"sku": "S26361-F3843-L516",
+"name_w": 9,
+"short_w": 36,
+"desc_w": 105,
+"page": 91
+},
+{
+"id": 81120,
+"sku": "S26361-F3843-L514",
+"name_w": 8,
+"short_w": 24,
+"desc_w": 0,
+"page": 91
+},
+{
+"id": 81119,
+"sku": "S26361-F3843-E516",
+"name_w": 9,
+"short_w": 36,
+"desc_w": 105,
+"page": 91
+},
+{
+"id": 81118,
+"sku": "S26361-F3816-L100",
+"name_w": 8,
+"short_w": 33,
+"desc_w": 99,
+"page": 91
+},
+{
+"id": 80220,
+"sku": "J9F47A",
+"name_w": 6,
+"short_w": 33,
+"desc_w": 99,
+"page": 136
+},
+{
+"id": 80219,
+"sku": "J9F46A",
+"name_w": 7,
+"short_w": 0,
+"desc_w": 0,
+"page": 136
+},
+{
+"id": 80218,
+"sku": "J9F44A",
+"name_w": 8,
+"short_w": 33,
+"desc_w": 99,
+"page": 136
+},
+{
+"id": 80217,
+"sku": "J9829A",
+"name_w": 9,
+"short_w": 0,
+"desc_w": 0,
+"page": 136
+},
+{
+"id": 80216,
+"sku": "J9775A",
+"name_w": 5,
+"short_w": 31,
+"desc_w": 93,
+"page": 136
+},
+{
+"id": 80215,
+"sku": "J9739A",
+"name_w": 7,
+"short_w": 32,
+"desc_w": 96,
+"page": 136
+},
+{
+"id": 80214,
+"sku": "J9737A",
+"name_w": 7,
+"short_w": 34,
+"desc_w": 98,
+"page": 136
+},
+{
+"id": 80213,
+"sku": "J9731A",
+"name_w": 5,
+"short_w": 34,
+"desc_w": 99,
+"page": 136
+},
+{
+"id": 80212,
+"sku": "J9583B",
+"name_w": 6,
+"short_w": 28,
+"desc_w": 90,
+"page": 136
+},
+{
+"id": 80211,
+"sku": "J9581A",
+"name_w": 7,
+"short_w": 34,
+"desc_w": 98,
+"page": 136
+},
+{
+"id": 79313,
+"sku": "97H9754",
+"name_w": 4,
+"short_w": 16,
+"desc_w": 0,
+"page": 181
+},
+{
+"id": 79312,
+"sku": "97H7332",
+"name_w": 6,
+"short_w": 34,
+"desc_w": 102,
+"page": 181
+},
+{
+"id": 79311,
+"sku": "96G91",
+"name_w": 7,
+"short_w": 33,
+"desc_w": 99,
+"page": 181
+},
+{
+"id": 79310,
+"sku": "960-001224",
+"name_w": 4,
+"short_w": 0,
+"desc_w": 0,
+"page": 181
+},
+{
+"id": 79309,
+"sku": "960-001194",
+"name_w": 4,
+"short_w": 0,
+"desc_w": 0,
+"page": 181
+},
+{
+"id": 79308,
+"sku": "960-001088",
+"name_w": 6,
+"short_w": 28,
+"desc_w": 90,
+"page": 181
+},
+{
+"id": 79307,
+"sku": "960-001065",
+"name_w": 4,
+"short_w": 28,
+"desc_w": 90,
+"page": 181
+},
+{
+"id": 79306,
+"sku": "960-001057",
+"name_w": 5,
+"short_w": 0,
+"desc_w": 0,
+"page": 181
+},
+{
+"id": 79275,
+"sku": "960-001034",
+"name_w": 3,
+"short_w": 29,
+"desc_w": 89,
+"page": 181
+},
+{
+"id": 79274,
+"sku": "95Y4823",
+"name_w": 8,
+"short_w": 35,
+"desc_w": 102,
+"page": 181
+},
+{
+"id": 78374,
+"sku": "77P8633",
+"name_w": 6,
+"short_w": 18,
+"desc_w": 0,
+"page": 226
+},
+{
+"id": 78373,
+"sku": "77P7504",
+"name_w": 8,
+"short_w": 22,
+"desc_w": 0,
+"page": 226
+},
+{
+"id": 78372,
+"sku": "77P6500",
+"name_w": 5,
+"short_w": 17,
+"desc_w": 0,
+"page": 226
+},
+{
+"id": 78371,
+"sku": "77P6008",
+"name_w": 7,
+"short_w": 19,
+"desc_w": 95,
+"page": 226
+},
+{
+"id": 78370,
+"sku": "77-92928",
+"name_w": 5,
+"short_w": 16,
+"desc_w": 0,
+"page": 226
+},
+{
+"id": 78369,
+"sku": "779104-001",
+"name_w": 4,
+"short_w": 17,
+"desc_w": 92,
+"page": 226
+},
+{
+"id": 78368,
+"sku": "778567-001",
+"name_w": 4,
+"short_w": 17,
+"desc_w": 92,
+"page": 226
+},
+{
+"id": 78367,
+"sku": "777687-001",
+"name_w": 4,
+"short_w": 17,
+"desc_w": 92,
+"page": 226
+},
+{
+"id": 78366,
+"sku": "777454-B21",
+"name_w": 7,
+"short_w": 21,
+"desc_w": 101,
+"page": 226
+},
+{
+"id": 78365,
+"sku": "777452-B21",
+"name_w": 5,
+"short_w": 19,
+"desc_w": 96,
+"page": 226
+},
+{
+"id": 77473,
+"sku": "584777-001",
+"name_w": 8,
+"short_w": 21,
+"desc_w": 91,
+"page": 271
+},
+{
+"id": 77472,
+"sku": "583711-001",
+"name_w": 8,
+"short_w": 23,
+"desc_w": 104,
+"page": 271
+},
+{
+"id": 77471,
+"sku": "581311-001",
+"name_w": 9,
+"short_w": 24,
+"desc_w": 103,
+"page": 271
+},
+{
+"id": 77470,
+"sku": "581286-B21",
+"name_w": 7,
+"short_w": 22,
+"desc_w": 99,
+"page": 271
+},
+{
+"id": 77469,
+"sku": "580-ADHY",
+"name_w": 3,
+"short_w": 15,
+"desc_w": 91,
+"page": 271
+},
+{
+"id": 77468,
+"sku": "57Y4393",
+"name_w": 5,
+"short_w": 17,
+"desc_w": 90,
+"page": 271
+},
+{
+"id": 77467,
+"sku": "57TFT",
+"name_w": 4,
+"short_w": 17,
+"desc_w": 96,
+"page": 271
+},
+{
+"id": 77466,
+"sku": "57B3",
+"name_w": 6,
+"short_w": 18,
+"desc_w": 102,
+"page": 271
+},
+{
+"id": 77465,
+"sku": "578715-002",
+"name_w": 10,
+"short_w": 24,
+"desc_w": 92,
+"page": 271
+},
+{
+"id": 77464,
+"sku": "57-1000012",
+"name_w": 6,
+"short_w": 19,
+"desc_w": 95,
+"page": 271
+},
+{
+"id": 76568,
+"sku": "401-ABHY",
+"name_w": 7,
+"short_w": 18,
+"desc_w": 0,
+"page": 316
+},
+{
+"id": 76567,
+"sku": "400M7",
+"name_w": 6,
+"short_w": 19,
+"desc_w": 99,
+"page": 316
+},
+{
+"id": 76566,
+"sku": "400-BLBZ",
+"name_w": 7,
+"short_w": 22,
+"desc_w": 100,
+"page": 316
+},
+{
+"id": 76565,
+"sku": "400-BIFW",
+"name_w": 6,
+"short_w": 21,
+"desc_w": 97,
+"page": 316
+},
+{
+"id": 76564,
+"sku": "400-BDWE",
+"name_w": 7,
+"short_w": 20,
+"desc_w": 98,
+"page": 316
+},
+{
+"id": 76563,
+"sku": "400-BDQS",
+"name_w": 6,
+"short_w": 19,
+"desc_w": 98,
+"page": 316
+},
+{
+"id": 76562,
+"sku": "400-BCNV",
+"name_w": 6,
+"short_w": 19,
+"desc_w": 99,
+"page": 316
+},
+{
+"id": 76561,
+"sku": "400-BBFP",
+"name_w": 7,
+"short_w": 22,
+"desc_w": 100,
+"page": 316
+},
+{
+"id": 76558,
+"sku": "400-AXPF",
+"name_w": 6,
+"short_w": 18,
+"desc_w": 99,
+"page": 316
+},
+{
+"id": 76557,
+"sku": "400-AVNP",
+"name_w": 6,
+"short_w": 19,
+"desc_w": 99,
+"page": 316
+},
+{
+"id": 75663,
+"sku": "08K0283",
+"name_w": 6,
+"short_w": 20,
+"desc_w": 97,
+"page": 361
+},
+{
+"id": 75662,
+"sku": "08K0264",
+"name_w": 6,
+"short_w": 20,
+"desc_w": 102,
+"page": 361
+},
+{
+"id": 75661,
+"sku": "08CV8G",
+"name_w": 4,
+"short_w": 17,
+"desc_w": 92,
+"page": 361
+},
+{
+"id": 75660,
+"sku": "0878M",
+"name_w": 6,
+"short_w": 18,
+"desc_w": 0,
+"page": 361
+},
+{
+"id": 75659,
+"sku": "086DD",
+"name_w": 6,
+"short_w": 18,
+"desc_w": 99,
+"page": 361
+},
+{
+"id": 75658,
+"sku": "07N3163",
+"name_w": 5,
+"short_w": 19,
+"desc_w": 96,
+"page": 361
+},
+{
+"id": 75657,
+"sku": "071-000-518",
+"name_w": 7,
+"short_w": 23,
+"desc_w": 97,
+"page": 361
+},
+{
+"id": 75656,
+"sku": "060FPK",
+"name_w": 6,
+"short_w": 19,
+"desc_w": 97,
+"page": 361
+},
+{
+"id": 75655,
+"sku": "05R6CX",
+"name_w": 7,
+"short_w": 21,
+"desc_w": 101,
+"page": 361
+},
+{
+"id": 75654,
+"sku": "05J9P",
+"name_w": 7,
+"short_w": 21,
+"desc_w": 99,
+"page": 361
+},
+{
+"id": 74759,
+"sku": "DN-19 09-U-EC",
+"name_w": 4,
+"short_w": 20,
+"desc_w": 0,
+"page": 406
+},
+{
+"id": 74758,
+"sku": "DN-19 04U-PB",
+"name_w": 4,
+"short_w": 19,
+"desc_w": 0,
+"page": 406
+},
+{
+"id": 74757,
+"sku": "MB-MK512T/WW",
+"name_w": 6,
+"short_w": 26,
+"desc_w": 95,
+"page": 406
+},
+{
+"id": 74756,
+"sku": "KD4BGUA80-32N2200_BULK",
+"name_w": 9,
+"short_w": 24,
+"desc_w": 0,
+"page": 406
+},
+{
+"id": 74755,
+"sku": "B0DTQCWJBR",
+"name_w": 11,
+"short_w": 26,
+"desc_w": 0,
+"page": 406
+},
+{
+"id": 74754,
+"sku": "KD4AGSA80-32N2200",
+"name_w": 9,
+"short_w": 24,
+"desc_w": 0,
+"page": 406
+},
+{
+"id": 74753,
+"sku": "MX6Y3ZM/A",
+"name_w": 5,
+"short_w": 24,
+"desc_w": 92,
+"page": 406
+},
+{
+"id": 74752,
+"sku": "KD4BGSA80-32N220A",
+"name_w": 9,
+"short_w": 24,
+"desc_w": 0,
+"page": 406
+},
+{
+"id": 74751,
+"sku": "SM-X356BZGAEEE",
+"name_w": 12,
+"short_w": 29,
+"desc_w": 94,
+"page": 406
+},
+{
+"id": 74750,
+"sku": "SFYR2S/2T0",
+"name_w": 11,
+"short_w": 29,
+"desc_w": 104,
+"page": 406
+},
+{
+"id": 73822,
+"sku": "SG3428X",
+"name_w": 5,
+"short_w": 22,
+"desc_w": 93,
+"page": 451
+},
+{
+"id": 73821,
+"sku": "910-004067",
+"name_w": 6,
+"short_w": 23,
+"desc_w": 90,
+"page": 451
+},
+{
+"id": 73820,
+"sku": "939-001656",
+"name_w": 6,
+"short_w": 19,
+"desc_w": 0,
+"page": 451
+},
+{
+"id": 73819,
+"sku": "EP2-20214",
+"name_w": 10,
+"short_w": 26,
+"desc_w": 0,
+"page": 451
+},
+{
+"id": 73818,
+"sku": "SG2210MP",
+"name_w": 6,
+"short_w": 23,
+"desc_w": 97,
+"page": 451
+},
+{
+"id": 73817,
+"sku": "EP2-20146",
+"name_w": 10,
+"short_w": 26,
+"desc_w": 0,
+"page": 451
+},
+{
+"id": 73816,
+"sku": "ID11-100736",
+"name_w": 7,
+"short_w": 27,
+"desc_w": 98,
+"page": 451
+},
+{
+"id": 73815,
+"sku": "PA03770-B401",
+"name_w": 4,
+"short_w": 20,
+"desc_w": 0,
+"page": 451
+},
+{
+"id": 73814,
+"sku": "EP2-20112",
+"name_w": 15,
+"short_w": 31,
+"desc_w": 0,
+"page": 451
+},
+{
+"id": 73813,
+"sku": "100-000001481",
+"name_w": 7,
+"short_w": 22,
+"desc_w": 98,
+"page": 451
+},
+{
+"id": 72918,
+"sku": "407545",
+"name_w": 5,
+"short_w": 23,
+"desc_w": 96,
+"page": 496
+},
+{
+"id": 72917,
+"sku": "407544",
+"name_w": 5,
+"short_w": 23,
+"desc_w": 96,
+"page": 496
+},
+{
+"id": 72916,
+"sku": "407543",
+"name_w": 5,
+"short_w": 23,
+"desc_w": 96,
+"page": 496
+},
+{
+"id": 72915,
+"sku": "841926",
+"name_w": 5,
+"short_w": 23,
+"desc_w": 96,
+"page": 496
+},
+{
+"id": 72914,
+"sku": "841929",
+"name_w": 5,
+"short_w": 23,
+"desc_w": 96,
+"page": 496
+},
+{
+"id": 72913,
+"sku": "841927",
+"name_w": 5,
+"short_w": 23,
+"desc_w": 96,
+"page": 496
+},
+{
+"id": 72912,
+"sku": "841930",
+"name_w": 5,
+"short_w": 23,
+"desc_w": 96,
+"page": 496
+},
+{
+"id": 72911,
+"sku": "841928",
+"name_w": 5,
+"short_w": 23,
+"desc_w": 96,
+"page": 496
+},
+{
+"id": 72910,
+"sku": "841931",
+"name_w": 5,
+"short_w": 23,
+"desc_w": 96,
+"page": 496
+},
+{
+"id": 72909,
+"sku": "841925",
+"name_w": 5,
+"short_w": 23,
+"desc_w": 96,
+"page": 496
+},
+{
+"id": 72019,
+"sku": "1T02ZL0NL0",
+"name_w": 6,
+"short_w": 24,
+"desc_w": 0,
+"page": 541
+},
+{
+"id": 72018,
+"sku": "1T02R7ANL0",
+"name_w": 6,
+"short_w": 24,
+"desc_w": 0,
+"page": 541
+},
+{
+"id": 72017,
+"sku": "1T02R70NL0",
+"name_w": 5,
+"short_w": 23,
+"desc_w": 0,
+"page": 541
+},
+{
+"id": 72016,
+"sku": "1T02R7CNL0",
+"name_w": 6,
+"short_w": 24,
+"desc_w": 0,
+"page": 541
+},
+{
+"id": 72015,
+"sku": "1T02R9ANL0",
+"name_w": 6,
+"short_w": 24,
+"desc_w": 0,
+"page": 541
+},
+{
+"id": 72014,
+"sku": "1T02R9BNL0",
+"name_w": 6,
+"short_w": 24,
+"desc_w": 0,
+"page": 541
+},
+{
+"id": 72013,
+"sku": "1T02R90NL0",
+"name_w": 6,
+"short_w": 24,
+"desc_w": 0,
+"page": 541
+},
+{
+"id": 72012,
+"sku": "1T02R9CNL0",
+"name_w": 6,
+"short_w": 24,
+"desc_w": 0,
+"page": 541
+},
+{
+"id": 72011,
+"sku": "1T02R9ANL1",
+"name_w": 6,
+"short_w": 24,
+"desc_w": 0,
+"page": 541
+},
+{
+"id": 72010,
+"sku": "1T02R9BNL1",
+"name_w": 6,
+"short_w": 24,
+"desc_w": 0,
+"page": 541
+},
+{
+"id": 71119,
+"sku": "7833A002",
+"name_w": 5,
+"short_w": 23,
+"desc_w": 96,
+"page": 586
+},
+{
+"id": 71118,
+"sku": "0263B002",
+"name_w": 6,
+"short_w": 24,
+"desc_w": 97,
+"page": 586
+},
+{
+"id": 71117,
+"sku": "9435B002",
+"name_w": 5,
+"short_w": 23,
+"desc_w": 96,
+"page": 586
+},
+{
+"id": 71116,
+"sku": "6260B002",
+"name_w": 5,
+"short_w": 23,
+"desc_w": 96,
+"page": 586
+},
+{
+"id": 71115,
+"sku": "6264B002",
+"name_w": 5,
+"short_w": 23,
+"desc_w": 96,
+"page": 586
+},
+{
+"id": 71114,
+"sku": "6271B002",
+"name_w": 4,
+"short_w": 22,
+"desc_w": 95,
+"page": 586
+},
+{
+"id": 71113,
+"sku": "6272B002",
+"name_w": 5,
+"short_w": 23,
+"desc_w": 96,
+"page": 586
+},
+{
+"id": 71112,
+"sku": "6273B002",
+"name_w": 4,
+"short_w": 22,
+"desc_w": 95,
+"page": 586
+},
+{
+"id": 71111,
+"sku": "4368B002",
+"name_w": 5,
+"short_w": 23,
+"desc_w": 96,
+"page": 586
+},
+{
+"id": 71110,
+"sku": "3500B002",
+"name_w": 4,
+"short_w": 22,
+"desc_w": 95,
+"page": 586
+},
+{
+"id": 70218,
+"sku": "1T0C2GBNL0",
+"name_w": 6,
+"short_w": 24,
+"desc_w": 0,
+"page": 631
+},
+{
+"id": 70217,
+"sku": "1T0C2GANL0",
+"name_w": 6,
+"short_w": 24,
+"desc_w": 0,
+"page": 631
+},
+{
+"id": 70216,
+"sku": "1T0C150NL0",
+"name_w": 6,
+"short_w": 24,
+"desc_w": 0,
+"page": 631
+},
+{
+"id": 70215,
+"sku": "1T02YPANL0",
+"name_w": 6,
+"short_w": 24,
+"desc_w": 0,
+"page": 631
+},
+{
+"id": 70214,
+"sku": "1T02YMCNL0",
+"name_w": 6,
+"short_w": 24,
+"desc_w": 0,
+"page": 631
+},
+{
+"id": 70213,
+"sku": "1T02YM0NL0",
+"name_w": 6,
+"short_w": 24,
+"desc_w": 0,
+"page": 631
+},
+{
+"id": 70212,
+"sku": "1T02Y80NL0",
+"name_w": 6,
+"short_w": 19,
+"desc_w": 0,
+"page": 631
+},
+{
+"id": 70211,
+"sku": "1T02XF0NL0",
+"name_w": 6,
+"short_w": 24,
+"desc_w": 0,
+"page": 631
+},
+{
+"id": 70210,
+"sku": "1T02XDBNL0",
+"name_w": 6,
+"short_w": 24,
+"desc_w": 0,
+"page": 631
+},
+{
+"id": 70209,
+"sku": "1T02XDANL0",
+"name_w": 6,
+"short_w": 24,
+"desc_w": 0,
+"page": 631
+},
+{
+"id": 67442,
+"sku": "ST22000NM001E",
+"name_w": 5,
+"short_w": 19,
+"desc_w": 0,
+"page": 676
+},
+{
+"id": 67441,
+"sku": "ST1000LM048",
+"name_w": 12,
+"short_w": 32,
+"desc_w": 0,
+"page": 676
+},
+{
+"id": 67440,
+"sku": "C13T18124022",
+"name_w": 8,
+"short_w": 19,
+"desc_w": 0,
+"page": 676
+},
+{
+"id": 67439,
+"sku": "C13T18024012",
+"name_w": 6,
+"short_w": 17,
+"desc_w": 0,
+"page": 676
+},
+{
+"id": 67438,
+"sku": "C13T04B440",
+"name_w": 7,
+"short_w": 18,
+"desc_w": 0,
+"page": 676
+},
+{
+"id": 67429,
+"sku": "4540B019",
+"name_w": 7,
+"short_w": 18,
+"desc_w": 0,
+"page": 676
+},
+{
+"id": 67427,
+"sku": "64240001",
+"name_w": 26,
+"short_w": 36,
+"desc_w": 0,
+"page": 676
+},
+{
+"id": 67426,
+"sku": "64240089",
+"name_w": 24,
+"short_w": 34,
+"desc_w": 0,
+"page": 676
+},
+{
+"id": 67424,
+"sku": "60112",
+"name_w": 8,
+"short_w": 20,
+"desc_w": 0,
+"page": 676
+},
+{
+"id": 67422,
+"sku": "GV-N4060OC-8GL",
+"name_w": 13,
+"short_w": 25,
+"desc_w": 0,
+"page": 676
+},
+{
+"id": 65359,
+"sku": "ITB20D3250",
+"name_w": 5,
+"short_w": 16,
+"desc_w": 0,
+"page": 721
+},
+{
+"id": 65358,
+"sku": "AP8886",
+"name_w": 6,
+"short_w": 17,
+"desc_w": 0,
+"page": 721
+},
+{
+"id": 65327,
+"sku": "SMX750I",
+"name_w": 8,
+"short_w": 19,
+"desc_w": 0,
+"page": 721
+},
+{
+"id": 65326,
+"sku": "SMX3000RMHV2U",
+"name_w": 10,
+"short_w": 21,
+"desc_w": 0,
+"page": 721
+},
+{
+"id": 65325,
+"sku": "SMX3000RMHV2UNC",
+"name_w": 8,
+"short_w": 19,
+"desc_w": 0,
+"page": 721
+},
+{
+"id": 65324,
+"sku": "SMX3000HVNC",
+"name_w": 14,
+"short_w": 25,
+"desc_w": 0,
+"page": 721
+},
+{
+"id": 65323,
+"sku": "SMX3000HV",
+"name_w": 10,
+"short_w": 21,
+"desc_w": 0,
+"page": 721
+},
+{
+"id": 65322,
+"sku": "SMX2200HV",
+"name_w": 12,
+"short_w": 23,
+"desc_w": 0,
+"page": 721
+},
+{
+"id": 65321,
+"sku": "SMX1000I",
+"name_w": 12,
+"short_w": 23,
+"desc_w": 0,
+"page": 721
+},
+{
+"id": 65320,
+"sku": "AP7553",
+"name_w": 4,
+"short_w": 15,
+"desc_w": 0,
+"page": 721
+},
+{
+"id": 64426,
+"sku": "PEXHDCAP2",
+"name_w": 8,
+"short_w": 18,
+"desc_w": 0,
+"page": 766
+},
+{
+"id": 64425,
+"sku": "VS222HD4K",
+"name_w": 8,
+"short_w": 18,
+"desc_w": 0,
+"page": 766
+},
+{
+"id": 64424,
+"sku": "VS421HD4KA",
+"name_w": 4,
+"short_w": 14,
+"desc_w": 0,
+"page": 766
+},
+{
+"id": 64395,
+"sku": "14101-45",
+"name_w": 4,
+"short_w": 17,
+"desc_w": 0,
+"page": 766
+},
+{
+"id": 64394,
+"sku": "920-25-508-101",
+"name_w": 4,
+"short_w": 17,
+"desc_w": 0,
+"page": 766
+},
+{
+"id": 64393,
+"sku": "TLL-00002",
+"name_w": 5,
+"short_w": 16,
+"desc_w": 0,
+"page": 766
+},
+{
+"id": 64392,
+"sku": "GXD1E71385",
+"name_w": 6,
+"short_w": 16,
+"desc_w": 0,
+"page": 766
+},
+{
+"id": 64391,
+"sku": "GXD1C98345",
+"name_w": 7,
+"short_w": 17,
+"desc_w": 0,
+"page": 766
+},
+{
+"id": 64390,
+"sku": "MQD83ZM/A",
+"name_w": 6,
+"short_w": 17,
+"desc_w": 0,
+"page": 766
+},
+{
+"id": 64389,
+"sku": "MPNY3ZM/A",
+"name_w": 5,
+"short_w": 16,
+"desc_w": 0,
+"page": 766
+},
+{
+"id": 59275,
+"sku": "67B5GAC1UK",
+"name_w": 22,
+"short_w": 30,
+"desc_w": 0,
+"page": 811
+},
+{
+"id": 59274,
+"sku": "67A3KAC6UK",
+"name_w": 15,
+"short_w": 23,
+"desc_w": 0,
+"page": 811
+},
+{
+"id": 59273,
+"sku": "6447B004",
+"name_w": 9,
+"short_w": 21,
+"desc_w": 0,
+"page": 811
+},
+{
+"id": 59272,
+"sku": "6447B001",
+"name_w": 9,
+"short_w": 21,
+"desc_w": 0,
+"page": 811
+},
+{
+"id": 59241,
+"sku": "63DCKAT6UK",
+"name_w": 8,
+"short_w": 16,
+"desc_w": 0,
+"page": 811
+},
+{
+"id": 59240,
+"sku": "6256C008",
+"name_w": 23,
+"short_w": 33,
+"desc_w": 0,
+"page": 811
+},
+{
+"id": 59239,
+"sku": "5TW10AA#ABA",
+"name_w": 7,
+"short_w": 16,
+"desc_w": 0,
+"page": 811
+},
+{
+"id": 59238,
+"sku": "5952C021",
+"name_w": 14,
+"short_w": 22,
+"desc_w": 0,
+"page": 811
+},
+{
+"id": 59237,
+"sku": "588K9B#687",
+"name_w": 27,
+"short_w": 38,
+"desc_w": 0,
+"page": 811
+},
+{
+"id": 59236,
+"sku": "5437C004AA",
+"name_w": 22,
+"short_w": 31,
+"desc_w": 0,
+"page": 811
+},
+{
+"id": 57539,
+"sku": "606493",
+"name_w": 20,
+"short_w": 30,
+"desc_w": 0,
+"page": 856
+},
+{
+"id": 57538,
+"sku": "PG540XL-CL541XL",
+"name_w": 9,
+"short_w": 21,
+"desc_w": 0,
+"page": 856
+},
+{
+"id": 57537,
+"sku": "NX.AZ0EK.002",
+"name_w": 20,
+"short_w": 31,
+"desc_w": 0,
+"page": 856
+},
+{
+"id": 57536,
+"sku": "750016700",
+"name_w": 36,
+"short_w": 45,
+"desc_w": 0,
+"page": 856
+},
+{
+"id": 57535,
+"sku": "TS64GSSD370S",
+"name_w": 19,
+"short_w": 29,
+"desc_w": 0,
+"page": 856
+},
+{
+"id": 57534,
+"sku": "CMK192GX5M4B5200C38",
+"name_w": 16,
+"short_w": 26,
+"desc_w": 0,
+"page": 856
+},
+{
+"id": 57533,
+"sku": "LC129XLVALBP",
+"name_w": 16,
+"short_w": 34,
+"desc_w": 0,
+"page": 856
+},
+{
+"id": 57532,
+"sku": "C13T24284021",
+"name_w": 12,
+"short_w": 23,
+"desc_w": 0,
+"page": 856
+},
+{
+"id": 57531,
+"sku": "C13T03A34010",
+"name_w": 10,
+"short_w": 21,
+"desc_w": 0,
+"page": 856
+},
+{
+"id": 57530,
+"sku": "90MB14G0-M0EAY0",
+"name_w": 14,
+"short_w": 31,
+"desc_w": 0,
+"page": 856
+},
+{
+"id": 56639,
+"sku": "52GSB3100660",
+"name_w": 7,
+"short_w": 17,
+"desc_w": 0,
+"page": 901
+},
+{
+"id": 56638,
+"sku": "B550M AORUS ELITE AX",
+"name_w": 34,
+"short_w": 46,
+"desc_w": 0,
+"page": 901
+},
+{
+"id": 56637,
+"sku": "C13T27024012",
+"name_w": 12,
+"short_w": 23,
+"desc_w": 0,
+"page": 901
+},
+{
+"id": 56636,
+"sku": "PA24AC",
+"name_w": 25,
+"short_w": 35,
+"desc_w": 0,
+"page": 901
+},
+{
+"id": 56635,
+"sku": "W2193A#B19",
+"name_w": 7,
+"short_w": 18,
+"desc_w": 0,
+"page": 901
+},
+{
+"id": 56634,
+"sku": "INMSDX128G10-SEC",
+"name_w": 24,
+"short_w": 35,
+"desc_w": 0,
+"page": 901
+},
+{
+"id": 56633,
+"sku": "CN056AE",
+"name_w": 11,
+"short_w": 24,
+"desc_w": 0,
+"page": 901
+},
+{
+"id": 56632,
+"sku": "242V138",
+"name_w": 9,
+"short_w": 20,
+"desc_w": 0,
+"page": 901
+},
+{
+"id": 56631,
+"sku": "9S6-3CC2CH-233",
+"name_w": 26,
+"short_w": 38,
+"desc_w": 0,
+"page": 901
+},
+{
+"id": 56630,
+"sku": "CN684EE",
+"name_w": 11,
+"short_w": 24,
+"desc_w": 0,
+"page": 901
+},
+{
+"id": 55739,
+"sku": "222A237",
+"name_w": 27,
+"short_w": 36,
+"desc_w": 0,
+"page": 946
+},
+{
+"id": 55738,
+"sku": "XP-4200",
+"name_w": 9,
+"short_w": 22,
+"desc_w": 0,
+"page": 946
+},
+{
+"id": 55737,
+"sku": "LSD1800128G-BNNNU",
+"name_w": 11,
+"short_w": 22,
+"desc_w": 0,
+"page": 946
+},
+{
+"id": 55736,
+"sku": "W126797911",
+"name_w": 26,
+"short_w": 36,
+"desc_w": 0,
+"page": 946
+},
+{
+"id": 55735,
+"sku": "F6U14AE",
+"name_w": 6,
+"short_w": 17,
+"desc_w": 0,
+"page": 946
+},
+{
+"id": 55734,
+"sku": "INSSD480GS625VSAMZ",
+"name_w": 27,
+"short_w": 37,
+"desc_w": 0,
+"page": 946
+},
+{
+"id": 55733,
+"sku": "2228C006",
+"name_w": 23,
+"short_w": 35,
+"desc_w": 0,
+"page": 946
+},
+{
+"id": 55732,
+"sku": "45416_SML",
+"name_w": 14,
+"short_w": 25,
+"desc_w": 0,
+"page": 946
+},
+{
+"id": 55731,
+"sku": "A3302011",
+"name_w": 23,
+"short_w": 32,
+"desc_w": 0,
+"page": 946
+},
+{
+"id": 55730,
+"sku": "CMG32GX4M2E3200C16",
+"name_w": 21,
+"short_w": 31,
+"desc_w": 0,
+"page": 946
+},
+{
+"id": 54839,
+"sku": "5836797",
+"name_w": 19,
+"short_w": 31,
+"desc_w": 0,
+"page": 991
+},
+{
+"id": 54838,
+"sku": "USBA2DPGB",
+"name_w": 30,
+"short_w": 41,
+"desc_w": 0,
+"page": 991
+},
+{
+"id": 54837,
+"sku": "25132",
+"name_w": 29,
+"short_w": 38,
+"desc_w": 0,
+"page": 991
+},
+{
+"id": 54836,
+"sku": "5056550000000&#8242;",
+"name_w": 30,
+"short_w": 40,
+"desc_w": 0,
+"page": 991
+},
+{
+"id": 54835,
+"sku": "P2419H",
+"name_w": 10,
+"short_w": 20,
+"desc_w": 0,
+"page": 991
+},
+{
+"id": 54834,
+"sku": "4RA88F#B19",
+"name_w": 23,
+"short_w": 34,
+"desc_w": 0,
+"page": 991
+},
+{
+"id": 54833,
+"sku": "LC121VALBP",
+"name_w": 24,
+"short_w": 35,
+"desc_w": 0,
+"page": 991
+},
+{
+"id": 54832,
+"sku": "WCH014btWH",
+"name_w": 33,
+"short_w": 44,
+"desc_w": 0,
+"page": 991
+},
+{
+"id": 54831,
+"sku": "Deco X60(2-Pack)",
+"name_w": 32,
+"short_w": 52,
+"desc_w": 0,
+"page": 991
+},
+{
+"id": 54830,
+"sku": "1T02P3BNL0",
+"name_w": 15,
+"short_w": 32,
+"desc_w": 0,
+"page": 991
+},
+{
+"id": 53939,
+"sku": "32UN650P-W",
+"name_w": 23,
+"short_w": 34,
+"desc_w": 0,
+"page": 1036
+},
+{
+"id": 53938,
+"sku": "B550M AORUS ELITE",
+"name_w": 31,
+"short_w": 42,
+"desc_w": 0,
+"page": 1036
+},
+{
+"id": 53937,
+"sku": "LA65NM170",
+"name_w": 35,
+"short_w": 46,
+"desc_w": 0,
+"page": 1036
+},
+{
+"id": 53936,
+"sku": "C13T24384011",
+"name_w": 20,
+"short_w": 31,
+"desc_w": 0,
+"page": 1036
+},
+{
+"id": 53935,
+"sku": "5835704",
+"name_w": 24,
+"short_w": 35,
+"desc_w": 0,
+"page": 1036
+},
+{
+"id": 53934,
+"sku": "DELL-P2723DE",
+"name_w": 11,
+"short_w": 22,
+"desc_w": 0,
+"page": 1036
+},
+{
+"id": 53933,
+"sku": "241E1SC/00",
+"name_w": 23,
+"short_w": 34,
+"desc_w": 0,
+"page": 1036
+},
+{
+"id": 53932,
+"sku": "C13T07154012",
+"name_w": 13,
+"short_w": 31,
+"desc_w": 0,
+"page": 1036
+},
+{
+"id": 53931,
+"sku": "4YH-00007",
+"name_w": 7,
+"short_w": 17,
+"desc_w": 0,
+"page": 1036
+},
+{
+"id": 53930,
+"sku": "4198C001",
+"name_w": 8,
+"short_w": 19,
+"desc_w": 0,
+"page": 1036
+},
+{
+"id": 53039,
+"sku": "AV10175bt2MBKV2",
+"name_w": 19,
+"short_w": 28,
+"desc_w": 0,
+"page": 1081
+},
+{
+"id": 53038,
+"sku": "SDPS11A-002T-GBANB",
+"name_w": 27,
+"short_w": 40,
+"desc_w": 0,
+"page": 1081
+},
+{
+"id": 53037,
+"sku": "C31C163292",
+"name_w": 19,
+"short_w": 30,
+"desc_w": 0,
+"page": 1081
+},
+{
+"id": 53036,
+"sku": "STKL5000400",
+"name_w": 20,
+"short_w": 31,
+"desc_w": 0,
+"page": 1081
+},
+{
+"id": 53035,
+"sku": "TL-FC311A-20",
+"name_w": 18,
+"short_w": 31,
+"desc_w": 0,
+"page": 1081
+},
+{
+"id": 53034,
+"sku": "LSL500M001T-RNBNG",
+"name_w": 31,
+"short_w": 42,
+"desc_w": 0,
+"page": 1081
+},
+{
+"id": 53033,
+"sku": "956-000007",
+"name_w": 4,
+"short_w": 14,
+"desc_w": 0,
+"page": 1081
+},
+{
+"id": 53032,
+"sku": "21Y-00004",
+"name_w": 11,
+"short_w": 21,
+"desc_w": 0,
+"page": 1081
+},
+{
+"id": 53031,
+"sku": "24728",
+"name_w": 27,
+"short_w": 36,
+"desc_w": 0,
+"page": 1081
+},
+{
+"id": 53030,
+"sku": "CF542A",
+"name_w": 10,
+"short_w": 27,
+"desc_w": 0,
+"page": 1081
+},
+{
+"id": 52139,
+"sku": "1970C004",
+"name_w": 6,
+"short_w": 17,
+"desc_w": 0,
+"page": 1126
+},
+{
+"id": 52138,
+"sku": "SDSQXCD-512G-GN6MA",
+"name_w": 30,
+"short_w": 42,
+"desc_w": 0,
+"page": 1126
+},
+{
+"id": 52137,
+"sku": "5832616",
+"name_w": 15,
+"short_w": 26,
+"desc_w": 0,
+"page": 1126
+},
+{
+"id": 52136,
+"sku": "5833859",
+"name_w": 15,
+"short_w": 26,
+"desc_w": 0,
+"page": 1126
+},
+{
+"id": 52135,
+"sku": "ST14000NE0008",
+"name_w": 19,
+"short_w": 30,
+"desc_w": 0,
+"page": 1126
+},
+{
+"id": 52134,
+"sku": "AX20 RGB TG",
+"name_w": 2,
+"short_w": 14,
+"desc_w": 0,
+"page": 1126
+},
+{
+"id": 52133,
+"sku": "Archer VX1800v",
+"name_w": 32,
+"short_w": 43,
+"desc_w": 0,
+"page": 1126
+},
+{
+"id": 52132,
+"sku": "RC21-01510200-R3M1",
+"name_w": 24,
+"short_w": 35,
+"desc_w": 0,
+"page": 1126
+},
+{
+"id": 52131,
+"sku": "2422Z15",
+"name_w": 18,
+"short_w": 29,
+"desc_w": 0,
+"page": 1126
+},
+{
+"id": 52130,
+"sku": "BU220CL",
+"name_w": 9,
+"short_w": 26,
+"desc_w": 0,
+"page": 1126
+}
+]
+}

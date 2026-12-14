@@ -1,0 +1,243 @@
+{
+  "source": "catalogue/raw/cats_all.json; Fairfields WooCommerce Store API capture 2026-09-23; URLs cross-checked with store_categories.json",
+  "departments": [
+    {
+      "name": "Computers & Accessories",
+      "slug": "computers-accessories",
+      "count": 4107
+    },
+    {
+      "name": "Beauty Products",
+      "slug": "beauty-products",
+      "count": 1415
+    },
+    {
+      "name": "Bulk Buy Deals",
+      "slug": "bulk-buy-deals",
+      "count": 1082
+    },
+    {
+      "name": "Health & Personal Care",
+      "slug": "health-personal-care",
+      "count": 231
+    },
+    {
+      "name": "Baby Products",
+      "slug": "baby-products",
+      "count": 35
+    },
+    {
+      "name": "Daily Deals",
+      "slug": "daily-deals",
+      "count": 17
+    },
+    {
+      "name": "Home & Kitchen",
+      "slug": "home-kitchen",
+      "count": 10
+    },
+    {
+      "name": "Grocery",
+      "slug": "grocery",
+      "count": 7
+    },
+    {
+      "name": "Pet Supplies",
+      "slug": "pet-supplies",
+      "count": 6
+    },
+    {
+      "name": "Hair Care",
+      "slug": "hair-care-2",
+      "count": 3
+    },
+    {
+      "name": "Automotive",
+      "slug": "automotive",
+      "count": 2
+    },
+    {
+      "name": "Bestselling Beauty Products",
+      "slug": "bestselling-beauty-products",
+      "count": 2
+    },
+    {
+      "name": "Bestselling Health & Personal Care",
+      "slug": "bestselling-health-personal-care",
+      "count": 2
+    },
+    {
+      "name": "Fashion Accessories",
+      "slug": "fashion-accessories",
+      "count": 2
+    },
+    {
+      "name": "Books",
+      "slug": "books",
+      "count": 1
+    },
+    {
+      "name": "Fragrance",
+      "slug": "fragrance",
+      "count": 1
+    }
+  ],
+  "most_stocked": [
+    {
+      "name": "Computer Components",
+      "parent": "Computers & Accessories",
+      "count": 204,
+      "path": "computers-accessories/computer-components/"
+    },
+    {
+      "name": "Memory",
+      "parent": "Computers & Accessories",
+      "count": 108,
+      "path": "computers-accessories/memory/"
+    },
+    {
+      "name": "Monitors",
+      "parent": "Computers & Accessories",
+      "count": 75,
+      "path": "computers-accessories/monitors/"
+    },
+    {
+      "name": "Cases",
+      "parent": "Computers & Accessories",
+      "count": 69,
+      "path": "computers-accessories/cases/"
+    },
+    {
+      "name": "Consumer Audio & Video Equipment",
+      "parent": "Computers & Accessories",
+      "count": 69,
+      "path": "computers-accessories/consumer-audio-video-equipment/"
+    },
+    {
+      "name": "Flat Screen",
+      "parent": "Computers & Accessories",
+      "count": 68,
+      "path": "computers-accessories/flat-screen/"
+    },
+    {
+      "name": "Data Storage",
+      "parent": "Computers & Accessories",
+      "count": 67,
+      "path": "computers-accessories/data-storage/"
+    },
+    {
+      "name": "Graphics Cards",
+      "parent": "Computers & Accessories",
+      "count": 60,
+      "path": "computers-accessories/graphics-cards/"
+    },
+    {
+      "name": "CPU Coolers",
+      "parent": "Computers & Accessories",
+      "count": 51,
+      "path": "computers-accessories/cpu-coolers/"
+    },
+    {
+      "name": "Mascaras",
+      "parent": "Beauty Products",
+      "count": 51,
+      "path": "beauty-products/mascaras/"
+    },
+    {
+      "name": "Case Fans",
+      "parent": "Computers & Accessories",
+      "count": 44,
+      "path": "computers-accessories/case-fans/"
+    },
+    {
+      "name": "Mice",
+      "parent": "Computers & Accessories",
+      "count": 41,
+      "path": "computers-accessories/mice/"
+    },
+    {
+      "name": "Headsets",
+      "parent": "Computers & Accessories",
+      "count": 32,
+      "path": "computers-accessories/headset/"
+    },
+    {
+      "name": "Keyboards",
+      "parent": "Computers & Accessories",
+      "count": 31,
+      "path": "computers-accessories/keyboard/"
+    },
+    {
+      "name": "Desktop CPU",
+      "parent": "Computers & Accessories",
+      "count": 29,
+      "path": "computers-accessories/desktop-cpu/"
+    },
+    {
+      "name": "Internal SSD Drives",
+      "parent": "Computers & Accessories",
+      "count": 28,
+      "path": "computers-accessories/internal-ssd-drives/"
+    },
+    {
+      "name": "Eau de Parfum",
+      "parent": "Beauty Products",
+      "count": 27,
+      "path": "beauty-products/eau-de-parfum-beauty-products/"
+    },
+    {
+      "name": "Inkjet Ink Cartridges",
+      "parent": "Computers & Accessories",
+      "count": 26,
+      "path": "computers-accessories/inkjet-ink-cartridges/"
+    },
+    {
+      "name": "Concealers & Correctors",
+      "parent": "Beauty Products",
+      "count": 25,
+      "path": "beauty-products/concealers-correctors/"
+    },
+    {
+      "name": "Monitor Display",
+      "parent": "",
+      "count": 24,
+      "path": "computers-accessories/tvs-monitors/monitor-display/"
+    },
+    {
+      "name": "Cable Adapter",
+      "parent": "Computer Cables",
+      "count": 23,
+      "path": "computers-accessories/computer-cables/cable-adapter/"
+    },
+    {
+      "name": "Eyeliners",
+      "parent": "Beauty Products",
+      "count": 22,
+      "path": "beauty-products/eyeliners/"
+    },
+    {
+      "name": "Corded Headsets",
+      "parent": "Computers & Accessories",
+      "count": 21,
+      "path": "computers-accessories/corded-headsets/"
+    },
+    {
+      "name": "DESKTOPS",
+      "parent": "Computers & Accessories",
+      "count": 21,
+      "path": "computers-accessories/desktops/"
+    },
+    {
+      "name": "Deep Conditioners & Treatments",
+      "parent": "Beauty Products",
+      "count": 17,
+      "path": "beauty-products/deep-conditioners-treatments/"
+    },
+    {
+      "name": "Drive Storage",
+      "parent": "Hard Drives",
+      "count": 16,
+      "path": "computers-accessories/hard-drives/drive-storage/"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# machine/account-specific config and run output (never committed)
+dynamic/dyn_config.local.json
+dynamic/runs/
+freeze_log.jsonl
+hourly_scope_frozen.json
+dynamic/return_ledger.json
+dynamic/EXECUTE_OK

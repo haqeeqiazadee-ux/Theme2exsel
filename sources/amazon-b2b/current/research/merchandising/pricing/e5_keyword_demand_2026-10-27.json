@@ -1,0 +1,1699 @@
+{
+ "http": 200,
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "task_status": "Ok.",
+ "cost_usd": 0.09,
+ "location_code": 2826,
+ "packages": {
+  "1 account set-up": [
+   {
+    "keyword": "amazon seller account setup",
+    "monthly_searches": 260,
+    "cpc_gbp_or_usd": 3.73,
+    "competition": "MEDIUM",
+    "competition_index": 54,
+    "high_top_of_page_bid": 17.52,
+    "monthly": [
+     210,
+     170,
+     260,
+     210,
+     260,
+     170,
+     320,
+     260,
+     320,
+     210,
+     260,
+     260
+    ]
+   },
+   {
+    "keyword": "set up amazon seller account",
+    "monthly_searches": 260,
+    "cpc_gbp_or_usd": 3.73,
+    "competition": "MEDIUM",
+    "competition_index": 54,
+    "high_top_of_page_bid": 17.52,
+    "monthly": [
+     210,
+     170,
+     260,
+     210,
+     260,
+     170,
+     320,
+     260,
+     320,
+     210,
+     260,
+     260
+    ]
+   },
+   {
+    "keyword": "amazon seller account setup service",
+    "monthly_searches": null,
+    "cpc_gbp_or_usd": null,
+    "competition": null,
+    "competition_index": null,
+    "high_top_of_page_bid": null,
+    "monthly": []
+   },
+   {
+    "keyword": "tiktok shop setup",
+    "monthly_searches": 90,
+    "cpc_gbp_or_usd": 9.75,
+    "competition": "MEDIUM",
+    "competition_index": 45,
+    "high_top_of_page_bid": 11.35,
+    "monthly": [
+     90,
+     70,
+     90,
+     110,
+     70,
+     90,
+     90,
+     90,
+     140,
+     70,
+     90,
+     110
+    ]
+   },
+   {
+    "keyword": "how to set up tiktok shop",
+    "monthly_searches": 320,
+    "cpc_gbp_or_usd": 6.84,
+    "competition": "MEDIUM",
+    "competition_index": 43,
+    "high_top_of_page_bid": 7.82,
+    "monthly": [
+     210,
+     260,
+     260,
+     260,
+     260,
+     260,
+     320,
+     320,
+     480,
+     320,
+     390,
+     390
+    ]
+   },
+   {
+    "keyword": "tiktok shop seller registration",
+    "monthly_searches": 10,
+    "cpc_gbp_or_usd": 2.7,
+    "competition": "LOW",
+    "competition_index": 21,
+    "high_top_of_page_bid": null,
+    "monthly": [
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10
+    ]
+   },
+   {
+    "keyword": "ebay shop setup",
+    "monthly_searches": 140,
+    "cpc_gbp_or_usd": 1.03,
+    "competition": "LOW",
+    "competition_index": 26,
+    "high_top_of_page_bid": 10.19,
+    "monthly": [
+     110,
+     90,
+     110,
+     110,
+     110,
+     140,
+     140,
+     110,
+     170,
+     110,
+     170,
+     170
+    ]
+   },
+   {
+    "keyword": "ebay business account",
+    "monthly_searches": 1900,
+    "cpc_gbp_or_usd": 13.66,
+    "competition": "LOW",
+    "competition_index": 23,
+    "high_top_of_page_bid": 18.6,
+    "monthly": [
+     1900,
+     1900,
+     1900,
+     1900,
+     1900,
+     1900,
+     1900,
+     1900,
+     2400,
+     1600,
+     2400,
+     1900
+    ]
+   }
+  ],
+  "2 wholesale set-up / ungating": [
+   {
+    "keyword": "amazon ungating",
+    "monthly_searches": 50,
+    "cpc_gbp_or_usd": 6.78,
+    "competition": "MEDIUM",
+    "competition_index": 45,
+    "high_top_of_page_bid": 2.37,
+    "monthly": [
+     20,
+     70,
+     70,
+     90,
+     30,
+     50,
+     50,
+     50,
+     70,
+     50,
+     70,
+     70
+    ]
+   },
+   {
+    "keyword": "amazon ungating service",
+    "monthly_searches": 10,
+    "cpc_gbp_or_usd": 4.52,
+    "competition": "HIGH",
+    "competition_index": 80,
+    "high_top_of_page_bid": 8.8,
+    "monthly": [
+     10,
+     20,
+     10,
+     10,
+     10,
+     20,
+     10,
+     20,
+     10,
+     20,
+     10,
+     10
+    ]
+   },
+   {
+    "keyword": "amazon wholesale",
+    "monthly_searches": 480,
+    "cpc_gbp_or_usd": 3.62,
+    "competition": "MEDIUM",
+    "competition_index": 59,
+    "high_top_of_page_bid": 6.9,
+    "monthly": [
+     480,
+     390,
+     390,
+     480,
+     480,
+     480,
+     480,
+     480,
+     590,
+     590,
+     590,
+     720
+    ]
+   },
+   {
+    "keyword": "amazon category approval",
+    "monthly_searches": 10,
+    "cpc_gbp_or_usd": null,
+    "competition": "LOW",
+    "competition_index": 0,
+    "high_top_of_page_bid": null,
+    "monthly": [
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     0,
+     10,
+     10,
+     10
+    ]
+   }
+  ],
+  "3 brand set-up": [
+   {
+    "keyword": "amazon brand registry",
+    "monthly_searches": 1600,
+    "cpc_gbp_or_usd": 9.38,
+    "competition": "LOW",
+    "competition_index": 4,
+    "high_top_of_page_bid": 9.11,
+    "monthly": [
+     1900,
+     1600,
+     1900,
+     1600,
+     1600,
+     1900,
+     1900,
+     1600,
+     1600,
+     1300,
+     1600,
+     1900
+    ]
+   },
+   {
+    "keyword": "amazon brand registry uk",
+    "monthly_searches": 390,
+    "cpc_gbp_or_usd": 10.76,
+    "competition": "LOW",
+    "competition_index": 5,
+    "high_top_of_page_bid": 10.58,
+    "monthly": [
+     390,
+     390,
+     390,
+     390,
+     390,
+     390,
+     480,
+     390,
+     390,
+     320,
+     320,
+     390
+    ]
+   },
+   {
+    "keyword": "amazon brand registry service",
+    "monthly_searches": 10,
+    "cpc_gbp_or_usd": null,
+    "competition": "LOW",
+    "competition_index": 0,
+    "high_top_of_page_bid": null,
+    "monthly": [
+     10,
+     0,
+     0,
+     0,
+     0,
+     10,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10
+    ]
+   }
+  ],
+  "4 dropship set-up": [
+   {
+    "keyword": "amazon dropshipping",
+    "monthly_searches": 1300,
+    "cpc_gbp_or_usd": 4.46,
+    "competition": "MEDIUM",
+    "competition_index": 56,
+    "high_top_of_page_bid": 4.06,
+    "monthly": [
+     880,
+     880,
+     2400,
+     1300,
+     880,
+     880,
+     1300,
+     1300,
+     1600,
+     1300,
+     1300,
+     2400
+    ]
+   },
+   {
+    "keyword": "dropshipping uk",
+    "monthly_searches": 1600,
+    "cpc_gbp_or_usd": 5.18,
+    "competition": "HIGH",
+    "competition_index": 77,
+    "high_top_of_page_bid": 5.91,
+    "monthly": [
+     1300,
+     1300,
+     1900,
+     1600,
+     1300,
+     1600,
+     1600,
+     1900,
+     2400,
+     1600,
+     1600,
+     1900
+    ]
+   },
+   {
+    "keyword": "dropshipping suppliers uk",
+    "monthly_searches": 1900,
+    "cpc_gbp_or_usd": 4.79,
+    "competition": "HIGH",
+    "competition_index": 77,
+    "high_top_of_page_bid": 5.1,
+    "monthly": [
+     1600,
+     1600,
+     2400,
+     1900,
+     1600,
+     1900,
+     1900,
+     1900,
+     2900,
+     1600,
+     1900,
+     1900
+    ]
+   },
+   {
+    "keyword": "ebay dropshipping",
+    "monthly_searches": 480,
+    "cpc_gbp_or_usd": 3.78,
+    "competition": "MEDIUM",
+    "competition_index": 66,
+    "high_top_of_page_bid": 3.94,
+    "monthly": [
+     390,
+     320,
+     720,
+     390,
+     390,
+     390,
+     480,
+     480,
+     720,
+     590,
+     480,
+     590
+    ]
+   }
+  ],
+  "5 research brief": [
+   {
+    "keyword": "amazon product research",
+    "monthly_searches": 30,
+    "cpc_gbp_or_usd": 7.25,
+    "competition": "HIGH",
+    "competition_index": 77,
+    "high_top_of_page_bid": 7.1,
+    "monthly": [
+     40,
+     20,
+     20,
+     20,
+     30,
+     50,
+     40,
+     40,
+     30,
+     30,
+     40,
+     40
+    ]
+   },
+   {
+    "keyword": "amazon product research service",
+    "monthly_searches": 10,
+    "cpc_gbp_or_usd": null,
+    "competition": null,
+    "competition_index": null,
+    "high_top_of_page_bid": null,
+    "monthly": [
+     0,
+     0,
+     10,
+     10,
+     0,
+     0,
+     0,
+     0,
+     10,
+     10,
+     0,
+     0
+    ]
+   },
+   {
+    "keyword": "winning products amazon",
+    "monthly_searches": 10,
+    "cpc_gbp_or_usd": null,
+    "competition": null,
+    "competition_index": null,
+    "high_top_of_page_bid": null,
+    "monthly": [
+     0,
+     0,
+     0,
+     10,
+     0,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10
+    ]
+   }
+  ],
+  "6 catalogue": [
+   {
+    "keyword": "amazon wholesale product list",
+    "monthly_searches": null,
+    "cpc_gbp_or_usd": null,
+    "competition": null,
+    "competition_index": null,
+    "high_top_of_page_bid": null,
+    "monthly": []
+   },
+   {
+    "keyword": "wholesale products to sell on amazon",
+    "monthly_searches": 20,
+    "cpc_gbp_or_usd": 7.12,
+    "competition": "HIGH",
+    "competition_index": 96,
+    "high_top_of_page_bid": 6.25,
+    "monthly": [
+     20,
+     20,
+     10,
+     20,
+     20,
+     10,
+     30,
+     20,
+     10,
+     10,
+     10,
+     10
+    ]
+   }
+  ],
+  "7 listing + A+": [
+   {
+    "keyword": "amazon listing optimisation",
+    "monthly_searches": 40,
+    "cpc_gbp_or_usd": 34.54,
+    "competition": "HIGH",
+    "competition_index": 75,
+    "high_top_of_page_bid": 20,
+    "monthly": [
+     10,
+     20,
+     70,
+     10,
+     20,
+     70,
+     90,
+     50,
+     50,
+     50,
+     20,
+     40
+    ]
+   },
+   {
+    "keyword": "amazon listing optimization service",
+    "monthly_searches": 20,
+    "cpc_gbp_or_usd": null,
+    "competition": "HIGH",
+    "competition_index": 71,
+    "high_top_of_page_bid": null,
+    "monthly": [
+     10,
+     10,
+     10,
+     10,
+     10,
+     20,
+     40,
+     50,
+     30,
+     40,
+     10,
+     20
+    ]
+   },
+   {
+    "keyword": "amazon a+ content",
+    "monthly_searches": 260,
+    "cpc_gbp_or_usd": 8.24,
+    "competition": "LOW",
+    "competition_index": 22,
+    "high_top_of_page_bid": 8.94,
+    "monthly": [
+     170,
+     260,
+     210,
+     210,
+     260,
+     260,
+     260,
+     260,
+     260,
+     210,
+     260,
+     260
+    ]
+   },
+   {
+    "keyword": "a+ content design",
+    "monthly_searches": 10,
+    "cpc_gbp_or_usd": null,
+    "competition": "LOW",
+    "competition_index": 7,
+    "high_top_of_page_bid": null,
+    "monthly": [
+     10,
+     0,
+     0,
+     0,
+     10,
+     10,
+     10,
+     10,
+     10,
+     0,
+     0,
+     10
+    ]
+   }
+  ],
+  "8 sourcing report": [
+   {
+    "keyword": "product sourcing agent",
+    "monthly_searches": 30,
+    "cpc_gbp_or_usd": null,
+    "competition": "MEDIUM",
+    "competition_index": 41,
+    "high_top_of_page_bid": 17.62,
+    "monthly": [
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     50,
+     20,
+     70,
+     30,
+     20,
+     70
+    ]
+   },
+   {
+    "keyword": "private label suppliers uk",
+    "monthly_searches": 50,
+    "cpc_gbp_or_usd": 4.48,
+    "competition": "HIGH",
+    "competition_index": 76,
+    "high_top_of_page_bid": 5.2,
+    "monthly": [
+     40,
+     40,
+     30,
+     40,
+     50,
+     40,
+     50,
+     70,
+     50,
+     30,
+     70,
+     70
+    ]
+   },
+   {
+    "keyword": "sourcing agent china",
+    "monthly_searches": 50,
+    "cpc_gbp_or_usd": 12.61,
+    "competition": "HIGH",
+    "competition_index": 68,
+    "high_top_of_page_bid": 11.83,
+    "monthly": [
+     50,
+     50,
+     40,
+     50,
+     50,
+     50,
+     70,
+     40,
+     40,
+     50,
+     50,
+     30
+    ]
+   },
+   {
+    "keyword": "amazon wholesale suppliers uk",
+    "monthly_searches": 40,
+    "cpc_gbp_or_usd": 3.26,
+    "competition": "HIGH",
+    "competition_index": 90,
+    "high_top_of_page_bid": 6.37,
+    "monthly": [
+     20,
+     20,
+     20,
+     40,
+     30,
+     20,
+     70,
+     30,
+     70,
+     50,
+     50,
+     50
+    ]
+   }
+  ],
+  "9 audit": [
+   {
+    "keyword": "amazon account audit",
+    "monthly_searches": 10,
+    "cpc_gbp_or_usd": 15.06,
+    "competition": "MEDIUM",
+    "competition_index": 33,
+    "high_top_of_page_bid": null,
+    "monthly": [
+     10,
+     0,
+     10,
+     0,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     0,
+     10
+    ]
+   },
+   {
+    "keyword": "amazon seller audit",
+    "monthly_searches": 10,
+    "cpc_gbp_or_usd": null,
+    "competition": "MEDIUM",
+    "competition_index": 51,
+    "high_top_of_page_bid": null,
+    "monthly": [
+     10,
+     10,
+     10,
+     0,
+     0,
+     10,
+     0,
+     10,
+     10,
+     0,
+     10,
+     0
+    ]
+   },
+   {
+    "keyword": "amazon fba consultant",
+    "monthly_searches": 20,
+    "cpc_gbp_or_usd": 33.51,
+    "competition": "HIGH",
+    "competition_index": 83,
+    "high_top_of_page_bid": 28.13,
+    "monthly": [
+     10,
+     10,
+     30,
+     10,
+     10,
+     20,
+     20,
+     30,
+     30,
+     10,
+     20,
+     30
+    ]
+   },
+   {
+    "keyword": "amazon consultant uk",
+    "monthly_searches": 40,
+    "cpc_gbp_or_usd": 56.44,
+    "competition": "MEDIUM",
+    "competition_index": 61,
+    "high_top_of_page_bid": 22.31,
+    "monthly": [
+     20,
+     10,
+     30,
+     40,
+     20,
+     70,
+     70,
+     30,
+     50,
+     30,
+     50,
+     50
+    ]
+   }
+  ],
+  "10-11 appeal / reinstatement": [
+   {
+    "keyword": "amazon account suspended",
+    "monthly_searches": 110,
+    "cpc_gbp_or_usd": 26.2,
+    "competition": "LOW",
+    "competition_index": 17,
+    "high_top_of_page_bid": 18.26,
+    "monthly": [
+     70,
+     90,
+     140,
+     90,
+     140,
+     90,
+     110,
+     70,
+     90,
+     110,
+     110,
+     140
+    ]
+   },
+   {
+    "keyword": "amazon suspension appeal",
+    "monthly_searches": 10,
+    "cpc_gbp_or_usd": 11.5,
+    "competition": "LOW",
+    "competition_index": 29,
+    "high_top_of_page_bid": 18.3,
+    "monthly": [
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     30,
+     10,
+     30,
+     10,
+     10,
+     10
+    ]
+   },
+   {
+    "keyword": "amazon reinstatement service",
+    "monthly_searches": 10,
+    "cpc_gbp_or_usd": null,
+    "competition": null,
+    "competition_index": null,
+    "high_top_of_page_bid": null,
+    "monthly": [
+     0,
+     0,
+     10,
+     0,
+     10,
+     10,
+     10,
+     10,
+     10,
+     0,
+     0,
+     10
+    ]
+   },
+   {
+    "keyword": "amazon plan of action",
+    "monthly_searches": 30,
+    "cpc_gbp_or_usd": null,
+    "competition": "LOW",
+    "competition_index": 0,
+    "high_top_of_page_bid": null,
+    "monthly": [
+     110,
+     30,
+     70,
+     90,
+     30,
+     20,
+     10,
+     10,
+     20,
+     10,
+     10,
+     10
+    ]
+   },
+   {
+    "keyword": "amazon listing reinstatement",
+    "monthly_searches": 10,
+    "cpc_gbp_or_usd": null,
+    "competition": null,
+    "competition_index": null,
+    "high_top_of_page_bid": null,
+    "monthly": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     10,
+     0,
+     0,
+     0,
+     10,
+     0
+    ]
+   }
+  ],
+  "12 management block": [
+   {
+    "keyword": "amazon account management",
+    "monthly_searches": 140,
+    "cpc_gbp_or_usd": 9.29,
+    "competition": "MEDIUM",
+    "competition_index": 35,
+    "high_top_of_page_bid": 10.02,
+    "monthly": [
+     140,
+     140,
+     110,
+     110,
+     110,
+     90,
+     170,
+     110,
+     170,
+     110,
+     110,
+     140
+    ]
+   },
+   {
+    "keyword": "amazon account management agency",
+    "monthly_searches": 20,
+    "cpc_gbp_or_usd": null,
+    "competition": "LOW",
+    "competition_index": 29,
+    "high_top_of_page_bid": null,
+    "monthly": [
+     20,
+     10,
+     10,
+     10,
+     10,
+     30,
+     30,
+     50,
+     20,
+     10,
+     10,
+     20
+    ]
+   },
+   {
+    "keyword": "amazon agency uk",
+    "monthly_searches": 110,
+    "cpc_gbp_or_usd": 25.97,
+    "competition": "MEDIUM",
+    "competition_index": 65,
+    "high_top_of_page_bid": 22.26,
+    "monthly": [
+     110,
+     70,
+     40,
+     110,
+     90,
+     140,
+     210,
+     170,
+     140,
+     110,
+     90,
+     170
+    ]
+   },
+   {
+    "keyword": "tiktok shop agency",
+    "monthly_searches": 170,
+    "cpc_gbp_or_usd": 20.8,
+    "competition": "HIGH",
+    "competition_index": 71,
+    "high_top_of_page_bid": 22.03,
+    "monthly": [
+     170,
+     140,
+     140,
+     170,
+     260,
+     210,
+     170,
+     170,
+     170,
+     110,
+     170,
+     140
+    ]
+   },
+   {
+    "keyword": "tiktok shop agency uk",
+    "monthly_searches": 40,
+    "cpc_gbp_or_usd": 28.28,
+    "competition": "HIGH",
+    "competition_index": 85,
+    "high_top_of_page_bid": 19.18,
+    "monthly": [
+     40,
+     40,
+     40,
+     50,
+     50,
+     40,
+     40,
+     40,
+     40,
+     20,
+     30,
+     30
+    ]
+   },
+   {
+    "keyword": "tiktok shop management",
+    "monthly_searches": 20,
+    "cpc_gbp_or_usd": null,
+    "competition": "MEDIUM",
+    "competition_index": 43,
+    "high_top_of_page_bid": 11.44,
+    "monthly": [
+     20,
+     10,
+     20,
+     10,
+     20,
+     30,
+     20,
+     20,
+     10,
+     10,
+     20,
+     10
+    ]
+   },
+   {
+    "keyword": "ebay account management",
+    "monthly_searches": 10,
+    "cpc_gbp_or_usd": null,
+    "competition": "LOW",
+    "competition_index": 0,
+    "high_top_of_page_bid": null,
+    "monthly": [
+     10,
+     10,
+     10,
+     10,
+     10,
+     20,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10
+    ]
+   }
+  ],
+  "13 PPC block": [
+   {
+    "keyword": "amazon ppc management",
+    "monthly_searches": 50,
+    "cpc_gbp_or_usd": 33.55,
+    "competition": "MEDIUM",
+    "competition_index": 43,
+    "high_top_of_page_bid": 26.99,
+    "monthly": [
+     30,
+     30,
+     50,
+     30,
+     30,
+     70,
+     110,
+     90,
+     20,
+     10,
+     70,
+     110
+    ]
+   },
+   {
+    "keyword": "amazon ppc agency",
+    "monthly_searches": 90,
+    "cpc_gbp_or_usd": 35.15,
+    "competition": "MEDIUM",
+    "competition_index": 63,
+    "high_top_of_page_bid": 29.8,
+    "monthly": [
+     50,
+     50,
+     50,
+     70,
+     50,
+     90,
+     210,
+     170,
+     50,
+     90,
+     70,
+     260
+    ]
+   },
+   {
+    "keyword": "amazon ppc agency uk",
+    "monthly_searches": 30,
+    "cpc_gbp_or_usd": 33.07,
+    "competition": "LOW",
+    "competition_index": 31,
+    "high_top_of_page_bid": 30.07,
+    "monthly": [
+     30,
+     10,
+     20,
+     10,
+     20,
+     30,
+     50,
+     70,
+     50,
+     10,
+     40,
+     10
+    ]
+   },
+   {
+    "keyword": "amazon ppc consultant",
+    "monthly_searches": 10,
+    "cpc_gbp_or_usd": null,
+    "competition": "MEDIUM",
+    "competition_index": 36,
+    "high_top_of_page_bid": null,
+    "monthly": [
+     10,
+     10,
+     0,
+     0,
+     0,
+     10,
+     0,
+     10,
+     10,
+     10,
+     10,
+     10
+    ]
+   }
+  ],
+  "W supplier list analysis (M03/M04/M07)": [
+   {
+    "keyword": "supplier list analysis",
+    "monthly_searches": null,
+    "cpc_gbp_or_usd": null,
+    "competition": null,
+    "competition_index": null,
+    "high_top_of_page_bid": null,
+    "monthly": []
+   },
+   {
+    "keyword": "wholesale list scanning",
+    "monthly_searches": null,
+    "cpc_gbp_or_usd": null,
+    "competition": null,
+    "competition_index": null,
+    "high_top_of_page_bid": null,
+    "monthly": []
+   },
+   {
+    "keyword": "amazon wholesale list",
+    "monthly_searches": 10,
+    "cpc_gbp_or_usd": null,
+    "competition": null,
+    "competition_index": null,
+    "high_top_of_page_bid": null,
+    "monthly": [
+     0,
+     10,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "keyword": "tactical arbitrage",
+    "monthly_searches": 210,
+    "cpc_gbp_or_usd": 6.89,
+    "competition": "MEDIUM",
+    "competition_index": 46,
+    "high_top_of_page_bid": 7.4,
+    "monthly": [
+     210,
+     210,
+     170,
+     170,
+     170,
+     210,
+     210,
+     170,
+     210,
+     210,
+     260,
+     210
+    ]
+   },
+   {
+    "keyword": "selleramp",
+    "monthly_searches": 2400,
+    "cpc_gbp_or_usd": 1.3,
+    "competition": "MEDIUM",
+    "competition_index": 37,
+    "high_top_of_page_bid": 10.45,
+    "monthly": [
+     2900,
+     2400,
+     2400,
+     2400,
+     2400,
+     2900,
+     2900,
+     2900,
+     3600,
+     2400,
+     2400,
+     1900
+    ]
+   },
+   {
+    "keyword": "buybotpro",
+    "monthly_searches": 320,
+    "cpc_gbp_or_usd": 3.25,
+    "competition": "MEDIUM",
+    "competition_index": 51,
+    "high_top_of_page_bid": 6.75,
+    "monthly": [
+     210,
+     260,
+     210,
+     260,
+     260,
+     210,
+     320,
+     390,
+     390,
+     260,
+     320,
+     480
+    ]
+   }
+  ],
+  "W profit passport (M01/M04)": [
+   {
+    "keyword": "amazon fba calculator",
+    "monthly_searches": 880,
+    "cpc_gbp_or_usd": 3.14,
+    "competition": "LOW",
+    "competition_index": 25,
+    "high_top_of_page_bid": 2.49,
+    "monthly": [
+     880,
+     880,
+     720,
+     720,
+     1000,
+     880,
+     880,
+     1000,
+     1300,
+     1000,
+     1000,
+     1000
+    ]
+   },
+   {
+    "keyword": "amazon profit calculator",
+    "monthly_searches": 320,
+    "cpc_gbp_or_usd": 3.39,
+    "competition": "LOW",
+    "competition_index": 18,
+    "high_top_of_page_bid": 4.32,
+    "monthly": [
+     170,
+     210,
+     170,
+     210,
+     320,
+     260,
+     320,
+     320,
+     390,
+     320,
+     320,
+     390
+    ]
+   },
+   {
+    "keyword": "fba revenue calculator",
+    "monthly_searches": 260,
+    "cpc_gbp_or_usd": 4.52,
+    "competition": "LOW",
+    "competition_index": 11,
+    "high_top_of_page_bid": 4.16,
+    "monthly": [
+     260,
+     260,
+     260,
+     170,
+     260,
+     260,
+     210,
+     210,
+     320,
+     210,
+     320,
+     320
+    ]
+   }
+  ],
+  "W restriction / IP check (M07)": [
+   {
+    "keyword": "amazon restricted products",
+    "monthly_searches": 20,
+    "cpc_gbp_or_usd": null,
+    "competition": "LOW",
+    "competition_index": 2,
+    "high_top_of_page_bid": null,
+    "monthly": [
+     10,
+     10,
+     20,
+     10,
+     20,
+     40,
+     30,
+     30,
+     30,
+     20,
+     20,
+     20
+    ]
+   },
+   {
+    "keyword": "amazon ip complaint",
+    "monthly_searches": 10,
+    "cpc_gbp_or_usd": null,
+    "competition": null,
+    "competition_index": null,
+    "high_top_of_page_bid": null,
+    "monthly": [
+     0,
+     0,
+     10,
+     10,
+     10,
+     10,
+     10,
+     0,
+     10,
+     10,
+     10,
+     10
+    ]
+   },
+   {
+    "keyword": "amazon brand restrictions",
+    "monthly_searches": 10,
+    "cpc_gbp_or_usd": null,
+    "competition": "LOW",
+    "competition_index": 0,
+    "high_top_of_page_bid": null,
+    "monthly": [
+     10,
+     0,
+     10,
+     10,
+     10,
+     10,
+     0,
+     10,
+     10,
+     10,
+     10,
+     10
+    ]
+   }
+  ],
+  "W brand target list (M08)": [
+   {
+    "keyword": "brands to sell on amazon wholesale",
+    "monthly_searches": null,
+    "cpc_gbp_or_usd": null,
+    "competition": null,
+    "competition_index": null,
+    "high_top_of_page_bid": null,
+    "monthly": []
+   },
+   {
+    "keyword": "amazon wholesale brands",
+    "monthly_searches": 10,
+    "cpc_gbp_or_usd": 1.21,
+    "competition": "MEDIUM",
+    "competition_index": 43,
+    "high_top_of_page_bid": null,
+    "monthly": [
+     10,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "keyword": "brand distributors uk",
+    "monthly_searches": 20,
+    "cpc_gbp_or_usd": 12.2,
+    "competition": "MEDIUM",
+    "competition_index": 36,
+    "high_top_of_page_bid": null,
+    "monthly": [
+     10,
+     10,
+     10,
+     10,
+     10,
+     40,
+     10,
+     20,
+     20,
+     10,
+     30,
+     40
+    ]
+   }
+  ],
+  "W fulfilment route plan (M37)": [
+   {
+    "keyword": "fba vs fbm",
+    "monthly_searches": 70,
+    "cpc_gbp_or_usd": null,
+    "competition": "LOW",
+    "competition_index": 4,
+    "high_top_of_page_bid": null,
+    "monthly": [
+     40,
+     40,
+     50,
+     50,
+     50,
+     50,
+     40,
+     70,
+     110,
+     70,
+     70,
+     70
+    ]
+   },
+   {
+    "keyword": "amazon prep centre uk",
+    "monthly_searches": 50,
+    "cpc_gbp_or_usd": 9.26,
+    "competition": "MEDIUM",
+    "competition_index": 41,
+    "high_top_of_page_bid": 10.74,
+    "monthly": [
+     30,
+     10,
+     20,
+     50,
+     20,
+     30,
+     70,
+     70,
+     50,
+     70,
+     70,
+     70
+    ]
+   },
+   {
+    "keyword": "3pl uk",
+    "monthly_searches": 390,
+    "cpc_gbp_or_usd": 79.66,
+    "competition": "HIGH",
+    "competition_index": 74,
+    "high_top_of_page_bid": 73.9,
+    "monthly": [
+     260,
+     210,
+     320,
+     260,
+     320,
+     320,
+     590,
+     390,
+     480,
+     390,
+     390,
+     480
+    ]
+   },
+   {
+    "keyword": "fulfilment centre uk",
+    "monthly_searches": 140,
+    "cpc_gbp_or_usd": 79.22,
+    "competition": "MEDIUM",
+    "competition_index": 41,
+    "high_top_of_page_bid": 78.26,
+    "monthly": [
+     70,
+     30,
+     110,
+     90,
+     90,
+     170,
+     390,
+     210,
+     170,
+     110,
+     90,
+     110
+    ]
+   }
+  ],
+  "W marketplace expansion (M26)": [
+   {
+    "keyword": "sell on tiktok shop",
+    "monthly_searches": 480,
+    "cpc_gbp_or_usd": 6.16,
+    "competition": "MEDIUM",
+    "competition_index": 57,
+    "high_top_of_page_bid": 7.96,
+    "monthly": [
+     390,
+     480,
+     480,
+     480,
+     390,
+     390,
+     480,
+     480,
+     590,
+     390,
+     590,
+     480
+    ]
+   },
+   {
+    "keyword": "sell on ebay uk",
+    "monthly_searches": 590,
+    "cpc_gbp_or_usd": 3.04,
+    "competition": "MEDIUM",
+    "competition_index": 39,
+    "high_top_of_page_bid": 3.88,
+    "monthly": [
+     720,
+     880,
+     720,
+     480,
+     390,
+     480,
+     590,
+     480,
+     590,
+     390,
+     590,
+     880
+    ]
+   },
+   {
+    "keyword": "sell on amazon uk",
+    "monthly_searches": 1600,
+    "cpc_gbp_or_usd": 2.96,
+    "competition": "MEDIUM",
+    "competition_index": 52,
+    "high_top_of_page_bid": 15.26,
+    "monthly": [
+     1600,
+     1300,
+     1300,
+     1600,
+     1600,
+     1600,
+     1900,
+     1900,
+     2400,
+     1600,
+     1900,
+     1900
+    ]
+   }
+  ],
+  "W tools (context)": [
+   {
+    "keyword": "keepa",
+    "monthly_searches": 6600,
+    "cpc_gbp_or_usd": 4.46,
+    "competition": "LOW",
+    "competition_index": 5,
+    "high_top_of_page_bid": 4.25,
+    "monthly": [
+     6600,
+     6600,
+     6600,
+     6600,
+     5400,
+     5400,
+     6600,
+     6600,
+     6600,
+     6600,
+     9900,
+     8100
+    ]
+   },
+   {
+    "keyword": "jungle scout",
+    "monthly_searches": 2900,
+    "cpc_gbp_or_usd": 1.82,
+    "competition": "MEDIUM",
+    "competition_index": 61,
+    "high_top_of_page_bid": 9.51,
+    "monthly": [
+     2400,
+     2900,
+     2400,
+     2900,
+     2400,
+     2900,
+     3600,
+     3600,
+     4400,
+     3600,
+     3600,
+     4400
+    ]
+   },
+   {
+    "keyword": "helium 10",
+    "monthly_searches": 6600,
+    "cpc_gbp_or_usd": 3.38,
+    "competition": "MEDIUM",
+    "competition_index": 58,
+    "high_top_of_page_bid": 15.92,
+    "monthly": [
+     4400,
+     4400,
+     5400,
+     5400,
+     5400,
+     5400,
+     6600,
+     6600,
+     8100,
+     6600,
+     8100,
+     8100
+    ]
+   },
+   {
+    "keyword": "smartscout",
+    "monthly_searches": 480,
+    "cpc_gbp_or_usd": 2.26,
+    "competition": "MEDIUM",
+    "competition_index": 35,
+    "high_top_of_page_bid": 9.99,
+    "monthly": [
+     590,
+     720,
+     720,
+     590,
+     390,
+     390,
+     480,
+     390,
+     590,
+     390,
+     480,
+     390
+    ]
+   }
+  ]
+ }
+}

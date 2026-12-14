@@ -1,0 +1,618 @@
+{
+ "paid_status_rule": "wc-processing or wc-completed; test/zero = unit price <= 1.00",
+ "products": [
+  {
+   "pid": "39251",
+   "name": "Professional Amazon Account",
+   "paid_lines": "23",
+   "paid_positive_lines": "23",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "23",
+   "paid_gross": "1357.00",
+   "paid_positive_units": "59.00,59.00,59.00,59.00,59.00,59.00,59.00,59.00,59.00,59.00,59.00,59.00,59.00,59.00,59.00,59.00,59.00,59.00,59.00,59.00,59.00,59.00,59.00"
+  },
+  {
+   "pid": "39239",
+   "name": "Amazon Seller Account Creation",
+   "paid_lines": "32",
+   "paid_positive_lines": "31",
+   "paid_zero_or_test_lines": "1",
+   "paid_orders": "32",
+   "paid_gross": "1060.00",
+   "paid_positive_units": "29.00,29.00,29.00,29.00,29.00,29.00,29.00,29.00,29.00,29.00,29.00,29.00,29.00,29.00,29.00,29.00,29.00,29.00,29.00,29.00,29.00,29.00,29.00,49.00,49.00,49.00,49.00,49.00,49.00,49.00,49.00"
+  },
+  {
+   "pid": "43874",
+   "name": "EQQUALBERRY - Vitamin Illuminating Serum",
+   "paid_lines": "2",
+   "paid_positive_lines": "2",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "2",
+   "paid_gross": "960.00",
+   "paid_positive_units": "6.40,6.40"
+  },
+  {
+   "pid": "43871",
+   "name": "Etude House,SoonJung 2x Barrier Intensive Cream 60ml",
+   "paid_lines": "2",
+   "paid_positive_lines": "2",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "2",
+   "paid_gross": "848.00",
+   "paid_positive_units": "5.30,5.30"
+  },
+  {
+   "pid": "24375",
+   "name": "We Source We Manage (Wholesale) For Existing Sellers",
+   "paid_lines": "9",
+   "paid_positive_lines": "7",
+   "paid_zero_or_test_lines": "2",
+   "paid_orders": "9",
+   "paid_gross": "831.60",
+   "paid_positive_units": "118.80,118.80,118.80,118.80,118.80,118.80,118.80"
+  },
+  {
+   "pid": "40059",
+   "name": "I’m from Rice Cream 1.69 Ounce, 41% Rice Bran Essence with Ceramide, Glowing Look, Improves Moisture Skin Barrier, Nourishes Deeply, Soothing to Even Out Skin Tone",
+   "paid_lines": "1",
+   "paid_positive_lines": "1",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "1",
+   "paid_gross": "700.00",
+   "paid_positive_units": "7.00"
+  },
+  {
+   "pid": "39544",
+   "name": "Amazon Dropshipping",
+   "paid_lines": "13",
+   "paid_positive_lines": "11",
+   "paid_zero_or_test_lines": "2",
+   "paid_orders": "13",
+   "paid_gross": "651.00",
+   "paid_positive_units": "59.00,59.00,59.00,59.00,59.00,59.00,59.00,59.00,59.00,59.00,59.00"
+  },
+  {
+   "pid": "39246",
+   "name": "Individual Amazon Account",
+   "paid_lines": "21",
+   "paid_positive_lines": "21",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "21",
+   "paid_gross": "609.00",
+   "paid_positive_units": "29.00,29.00,29.00,29.00,29.00,29.00,29.00,29.00,29.00,29.00,29.00,29.00,29.00,29.00,29.00,29.00,29.00,29.00,29.00,29.00,29.00"
+  },
+  {
+   "pid": "40061",
+   "name": "I’m from Rice Toner, 77.78% Rice Extract from Korea, Glow Essence with Niacinamide, Hydrating for Dry Skin, Vegan, Alcohol Free, Fragrance Free, Peta Approved, 5.07 Fl Oz",
+   "paid_lines": "1",
+   "paid_positive_lines": "1",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "1",
+   "paid_gross": "600.00",
+   "paid_positive_units": "6.00"
+  },
+  {
+   "pid": "40056",
+   "name": "PURITO Centella Unscented Serum, Korean Centella, for All Skin Types, Ampoule, Soothing, Calming, Facial Serum for face, Vegan & Cruelty-Free, Korean Skin Care, 60ml 2fl.oz",
+   "paid_lines": "1",
+   "paid_positive_lines": "1",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "1",
+   "paid_gross": "500.00",
+   "paid_positive_units": "5.00"
+  },
+  {
+   "pid": "39549",
+   "name": "eBay Dropshipping",
+   "paid_lines": "5",
+   "paid_positive_lines": "5",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "5",
+   "paid_gross": "495.00",
+   "paid_positive_units": "99.00,99.00,99.00,99.00,99.00"
+  },
+  {
+   "pid": "43953",
+   "name": "CORSAIR RM1000e (2025) Fully Modular Low-Noise ATX Power Supply with 12V-2x6 Cable – ATX 3.1 & PCIe 5.1 Compliant, Cybenetics Gold Efficiency, 105°C-Rated Capacitors, Modern Standby Mode – Black",
+   "paid_lines": "1",
+   "paid_positive_lines": "1",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "1",
+   "paid_gross": "460.00",
+   "paid_positive_units": "115.00"
+  },
+  {
+   "pid": "26349",
+   "name": "Amazon Wholesale",
+   "paid_lines": "9",
+   "paid_positive_lines": "3",
+   "paid_zero_or_test_lines": "6",
+   "paid_orders": "9",
+   "paid_gross": "356.40",
+   "paid_positive_units": "118.80,118.80,118.80"
+  },
+  {
+   "pid": "40223",
+   "name": "Haruharu Wonder Black Rice Moisture Airyfit Daily Sunscreen 1.69fl.oz - Velvet Finish, No White Cast, Hydrating, Moisturizing, Korean Skin Care, Vegan, Clean Beauty",
+   "paid_lines": "1",
+   "paid_positive_lines": "1",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "1",
+   "paid_gross": "313.50",
+   "paid_positive_units": "5.70"
+  },
+  {
+   "pid": "43926",
+   "name": "EQQUALBERRY Bakuchiol Plumping Serum - Pore and Wrinkle Minimiser | Retinol Alternative for Sensitive Skin | Improves Strength and Elasticity with Ceramide, 30 ml",
+   "paid_lines": "1",
+   "paid_positive_lines": "1",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "1",
+   "paid_gross": "310.00",
+   "paid_positive_units": "6.20"
+  },
+  {
+   "pid": "39256",
+   "name": "Amazon Private Label Account Management",
+   "paid_lines": "5",
+   "paid_positive_lines": "3",
+   "paid_zero_or_test_lines": "2",
+   "paid_orders": "5",
+   "paid_gross": "297.00",
+   "paid_positive_units": "99.00,99.00,99.00"
+  },
+  {
+   "pid": "39260",
+   "name": "eBay Seller Account Management",
+   "paid_lines": "2",
+   "paid_positive_lines": "2",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "2",
+   "paid_gross": "198.00",
+   "paid_positive_units": "99.00,99.00"
+  },
+  {
+   "pid": "24379",
+   "name": "We Source We Manage (Private Label) For Existing Sellers",
+   "paid_lines": "3",
+   "paid_positive_lines": "1",
+   "paid_zero_or_test_lines": "2",
+   "paid_orders": "3",
+   "paid_gross": "178.80",
+   "paid_positive_units": "178.80"
+  },
+  {
+   "pid": "26362",
+   "name": "Amazon Private Label Account Management",
+   "paid_lines": "2",
+   "paid_positive_lines": "1",
+   "paid_zero_or_test_lines": "1",
+   "paid_orders": "2",
+   "paid_gross": "178.80",
+   "paid_positive_units": "178.80"
+  },
+  {
+   "pid": "39552",
+   "name": "Amazon and eBay Dropshipping Bundle",
+   "paid_lines": "1",
+   "paid_positive_lines": "1",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "1",
+   "paid_gross": "139.00",
+   "paid_positive_units": "139.00"
+  },
+  {
+   "pid": "37449",
+   "name": "Amazon Private Label Account Management",
+   "paid_lines": "1",
+   "paid_positive_lines": "1",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "1",
+   "paid_gross": "129.00",
+   "paid_positive_units": "129.00"
+  },
+  {
+   "pid": "45002",
+   "name": "Tiktok Shop Account Creation",
+   "paid_lines": "1",
+   "paid_positive_lines": "1",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "1",
+   "paid_gross": "99.00",
+   "paid_positive_units": "99.00"
+  },
+  {
+   "pid": "45020",
+   "name": "Tiktok Shop Management",
+   "paid_lines": "1",
+   "paid_positive_lines": "1",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "1",
+   "paid_gross": "99.00",
+   "paid_positive_units": "99.00"
+  },
+  {
+   "pid": "39258",
+   "name": "eBay Seller Account Creation",
+   "paid_lines": "2",
+   "paid_positive_lines": "2",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "2",
+   "paid_gross": "98.00",
+   "paid_positive_units": "49.00,49.00"
+  },
+  {
+   "pid": "24370",
+   "name": "Product Hunting Package",
+   "paid_lines": "1",
+   "paid_positive_lines": "1",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "1",
+   "paid_gross": "58.80",
+   "paid_positive_units": "58.80"
+  },
+  {
+   "pid": "46226",
+   "name": "Star Scouts Sleep Patches for Kids - 30 Calming Sleepy Stickers for Kids with Sleeping Chart - Melatonin-Free Sleep Aid Patches for Toddlers, Children & Teens with Lavender & Chamomile Oils",
+   "paid_lines": "4",
+   "paid_positive_lines": "4",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "4",
+   "paid_gross": "52.05",
+   "paid_positive_units": "10.41,10.41,10.41,10.41"
+  },
+  {
+   "pid": "45484",
+   "name": "Aquaphor Healing ointment, skin protection, 14oz weight",
+   "paid_lines": "2",
+   "paid_positive_lines": "2",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "2",
+   "paid_gross": "46.40",
+   "paid_positive_units": "22.99,23.41"
+  },
+  {
+   "pid": "46179",
+   "name": "Electric Candle Lighter Long Reach Rechargeable USB C Lighters Electronic Arc Plasma Lighter with Long Flexible Neck for Scented Candles, BBQ, Camping, Grill - Gifts for Women Her Mom",
+   "paid_lines": "7",
+   "paid_positive_lines": "7",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "7",
+   "paid_gross": "37.87",
+   "paid_positive_units": "5.41,5.41,5.41,5.41,5.41,5.41,5.41"
+  },
+  {
+   "pid": "26364",
+   "name": "Amazon Product Hunting (Wholesale)",
+   "paid_lines": "1",
+   "paid_positive_lines": "1",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "1",
+   "paid_gross": "34.80",
+   "paid_positive_units": "34.80"
+  },
+  {
+   "pid": "39249",
+   "name": "Professional Amazon Account (Starter Plan)",
+   "paid_lines": "1",
+   "paid_positive_lines": "1",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "1",
+   "paid_gross": "19.00",
+   "paid_positive_units": "19.00"
+  },
+  {
+   "pid": "44019",
+   "name": "WoodWick Large Hourglass Trilogy Scented Candle | Calming Retreat | with Crackling Wick | Burn Time: Up to 130 Hours",
+   "paid_lines": "1",
+   "paid_positive_lines": "1",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "1",
+   "paid_gross": "15.50",
+   "paid_positive_units": "15.50"
+  },
+  {
+   "pid": "44016",
+   "name": "Bumble and bumble. Hairdresser's Invisible Oil Heat/UV Protection Leave-In Conditioner Hair Primer | Hydrating, Anti Frizz, Color Safe | Straight, Coily | With Argan Oil + Coconut Oil",
+   "paid_lines": "1",
+   "paid_positive_lines": "1",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "1",
+   "paid_gross": "15.40",
+   "paid_positive_units": "15.40"
+  },
+  {
+   "pid": "46176",
+   "name": "EVERSPRING Water Filter Cartridges,Compatible with Brita Maxtra+,Maxtra Plus,Maxtra Pro All-in-1,Brita Marella Jug, Kettle, Mavea, Anna Duomax, Reduce PFAS, PFOA/PFOS, TÜV SÜD, NSF Certified, 9 Pieces",
+   "paid_lines": "1",
+   "paid_positive_lines": "1",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "1",
+   "paid_gross": "14.12",
+   "paid_positive_units": "14.12"
+  },
+  {
+   "pid": "43952",
+   "name": "Tempo Classic Tissues 56 x 10 Tissues, Pack of 1 (56 Packs)",
+   "paid_lines": "1",
+   "paid_positive_lines": "1",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "1",
+   "paid_gross": "14.00",
+   "paid_positive_units": "7.00"
+  },
+  {
+   "pid": "46182",
+   "name": "Under Cabinet Kitchen Lights,2Pack 72LEDs Magnetic Wardrobe Lights Motion Sensor,3 Color Temps Dimming,3000mAh Type-C Rechargeable,Cupboard Night Lights with Remote for Kitchen,Bedroom,Hallway [Energy Class E]",
+   "paid_lines": "1",
+   "paid_positive_lines": "1",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "1",
+   "paid_gross": "12.81",
+   "paid_positive_units": "12.81"
+  },
+  {
+   "pid": "44013",
+   "name": "Woodwick Medium Hourglass Trilogy Scented Candle | Café Sweets | with Crackling Wick | Burn Time: Up to 60 Hours [Energy Class A]",
+   "paid_lines": "1",
+   "paid_positive_lines": "1",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "1",
+   "paid_gross": "10.56",
+   "paid_positive_units": "10.56"
+  },
+  {
+   "pid": "45295",
+   "name": "Wild Growth Hair Oil 4 Oz by WILD GROWTH CO. [Beauty]",
+   "paid_lines": "1",
+   "paid_positive_lines": "1",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "1",
+   "paid_gross": "9.70",
+   "paid_positive_units": "9.70"
+  },
+  {
+   "pid": "39244",
+   "name": "Individual Amazon Account (Starter Plan)",
+   "paid_lines": "1",
+   "paid_positive_lines": "1",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "1",
+   "paid_gross": "9.00",
+   "paid_positive_units": "9.00"
+  },
+  {
+   "pid": "45348",
+   "name": "Mr Muscle Drain Unblocker, Sink & Drain Cleaner, Fast Acting Heavy Duty Drain Gel, Dissolves Clogs, Works 3x Better Than Bleach, Safe for All Pipes, Duo Pack (2 x 500ml)",
+   "paid_lines": "1",
+   "paid_positive_lines": "1",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "1",
+   "paid_gross": "9.00",
+   "paid_positive_units": "4.50"
+  },
+  {
+   "pid": "45363",
+   "name": "O'Keeffe's Working Hands, 80ml Tube - Hand Cream for Extremely Dry, Cracked Hands | Instantly Boosts Moisture Levels, Creates a Protective Layer & Prevents Moisture Loss",
+   "paid_lines": "1",
+   "paid_positive_lines": "1",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "1",
+   "paid_gross": "8.88",
+   "paid_positive_units": "8.88"
+  },
+  {
+   "pid": "45347",
+   "name": "Buster Bathroom Drain Unblocker 300ml, Pack of 2 – Sink Unblocker Removes Hair & Sludge in Showers, Baths & Sinks. Fast-Acting Shower Drain Unblocker Clears Blockages & Slow-Draining Water",
+   "paid_lines": "1",
+   "paid_positive_lines": "1",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "1",
+   "paid_gross": "8.42",
+   "paid_positive_units": "8.42"
+  },
+  {
+   "pid": "45337",
+   "name": "Duck Tape Original Black, 50mm x 25m. The original high strength waterproof gaffer and duct adhesive cloth repair tape",
+   "paid_lines": "1",
+   "paid_positive_lines": "1",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "1",
+   "paid_gross": "8.00",
+   "paid_positive_units": "4.00"
+  },
+  {
+   "pid": "45390",
+   "name": "Cute Animals: Cozy Word Search Coloring Puzzle Book for Adults and Kids, Simple Designs for Relaxation and Stress Relief (Coloring Word Search)",
+   "paid_lines": "1",
+   "paid_positive_lines": "1",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "1",
+   "paid_gross": "7.41",
+   "paid_positive_units": "7.41"
+  },
+  {
+   "pid": "46220",
+   "name": "Bed Sheet Fasteners, 8Pcs Adjustable Bed Sheet Straps, White Elastic Sheet Clips for Bedding, Fitted Bed Sheet Grippers to Keep Your Sheets in Place",
+   "paid_lines": "1",
+   "paid_positive_lines": "1",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "1",
+   "paid_gross": "6.41",
+   "paid_positive_units": "6.41"
+  },
+  {
+   "pid": "46143",
+   "name": "Genware NEV-2000-8 Millennium Tea Spoon (Pack Of 12)",
+   "paid_lines": "3",
+   "paid_positive_lines": "3",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "3",
+   "paid_gross": "5.31",
+   "paid_positive_units": "1.73,1.73,1.85"
+  },
+  {
+   "pid": "31386",
+   "name": "A+ Product Listing & Content Optimisation (Amazon Private Label)",
+   "paid_lines": "1",
+   "paid_positive_lines": "1",
+   "paid_zero_or_test_lines": "0",
+   "paid_orders": "1",
+   "paid_gross": "1.20",
+   "paid_positive_units": "1.20"
+  },
+  {
+   "pid": "41749",
+   "name": "3Dconnexion CadMouse Pro (Ergonomic Mouse, Optical, USB, Right-Handed, Black)",
+   "paid_lines": "2",
+   "paid_positive_lines": "0",
+   "paid_zero_or_test_lines": "2",
+   "paid_orders": "2",
+   "paid_gross": "1.15",
+   "paid_positive_units": null
+  },
+  {
+   "pid": "24373",
+   "name": "We Source We Manage (Wholesale) For Starters",
+   "paid_lines": "2",
+   "paid_positive_lines": "0",
+   "paid_zero_or_test_lines": "2",
+   "paid_orders": "2",
+   "paid_gross": "0.00",
+   "paid_positive_units": null
+  }
+ ],
+ "orders_by_status_class": [
+  {
+   "cls": "lost",
+   "n": "43",
+   "total": "3034.11"
+  },
+  {
+   "cls": "other",
+   "n": "1",
+   "total": "118.80"
+  },
+  {
+   "cls": "paid",
+   "n": "170",
+   "total": "11873.89"
+  },
+  {
+   "cls": "unpaid",
+   "n": "368",
+   "total": "46893.72"
+  }
+ ],
+ "distinct_customers": {
+  "all_status": "245",
+  "paying": "126"
+ },
+ "orders_by_payment_method": [
+  {
+   "method": "(none)",
+   "cls": "paid",
+   "n": "3"
+  },
+  {
+   "method": "(none)",
+   "cls": "unpaid",
+   "n": "30"
+  },
+  {
+   "method": "access_worldpay_checkout",
+   "cls": "lost",
+   "n": "16"
+  },
+  {
+   "method": "access_worldpay_checkout",
+   "cls": "paid",
+   "n": "35"
+  },
+  {
+   "method": "bacs",
+   "cls": "lost",
+   "n": "1"
+  },
+  {
+   "method": "bacs",
+   "cls": "unpaid",
+   "n": "238"
+  },
+  {
+   "method": "ppcp",
+   "cls": "lost",
+   "n": "1"
+  },
+  {
+   "method": "ppcp",
+   "cls": "paid",
+   "n": "15"
+  },
+  {
+   "method": "ppcp_card",
+   "cls": "lost",
+   "n": "2"
+  },
+  {
+   "method": "ppcp_card",
+   "cls": "paid",
+   "n": "9"
+  },
+  {
+   "method": "ppcp-credit-card-gateway",
+   "cls": "lost",
+   "n": "3"
+  },
+  {
+   "method": "ppcp-credit-card-gateway",
+   "cls": "paid",
+   "n": "21"
+  },
+  {
+   "method": "ppcp-gateway",
+   "cls": "lost",
+   "n": "3"
+  },
+  {
+   "method": "ppcp-gateway",
+   "cls": "paid",
+   "n": "10"
+  },
+  {
+   "method": "square_credit_card",
+   "cls": "lost",
+   "n": "11"
+  },
+  {
+   "method": "square_credit_card",
+   "cls": "paid",
+   "n": "50"
+  },
+  {
+   "method": "stripe",
+   "cls": "lost",
+   "n": "6"
+  },
+  {
+   "method": "stripe",
+   "cls": "other",
+   "n": "1"
+  },
+  {
+   "method": "stripe",
+   "cls": "paid",
+   "n": "24"
+  },
+  {
+   "method": "stripe",
+   "cls": "unpaid",
+   "n": "100"
+  },
+  {
+   "method": "stripe_link",
+   "cls": "paid",
+   "n": "3"
+  }
+ ]
+}

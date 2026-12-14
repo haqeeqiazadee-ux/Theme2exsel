@@ -1,0 +1,37 @@
+{
+  "locale": "nl_BE",
+  "entries": 608,
+  "translated": 608,
+  "blank": 0,
+  "gate_failures": 27,
+  "flags": 26,
+  "pod_calls": 0,
+  "mode": "offline_replay",
+  "second_draft": false,
+  "owner_approved_machine": true,
+  "approved_soft_entries": 18,
+  "blocked_entries": 0,
+  "review_state": "machine_draft_owner_approved_soft=18_blocked=0",
+  "verdict": "FLAGGED",
+  "po_sha256": "261266ec7415529db89eee635b20ea99b1de1353a1e668d353f8d3f4c7090bd6",
+  "mo_sha256": "86303d3f87668ff89e3f507e160fbb69ab987649b5f1d5fc39948fc18dc95fb0",
+  "l10n_sha256": "c517bf681eae8064da1e1583414dbdf5d829fb62bb2147d5eaabd88aad2f769f",
+  "review_csv": "research/localisation/theme-strings/nl_BE.review.csv",
+  "provenance_normalization": {
+    "revision_stamp": "2026-10-27 00:00+0000",
+    "issue": "I008",
+    "new_rows": 19,
+    "new_rows_origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27",
+    "new_rows_soft": 1,
+    "old_approval_scope": "2026-09-26 owner machine-wording approval covers pre-2026-10-27 rows only",
+    "native_review": "pending"
+  },
+  "provenance_20261208": {
+    "new_rows": 204,
+    "new_rows_origin": "agent:codex/machine_draft/native_review_pending/2026-12-08",
+    "new_rows_soft": 9,
+    "stale_rows_removed": 62,
+    "owner_approved": false,
+    "native_review": "pending"
+  }
+}

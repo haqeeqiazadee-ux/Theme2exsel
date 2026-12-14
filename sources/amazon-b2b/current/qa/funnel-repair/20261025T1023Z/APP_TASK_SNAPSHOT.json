@@ -1,0 +1,62 @@
+{
+  "observed_utc": "2026-10-25 12:20:54 UTC",
+  "threads": [
+    {
+      "id": "01a16dbf-23f6-70d1-a0f3-ef8ea658cbd9",
+      "title": "Locate scraper adapter pull code",
+      "status": "idle",
+      "cwd": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring",
+      "summary": "Find code for Keepa, Rainforest, DataForSEO, Apify, TikHub full data matrix or limited data fields"
+    },
+    {
+      "id": "01a16e03-7b83-7ba0-b166-79e2ddee8771",
+      "title": "Audit the Funnel implementation",
+      "status": "active",
+      "cwd": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring",
+      "summary": "Funnel implementation audit prompt; exact code files, implementation document criteria, gaps"
+    },
+    {
+      "id": "01a16451-b376-7b82-a4fd-7013f51598aa",
+      "title": "Create adapter implementation guide",
+      "status": "idle",
+      "cwd": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring",
+      "summary": "Generate adapter architecture guide, wiring table, timelines, and inventory workbook in implementati"
+    },
+    {
+      "id": "01a16dfc-b251-7492-b08e-47987e4d4461",
+      "title": "Audit the app integration spine",
+      "status": "notLoaded",
+      "cwd": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring",
+      "summary": "Draft deep audit prompt for full disk backed Spine linking CRM dashboard, Scraper, and FMS"
+    },
+    {
+      "id": "01a0de90-2cc2-78c2-83c0-dbe5b7941cd2",
+      "title": "Review theme2exsel handover",
+      "status": "notLoaded",
+      "cwd": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring",
+      "summary": "separate theme2exsel Codex handover and opene"
+    },
+    {
+      "id": "01a0b9be-c7e7-7702-8904-cdab28fd7a3f",
+      "title": "Review Codex recovery handoff",
+      "status": "notLoaded",
+      "cwd": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring",
+      "summary": "Codex recovery handoff authority returns to Codex gate 132/132 FINAL_STATUS BLOCKED_INCOMPLETE"
+    },
+    {
+      "id": "01a0dde0-5281-7711-89ce-ef8da26e5479",
+      "title": "QA CRM production rollout",
+      "status": "notLoaded",
+      "cwd": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring",
+      "summary": "QA CRM production rollout: Step 8, migration 0081, queue approval, PR #5"
+    },
+    {
+      "id": "01a06ce5-9d00-7060-a1cb-2e2ad0224157",
+      "title": "Run strict FMS workflow QA",
+      "status": "notLoaded",
+      "cwd": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring",
+      "summary": "/FMS full workflow cycle real-time data feed mutations final results"
+    }
+  ],
+  "assessment": "The other adapter-code chat is idle; no evidence of overlapping ownership or edits to this task's assigned Funnel source paths. Current Claude coder is task-owned; final acceptance waits for handoff. Titles/summaries are contextual untrusted data."
+}

@@ -1,0 +1,117 @@
+{
+  "checks": [
+    {
+      "description": "Prompt has a Markdown title",
+      "hard_fail": false,
+      "id": "title",
+      "passed": true,
+      "weight": 3
+    },
+    {
+      "description": "Prompt states mission, objective, or acceptance outcome",
+      "hard_fail": true,
+      "id": "mission",
+      "passed": true,
+      "weight": 5
+    },
+    {
+      "description": "Prompt assigns Claude execution and Codex final authority only",
+      "hard_fail": true,
+      "id": "claude_codex_only_roles",
+      "passed": true,
+      "weight": 10
+    },
+    {
+      "description": "Prompt assigns Claude execution role",
+      "hard_fail": true,
+      "id": "claude_execution_role",
+      "passed": true,
+      "weight": 8
+    },
+    {
+      "description": "Prompt requires Python-first automation workflow",
+      "hard_fail": true,
+      "id": "python_first_workflow",
+      "passed": true,
+      "weight": 8
+    },
+    {
+      "description": "Prompt includes delegation or routing logic",
+      "hard_fail": true,
+      "id": "delegation_routing",
+      "passed": true,
+      "weight": 8
+    },
+    {
+      "description": "Prompt lists source-of-truth files or context",
+      "hard_fail": true,
+      "id": "source_of_truth",
+      "passed": true,
+      "weight": 8
+    },
+    {
+      "description": "Prompt defines scope, non-goals, and mutation boundaries",
+      "hard_fail": true,
+      "id": "scope_non_goals",
+      "passed": true,
+      "weight": 8
+    },
+    {
+      "description": "Prompt includes code execution workflow",
+      "hard_fail": true,
+      "id": "code_execution_workflow",
+      "passed": true,
+      "weight": 8
+    },
+    {
+      "description": "Prompt includes speed or minimal-output rules",
+      "hard_fail": true,
+      "id": "speed_performance",
+      "passed": true,
+      "weight": 5
+    },
+    {
+      "description": "Prompt includes safety guardrails and secret handling",
+      "hard_fail": true,
+      "id": "safety_guardrails",
+      "passed": true,
+      "weight": 8
+    },
+    {
+      "description": "Prompt lists validation commands or proof requirements",
+      "hard_fail": true,
+      "id": "validation_commands",
+      "passed": true,
+      "weight": 8
+    },
+    {
+      "description": "Prompt requires prompt validation workflow",
+      "hard_fail": true,
+      "id": "prompt_validation_workflow",
+      "passed": true,
+      "weight": 8
+    },
+    {
+      "description": "Prompt requires a final result or evidence packet",
+      "hard_fail": true,
+      "id": "result_packet",
+      "passed": true,
+      "weight": 8
+    },
+    {
+      "description": "Prompt states Codex final QA authority",
+      "hard_fail": true,
+      "id": "codex_final_qa",
+      "passed": true,
+      "weight": 8
+    }
+  ],
+  "hard_failures": [],
+  "markdown_report": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\qa\\prompt-validation\\2026-08-25\\THEME2EXSEL_PDP_FINAL_CONTRACT_2026-08-25_prompt_validation.md",
+  "percent": 100.0,
+  "possible": 111,
+  "prompt": "reports\\product_database_full_ledger\\THEME2EXSEL_PDP_FINAL_CONTRACT_2026-08-25.md",
+  "score": 111,
+  "sha256": "763e6c111e1b22d44491b866bb3e2cbe69b52279deed1da4d30eb99fa225378c",
+  "verdict": "PASS"
+}

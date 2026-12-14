@@ -1,0 +1,11 @@
+{
+ "id": 3854,
+ "slug": "my-account",
+ "title": "My Account",
+ "content": "[woocommerce_my_account]\t\t\n\t\t\t<a href=\"https://envision-connect.com/\">\n\t\t\t\t\t\t\t\t\tContinue Shopping\n\t\t\t\t\t</a>",
+ "template": "default",
+ "elementor_data": "[{\"id\":\"64a59ce5\",\"elType\":\"container\",\"settings\":[],\"elements\":[{\"id\":\"2ef2c241\",\"elType\":\"widget\",\"settings\":{\"shortcode\":\"[woocommerce_my_account]\"},\"elements\":[],\"widgetType\":\"shortcode\"}],\"isInner\":false},{\"id\":\"5fc8f12\",\"elType\":\"container\",\"settings\":{\"flex_direction\":\"column\"},\"elements\":[{\"id\":\"3d44233\",\"elType\":\"widget\",\"settings\":{\"content_width\":\"full\",\"button_type\":\"warning\",\"text\":\"Continue Shopping\",\"link\":{\"url\":\"https:\\/\\/envision-connect.com\\/\",\"is_external\":\"\",\"nofollow\":\"\",\"custom_attributes\":\"\"},\"align\":\"center\"},\"elements\":[],\"widgetType\":\"button\"}],\"isInner\":false}]",
+ "elementor_mode": "builder",
+ "status": "publish",
+ "parent": 0
+}

@@ -1,0 +1,92 @@
+{
+  "agent": "codex",
+  "local_prototypes_only": true,
+  "live_website_changed": false,
+  "accepted_feedback_applied": [
+    "F1 service-specific primary inputs",
+    "F2 two contrasting compositions and anti-generic gate",
+    "F3 previously verified facts rechecked with source/date",
+    "F4 explicit interactive/static state scope",
+    "F5 exact Theme2Exsel source path",
+    "F6 primary/secondary pricing hierarchy",
+    "F7 GBP charge currency and illustrative UK tax basis",
+    "F8 buyer-facing comparison wording",
+    "F9 radio keyboard semantics, account/session states and five-second heuristic"
+  ],
+  "not_applied": "F10 rejected protocol claim; Codex final authority retained",
+  "prompt_validator": "PASS111/111",
+  "browser_behavior_verified": [
+    "A invalid identifier rejected",
+    "A valid identifier reveals relevant fields",
+    "A review displays price and scope before demo signup",
+    "A simulated signup returns to payment",
+    "A simulated declined payment retains details",
+    "A retry succeeds and report-ready state displays",
+    "B mobile selector exposes all eight choices",
+    "B file-first entry does not ask for identifier",
+    "B demo signup precedes file chooser",
+    "B unsupported file extension rejected",
+    "B CSV selection reveals supplier fields without reading content",
+    "A radio ArrowRight changes service and keeps keyboard selector usable",
+    "A per-service product entry survives switching away and back",
+    "B missing UK TikTok link rejected before review",
+    "B supplied UK link, fee basis and establishment accepted for US-to-UK review"
+  ],
+  "responsive_checks": "responsive-checks.json",
+  "responsive_cases": 8,
+  "overflow_cases": 0,
+  "core_text_contrast_samples": [
+    {
+      "foreground": "#182344",
+      "background": "#f8faff",
+      "ratio": 14.76
+    },
+    {
+      "foreground": "#52607b",
+      "background": "#f8faff",
+      "ratio": 6.06
+    },
+    {
+      "foreground": "#ffffff",
+      "background": "#3046d9",
+      "ratio": 6.99
+    },
+    {
+      "foreground": "#302334",
+      "background": "#f7f1e8",
+      "ratio": 13.21
+    },
+    {
+      "foreground": "#675e65",
+      "background": "#f7f1e8",
+      "ratio": 5.56
+    },
+    {
+      "foreground": "#913f32",
+      "background": "#f7f1e8",
+      "ratio": 6.32
+    },
+    {
+      "foreground": "#d3c5cd",
+      "background": "#302334",
+      "ratio": 8.93
+    }
+  ],
+  "javascript_syntax": "node --check passed",
+  "python_syntax": "py_compile and ast parse passed",
+  "manual_source_review": [
+    "Only local simulation; no application API",
+    "Escaped text for user-supplied identifiers/file names",
+    "File content is never read",
+    "No browser persistence",
+    "No backend mutation, auth credentials or real payment",
+    "Sample arithmetic29.99-8-7-3=11.99 before tax/overheads"
+  ],
+  "limitations": [
+    "No real signup, provider requests, report-generation or payment transactions",
+    "Static gallery states are labelled specifications",
+    "Not a full WCAG audit",
+    "No production real-user performance claims"
+  ],
+  "screenshot_capture": "Connected Donut/Chrome browser screenshots; desktop/mobile crops and board framing. IAB capture scaling issue avoided for final boards."
+}

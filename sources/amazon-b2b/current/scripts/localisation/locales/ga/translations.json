@@ -1,0 +1,4177 @@
+{
+  "c0746e5a607815d0": {
+    "forms": [
+      "Léim go dtí an táirge"
+    ],
+    "origin": "existing_pack"
+  },
+  "2cbd69858a888b2f": {
+    "forms": [
+      "Faigh táirge"
+    ],
+    "origin": "existing_pack"
+  },
+  "49aa96618bbb5092": {
+    "forms": [
+      "Seachadadh"
+    ],
+    "origin": "existing_pack"
+  },
+  "41b31ee9ed0ba391": {
+    "forms": [
+      "Aistrithe"
+    ],
+    "origin": "existing_pack"
+  },
+  "239cc0504adedea4": {
+    "forms": [
+      "Fáil praghas"
+    ],
+    "origin": "existing_pack"
+  },
+  "a834c64becbc4d79": {
+    "forms": [
+      "Ordú mar ghnó"
+    ],
+    "origin": "existing_pack"
+  },
+  "a81342df4f5c4947": {
+    "forms": [
+      "Liosta luachan sibh"
+    ],
+    "origin": "existing_pack"
+  },
+  "2474e4b39bc31640": {
+    "forms": [
+      "Clóscríbh an méid atá sibh ag lorg: ainm táirge, branda, uimhir páirte nó EAN."
+    ],
+    "origin": "existing_pack"
+  },
+  "a9cf1025e9681ce9": {
+    "forms": [
+      "Táirgí comhfhreagrach lódáilte ar an leathanach seo:"
+    ],
+    "origin": "existing_pack"
+  },
+  "bec09538e853049e": {
+    "forms": [
+      "Tá liosta luachan sibh folamh. Bain úsáid as Cuir le liosta luachan ar aon táirge."
+    ],
+    "origin": "existing_pack"
+  },
+  "5c43d046cf5c7586": {
+    "forms": [
+      "Oscail liosta luachan sibh"
+    ],
+    "origin": "existing_pack"
+  },
+  "5f5852e2244d270b": {
+    "forms": [
+      "Uimhir ordú cheannaigh"
+    ],
+    "origin": "existing_pack"
+  },
+  "5c457a779bac1f4e": {
+    "forms": [
+      "Clóprinted ar ár n-invoice chun gur féidir le foireann cuntaíocht sibh a chomhtháthú."
+    ],
+    "origin": "existing_pack"
+  },
+  "105f87244979b055": {
+    "forms": [
+      "Uimhir VAT"
+    ],
+    "origin": "existing_pack"
+  },
+  "669101cb03da98b3": {
+    "forms": [
+      "Fáilte roimh aonad singil; tá aon chainníocht luachaithe."
+    ],
+    "origin": "existing_pack"
+  },
+  "87e642c7e47f70d8": {
+    "forms": [
+      "Níl aon praghas ar an leathanach seo: tá téarmaí trádála luachaithe in aghaidh an chustaiméara."
+    ],
+    "origin": "existing_pack"
+  },
+  "fb58e28b6ad36113": {
+    "forms": [
+      "Tá téarmaí trádála luachaithe in aghaidh an chustaiméara."
+    ],
+    "origin": "existing_pack"
+  },
+  "6acf60a6ea159b96": {
+    "forms": [
+      "Beartas fillte agus Téarmaí 12"
+    ],
+    "origin": "existing_pack"
+  },
+  "828816a1f7e39e9b": {
+    "forms": [
+      "Stór agus praghsanna"
+    ],
+    "origin": "existing_pack"
+  },
+  "eefc9b16c80c5798": {
+    "forms": [
+      "Taispeáin praghsanna"
+    ],
+    "origin": "existing_pack"
+  },
+  "46d0bbd16ecfcf35": {
+    "forms": [
+      "Tá táille athstocaithe ag orduithe ar canceladh tar éis an seoladh; tá an méid leagtha amach sna téarmaí."
+    ],
+    "origin": "existing_pack"
+  },
+  "4b016dfb3551f49f": {
+    "forms": [
+      "Nuair a dhíolann sibh míre arís ní féidir leis an méid a chur ar ais, mura bhfuil sé faoi bhráid lochtach laistigh de 7 lá de sheachadadh."
+    ],
+    "origin": "existing_pack"
+  },
+  "8379b3d0b73887d1": {
+    "forms": [
+      "Beartas fillte"
+    ],
+    "origin": "existing_pack"
+  },
+  "cbfd0409ed89e395": {
+    "forms": [
+      "Cuntas"
+    ],
+    "origin": "existing_pack"
+  },
+  "9a04dd714b4acdf3": {
+    "forms": [
+      "gan VAT"
+    ],
+    "origin": "existing_pack"
+  },
+  "0ab912203a153a54": {
+    "forms": [
+      "Táirge %d"
+    ],
+    "origin": "existing_pack"
+  },
+  "a0668dee58245a2b": {
+    "forms": [
+      "Iarratas luachan (%d míre)"
+    ],
+    "origin": "existing_pack"
+  },
+  "2ce96781fb17e007": {
+    "forms": [
+      "Tosaigh liosta luachana"
+    ],
+    "origin": "existing_pack"
+  },
+  "03454937bb9c6b24": {
+    "forms": [
+      "Tá an díolascán á ríomh ag an seic-amach. Cuir leis an carr, nó tóg liosta luachana agus déanfaimid freagairt le téarmaí trádála."
+    ],
+    "origin": "existing_pack"
+  },
+  "772002278c8cf944": {
+    "forms": [
+      "Praghsanna iomlána taispeánta. Cuir leis an carr, nó tóg liosta luachana agus déanfaimid freagairt le téarmaí trádála."
+    ],
+    "origin": "existing_pack"
+  },
+  "6482177de4c4e69e": {
+    "forms": [
+      "Níl an leathanach faoi bhráid."
+    ],
+    "origin": "existing_pack"
+  },
+  "85552995b9019a2a": {
+    "forms": [
+      "Ní spreagann an seoladh sin leathanach ar an siopa seo. Cuardaigh an catalóg, tús ón roinn, nó iarr cúnamh ó dhuine."
+    ],
+    "origin": "existing_pack"
+  },
+  "60c8d18dc0ed3685": {
+    "forms": [
+      "Ní spreagann an seoladh sin leathanach ar an siopa seo. Cuardaigh an catalóg nó tús ón roinn."
+    ],
+    "origin": "existing_pack"
+  },
+  "1466c8d301ff485a": {
+    "forms": [
+      "Faigh an méid a bhí sibh ag lorg."
+    ],
+    "origin": "existing_pack"
+  },
+  "127016a964515e16": {
+    "forms": [
+      "Cuardaigh an catalóg."
+    ],
+    "origin": "existing_pack"
+  },
+  "7d3bf7fff5a8b8fc": {
+    "forms": [
+      "Na roinnteanna is mó de réir líon na míreanna."
+    ],
+    "origin": "existing_pack"
+  },
+  "7c46ae627fcf7223": {
+    "forms": [
+      "Ceist ón suíomh gréasáin."
+    ],
+    "origin": "existing_pack"
+  },
+  "439aac70363945d2": {
+    "forms": [
+      "Iarr cúnamh ó dhuine."
+    ],
+    "origin": "existing_pack"
+  },
+  "f1b4af0ad10468ad": {
+    "forms": [
+      "Inis dúinn cad a theastaíonn uait; freagróidh duine."
+    ],
+    "origin": "existing_pack"
+  },
+  "7fb277602567a89d": {
+    "forms": [
+      "Siopa de réir branda."
+    ],
+    "origin": "existing_pack"
+  },
+  "a97bd1ebbc2dd56f": {
+    "forms": [
+      "Féach ar na roinnteanna uile"
+    ],
+    "origin": "existing_pack"
+  },
+  "c22ddfd34915c0d5": {
+    "forms": [
+      "Siopa de réir roinn"
+    ],
+    "origin": "existing_pack"
+  },
+  "f52255522fb386d0": {
+    "forms": [
+      "Léim go dtí an t-ábhar príomha"
+    ],
+    "origin": "existing_pack"
+  },
+  "283ef3c90bc3855d": {
+    "forms": [
+      "Barántas"
+    ],
+    "origin": "existing_pack"
+  },
+  "0d6dd4f37dec1cc5": {
+    "forms": [
+      "Foinse: %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "148607b73fb89b63": {
+    "forms": [
+      "ár leathanach teagmhála"
+    ],
+    "origin": "existing_pack"
+  },
+  "aa7dfd8ee9df710e": {
+    "forms": [
+      "Cabhair ó %s — uathoibríoch"
+    ],
+    "origin": "existing_pack"
+  },
+  "e8c96716a5373b47": {
+    "forms": [
+      "Is cúntóir uathoibríoch é seo; freagraíonn sé ón leathanach seo agus ó na téarmaí a d'fhoilsíodh. Freagraíonn duine ar rud ar bith nach féidir leis:"
+    ],
+    "origin": "existing_pack"
+  },
+  "e5cf4ed5b1946e40": {
+    "forms": [
+      "Cabhair"
+    ],
+    "origin": "existing_pack"
+  },
+  "01c704397f007197": {
+    "forms": [
+      "Dún cabhair"
+    ],
+    "origin": "existing_pack"
+  },
+  "2375264ed8f73fa4": {
+    "forms": [
+      "Ceisteanna coitianta"
+    ],
+    "origin": "existing_pack"
+  },
+  "b4416c4dc461519d": {
+    "forms": [
+      "Iarr ceist faoin leathanach seo"
+    ],
+    "origin": "existing_pack"
+  },
+  "63656fe48a33c9f5": {
+    "forms": [
+      "Iarr"
+    ],
+    "origin": "existing_pack"
+  },
+  "93bf4ca2b18471ac": {
+    "forms": [
+      "D'iarr sibh"
+    ],
+    "origin": "existing_pack"
+  },
+  "e805a3ccc1fb1fe9": {
+    "forms": [
+      "Freagra uathoibríoch ón leathanach seo"
+    ],
+    "origin": "existing_pack"
+  },
+  "5a85d8fd342d776d": {
+    "forms": [
+      "Freagra uathoibríoch ó na téarmaí a d'fhoilsíomar"
+    ],
+    "origin": "existing_pack"
+  },
+  "b6ac140993f64ade": {
+    "forms": [
+      "Freagra uathoibríoch"
+    ],
+    "origin": "existing_pack"
+  },
+  "f2b59787e5adaa85": {
+    "forms": [
+      "Roinnt an leathanach seo a chomhlánú:"
+    ],
+    "origin": "existing_pack"
+  },
+  "586ad14856967467": {
+    "forms": [
+      "Níl aon rud lódáilte ar an leathanach seo a chomhlánú sin."
+    ],
+    "origin": "existing_pack"
+  },
+  "1c981ff1a1853f9f": {
+    "forms": [
+      "Cuardaigh an catalóg iomlán air"
+    ],
+    "origin": "existing_pack"
+  },
+  "484548b35fc667e8": {
+    "forms": [
+      "Ní féidir liom freagairt sin ón leathanach seo nó ónár téarmaí, agus ní dhéanfainn cinniúint. Is féidir le duine: seol an ceist chugainn agus déanfaimid freagairt."
+    ],
+    "origin": "existing_pack"
+  },
+  "988bb3c889e3e434": {
+    "forms": [
+      "Tá sé sábháilte sa bhrabhsálaí seo amháin."
+    ],
+    "origin": "existing_pack"
+  },
+  "455a31a879a706c5": {
+    "forms": [
+      "Iarr ar dhuine ina áit."
+    ],
+    "origin": "existing_pack"
+  },
+  "5031b1390bb93b25": {
+    "forms": [
+      "Le réamhshloinneadh na tíre, mar shampla NL123456789B01."
+    ],
+    "origin": "existing_pack"
+  },
+  "2676e5f73de48ef6": {
+    "forms": [
+      "Ní féidir an uimhir VAT seo a chur in iúl le clár CNA an AE (VIES). Seiceáil é, nó fág an réidh go folamh agus déanfaimid teagmháil le sibh."
+    ],
+    "origin": "existing_pack"
+  },
+  "9bdf60dde37d804d": {
+    "forms": [
+      "Bain úsáid le litreacha, uimhreacha, spásanna, pointí, línte agus sleasa amháin, suas le 35 carachtar."
+    ],
+    "origin": "existing_pack"
+  },
+  "28a4168933a97fce": {
+    "forms": [
+      "An Ríocht Aontaithe"
+    ],
+    "origin": "existing_pack"
+  },
+  "796c9ddac0bf6a6d": {
+    "forms": [
+      "An Ríocht Aontaithe, Béarla"
+    ],
+    "origin": "existing_pack"
+  },
+  "5e26708bd0d596bf": {
+    "forms": [
+      "Soláthar trádála · RA"
+    ],
+    "origin": "existing_pack"
+  },
+  "e4f80c3d14005ec9": {
+    "forms": [
+      "Faigh eolas orainn"
+    ],
+    "origin": "existing_pack"
+  },
+  "ff6e4cd7bffee7fa": {
+    "forms": [
+      "Trádáil linn"
+    ],
+    "origin": "existing_pack"
+  },
+  "0bf67c9c8c3bc597": {
+    "forms": [
+      "Taispeánann theme2exsel praghsanna ach tá cánach á ríomh ag WooCommerce. Cuir ar siúl WooCommerce > Socruithe > General > \"Cuir ar siúl rátaí agus ríomhcháinach\", ansin cuir ar siúl Taispeáin praghsanna. Tá an leagan amach de gach praghas (gan VAT le VAT liostaithe ar leithligh, praghas iomlán amháin, nó cánach díolacháin SAM) ag leanúint an chreata agus tá sé leagtha amach ag an téama. Go sin, tá gach leathanach fós ar iarratas praghas."
+    ],
+    "origin": "existing_pack"
+  },
+  "2c93e5c1a588c5ed": {
+    "forms": [
+      "Tá praghsanna theme2exsel ar siúl, ach níl aon chur i láithair praghas creata ar fáil (níl an sraith réigiúnach ar siúl), mar sin tá gach leathanach fós ar iarratas praghas agus tá na leathanaigh carr, seic-amach agus cuntas dúnta."
+    ],
+    "origin": "existing_pack"
+  },
+  "d6114a3b8af2d93c": {
+    "forms": [
+      "Praghas"
+    ],
+    "origin": "existing_pack"
+  },
+  "65738f476a9e8237": {
+    "forms": [
+      "Níl aon praghas ar an leathanach seo: tá téarmaí trádála luachaithe in aghaidh an chustaiméara. Tá praghas luachaithe saor ó cháin asmach, agus tá cáin asmach muhteartha ar ár n-invoice cáin asmach."
+    ],
+    "origin": "existing_pack"
+  },
+  "90c8499b67f6485e": {
+    "forms": [
+      "Téarmaí 9.3"
+    ],
+    "origin": "existing_pack"
+  },
+  "a8d91131f648a1b5": {
+    "forms": [
+      "Méid"
+    ],
+    "origin": "existing_pack"
+  },
+  "1d22c40d77bac991": {
+    "forms": [
+      "Leathanach Dropshipping"
+    ],
+    "origin": "existing_pack"
+  },
+  "525aaee1da14f800": {
+    "forms": [
+      "Téarmaí 5.4, 5.5 agus 6.1"
+    ],
+    "origin": "existing_pack"
+  },
+  "083600097c9f5f69": {
+    "forms": [
+      "Roghaí ar fud an stóir. Is iad na luachanna deimhnithe theme2exsel na réamhshocruithe."
+    ],
+    "origin": "existing_pack"
+  },
+  "8e64f0179e97350b": {
+    "forms": [
+      "Cúitimh"
+    ],
+    "origin": "existing_pack"
+  },
+  "8cdd028a9fce5efc": {
+    "forms": [
+      "Deireadh (réamhshocraithe): déanann gach leathanach catalóg agus táirge ráite \"Praghas ar iarratas\" agus cuireann liosta luachan ar fáil. Ar: tá praghas na húsáide in a chur i láthair an chinn scríbhinn (gan VAT le VAT liostaithe ar leith don Ríocht Aontaithe agus na hÍsiltír, praghas iomlán áit eile, díolascán US na Stát Aontaithe), an fhoirm cuir leis an carr, agus sonraí struchtúrtha Táirge le tairiscint. Teastaíonn ríomhcháiliúchán cánach WooCommerce curtha ar siúl agus cur i láthair praghas an chinn scríbhinn; mura bhfuil sé, fanann sé as."
+    ],
+    "origin": "existing_pack"
+  },
+  "97f62fac151a22c5": {
+    "forms": [
+      "Lipéad seachadadh (ceanntear,)"
+    ],
+    "origin": "existing_pack"
+  },
+  "c648c7253d4074a0": {
+    "forms": [
+      "Pillí áitiúla (bun, comhscaraithe le comha)"
+    ],
+    "origin": "existing_pack"
+  },
+  "ebccb6ae55f3cdd8": {
+    "forms": [
+      "Deireadh pointe cúnamh uathomatach (cosán den chéad fhoinse, folamh = freagairtí ón leathanach amháin)"
+    ],
+    "origin": "existing_pack"
+  },
+  "b0ff080cd4cded49": {
+    "forms": [
+      "Téarmaí 6"
+    ],
+    "origin": "existing_pack"
+  },
+  "644b76ef489eef93": {
+    "forms": [
+      "Téarmaí trádála (naoi sraitheanna)"
+    ],
+    "origin": "existing_pack"
+  },
+  "9d94400ff06d816c": {
+    "forms": [
+      "Téarma %1$d: %2$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "32e6343f0646e77f": {
+    "forms": [
+      "Ceannach arís"
+    ],
+    "origin": "existing_pack"
+  },
+  "3f9b0b2916dd93d0": {
+    "forms": [
+      "Tileanna laoch na baile (sé)"
+    ],
+    "origin": "existing_pack"
+  },
+  "db3e5ba069f31677": {
+    "forms": [
+      "Fág réidh le réimse chun an réamhshocráit a úsáid: na sé catagóir táirge is mó a bhfuil minicíocht, naisc agus grianghraif acu."
+    ],
+    "origin": "existing_pack"
+  },
+  "df9ecc7aa0d0cdac": {
+    "forms": [
+      "Teideal Tile %d"
+    ],
+    "origin": "existing_pack"
+  },
+  "31359081278b091d": {
+    "forms": [
+      "Líne Tile %d"
+    ],
+    "origin": "existing_pack"
+  },
+  "5b511ae75bb5694f": {
+    "forms": [
+      "Dath bun Tile %d"
+    ],
+    "origin": "existing_pack"
+  },
+  "0a379f42f7d629f7": {
+    "forms": [
+      "Téarmaí 12"
+    ],
+    "origin": "existing_pack"
+  },
+  "bf35f3514778bb7e": {
+    "forms": [
+      "Nasc Tile %d"
+    ],
+    "origin": "existing_pack"
+  },
+  "034931520765bef3": {
+    "forms": [
+      "Íomhá Tile %1$d %2$d"
+    ],
+    "origin": "existing_pack"
+  },
+  "9f0aef70648ef8df": {
+    "forms": [
+      "Cárta freagra baile"
+    ],
+    "origin": "existing_pack"
+  },
+  "9c34d61dd383f4ab": {
+    "forms": [
+      "Ceanntear (H1; folamh = ainm an láithreáin agus an slogan)"
+    ],
+    "origin": "existing_pack"
+  },
+  "bad52f63886cb78c": {
+    "forms": [
+      "Paragraf freagra (folamh = tógtha óna rannáin is mó)"
+    ],
+    "origin": "existing_pack"
+  },
+  "9f36f4a96abbcdae": {
+    "forms": [
+      "Fad rail nua-isteach (4 go 24)"
+    ],
+    "origin": "existing_pack"
+  },
+  "104e7308810e4493": {
+    "forms": [
+      "Colúin nascanna buncaigh"
+    ],
+    "origin": "existing_pack"
+  },
+  "7bc87553841da549": {
+    "forms": [
+      "Damáiste"
+    ],
+    "origin": "existing_pack"
+  },
+  "7ba87a39211bb777": {
+    "forms": [
+      "Ceanntear colún %d"
+    ],
+    "origin": "existing_pack"
+  },
+  "4ad407b33ab32fcc": {
+    "forms": [
+      "Tabhair tuairisc ar mhíreanna lochtacha, damáiste nó mícheart laistigh de 3 lá oibre ón srianú."
+    ],
+    "origin": "existing_pack"
+  },
+  "bef2541215e71221": {
+    "forms": [
+      "Téarmaí 10.1"
+    ],
+    "origin": "existing_pack"
+  },
+  "d80ed4cd9a04fb71": {
+    "forms": [
+      "Caithfidh sibh clárú cuntas agus pasáil ár seiceálacha creidite roimh bhféadfaidh sibh ordú a chur; is féidir le cuntas creidite a iarr agus féadfar é a chur ar lár."
+    ],
+    "origin": "existing_pack"
+  },
+  "a82e390ea168a8d9": {
+    "forms": [
+      "Téarmaí 4.1 agus 9.8"
+    ],
+    "origin": "existing_pack"
+  },
+  "8a4eb04d06a85932": {
+    "forms": [
+      "Gorm (cineál bán)"
+    ],
+    "origin": "existing_pack"
+  },
+  "408823b97df15bc9": {
+    "forms": [
+      "Orange (cineál tintí)"
+    ],
+    "origin": "existing_pack"
+  },
+  "04cc9e6e43c790d7": {
+    "forms": [
+      "Purpai (cineál bán)"
+    ],
+    "origin": "existing_pack"
+  },
+  "ddd9686976ff492f": {
+    "forms": [
+      "Lilac (cineál tintí)"
+    ],
+    "origin": "existing_pack"
+  },
+  "012575f8a4974e6c": {
+    "forms": [
+      "Lime (cineál tintí)"
+    ],
+    "origin": "existing_pack"
+  },
+  "1f293f46d9fbc0cf": {
+    "forms": [
+      "Tintí (cineál bán)"
+    ],
+    "origin": "existing_pack"
+  },
+  "9c49e1d0e5c6b89a": {
+    "forms": [
+      "agus an díolascán iníoctha"
+    ],
+    "origin": "existing_pack"
+  },
+  "cda7150644d10883": {
+    "forms": [
+      "Catalóg Trádála"
+    ],
+    "origin": "existing_pack"
+  },
+  "1e1b754ee80d8a48": {
+    "forms": [
+      "Níorbh fhéidir a shábháil sa brabhsálaí seo (bacadh ar stóras). Bain úsáid as \"Cuir ceist\" ina áit."
+    ],
+    "origin": "existing_pack"
+  },
+  "70fdb2a5c192080a": {
+    "forms": [
+      "Bhuailtear %s."
+    ],
+    "origin": "existing_pack"
+  },
+  "9897fb36a83d0385": {
+    "forms": [
+      "Tá %d míre fágtha."
+    ],
+    "origin": "existing_pack"
+  },
+  "3b823bca83751d64": {
+    "forms": [
+      "Bain"
+    ],
+    "origin": "existing_pack"
+  },
+  "b2ee4cb4d26be286": {
+    "forms": [
+      "Cuideachta:\nAinm teagmhála:\nCóid poist sheachadta:\nUimhir VAT:\nDe dhíth faoi:"
+    ],
+    "origin": "existing_pack"
+  },
+  "13c772db870d6b7a": {
+    "forms": [
+      "Lódáilte leathanach %1$d de %2$d..."
+    ],
+    "origin": "existing_pack"
+  },
+  "5d2f3f5c98d7e015": {
+    "forms": [
+      "Tá leathanach %1$d de %2$d á thaispeáint."
+    ],
+    "origin": "existing_pack"
+  },
+  "872086fdcb8beca5": {
+    "forms": [
+      "Níorbh fhéidir an chéad leathanach eile a luchtú. Bain úsáid as an cnapán nó na naisc leathanach thíos."
+    ],
+    "origin": "existing_pack"
+  },
+  "cea2b1e3fb0d571f": {
+    "forms": [
+      "Tá sibh tar éis teacht chun deireadh an liosta."
+    ],
+    "origin": "existing_pack"
+  },
+  "830d178db5bf2414": {
+    "forms": [
+      "Comhfhreagann %1$d as %2$d torthaí lódáilte le scagairí sibh."
+    ],
+    "origin": "existing_pack"
+  },
+  "dd5d29b173dbd905": {
+    "forms": [
+      "Comhfhreagann %1$d as %2$d líne."
+    ],
+    "origin": "existing_pack"
+  },
+  "e87d34f4570255f3": {
+    "forms": [
+      "Tá %d freagra ar an leathanach seo."
+    ],
+    "origin": "existing_pack"
+  },
+  "e9a4d9a91824daba": {
+    "forms": [
+      "Cóipeáilte an tagairt."
+    ],
+    "origin": "existing_pack"
+  },
+  "8f9f14859620df8e": {
+    "forms": [
+      "Tagairt roghnaithe - brúigh Ctrl+C (Cmd+C ar Mac) chun cóipeáil a dhéanamh de."
+    ],
+    "origin": "existing_pack"
+  },
+  "e793931199386edc": {
+    "forms": [
+      "Níl aon rud ar an leathanach seo a fhreagraíonn sin. Tá na fíricí is gaire atá againn thíos - cuir an ceist chunn ar an méid seo agus déanfaimid freagairt ar."
+    ],
+    "origin": "existing_pack"
+  },
+  "90168683916886b4": {
+    "forms": [
+      "Níl aon rud ar an leathanach seo a fhreagraíonn sin. Tá na fíricí is gaire atá againn thíos."
+    ],
+    "origin": "existing_pack"
+  },
+  "7015c58784ddbc02": {
+    "forms": [
+      "Níl aon rud ar an leathanach seo a fhreagraíonn sin - cuir ar an méid seo thíos agus déanfaimid."
+    ],
+    "origin": "existing_pack"
+  },
+  "170c4f4738025da2": {
+    "forms": [
+      "Níl aon rud ar an leathanach seo a fhreagraíonn sin."
+    ],
+    "origin": "existing_pack"
+  },
+  "2f25ec491f3805e4": {
+    "forms": [
+      "Idirghabháil an sleidbhlag"
+    ],
+    "origin": "existing_pack"
+  },
+  "0f439dd0d0b34f5d": {
+    "forms": [
+      "Seinn an sleidbhlag"
+    ],
+    "origin": "existing_pack"
+  },
+  "3e63d36d3864769b": {
+    "forms": [
+      "Méid %d"
+    ],
+    "origin": "existing_pack"
+  },
+  "7cd4825c783472e0": {
+    "forms": [
+      "%1$d de %2$d torthaí lódáilte ina bhfuil na focail sin. Brúigh Refine chun an catalóg iomlán a chuardach."
+    ],
+    "origin": "existing_pack"
+  },
+  "8ff412c7b176afad": {
+    "forms": [
+      "Caithfidh an méid a bheith ina uimhir iomlán ó 1 go 999."
+    ],
+    "origin": "existing_pack"
+  },
+  "00fd69cfc459f538": {
+    "forms": [
+      "Conas a oibríonn ceannach trádála"
+    ],
+    "origin": "existing_pack"
+  },
+  "15d2f617c7eaf031": {
+    "forms": [
+      "Nua i"
+    ],
+    "origin": "existing_pack"
+  },
+  "69aa1473de65006f": {
+    "forms": [
+      "%1$s míre i %2$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "02cfee03c68270c3": {
+    "forms": [
+      "agus"
+    ],
+    "origin": "existing_pack"
+  },
+  "325d761ae02db88d": {
+    "forms": [
+      "Praghsanna gan VAT; taispeántar VAT ar leith ag an seic-amach. Cuir leis an carr, nó tóg liosta luachana agus déanfaimid freagairt le téarmaí trádála."
+    ],
+    "origin": "existing_pack"
+  },
+  "81dde6784fee22f4": {
+    "forms": [
+      "Praghas ar iarratas, fáilte roimh aonad singil: tóg liosta luachana agus déanfaimid freagairt le praghsanna saolach."
+    ],
+    "origin": "existing_pack"
+  },
+  "a2f456658f5931e9": {
+    "forms": [
+      "%1$s soláthraíonn ceannaitheoirí trádála RA: %2$s. %3$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "17d7c25799a1adb3": {
+    "forms": [
+      "Brabhsáil %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "301366e7582442c1": {
+    "forms": [
+      "Conas is féidir linn cabhrú?"
+    ],
+    "origin": "existing_pack"
+  },
+  "52b8fbad86ed629c": {
+    "forms": [
+      "Tagann freagraí ó théarmaí foilsithe; déanann duine freagairt ar rud ar bith eile."
+    ],
+    "origin": "existing_pack"
+  },
+  "a7be3ac20e5af8d7": {
+    "forms": [
+      "Tagann freagraí ó théarmaí foilsithe."
+    ],
+    "origin": "existing_pack"
+  },
+  "afbbac97f1dccd7c": {
+    "forms": [
+      "Leathanach:"
+    ],
+    "origin": "existing_pack"
+  },
+  "50027feed801f1d7": {
+    "forms": [
+      "Taispeáin sleid %1$d de %2$d: %3$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "95cd886e7482450e": {
+    "forms": [
+      "Praghas ar iarratas"
+    ],
+    "origin": "existing_pack"
+  },
+  "1ce5200afd6e5e17": {
+    "forms": [
+      "Tá táirgí a cuireadh le déanaí, an ceann is déanaí ar dtús."
+    ],
+    "origin": "existing_pack"
+  },
+  "41914b21d49a1635": {
+    "forms": [
+      "Tá táirgí a cuireadh le déanaí, an ceann is déanaí ar dtús. Tá praghas ag iarraidh ar gach míre."
+    ],
+    "origin": "existing_pack"
+  },
+  "84e7e3f5b2132dd5": {
+    "forms": [
+      "Scrolláil ar chlé."
+    ],
+    "origin": "existing_pack"
+  },
+  "e734b556640db014": {
+    "forms": [
+      "Scrolláil ar dheis."
+    ],
+    "origin": "existing_pack"
+  },
+  "06b54c6341cbcab1": {
+    "forms": [
+      "Cuntas trádála."
+    ],
+    "origin": "existing_pack"
+  },
+  "186a460939f102ca": {
+    "forms": [
+      "Síniú isteach."
+    ],
+    "origin": "existing_pack"
+  },
+  "9a5b71c882f5e270": {
+    "forms": [
+      "Nua-chustaiméir?"
+    ],
+    "origin": "existing_pack"
+  },
+  "8f604f1e5b4e7e0b": {
+    "forms": [
+      "Oscail cuntas trádála."
+    ],
+    "origin": "existing_pack"
+  },
+  "55f2c187407e8c44": {
+    "forms": [
+      "Siopa anois."
+    ],
+    "origin": "existing_pack"
+  },
+  "915053aed3597448": {
+    "forms": [
+      "%1$d de %2$d: %3$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "b1353b4c614a2018": {
+    "forms": [
+      "sleid"
+    ],
+    "origin": "existing_pack"
+  },
+  "3ca9f8b653e9c371": {
+    "forms": [
+      "carasel"
+    ],
+    "origin": "existing_pack"
+  },
+  "cf9483c24c14efce": {
+    "forms": [
+      "Roinntí featured"
+    ],
+    "origin": "existing_pack"
+  },
+  "f1cb30a2dea59708": {
+    "forms": [
+      "Roghnaigh sleid"
+    ],
+    "origin": "existing_pack"
+  },
+  "6ea69d845316fdaa": {
+    "forms": [
+      "Sleid roimhe"
+    ],
+    "origin": "existing_pack"
+  },
+  "6fa56d19fd4e0536": {
+    "forms": [
+      "Sleid eile"
+    ],
+    "origin": "existing_pack"
+  },
+  "ed94b1b90b677f5a": {
+    "forms": [
+      "Féach níos mó"
+    ],
+    "origin": "existing_pack"
+  },
+  "0068b17ec3220ef0": {
+    "forms": [
+      "%s míre"
+    ],
+    "origin": "existing_pack"
+  },
+  "4d34d21f2a80d635": {
+    "forms": [
+      "in %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "7fbf318104be3aa4": {
+    "forms": [
+      "praghas iomlán"
+    ],
+    "origin": "existing_pack"
+  },
+  "7669a8ed4d0d51a7": {
+    "forms": [
+      "%s gan VAT"
+    ],
+    "origin": "existing_pack"
+  },
+  "c1931b676ca38cdd": {
+    "forms": [
+      "Iomlán lena n-áirítear VAT %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "a8e7bd5dc2ce1eef": {
+    "forms": [
+      "Cáin díolacháin %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "b69f0160c4eee538": {
+    "forms": [
+      "Iomlán %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "db5b2b39965cf5c9": {
+    "forms": [
+      "Muirear comhthairisc: tá an VAT á ríomh ag an gceannaitheoir."
+    ],
+    "origin": "existing_pack"
+  },
+  "5b294244a17331fe": {
+    "forms": [
+      "Taispeántar na praghsanna gan VAT, agus tá an méid VAT liostaithe ar leith."
+    ],
+    "origin": "existing_pack"
+  },
+  "613c440082da908f": {
+    "forms": [
+      "Is é an praghas a thaispeántar an praghas iomlán."
+    ],
+    "origin": "existing_pack"
+  },
+  "88162b38c0a845fb": {
+    "forms": [
+      "Níl praghsanna cánach díolacháin ábhartha, a thaispeántar sula n-íoc sibh."
+    ],
+    "origin": "existing_pack"
+  },
+  "ae5e6667fe773cc2": {
+    "forms": [
+      "Meáchan"
+    ],
+    "origin": "existing_pack"
+  },
+  "14aa1980e1102191": {
+    "forms": [
+      "Toisí"
+    ],
+    "origin": "existing_pack"
+  },
+  "5d731f18c4ac2452": {
+    "forms": [
+      "Sonraí táirge"
+    ],
+    "origin": "existing_pack"
+  },
+  "be879cef805fde4c": {
+    "forms": [
+      "Ríomh an ceist seo"
+    ],
+    "origin": "existing_pack"
+  },
+  "95db262a8684618b": {
+    "forms": [
+      "Cóipeáil tagairt"
+    ],
+    "origin": "existing_pack"
+  },
+  "e81ec1e56ec06007": {
+    "forms": [
+      "Ceacht: %1$s (%2$s)"
+    ],
+    "origin": "existing_pack"
+  },
+  "f39a010e6f06e0e2": {
+    "forms": [
+      "Ceacht faoin táirge seo"
+    ],
+    "origin": "existing_pack"
+  },
+  "64ec3ba00d0fd490": {
+    "forms": [
+      "In stoc"
+    ],
+    "origin": "existing_pack"
+  },
+  "7408577c907a8793": {
+    "forms": [
+      "Ar fáil faoi iarratas"
+    ],
+    "origin": "existing_pack"
+  },
+  "27f556ec3e8c9ea3": {
+    "forms": [
+      "Ar fáil: deimhníodh ar luachan"
+    ],
+    "origin": "existing_pack"
+  },
+  "08c23f181f982441": {
+    "forms": [
+      "Ordú íosta: %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "dc715e4d9b735f8c": {
+    "forms": [
+      "Iarr ceist"
+    ],
+    "origin": "existing_pack"
+  },
+  "3f166ed77fbd241e": {
+    "forms": [
+      "Tagairt an iarratais: %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "2d414de829a01adc": {
+    "forms": [
+      "Soláthraí gnó na Ríochta Aontaithe"
+    ],
+    "origin": "existing_pack"
+  },
+  "5d27f3e8a9487a01": {
+    "forms": [
+      "Sonraíochtaí arna soláthar ag an monaróir"
+    ],
+    "origin": "existing_pack"
+  },
+  "444a77ce2d4c382c": {
+    "forms": [
+      "Ag ceannach mar ghnó"
+    ],
+    "origin": "existing_pack"
+  },
+  "dc1d729f753951b7": {
+    "forms": [
+      "Gníomhanna tapa"
+    ],
+    "origin": "existing_pack"
+  },
+  "6fda51a1f9625430": {
+    "forms": [
+      "Cuir le liosta luachana"
+    ],
+    "origin": "existing_pack"
+  },
+  "852a058ef453d31d": {
+    "forms": [
+      "Fótó lánmhéid táirge"
+    ],
+    "origin": "existing_pack"
+  },
+  "3445f4690e9b43b3": {
+    "forms": [
+      "Dún"
+    ],
+    "origin": "existing_pack"
+  },
+  "5a76f06319c690b9": {
+    "forms": [
+      "Fótó roimhe"
+    ],
+    "origin": "existing_pack"
+  },
+  "90af490d5dcade21": {
+    "forms": [
+      "An chéad fótó eile"
+    ],
+    "origin": "existing_pack"
+  },
+  "b2eed3cddfe38951": {
+    "forms": [
+      "%1$s, fótó %2$d de %3$d"
+    ],
+    "origin": "existing_pack"
+  },
+  "a08255e3f120c6cb": {
+    "forms": [
+      "Taispeáin: %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "0f4573d103507ed7": {
+    "forms": [
+      "Fótó táirgí"
+    ],
+    "origin": "existing_pack"
+  },
+  "72a87bdbf89fdbb9": {
+    "forms": [
+      "Mórfhuaile: oscail fótó lánmhéid"
+    ],
+    "origin": "existing_pack"
+  },
+  "d8fd86e47dd71be2": {
+    "forms": [
+      "Mórfhuaile"
+    ],
+    "origin": "existing_pack"
+  },
+  "da9f36f5552d5ad9": {
+    "forms": [
+      "Cuir le liosta luachana"
+    ],
+    "origin": "existing_pack"
+  },
+  "0f5b1ce7bb08f9d6": {
+    "forms": [
+      "Iarratas luachan: %1$s%2$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "8d837895967e9a19": {
+    "forms": [
+      "Iarr luachan"
+    ],
+    "origin": "existing_pack"
+  },
+  "8429e96826b193e9": {
+    "forms": [
+      "%s: sonraíochtaí, doiciméid agus téarmaí trádála. Praghsanna ar fhiosrú."
+    ],
+    "origin": "existing_pack"
+  },
+  "bac2090945a9b655": {
+    "forms": [
+      "%1$s ag %2$s: brabhsáil de réir roinn nó branda agus tóg liosta luachana; déanfaimid freagairt le praghsanna trádála, ar fáil agus tréimhse luaidhe."
+    ],
+    "origin": "existing_pack"
+  },
+  "00ff3a0fc23e8292": {
+    "forms": [
+      "An roinn seo"
+    ],
+    "origin": "existing_pack"
+  },
+  "7be099185738a896": {
+    "forms": [
+      "Strap roinn (faoin mbhealúchán ceann)"
+    ],
+    "origin": "existing_pack"
+  },
+  "b0dea387c018be13": {
+    "forms": [
+      "Colún bun 1"
+    ],
+    "origin": "existing_pack"
+  },
+  "d7244f143f9c5e70": {
+    "forms": [
+      "Colún bun 2"
+    ],
+    "origin": "existing_pack"
+  },
+  "08bba592ac3e454b": {
+    "forms": [
+      "Colún bun 3"
+    ],
+    "origin": "existing_pack"
+  },
+  "f23125dba13203df": {
+    "forms": [
+      "Colún bun 4"
+    ],
+    "origin": "existing_pack"
+  },
+  "5c88f1b763f4d5ba": {
+    "forms": [
+      "Dia duit, %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "946c2ff4c2b65a26": {
+    "forms": [
+      "Dia duit, sín isteach"
+    ],
+    "origin": "existing_pack"
+  },
+  "04ebaa1b1c7e494b": {
+    "forms": [
+      "Seachadadh go"
+    ],
+    "origin": "existing_pack"
+  },
+  "175e9be1c603c876": {
+    "forms": [
+      "Cuntas & Liostaí"
+    ],
+    "origin": "existing_pack"
+  },
+  "1ecfcb1a05da0a53": {
+    "forms": [
+      "& Orduithe"
+    ],
+    "origin": "existing_pack"
+  },
+  "37f86a94714b4b06": {
+    "forms": [
+      "Liosta luachana"
+    ],
+    "origin": "existing_pack"
+  },
+  "f6e1539fb40d9118": {
+    "forms": [
+      "Carr"
+    ],
+    "origin": "existing_pack"
+  },
+  "80d82332fde02e78": {
+    "forms": [
+      "Roinnt"
+    ],
+    "origin": "existing_pack"
+  },
+  "01f2523fca72b1c8": {
+    "forms": [
+      "Gach"
+    ],
+    "origin": "existing_pack"
+  },
+  "a90833fc38cdf8f5": {
+    "forms": [
+      "Sa roinn seo"
+    ],
+    "origin": "existing_pack"
+  },
+  "e4bcbd847955f824": {
+    "forms": [
+      "Baile"
+    ],
+    "origin": "existing_pack"
+  },
+  "93806d0ea809f62a": {
+    "forms": [
+      "Gach roinn"
+    ],
+    "origin": "existing_pack"
+  },
+  "3a733658a9ab7fa3": {
+    "forms": [
+      "Táirge"
+    ],
+    "origin": "existing_pack"
+  },
+  "5c0e00b52ebf4c3e": {
+    "forms": [
+      "Leathanach"
+    ],
+    "origin": "existing_pack"
+  },
+  "e8cfdb2808f54a31": {
+    "forms": [
+      "Cartlann"
+    ],
+    "origin": "existing_pack"
+  },
+  "d544fa95b71c4c1c": {
+    "forms": [
+      "Bealach"
+    ],
+    "origin": "existing_pack"
+  },
+  "6d2ee1a990bdeb7b": {
+    "forms": [
+      "Branda"
+    ],
+    "origin": "existing_pack"
+  },
+  "c5f9cda0ff7ad7a1": {
+    "forms": [
+      "EAN"
+    ],
+    "origin": "existing_pack"
+  },
+  "f1a07dd9b5a65c2d": {
+    "forms": [
+      "Ar fáil"
+    ],
+    "origin": "existing_pack"
+  },
+  "f16ca176ce6b9b76": {
+    "forms": [
+      "Ordú min."
+    ],
+    "origin": "existing_pack"
+  },
+  "8b25e256519deae2": {
+    "forms": [
+      "Tá téarmaí trádála luachaithe in aghaidh an chustaiméara."
+    ],
+    "origin": "existing_pack"
+  },
+  "858d931ce7a034de": {
+    "forms": [
+      "Cuir leis an carr"
+    ],
+    "origin": "existing_pack"
+  },
+  "162fe3312f5a137c": {
+    "forms": [
+      "Sonraíocht iomlán"
+    ],
+    "origin": "existing_pack"
+  },
+  "73aa99a469a84900": {
+    "forms": [
+      "An ceann is déanaí ar dtús"
+    ],
+    "origin": "existing_pack"
+  },
+  "7af97bc02dbc97b8": {
+    "forms": [
+      "Praghas: ón íseal go an ard"
+    ],
+    "origin": "existing_pack"
+  },
+  "b972a3f86a75d2f7": {
+    "forms": [
+      "Praghas: ón ard go ísle"
+    ],
+    "origin": "existing_pack"
+  },
+  "e95c2a52ae696167": {
+    "forms": [
+      "Ábharthacht"
+    ],
+    "origin": "existing_pack"
+  },
+  "d94376cd3d07b399": {
+    "forms": [
+      "%1$s de %2$s %3$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "bec706d1920ecce1": {
+    "forms": [
+      "Sórtha de réir"
+    ],
+    "origin": "existing_pack"
+  },
+  "6c1b33343bd7e0e7": {
+    "forms": [
+      "Téigh"
+    ],
+    "origin": "existing_pack"
+  },
+  "351acbe33a76ecce": {
+    "forms": [
+      "Roimhe"
+    ],
+    "origin": "existing_pack"
+  },
+  "7e4e8da770968702": {
+    "forms": [
+      "Eile"
+    ],
+    "origin": "existing_pack"
+  },
+  "b5400087c55aa6cb": {
+    "forms": [
+      "Leathanach %1$s de %2$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "57b46a1e87bd909d": {
+    "forms": [
+      "Paging"
+    ],
+    "origin": "existing_pack"
+  },
+  "140a6c089deba3ca": {
+    "forms": [
+      "Lódáil níos mó"
+    ],
+    "origin": "existing_pack"
+  },
+  "9bf8514dfc21c026": {
+    "forms": [
+      "torthaí"
+    ],
+    "origin": "existing_pack"
+  },
+  "6e4d9fdf981ab59b": {
+    "forms": [
+      "Leathanach a ghineadh %s."
+    ],
+    "origin": "existing_pack"
+  },
+  "6be9663633d2624f": {
+    "forms": [
+      "Ní thaispeántar aon rátálacha ná hiontrálacha ar bith ar an leathanach seo."
+    ],
+    "origin": "existing_pack"
+  },
+  "c06be57752a4e97a": {
+    "forms": [
+      "Foinse sonraí."
+    ],
+    "origin": "existing_pack"
+  },
+  "3bdef46e81cd496b": {
+    "forms": [
+      "Sonraí táirge ón gcatalóg."
+    ],
+    "origin": "existing_pack"
+  },
+  "e93b8c59b92133ba": {
+    "forms": [
+      "Sonraí táirge ón gcatalóg, a nuashonraíodh deireadh %s."
+    ],
+    "origin": "existing_pack"
+  },
+  "dacc18f328aa582a": {
+    "forms": [
+      "Iarratas luachana"
+    ],
+    "origin": "existing_pack"
+  },
+  "9c271b119ec0417f": {
+    "forms": [
+      "Cabhair uathoibríoch"
+    ],
+    "origin": "existing_pack"
+  },
+  "9af5eb680c30f909": {
+    "forms": [
+      "Faoi na Síoraíocht"
+    ],
+    "origin": "existing_pack"
+  },
+  "d53993fa5441906e": {
+    "forms": [
+      "Déan teagmháil linn"
+    ],
+    "origin": "existing_pack"
+  },
+  "a3ec25f9fc1bc12c": {
+    "forms": [
+      "Dropping seoladh"
+    ],
+    "origin": "existing_pack"
+  },
+  "61a6c82db60b0917": {
+    "forms": [
+      "Iarratas ar luachan"
+    ],
+    "origin": "existing_pack"
+  },
+  "c9fbe61a5512451d": {
+    "forms": [
+      "Ordú sibh"
+    ],
+    "origin": "existing_pack"
+  },
+  "6f026990bb818cb5": {
+    "forms": [
+      "Liosta luachan sibh"
+    ],
+    "origin": "existing_pack"
+  },
+  "4e84ba2e9fb4e9f0": {
+    "forms": [
+      "Beartas príobháideachta"
+    ],
+    "origin": "existing_pack"
+  },
+  "6c011d16def3725f": {
+    "forms": [
+      "Téarmaí & Coinníollacha"
+    ],
+    "origin": "existing_pack"
+  },
+  "f58a016cd4467b6d": {
+    "forms": [
+      "mír"
+    ],
+    "origin": "existing_pack"
+  },
+  "33e0e2b95495dd31": {
+    "forms": [
+      "Roinnt na stóir is fearr"
+    ],
+    "origin": "existing_pack"
+  },
+  "4566ef3030ced14b": {
+    "forms": [
+      "Ar ais go dtí an barr"
+    ],
+    "origin": "existing_pack"
+  },
+  "3161135746d50cac": {
+    "forms": [
+      "Bun"
+    ],
+    "origin": "existing_pack"
+  },
+  "06917a4d5cea07e8": {
+    "forms": [
+      "Níl aon rud sábháilte fós. Bain úsáid as \"Cuir le liosta luachana\" ar aon táirge."
+    ],
+    "origin": "existing_pack"
+  },
+  "f82815087a9eac7d": {
+    "forms": [
+      "Ríomhphost an iarratas luachana seo"
+    ],
+    "origin": "existing_pack"
+  },
+  "207aeb83ca64ac87": {
+    "forms": [
+      "Sábháilte sa bhrabhsán seo amháin."
+    ],
+    "origin": "existing_pack"
+  },
+  "a8448311020e252b": {
+    "forms": [
+      "Coigeartaigh torthaí"
+    ],
+    "origin": "existing_pack"
+  },
+  "d379916bb5af6a14": {
+    "forms": [
+      "Roinnt"
+    ],
+    "origin": "existing_pack"
+  },
+  "45067f35a854da92": {
+    "forms": [
+      "Ar fáil"
+    ],
+    "origin": "existing_pack"
+  },
+  "2a9a192b4e17ec92": {
+    "forms": [
+      "In stoc anois"
+    ],
+    "origin": "existing_pack"
+  },
+  "c3efb9efcd653abb": {
+    "forms": [
+      "Laghdú anois na torthaí a lódáilte ar an leathanach seo; oscail na naisc thuas liostaí iomlána na roinnte."
+    ],
+    "origin": "existing_pack"
+  },
+  "296c8e0c68f823fd": {
+    "forms": [
+      "an táirge seo"
+    ],
+    "origin": "existing_pack"
+  },
+  "76d7bffcf8017864": {
+    "forms": [
+      "Conas is féidir liom praghas a fháil ar %s?"
+    ],
+    "origin": "existing_pack"
+  },
+  "859aced843584b64": {
+    "forms": [
+      "An féidir liom aonad singil a ordú?"
+    ],
+    "origin": "existing_pack"
+  },
+  "4ebc8fcf2ccfebfb": {
+    "forms": [
+      "An féidir leat seachadadh díreach chuig mo chustaiméir?"
+    ],
+    "origin": "existing_pack"
+  },
+  "404229397c6c12d6": {
+    "forms": [
+      "Conas is féidir liom míre a chur ar ais?"
+    ],
+    "origin": "existing_pack"
+  },
+  "ff7c782e15338347": {
+    "forms": [
+      "Cad barántas a bhaineann?"
+    ],
+    "origin": "existing_pack"
+  },
+  "0b2ac7b89ec5a805": {
+    "forms": [
+      "An bhfuil cuntas trádála de dhíth orm chun ordú?"
+    ],
+    "origin": "existing_pack"
+  },
+  "f1d999d3fb702dcf": {
+    "forms": [
+      "Cáin Asmach"
+    ],
+    "origin": "existing_pack"
+  },
+  "b604c2d5cb8c39ce": {
+    "forms": [
+      "Taispeántar an CAIN Asmach ar ár n-invoice CAIN Asmach."
+    ],
+    "origin": "existing_pack"
+  },
+  "9cd8c1c6d29c4ff1": {
+    "forms": [
+      "Ceannach uainn"
+    ],
+    "origin": "existing_pack"
+  },
+  "2b1b3f1e11377b57": {
+    "forms": [
+      "Ní thaispeántar aon praghsanna ar an leathanach seo go dtí go mbeidh praghsanna cumraithe d’ár gceann scríbhinn."
+    ],
+    "origin": "existing_pack"
+  },
+  "2d8c074218827208": {
+    "forms": [
+      "Carr gan fáil go dtí go mbeidh praghsanna cumraithe."
+    ],
+    "origin": "existing_pack"
+  },
+  "9c6e48cc7e0a841f": {
+    "forms": [
+      "Tá praghsanna, an CAIN Asmach agus an seachadadh ag teacht ón stór ag an nóiméad a thaispeántar an leathanach seo."
+    ],
+    "origin": "existing_pack"
+  },
+  "01d764825b039be1": {
+    "forms": [
+      "Airteagail"
+    ],
+    "origin": "existing_pack"
+  },
+  "08430a50316c6b26": {
+    "forms": [
+      "Airteagal"
+    ],
+    "origin": "existing_pack"
+  },
+  "c42ae48b2fc95efb": {
+    "forms": [
+      "Foilsithe"
+    ],
+    "origin": "existing_pack"
+  },
+  "3dc0a320beb95a6f": {
+    "forms": [
+      "Níl rud ar bith foilsithe anseo go fóill."
+    ],
+    "origin": "existing_pack"
+  },
+  "8cd40b541e6b3393": {
+    "forms": [
+      "Tá sibh logáilte isteach mar %s. Tá ordanna, seoladhnacha agus sonraí cuntais ar na tabaí thíos."
+    ],
+    "origin": "existing_pack"
+  },
+  "b8276828c5dc91d7": {
+    "forms": [
+      "Praghsanna gan VAT; tá VAT taispeánta ar leith ag an seic-amach, agus tá seachadadh taispeánta anseo roimh an seic-amach."
+    ],
+    "origin": "existing_pack"
+  },
+  "20293aaa1bcf6253": {
+    "forms": [
+      "Tá an díolascán á ríomh ag an seic-amach, agus tá seachadadh taispeánta anseo roimh an seic-amach."
+    ],
+    "origin": "existing_pack"
+  },
+  "1df3a8b65007c733": {
+    "forms": [
+      "Tá praghsanna iomlána taispeánta, agus tá seachadadh taispeánta anseo roimh an seic-amach."
+    ],
+    "origin": "existing_pack"
+  },
+  "07e6af78eaf0a3f7": {
+    "forms": [
+      "Tá seachadadh taispeánta anseo roimh an seic-amach."
+    ],
+    "origin": "existing_pack"
+  },
+  "c17cc78837a75da2": {
+    "forms": [
+      "Iarratas luachan don charr (%d mír)",
+      "Iarratas luachan don charr (%d mhír)",
+      "Iarratas luachan don charr (%d míre)",
+      "Iarratas luachan don charr (%d mír)",
+      "Iarratas luachan don charr (%d míre)"
+    ],
+    "origin": "existing_pack"
+  },
+  "8c1a913303108960": {
+    "forms": [
+      "Iarr luachan don charr seo"
+    ],
+    "origin": "existing_pack"
+  },
+  "19c181c93853eca7": {
+    "forms": [
+      "Déanfaimid freagairt trí ríomhphost le praghsanna saolach, ar fáil agus tréimhse luaidhe."
+    ],
+    "origin": "existing_pack"
+  },
+  "724e8b02e8aaef5c": {
+    "forms": [
+      "Díolachán"
+    ],
+    "origin": "existing_pack"
+  },
+  "92760df8f7ed1ecd": {
+    "forms": [
+      "Laghdú ar na torthaí seo, brabhsáil an roinn, nó iarr ar dhuine."
+    ],
+    "origin": "existing_pack"
+  },
+  "03ad7e25c75d3798": {
+    "forms": [
+      "Laghdú ar na torthaí seo nó brabhsáil an roinn."
+    ],
+    "origin": "existing_pack"
+  },
+  "bfda690802568247": {
+    "forms": [
+      "Coigeartaigh laistigh de na torthaí seo."
+    ],
+    "origin": "existing_pack"
+  },
+  "bc019c7a62fa82da": {
+    "forms": [
+      "Cuir focal le laghdú ar na torthaí seo."
+    ],
+    "origin": "existing_pack"
+  },
+  "1a9057677b13822e": {
+    "forms": [
+      "Coigeartaigh."
+    ],
+    "origin": "existing_pack"
+  },
+  "818127d7a9e90471": {
+    "forms": [
+      "Brabhsáil an roinn."
+    ],
+    "origin": "existing_pack"
+  },
+  "5e7b7452ae3cc57d": {
+    "forms": [
+      "Brabhsáil gach ceann de %s."
+    ],
+    "origin": "existing_pack"
+  },
+  "067eb1cfb513db7f": {
+    "forms": [
+      "Chuir mé cúpla focal chuig “%s” agus tá cúnamh ag teastáil uaim chun an míre ceart a aimsiú."
+    ],
+    "origin": "existing_pack"
+  },
+  "157ec9f879d3e0db": {
+    "forms": [
+      "Iarr cúpla focal faoi “%s”."
+    ],
+    "origin": "existing_pack"
+  },
+  "c5f0867433bb2c5b": {
+    "forms": [
+      "Iarr cúpla focal ar an gcabhraí uathomatach."
+    ],
+    "origin": "existing_pack"
+  },
+  "f240a533cf662030": {
+    "forms": [
+      "Níl aon tháirgí ag comhfhreagras le “%1$s” ag %2$s. Bain úsáid as téarmaí éagsúla nó roinn thíos, nó iarr duine: déanfaimid freagairt."
+    ],
+    "origin": "existing_pack"
+  },
+  "45a96462a0a6a34b": {
+    "forms": [
+      "Níl aon tháirge ag comhfhreagras le “%1$s” ag %2$s. Bain úsáid as focail éagsúla nó roinn thíos."
+    ],
+    "origin": "existing_pack"
+  },
+  "47c6d1dec4292bdd": {
+    "forms": [
+      "Níl aon rud ag comhfhreagras le “%s”."
+    ],
+    "origin": "existing_pack"
+  },
+  "dd0939427c0c3f53": {
+    "forms": [
+      "Bain úsáid as focail éagsúla, tús ó roinn, nó iarr cúnamh ó dhuine."
+    ],
+    "origin": "existing_pack"
+  },
+  "bf991c96958ab92c": {
+    "forms": [
+      "Bain úsáid as focail éagsúla nó tús ó roinn."
+    ],
+    "origin": "existing_pack"
+  },
+  "d9ad2c0b900da90d": {
+    "forms": [
+      "Déan cuardach arís"
+    ],
+    "origin": "existing_pack"
+  },
+  "b63cf8eec99762b4": {
+    "forms": [
+      "Bain úsáid as níos lú nó focail éagsúla"
+    ],
+    "origin": "existing_pack"
+  },
+  "c8ab478e913b40d7": {
+    "forms": [
+      "Cuardach"
+    ],
+    "origin": "existing_pack"
+  },
+  "184a51ab80096026": {
+    "forms": [
+      "Chuaigh mé i bhfód ar “%s” agus ní bhfuair mé an méid a bhí de dhíth orm."
+    ],
+    "origin": "existing_pack"
+  },
+  "f0e504daa882fe85": {
+    "forms": [
+      "Ceiste táirge: %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "fbaef773a043246b": {
+    "forms": [
+      "%1$s toradh le haghaidh “%2$s” ag %3$s",
+      "%1$s toradh le haghaidh “%2$s” ag %3$s",
+      "%1$s toradh le haghaidh “%2$s” ag %3$s",
+      "%1$s toradh le haghaidh “%2$s” ag %3$s",
+      "%1$s toradh le haghaidh “%2$s” ag %3$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "23b876b656e193bd": {
+    "forms": [
+      ", faoi stiúir %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "7f7e920ea0aa604e": {
+    "forms": [
+      ". Cuir leis an carr, nó tóg liosta luachana agus déanfaimid freagairt le téarmaí trádála."
+    ],
+    "origin": "existing_pack"
+  },
+  "b7f807da94507496": {
+    "forms": [
+      ". Tá praghsanna faoi threo: cuir míre le liosta luachana agus déanfaimid freagairt le praghsanna saolach."
+    ],
+    "origin": "existing_pack"
+  },
+  "b672ca2a41520b19": {
+    "forms": [
+      "Fíricí tábhachtacha"
+    ],
+    "origin": "existing_pack"
+  },
+  "357fd39983d19301": {
+    "forms": [
+      "Torthaí"
+    ],
+    "origin": "existing_pack"
+  },
+  "bcaa3aa5292021b2": {
+    "forms": [
+      "Brandaí ar an leathanach seo"
+    ],
+    "origin": "existing_pack"
+  },
+  "9c08103ba6101980": {
+    "forms": [
+      "Roinnt ar an leathanach seo"
+    ],
+    "origin": "existing_pack"
+  },
+  "77d42fd3d0c2848d": {
+    "forms": [
+      "In stoc ar an leathanach seo"
+    ],
+    "origin": "existing_pack"
+  },
+  "dcf461659d7b4e4a": {
+    "forms": [
+      "Cuardaigh %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "02ca3b76abbd5600": {
+    "forms": [
+      "Cuardaigh in roinn"
+    ],
+    "origin": "existing_pack"
+  },
+  "0cfcbdb3f796cca6": {
+    "forms": [
+      "Gach Rannóg"
+    ],
+    "origin": "existing_pack"
+  },
+  "f6b4379102cb2b15": {
+    "forms": [
+      "Oscail rannóg sa liosta ar chlé chun an cineál sin táirge amháin a fheiceáil."
+    ],
+    "origin": "existing_pack"
+  },
+  "00f08b2c62224a28": {
+    "forms": [
+      "Seiceáil ar fáil ar gach sraith: In stoc, nó Ar fáil ar iarratas, leis an am seachadta áit a foilsíonn an siopa é."
+    ],
+    "origin": "existing_pack"
+  },
+  "e4ee24cc654eca12": {
+    "forms": [
+      "Tá cúnamh agam ag roghnú as %s."
+    ],
+    "origin": "existing_pack"
+  },
+  "3ba116e4050a2ea7": {
+    "forms": [
+      "Ceannach %s uainn"
+    ],
+    "origin": "existing_pack"
+  },
+  "3aa308a3450c4bcc": {
+    "forms": [
+      "%1$s ag %2$s: %3$s táirge ó %4$s brandaí"
+    ],
+    "origin": "existing_pack"
+  },
+  "889e371c40ed92d7": {
+    "forms": [
+      "%1$s ag %2$s: %3$s táirge"
+    ],
+    "origin": "existing_pack"
+  },
+  "2a2fafacf288291e": {
+    "forms": [
+      ". Brabhsáil de réir rannóg nó branda, cuir leis an gcarr, nó tóg liosta luachan agus déanfaimid freagairt le téarmaí trádála."
+    ],
+    "origin": "existing_pack"
+  },
+  "a69ebda7530c342b": {
+    "forms": [
+      ", soláthraithe don trádáil le praghas ar iarratas. Brabhsáil de réir roinn nó branda, cuir leis an méid a bhíonn de dhíth ar liosta luachana, agus déanfaimid freagairt le praghas trádála, ar fáil agus tréimhse luaidhe."
+    ],
+    "origin": "existing_pack"
+  },
+  "2e1cf1c3b7ced879": {
+    "forms": [
+      "Táirgí"
+    ],
+    "origin": "existing_pack"
+  },
+  "7139ace8e9d24fd4": {
+    "forms": [
+      "Brandaí"
+    ],
+    "origin": "existing_pack"
+  },
+  "eac13ddc6286cfc6": {
+    "forms": [
+      "Liosta nuashonraithe"
+    ],
+    "origin": "existing_pack"
+  },
+  "151f76189a3158d8": {
+    "forms": [
+      "torthaí in %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "d17acbe8bf9b1232": {
+    "forms": [
+      "Níl aon táirgí liostaithe faoi láthair sa roinn seo. Iarr ar an bhfoireann: cuirimid foinse don trádáil ar iarratas."
+    ],
+    "origin": "existing_pack"
+  },
+  "146b2d560cddd07e": {
+    "forms": [
+      "Teastaíonn cúnamh le roghnú?"
+    ],
+    "origin": "existing_pack"
+  },
+  "798ecbd6e3cffb63": {
+    "forms": [
+      "Treoir ghearr tógtha ón bhfíricí a liostú ar an leathanach seo."
+    ],
+    "origin": "existing_pack"
+  },
+  "3ae8073dbb190831": {
+    "forms": [
+      "Níos giorra de réir branda faoi Refine results: liostaíonn an leathanach seo %s agus eile."
+    ],
+    "origin": "existing_pack"
+  },
+  "cbd6a4d641c703c6": {
+    "forms": [
+      "%d fíric",
+      "%d fhíric",
+      "%d fíric",
+      "%d fíric",
+      "%d fíric"
+    ],
+    "origin": "existing_pack"
+  },
+  "a3099f559fb88134": {
+    "forms": [
+      "Scagairí sonraíochtaí"
+    ],
+    "origin": "existing_pack"
+  },
+  "464cc389e902a960": {
+    "forms": [
+      "e.g. meáchan, dath, barántas"
+    ],
+    "origin": "existing_pack"
+  },
+  "906cf77222fe3591": {
+    "forms": [
+      "Eolas táirge"
+    ],
+    "origin": "existing_pack"
+  },
+  "a9b6680d3afac9f6": {
+    "forms": [
+      "Sonraíochtaí mar a liostaítear inár gcatalóg. Ní thaispeántar riamh róthanna ainmníonn praghas, rátáil, athbhreithniú nó rangú."
+    ],
+    "origin": "existing_pack"
+  },
+  "6cb6cfeebe437284": {
+    "forms": [
+      "%1$d fíoraisce in %2$d grúpa"
+    ],
+    "origin": "existing_pack"
+  },
+  "5b6d50e60f8f14b3": {
+    "forms": [
+      "Oscail %s i gclár nua"
+    ],
+    "origin": "existing_pack"
+  },
+  "35a546b3e743cf69": {
+    "forms": [
+      "osclaíonn suíomh an mhonaróra"
+    ],
+    "origin": "existing_pack"
+  },
+  "2997905503ef3be2": {
+    "forms": [
+      "Treoraithe & doiciméid táirge"
+    ],
+    "origin": "existing_pack"
+  },
+  "c0580c350686e300": {
+    "forms": [
+      "Doiciméid an mhonaróra · osclaíonn anseo, lódáilte ach nuair a osclaítear é"
+    ],
+    "origin": "existing_pack"
+  },
+  "514ff9b831440ddd": {
+    "forms": [
+      "Doiciméid an mhonaróra · nasc le suíomh an mhonaróra"
+    ],
+    "origin": "existing_pack"
+  },
+  "c06344f2c77e714f": {
+    "forms": [
+      "Cad atá sa bhosca"
+    ],
+    "origin": "existing_pack"
+  },
+  "26184f7fb162e047": {
+    "forms": [
+      "Mar a liostaíodh ag an monaróir"
+    ],
+    "origin": "existing_pack"
+  },
+  "5cecacdd344a4e7f": {
+    "forms": [
+      "Ceist: %1$s (%2$s)"
+    ],
+    "origin": "existing_pack"
+  },
+  "67d35fc3c69f7cb0": {
+    "forms": [
+      "Iarr an cúnamh uathoibríoch faoi an táirge seo"
+    ],
+    "origin": "existing_pack"
+  },
+  "7262f4db56e0a492": {
+    "forms": [
+      "e.g. cén comhéadain a bhfuil, an féidir leat a sheachadadh chuig mo chustaiméir"
+    ],
+    "origin": "existing_pack"
+  },
+  "fd3a7e2776c3189b": {
+    "forms": [
+      "Ceisteanna agus freagraí"
+    ],
+    "origin": "existing_pack"
+  },
+  "5319c8a300727a1d": {
+    "forms": [
+      "Athshíntear freagraí trádála ár dtéarmaí foilsithe agus aithnítear an clausúl. Ní fhoilsím ceisteanna nó freagraí custaiméirí eile."
+    ],
+    "origin": "existing_pack"
+  },
+  "b01cfc186b3024d5": {
+    "forms": [
+      "Ceist fhreagraithe %d",
+      "Ceist fhreagraithe %d",
+      "Ceist fhreagraithe %d",
+      "Ceist fhreagraithe %d",
+      "Ceist fhreagraithe %d"
+    ],
+    "origin": "existing_pack"
+  },
+  "dd369e5ef91f984d": {
+    "forms": [
+      "Achoimre"
+    ],
+    "origin": "existing_pack"
+  },
+  "24275e81b4384578": {
+    "forms": [
+      "Príomhphointí"
+    ],
+    "origin": "existing_pack"
+  },
+  "3b8344caa5069e06": {
+    "forms": [
+      "Cur síos"
+    ],
+    "origin": "existing_pack"
+  },
+  "e651695671a6bdc4": {
+    "forms": [
+      "Sonraíochtaí"
+    ],
+    "origin": "existing_pack"
+  },
+  "1eb2489aed252b16": {
+    "forms": [
+      "Doiciméid"
+    ],
+    "origin": "existing_pack"
+  },
+  "5b1b98241909bd36": {
+    "forms": [
+      "Sa bhosca"
+    ],
+    "origin": "existing_pack"
+  },
+  "f9a0ba7c82b90bd9": {
+    "forms": [
+      "Ceisteanna"
+    ],
+    "origin": "existing_pack"
+  },
+  "606e7f15d9fdc7c1": {
+    "forms": [
+      "Ceannaigh"
+    ],
+    "origin": "existing_pack"
+  },
+  "f58e05da8490f124": {
+    "forms": [
+      "Ar an leathanach seo"
+    ],
+    "origin": "existing_pack"
+  },
+  "5eafcd42bcd275bd": {
+    "forms": [
+      "le"
+    ],
+    "origin": "existing_pack"
+  },
+  "ae33652a624545af": {
+    "forms": [
+      "SKU"
+    ],
+    "origin": "existing_pack"
+  },
+  "1ef15a8fe9c79ad9": {
+    "forms": [
+      "Ar a dhéanamh"
+    ],
+    "origin": "existing_pack"
+  },
+  "5cf068d648ce1426": {
+    "forms": [
+      "Faoin mhír seo"
+    ],
+    "origin": "existing_pack"
+  },
+  "4e9e5bc43e112377": {
+    "forms": [
+      "An %1$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "c891b4675b87b792": {
+    "forms": [
+      "(uimhir páirte %s)"
+    ],
+    "origin": "existing_pack"
+  },
+  "7152e5d23bf4b023": {
+    "forms": [
+      "déantar le %s agus"
+    ],
+    "origin": "existing_pack"
+  },
+  "c1c5cf4e158744e3": {
+    "forms": [
+      "soláthraítear don trádáil, agus tá luachanna ar fáil le haghaidh céimhnithe níos mó."
+    ],
+    "origin": "existing_pack"
+  },
+  "877fd5e6323f4178": {
+    "forms": [
+      "soláthraítear don trádáil le praghsanna ar fhiosrú."
+    ],
+    "origin": "existing_pack"
+  },
+  "43d602c0431e87e6": {
+    "forms": [
+      "I bhfocail %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "bdbd8b1151d71a93": {
+    "forms": [
+      "Cóip monaróir athchraolta ó shonraí táirge %s. Tá éileamh le coinníollacha ceangailte, agus aon rud nach dtacaítear leis sa tábla sonraíochta, curtha ar lár."
+    ],
+    "origin": "existing_pack"
+  },
+  "c8459e6bf3eca7db": {
+    "forms": [
+      "Cur síos ar an táirge"
+    ],
+    "origin": "existing_pack"
+  },
+  "2e167081eb5b95ae": {
+    "forms": [
+      "Ní é sin an méid a bhí sibh ag iarraidh? Iarr ar dhuine.",
+      "Ní é sin an méid a bhí sibh ag iarraidh? Iarr ar dhuine.",
+      "Ní é sin an méid a bhí sibh ag iarraidh? Iarr ar dhuine.",
+      "Ní é sin an méid a bhí sibh ag iarraidh? Iarr ar dhuine.",
+      "Ní é sin an méid a bhí sibh ag iarraidh? Iarr ar dhuine."
+    ]
+  },
+  "6627714914ba179c": {
+    "forms": [
+      "Seol do cheist chuig duine.",
+      "Seol do cheist chuig duine.",
+      "Seol do cheist chuig duine.",
+      "Seol do cheist chuig duine.",
+      "Seol do cheist chuig duine."
+    ]
+  },
+  "91b392a0ee7b4b42": {
+    "forms": [
+      "Seo atá i do liosta luachana:"
+    ],
+    "origin": "owner_approved_placeholder_repair",
+    "approval_note": "machine draft, placeholder safety corrected 2026-09-26"
+  },
+  "207ffa9573aa15f0": {
+    "forms": [
+      "%s míre do cheannaigh trádála.",
+      "%s míre do cheannaigh trádála.",
+      "%s míre do cheannaigh trádála.",
+      "%s míre do cheannaigh trádála.",
+      "%s míre do cheannaigh trádála."
+    ]
+  },
+  "e36ec8d50af8a53d": {
+    "forms": [
+      "Iontráil uimhir VAT bailí do %s: 8 go 15 litir agus digit.",
+      "Iontráil uimhir VAT bailí do %s: 8 go 15 litir agus digit.",
+      "Iontráil uimhir VAT bailí do %s: 8 go 15 litir agus digit.",
+      "Iontráil uimhir VAT bailí do %s: 8 go 15 litir agus digit.",
+      "Iontráil uimhir VAT bailí do %s: 8 go 15 litir agus digit."
+    ]
+  },
+  "e1a6f12180abfb62": {
+    "forms": [
+      "Iontráil uimhir VAT bailí do %1$s, mar shampla %2$s.",
+      "Iontráil uimhir VAT bailí do %1$s, mar shampla %2$s.",
+      "Iontráil uimhir VAT bailí do %1$s, mar shampla %2$s.",
+      "Iontráil uimhir VAT bailí do %1$s, mar shampla %2$s.",
+      "Iontráil uimhir VAT bailí do %1$s, mar shampla %2$s."
+    ]
+  },
+  "aed07c573d497b64": {
+    "forms": [
+      "Ligeann muid cabhair a thabhairt sibh.",
+      "Ligeann muid cabhair a thabhairt sibh.",
+      "Ligeann muid cabhair a thabhairt sibh.",
+      "Ligeann muid cabhair a thabhairt sibh.",
+      "Ligeann muid cabhair a thabhairt sibh."
+    ]
+  },
+  "103976938026ec68": {
+    "forms": [
+      "Tá na leathanaigh carr, seic-amach agus cuntas dúnta do shoppers (\"Carr gan fáil go dtí go gceadaítear praghas\"). Cuir ar siúl WooCommerce > Socruithe > General > \"Cuir ar siúl rátaí agus ríomhcháinach\".",
+      "Tá na leathanaigh carr, seic-amach agus cuntas dúnta do shoppers (\"Carr gan fáil go dtí go gceadaítear praghas\"). Cuir ar siúl WooCommerce > Socruithe > General > \"Cuir ar siúl rátaí agus ríomhcháinach\".",
+      "Tá na leathanaigh carr, seic-amach agus cuntas dúnta do shoppers (\"Carr gan fáil go dtí go gceadaítear praghas\"). Cuir ar siúl WooCommerce > Socruithe > General > \"Cuir ar siúl rátaí agus ríomhcháinach\".",
+      "Tá na leathanaigh carr, seic-amach agus cuntas dúnta do shoppers (\"Carr gan fáil go dtí go gceadaítear praghas\"). Cuir ar siúl WooCommerce > Socruithe > General > \"Cuir ar siúl rátaí agus ríomhcháinach\".",
+      "Tá na leathanaigh carr, seic-amach agus cuntas dúnta do shoppers (\"Carr gan fáil go dtí go gceadaítear praghas\"). Cuir ar siúl WooCommerce > Socruithe > General > \"Cuir ar siúl rátaí agus ríomhcháinach\"."
+    ]
+  },
+  "4d98195ada48db71": {
+    "forms": [
+      "Chuig do sheoladh, nó go díreach chuig do chustaiméir deiridh. Cruthaítear an conradh nuair a chuireann muid ríomhphost Dearbhú Seoladh - nó, le haghaidh earraí a sheoltar go díreach chuig do chustaiméir, Dearbhú Caisc.",
+      "Chuig do sheoladh, nó go díreach chuig do chustaiméir deiridh. Cruthaítear an conradh nuair a chuireann muid ríomhphost Dearbhú Seoladh - nó, le haghaidh earraí a sheoltar go díreach chuig do chustaiméir, Dearbhú Caisc.",
+      "Chuig do sheoladh, nó go díreach chuig do chustaiméir deiridh. Cruthaítear an conradh nuair a chuireann muid ríomhphost Dearbhú Seoladh - nó, le haghaidh earraí a sheoltar go díreach chuig do chustaiméir, Dearbhú Caisc.",
+      "Chuig do sheoladh, nó go díreach chuig do chustaiméir deiridh. Cruthaítear an conradh nuair a chuireann muid ríomhphost Dearbhú Seoladh - nó, le haghaidh earraí a sheoltar go díreach chuig do chustaiméir, Dearbhú Caisc.",
+      "Chuig do sheoladh, nó go díreach chuig do chustaiméir deiridh. Cruthaítear an conradh nuair a chuireann muid ríomhphost Dearbhú Seoladh - nó, le haghaidh earraí a sheoltar go díreach chuig do chustaiméir, Dearbhú Caisc."
+    ]
+  },
+  "5ee16c2e42df5fb1": {
+    "forms": [
+      "Iarratas ar aisdhíbh laistigh de 14 lá de sheachadadh, trí ríomhphost, ag lua an uimhir bill. Caithfidh lascainí crua-earraí údaraithe a bheith neamhúsáidte agus iomlán ina bhfreastal bunaidh, ar ais ag do chost laistigh de 28 lá gnó ón údarú.",
+      "Iarratas ar aisdhíbh laistigh de 14 lá de sheachadadh, trí ríomhphost, ag lua an uimhir bill. Caithfidh lascainí crua-earraí údaraithe a bheith neamhúsáidte agus iomlán ina bhfreastal bunaidh, ar ais ag do chost laistigh de 28 lá gnó ón údarú.",
+      "Iarratas ar aisdhíbh laistigh de 14 lá de sheachadadh, trí ríomhphost, ag lua an uimhir bill. Caithfidh lascainí crua-earraí údaraithe a bheith neamhúsáidte agus iomlán ina bhfreastal bunaidh, ar ais ag do chost laistigh de 28 lá gnó ón údarú.",
+      "Iarratas ar aisdhíbh laistigh de 14 lá de sheachadadh, trí ríomhphost, ag lua an uimhir bill. Caithfidh lascainí crua-earraí údaraithe a bheith neamhúsáidte agus iomlán ina bhfreastal bunaidh, ar ais ag do chost laistigh de 28 lá gnó ón údarú.",
+      "Iarratas ar aisdhíbh laistigh de 14 lá de sheachadadh, trí ríomhphost, ag lua an uimhir bill. Caithfidh lascainí crua-earraí údaraithe a bheith neamhúsáidte agus iomlán ina bhfreastal bunaidh, ar ais ag do chost laistigh de 28 lá gnó ón údarú."
+    ]
+  },
+  "c9aa8f5915f7f782": {
+    "forms": [
+      "theme2exsel",
+      "theme2exsel",
+      "theme2exsel",
+      "theme2exsel",
+      "theme2exsel"
+    ]
+  },
+  "218616dbc97cb77c": {
+    "forms": [
+      "Leathanach teagmhála (bealach daonna do cheisteanna nuair nach bhfuil ríomhphost fiosrúcháin ann; gan ann = gan cúnamh uathomatach gan ríomhphost)",
+      "Leathanach teagmhála (bealach daonna do cheisteanna nuair nach bhfuil ríomhphost fiosrúcháin ann; gan ann = gan cúnamh uathomatach gan ríomhphost)",
+      "Leathanach teagmhála (bealach daonna do cheisteanna nuair nach bhfuil ríomhphost fiosrúcháin ann; gan ann = gan cúnamh uathomatach gan ríomhphost)",
+      "Leathanach teagmhála (bealach daonna do cheisteanna nuair nach bhfuil ríomhphost fiosrúcháin ann; gan ann = gan cúnamh uathomatach gan ríomhphost)",
+      "Leathanach teagmhála (bealach daonna do cheisteanna nuair nach bhfuil ríomhphost fiosrúcháin ann; gan ann = gan cúnamh uathomatach gan ríomhphost)"
+    ]
+  },
+  "30a9151fadf19905": {
+    "forms": [
+      "Taispeántar sa bhun, sa bhosca ceannaigh, sa FAQ trádála agus sa cúnamh uathomatach. Athráigh do théarmaí foilsithe amháin; luaigh an clárlamh.",
+      "Taispeántar sa bhun, sa bhosca ceannaigh, sa FAQ trádála agus sa cúnamh uathomatach. Athráigh do théarmaí foilsithe amháin; luaigh an clárlamh.",
+      "Taispeántar sa bhun, sa bhosca ceannaigh, sa FAQ trádála agus sa cúnamh uathomatach. Athráigh do théarmaí foilsithe amháin; luaigh an clárlamh.",
+      "Taispeántar sa bhun, sa bhosca ceannaigh, sa FAQ trádála agus sa cúnamh uathomatach. Athráigh do théarmaí foilsithe amháin; luaigh an clárlamh.",
+      "Taispeántar sa bhun, sa bhosca ceannaigh, sa FAQ trádála agus sa cúnamh uathomatach. Athráigh do théarmaí foilsithe amháin; luaigh an clárlamh."
+    ]
+  },
+  "85bbbd18dcc5c15c": {
+    "forms": [
+      "Kicker",
+      "Kicker",
+      "Kicker",
+      "Kicker",
+      "Kicker"
+    ]
+  },
+  "5b92bb49c788f1be": {
+    "forms": [
+      "Taispeánann gach colún an roghchlár a shannú do cholún buncaigh N; mura bhfuil roghchlár ann, liostaíonn sé leathanaigh an stóir atá ann (siopa, cuntas, carr, beartas príobháideachta, téarmaí).",
+      "Taispeánann gach colún an roghchlár a shannú do cholún buncaigh N; mura bhfuil roghchlár ann, liostaíonn sé leathanaigh an stóir atá ann (siopa, cuntas, carr, beartas príobháideachta, téarmaí).",
+      "Taispeánann gach colún an roghchlár a shannú do cholún buncaigh N; mura bhfuil roghchlár ann, liostaíonn sé leathanaigh an stóir atá ann (siopa, cuntas, carr, beartas príobháideachta, téarmaí).",
+      "Taispeánann gach colún an roghchlár a shannú do cholún buncaigh N; mura bhfuil roghchlár ann, liostaíonn sé leathanaigh an stóir atá ann (siopa, cuntas, carr, beartas príobháideachta, téarmaí).",
+      "Taispeánann gach colún an roghchlár a shannú do cholún buncaigh N; mura bhfuil roghchlár ann, liostaíonn sé leathanaigh an stóir atá ann (siopa, cuntas, carr, beartas príobháideachta, téarmaí)."
+    ]
+  },
+  "a0e2246ae99e43f8": {
+    "forms": [
+      "Sannaimid do sibh aon cheart baránta nó barántais a mhaímmid in aghaidh an monaróra. Aistríonn sé ár gcuid ceart; ní chuireann sé leat iad.",
+      "Sannaimid do sibh aon cheart baránta nó barántais a mhaímmid in aghaidh an monaróra. Aistríonn sé ár gcuid ceart; ní chuireann sé leat iad.",
+      "Sannaimid do sibh aon cheart baránta nó barántais a mhaímmid in aghaidh an monaróra. Aistríonn sé ár gcuid ceart; ní chuireann sé leat iad.",
+      "Sannaimid do sibh aon cheart baránta nó barántais a mhaímmid in aghaidh an monaróra. Aistríonn sé ár gcuid ceart; ní chuireann sé leat iad.",
+      "Sannaimid do sibh aon cheart baránta nó barántais a mhaímmid in aghaidh an monaróra. Aistríonn sé ár gcuid ceart; ní chuireann sé leat iad."
+    ]
+  },
+  "47cda6c913f37917": {
+    "forms": [
+      "Tá an méid do %1$s socraithe go %2$d.",
+      "Tá an méid do %1$s socraithe go %2$d.",
+      "Tá an méid do %1$s socraithe go %2$d.",
+      "Tá an méid do %1$s socraithe go %2$d.",
+      "Tá an méid do %1$s socraithe go %2$d."
+    ]
+  },
+  "611e54807c2d8ddf": {
+    "forms": [
+      "Méid do %s",
+      "Méid do %s",
+      "Méid do %s",
+      "Méid do %s",
+      "Méid do %s"
+    ]
+  },
+  "9517cf31d56cac76": {
+    "forms": [
+      "Tabhair luach saolach, ar fáil agus am luaidh, le do thoil.",
+      "Tabhair luach saolach, ar fáil agus am luaidh, le do thoil.",
+      "Tabhair luach saolach, ar fáil agus am luaidh, le do thoil.",
+      "Tabhair luach saolach, ar fáil agus am luaidh, le do thoil.",
+      "Tabhair luach saolach, ar fáil agus am luaidh, le do thoil."
+    ]
+  },
+  "59771ba7959663f7": {
+    "forms": [
+      "Lean ar aghaidh le do liosta luachana",
+      "Lean ar aghaidh le do liosta luachana",
+      "Lean ar aghaidh le do liosta luachana",
+      "Lean ar aghaidh le do liosta luachana",
+      "Lean ar aghaidh le do liosta luachana"
+    ]
+  },
+  "6dbc6f071a7add05": {
+    "forms": [
+      "Oscail do liosta luachana (%d)",
+      "Oscail do liosta luachana (%d)",
+      "Oscail do liosta luachana (%d)",
+      "Oscail do liosta luachana (%d)",
+      "Oscail do liosta luachana (%d)"
+    ]
+  },
+  "5f151b4732ccc668": {
+    "forms": [
+      "Curtha le do liosta luachana",
+      "Curtha le do liosta luachana",
+      "Curtha le do liosta luachana",
+      "Curtha le do liosta luachana",
+      "Curtha le do liosta luachana"
+    ]
+  },
+  "659fa9fa2b051efd": {
+    "forms": [
+      "Curtha %d le do liosta luachana.",
+      "Curtha %d le do liosta luachana.",
+      "Curtha %d le do liosta luachana.",
+      "Curtha %d le do liosta luachana.",
+      "Curtha %d le do liosta luachana."
+    ]
+  },
+  "621dbf31175601e0": {
+    "forms": [
+      "Tá %d den mhír seo cheana féin i do liosta luachana; is é 999 an uasmhéid in aghaidh an líne.",
+      "Tá %d den mhír seo cheana féin i do liosta luachana; is é 999 an uasmhéid in aghaidh an líne.",
+      "Tá %d den mhír seo cheana féin i do liosta luachana; is é 999 an uasmhéid in aghaidh an líne.",
+      "Tá %d den mhír seo cheana féin i do liosta luachana; is é 999 an uasmhéid in aghaidh an líne.",
+      "Tá %d den mhír seo cheana féin i do liosta luachana; is é 999 an uasmhéid in aghaidh an líne."
+    ]
+  },
+  "e720e2425c96f393": {
+    "forms": [
+      "Féach ar na nua-tháirgí go léir",
+      "Féach ar na nua-tháirgí go léir",
+      "Féach ar na nua-tháirgí go léir",
+      "Féach ar na nua-tháirgí go léir",
+      "Féach ar na nua-tháirgí go léir"
+    ]
+  },
+  "7c58d89ab318560e": {
+    "forms": [
+      "Síniú isteach le haghaidh do luachana, ordú agus téarmaí trádála a shábháilte.",
+      "Síniú isteach le haghaidh do luachana, ordú agus téarmaí trádála a shábháilte.",
+      "Síniú isteach le haghaidh do luachana, ordú agus téarmaí trádála a shábháilte.",
+      "Síniú isteach le haghaidh do luachana, ordú agus téarmaí trádála a shábháilte.",
+      "Síniú isteach le haghaidh do luachana, ordú agus téarmaí trádála a shábháilte."
+    ]
+  },
+  "e8a20c2b76259d6f": {
+    "forms": [
+      "%1$s – %2$s",
+      "%1$s – %2$s",
+      "%1$s – %2$s",
+      "%1$s – %2$s",
+      "%1$s – %2$s"
+    ]
+  },
+  "4dcabb4c813f5cce": {
+    "forms": [
+      "Cáin Asmach %s",
+      "Cáin Asmach %s",
+      "Cáin Asmach %s",
+      "Cáin Asmach %s",
+      "Cáin Asmach %s"
+    ]
+  },
+  "a5e8306c834b3da5": {
+    "forms": [
+      "Ní bhfuair sibh freagra anseo? Seol an ceist chunn ar dtús le tagairt an táirge ceangailte agus déanfaimid freagairt le do luachan.",
+      "Ní bhfuair sibh freagra anseo? Seol an ceist chunn ar dtús le tagairt an táirge ceangailte agus déanfaimid freagairt le do luachan.",
+      "Ní bhfuair sibh freagra anseo? Seol an ceist chunn ar dtús le tagairt an táirge ceangailte agus déanfaimid freagairt le do luachan.",
+      "Ní bhfuair sibh freagra anseo? Seol an ceist chunn ar dtús le tagairt an táirge ceangailte agus déanfaimid freagairt le do luachan.",
+      "Ní bhfuair sibh freagra anseo? Seol an ceist chunn ar dtús le tagairt an táirge ceangailte agus déanfaimid freagairt le do luachan."
+    ]
+  },
+  "1666f7aba1925da7": {
+    "forms": [
+      "Iarr an ceist ar dhuine ar ár leathanach teagmhála - luaigh tagairt an táirge %s i do theachtaireacht.",
+      "Iarr an ceist ar dhuine ar ár leathanach teagmhála - luaigh tagairt an táirge %s i do theachtaireacht.",
+      "Iarr an ceist ar dhuine ar ár leathanach teagmhála - luaigh tagairt an táirge %s i do theachtaireacht.",
+      "Iarr an ceist ar dhuine ar ár leathanach teagmhála - luaigh tagairt an táirge %s i do theachtaireacht.",
+      "Iarr an ceist ar dhuine ar ár leathanach teagmhála - luaigh tagairt an táirge %s i do theachtaireacht."
+    ]
+  },
+  "0cb8346e4c98b3f2": {
+    "forms": [
+      "Do",
+      "Do",
+      "Do",
+      "Do",
+      "Do"
+    ]
+  },
+  "15b15cfa4dc16214": {
+    "forms": [
+      "Torthaí do “%s”",
+      "Torthaí do “%s”",
+      "Torthaí do “%s”",
+      "Torthaí do “%s”",
+      "Torthaí do “%s”"
+    ]
+  },
+  "ab2346573fcf7e13": {
+    "forms": [
+      "MPN / SKU",
+      "MPN / SKU",
+      "MPN / SKU",
+      "MPN / SKU",
+      "MPN / SKU"
+    ]
+  },
+  "474026d2e5576cf8": {
+    "forms": [
+      "Featured",
+      "Featured",
+      "Featured",
+      "Featured",
+      "Featured"
+    ]
+  },
+  "934334b159b6a22e": {
+    "forms": [
+      "Sábháilte sa bhrabhsán seo amháin. Téid an ríomhphost go dtí %s le do mhíreanna liostaithe; déanfaimid freagairt le praghsanna trádála agus ar fáil.",
+      "Sábháilte sa bhrabhsán seo amháin. Téid an ríomhphost go dtí %s le do mhíreanna liostaithe; déanfaimid freagairt le praghsanna trádála agus ar fáil.",
+      "Sábháilte sa bhrabhsán seo amháin. Téid an ríomhphost go dtí %s le do mhíreanna liostaithe; déanfaimid freagairt le praghsanna trádála agus ar fáil.",
+      "Sábháilte sa bhrabhsán seo amháin. Téid an ríomhphost go dtí %s le do mhíreanna liostaithe; déanfaimid freagairt le praghsanna trádála agus ar fáil.",
+      "Sábháilte sa bhrabhsán seo amháin. Téid an ríomhphost go dtí %s le do mhíreanna liostaithe; déanfaimid freagairt le praghsanna trádála agus ar fáil."
+    ]
+  },
+  "2a68cdfb30ea3b37": {
+    "forms": [
+      "Ó cé atá sibh ag ceannach.",
+      "Ó cé atá sibh ag ceannach.",
+      "Ó cé atá siad ag ceannach.",
+      "Ó cé atá sibh ag ceannach.",
+      "Ó cé atá sibh ag ceannach."
+    ]
+  },
+  "c0d36c106c8b227d": {
+    "forms": [
+      "Tá sibh ag ceannach ó %1$s. Ceisteanna: %2$s.",
+      "Tá sibh ag ceannach ó %1$s. Ceisteanna: %2$s.",
+      "Tá siad ag ceannach ó %1$s. Ceisteanna: %2$s.",
+      "Tá sibh ag ceannach ó %1$s. Ceisteanna: %2$s.",
+      "Tá sibh ag ceannach ó %1$s. Ceisteanna: %2$s."
+    ]
+  },
+  "4e98bddb0b38463e": {
+    "forms": [
+      "Tá sibh ag ceannach ó %s.",
+      "Tá sibh ag ceannach ó %s.",
+      "Tá siad ag ceannach ó %s.",
+      "Tá sibh ag ceannach ó %s.",
+      "Tá sibh ag ceannach ó %s."
+    ]
+  },
+  "f24469364b13d98a": {
+    "forms": [
+      "Sínín isteach, nó clárú le haghaidh cunta trádála, chun do ordú, seoladhnacha agus téarmaí trádála a fheiceáil."
+    ]
+  },
+  "9fbc82119b2952ea": {
+    "forms": [
+      "Do chuntas trádála"
+    ]
+  },
+  "3211411d7222d73d": {
+    "forms": [
+      "Tá %d mír i do charr.",
+      "Tá %d mhír i do charr.",
+      "Tá %d míre i do charr.",
+      "Tá %d mír i do charr.",
+      "Tá %d míre i do charr."
+    ]
+  },
+  "9d15bf2337b29074": {
+    "forms": [
+      "Tá do charr folamh. Cuir táirgí le chéile ó aon roinn, nó tóg liosta luachana ina áit sin."
+    ]
+  },
+  "a13068b797ee8940": {
+    "forms": [
+      "Do charr"
+    ]
+  },
+  "8ac392072faca1cb": {
+    "forms": [
+      "Do sonraí, seachadadh agus íocaíocht ar leathanach amháin. Praghsanna gan VAT; tá VAT taispeánta ar leith ag an díolachán, agus tá an iomlán ordú ina bhfuil an seachadadh."
+    ]
+  },
+  "14242103aaba6a7f": {
+    "forms": [
+      "Do sonraí, seachadadh agus íocaíocht ar leathanach amháin. Tá an díolascán á ríomh ag an díolachán, agus tá an iomlán ordú ina bhfuil an seachadadh."
+    ]
+  },
+  "639039e6df4ae979": {
+    "forms": [
+      "Do sonraí, seachadadh agus íocaíocht ar leathanach amháin. Tá na praghsanna iomlána taispeánta, agus tá an iomlán ordú ina bhfuil an seachadadh."
+    ]
+  },
+  "9c5afeed2fa1aa2e": {
+    "forms": [
+      "Do sonraí, seachadadh agus íocaíocht ar leathanach amháin. Tá an iomlán ordú ina bhfuil an seachadadh."
+    ]
+  },
+  "890c7d4597fafe2a": {
+    "forms": [
+      "torthaí do '%s'"
+    ]
+  },
+  "590de92c6d6e32d0": {
+    "forms": [
+      "Ní bhfuair tú é?"
+    ]
+  },
+  "87eea86828518f09": {
+    "forms": [
+      "Téama catalóg trádlúil do WordPress agus WooCommerce. An tarchur eolais a bháthadh ar mhargadh mór - crios ceann le rúdú rannóg, sraithe rannóg, torthaí sraithe liosta le barra taobh le feabhsú, leathanach táirge datasheet le bosca ceannaigh greamach, leathanach baile sraithe cárta - ar a thaispeáint i a chóras dearadh féin teal agus amber. Praghas ar iarratas de réir gnáth, le liosta luachana ar an taobh cliant; praghsanna ar a thaispeáint in aghaidh an chustaiméara (gan VAT le VAT ar a thaispeáint ar leith, iomlán amháin VAT-eisiúnta, nó móide cánach díolacháin maith, ag brath ar áit an cheannaí). Agus carr WooCommerce nuair a shleáitear é. Níl flashes díolacháin, praghsanna a bhí, rátálacha réaltaí, athbhreithnithe ná badgeanna díolacháin is fearr, riamh. Freagraíonn cúnamh uathoibríoch ar an leathanach agus do théarmaí a foilsítear. Gráf JSON-LD amháin in aghaidh an leathanaigh, ceadaítear péireachtaí ríomhthógáil AI i robots.txt. Tá fonts, scripts agus stíleanna go léir áitiúla: níl ach teacht ar thriú páirtí ag luchtú leathanach; oscailtear doiciméid monaróir ar iarratas mar naisc simplí."
+    ]
+  },
+  "99cef1ec0dcaf315": {
+    "forms": [
+      "Ní féidir le sibh an nóta seo a fheiceáil ach sibh: ní thaispeántar teideal an táirge do shoppers mar go n-éiríonn sé faoi dhúile DMCC an téama (ainm an chur fáis, praghas, rátáil, rangú nó éileamh práimhseach, nó uimhir nach mbaineann le haonad). Feiceann shoppers an SKU mar an ceannscríbh agus tá an táirge ceilte ó liostaí go dtí go n-eagairtear an teideal.",
+      "Ní féidir le sibh an nóta seo a fheiceáil ach sibh: ní thaispeántar teideal an táirge do shoppers mar go n-éiríonn sé faoi dhúile DMCC an téama (ainm an chur fáis, praghas, rátáil, rangú nó éileamh práimhseach, nó uimhir nach mbaineann le haonad). Feiceann shoppers an SKU mar an ceannscríbh agus tá an táirge ceilte ó liostaí go dtí go n-eagairtear an teideal.",
+      "Ní féidir le sibh an nóta seo a fheiceáil ach sibh: ní thaispeántar teideal an táirge do shoppers mar go n-éiríonn sé faoi dhúile DMCC an téama (ainm an chur fáis, praghas, rátáil, rangú nó éileamh práimhseach, nó uimhir nach mbaineann le haonad). Feiceann shoppers an SKU mar an ceannscríbh agus tá an táirge ceilte ó liostaí go dtí go n-eagairtear an teideal.",
+      "Ní féidir le sibh an nóta seo a fheiceáil ach sibh: ní thaispeántar teideal an táirge do shoppers mar go n-éiríonn sé faoi dhúile DMCC an téama (ainm an chur fáis, praghas, rátáil, rangú nó éileamh práimhseach, nó uimhir nach mbaineann le haonad). Feiceann shoppers an SKU mar an ceannscríbh agus tá an táirge ceilte ó liostaí go dtí go n-eagairtear an teideal.",
+      "Ní féidir le sibh an nóta seo a fheiceáil ach sibh: ní thaispeántar teideal an táirge do shoppers mar go n-éiríonn sé faoi dhúile DMCC an téama (ainm an chur fáis, praghas, rátáil, rangú nó éileamh práimhseach, nó uimhir nach mbaineann le haonad). Feiceann shoppers an SKU mar an ceannscríbh agus tá an táirge ceilte ó liostaí go dtí go n-eagairtear an teideal."
+    ]
+  },
+  "fba2b731dcef3977": {
+    "forms": [
+      "Íocaíocht"
+    ],
+    "origin": "curated_payment_label"
+  },
+  "4e0a23d1950a18c8": {
+    "forms": [
+      "Faisnéis dlí"
+    ],
+    "origin": "curated_footer_label"
+  },
+  "dd8e72662a7435fc": {
+    "forms": [
+      "sonraíocht an mhonaróra"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "372357e94275f4b8": {
+    "forms": [
+      "%s mír",
+      "%s mhír",
+      "%s mhír",
+      "%s mír",
+      "%s mír"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "6e832edb4aa3e289": {
+    "forms": [
+      "Gach roinn"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "e256d0402de5cc83": {
+    "forms": [
+      "Praghsanna trádála inár bhfreagra"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "d92fd15550568b1c": {
+    "forms": [
+      "Luachana agus orduithe sábháilte"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "e560217af77ebe5b": {
+    "forms": [
+      "Seachadta chuig bhur gcustaiméir"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "d60efedc049b95d9": {
+    "forms": [
+      "Beartas agus próiseas"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "71fefa372269f18c": {
+    "forms": [
+      "Eolas dlíthiúil"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "d10f86f2002a8882": {
+    "forms": [
+      "Ní féidir le bhur mbrabhsálaí an comhad seo a sheinm."
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "2841719ee7541bfc": {
+    "forms": [
+      "Oscail an comhad físe go díreach"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "1f0f27f8bf429d82": {
+    "forms": [
+      "Físeán",
+      "Físeáin",
+      "Físeáin",
+      "Físeáin",
+      "Físeáin"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "0582cd13e22ecdb4": {
+    "forms": [
+      "Seinntear é ó chomhad an mhonaróra féin, nuair a bhrúnn sibh seinn amháin. Ní sholáthraítear rian fotheideal leis."
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "fbe64c9883164ced": {
+    "forms": [
+      "Físeán táirge %s féin"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "0f9e02318283ba82": {
+    "forms": [
+      "Faoin táirge seo"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "c1639feb6aa6b240": {
+    "forms": [
+      "Athluann freagraí faoin táirge sonraíocht an mhonaróra; athluann freagraí trádála ár dtéarmaí foilsithe agus ainmníonn siad an clásal. Ní fhoilsímid ceisteanna ná freagraí custaiméirí eile."
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "2481100e69922e18": {
+    "forms": [
+      "Athluann na freagraí sonraíocht an mhonaróra a thaispeántar ar an leathanach seo. Ní fhoilsímid ceisteanna ná freagraí custaiméirí eile."
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "7cb57de50a4ed3a3": {
+    "forms": [
+      "Táirgí comhchosúla ar an suíomh seo"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "06a6e3be08c2a1a4": {
+    "forms": [
+      "Táirgí a bhfuil a leathanach féin acu anseo, roghnaithe de réir catagóire agus branda, nach bhfuil meaitseáilte leis an múnla seo: cuirigí na sonraíochtaí i gcomparáid sula ndéanann sibh fiosrúchán."
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "7108198f2a38caf6": {
+    "forms": [
+      "Táirgí comhchosúla"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "6d8622126378b825": {
+    "forms": [
+      "Réidh le hordú ar líne"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e3d963fa8cc527f5": {
+    "forms": [
+      "Nua inár raon"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "72d44836d9980275": {
+    "forms": [
+      "Gabhálais agus páirteanna breise"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0cbb45f476973395": {
+    "forms": [
+      "Ár roghanna sa rannóg %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "b30be08a43155f4c": {
+    "forms": [
+      "Ár roghanna ó %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "9ea3c756e94c4413": {
+    "forms": [
+      "Ar fáil i gcainníochtaí móra"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "1a8201174688d92b": {
+    "forms": [
+      "Faoi chaibidil: %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c95afe5d4c27bd24": {
+    "forms": [
+      "Íosordú %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "9f02a920344db98d": {
+    "forms": [
+      "In stoc · ar fáil: %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d40f67db93e8c446": {
+    "forms": [
+      "Tréimhse luaidhe sa luachan"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "fafe32c241ad02e7": {
+    "forms": [
+      "Uimhir pháirte %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8e5d4f2698fccd2a": {
+    "forms": [
+      "Íosordú %1$s · %2$s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bc25fe4306ee61ce": {
+    "forms": [
+      "Praghas an tseachadta ag an díolachán nó sa luachan"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e13a4ba888905f90": {
+    "forms": [
+      "Níl aon táirge sa rannóg %s a mheaitseálann na scagairí seo"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e89c1657791e0a07": {
+    "forms": [
+      "%1$s-%2$s as %3$s toradh ar"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "62a7580eba1ffb0e": {
+    "forms": [
+      "an tír"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2c601f61e09a7291": {
+    "forms": [
+      "Seachadadh ar fud an réigiúin ar fad: %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8f5c21cdc63ee76e": {
+    "forms": [
+      "Tá na praghsanna agus an chaoi a léirítear cáin leagtha amach ar leathanach gach táirge agus inár dtéarmaí."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c3ad1438705be74f": {
+    "forms": [
+      "Fáilte roimh orduithe aonaid aonair; cuirigí ceist orainn faoi chainníochtaí níos mó."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "7b74e3a340a9eb99": {
+    "forms": [
+      "Taispeántar roghanna, amanna agus táillí seachadta ag an díolachán agus ar ár leathanach seachadta."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "125b0edb7745a6c3": {
+    "forms": [
+      "Tá an nós imeachta le haghaidh aisdhíbh míre agus na teorainneacha ama leagtha amach inár mbeartas aisdhíbh."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c588c67bf336c2a3": {
+    "forms": [
+      "Tá bhur gcearta cealaithe leagtha amach inár dtéarmaí."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e417222059f3f691": {
+    "forms": [
+      "Tá earraí a cheannaítear lena n-athdhíol faoi réir ár dtéarmaí trádála."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d14a41ac6aef17b7": {
+    "forms": [
+      "Cuirigí in iúl dúinn go pras má thagann aon mhír lochtach, damáistithe nó mhícheart."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4fe9dbf30047c6b4": {
+    "forms": [
+      "Tá barántais an mhonaróra i bhfeidhm mar atá leagtha amach inár dtéarmaí."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2de7d5ba35b708ce": {
+    "forms": [
+      "Coinníonn cuntas saor in aisce bhur n-orduithe, bhur luachana agus bhur mbillí in aon áit amháin."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "eb4342829caa360c": {
+    "forms": [
+      "Lipéad an chinn scríbe seachadta (sa cheanntásc, i dteangacha seachas Béarla)"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "f4c952d4a12fa7da": {
+    "forms": [
+      "Réigiún seachadta (tosaíonn gach ráiteas seachadta le: Seachadadh ar fud an réigiúin ar fad: ...)"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "163b84627a0355b2": {
+    "forms": [
+      "Taispeáin na téarmaí trádála"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "9fc7b7e1743218f7": {
+    "forms": [
+      "Múchta go dtí go mbeidh bhur dtéarmaí foilsithe féin curtha in áit an téacs tosaigh thíos."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "86998f7d82cc735a": {
+    "forms": [
+      "Ná nasc leathanaigh beartais ina bhfuil"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4576941de358fbb6": {
+    "forms": [
+      "Focail scartha le camóga. Má tá ceann díobh i dtéacs leathanaigh téarmaí, aisdhíbh nó príobháideachais, ní nascann an téama leis an leathanach sin (úsáideach agus beartas a fuarthas le hoidhreacht á athscríobh)."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "f818ac5558e5ec54": {
+    "forms": [
+      "Ar an mbaile: táirgí a bhfuil praghas orthu amháin"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "74ef4bdb41669d0b": {
+    "forms": [
+      "Múchta (réamhshocrú): taispeánann an leathanach baile bhur ranna agus na táirgí is nuaí. Casta air: ní thaispeánann tíleanna táirgí, cártaí brandaí, an cárta ard ná an stiall ach táirgí a bhfuil praghas orthu, agus cuirtear cártaí le praghsanna ar dtús. Caithfidh \"Taispeáin praghsanna\" a bheith casta air. Má tá níos lú ná ceithre tháirge a bhfuil praghas agus grianghraf orthu, taispeántar an gnáthleathanach baile."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "277c35d8faf0ebb6": {
+    "forms": [
+      "Ranna le fágáil ar lár (aitheantóirí catagóirí, scartha le camóga)"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bf9f04c84f7a3017": {
+    "forms": [
+      "Fágtar na catagóirí táirgí seo agus a bhfochatagóirí ar lár ón bpríomhbhloc, ó chártaí an leathanaigh baile, ó bharra na ranna agus ó liostaí na ranna sa bhuntásc. Bíonn a dtáirgí agus a leathanaigh chatagóirí ar fáil fós."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "f168468c0a8dc32e": {
+    "forms": [
+      "Ceannaígí táirgí %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2f993c60591827b2": {
+    "forms": [
+      "Táirgí a bhfuil praghas orthu"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "1bb3a1f937912903": {
+    "forms": [
+      "Tuilleadh táirgí a bhfuil praghas orthu"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "f5178e20729c3b0d": {
+    "forms": [
+      "Féachaigí ar tháirgí le praghas"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "b2a8514dd5006e4a": {
+    "forms": [
+      "Táirgí a bhfuil praghas orthu, na cinn is nuaí ar dtús."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0b4c02c51a8a742a": {
+    "forms": [
+      "Praghsanna trádála ar líne, agus luachan ar fáil i gcás gach táirge eile."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "45c38a1b5e983616": {
+    "forms": [
+      "Mír"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "5d26af2a2d9bfdb2": {
+    "forms": [
+      "Sonra"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "5647bf2b9bffd9b0": {
+    "forms": [
+      "Uimhir pháirte"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "631642c8aa418408": {
+    "forms": [
+      "Cur síos ar an táirge"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "86bf1da404aefd27": {
+    "forms": [
+      "Leaganacha eile sa teaghlach táirgí seo"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "cee8c90925a4b53e": {
+    "forms": [
+      "Leaganacha agus malairtí"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "fddffe961b927c51": {
+    "forms": [
+      "Leaganacha a liostaíonn an monaróir sa teaghlach céanna. Seiceálaigí uimhir na páirte sula n-ordaíonn sibh: bíonn sonraíochtaí éagsúla ag na leaganacha."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "cfa9a9209f582853": {
+    "forms": [
+      "Páirteanna a liostaíonn an monaróir don mhúnla seo. Tá nasc chuig a leathanach ag na páirteanna a dhíolaimid."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "760e7c1d9c75b40f": {
+    "forms": [
+      "Sábháilteacht agus comhlíonadh"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4977dedc37835d9b": {
+    "forms": [
+      "Sonraí comhréireachta, sábháilteachta agus tionscnaimh mar a fhoilsíonn an monaróir iad."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "b796f1cdb6f0fc15": {
+    "forms": [
+      "Inbhuanaitheacht agus deisiú"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "124802d9cc482f03": {
+    "forms": [
+      "Ráitis a dhéanann an monaróir faoin táirge seo nó faoina theaghlach amháin."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "445fee5785734ec1": {
+    "forms": [
+      "Barántas agus tacaíocht an mhonaróra"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ed1bdd8f5ad8f95a": {
+    "forms": [
+      "Ár dtéarmaí don táirge seo"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "326e94edc3a39e35": {
+    "forms": [
+      "Barántas, aisdhíbh agus tacaíocht"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "87291951e0506137": {
+    "forms": [
+      "Athluaitear inár dtéarmaí an clásal a dtagraítear dó; tá an téacs iomlán ar an leathanach nasctha."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "3a0520a6b6e84366": {
+    "forms": [
+      "Nuashonruithe slándála agus fad na tacaíochta"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "6cfc8a259049e114": {
+    "forms": [
+      "Slándáil agus fad na tacaíochta"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a95404c0b69a96e9": {
+    "forms": [
+      "Cá fhad a thacaíonn an monaróir leis an táirge seo agus, i gcás táirgí nasctha, a nuashonruithe slándála agus conas leochaileacht a thuairisciú."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c1c65fff003bd285": {
+    "forms": [
+      "Ceadúnas agus seachadadh"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "247b3f4ce15d7b71": {
+    "forms": [
+      "Úsáideann liostaí táirgí ord catalóige an tsiopa féin de réir réamhshocraithe, agus is féidir iad a shórtáil de réir na dtáirgí is nuaí freisin."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "67408689b55f7db8": {
+    "forms": [
+      "Ní ordaítear aon liosta de réir díolachán ná tóra."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "3dccad5e4ba5306a": {
+    "forms": [
+      "Roghnaítear táirgí cosúla de réir catagóire agus branda, seachas de réir díolachán."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "f0bb42bb7be4cd29": {
+    "forms": [
+      "Conas a chuirimid táirgí in ord"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bde00fd2ae9c16e2": {
+    "forms": [
+      "Don fhoireann amháin: sonraí Media-360"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "caae7c8280c7bd6d": {
+    "forms": [
+      "Níor cruthaíodh aon taifead 360 don táirge seo."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bffb626b52de5d61": {
+    "forms": [
+      "%1$d réimse sa chonradh sonraí, %2$d le luach. Léite: %3$s."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2dc28ca2d006ae56": {
+    "forms": [
+      "%1$s: %2$d réimse, %3$d le luach"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8701727031adefbb": {
+    "forms": [
+      "Réimse"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d6301363364aed8f": {
+    "forms": [
+      "Luach, nó an fáth nach bhfuil luach ann"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "9d248607386abbdc": {
+    "forms": [
+      "Foinse"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ccc4f179fa23c298": {
+    "forms": [
+      "Leibhéal"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d9135ae8ae1d6fc9": {
+    "forms": [
+      "An áit a dtaispeántar é"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "05c23eed199c84d6": {
+    "forms": [
+      "Fíricí liostaithe an mhargaidh (curtha isteach ag an díoltóir, gan fíorú, ní fheiceann ceannaitheoirí iad riamh)"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "94b38947f1436d8b": {
+    "forms": [
+      "Le feiceáil ag baill foirne sínithe isteach ar féidir leo táirgí a chur in eagar amháin. Ní sheoltar an painéal seo chuig ceannaitheoirí ná innill chuardaigh riamh."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a7471303850e8527": {
+    "forms": [
+      "Téarmaí seachadta"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0f05f35e90a71581": {
+    "forms": [
+      "m.sh. luas, voltas, méid"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "5ea74f4016c7784d": {
+    "forms": [
+      "Sonraí teicniúla"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "acc1ebea2afdce73": {
+    "forms": [
+      "Eolas breise"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c1758ef26e7a6f1f": {
+    "forms": [
+      "Ón monaróir"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d1cff8316afe24be": {
+    "forms": [
+      "I bhfocail %s féin, óna shonraí táirgí, lena íomhánna féin. Fágtar ar lár éilimh a bhfuil coinníollacha ag gabháil leo agus éilimh nach dtacaíonn tábla na sonraíochtaí leo."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d945c38bed2081c4": {
+    "forms": [
+      "Físeán táirge"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "98a37d1e8df9f9d9": {
+    "forms": [
+      "Seinn físeán: %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "918c02ffd430b5c3": {
+    "forms": [
+      "Físeán táirge",
+      "Fhíseán táirge",
+      "Fhíseán táirge",
+      "bhFíseán táirge",
+      "Físeán táirge"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a5f56fc160025982": {
+    "forms": [
+      "Ó chainéal YouTube an mhonaróra féin. Ní lódáiltear aon rud ó YouTube go dtí go mbrúnn sibh an cnaipe seinm."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "28db899bb71344b4": {
+    "forms": [
+      "Seinntear ó chomhad an mhonaróra féin é, ach amháin nuair a bhrúnn sibh an cnaipe seinm."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bc4801e8f07800f3": {
+    "forms": [
+      "Sínigí isteach nó osclaígí cuntas trádála chun ordú ar líne."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "91a5c1d601b09a7f": {
+    "forms": [
+      "Cruthaígí cuntas"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8da34a673d1454e0": {
+    "forms": [
+      "Feicthe le déanaí"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ef17c035fcb0c807": {
+    "forms": [
+      "Ní dhíoltar %s ar an suíomh seo"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e45a1d1684859175": {
+    "forms": [
+      "Ní choinnítear é ach sa bhrabhsálaí seo, ar feadh 30 lá."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "57f64bdc53ef996c": {
+    "forms": [
+      "Glanaigí an liosta seo"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "07528144362efb24": {
+    "forms": [
+      "Leaganacha"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ddd12de84f47e20d": {
+    "forms": [
+      "An mhír seo (%s)"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ef6c25cff77f724c": {
+    "forms": [
+      "An mhír seo"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "42204fb2639b64c3": {
+    "forms": [
+      "Díoltar leaganacha a bhfuil nasc acu anseo. Seiceálaigí uimhir na páirte sula n-ordaíonn sibh."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ed76f8230cb973ca": {
+    "forms": [
+      "Díoltóir"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2a0b3d66b38df7b9": {
+    "forms": [
+      "Ceannaígí an táirge seo"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "dcd4013a2f634e73": {
+    "forms": [
+      "Seachadadh saor in aisce: tá an seachadadh san áireamh sa phraghas."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "49e6ce6ae9ea58f9": {
+    "forms": [
+      "Cruthaígí cuntas trádála"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c2b73921b27f61b3": {
+    "forms": [
+      "Sínigí isteach chun ceannach"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "32f0650115a59d2e": {
+    "forms": [
+      "Iarraigí luachan agus freagróimid le praghsanna trádála, eolas faoina bhfuil ar fáil agus tréimhse luaidhe."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "67825cbf5795d044": {
+    "forms": [
+      "Tagairt táirge: %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "f6d5de42c53945be": {
+    "forms": [
+      "Ceannaígí anois"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8fbc17df86fa2b5d": {
+    "forms": [
+      "Gach táirge"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e846a5ca60ce9674": {
+    "forms": [
+      "“%s”"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0619efeea8ec36cf": {
+    "forms": [
+      "Féachaigí ar gach toradh ar"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "78bc4e6d36c1b94c": {
+    "forms": [
+      "Níl aon mheaitseáil fós. Brúigí Enter chun gach táirge a chuardach."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8cb40baab2fdb125": {
+    "forms": [
+      "Cuirigí ceist faoin táirge seo"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "6248bfd04cd65e51": {
+    "forms": [
+      "Dhá nó trí abairt faoin méid a dhíolann sibh, cé leis a ndíolann sibh é agus cén fáth ar féidir brath oraibh."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a736e44827ffd785": {
+    "forms": [
+      "Brabhsálaigí an chatalóg"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e3b8fe8c8e83f392": {
+    "forms": [
+      "Céimeanna uimhrithe"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8dbc3c4e933483c7": {
+    "forms": [
+      "Trí chárta uimhrithe, le haghaidh leathanaigh \"Conas a oibríonn sé\"."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "5ac03de60dfb324c": {
+    "forms": [
+      "Aimsígí an táirge ceart"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "7501341182e7128c": {
+    "forms": [
+      "Cuardaígí de réir roinne, branda nó múnla."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "7b8d60e9be296fe4": {
+    "forms": [
+      "Cuirigí ceist nó ordaígí"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bf96b09b2c2cb548": {
+    "forms": [
+      "Ceannaígí ar líne, nó seolaigí na míreanna agus na méideanna chugainn le haghaidh luachana."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8e4cd8641603165d": {
+    "forms": [
+      "Seachadta chugaibh"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ce1e2de89215a58f": {
+    "forms": [
+      "Deimhnímid an seachadadh agus seolaimid eolas rianaithe a luaithe a sheoltar an t-ordú."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d60b85c4156ac047": {
+    "forms": [
+      "Painéal glao chun gnímh"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "72c30546a0f43bb5": {
+    "forms": [
+      "Labhraígí lenár bhfoireann"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "aa612d3bb1b6ea04": {
+    "forms": [
+      "An bhfuil táirge nó tionscadal ar leith ar intinn agaibh? Seolaigí na sonraí chugainn agus freagróidh duine sibh."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "49400cb02d311665": {
+    "forms": [
+      "Is fearr a oibríonn theme2exsel lena bhreiseán tionlacain, theme2exsel Core."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "43b602aeda43efdb": {
+    "forms": [
+      "Cuireann sé an draoi socraithe, ábhar taispeána, billí, toiliú le fianáin, fiosrúcháin trádála agus gnéithe cuardaigh leis."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8d36426f753d1a56": {
+    "forms": [
+      "Gníomhachtaigh theme2exsel Core"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "adfc42449f1072a4": {
+    "forms": [
+      "Suiteáil agus gníomhachtaigh theme2exsel Core"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "402987af378e75b4": {
+    "forms": [
+      "Dún"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "63919913ce649571": {
+    "forms": [
+      "Níl cead agaibh breiseáin a shuiteáil."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "3cc104435ba5e6ba": {
+    "forms": [
+      "Tá pacáiste an bhreiseáin ar iarraidh ón téama. Uaslódálaigí theme2exsel-core.zip ó Breiseáin → Cuir ceann nua leis."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "1baa9c41fbfe01f5": {
+    "forms": [
+      "Níorbh fhéidir an breiseán a shuiteáil. Uaslódálaigí theme2exsel-core.zip ó Breiseáin → Cuir ceann nua leis."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "41b9ddc09abe18e1": {
+    "forms": [
+      "Leathanach dlíthiúil"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d4a2a0e9fbe70612": {
+    "forms": [
+      "Leathanach lárnaithe"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2b8b02000e56b781": {
+    "forms": [
+      "Príomhbhloc leathanaigh"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c16ff36307742a09": {
+    "forms": [
+      "Líne ghearr os cionn an cheannteidil, ceannteideal mór, réamhrá agus dhá chnaipe."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "18360ab219d81960": {
+    "forms": [
+      "Gealltanas gairid dírithe ar bhur gcustaiméirí"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c648a601567ab0af": {
+    "forms": [
+      "Seachadadh ar fud an réigiúin ar fad:"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "cfe94f087a3c5799": {
+    "forms": [
+      "%s: níl íomhá ar fáil fós"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c6975942cfb98b52": {
+    "forms": [
+      "Níl íomhá ar fáil fós"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "9a444e6b7e820732": {
+    "forms": [
+      "Gach branda"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "edf59ea6f42ba4da": {
+    "forms": [
+      "%1$s branda á soláthar don trádáil. %2$s. Osclaígí branda chun a tháirgí a fheiceáil de réir roinne."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d7fd1d324a1514fc": {
+    "forms": [
+      "Brandaí leis an líon is mó táirgí"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "3fe83e015ddf3b83": {
+    "forms": [
+      "%s táirge",
+      "%s tháirge",
+      "%s tháirge",
+      "%s dtáirge",
+      "%s táirge"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "70c3b06e7e2a4e4f": {
+    "forms": [
+      "Brandaí de réir litreach"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "807827786cf50703": {
+    "forms": [
+      "Seiceálaigí na míreanna sa charr."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "64cae0ee0661bd5a": {
+    "forms": [
+      "Bhur sonraí, seachadadh agus íocaíocht ar aon leathanach amháin. Praghsanna gan Cáin Asmach; taispeántar Cáin Asmach ar leith ag an díolachán, agus tá infhaighteacht an tseachadta agus an t-iomlán deiridh thíos."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "5a05b89c1b4813ad": {
+    "forms": [
+      "Bhur sonraí, seachadadh agus íocaíocht ar aon leathanach amháin. Ríomhtar cáin díolacháin ag an díolachán, agus tá infhaighteacht an tseachadta agus an t-iomlán deiridh thíos."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "7803da9689c00835": {
+    "forms": [
+      "Bhur sonraí, seachadadh agus íocaíocht ar aon leathanach amháin. Taispeántar praghsanna iomlána, agus tá infhaighteacht an tseachadta agus an t-iomlán deiridh thíos."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ad6291934909e6ee": {
+    "forms": [
+      "Bhur sonraí, seachadadh agus íocaíocht ar aon leathanach amháin. Seiceálaigí infhaighteacht an tseachadta agus an t-iomlán deiridh thíos."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "aa2b3e5894275058": {
+    "forms": [
+      "Nuashonraithe go deireanach %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "aec2d07384bb25da": {
+    "forms": [
+      "Na 90 lá seo caite"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "80fbb5981727e4bb": {
+    "forms": [
+      "Stoc"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "b51b20769960688b": {
+    "forms": [
+      "100 nó níos mó ar fáil"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8abf771fdec1a9de": {
+    "forms": [
+      "Cuirigí scagairí i bhfeidhm"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ede56c993b859179": {
+    "forms": [
+      "Glanaigí gach scagaire"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "96eecabad475aceb": {
+    "forms": [
+      "Brabhsálaigí ár raon sna ranna %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2d6852b095fa589d": {
+    "forms": [
+      ", ó %s agus ó bhrandaí eile."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0c4d083f54676687": {
+    "forms": [
+      "%1$s táirge, á soláthar don trádáil le praghas ar iarratas. %2$s."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ff76a6730db11f92": {
+    "forms": [
+      "Cuirigí trealamh ar fáil don ghnó agaibh: %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "853a93045073f4fe": {
+    "forms": [
+      "%s, á sholáthar don trádáil"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "537d749a5e9bd374": {
+    "forms": [
+      "Catagóirí roghnaithe"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "300c86dc0a8a5eec": {
+    "forms": [
+      "%1$s %2$s, á soláthar don trádáil. %3$s."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a00945780cb53eae": {
+    "forms": [
+      "Féachaigí ar thuilleadh torthaí"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4ee6222553c002b1": {
+    "forms": [
+      "%1$s ar %2$s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ebeead1fef0835a0": {
+    "forms": [
+      "Inár raon %1$s, tá %2$s táirge dírithe ar cheannaitheoirí trádála. Taispeánann gach táirge a phraghas ar líne má tá ceann ann, nó Praghas ar iarratas murach sin. Cuirigí táirgí le liosta luachan agus freagróimid le praghsanna trádála, eolas faoina bhfuil ar fáil agus tréimhse luaidhe; má shocraíonn an siopa íosordú, taispeántar ar gach táirge é. %3$s, agus praghas an tseachadta ag an gcuntar íocaíochta nó sa luachan."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d5ddc93066b72193": {
+    "forms": [
+      "Brabhsálaigí gach táirge"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2a99069588dd1e07": {
+    "forms": [
+      "Na táirgí is nuaí"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a95c111927cd11bd": {
+    "forms": [
+      "Ainm ó A go Z"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4103a49253dddb5b": {
+    "forms": [
+      "Taispeáin na torthaí"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c418fb8dab53ce7a": {
+    "forms": [
+      "Ranna don bhranda seo"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "406df5ae0d7f9578": {
+    "forms": [
+      "Scagairí"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "730bcbc49ed5f1ab": {
+    "forms": [
+      "Seirbhísí trádála"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "b93255482e019960": {
+    "forms": [
+      "Fiosraígí"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "1e899dff86f1f7d0": {
+    "forms": [
+      "Réidh le hordú"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a6c7b34e906c5d7f": {
+    "forms": [
+      "Praghas ar líne ar fáil"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "17f26f7f53906cb6": {
+    "forms": [
+      "An Ísiltír"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "28d312c3f5b411d9": {
+    "forms": [
+      "socraítear praghas an tseachadta ag an díolachán nó sa luachan."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bb8b05bd45a816c1": {
+    "forms": [
+      "Praghas"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "63076dae83c509b8": {
+    "forms": [
+      "Íosphraghas"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "afde3c23fafb0475": {
+    "forms": [
+      "Uasphraghas"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "b5af0c564c04df2e": {
+    "forms": [
+      "chun scagadh de réir praghais trádála."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "03af4b73b5e178cf": {
+    "forms": [
+      "Bail"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c2f667a349d80fa5": {
+    "forms": [
+      "Nua"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "3dc0c279c5062650": {
+    "forms": [
+      "Táirgí nua"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4f22460797c27626": {
+    "forms": [
+      "Na 30 lá seo caite"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d7b06a6da559fdeb": {
+    "forms": [
+      "An mheaitseáil is fearr"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bb28e76a041ed7b5": {
+    "forms": [
+      "Torthaí ar %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0324d2dc68907e1a": {
+    "forms": [
+      "Oireann %1$s táirge don chuardach %2$s. Cúngaígí na torthaí leis na scagairí, nó cuirigí ceist orainn faoi rud ar bith nach féidir libh a aimsiú.",
+      "Oireann %1$s tháirge don chuardach %2$s. Cúngaígí na torthaí leis na scagairí, nó cuirigí ceist orainn faoi rud ar bith nach féidir libh a aimsiú.",
+      "Oireann %1$s tháirge don chuardach %2$s. Cúngaígí na torthaí leis na scagairí, nó cuirigí ceist orainn faoi rud ar bith nach féidir libh a aimsiú.",
+      "Oireann %1$s dtáirge don chuardach %2$s. Cúngaígí na torthaí leis na scagairí, nó cuirigí ceist orainn faoi rud ar bith nach féidir libh a aimsiú.",
+      "Oireann %1$s táirge don chuardach %2$s. Cúngaígí na torthaí leis na scagairí, nó cuirigí ceist orainn faoi rud ar bith nach féidir libh a aimsiú."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "140d6042cf73f430": {
+    "forms": [
+      "Athluaitear sonraíocht an mhonaróra sna freagraí faoi tháirgí; athluaitear ár dtéarmaí foilsithe sna freagraí trádála. Ní fhoilsímid ceisteanna ná freagraí custaiméirí eile."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4f85eac06fa7165d": {
+    "forms": [
+      "Ón gcatagóir chéanna ar an suíomh seo. Cuirigí na sonraíochtaí i gcomparáid sula n-ordaíonn sibh."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "5188c67dd64e7b34": {
+    "forms": [
+      "Tuilleadh ó %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ae0552b537a833c6": {
+    "forms": [
+      "Sonraí"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a891e4e1b115e509": {
+    "forms": [
+      "Físeáin"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "41e9cfc33f8d9e2d": {
+    "forms": [
+      "Barántas agus aisdhíbh"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "dbc410fd9b805f2d": {
+    "forms": [
+      "Físeáin táirgí"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "9470d81670a20bec": {
+    "forms": [
+      "Físeán: %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0c48fc54d1a53cc1": {
+    "forms": [
+      "Branda: %s · tuilleadh ó %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "60fb86e2e38b7095": {
+    "forms": [
+      "Féachaigí ar thuilleadh sonraí táirge"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c0a3847b901326a2": {
+    "forms": [
+      "D'ordaigh custaiméirí a d'ordaigh é seo na táirgí seo freisin"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "64bb58d923aaa87d": {
+    "forms": [
+      "Ónár n-orduithe féin: taispeántar é nuair a bhíonn an dá tháirge ordaithe ag cúigear custaiméirí éagsúla ar a laghad."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e4dd91b5de56a3cb": {
+    "forms": [
+      "Feiceann custaiméirí gnó atá sínithe isteach na praghsanna."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "685d02c9af7cb4f5": {
+    "forms": [
+      "Doiciméid an mhonaróra, a osclaítear anseo agus nach lódáiltear go dtí go n-osclaíonn sibh iad."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "fb5af9ee085db7b5": {
+    "forms": [
+      "Ábhar an phacáiste don uimhir pháirte seo."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  }
+}

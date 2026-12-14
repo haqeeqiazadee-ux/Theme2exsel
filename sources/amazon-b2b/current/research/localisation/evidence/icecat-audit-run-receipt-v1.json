@@ -1,0 +1,32 @@
+{
+ "artifact": "icecat-audit-run-receipt-v1",
+ "finished_utc": "2026-09-25T13:26:32+00:00",
+ "sample": "icecat-audit-sample-v1.json",
+ "locales": [
+  "NL",
+  "EN"
+ ],
+ "stages": [
+  {
+   "stage": "sample",
+   "rc": 0,
+   "receipt": "reused icecat-audit-sample-v1.json"
+  },
+  {
+   "stage": "probe_NL",
+   "rc": 0,
+   "receipt": "{\"cached\": 560, \"calls\": 0, \"entitlement\": {\"BRAND_RESTRICTED\": 16, \"FULL_ONLY\": 115, \"NOT_FOUND\": 112, \"OPEN\": 317}, \"locale\": \"NL\", \"records\": 0, \"stage\": \"probe\", \"stop\": null, \"total_records\": 560}"
+  },
+  {
+   "stage": "probe_EN",
+   "rc": 0,
+   "receipt": "{\"cached\": 560, \"calls\": 0, \"entitlement\": {\"BRAND_RESTRICTED\": 16, \"FULL_ONLY\": 115, \"NOT_FOUND\": 112, \"OPEN\": 317}, \"locale\": \"EN\", \"records\": 0, \"stage\": \"probe\", \"stop\": null, \"total_records\": 560}"
+  },
+  {
+   "stage": "coverage",
+   "rc": 0,
+   "receipt": "{\"EN\": {\"probed\": 560, \"publishable_pct\": 56.6, \"verdict\": \"BELOW_80_EVEN_IF_ALL_FULL_ONLY_PUBLISHABLE\"}, \"NL\": {\"fallback_title_or_short_pct\": 3.8, \"probed\": 560, \"publishable_pct\": 54.5, \"verdict\": \"BELOW_80_EVEN_IF_ALL_FULL_ONLY_PUBLISHABLE\"}, \"stage\": \"coverage\", \"version\": \"v1\"}"
+  }
+ ],
+ "complete": true
+}

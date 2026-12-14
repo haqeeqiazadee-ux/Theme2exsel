@@ -1,0 +1,117 @@
+{
+  "checks": [
+    {
+      "description": "Prompt has a Markdown title",
+      "hard_fail": false,
+      "id": "title",
+      "passed": true,
+      "weight": 3
+    },
+    {
+      "description": "Prompt states mission, objective, or acceptance outcome",
+      "hard_fail": true,
+      "id": "mission",
+      "passed": true,
+      "weight": 5
+    },
+    {
+      "description": "Prompt assigns execution and independent Codex final authority",
+      "hard_fail": true,
+      "id": "execution_qa_authority",
+      "passed": true,
+      "weight": 10
+    },
+    {
+      "description": "Prompt assigns an execution controller",
+      "hard_fail": true,
+      "id": "execution_role",
+      "passed": true,
+      "weight": 8
+    },
+    {
+      "description": "Prompt requires Python-first automation workflow",
+      "hard_fail": true,
+      "id": "python_first_workflow",
+      "passed": true,
+      "weight": 8
+    },
+    {
+      "description": "Prompt includes delegation or routing logic",
+      "hard_fail": true,
+      "id": "delegation_routing",
+      "passed": true,
+      "weight": 8
+    },
+    {
+      "description": "Prompt lists source-of-truth files or context",
+      "hard_fail": true,
+      "id": "source_of_truth",
+      "passed": true,
+      "weight": 8
+    },
+    {
+      "description": "Prompt defines scope, non-goals, and mutation boundaries",
+      "hard_fail": true,
+      "id": "scope_non_goals",
+      "passed": true,
+      "weight": 8
+    },
+    {
+      "description": "Prompt includes code execution workflow",
+      "hard_fail": true,
+      "id": "code_execution_workflow",
+      "passed": true,
+      "weight": 8
+    },
+    {
+      "description": "Prompt includes speed or minimal-output rules",
+      "hard_fail": true,
+      "id": "speed_performance",
+      "passed": true,
+      "weight": 5
+    },
+    {
+      "description": "Prompt includes safety guardrails and secret handling",
+      "hard_fail": true,
+      "id": "safety_guardrails",
+      "passed": true,
+      "weight": 8
+    },
+    {
+      "description": "Prompt lists validation commands or proof requirements",
+      "hard_fail": true,
+      "id": "validation_commands",
+      "passed": true,
+      "weight": 8
+    },
+    {
+      "description": "Prompt requires prompt validation workflow",
+      "hard_fail": true,
+      "id": "prompt_validation_workflow",
+      "passed": true,
+      "weight": 8
+    },
+    {
+      "description": "Prompt requires a final result or evidence packet",
+      "hard_fail": true,
+      "id": "result_packet",
+      "passed": true,
+      "weight": 8
+    },
+    {
+      "description": "Prompt states Codex final QA authority",
+      "hard_fail": true,
+      "id": "codex_final_qa",
+      "passed": true,
+      "weight": 8
+    }
+  ],
+  "hard_failures": [],
+  "markdown_report": "qa\\envision-connect\\validation\\2026-10-26\\2026-10-26\\RUNBOOK_prompt_validation.md",
+  "percent": 100.0,
+  "possible": 111,
+  "prompt": "qa\\envision-connect\\RUNBOOK.md",
+  "score": 111,
+  "sha256": "c1a150001c34f922b91bfb0b7171710a1dc2fd315242ae4c07f6532d541f475b",
+  "verdict": "PASS"
+}

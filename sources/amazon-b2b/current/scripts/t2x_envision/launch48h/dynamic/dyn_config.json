@@ -1,0 +1,113 @@
+{
+ "why": "Founder 2026-11-25: every ad platform includes or excludes products automatically on demand, supplier stock and PPC cost.",
+ "route_cleared": {
+  "EU": true,
+  "UK": false
+ },
+ "route_note": "Plan pre-flight step 2: a supplier route counts only after written clearance by Finance (origin, dispatch, importer, import VAT, duty). Set true per route once cleared. EU cleared by founder in chat 2026-11-25 ~20:00 UTC (Finance written clearance confirmed by founder). UK not cleared.",
+ "stock_multiple": 2,
+ "plan_max_age_hours": 40,
+ "demand": {
+  "min_monthly_sold": 10,
+  "min_units_30d": 5,
+  "min_rank_drops_30": 3
+ },
+ "money": {
+  "target_cpa_share_of_contribution": 0.7,
+  "assumed_click_to_order": 0.01,
+  "min_affordable_cpc": 0.2
+ },
+ "cpc_cap": {
+  "G1": 1.5,
+  "G2": 1.2
+ },
+ "performance": {
+  "min_clicks_for_cpc_check": 20,
+  "cpc_tolerance": 1.1
+ },
+ "pilot": {
+  "why": "Google Search pilot, S0 operating stop (2 Dec 2026 currency fix): the Ads account 273-108-6984 bills in EUR, so S0 compares EUR with EUR. The old GBP 300 pilot numbers are retired: the cap is the seed (ten_to_one.seed_total_eur, EUR 500), so one set of limits exists; S0 stops at cap / s0_divisor rounded down (EUR 454). start_utc stays null (not armed) until the founder-verified tracking goes live; then set it to that UTC moment. The EUR already spent before the pilot is ten_to_one.committed_pre_seed_eur (one place only). S0 reads the cost Google reports in the google_perf tab, in the account currency EUR.",
+  "s0_divisor": 1.1,
+  "duration_days": 28,
+  "start_utc": null
+ },
+ "ten_to_one": {
+  "why": "R47 money rules (3 Dec 2026, Controller): one euro control ledger. Ceiling on all paid spend ever = max(EUR 75, 10% of COUNTED realised margin); counted = 90% of margin matured 30 days (bank transfer) or 120 days (card/wallet) after delivery, GBP x 1.10; a reversal removes margin and halts all paid ads if spend is above the ceiling. Class shares of the EUR 75: own name 15, returning visitors 15, Shopping 36.07 (billed 8.93 on top of the classes). A product or campaign is paused at min(EUR 13.50, its class limit) with no ORDER; enquiries are reported and never unlock money. Campaign total budgets = ledger reservations. R22: ONLY Google brand exact-match is cleared; generic/product search and the Meta catalogue stay off until generic_search_cleared is set to true after the founder says yes. tranche_start_utc is the start switch: it stays null (nothing armed) until tracking, the click-id link and the stops are proven live. The EUR 500 seed stays the S0 backstop (pilot.cap).",
+  "tranche_start_utc": null,
+  "account_currency": "EUR",
+  "committed_pre_seed_eur": 8.93,
+  "committed_through": "2026-12-01",
+  "committed_pre_seed_note": "Billed before the pilot per Ads billing: campaign G1 Trade IT & print, 25 Nov to 1 Dec 2026 (9 clicks, 0 conversions), Google Ads account 273-108-6984 (EUR). Counted as spend in every stop and inside the EUR 75 ceiling; it is not part of any class share.",
+  "gbp_per_eur": null,
+  "gbp_per_eur_date": null,
+  "seed_total_eur": 500,
+  "daily_cap_eur": 5,
+  "entity_pause_eur": 15,
+  "margin_share": 0.1,
+  "halt_at_fraction": 0.9,
+  "brand_exact_terms": [
+   "envision connect",
+   "envision-connect",
+   "envisionconnect"
+  ],
+  "generic_search_cleared": false,
+  "cleared_accounts": [
+   "google_envision"
+  ],
+  "ceiling_floor_eur": 75,
+  "counted_fraction": 0.9,
+  "bank_mature_days": 30,
+  "card_mature_days": 120,
+  "eur_per_gbp": 1.1,
+  "product_pause_eur": 13.5,
+  "class_shares_eur": {
+   "own_name": 15,
+   "returning": 15,
+   "shopping": 36.07
+  }
+ },
+ "paid_eligibility": {"top_csv": null, "risky_csv": null, "why": "R47 item 3: Pricing's top-demand and risky CSVs; a lot is paid-eligible only when it is in the first and not in the second. Null = nothing paid (fail closed)."},
+ "segments": {
+  "trade_it": {
+   "tag": "ads-trade-it",
+   "tag_name": "Trade IT",
+   "google": "G1",
+   "meta": "M3",
+   "chatgpt": "C1"
+  },
+  "salon_beauty": {
+   "tag": "ads-salon-beauty",
+   "tag_name": "Salon and beauty trade",
+   "google": "G2",
+   "meta": "M1",
+   "chatgpt": "C2"
+  },
+  "fragrance": {
+   "tag": "ads-fragrance",
+   "tag_name": "Fragrance trade lots",
+   "google": "G2",
+   "meta": "M2",
+   "chatgpt": "C2"
+  }
+ },
+ "local_config_note": "spreadsheet_id, ad_list.dir and certified.path are machine/account specific: they live in the git-ignored dyn_config.local.json (see dyn_config.local.example.json).",
+ "ad_list": {
+  "glob": "envision_active_products_profit_*.xlsx",
+  "sheet": "Priced for ads",
+  "note": "Founder 2026-11-26 12:02: advertise only products on the newest profit list's Priced for ads sheet."
+ },
+ "certified": {
+  "note": "Written by the 'Product Page data integrity issues' session: {\"products\": [{\"store_id\": int, \"certified\": true, \"certified_at\": iso}]}. New pages (not priced on the founder's list) need certified=true to reach the ads. File missing -> new pages held."
+ },
+ "price_watchdog_required": false,
+ "price_watchdog_required_why": "R44 (3 Dec 2026): set true when arming (LAUNCH-DAY-STEPS section 4): from then on the engine advertises nothing unless the hourly price watchdog (price_watchdog.py) ran cleanly in the last 3 hours. False while unarmed so the unarmed heartbeat runs do not depend on a scheduled watchdog.",
+ "price_watchdog": {
+  "require_sources": [
+   "feed",
+   "merchant"
+  ],
+  "feed_url": "",
+  "merchant_diagnostics": "",
+  "why": "feed_url: the store's Merchant feed endpoint (theme2exsel builds it; the watchdog also fetches ?set=canary). merchant_diagnostics: path of PPC's latest Merchant Center diagnostics export: JSON {\"exported_utc\": ISO time with zone, \"items\": [{\"id\", \"issue\"}]} (no issues = items []), or CSV with id and issue columns and at least one row. Both sources are REQUIRED (require_sources): while either is not configured or not provided the watchdog reports source_unreadable and no product advertises (armed). The brand campaign is separate and does not depend on them."
+ }
+}

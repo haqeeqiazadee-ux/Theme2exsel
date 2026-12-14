@@ -1,0 +1,159 @@
+{
+  "share": 0.03,
+  "cap_gbp": 1000,
+  "round_gbp": 50,
+  "vat": 0.2,
+  "due_months": 2,
+  "paid_enquiry_gbp": [
+    392.69230769230774,
+    848.8461538461539
+  ],
+  "mix_assumed": [
+    0.4,
+    0.35,
+    0.2,
+    0.05
+  ],
+  "bands": [
+    {
+      "band": "0-99",
+      "orders": 50,
+      "rate": [
+        2.25,
+        3.0
+      ],
+      "billing": [
+        1350.0,
+        1575.0,
+        1800.0
+      ],
+      "share_fee": 47.25,
+      "fee": 50,
+      "fee_inc_vat": 60.0,
+      "fee_share_of_mid": 0.031746031746031744,
+      "flat_250_share_of_mid": 0.15873015873015872,
+      "billing_when_due_low": 225.0,
+      "fee_share_of_billing_when_due": 0.2222222222222222,
+      "below_paid_enquiry": [
+        true,
+        true
+      ],
+      "fee_share_of_gross_profit": [
+        0.07742934572202866,
+        0.24996875390576176
+      ]
+    },
+    {
+      "band": "100-499",
+      "orders": 300,
+      "rate": [
+        2.25,
+        3.0
+      ],
+      "billing": [
+        8100.0,
+        9450.0,
+        10800.0
+      ],
+      "share_fee": 283.5,
+      "fee": 300,
+      "fee_inc_vat": 360.0,
+      "fee_share_of_mid": 0.031746031746031744,
+      "flat_250_share_of_mid": 0.026455026455026454,
+      "billing_when_due_low": 1350.0,
+      "fee_share_of_billing_when_due": 0.2222222222222222,
+      "below_paid_enquiry": [
+        true,
+        true
+      ],
+      "fee_share_of_gross_profit": [
+        0.07742934572202866,
+        0.24996875390576176
+      ]
+    },
+    {
+      "band": "500-1,999",
+      "orders": 1250,
+      "rate": [
+        1.75,
+        2.25
+      ],
+      "billing": [
+        26250.0,
+        30000.0,
+        33750.0
+      ],
+      "share_fee": 900.0,
+      "fee": 900,
+      "fee_inc_vat": 1080.0,
+      "fee_share_of_mid": 0.03,
+      "flat_250_share_of_mid": 0.008333333333333333,
+      "billing_when_due_low": 4375.0,
+      "fee_share_of_billing_when_due": 0.2057142857142857,
+      "below_paid_enquiry": [
+        false,
+        false
+      ],
+      "fee_share_of_gross_profit": [
+        0.07317073170731707,
+        0.23622047244094488
+      ]
+    },
+    {
+      "band": "2,000+",
+      "orders": 2000,
+      "rate": [
+        1.75,
+        2.25
+      ],
+      "billing": [
+        42000.0,
+        48000.0,
+        54000.0
+      ],
+      "share_fee": 1440.0,
+      "fee": 1000,
+      "fee_inc_vat": 1200.0,
+      "fee_share_of_mid": 0.020833333333333332,
+      "flat_250_share_of_mid": 0.005208333333333333,
+      "billing_when_due_low": 7000.0,
+      "fee_share_of_billing_when_due": 0.14285714285714285,
+      "below_paid_enquiry": [
+        false,
+        false
+      ],
+      "fee_share_of_gross_profit": [
+        0.0508130081300813,
+        0.16404199475065617
+      ]
+    }
+  ],
+  "revenue": {
+    "leads": {
+      "low": 1.03,
+      "mid": 1.7,
+      "high": 4.0
+    },
+    "avg_fee_mix": 355.0,
+    "won_clients_month": {
+      "low": 0.309,
+      "mid": 0.765,
+      "high": 2.4
+    },
+    "revenue_month": {
+      "low": 109.695,
+      "mid": 271.575,
+      "high": 852.0
+    },
+    "flat_250_revenue_month": {
+      "low": 77.25,
+      "mid": 191.25,
+      "high": 600.0
+    },
+    "extremes_month": {
+      "all_smallest_band_low": 15.45,
+      "all_largest_band_high": 2400.0
+    },
+    "assumes_one_fee_bearing_partner_per_seller": true
+  }
+}

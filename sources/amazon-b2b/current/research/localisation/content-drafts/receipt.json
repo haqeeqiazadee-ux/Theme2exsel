@@ -1,0 +1,78 @@
+{
+  "task": "NL-LOC-CONTENT-DRAFTS-20260925",
+  "endpoint": "https://dv15nvh4gml1g3-11434.proxy.runpod.net",
+  "model": "gemma3:27b",
+  "note": "Consolidated by hand from three runs: (1) full run after the Cloudflare/User-Agent fix (legal + customizer + email_types, 36 pod calls, 1 transient 524 on t2x_deliver_to), (2) a customizer-only retry that recovered t2x_deliver_to but hit a fresh transient 524 on t2x_term_6_label (28 pod calls), (3) one standalone call that recovered t2x_term_6_label. All 5 legal docs and all 25 translatable customizer keys now have a Dutch machine draft on disk with no unrecovered pod failure. This is NOT a clean review verdict: the automated gates flagged 3 of 5 legal docs and 3 of 25 customizer keys as needs_review (see legal.needs_review / customizer.needs_review), and every draft remains DRAFT pending native Dutch and legal/founder review (final_acceptance).",
+  "pod_calls_total": 65,
+  "pod_failures_total_transient_524": 2,
+  "pod_failures_final_unrecovered": 0,
+  "elapsed_s_by_run": [
+    787.66,
+    853.5,
+    null
+  ],
+  "legal": {
+    "documents": 5,
+    "needs_review": 3,
+    "flag_rate": 0.6,
+    "paths": [
+      "research/localisation/content-drafts/legal/algemene-voorwaarden-zakelijk.nl_NL.draft.md",
+      "research/localisation/content-drafts/legal/privacyverklaring.nl_NL.draft.md",
+      "research/localisation/content-drafts/legal/cookieverklaring.nl_NL.draft.md",
+      "research/localisation/content-drafts/legal/retour-en-garantiebeleid-zakelijk.nl_NL.draft.md",
+      "research/localisation/content-drafts/legal/footer-identity-block.nl_NL.draft.md"
+    ]
+  },
+  "customizer": {
+    "translatable_keys": 25,
+    "dnt_keys": 33,
+    "needs_review": 3,
+    "flag_rate": 0.12,
+    "path": "research/localisation/content-drafts/customizer-content.nl_NL.draft.csv"
+  },
+  "email_types": {
+    "custom_email_copy_found": false,
+    "core_email_count": 11,
+    "path": "research/localisation/content-drafts/email-types.nl_NL.draft.md"
+  },
+  "final_acceptance": "pending_native_legal_or_founder",
+  "repair_nlq2_009": {
+    "source": "research/localisation/qa/NL-LOC-M2-QA-20260925-verdict.md#NLQ2-009",
+    "card": ".control-room/cards/NL-LOC-FIX-M2C-20260925.md",
+    "customizer_csv": {
+      "rows_checked": 58,
+      "rows_failing_before_repair": 0,
+      "pod_repaired_keys": [],
+      "fallback_used_keys": [],
+      "still_failing_keys": []
+    },
+    "legal_grammar_fix": {
+      "path": "research/localisation/content-drafts/legal/algemene-voorwaarden-zakelijk.nl_NL.draft.md",
+      "changed": false
+    },
+    "pod_repair_calls": {
+      "calls": 0,
+      "failures": 0,
+      "total_elapsed_s": 0.0
+    }
+  },
+  "draft_banner_check": {
+    "md_banners_present": {
+      "algemene-voorwaarden-zakelijk.nl_NL.draft.md": true,
+      "cookieverklaring.nl_NL.draft.md": true,
+      "footer-identity-block.nl_NL.draft.md": true,
+      "privacyverklaring.nl_NL.draft.md": true,
+      "retour-en-garantiebeleid-zakelijk.nl_NL.draft.md": true,
+      "email-types.nl_NL.draft.md": true
+    },
+    "md_banners_all_present": true,
+    "csv_banner_comment_present": true,
+    "csv_status_column_all_draft": true
+  },
+  "review_gate_summary": {
+    "automated_gate_verdict": "needs_review",
+    "needs_review_total": 6,
+    "draft_status": "DRAFT_unreviewed",
+    "source": "NLQA-ALL-006 wording repair; counts unchanged"
+  }
+}

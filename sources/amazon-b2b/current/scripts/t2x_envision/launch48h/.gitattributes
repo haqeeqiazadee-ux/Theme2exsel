@@ -1,0 +1,5 @@
+# Normal text handling for this folder (the source repo's "* -text" marked everything binary; not imported).
+*.py text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.md text eol=lf

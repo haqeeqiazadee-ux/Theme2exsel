@@ -1,0 +1,188 @@
+{
+ "pre_fix_2026-07-26": {
+  "_note": "SUPERSEDED — captured before the elementor-frontend dequeue fix landed on the baked home template. The live-home-1440/375 'elementorFrontendConfig is not defined' entries below are the real pre-fix defect (home only; the brief's home/search/cart/checkout multi-page report was buffer carry-over, not a live repro — see post_fix_2026-07-26 for the corrected, buffer-cleared receipts). Kept for historical diff only; do not treat as current state.",
+  "pdp-rich-hp-laptop-1440": {
+   "png": "v7-pdp-rich-hp-laptop-1440.png",
+   "console_errors": []
+  },
+  "pdp-rich-hp-laptop-375": {
+   "png": "v7-pdp-rich-hp-laptop-375.png",
+   "console_errors": []
+  },
+  "pdp-mid-kensington-webcam-1440": {
+   "png": "v7-pdp-mid-kensington-webcam-1440.png",
+   "console_errors": []
+  },
+  "pdp-mid-kensington-webcam-375": {
+   "png": "v7-pdp-mid-kensington-webcam-375.png",
+   "console_errors": []
+  },
+  "pdp-thin-canon-toner-1440": {
+   "png": "v7-pdp-thin-canon-toner-1440.png",
+   "console_errors": []
+  },
+  "pdp-thin-canon-toner-375": {
+   "png": "v7-pdp-thin-canon-toner-375.png",
+   "console_errors": []
+  },
+  "pdp-certified-demo-1440": {
+   "png": "v7-pdp-certified-demo-1440.png",
+   "console_errors": []
+  },
+  "pdp-certified-demo-375": {
+   "png": "v7-pdp-certified-demo-375.png",
+   "console_errors": []
+  },
+  "live-home-1440": {
+   "png": "v7-live-home-1440.png",
+   "console_errors": [
+    "elementorFrontendConfig is not defined"
+   ]
+  },
+  "live-home-375": {
+   "png": "v7-live-home-375.png",
+   "console_errors": [
+    "elementorFrontendConfig is not defined"
+   ]
+  },
+  "live-shop-1440": {
+   "png": "v7-live-shop-1440.png",
+   "console_errors": []
+  },
+  "live-shop-375": {
+   "png": "v7-live-shop-375.png",
+   "console_errors": []
+  },
+  "live-category-1440": {
+   "png": "v7-live-category-1440.png",
+   "console_errors": []
+  },
+  "live-category-375": {
+   "png": "v7-live-category-375.png",
+   "console_errors": []
+  },
+  "live-pdp-1440": {
+   "png": "v7-live-pdp-1440.png",
+   "console_errors": []
+  },
+  "live-pdp-375": {
+   "png": "v7-live-pdp-375.png",
+   "console_errors": []
+  },
+  "live-search-1440": {
+   "png": "v7-live-search-1440.png",
+   "console_errors": []
+  },
+  "live-search-375": {
+   "png": "v7-live-search-375.png",
+   "console_errors": []
+  },
+  "live-cart-1440": {
+   "png": "v7-live-cart-1440.png",
+   "console_errors": []
+  },
+  "live-cart-375": {
+   "png": "v7-live-cart-375.png",
+   "console_errors": []
+  },
+  "live-checkout-1440": {
+   "png": "v7-live-checkout-1440.png",
+   "console_errors": []
+  },
+  "live-checkout-375": {
+   "png": "v7-live-checkout-375.png",
+   "console_errors": []
+  },
+  "live-my-account-1440": {
+   "png": "v7-live-my-account-1440.png",
+   "console_errors": []
+  },
+  "live-my-account-375": {
+   "png": "v7-live-my-account-375.png",
+   "console_errors": []
+  }
+ },
+ "post_fix_2026-07-26": {
+  "_note": "Codex round-4 evidence-completion pass. Every entry captured in a FRESH browser tab (explicit console-buffer clear — no navigation-carried messages) against live https://fairfields.shop, using the session's real 46-item Maybelline test cart (subtotal £254.92 ex. VAT, total £316.10). console_errors lists only genuine page-thrown errors; the two informational 'JQMIGRATE: Migrate is installed, version 3.4.1' log lines present on every page are excluded from the error count (they are [log] level, not [error]/[warn], and are expected WooCommerce/jQuery Migrate boilerplate). Method note matches LESSONS.md 2026-07-26(5): per-page receipts, each after an explicit buffer clear; never a blanket 'no console errors'.",
+  "home": {
+   "url": "https://fairfields.shop/",
+   "timestamp_utc": "2026-07-26T20:54:15Z",
+   "console_error_count": 0,
+   "console_errors": [],
+   "console_info_logs": [
+    "JQMIGRATE: Migrate is installed, version 3.4.1",
+    "JQMIGRATE: Migrate is installed, version 3.4.1"
+   ],
+   "buffer_clear_method": "fresh tab (tabs_create) + first navigation",
+   "cart_state": "46 items in basket badge (persists cross-tab via session cookie)"
+  },
+  "shop": {
+   "url": "https://fairfields.shop/shop/",
+   "timestamp_utc": "2026-07-26T20:54:31Z",
+   "console_error_count": 0,
+   "console_errors": [],
+   "console_info_logs": [
+    "JQMIGRATE: Migrate is installed, version 3.4.1",
+    "JQMIGRATE: Migrate is installed, version 3.4.1"
+   ],
+   "buffer_clear_method": "fresh tab (tabs_create) + first navigation"
+  },
+  "category": {
+   "url": "https://fairfields.shop/product-category/computers-accessories/",
+   "timestamp_utc": "2026-07-26T20:54:43Z",
+   "console_error_count": 0,
+   "console_errors": [],
+   "console_info_logs": [
+    "JQMIGRATE: Migrate is installed, version 3.4.1",
+    "JQMIGRATE: Migrate is installed, version 3.4.1"
+   ],
+   "buffer_clear_method": "fresh tab (tabs_create) + first navigation"
+  },
+  "search": {
+   "url": "https://fairfields.shop/?s=printer&post_type=product",
+   "timestamp_utc": "2026-07-26T20:54:57Z",
+   "console_error_count": 0,
+   "console_errors": [],
+   "console_info_logs": [
+    "JQMIGRATE: Migrate is installed, version 3.4.1",
+    "JQMIGRATE: Migrate is installed, version 3.4.1"
+   ],
+   "buffer_clear_method": "fresh tab (tabs_create) + first navigation"
+  },
+  "pdp": {
+   "url": "https://fairfields.shop/product/epson-29-strawberry-genuine-multipack-4-colours-ink-cartridges-claria-home-ink/",
+   "timestamp_utc": "2026-07-26T20:55:20Z",
+   "console_error_count": 0,
+   "console_errors": [],
+   "console_info_logs": [
+    "JQMIGRATE: Migrate is installed, version 3.4.1",
+    "JQMIGRATE: Migrate is installed, version 3.4.1"
+   ],
+   "buffer_clear_method": "fresh tab (tabs_create) + first navigation"
+  },
+  "cart_populated": {
+   "url": "https://fairfields.shop/cart/",
+   "timestamp_utc": "2026-07-26T20:55:47Z",
+   "console_error_count": 0,
+   "console_errors": [],
+   "console_info_logs": [
+    "JQMIGRATE: Migrate is installed, version 3.4.1",
+    "JQMIGRATE: Migrate is installed, version 3.4.1"
+   ],
+   "buffer_clear_method": "fresh tab (tabs_create) + first navigation",
+   "cart_state": "46 items, Maybelline Lash Sensational line item, subtotal £254.92 ex. VAT, total £316.10"
+  },
+  "checkout_populated": {
+   "url": "https://fairfields.shop/checkout/",
+   "timestamp_utc": "2026-07-26T20:52:08Z",
+   "console_error_count": 0,
+   "console_errors": [],
+   "console_info_logs": [
+    "JQMIGRATE: Migrate is installed, version 3.4.1",
+    "JQMIGRATE: Migrate is installed, version 3.4.1"
+   ],
+   "buffer_clear_method": "fresh tab (tabs_create) + first navigation",
+   "cart_state": "46 items, billing-details form rendered, basket badge reads 46"
+  }
+ }
+}

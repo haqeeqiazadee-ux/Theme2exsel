@@ -1,0 +1,41 @@
+{
+ "about": "Visual eval fixtures (card C1 R1 #12). One real store product photo per case, supplied by the coordinator. sha256 is filled when the file is added; the eval refuses a missing file or a hash mismatch.",
+ "cases": {
+  "img-visual-01": {
+   "product_id": "70756",
+   "title": "Brother LC-426XLY IT Hardware",
+   "file": "img-visual-01.jpg",
+   "sha256": "315400057dadfec0370a4293eb2ebf388add5550639f72cf13de368269e6bb62"
+  },
+  "img-visual-02": {
+   "product_id": "52861",
+   "title": "Canon CLI-581XXL Yellow Ink Cartridge 1997C001",
+   "file": "img-visual-02.jpg",
+   "sha256": "4ce73c93a90b454d762d6fd2023051e2caf37079834a9e9a31b6044c65f39368"
+  },
+  "img-visual-03": {
+   "product_id": "73345",
+   "title": "Toshiba T-FC505EY Yellow Toner Cartridge",
+   "file": "img-visual-03.jpg",
+   "sha256": "03eabcd6b660ca14a83cbcb5e91a809c3937915119182bdc37e2520d0f4d4a51"
+  },
+  "img-visual-04": {
+   "product_id": "56164",
+   "title": "HP 3JA28AE 963XL High Yield Original Ink Cartridge Magenta Single Pack",
+   "file": "img-visual-04.jpg",
+   "sha256": "49a0504216f13d70abee89d3f9d4629b865892894f4f657571303969f1949054"
+  },
+  "img-visual-05": {
+   "product_id": "58870",
+   "title": "HP 307A Magenta Laserjet Toner Cartridge CE743A",
+   "file": "img-visual-05.jpg",
+   "sha256": "31eed2eb102a6476e9c2662ef2c127ece35b284570dcab8dc5721f0e9d0929b6"
+  },
+  "img-visual-06": {
+   "product_id": "72689",
+   "title": "OKI Toner 44469723 Magenta",
+   "file": "img-visual-06.jpg",
+   "sha256": "085700f2d0d69c15297ad57167c0ec9f3ecef6e579955ed0f195e138bb21727e"
+  }
+ }
+}

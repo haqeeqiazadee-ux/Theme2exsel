@@ -1,0 +1,164 @@
+{
+ "artifact": "icecat-audit-rejects-v2",
+ "count": 31,
+ "by_reason": {
+  "check_digit": 31
+ },
+ "rejects": [
+  {
+   "raw": "31010028400",
+   "reason": "check_digit",
+   "legacy_http_status": 400
+  },
+  {
+   "raw": "31010029400",
+   "reason": "check_digit",
+   "legacy_http_status": 400
+  },
+  {
+   "raw": "31010116100",
+   "reason": "check_digit",
+   "legacy_http_status": 400
+  },
+  {
+   "raw": "31010116102",
+   "reason": "check_digit",
+   "legacy_http_status": 400
+  },
+  {
+   "raw": "31010116103",
+   "reason": "check_digit",
+   "legacy_http_status": 400
+  },
+  {
+   "raw": "31010116104",
+   "reason": "check_digit",
+   "legacy_http_status": 400
+  },
+  {
+   "raw": "31010116106",
+   "reason": "check_digit",
+   "legacy_http_status": 400
+  },
+  {
+   "raw": "31030027400",
+   "reason": "check_digit",
+   "legacy_http_status": 400
+  },
+  {
+   "raw": "31030027401",
+   "reason": "check_digit",
+   "legacy_http_status": 400
+  },
+  {
+   "raw": "31030027402",
+   "reason": "check_digit",
+   "legacy_http_status": 400
+  },
+  {
+   "raw": "31030027403",
+   "reason": "check_digit",
+   "legacy_http_status": 400
+  },
+  {
+   "raw": "31030041400",
+   "reason": "check_digit",
+   "legacy_http_status": 400
+  },
+  {
+   "raw": "31030042400",
+   "reason": "check_digit",
+   "legacy_http_status": 400
+  },
+  {
+   "raw": "31030043400",
+   "reason": "check_digit",
+   "legacy_http_status": 400
+  },
+  {
+   "raw": "31300005412",
+   "reason": "check_digit",
+   "legacy_http_status": 400
+  },
+  {
+   "raw": "31300017404",
+   "reason": "check_digit",
+   "legacy_http_status": 400
+  },
+  {
+   "raw": "31320003400",
+   "reason": "check_digit",
+   "legacy_http_status": 400
+  },
+  {
+   "raw": "31340003426",
+   "reason": "check_digit",
+   "legacy_http_status": 400
+  },
+  {
+   "raw": "31340015413",
+   "reason": "check_digit",
+   "legacy_http_status": 400
+  },
+  {
+   "raw": "31710021403",
+   "reason": "check_digit",
+   "legacy_http_status": 400
+  },
+  {
+   "raw": "31710025402",
+   "reason": "check_digit",
+   "legacy_http_status": 400
+  },
+  {
+   "raw": "31710029400",
+   "reason": "check_digit",
+   "legacy_http_status": 400
+  },
+  {
+   "raw": "31710030400",
+   "reason": "check_digit",
+   "legacy_http_status": 400
+  },
+  {
+   "raw": "31710030401",
+   "reason": "check_digit",
+   "legacy_http_status": 400
+  },
+  {
+   "raw": "31730027400",
+   "reason": "check_digit",
+   "legacy_http_status": 400
+  },
+  {
+   "raw": "31730029400",
+   "reason": "check_digit",
+   "legacy_http_status": 400
+  },
+  {
+   "raw": "31730029401",
+   "reason": "check_digit",
+   "legacy_http_status": 400
+  },
+  {
+   "raw": "31730050404",
+   "reason": "check_digit",
+   "legacy_http_status": 400
+  },
+  {
+   "raw": "32200003400",
+   "reason": "check_digit",
+   "legacy_http_status": 400
+  },
+  {
+   "raw": "73200006",
+   "reason": "check_digit",
+   "legacy_http_status": 400
+  },
+  {
+   "raw": "9790789203",
+   "reason": "check_digit",
+   "legacy_http_status": 400
+  }
+ ]
+}

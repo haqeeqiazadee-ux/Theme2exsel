@@ -1,0 +1,208 @@
+{
+  "schema_version": "1.0",
+  "verdict_id": "NL-LOC-M2-QA-20260925-R3",
+  "date": "2026-09-25",
+  "authority": "codex",
+  "batch_verdict": "APPROVE WITH AMENDMENTS",
+  "approval_scope": "uncommitted_disk_handoff_only",
+  "deploy_or_launch_approved": false,
+  "conditional_handoff_approved": true,
+  "active_severity_counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 3,
+    "info": 1
+  },
+  "resolved_count": 6,
+  "finding_dispositions": [
+    {
+      "id": "NLQ2-001",
+      "status": "RESOLVED",
+      "original_severity": "HIGH",
+      "evidence": "R2 closure stands: corpus 200, original nl_NL G2 66 intact, Cycle-1 regression cases 25, receipt DMCC 573/573"
+    },
+    {
+      "id": "NLQ2-002",
+      "status": "RESOLVED",
+      "original_severity": "HIGH",
+      "evidence": {
+        "default_source": "roadmap/phase2/amazon_own/theme2exsel/languages/theme2exsel.pot",
+        "source_kind": "pot",
+        "theme_version": "1.1.0-dev",
+        "pot_entries": 444,
+        "translated": 444,
+        "missing": 0,
+        "independent_runs": 2,
+        "independent_compile": "BLOCKED_WINERROR_5_AT_WINGET_PHP",
+        "builder_receipt": "PASS_7_OF_7",
+        "drafter_jsonl_records": 460,
+        "style_description_is_last_record": true,
+        "draft_vs_theme_entry_maps_equal": true,
+        "raw_po_difference": "PO-Revision-Date only",
+        "mo_verification_problems": 0,
+        "l10n_rerender_exact": true,
+        "po_sha256": "aaddb5ab0cc2349ee46a3c207abedf9ff334ecdd62511eac82c87b8e268b185c",
+        "mo_sha256": "19ae8bd646a260d34977e40fa22dab0531895ae252d521dad2685580cab0b1d2",
+        "l10n_php_sha256": "640b0dcfe3396bce57338d9a7df892c7bb0159a65a375132bc729585cb2b5636"
+      }
+    },
+    {
+      "id": "NLQ2-003",
+      "status": "RESOLVED",
+      "original_severity": "HIGH",
+      "evidence": {
+        "live_seo_gate": true,
+        "negated_show_prices_mutant": false,
+        "inverted_price_comparator_mutant": false,
+        "removed_price_condition_mutant": false,
+        "real_l10n_path_exempt": true,
+        "evil_php_exempt": false,
+        "config_php_exempt": false,
+        "nested_l10n_path_exempt": false,
+        "function_bearing_l10n_exempt": false,
+        "receipt_self_test": "286/286",
+        "python_compile": "PASS",
+        "independent_full_packager": "BLOCKED_WINERROR_5_AT_WINGET_PHP"
+      }
+    },
+    {
+      "id": "NLQ2-004",
+      "status": "PENDING",
+      "severity": "HIGH",
+      "evidence": {
+        "selected_architecture": "Polylang Pro 3.8.9 plus Polylang for WooCommerce 2.2.5",
+        "authoritative_scale": "12000_by_3_running_not_awaited",
+        "smoke300": "non_authoritative_and_contains_evidence_assembly_AttributeError"
+      }
+    },
+    {
+      "id": "NLQ2-005",
+      "status": "RESOLVED",
+      "original_severity": "MEDIUM",
+      "evidence": "destination-neutral source metadata and Dutch translation both present"
+    },
+    {
+      "id": "NLQ2-006",
+      "status": "RESOLVED",
+      "original_severity": "MEDIUM",
+      "evidence": "17 countries each have at least three valid and three invalid cases; receipt 249/249"
+    },
+    {
+      "id": "NLQ2-007",
+      "status": "PENDING",
+      "severity": "MEDIUM",
+      "code_fix": "PASS",
+      "available_artifact_entries": 423,
+      "required_current_entries": 444
+    },
+    {
+      "id": "NLQ2-008",
+      "status": "PENDING",
+      "severity": "MEDIUM",
+      "judged_rows": 74,
+      "auto_pass": 63,
+      "needs_review": 11,
+      "reason": "full sweep still running by design"
+    },
+    {
+      "id": "NLQ2-009",
+      "status": "RESOLVED",
+      "original_severity": "MEDIUM",
+      "publication_gate": "pending_native_legal_or_founder"
+    },
+    {
+      "id": "NLQ2-010",
+      "status": "PENDING",
+      "severity": "MEDIUM",
+      "reason": "launch list unsigned; final Icecat launch-assortment audit and D6/licensing acceptance pending"
+    },
+    {
+      "id": "NLQ2-011",
+      "status": "NOT",
+      "severity": "INFO",
+      "classification": "environment_limitation",
+      "evidence": "WinError 5 Access is denied for exact winget PHP executable"
+    }
+  ],
+  "package": {
+    "zip_sha256": "b010eb094256b82a2a06ab5e9e0faf6cddf00c9ff4e427d191c9fa3d0d983734",
+    "zip_bytes": 449418,
+    "zip_entries": 57,
+    "unique_entries": 57,
+    "manifest_files": 56,
+    "crc": "PASS",
+    "manifest_rehash": "56/56 PASS",
+    "receipt_sha256": "e5be3cfe3849ba422c2f3f95aedaf27aca18b6f01b594d3e9ca9ad24c7b0c13e",
+    "receipt": {
+      "self_test": "286/286",
+      "php_lint": "35/35",
+      "dmcc": "573/573",
+      "smoke": "20/20"
+    },
+    "language_files_equal_theme": true
+  },
+  "protected_1_0_4": {
+    "zip_sha256": "99fc4cd374228276cdc5c4bac88b08a452ef02206a721bcf5d1b8ec2e4ac9f4e",
+    "receipt_sha256": "422136c7134e793e67c9f71a57d3cd64199c48d9cc1c01e1667aff0f60684814",
+    "zip_git_blob_equals_head": true,
+    "receipt_git_blob_equals_head": true
+  },
+  "polylang_pro_required_proof": [
+    "REST batch language assignment and complete 12000-product en/nl/de groups including variations",
+    "headless CSV 12000 EN plus 12000 NL with 9000 variations, zero errors and idempotent second pass",
+    "shared SKU and variation SKU semantics, per-locale lookup, duplicate rejection and safe re-save",
+    "shared brand taxonomy with required production filter",
+    "variable-parent, child, localized attribute, price and stock linkage",
+    "idempotent mixed-path updates with zero orphans or duplicate SKUs",
+    "bidirectional stock and price propagation with consistent lookup rows",
+    "canonical, hreflang, locale listing and one locale-correct WebSite JSON-LD node",
+    "NL-only rollback preserving EN and DE and complete restoration",
+    "12000-by-3 budgets: category 800ms uncached and 200ms cached, product 600ms, search 1000ms, admin 2000ms, import 300 per minute, DB ratio at most 3x",
+    "clean process exit and complete non-contradictory JSON evidence for all ten tests"
+  ],
+  "slice_verdicts": [
+    {"id": "REGION-DRIFT", "verdict": "PASS"},
+    {"id": "FIX-M1A", "verdict": "PASS"},
+    {"id": "AMAZON-ALLOWLIST", "verdict": "PASS"},
+    {"id": "THEME-G1", "verdict": "PASS_WITH_PHP_HOST_LIMITATION"},
+    {"id": "THEME-G2", "verdict": "PASS_WITH_PHP_HOST_LIMITATION"},
+    {"id": "THEME-G3", "verdict": "PASS"},
+    {"id": "THEME-G4", "verdict": "PASS_WITH_PHP_HOST_LIMITATION"},
+    {"id": "THEME-STRINGS", "verdict": "PASS_WITH_PHP_HOST_LIMITATION"},
+    {"id": "FIX-M1B", "verdict": "PASS"},
+    {"id": "SECOND-DRAFT", "verdict": "INCOMPLETE"},
+    {"id": "GLOSSARY", "verdict": "INCOMPLETE"},
+    {"id": "CONTENT-DRAFTS", "verdict": "PASS_WITH_FINAL_ACCEPTANCE_PENDING"},
+    {"id": "ICECAT-AUDIT", "verdict": "PASS_WITH_SIGNED_LIST_PENDING"},
+    {"id": "POLYLANG-PRO-SPIKE", "verdict": "INCOMPLETE"},
+    {"id": "RUNPOD", "verdict": "PASS_WITH_STOP_ACTION_REMAINING"}
+  ],
+  "bounded_amendments_before_deploy_or_launch": [
+    "Complete and judge clean Polylang Pro 12000-by-3 evidence",
+    "Publish current 444-entry second-draft counts and artifacts",
+    "Complete glossary sweep and adjudicate final review queue",
+    "Obtain native Dutch/legal review or explicit founder acceptance",
+    "Sign launch assortment and complete final Icecat audit plus D6/licensing acceptance",
+    "Stop paid RunPod resource when drafting finishes"
+  ],
+  "verification": [
+    {"name": "winget_php_version", "status": "BLOCKED", "detail": "WinError 5 Access is denied"},
+    {"name": "default_source_pipeline_two_runs", "status": "PASS_WITH_HOST_LIMITATION", "detail": "444/444, zero missing, deterministic through pre-compile; PHP process creation blocked"},
+    {"name": "retained_pipeline_receipt", "status": "PASS", "detail": "7/7, 444/444, php-ok"},
+    {"name": "po_semantic_comparison", "status": "PASS", "detail": "444 equal entry maps; timestamp-only raw difference"},
+    {"name": "compiled_catalog_semantics", "status": "PASS", "detail": "MO zero differences; l10n 444-message exact rerender"},
+    {"name": "seo_mutants", "status": "PASS", "detail": "live true; negated, inverted and removed false"},
+    {"name": "l10n_path_mutants", "status": "PASS", "detail": "real true; evil.php, config.php, nested and function-bearing false"},
+    {"name": "package_theme_py_compile", "status": "PASS"},
+    {"name": "zip_integrity", "status": "PASS", "detail": "CRC and 56/56 manifest hashes"},
+    {"name": "zip_theme_language_hashes", "status": "PASS", "detail": "three of three exact"},
+    {"name": "protected_1_0_4", "status": "PASS", "detail": "ZIP and receipt equal HEAD blobs"},
+    {"name": "targeted_git_diff_check", "status": "PASS"}
+  ],
+  "limitations": [
+    "Exact winget PHP execution denied by the QA host",
+    "Polylang Pro 12000-by-3 and drafting background jobs were not awaited",
+    "Cleanup of the two exact failed-attempt compile tmp files was denied by execution policy; they remain untracked",
+    "No pod or Icecat service was called"
+  ]
+}

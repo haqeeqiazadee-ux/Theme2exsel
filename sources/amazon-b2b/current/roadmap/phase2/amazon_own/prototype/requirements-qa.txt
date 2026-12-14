@@ -1,0 +1,9 @@
+# QA/verification environment for the fairfields v7 evidence scripts
+# (render_verify_v7.py, shoot_v7.py). Declared per Codex QA 2026-07-26:
+# these scripts need Python Playwright, which is not part of any runtime
+# environment of the project — install into a dedicated venv:
+#
+#   python -m venv .venv-qa && .venv-qa\Scripts\pip install -r requirements-qa.txt
+#   .venv-qa\Scripts\python -m playwright install chromium
+#
+playwright>=1.45

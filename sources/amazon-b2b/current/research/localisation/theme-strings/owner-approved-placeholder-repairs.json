@@ -1,0 +1,153 @@
+{
+  "approval_basis": "Founder approved machine translations on 2026-09-26; placeholder safety remains mandatory. These are machine-draft corrections, not native review.",
+  "repairs": {
+    "cs_CZ": {
+      "3211411d7222d73d": [
+        "Váš košík obsahuje %d položku.",
+        "Váš košík obsahuje %d položky.",
+        "Váš košík obsahuje %d položek."
+      ],
+      "cbd6a4d641c703c6": [
+        "%d fakt",
+        "%d fakty",
+        "%d faktů"
+      ]
+    },
+    "de_AT": {
+      "0068b17ec3220ef0": [
+        "%s Artikel"
+      ],
+      "3211411d7222d73d": [
+        "Ihr Warenkorb enthält %d Artikel.",
+        "Ihr Warenkorb enthält %d Artikel."
+      ]
+    },
+    "de_DE": {
+      "cbd6a4d641c703c6": [
+        "%d Fakt",
+        "%d Fakten"
+      ]
+    },
+    "es_ES": {
+      "3211411d7222d73d": [
+        "Su carrito contiene %d artículo.",
+        "Su carrito contiene %d artículos."
+      ],
+      "cbd6a4d641c703c6": [
+        "%d dato",
+        "%d datos"
+      ]
+    },
+    "et": {
+      "7cd4825c783472e0": [
+        "Neid sõnu sisaldab %1$d tulemus %2$d laaditud tulemusest. Vajutage Täpsusta, et otsida kogu kataloogist."
+      ]
+    },
+    "fi": {
+      "b01cfc186b3024d5": [
+        "%d kysymykseen vastattu",
+        "%d kysymykseen vastattu"
+      ]
+    },
+    "fr_BE": {
+      "207ffa9573aa15f0": [
+        "%s articles pour acheteurs professionnels"
+      ],
+      "cbd6a4d641c703c6": [
+        "%d fait",
+        "%d faits"
+      ]
+    },
+    "fr_FR": {
+      "207ffa9573aa15f0": [
+        "%s articles pour acheteurs professionnels"
+      ]
+    },
+    "ga": {
+      "91b392a0ee7b4b42": [
+        "Seo atá i do liosta luachana:"
+      ]
+    },
+    "hu_HU": {
+      "7cd4825c783472e0": [
+        "%1$d találat a %2$d betöltött találatból tartalmazza ezeket a szavakat. Nyomja meg a Finomítás gombot a teljes katalógus átkutatásához."
+      ],
+      "1666f7aba1925da7": [
+        "Kérdezzen meg egy személyt a kapcsolat oldalunkon – kérjük, adja meg a termék %s hivatkozási számát az üzenetében."
+      ],
+      "cbd6a4d641c703c6": [
+        "%d tény",
+        "%d tény"
+      ]
+    },
+    "it_IT": {
+      "207ffa9573aa15f0": [
+        "%s articoli per acquirenti professionali"
+      ]
+    },
+    "lv": {
+      "830d178db5bf2414": [
+        "Ielādēti %1$d no %2$d rezultātiem, kas atbilst jūsu filtriem."
+      ]
+    },
+    "mt_MT": {
+      "7cd4825c783472e0": [
+        "%1$d minn %2$d riżultati mgħobbija fihom dawk il-kliem. Agħfas Irfinaw biex tfittex il-katalogu kollu."
+      ],
+      "3211411d7222d73d": [
+        "Il-karrett tiegħek fih %d oġġett.",
+        "Il-karrett tiegħek fih %d oġġetti.",
+        "Il-karrett tiegħek fih %d oġġetti.",
+        "Il-karrett tiegħek fih %d oġġetti."
+      ],
+      "c17cc78837a75da2": [
+        "Talba għal kwotazzjoni għall-karrett (%d oġġett)",
+        "Talba għal kwotazzjoni għall-karrett (%d oġġetti)",
+        "Talba għal kwotazzjoni għall-karrett (%d oġġetti)",
+        "Talba għal kwotazzjoni għall-karrett (%d oġġetti)"
+      ],
+      "b01cfc186b3024d5": [
+        "%d mistoqsija mwieġba",
+        "%d mistoqsijiet imwieġba",
+        "%d mistoqsijiet imwieġba",
+        "%d mistoqsijiet imwieġba"
+      ]
+    },
+    "nl_BE": {
+      "cbd6a4d641c703c6": [
+        "%d feit",
+        "%d feiten"
+      ]
+    },
+    "pt_PT": {
+      "0068b17ec3220ef0": [
+        "%s artigos"
+      ],
+      "3211411d7222d73d": [
+        "O seu carrinho contém %d artigo.",
+        "O seu carrinho contém %d artigos."
+      ],
+      "cbd6a4d641c703c6": [
+        "%d facto",
+        "%d factos"
+      ]
+    },
+    "sk_SK": {
+      "3211411d7222d73d": [
+        "Váš košík obsahuje %d položku.",
+        "Váš košík obsahuje %d položky.",
+        "Váš košík obsahuje %d položiek."
+      ],
+      "cbd6a4d641c703c6": [
+        "%d fakt",
+        "%d fakty",
+        "%d faktov"
+      ]
+    },
+    "sv_SE": {
+      "207ffa9573aa15f0": [
+        "%s artiklar för företagskunder"
+      ]
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "agent": "codex",
+  "status": "LOCAL_PREPARATION_COMPLETE_LIVE_PENDING_HOSTING",
+  "live_changed": false,
+  "hostinger": "Cloud Professional expired; Manage site disabled; founder renewing",
+  "browser_failure": "net::ERR_NAME_NOT_RESOLVED",
+  "ssh_failure": "AuthenticationException; no raw credentials/errors stored",
+  "reuse": "extend_existing",
+  "graph": "CLI uv trampoline failure; prior graph has no current workflow/design coverage; explicit source-read authorisation reused",
+  "checks": {
+    "tests": 46,
+    "php_lint": "PASS",
+    "javascript_syntax": "PASS",
+    "responsive_widths": [
+      390,
+      768,
+      1440,
+      1920
+    ],
+    "live_e2e": "NOT_RUN"
+  },
+  "files": [
+    {
+      "path": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\integrations\\yousell\\theme2exsel-services\\404.php",
+      "sha256": "07a01d025f88b4361957a6835fa88349e1c342df9568e2d1e9ca2bde6e98436a"
+    },
+    {
+      "path": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\integrations\\yousell\\theme2exsel-services\\archive-product.php",
+      "sha256": "737e5a09ce9d26b3d04e90f9c1178bc9963bbcf560116a4376a337207ea05a16"
+    },
+    {
+      "path": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\integrations\\yousell\\theme2exsel-services\\design.js",
+      "sha256": "9235affb81da7e306809834fabdc3dd9a3d4a443522146e8185567af4d07b186"
+    },
+    {
+      "path": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\integrations\\yousell\\theme2exsel-services\\footer.php",
+      "sha256": "af0b2701d164a20ec86d541ad243f5576df5eb9263a8f6449a97a9d874385334"
+    },
+    {
+      "path": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\integrations\\yousell\\theme2exsel-services\\front-page.php",
+      "sha256": "1146b1ba347de6e20a36cabbcc5f97282c91f0e3d06609b222e32aad9078f0dc"
+    },
+    {
+      "path": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\integrations\\yousell\\theme2exsel-services\\functions.php",
+      "sha256": "5b0b555ea81ac9e6c72c21bc96f6856ed3362cf04ab853fc8df506f609d0601d"
+    },
+    {
+      "path": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\integrations\\yousell\\theme2exsel-services\\header.php",
+      "sha256": "f568de98a0c7e1cfc95e1a31265c371c32dbafd89e5157b3878dbe055c3ee5b0"
+    },
+    {
+      "path": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\integrations\\yousell\\theme2exsel-services\\home-content.php",
+      "sha256": "a28944006ade0efee2e93b2799c6fd9e3671ebc37da6eebc1b7555e40a787c8a"
+    },
+    {
+      "path": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\integrations\\yousell\\theme2exsel-services\\index.php",
+      "sha256": "1f2ae723b36afd766da921b0965615f8d8fa851c797162057aecd2ef9ac42f02"
+    },
+    {
+      "path": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\integrations\\yousell\\theme2exsel-services\\live.css",
+      "sha256": "d7422ff1d063f0912aa42a1d0b0c2d32f6a7a36d6756d099ffde7201d9f30450"
+    },
+    {
+      "path": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\integrations\\yousell\\theme2exsel-services\\onepage.js",
+      "sha256": "a9a391db77761d65adc39f86ae11fddfeb98cc9f8fbc8c2e2e159970f55cf8a2"
+    },
+    {
+      "path": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\integrations\\yousell\\theme2exsel-services\\page.php",
+      "sha256": "fa8fc762064d43c022438f3c396f994ac0743595363dee0a1b8f38ccdd12e542"
+    },
+    {
+      "path": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\integrations\\yousell\\theme2exsel-services\\README.md",
+      "sha256": "99266d86efda9b1e2efea7ac9ccafbdcd5badcac73ce49b75016c4a533be4de8"
+    },
+    {
+      "path": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\integrations\\yousell\\theme2exsel-services\\search.php",
+      "sha256": "7943085602c83697b3c0ae1082af6c20cddc37eef4f71edd67151c573db0d7d1"
+    },
+    {
+      "path": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\integrations\\yousell\\theme2exsel-services\\signal.css",
+      "sha256": "46e4118cb885842b89fb282b723225c7b7b920c0ef7e7f356210eb34d4e5ee32"
+    },
+    {
+      "path": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\integrations\\yousell\\theme2exsel-services\\single.php",
+      "sha256": "e0e5bee0074006289ad2302da85743a7b5a2443652be25e9a216ef1f5f4bf182"
+    },
+    {
+      "path": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\integrations\\yousell\\theme2exsel-services\\style.css",
+      "sha256": "7827802b8bd37086637bdfd8d52d92f61d95a2a30626a86af12793d17a105dcf"
+    },
+    {
+      "path": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\integrations\\yousell\\theme2exsel-services\\woocommerce\\single-product.php",
+      "sha256": "be4269bb37c70f60da6565686a7bdb3526dea0d0868a86eb81bb9124b75a9405"
+    },
+    {
+      "path": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\integrations\\yousell\\theme2exsel-services\\assets\\fonts\\Geist.woff2",
+      "sha256": "2ffebe993e969069a9789d15164b7715d42491b5835516c5e3b935d5f81b05f1"
+    },
+    {
+      "path": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\integrations\\yousell\\theme2exsel-services\\assets\\fonts\\GeistMono.woff2",
+      "sha256": "afaacc4c5fbba89d2ebf7a02dc4070208540874592a5504d57175782fe893101"
+    },
+    {
+      "path": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\integrations\\yousell\\theme2exsel-services\\assets\\fonts\\Manrope-OFL.txt",
+      "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b"
+    },
+    {
+      "path": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\integrations\\yousell\\theme2exsel-services\\assets\\fonts\\Manrope.ttf",
+      "sha256": "3ae11c49db0455a3cc33e37d380f20fdb8c7f8b41dc07625c177e3d87a9d6ae6"
+    },
+    {
+      "path": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\integrations\\yousell\\theme2exsel-services\\assets\\fonts\\OFL.txt",
+      "sha256": "c683bfbcc7e087f5d37a54ef628f10387c451a83ddc459b151403a164ac46c90"
+    },
+    {
+      "path": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\integrations\\yousell\\theme2exsel-services\\assets\\fonts\\SpaceGrotesk-OFL.txt",
+      "sha256": "564ce565c371c5e5bbf286006565a7c9aa55a9f56e7ca58d56e05d649dd61a72"
+    },
+    {
+      "path": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\integrations\\yousell\\theme2exsel-services\\assets\\fonts\\SpaceGrotesk.ttf",
+      "sha256": "acad6de1fc93436f5c0f1f4137751ef04f1aea3063e7036535970ffcfbd79f72"
+    }
+  ],
+  "zip_sha256": "5e9f2241cbf553a092c7f17a870cbbcd54410351ebcc201802e3462ccc216cf7"
+}

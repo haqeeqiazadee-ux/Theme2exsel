@@ -1,0 +1,154 @@
+<title>YouSell.Online Handover</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Urbanist:wght@600;800&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400&display=swap">
+<style>
+/* layout: one reading column; status band first, then reference tables in the order an operator needs them */
+:root { --bg:#f7f9fc; --panel:#ffffff; --ink:#101828; --muted:#4b5565; --line:#dfe5ee; --accent:#1a6fc4; --accent-soft:#e6f0fb;
+  --warn:#9a5b00; --warn-soft:#fff4e0; --ok:#1f7a46; --ok-soft:#e5f5ec;
+  --display:'Urbanist', 'Segoe UI', sans-serif; --body:'IBM Plex Sans', 'Segoe UI', sans-serif; --mono:'IBM Plex Mono', Consolas, monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#0d1420; --panel:#141d2b; --ink:#e8edf5; --muted:#a3aec0;
+  --line:#26344a; --accent:#6aa9ec; --accent-soft:#16304d; --warn:#f0b45c; --warn-soft:#3a2a10; --ok:#6fd49a; --ok-soft:#123222; color-scheme:dark; } }
+:root[data-theme="dark"] { --bg:#0d1420; --panel:#141d2b; --ink:#e8edf5; --muted:#a3aec0; --line:#26344a; --accent:#6aa9ec;
+  --accent-soft:#16304d; --warn:#f0b45c; --warn-soft:#3a2a10; --ok:#6fd49a; --ok-soft:#123222; color-scheme:dark; }
+body { background:var(--bg); color:var(--ink); font:15px/1.6 var(--body); }
+.wrap { max-width:1040px; margin:0 auto; padding-block:32px 64px; padding-left:max(16px, env(safe-area-inset-left, 0px)); padding-right:max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family:var(--display); text-wrap:balance; line-height:1.2; margin:0; }
+h1 { font-size:clamp(28px, 4vw, 38px); font-weight:800; }
+h2 { font-size:22px; font-weight:800; margin-top:40px; padding-top:20px; border-top:1px solid var(--line); }
+h3 { font-size:16px; font-weight:600; margin-top:18px; }
+p, li { max-width:68ch; color:var(--muted); } p { margin:8px 0; } b, strong { color:var(--ink); }
+a { color:var(--accent); } a:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.eyebrow { font:600 12px/1 var(--body); letter-spacing:.08em; text-transform:uppercase; color:var(--accent); }
+.lede { font-size:17px; color:var(--ink); margin-top:10px; }
+.status { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:12px; margin-top:22px; }
+.tile { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:14px 16px; min-width:0; }
+.tile .k { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
+.tile .v { font-family:var(--display); font-size:20px; font-weight:800; margin-top:4px; }
+.tile.ok { background:var(--ok-soft); border-color:transparent; } .tile.ok .v { color:var(--ok); }
+.tile.warn { background:var(--warn-soft); border-color:transparent; } .tile.warn .v { color:var(--warn); }
+ol.todo { padding-left:20px; } ol.todo li { margin:8px 0; }
+.scroll { overflow-x:auto; margin-top:12px; border:1px solid var(--line); border-radius:10px; background:var(--panel); }
+table { width:100%; border-collapse:collapse; font-size:14px; font-variant-numeric:tabular-nums; }
+th, td { text-align:left; vertical-align:top; padding:9px 12px; border-bottom:1px solid var(--line); }
+th { font-weight:600; color:var(--muted); background:var(--bg); white-space:nowrap; }
+tr:last-child td { border-bottom:0; } td { color:var(--ink); }
+table.wide { min-width:860px; }
+.sub { font-size:12px; color:var(--muted); }
+.pill { display:inline-block; min-width:22px; text-align:center; font:600 12px/20px var(--body); border-radius:99px; padding:0 8px; }
+.pill.cA { background:var(--accent-soft); color:var(--accent); } .pill.cB { background:var(--ok-soft); color:var(--ok); }
+.pill.cC { background:var(--warn-soft); color:var(--warn); }
+code, pre { font-family:var(--mono); font-size:13px; }
+pre { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:12px 14px; overflow-x:auto; white-space:pre; color:var(--ink); }
+.grid2 { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:16px; }
+.grid2 > div { min-width:0; }
+ul { padding-left:20px; }
+</style>
+<div class="wrap">
+<p class="eyebrow">yousell.online &middot; 28 October 2026</p>
+<h1>YouSell.Online handover</h1>
+<p class="lede">The services site is live and complete except card payments. Every package shows its price, what it includes and how to cancel. Checkout stays closed ("Opening soon") until card payments are connected and each package's own conditions are met.</p>
+<div class="status">
+  <div class="tile ok"><div class="k">Live pages</div><div class="v">14</div></div>
+  <div class="tile ok"><div class="k">Packages on the site</div><div class="v">12 + 3 add-ons</div></div>
+  <div class="tile warn"><div class="k">Open for sale</div><div class="v">0 of 15</div></div>
+  <div class="tile warn"><div class="k">Payment methods</div><div class="v">Bank transfer only</div></div>
+</div>
+
+<h2>What is left for you</h2>
+<ol class="todo">
+  <li><b>Connect card payments.</b> In WordPress admin: Plugins &rarr; Add New &rarr; "WooCommerce Stripe Payment Gateway" (by WooCommerce) &rarr; Install, Activate. Then WooCommerce &rarr; Settings &rarr; Payments &rarr; Stripe &rarr; "Create or connect an account", sign in to Stripe, switch cards on, and place one order in Stripe's test mode. Keep bank transfer as the second option.</li>
+  <li><b>Give the go-ahead per package.</b> Class A data reports are advertised in minutes, so each needs automatic delivery wired from the checkout order note to its workflow, the Keepa licence confirmed for client reports, and one real-data run that meets the advertised time. Class B needs a named owner for its person-led step. Class C needs this week's number of places. Then each package is opened with one command (below).</li>
+  <li><b>Add your registered company name and number</b> to the footer, terms and privacy policy, if the business is a limited company. The site currently names "You Sell Online" and the Langley address only.</li>
+  <li><b>Legal review</b> of the terms (sections 2, 7, 8, 14, 15 and the new 17), the privacy policy, and the warehouse fee disclosure.</li>
+  <li><b>Send one test entry through each form</b> to confirm the emails reach admin@yousell.online. They were not submitted during the build.</li>
+  <li><b>Warehouse partners:</b> decide who approaches warehouses, and whether to launch the referral with 3 partners or 1. The page takes sign-ups meanwhile.</li>
+</ol>
+
+<h2>Packages on the site</h2>
+<p>Prices include VAT at 20%. Every package is one payment and nothing renews. Class A = report from market data, B = data plus a review, C = done for you. The order is data first.</p>
+<div class="scroll"><table class="wide"><thead><tr><th>Package</th><th>Class</th><th>Price</th><th>Ex VAT</th><th>Turnaround</th><th>Page</th><th>Product ID</th><th>Automatic delivery</th><th>Opens for sale when</th></tr></thead><tbody><tr><td>Marketplace expansion check</td><td><span class="pill cA">A</span></td><td><b>£79</b></td><td>£65.83</td><td>About 15 minutes</td><td><a href="https://yousell.online/product/marketplace-expansion-check/">/product/marketplace-expansion-check/</a></td><td><code>4351</code></td><td>Not yet: goes to a person, who is told to deliver within 1 working day</td><td>Card checkout, the Keepa licence confirmed, automatic delivery from the order note wired, and one real-data run at the advertised time</td></tr><tr><td>Product research brief</td><td><span class="pill cA">A</span></td><td><b>£79</b></td><td>£65.83</td><td>About 30 minutes</td><td><a href="https://yousell.online/product/product-research-brief/">/product/product-research-brief/</a></td><td><code>4352</code></td><td>Built for supplier categories (computing, networking, storage, monitors, printer supplies)</td><td>Card checkout, the Keepa licence confirmed, automatic delivery from the order note wired, and one real-data run at the advertised time</td></tr><tr><td>Profit passports, 10-pack</td><td><span class="pill cA">A</span></td><td><b>£49</b></td><td>£40.83</td><td>About 5 minutes</td><td><a href="https://yousell.online/product/profit-passports-10-pack/">/product/profit-passports-10-pack/</a></td><td><code>4353</code></td><td>Built and tested</td><td>Card checkout, the Keepa licence confirmed, automatic delivery from the order note wired, and one real-data run at the advertised time</td></tr><tr><td>Listing gap report</td><td><span class="pill cA">A</span></td><td><b>£39</b></td><td>£32.50</td><td>About 10 minutes</td><td><a href="https://yousell.online/product/listing-gap-report/">/product/listing-gap-report/</a></td><td><code>4354</code></td><td>Not yet: goes to a person, who is told to deliver within 1 working day</td><td>Card checkout, the Keepa licence confirmed, automatic delivery from the order note wired, and one real-data run at the advertised time</td></tr><tr><td>Fulfilment route plan</td><td><span class="pill cA">A</span></td><td><b>£79</b></td><td>£65.83</td><td>About 10 minutes</td><td><a href="https://yousell.online/product/fulfilment-route-plan/">/product/fulfilment-route-plan/</a></td><td><code>4355</code></td><td>Not yet: goes to a person, who is told to deliver within 1 working day</td><td>Card checkout, the Keepa licence confirmed, automatic delivery from the order note wired, and one real-data run at the advertised time</td></tr><tr><td>30-day wholesale sourcing and management</td><td><span class="pill cB">B</span></td><td><b>£179</b></td><td>£149.17</td><td>First analysis in about 30 minutes, then 30 days of weekly checks</td><td><a href="https://yousell.online/product/wholesale-sourcing-and-management-30-days/">/product/wholesale-sourcing-and-management-30-days/</a></td><td><code>4356</code></td><td>Not yet: goes to a person, who is told to deliver within 1 working day</td><td>Card checkout, the Keepa licence confirmed, and a named owner for the person-led step</td></tr><tr><td>Account and margin audit</td><td><span class="pill cB">B</span></td><td><b>£99</b></td><td>£82.50</td><td>Written audit in about 30 minutes; call within 2 working days</td><td><a href="https://yousell.online/product/account-and-margin-audit/">/product/account-and-margin-audit/</a></td><td><code>4357</code></td><td>Not yet: goes to a person, who is told to deliver within 1 working day</td><td>Card checkout, the Keepa licence confirmed, and a named owner for the person-led step</td></tr><tr><td>Account set-up for Amazon, eBay or TikTok Shop</td><td><span class="pill cC">C</span></td><td><b>£89</b></td><td>£74.17</td><td>Session within 5 working days</td><td><a href="https://yousell.online/product/seller-account-set-up/">/product/seller-account-set-up/</a></td><td><code>4358</code></td><td>Done by a person</td><td>Card checkout and this week&#x27;s places set</td></tr><tr><td>Dropship set-up, one marketplace</td><td><span class="pill cC">C</span></td><td><b>£149</b></td><td>£124.17</td><td>5 working days</td><td><a href="https://yousell.online/product/dropship-set-up-one-marketplace/">/product/dropship-set-up-one-marketplace/</a></td><td><code>4359</code></td><td>Done by a person</td><td>Card checkout and this week&#x27;s places set</td></tr><tr><td>30-day management block, one channel</td><td><span class="pill cC">C</span></td><td><b>£149</b></td><td>£124.17</td><td>30 days from the start date</td><td><a href="https://yousell.online/product/management-block-30-days/">/product/management-block-30-days/</a></td><td><code>4360</code></td><td>Done by a person</td><td>Card checkout and this week&#x27;s places set</td></tr><tr><td>30-day private label management</td><td><span class="pill cC">C</span></td><td><b>£269</b></td><td>£224.17</td><td>30 days from the start date</td><td><a href="https://yousell.online/product/private-label-management-30-days/">/product/private-label-management-30-days/</a></td><td><code>4361</code></td><td>Done by a person</td><td>Card checkout and this week&#x27;s places set</td></tr><tr><td>30-day PPC block</td><td><span class="pill cC">C</span></td><td><b>£99</b></td><td>£82.50</td><td>30 days from the start date</td><td><a href="https://yousell.online/product/ppc-block-30-days/">/product/ppc-block-30-days/</a></td><td><code>4362</code></td><td>Done by a person</td><td>Card checkout and this week&#x27;s places set</td></tr><tr><td>Supplier price-list analysis<br><span class="sub">Add-on to 30-day wholesale sourcing and management</span></td><td><span class="pill cA">A</span></td><td><b>£49</b></td><td>£40.83</td><td>About 30 minutes</td><td><a href="https://yousell.online/product/supplier-price-list-analysis/">/product/supplier-price-list-analysis/</a></td><td><code>4363</code></td><td>Not yet: goes to a person, who is told to deliver within 1 working day</td><td>Card checkout, the Keepa licence confirmed, automatic delivery from the order note wired, and one real-data run at the advertised time</td></tr><tr><td>Listing and A+ content<br><span class="sub">Add-on to Listing gap report</span></td><td><span class="pill cC">C</span></td><td><b>£249</b></td><td>£207.50</td><td>7 working days</td><td><a href="https://yousell.online/product/listing-and-a-plus-content/">/product/listing-and-a-plus-content/</a></td><td><code>4364</code></td><td>Done by a person</td><td>Card checkout and this week&#x27;s places set</td></tr><tr><td>Dropship set-up, Amazon and eBay<br><span class="sub">Add-on to Dropship set-up, one marketplace</span></td><td><span class="pill cC">C</span></td><td><b>£209</b></td><td>£174.17</td><td>5 working days for each marketplace</td><td><a href="https://yousell.online/product/dropship-set-up-amazon-and-ebay/">/product/dropship-set-up-amazon-and-ebay/</a></td><td><code>4365</code></td><td>Done by a person</td><td>Card checkout and this week&#x27;s places set</td></tr></tbody></table></div>
+<h3>Kept off the site (failed the demand check)</h3>
+<p>Their prices stay on file. A package returns when its searches pass the gate on a later measurement, or it gets 3 paid orders through a parent page or a freelancer marketplace.</p>
+<div class="scroll"><table class=""><thead><tr><th>Package</th><th>Price on file</th></tr></thead><tbody><tr><td>Product catalogue edition</td><td>£39</td></tr><tr><td>Brand target list</td><td>£79</td></tr><tr><td>Verified supplier report</td><td>£149</td></tr><tr><td>Wholesale set-up for Amazon</td><td>£149</td></tr><tr><td>Brand set-up for Amazon</td><td>£149</td></tr><tr><td>Launch kit</td><td>£549</td></tr><tr><td>Account appeal</td><td>£499</td></tr><tr><td>Single-listing reinstatement</td><td>£199</td></tr></tbody></table></div>
+
+<h2>Automatic delivery (built 28 October 2026)</h2>
+<p>A worker on this PC checks the store every 2 minutes (Windows scheduled task "YouSell E5 data report worker"). For each paid order with a data package, it reads the buyer's order note, fetches live Amazon UK data from Keepa, works out fees with our UK fee calculator, writes the report as a spreadsheet, and has WordPress email it to the buyer. The order gets a note and is completed. Free passport requests from the website form go through the same route.</p>
+<ul>
+  <li><b>Tested end to end on 28 October:</b> a test order for 2 passports was emailed in one 35-second pass, and a free passport in another. Both went to admin@yousell.online. The test order is in the trash.</li>
+  <li><b>Nothing is guessed.</b> A note it can't read puts the item on hold and emails the buyer what is missing. A report it can't finish goes to a person, the buyer is told "within 1 working day", and the shop inbox is alerted.</li>
+  <li><b>Keepa cost:</b> about 12 tokens a product, taken under the same shared lock the daily Keepa jobs use. When tokens are short, the item waits for the next pass instead of failing.</li>
+  <li><b>Free passports:</b> 30 a day and one per email address a day run automatically. The rest are marked for a person.</li>
+  <li><b>The research brief</b> reads a local snapshot of our ranked UK products (<code>scripts/oneshot/yousell_ranked_snapshot.py</code>). Re-run it after each full ranking.</li>
+  <li><b>Logs</b> are in <code>research/merchandising/decisions/fulfilment/</code>: order numbers and outcomes only. Each sent report is kept in <code>sent/</code>.</li>
+  <li><b>Pause it:</b> <code>powershell -ExecutionPolicy Bypass -File scripts/oneshot/yousell_e5_fulfil_task.ps1 -Remove</code>. <b>Run it once by hand:</b> <code>python scripts/oneshot/yousell_e5_fulfil.py</code> (add <code>--dry-run</code> to check without sending).</li>
+  <li><b>Check the test emails reached the inbox.</b> They were sent from reports@yousell.online. If they're missing or in spam, set up SPF and DKIM for yousell.online in Hostinger.</li>
+</ul>
+
+<h2>Pages</h2>
+<div class="scroll"><table class=""><thead><tr><th>Address</th><th>What it is</th></tr></thead><tbody><tr><td><a href="https://yousell.online/">/</a></td><td>Home: data reports first, then data plus review, then done for you</td></tr><tr><td><a href="https://yousell.online/price-plans/">/price-plans/</a></td><td>Services and prices: every package, VAT included, add-ons under their parent</td></tr><tr><td><a href="https://yousell.online/free-profit-passport/">/free-profit-passport/</a></td><td>Free passport request form</td></tr><tr><td><a href="https://yousell.online/account-creation/">/account-creation/</a></td><td>Seller account set-up landing page</td></tr><tr><td><a href="https://yousell.online/third-party-logistics-services/">/third-party-logistics-services/</a></td><td>Fulfilment warehouse referral, in sign-up mode until partners are onboarded</td></tr><tr><td><a href="https://yousell.online/about-us/">/about-us/</a></td><td>About: what we do and never do</td></tr><tr><td><a href="https://yousell.online/terms-conditions/">/terms-conditions/</a></td><td>Terms: scope, prices, refunds, England and Wales law, section 17 consumer cancellation and model form</td></tr><tr><td><a href="https://yousell.online/privacy-policy/">/privacy-policy/</a></td><td>Privacy policy: what is collected, why, retention, rights, ICO</td></tr><tr><td><a href="https://yousell.online/shop/">/shop/</a></td><td>WooCommerce shop: lists the 12 main packages</td></tr><tr><td><a href="https://yousell.online/cart/">/cart/</a></td><td>Basket</td></tr><tr><td><a href="https://yousell.online/checkout/">/checkout/</a></td><td>Checkout, with the pre-payment note and early-start box</td></tr><tr><td><a href="https://yousell.online/my-account/">/my-account/</a></td><td>Customer accounts</td></tr><tr><td><a href="https://yousell.online/contact/">/contact/</a></td><td>Contact page (unchanged)</td></tr><tr><td><a href="https://yousell.online/blog/">/blog/</a></td><td>Blog (unchanged)</td></tr></tbody></table></div>
+
+<div class="grid2">
+<div>
+<h2>Forms</h2>
+<p><b>Free profit passport</b> (on /free-profit-passport/): name, email, product, buy price, marketplace. Emails admin@yousell.online; reply within 1 working day.</p>
+<p><b>Fulfilment warehouse needs</b> (on /third-party-logistics-services/): channels, orders a month (0-99, 100-499, 500-1,999, 2,000+), SKUs, size, storage, handling, start date, region, where the business is based. A required unticked box: nothing goes to a warehouse until the seller confirms.</p>
+</div>
+<div>
+<h2>Store settings</h2>
+<ul>
+  <li>VAT on, prices include VAT, GB standard rate 20%, suffix "inc. VAT".</li>
+  <li>Terms page and privacy page linked at checkout.</li>
+  <li>Unticked early-start box at checkout (Consumer Contracts Regulations reg 36).</li>
+  <li>Order-attribution tracking off, so the site sets no analytics cookies without consent.</li>
+  <li>Guest checkout on. Payment: bank transfer only.</li>
+</ul>
+</div>
+</div>
+
+<h2>Retired, with redirects to the price list</h2>
+<p>15 old products (the £10 set-up, the £1/order fulfilment fee, the free catalogue and 12 retail items) and two pages (the theme's demo pricing page and the catalogue) are drafts, not deleted. Their old addresses send visitors to /price-plans/.</p>
+<div class="scroll"><table class=""><thead><tr><th>Old address</th><th>Goes to</th></tr></thead><tbody><tr><td><code>/pricing/</code></td><td><code>/price-plans/</code></td></tr><tr><td><code>/product-catalogue/</code></td><td><code>/price-plans/</code></td></tr><tr><td><code>/product/alfaparf-milano-alfaparf-style-and-c-300ml/</code></td><td><code>/price-plans/</code></td></tr><tr><td><code>/product/bullyland-disney-bo-peep-12778/</code></td><td><code>/price-plans/</code></td></tr><tr><td><code>/product/cluedo-junior/</code></td><td><code>/price-plans/</code></td></tr><tr><td><code>/product/fulfillment-shipping-fee/</code></td><td><code>/price-plans/</code></td></tr><tr><td><code>/product/jabra-engage-50-ii-usb-c-uc-stereo/</code></td><td><code>/price-plans/</code></td></tr><tr><td><code>/product/leather-belts/</code></td><td><code>/price-plans/</code></td></tr><tr><td><code>/product/leather-wallets/</code></td><td><code>/price-plans/</code></td></tr><tr><td><code>/product/manic-panic-pillarbox-red-classic/</code></td><td><code>/price-plans/</code></td></tr><tr><td><code>/product/ogx-purple-toning-shampoo/</code></td><td><code>/price-plans/</code></td></tr><tr><td><code>/product/product-catalogue/</code></td><td><code>/price-plans/</code></td></tr><tr><td><code>/product/quorum-quorum-edt-vapo-100-ml/</code></td><td><code>/price-plans/</code></td></tr><tr><td><code>/product/skin1004-madagascar-centella-ampoule-100ml/</code></td><td><code>/price-plans/</code></td></tr><tr><td><code>/product/thayers-soak-your-skin-80hr-liquid-moisturiser-75ml/</code></td><td><code>/price-plans/</code></td></tr><tr><td><code>/product/tiktok-account-creation/</code></td><td><code>/price-plans/</code></td></tr><tr><td><code>/product/top-trumps-wednesday/</code></td><td><code>/price-plans/</code></td></tr></tbody></table></div>
+
+<h2>Running the site</h2>
+<h3>Open or close a package</h3>
+<p>The setting is hidden from the WordPress editor, so use WP-CLI over SSH from the site folder, or ask Claude:</p>
+<pre>wp post meta update &lt;product ID&gt; _ys_on_sale yes   # open
+wp post meta update &lt;product ID&gt; _ys_on_sale no    # close</pre>
+<h3>Change a price or a description</h3>
+<p>The home and price pages repeat each price, so change it in <code>scripts/oneshot/yousell_e5_content.py</code> and re-run the build. Editing the price only in WooCommerce leaves the old figure on those pages.</p>
+<pre>python scripts/oneshot/yousell_e5_build.py           # dry run, writes nothing
+python scripts/oneshot/yousell_e5_build.py --apply   # writes, saves a receipt</pre>
+<h3>Clear the caches after any edit</h3>
+<pre>wp litespeed-purge all
+wp cache flush</pre>
+<h3>Undo the build</h3>
+<p>Each run saved its before-state in <code>research/merchandising/decisions/receipts/</code> as <code>yousell_e5_build_apply_&lt;stamp&gt;.json</code>. Undo newest first:</p>
+<ul>
+  <li>20261028T100831Z: warehouse fee formatting;</li>
+  <li>20261028T100719Z: AirLift optimisation off;</li>
+  <li>20261028T100036Z: theme loading screen off;</li>
+  <li>20261028T095253Z: the page designs;</li>
+  <li>20261028T091411Z: privacy policy, cookie setting;</li>
+  <li>20261027T193632Z: search titles, menu order;</li>
+  <li>20261027T192956Z: everything else, including the site plugin.</li>
+</ul>
+<p>The site plugin and stylesheet are files, so undoing a page-design run should be paired with restoring them from git. VAT has its own undo: <code>yousell_vat_setup.py --rollback</code> with receipt 20261027T192940Z.</p>
+<pre>python scripts/oneshot/yousell_e5_build.py --rollback research/merchandising/decisions/receipts/yousell_e5_build_apply_&lt;stamp&gt;.json</pre>
+<h3>Where the code is</h3>
+<ul>
+  <li><code>integrations/yousell/mu-plugins/yousell-e5.php</code>: styles, independence line, redirects, the sale gate, the early-start box.</li>
+  <li><code>integrations/yousell/e5_build.php</code>: the server-side build step.</li>
+  <li><code>scripts/oneshot/yousell_e5_content.py</code>: every page's words and every price.</li>
+  <li><code>scripts/oneshot/yousell_e5_render.py</code>: how those words are laid out (bands, cards, the example profit passport).</li>
+  <li><code>integrations/yousell/mu-plugins/yousell-e5.css</code>: the design system, printed inline on every page.</li>
+  <li><code>scripts/oneshot/yousell_site_inventory.py</code>: read-only snapshot of the live site.</li>
+</ul>
+<h3>Theme notes</h3>
+<ul>
+  <li>The theme's loading screen is off. It blanked each page for several seconds and showed the theme vendor's demo logo.</li>
+  <li>AirLift's optimisation is off. It held every stylesheet back behind a snapshot of the old pages, so the new pages flashed unstyled. To switch it back on, set the option <code>apply_airlift_optimizations</code> to <code>"true"</code>, then let AirLift re-analyse the pages before judging the result.</li>
+  <li>Pages with their own hero hide the theme's photo banner. Product pages keep it.</li>
+  <li>Edit pages through the content and layout files, not the WordPress editor, which strips the inline icons.</li>
+  <li>Services product pages hide the empty image gallery and the reviews tab.</li>
+</ul>
+</div>

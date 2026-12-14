@@ -1,0 +1,2097 @@
+{
+  "observed_at_utc": "2026-10-29T11:15:04.027823+00:00",
+  "agent": "codex",
+  "scope": "Latest PASS per physical path from all numbered CHANGE.json records; not historical superseded hashes",
+  "gate_records": 330,
+  "latest_files": 229,
+  "matched": 229,
+  "mismatches": [],
+  "files": [
+    {
+      "gate": 1,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\docs\\agent-sync\\IMPLEMENTATION_LEDGER.md",
+      "expected_sha256": "67161697f3ebb192d9a878424826dd5b9975ed16eddf4ea814ad97286d3770f3",
+      "actual_sha256": "67161697f3ebb192d9a878424826dd5b9975ed16eddf4ea814ad97286d3770f3",
+      "matches": true,
+      "size": 107441,
+      "last_write_utc": "2026-10-27T15:09:05.508226+00:00"
+    },
+    {
+      "gate": 7,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_models.py",
+      "expected_sha256": "854127f40d5364693c184eebc3f3901f321fc6eaba1c04d7ed8f380d1ca99971",
+      "actual_sha256": "854127f40d5364693c184eebc3f3901f321fc6eaba1c04d7ed8f380d1ca99971",
+      "matches": true,
+      "size": 9048,
+      "last_write_utc": "2026-10-27T15:26:28.468824+00:00"
+    },
+    {
+      "gate": 8,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\models.py",
+      "expected_sha256": "9fee7d79d2d2744d407d67dae493d32e3911104351990292dbe832fde3e94bd5",
+      "actual_sha256": "9fee7d79d2d2744d407d67dae493d32e3911104351990292dbe832fde3e94bd5",
+      "matches": true,
+      "size": 9951,
+      "last_write_utc": "2026-10-27T15:27:59.926906+00:00"
+    },
+    {
+      "gate": 15,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_config.py",
+      "expected_sha256": "b6dc9f8eaf13529810ebc5ac096e5576fea5e3a686e916c083bc9a6da07ac3da",
+      "actual_sha256": "b6dc9f8eaf13529810ebc5ac096e5576fea5e3a686e916c083bc9a6da07ac3da",
+      "matches": true,
+      "size": 7680,
+      "last_write_utc": "2026-10-27T16:04:04.793643+00:00"
+    },
+    {
+      "gate": 16,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\config.py",
+      "expected_sha256": "3e4542545eed153d1c9c3d0b800589664da04c130c70999450ea80753ad214de",
+      "actual_sha256": "3e4542545eed153d1c9c3d0b800589664da04c130c70999450ea80753ad214de",
+      "matches": true,
+      "size": 7076,
+      "last_write_utc": "2026-10-27T16:05:09.320052+00:00"
+    },
+    {
+      "gate": 17,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_client.py",
+      "expected_sha256": "4be8abcac9ec19be3cefe3711a2e495443d1687632afed75792ae03489f4efa1",
+      "actual_sha256": "4be8abcac9ec19be3cefe3711a2e495443d1687632afed75792ae03489f4efa1",
+      "matches": true,
+      "size": 13071,
+      "last_write_utc": "2026-10-27T16:09:35.838711+00:00"
+    },
+    {
+      "gate": 18,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\client.py",
+      "expected_sha256": "c9ec3e0aa1ad43859614d23af46064e0194fc77750e9ec5ece8572dd02858cca",
+      "actual_sha256": "c9ec3e0aa1ad43859614d23af46064e0194fc77750e9ec5ece8572dd02858cca",
+      "matches": true,
+      "size": 7568,
+      "last_write_utc": "2026-10-27T16:11:31.629714+00:00"
+    },
+    {
+      "gate": 14,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_normalize.py",
+      "expected_sha256": "66fa19631fd4861e871cf635ddc5e2135daf1b62d904149a298fa648008f6157",
+      "actual_sha256": "66fa19631fd4861e871cf635ddc5e2135daf1b62d904149a298fa648008f6157",
+      "matches": true,
+      "size": 16629,
+      "last_write_utc": "2026-10-27T16:02:01.384345+00:00"
+    },
+    {
+      "gate": 127,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\normalize.py",
+      "expected_sha256": "7f3aa2f287ef0bb7af98f2d1578c85a9a0de3af188345d136a7cd303fa11dda8",
+      "actual_sha256": "7f3aa2f287ef0bb7af98f2d1578c85a9a0de3af188345d136a7cd303fa11dda8",
+      "matches": true,
+      "size": 22363,
+      "last_write_utc": "2026-10-28T00:50:45.668296+00:00"
+    },
+    {
+      "gate": 19,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\__init__.py",
+      "expected_sha256": "6e53fdbe15be616f822c32ff24bfb4ead2665407b3409df2b22a96ce3d6d6712",
+      "actual_sha256": "6e53fdbe15be616f822c32ff24bfb4ead2665407b3409df2b22a96ce3d6d6712",
+      "matches": true,
+      "size": 161,
+      "last_write_utc": "2026-10-27T16:13:18.783728+00:00"
+    },
+    {
+      "gate": 22,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_schema.py",
+      "expected_sha256": "d60e84550ff14ddd44b05ce633220254100f8ea24b562a3c0c2fc3277222ad20",
+      "actual_sha256": "d60e84550ff14ddd44b05ce633220254100f8ea24b562a3c0c2fc3277222ad20",
+      "matches": true,
+      "size": 16488,
+      "last_write_utc": "2026-10-27T17:14:07.350421+00:00"
+    },
+    {
+      "gate": 21,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\001_observations.sql",
+      "expected_sha256": "166f4a8448e0695354f64c7f891395d92d8d2e4051b03c1f7746ab5aa6db1d60",
+      "actual_sha256": "166f4a8448e0695354f64c7f891395d92d8d2e4051b03c1f7746ab5aa6db1d60",
+      "matches": true,
+      "size": 12144,
+      "last_write_utc": "2026-10-27T17:12:41.999719+00:00"
+    },
+    {
+      "gate": 25,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_store.py",
+      "expected_sha256": "05cdf8879b799094c478cc467a1d93682e29f445d156bb5c7c1424246f033562",
+      "actual_sha256": "05cdf8879b799094c478cc467a1d93682e29f445d156bb5c7c1424246f033562",
+      "matches": true,
+      "size": 17423,
+      "last_write_utc": "2026-10-27T17:27:09.993060+00:00"
+    },
+    {
+      "gate": 153,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\store.py",
+      "expected_sha256": "cfb120932f80be160b5195074d0e7ad80666a25e9abf162e091bff42ac279dce",
+      "actual_sha256": "cfb120932f80be160b5195074d0e7ad80666a25e9abf162e091bff42ac279dce",
+      "matches": true,
+      "size": 16168,
+      "last_write_utc": "2026-10-28T02:24:38.374866+00:00"
+    },
+    {
+      "gate": 28,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_bindings.py",
+      "expected_sha256": "e23888f77810899532ce155dcacf3776d8e7af54931c365037bf998de09ccd79",
+      "actual_sha256": "e23888f77810899532ce155dcacf3776d8e7af54931c365037bf998de09ccd79",
+      "matches": true,
+      "size": 9252,
+      "last_write_utc": "2026-10-27T17:38:08.873019+00:00"
+    },
+    {
+      "gate": 94,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\bindings.py",
+      "expected_sha256": "401ceddc0e8857d3af99d8e05aaa1d93d764803b19bff1c2eee96f970f40c02e",
+      "actual_sha256": "401ceddc0e8857d3af99d8e05aaa1d93d764803b19bff1c2eee96f970f40c02e",
+      "matches": true,
+      "size": 8858,
+      "last_write_utc": "2026-10-27T22:15:26.224928+00:00"
+    },
+    {
+      "gate": 33,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_product_bindings.py",
+      "expected_sha256": "037ba07b4b5fac02697bfc8d29b59381c05c42cffa81da4c85f658976c98842a",
+      "actual_sha256": "037ba07b4b5fac02697bfc8d29b59381c05c42cffa81da4c85f658976c98842a",
+      "matches": true,
+      "size": 19960,
+      "last_write_utc": "2026-10-27T18:04:46.859618+00:00"
+    },
+    {
+      "gate": 34,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\002_product_bindings.sql",
+      "expected_sha256": "a1f3db5279243f56b7101fab9ad9ebe4f49a4a10d5c8a472d52261353cc86857",
+      "actual_sha256": "a1f3db5279243f56b7101fab9ad9ebe4f49a4a10d5c8a472d52261353cc86857",
+      "matches": true,
+      "size": 9705,
+      "last_write_utc": "2026-10-27T18:06:11.209069+00:00"
+    },
+    {
+      "gate": 37,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_binding_store.py",
+      "expected_sha256": "b4ba1a065ee19bc654ee52193ecf1f4f171b00cc3431f8796c30625627b4a955",
+      "actual_sha256": "b4ba1a065ee19bc654ee52193ecf1f4f171b00cc3431f8796c30625627b4a955",
+      "matches": true,
+      "size": 22921,
+      "last_write_utc": "2026-10-27T18:33:20.319999+00:00"
+    },
+    {
+      "gate": 165,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\binding_store.py",
+      "expected_sha256": "250904a1fb11266a8ed093c6c9f78f1e30b6662c2969e5090056ebb45c4a7bc7",
+      "actual_sha256": "250904a1fb11266a8ed093c6c9f78f1e30b6662c2969e5090056ebb45c4a7bc7",
+      "matches": true,
+      "size": 26833,
+      "last_write_utc": "2026-10-28T03:32:59.045886+00:00"
+    },
+    {
+      "gate": 38,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_binding_concurrency.py",
+      "expected_sha256": "7ccc00fbd017dea7545d184a5e871e87fb656e730efbd750c88e47fbbfe1742f",
+      "actual_sha256": "7ccc00fbd017dea7545d184a5e871e87fb656e730efbd750c88e47fbbfe1742f",
+      "matches": true,
+      "size": 9602,
+      "last_write_utc": "2026-10-27T18:37:20.111284+00:00"
+    },
+    {
+      "gate": 225,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_reconcile.py",
+      "expected_sha256": "9069fa77be08e0a527ff660e91d763d490a0015e8ce982279afe898e358778d3",
+      "actual_sha256": "9069fa77be08e0a527ff660e91d763d490a0015e8ce982279afe898e358778d3",
+      "matches": true,
+      "size": 19167,
+      "last_write_utc": "2026-10-28T14:02:32.662362+00:00"
+    },
+    {
+      "gate": 224,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\reconcile.py",
+      "expected_sha256": "9c53b044f596f6f39d0d9eee91d9c135db1790f17170e2bc15371394b8aef56a",
+      "actual_sha256": "9c53b044f596f6f39d0d9eee91d9c135db1790f17170e2bc15371394b8aef56a",
+      "matches": true,
+      "size": 16222,
+      "last_write_utc": "2026-10-28T13:53:54.812619+00:00"
+    },
+    {
+      "gate": 44,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_offer_bindings.py",
+      "expected_sha256": "ca6f943cdb43ff142bf9687e5c04b8a66a68e8e92be642985b633c69e516b7da",
+      "actual_sha256": "ca6f943cdb43ff142bf9687e5c04b8a66a68e8e92be642985b633c69e516b7da",
+      "matches": true,
+      "size": 24792,
+      "last_write_utc": "2026-10-27T19:38:36.515390+00:00"
+    },
+    {
+      "gate": 219,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\003_offer_bindings.sql",
+      "expected_sha256": "70b89c7bb4d7fc0d33e8cd61574bb6133b2a06897a43463a905a18403fd18a76",
+      "actual_sha256": "70b89c7bb4d7fc0d33e8cd61574bb6133b2a06897a43463a905a18403fd18a76",
+      "matches": true,
+      "size": 14153,
+      "last_write_utc": "2026-10-28T12:45:47.742168+00:00"
+    },
+    {
+      "gate": 45,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_commercial_store.py",
+      "expected_sha256": "23c78111d41e402228b853e17999984fde8e0a022ed4e8ee4655cdc1982853d0",
+      "actual_sha256": "23c78111d41e402228b853e17999984fde8e0a022ed4e8ee4655cdc1982853d0",
+      "matches": true,
+      "size": 12188,
+      "last_write_utc": "2026-10-27T19:43:18.174884+00:00"
+    },
+    {
+      "gate": 241,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\commercial_store.py",
+      "expected_sha256": "e3d1643b5588aa713ac878b740dd1d3f866773f8ad6dc318bbdb3fe532f9fe1d",
+      "actual_sha256": "e3d1643b5588aa713ac878b740dd1d3f866773f8ad6dc318bbdb3fe532f9fe1d",
+      "matches": true,
+      "size": 17315,
+      "last_write_utc": "2026-10-28T19:49:01.641813+00:00"
+    },
+    {
+      "gate": 47,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_direct_capture.py",
+      "expected_sha256": "7199d1fde0a99ecf1da4f4e705d04142a85e5f5d1556a4b7e2d602391fe6dddd",
+      "actual_sha256": "7199d1fde0a99ecf1da4f4e705d04142a85e5f5d1556a4b7e2d602391fe6dddd",
+      "matches": true,
+      "size": 7536,
+      "last_write_utc": "2026-10-27T19:52:58.771301+00:00"
+    },
+    {
+      "gate": 48,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\adapters\\vendor_a_csv.py",
+      "expected_sha256": "cbb39d464839ff2d3f77b7ad6a8e761d6411520d25380aa9960577c06883977b",
+      "actual_sha256": "cbb39d464839ff2d3f77b7ad6a8e761d6411520d25380aa9960577c06883977b",
+      "matches": true,
+      "size": 33481,
+      "last_write_utc": "2026-10-27T19:54:13.803889+00:00"
+    },
+    {
+      "gate": 49,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_direct_models.py",
+      "expected_sha256": "288ea9f62f6f45fe1644a0ebe48e861013e6d6e3ebf8dc5c2b8ff8658c4ec62e",
+      "actual_sha256": "288ea9f62f6f45fe1644a0ebe48e861013e6d6e3ebf8dc5c2b8ff8658c4ec62e",
+      "matches": true,
+      "size": 7456,
+      "last_write_utc": "2026-10-27T19:58:38.592746+00:00"
+    },
+    {
+      "gate": 80,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\direct_models.py",
+      "expected_sha256": "af51e610e50a53ed891ee3a99e6bee9180ea5f8bf55cf16ac5c627e7d38ca240",
+      "actual_sha256": "af51e610e50a53ed891ee3a99e6bee9180ea5f8bf55cf16ac5c627e7d38ca240",
+      "matches": true,
+      "size": 4079,
+      "last_write_utc": "2026-10-27T21:23:31.156107+00:00"
+    },
+    {
+      "gate": 61,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_direct_reconcile.py",
+      "expected_sha256": "1a7bc1a6cf93fef04217469a0ac1b734ac1c305eaf4be1b6ab8109f6e1f5e034",
+      "actual_sha256": "1a7bc1a6cf93fef04217469a0ac1b734ac1c305eaf4be1b6ab8109f6e1f5e034",
+      "matches": true,
+      "size": 7732,
+      "last_write_utc": "2026-10-27T20:25:45.889464+00:00"
+    },
+    {
+      "gate": 53,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_component_normalize.py",
+      "expected_sha256": "1c25d396d5efa8609b0aa3c0c814043f2234756c52428741fea654386c767bc0",
+      "actual_sha256": "1c25d396d5efa8609b0aa3c0c814043f2234756c52428741fea654386c767bc0",
+      "matches": true,
+      "size": 8637,
+      "last_write_utc": "2026-10-27T20:09:18.861109+00:00"
+    },
+    {
+      "gate": 55,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_component_store.py",
+      "expected_sha256": "3c875feff5242b199163b66f8a2816e2b5fc22e4efc48f876efc25f714b1c9d0",
+      "actual_sha256": "3c875feff5242b199163b66f8a2816e2b5fc22e4efc48f876efc25f714b1c9d0",
+      "matches": true,
+      "size": 7764,
+      "last_write_utc": "2026-10-27T20:15:20.525178+00:00"
+    },
+    {
+      "gate": 57,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_component_binding.py",
+      "expected_sha256": "31ba476af3a78a17e699b77017b748a66f5f942889dd8068579b5e67e4c79a08",
+      "actual_sha256": "31ba476af3a78a17e699b77017b748a66f5f942889dd8068579b5e67e4c79a08",
+      "matches": true,
+      "size": 6434,
+      "last_write_utc": "2026-10-27T20:18:12.027615+00:00"
+    },
+    {
+      "gate": 59,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_direct_config.py",
+      "expected_sha256": "25acd7ae4181a0f65ee9c452506b898816396ada6472288eeef6b8c7fbd4dbc6",
+      "actual_sha256": "25acd7ae4181a0f65ee9c452506b898816396ada6472288eeef6b8c7fbd4dbc6",
+      "matches": true,
+      "size": 3994,
+      "last_write_utc": "2026-10-27T20:22:54.908582+00:00"
+    },
+    {
+      "gate": 60,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\direct_config.py",
+      "expected_sha256": "a0d809eabb6fcee744314c97e79450c0e31fda8f25edeb8b4fc817f6e2889bdc",
+      "actual_sha256": "a0d809eabb6fcee744314c97e79450c0e31fda8f25edeb8b4fc817f6e2889bdc",
+      "matches": true,
+      "size": 1148,
+      "last_write_utc": "2026-10-27T20:23:49.426421+00:00"
+    },
+    {
+      "gate": 67,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_source_kind.py",
+      "expected_sha256": "399cec4570ead59753b42056dc848ea5318aac737ec2e83a386cb8930f4d5748",
+      "actual_sha256": "399cec4570ead59753b42056dc848ea5318aac737ec2e83a386cb8930f4d5748",
+      "matches": true,
+      "size": 25870,
+      "last_write_utc": "2026-10-27T21:02:17.712255+00:00"
+    },
+    {
+      "gate": 66,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\004_source_kind.sql",
+      "expected_sha256": "4e428e9b3173100f6d00997959a05d9fe1748ee7bcf8fb21c236ad8835c31221",
+      "actual_sha256": "4e428e9b3173100f6d00997959a05d9fe1748ee7bcf8fb21c236ad8835c31221",
+      "matches": true,
+      "size": 7908,
+      "last_write_utc": "2026-10-27T20:58:22.225089+00:00"
+    },
+    {
+      "gate": 70,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_api_kind_store.py",
+      "expected_sha256": "efb7faaa081e768f61e23bd013196e58db5274802e5a5da916c3370c04336a53",
+      "actual_sha256": "efb7faaa081e768f61e23bd013196e58db5274802e5a5da916c3370c04336a53",
+      "matches": true,
+      "size": 4378,
+      "last_write_utc": "2026-10-27T21:07:05.115808+00:00"
+    },
+    {
+      "gate": 73,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_direct_raw.py",
+      "expected_sha256": "213b54cdff1ccf960c457adf66f3ffb30ded815012f6cc8fb9eac841307b4c1b",
+      "actual_sha256": "213b54cdff1ccf960c457adf66f3ffb30ded815012f6cc8fb9eac841307b4c1b",
+      "matches": true,
+      "size": 6142,
+      "last_write_utc": "2026-10-27T21:10:26.658245+00:00"
+    },
+    {
+      "gate": 72,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\direct_raw.py",
+      "expected_sha256": "2cb567360025ffcd97406ec7fc841d701bd3df538a38a15cbd4e10aa7e708345",
+      "actual_sha256": "2cb567360025ffcd97406ec7fc841d701bd3df538a38a15cbd4e10aa7e708345",
+      "matches": true,
+      "size": 4359,
+      "last_write_utc": "2026-10-27T21:09:52.085459+00:00"
+    },
+    {
+      "gate": 74,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_direct_raw_schema.py",
+      "expected_sha256": "7bc30f5d7ba5d3eec6d7815c8812dda18906272e121611917c06db0934083fa0",
+      "actual_sha256": "7bc30f5d7ba5d3eec6d7815c8812dda18906272e121611917c06db0934083fa0",
+      "matches": true,
+      "size": 12693,
+      "last_write_utc": "2026-10-27T21:13:20.572373+00:00"
+    },
+    {
+      "gate": 75,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\005_direct_raw.sql",
+      "expected_sha256": "5a28fd386a5e98f659f2ac783d92def4debe2bd546623dac4d1397bad2951be5",
+      "actual_sha256": "5a28fd386a5e98f659f2ac783d92def4debe2bd546623dac4d1397bad2951be5",
+      "matches": true,
+      "size": 8652,
+      "last_write_utc": "2026-10-27T21:14:02.393127+00:00"
+    },
+    {
+      "gate": 88,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_direct_raw_store.py",
+      "expected_sha256": "2c8d83034e6478aa924754177a4ea3a1f948415395046fe92d0909c3fd6f0de6",
+      "actual_sha256": "2c8d83034e6478aa924754177a4ea3a1f948415395046fe92d0909c3fd6f0de6",
+      "matches": true,
+      "size": 20128,
+      "last_write_utc": "2026-10-27T21:48:41.843801+00:00"
+    },
+    {
+      "gate": 89,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\direct_store.py",
+      "expected_sha256": "a7da987849760d951e568c34d493aaccae8496206f838b09c101b94511bb0913",
+      "actual_sha256": "a7da987849760d951e568c34d493aaccae8496206f838b09c101b94511bb0913",
+      "matches": true,
+      "size": 11340,
+      "last_write_utc": "2026-10-27T21:49:16.809374+00:00"
+    },
+    {
+      "gate": 79,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_direct_candidate.py",
+      "expected_sha256": "3af8a2a688b92d23bd1b63dcf78174f77b51aa673e6a06c980e1f329adae07c4",
+      "actual_sha256": "3af8a2a688b92d23bd1b63dcf78174f77b51aa673e6a06c980e1f329adae07c4",
+      "matches": true,
+      "size": 3890,
+      "last_write_utc": "2026-10-27T21:21:51.829972+00:00"
+    },
+    {
+      "gate": 81,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_direct_policy.py",
+      "expected_sha256": "986546263a3f4025ff4fa720ff9393a34fdea4e2f8b5deeaee3366b6244606de",
+      "actual_sha256": "986546263a3f4025ff4fa720ff9393a34fdea4e2f8b5deeaee3366b6244606de",
+      "matches": true,
+      "size": 5810,
+      "last_write_utc": "2026-10-27T21:25:27.953943+00:00"
+    },
+    {
+      "gate": 82,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\direct_policy.py",
+      "expected_sha256": "e3937c19a572caa9939f071c401fa977faef43d811c752b87c7cb0b6699f34ec",
+      "actual_sha256": "e3937c19a572caa9939f071c401fa977faef43d811c752b87c7cb0b6699f34ec",
+      "matches": true,
+      "size": 4249,
+      "last_write_utc": "2026-10-27T21:26:06.787844+00:00"
+    },
+    {
+      "gate": 83,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_direct_normalize.py",
+      "expected_sha256": "8703513509ee8dacf34d1826e1ad4b12858530959866ae845c1ff4d0148115c9",
+      "actual_sha256": "8703513509ee8dacf34d1826e1ad4b12858530959866ae845c1ff4d0148115c9",
+      "matches": true,
+      "size": 13306,
+      "last_write_utc": "2026-10-27T21:28:54.945426+00:00"
+    },
+    {
+      "gate": 84,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\direct_normalize.py",
+      "expected_sha256": "89b4e8315439f83c1cf351508e054fac3332e4b395364e544f4b715bdb0d1ae4",
+      "actual_sha256": "89b4e8315439f83c1cf351508e054fac3332e4b395364e544f4b715bdb0d1ae4",
+      "matches": true,
+      "size": 9025,
+      "last_write_utc": "2026-10-27T21:31:21.924452+00:00"
+    },
+    {
+      "gate": 87,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_direct_normalized_schema.py",
+      "expected_sha256": "03f870786dc6f78c8f6cff8680614c2a87b3f12c7709564b8e36b7de52c1bb5e",
+      "actual_sha256": "03f870786dc6f78c8f6cff8680614c2a87b3f12c7709564b8e36b7de52c1bb5e",
+      "matches": true,
+      "size": 22364,
+      "last_write_utc": "2026-10-27T21:45:06.837075+00:00"
+    },
+    {
+      "gate": 86,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\006_direct_normalizations.sql",
+      "expected_sha256": "ddc15db3faa8527fd83e5c9b59a383866f849b3fab2bef13740c7b7d97d86746",
+      "actual_sha256": "ddc15db3faa8527fd83e5c9b59a383866f849b3fab2bef13740c7b7d97d86746",
+      "matches": true,
+      "size": 16033,
+      "last_write_utc": "2026-10-27T21:44:21.939382+00:00"
+    },
+    {
+      "gate": 92,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_direct_normalized_store.py",
+      "expected_sha256": "1989a30f245462708ccd1baee1352594c4c337b4f57e58b06e65032eaa9e0f62",
+      "actual_sha256": "1989a30f245462708ccd1baee1352594c4c337b4f57e58b06e65032eaa9e0f62",
+      "matches": true,
+      "size": 27991,
+      "last_write_utc": "2026-10-27T22:08:37.281340+00:00"
+    },
+    {
+      "gate": 91,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\direct_normalized_store.py",
+      "expected_sha256": "0c69c5b8f48c98432ab088e79daadc3682fba99ba9b15ee81a199b61dc191ae8",
+      "actual_sha256": "0c69c5b8f48c98432ab088e79daadc3682fba99ba9b15ee81a199b61dc191ae8",
+      "matches": true,
+      "size": 24546,
+      "last_write_utc": "2026-10-27T22:04:56.513411+00:00"
+    },
+    {
+      "gate": 93,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_direct_identity.py",
+      "expected_sha256": "eeab3ec372c8501e0025dfff6b9d96a10203edda2823f41384bc8700229f02c7",
+      "actual_sha256": "eeab3ec372c8501e0025dfff6b9d96a10203edda2823f41384bc8700229f02c7",
+      "matches": true,
+      "size": 5786,
+      "last_write_utc": "2026-10-27T22:14:24.407925+00:00"
+    },
+    {
+      "gate": 97,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_direct_policy_registry_schema.py",
+      "expected_sha256": "100cde245b7e1fa2537e7b92414051c98714fd0709c27e54cb75f04deecb1038",
+      "actual_sha256": "100cde245b7e1fa2537e7b92414051c98714fd0709c27e54cb75f04deecb1038",
+      "matches": true,
+      "size": 22939,
+      "last_write_utc": "2026-10-27T22:42:26.365459+00:00"
+    },
+    {
+      "gate": 96,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\007_direct_policy_registry.sql",
+      "expected_sha256": "ca61a614c9d392e279b7ee662ba5b7f42078a275e54e3746feb8c8eea521ef68",
+      "actual_sha256": "ca61a614c9d392e279b7ee662ba5b7f42078a275e54e3746feb8c8eea521ef68",
+      "matches": true,
+      "size": 9589,
+      "last_write_utc": "2026-10-27T22:38:25.381135+00:00"
+    },
+    {
+      "gate": 100,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_direct_policy_store.py",
+      "expected_sha256": "9cb0c1f772c0870fdacd5e89b63938d767cecb5f519a1f20e4c3481c1cf4e926",
+      "actual_sha256": "9cb0c1f772c0870fdacd5e89b63938d767cecb5f519a1f20e4c3481c1cf4e926",
+      "matches": true,
+      "size": 18413,
+      "last_write_utc": "2026-10-27T22:48:54.484787+00:00"
+    },
+    {
+      "gate": 99,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\direct_policy_store.py",
+      "expected_sha256": "d1dbf7b383c5850e4d248c4109aa11a1adf8122c36f3ef99435c2f69a3e4795b",
+      "actual_sha256": "d1dbf7b383c5850e4d248c4109aa11a1adf8122c36f3ef99435c2f69a3e4795b",
+      "matches": true,
+      "size": 10866,
+      "last_write_utc": "2026-10-27T22:47:15.266020+00:00"
+    },
+    {
+      "gate": 103,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_direct_bindings_schema.py",
+      "expected_sha256": "4e9fbda53c4fab9299ae6e19f719e70e7246a155c727232dc3fbe9da8b89d694",
+      "actual_sha256": "4e9fbda53c4fab9299ae6e19f719e70e7246a155c727232dc3fbe9da8b89d694",
+      "matches": true,
+      "size": 23472,
+      "last_write_utc": "2026-10-27T22:58:07.264279+00:00"
+    },
+    {
+      "gate": 102,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\008_direct_product_bindings.sql",
+      "expected_sha256": "a54f4f6ac9168810d58aa9eba45bcca63610808bba6da19579b02e554c0ed939",
+      "actual_sha256": "a54f4f6ac9168810d58aa9eba45bcca63610808bba6da19579b02e554c0ed939",
+      "matches": true,
+      "size": 10773,
+      "last_write_utc": "2026-10-27T22:56:08.020990+00:00"
+    },
+    {
+      "gate": 106,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_direct_binding_store.py",
+      "expected_sha256": "02b5010433ad9e7f4bcf49b84a6ba8e730180bc31e5067bc1eeca662d157990e",
+      "actual_sha256": "02b5010433ad9e7f4bcf49b84a6ba8e730180bc31e5067bc1eeca662d157990e",
+      "matches": true,
+      "size": 27192,
+      "last_write_utc": "2026-10-27T23:07:26.432088+00:00"
+    },
+    {
+      "gate": 105,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\direct_binding_store.py",
+      "expected_sha256": "16b50561bf95813a02d9c9b82bf6dd8a7fc3af47011f78303712da9c1b6ecce0",
+      "actual_sha256": "16b50561bf95813a02d9c9b82bf6dd8a7fc3af47011f78303712da9c1b6ecce0",
+      "matches": true,
+      "size": 18160,
+      "last_write_utc": "2026-10-27T23:05:08.850731+00:00"
+    },
+    {
+      "gate": 109,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_direct_offer_bindings.py",
+      "expected_sha256": "a02a61b35178939ccd778f712e27da137914341b773b4958d7053b894d4305d2",
+      "actual_sha256": "a02a61b35178939ccd778f712e27da137914341b773b4958d7053b894d4305d2",
+      "matches": true,
+      "size": 26828,
+      "last_write_utc": "2026-10-27T23:17:41.247038+00:00"
+    },
+    {
+      "gate": 108,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\009_direct_offer_bindings.sql",
+      "expected_sha256": "df3bf24640acd0b828a867c531722af873fd0f396493a7b2e915208612c6051c",
+      "actual_sha256": "df3bf24640acd0b828a867c531722af873fd0f396493a7b2e915208612c6051c",
+      "matches": true,
+      "size": 14589,
+      "last_write_utc": "2026-10-27T23:15:33.254709+00:00"
+    },
+    {
+      "gate": 112,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_direct_commercial_store.py",
+      "expected_sha256": "d420e66d94c17e71f9c814f8df1100cdde4561d215c89270abcb14a238975d94",
+      "actual_sha256": "d420e66d94c17e71f9c814f8df1100cdde4561d215c89270abcb14a238975d94",
+      "matches": true,
+      "size": 26225,
+      "last_write_utc": "2026-10-27T23:26:49.097182+00:00"
+    },
+    {
+      "gate": 242,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\direct_commercial_store.py",
+      "expected_sha256": "d3faba43cd8e03548d11497dcc91e65fed1bf34b396a410430934a6a195090a5",
+      "actual_sha256": "d3faba43cd8e03548d11497dcc91e65fed1bf34b396a410430934a6a195090a5",
+      "matches": true,
+      "size": 16274,
+      "last_write_utc": "2026-10-28T19:51:57.885642+00:00"
+    },
+    {
+      "gate": 115,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_purchase_observations_schema.py",
+      "expected_sha256": "126c8275bae955665f49a3c01ac8f24842a7cced8eefdee449f5d0353354bf46",
+      "actual_sha256": "126c8275bae955665f49a3c01ac8f24842a7cced8eefdee449f5d0353354bf46",
+      "matches": true,
+      "size": 29172,
+      "last_write_utc": "2026-10-27T23:45:32.443761+00:00"
+    },
+    {
+      "gate": 114,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\010_purchase_observations.sql",
+      "expected_sha256": "59dc956120ab4820f47afb374e8eac658110d528472507925eb28c9524e7155e",
+      "actual_sha256": "59dc956120ab4820f47afb374e8eac658110d528472507925eb28c9524e7155e",
+      "matches": true,
+      "size": 21327,
+      "last_write_utc": "2026-10-27T23:40:19.586790+00:00"
+    },
+    {
+      "gate": 118,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_purchase_history_store.py",
+      "expected_sha256": "60c2a83b862a500463918f8500a37d8392c6d8a0603bac131b312a50d439bd82",
+      "actual_sha256": "60c2a83b862a500463918f8500a37d8392c6d8a0603bac131b312a50d439bd82",
+      "matches": true,
+      "size": 24546,
+      "last_write_utc": "2026-10-27T23:58:53.975265+00:00"
+    },
+    {
+      "gate": 240,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\purchase_history_store.py",
+      "expected_sha256": "e6d523bf2a93916cb5890fd5a00d559a0a986b5c2df8f1e12edefc952eb5ecb5",
+      "actual_sha256": "e6d523bf2a93916cb5890fd5a00d559a0a986b5c2df8f1e12edefc952eb5ecb5",
+      "matches": true,
+      "size": 11903,
+      "last_write_utc": "2026-10-28T19:44:47.878760+00:00"
+    },
+    {
+      "gate": 121,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_purchase_history_loader.py",
+      "expected_sha256": "60345f6acfef1a0fd1962e10c18c882e1e89f7abdd019bff9e23554c1cfa7f8f",
+      "actual_sha256": "60345f6acfef1a0fd1962e10c18c882e1e89f7abdd019bff9e23554c1cfa7f8f",
+      "matches": true,
+      "size": 26744,
+      "last_write_utc": "2026-10-28T00:22:49.524931+00:00"
+    },
+    {
+      "gate": 217,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\purchase_history_loader.py",
+      "expected_sha256": "189a2cb00645d47aa9ef3e773952d76f2727b2be88ddf80f6225e767b12766f5",
+      "actual_sha256": "189a2cb00645d47aa9ef3e773952d76f2727b2be88ddf80f6225e767b12766f5",
+      "matches": true,
+      "size": 21006,
+      "last_write_utc": "2026-10-28T12:32:54.254986+00:00"
+    },
+    {
+      "gate": 122,
+      "path": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\scripts\\keepa\\test_api_landing.py",
+      "expected_sha256": "00daae0f6e000791e8296f311da59be28fd48a067532f5452cab073ecdbc264e",
+      "actual_sha256": "00daae0f6e000791e8296f311da59be28fd48a067532f5452cab073ecdbc264e",
+      "matches": true,
+      "size": 28024,
+      "last_write_utc": "2026-10-28T00:38:55.201804+00:00"
+    },
+    {
+      "gate": 123,
+      "path": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\scripts\\keepa\\api_landing.py",
+      "expected_sha256": "f0d81e5e41a994aabbee54ba3933f96befddc768f4168e9b31134d7ca662e0db",
+      "actual_sha256": "f0d81e5e41a994aabbee54ba3933f96befddc768f4168e9b31134d7ca662e0db",
+      "matches": true,
+      "size": 31116,
+      "last_write_utc": "2026-10-28T00:40:16.340992+00:00"
+    },
+    {
+      "gate": 124,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_api_profile.py",
+      "expected_sha256": "941c254e683811f7af6e07d11e3e2daba5d8216939b1e083c952e5537fffdc82",
+      "actual_sha256": "941c254e683811f7af6e07d11e3e2daba5d8216939b1e083c952e5537fffdc82",
+      "matches": true,
+      "size": 7771,
+      "last_write_utc": "2026-10-28T00:45:22.298158+00:00"
+    },
+    {
+      "gate": 129,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\api_profile.py",
+      "expected_sha256": "4934befc0c627cfc36e471ab9af6d638ebff25b1693b4f7495567b2ab1fd3913",
+      "actual_sha256": "4934befc0c627cfc36e471ab9af6d638ebff25b1693b4f7495567b2ab1fd3913",
+      "matches": true,
+      "size": 9640,
+      "last_write_utc": "2026-10-28T00:56:50.318137+00:00"
+    },
+    {
+      "gate": 126,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_profile_tokens.py",
+      "expected_sha256": "903e35e894691dfbf75db068b78bb343ce3011385ab67c456f73e6187ffdd4ff",
+      "actual_sha256": "903e35e894691dfbf75db068b78bb343ce3011385ab67c456f73e6187ffdd4ff",
+      "matches": true,
+      "size": 4890,
+      "last_write_utc": "2026-10-28T00:49:28.215047+00:00"
+    },
+    {
+      "gate": 130,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_profile_interpretation.py",
+      "expected_sha256": "677474a8c8af5cc36c769d3a7f408f36ecc708682e062966fa50f1a7cb92e58b",
+      "actual_sha256": "677474a8c8af5cc36c769d3a7f408f36ecc708682e062966fa50f1a7cb92e58b",
+      "matches": true,
+      "size": 13749,
+      "last_write_utc": "2026-10-28T01:00:23.684655+00:00"
+    },
+    {
+      "gate": 133,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_api_acquisitions_schema.py",
+      "expected_sha256": "a69c8f96b0bfb974e25b03b710116ec5de2a568c1932fe6ac19a3fd77282d5f0",
+      "actual_sha256": "a69c8f96b0bfb974e25b03b710116ec5de2a568c1932fe6ac19a3fd77282d5f0",
+      "matches": true,
+      "size": 20319,
+      "last_write_utc": "2026-10-28T01:18:50.043615+00:00"
+    },
+    {
+      "gate": 132,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\011_api_acquisitions.sql",
+      "expected_sha256": "d7b428d93aba5cb16de77ded2563716145d80ac261194e1cbe84178e58abd73a",
+      "actual_sha256": "d7b428d93aba5cb16de77ded2563716145d80ac261194e1cbe84178e58abd73a",
+      "matches": true,
+      "size": 10813,
+      "last_write_utc": "2026-10-28T01:16:04.862862+00:00"
+    },
+    {
+      "gate": 136,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_api_capture.py",
+      "expected_sha256": "dc364844d9b746044ea7d16fa884e6b52cb65be2b1e3ef8559a3bf2b09fc3e4b",
+      "actual_sha256": "dc364844d9b746044ea7d16fa884e6b52cb65be2b1e3ef8559a3bf2b09fc3e4b",
+      "matches": true,
+      "size": 7488,
+      "last_write_utc": "2026-10-28T01:25:34.827659+00:00"
+    },
+    {
+      "gate": 135,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\api_capture.py",
+      "expected_sha256": "85ba7f43373deed6a3d16ecee4212d2c238f4c8f5c278ea814b518c3479e1261",
+      "actual_sha256": "85ba7f43373deed6a3d16ecee4212d2c238f4c8f5c278ea814b518c3479e1261",
+      "matches": true,
+      "size": 3171,
+      "last_write_utc": "2026-10-28T01:24:56.111607+00:00"
+    },
+    {
+      "gate": 139,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_api_acquisition_store.py",
+      "expected_sha256": "e7c829589181cb4f88a0ff7d5498c9c047d26b693ae4424874f8c8b8097cf58d",
+      "actual_sha256": "e7c829589181cb4f88a0ff7d5498c9c047d26b693ae4424874f8c8b8097cf58d",
+      "matches": true,
+      "size": 14914,
+      "last_write_utc": "2026-10-28T01:31:23.673583+00:00"
+    },
+    {
+      "gate": 138,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\api_acquisition_store.py",
+      "expected_sha256": "e923bf088680e2e4e31a6788c4d42735daa757afa028fe4f46410f176305c88a",
+      "actual_sha256": "e923bf088680e2e4e31a6788c4d42735daa757afa028fe4f46410f176305c88a",
+      "matches": true,
+      "size": 7868,
+      "last_write_utc": "2026-10-28T01:28:51.055743+00:00"
+    },
+    {
+      "gate": 142,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_api_profile_registry_schema.py",
+      "expected_sha256": "20afb8c5615c3bc81e2059226e03e223ee40684ced11ba9a84dca8f29ce48e67",
+      "actual_sha256": "20afb8c5615c3bc81e2059226e03e223ee40684ced11ba9a84dca8f29ce48e67",
+      "matches": true,
+      "size": 18918,
+      "last_write_utc": "2026-10-28T01:40:30.140844+00:00"
+    },
+    {
+      "gate": 141,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\012_api_profile_registry.sql",
+      "expected_sha256": "9285cef65a715d7a29fb1ccd15b286962678dd8618c606044a471e5d605ae967",
+      "actual_sha256": "9285cef65a715d7a29fb1ccd15b286962678dd8618c606044a471e5d605ae967",
+      "matches": true,
+      "size": 12562,
+      "last_write_utc": "2026-10-28T01:39:33.820106+00:00"
+    },
+    {
+      "gate": 143,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_api_profile_registry_concurrency.py",
+      "expected_sha256": "e96dcef344566b62b8918ddfb73384a96659bd50d2a75ee4b5f94aa6b39c4bd6",
+      "actual_sha256": "e96dcef344566b62b8918ddfb73384a96659bd50d2a75ee4b5f94aa6b39c4bd6",
+      "matches": true,
+      "size": 5286,
+      "last_write_utc": "2026-10-28T01:41:33.629711+00:00"
+    },
+    {
+      "gate": 146,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_api_profile_store.py",
+      "expected_sha256": "150f863e4514014a14396604d6e2785588b6dd7b1cf186d45c5611909162d2ce",
+      "actual_sha256": "150f863e4514014a14396604d6e2785588b6dd7b1cf186d45c5611909162d2ce",
+      "matches": true,
+      "size": 12665,
+      "last_write_utc": "2026-10-28T01:49:41.343340+00:00"
+    },
+    {
+      "gate": 145,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\api_profile_store.py",
+      "expected_sha256": "4f95c0aac6420cea092b3908fcd527f59ec7ed07804bf561f3569d3ea34ef4a6",
+      "actual_sha256": "4f95c0aac6420cea092b3908fcd527f59ec7ed07804bf561f3569d3ea34ef4a6",
+      "matches": true,
+      "size": 11365,
+      "last_write_utc": "2026-10-28T01:47:11.651555+00:00"
+    },
+    {
+      "gate": 149,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_api_base_replay.py",
+      "expected_sha256": "2e6fb550dc210fc492b6e37700cfd9c620f8f8b24e132f4fc44d048d706cb770",
+      "actual_sha256": "2e6fb550dc210fc492b6e37700cfd9c620f8f8b24e132f4fc44d048d706cb770",
+      "matches": true,
+      "size": 19772,
+      "last_write_utc": "2026-10-28T02:01:08.927219+00:00"
+    },
+    {
+      "gate": 148,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\api_base_replay.py",
+      "expected_sha256": "5e0a36e85d6c5b9ba513349a9af26ddc40f171267e1a6598cffc8cc7edc92b89",
+      "actual_sha256": "5e0a36e85d6c5b9ba513349a9af26ddc40f171267e1a6598cffc8cc7edc92b89",
+      "matches": true,
+      "size": 16847,
+      "last_write_utc": "2026-10-28T01:59:47.358029+00:00"
+    },
+    {
+      "gate": 150,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_api_base_replay_concurrency.py",
+      "expected_sha256": "2744932698cb838eab4b2a823fb0a329d8eed3d6a749605738de17d7159fb4c4",
+      "actual_sha256": "2744932698cb838eab4b2a823fb0a329d8eed3d6a749605738de17d7159fb4c4",
+      "matches": true,
+      "size": 5263,
+      "last_write_utc": "2026-10-28T02:02:55.297212+00:00"
+    },
+    {
+      "gate": 151,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_api_profile_unit_evidence.py",
+      "expected_sha256": "f56fda04ee4a1c1dbee68ad29a936609e4c029fc74be63e7179e7f341642bdbc",
+      "actual_sha256": "f56fda04ee4a1c1dbee68ad29a936609e4c029fc74be63e7179e7f341642bdbc",
+      "matches": true,
+      "size": 4076,
+      "last_write_utc": "2026-10-28T02:13:47.855203+00:00"
+    },
+    {
+      "gate": 152,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_store_extension_contract.py",
+      "expected_sha256": "4436eda3db6912ebdd8adf9fff4e6f134d97c743bdbfcdac191f470d037b34ad",
+      "actual_sha256": "4436eda3db6912ebdd8adf9fff4e6f134d97c743bdbfcdac191f470d037b34ad",
+      "matches": true,
+      "size": 4056,
+      "last_write_utc": "2026-10-28T02:23:17.977571+00:00"
+    },
+    {
+      "gate": 156,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_api_profile_proofs_schema.py",
+      "expected_sha256": "449983999b5327ee21516c859589b74bd619fcd59c410027e729b644e28f826a",
+      "actual_sha256": "449983999b5327ee21516c859589b74bd619fcd59c410027e729b644e28f826a",
+      "matches": true,
+      "size": 30412,
+      "last_write_utc": "2026-10-28T02:49:24.631665+00:00"
+    },
+    {
+      "gate": 155,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\013_api_profile_proofs.sql",
+      "expected_sha256": "7de783fa6c1e30b4cad15b53876c75aa9a508a5c4192dcda3b12fc263bf1b138",
+      "actual_sha256": "7de783fa6c1e30b4cad15b53876c75aa9a508a5c4192dcda3b12fc263bf1b138",
+      "matches": true,
+      "size": 26407,
+      "last_write_utc": "2026-10-28T02:43:03.368783+00:00"
+    },
+    {
+      "gate": 160,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_api_profile_normalization_store.py",
+      "expected_sha256": "9a10dc0f5f77e6ed61e7a70a301ef46a5214994197ba47bf126d0fcdf57e10e5",
+      "actual_sha256": "9a10dc0f5f77e6ed61e7a70a301ef46a5214994197ba47bf126d0fcdf57e10e5",
+      "matches": true,
+      "size": 22164,
+      "last_write_utc": "2026-10-28T03:19:57.460167+00:00"
+    },
+    {
+      "gate": 158,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\api_profile_normalization_store.py",
+      "expected_sha256": "09e8214f1d54a314278d7e7cde8a687b527704defc4c5493e452d93de7240f2d",
+      "actual_sha256": "09e8214f1d54a314278d7e7cde8a687b527704defc4c5493e452d93de7240f2d",
+      "matches": true,
+      "size": 19353,
+      "last_write_utc": "2026-10-28T03:15:53.790346+00:00"
+    },
+    {
+      "gate": 159,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_api_profile_normalization_concurrency.py",
+      "expected_sha256": "f1e6039da57eb58a9eee4f833837cffb4239390de503c34b9b0f0cb026787905",
+      "actual_sha256": "f1e6039da57eb58a9eee4f833837cffb4239390de503c34b9b0f0cb026787905",
+      "matches": true,
+      "size": 5832,
+      "last_write_utc": "2026-10-28T03:18:36.957124+00:00"
+    },
+    {
+      "gate": 163,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_api_profile_consumers_schema.py",
+      "expected_sha256": "4bd906c862e90d6c97fb8c183f556b650db6571e2a0d7e1f32607ee6b3e98637",
+      "actual_sha256": "4bd906c862e90d6c97fb8c183f556b650db6571e2a0d7e1f32607ee6b3e98637",
+      "matches": true,
+      "size": 19487,
+      "last_write_utc": "2026-10-28T03:29:52.937243+00:00"
+    },
+    {
+      "gate": 162,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\014_api_profile_consumers.sql",
+      "expected_sha256": "ec86a0ed7a204f3d099c0456deaca60fcbdb74fce960dd39726bfaa3f35a4681",
+      "actual_sha256": "ec86a0ed7a204f3d099c0456deaca60fcbdb74fce960dd39726bfaa3f35a4681",
+      "matches": true,
+      "size": 30848,
+      "last_write_utc": "2026-10-28T03:28:30.865200+00:00"
+    },
+    {
+      "gate": 164,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_binding_extension_contract.py",
+      "expected_sha256": "18ed37d1fedf49ceb14422ae4aba729bfd26d73a3c63852179063103cf39fdac",
+      "actual_sha256": "18ed37d1fedf49ceb14422ae4aba729bfd26d73a3c63852179063103cf39fdac",
+      "matches": true,
+      "size": 5311,
+      "last_write_utc": "2026-10-28T03:32:07.810277+00:00"
+    },
+    {
+      "gate": 167,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_api_profile_binding_store.py",
+      "expected_sha256": "9c51d32d910a76950f7c41b34036f0174e19a39f5cc7c772839356d52b4a1fc3",
+      "actual_sha256": "9c51d32d910a76950f7c41b34036f0174e19a39f5cc7c772839356d52b4a1fc3",
+      "matches": true,
+      "size": 16302,
+      "last_write_utc": "2026-10-28T03:38:47.765112+00:00"
+    },
+    {
+      "gate": 218,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\api_profile_binding_store.py",
+      "expected_sha256": "677252248def1cfbaef33177b01a547d2f44bfdb4b12f0bf1cd83a1be3cc5524",
+      "actual_sha256": "677252248def1cfbaef33177b01a547d2f44bfdb4b12f0bf1cd83a1be3cc5524",
+      "matches": true,
+      "size": 7000,
+      "last_write_utc": "2026-10-28T12:35:29.791909+00:00"
+    },
+    {
+      "gate": 169,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_api_profile_history_store.py",
+      "expected_sha256": "c49da01f54833b6f16b81f028486237c3c6a3318559cf657c2eaf91f5fadbfaa",
+      "actual_sha256": "c49da01f54833b6f16b81f028486237c3c6a3318559cf657c2eaf91f5fadbfaa",
+      "matches": true,
+      "size": 12601,
+      "last_write_utc": "2026-10-28T03:44:39.664234+00:00"
+    },
+    {
+      "gate": 229,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\api_profile_history_store.py",
+      "expected_sha256": "1417fd58b8edf5cc182f6320fb59869be19541b1264b8c5c1ead60ab404367cb",
+      "actual_sha256": "1417fd58b8edf5cc182f6320fb59869be19541b1264b8c5c1ead60ab404367cb",
+      "matches": true,
+      "size": 3665,
+      "last_write_utc": "2026-10-28T15:04:56.445751+00:00"
+    },
+    {
+      "gate": 171,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_history_loader_extension_contract.py",
+      "expected_sha256": "b375d4743dde2059af16cded65b0774efe4c2999c638d977f4d21a50b35793b7",
+      "actual_sha256": "b375d4743dde2059af16cded65b0774efe4c2999c638d977f4d21a50b35793b7",
+      "matches": true,
+      "size": 4855,
+      "last_write_utc": "2026-10-28T03:54:41.106736+00:00"
+    },
+    {
+      "gate": 175,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_api_profile_history_loader.py",
+      "expected_sha256": "548fde7dda4a94ec257a4c8037e2a97dbdbe31601a816d25e67d003879432162",
+      "actual_sha256": "548fde7dda4a94ec257a4c8037e2a97dbdbe31601a816d25e67d003879432162",
+      "matches": true,
+      "size": 21841,
+      "last_write_utc": "2026-10-28T04:10:27.690591+00:00"
+    },
+    {
+      "gate": 174,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\api_profile_history_loader.py",
+      "expected_sha256": "986562926467f2c0969f2c48664f289935a37f3d9ac96827cb69b16d4e537e9e",
+      "actual_sha256": "986562926467f2c0969f2c48664f289935a37f3d9ac96827cb69b16d4e537e9e",
+      "matches": true,
+      "size": 16455,
+      "last_write_utc": "2026-10-28T04:08:32.357159+00:00"
+    },
+    {
+      "gate": 178,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_queue_models.py",
+      "expected_sha256": "7d6c34b72d141199a39741103ef34cd9e793903422afd1c63f4ebbc0ee59a68c",
+      "actual_sha256": "7d6c34b72d141199a39741103ef34cd9e793903422afd1c63f4ebbc0ee59a68c",
+      "matches": true,
+      "size": 11631,
+      "last_write_utc": "2026-10-28T04:33:32.676059+00:00"
+    },
+    {
+      "gate": 177,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\queue_models.py",
+      "expected_sha256": "9895c1cf2fc49d6d1f1ee9d7d27d95311e11034034bf6df41175f34db7bd03e5",
+      "actual_sha256": "9895c1cf2fc49d6d1f1ee9d7d27d95311e11034034bf6df41175f34db7bd03e5",
+      "matches": true,
+      "size": 8135,
+      "last_write_utc": "2026-10-28T04:31:55.704415+00:00"
+    },
+    {
+      "gate": 179,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_worker_capabilities_schema.py",
+      "expected_sha256": "0886054c68a4d814f699ded563ef13ee9327de5f12516a0a8a9b59cefa4fa7b9",
+      "actual_sha256": "0886054c68a4d814f699ded563ef13ee9327de5f12516a0a8a9b59cefa4fa7b9",
+      "matches": true,
+      "size": 15211,
+      "last_write_utc": "2026-10-28T04:50:17.473359+00:00"
+    },
+    {
+      "gate": 180,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\015_worker_capabilities.sql",
+      "expected_sha256": "8c3b899583f729208de59af68a94475916ebed516d4664fdbfe66cf47f7005fe",
+      "actual_sha256": "8c3b899583f729208de59af68a94475916ebed516d4664fdbfe66cf47f7005fe",
+      "matches": true,
+      "size": 10253,
+      "last_write_utc": "2026-10-28T04:54:07.986039+00:00"
+    },
+    {
+      "gate": 181,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_queue_scope_schema.py",
+      "expected_sha256": "9dce6901985e6ac7247c8a900ac91d4f39d226ccde947b0c3fcb7bf7dde4ae47",
+      "actual_sha256": "9dce6901985e6ac7247c8a900ac91d4f39d226ccde947b0c3fcb7bf7dde4ae47",
+      "matches": true,
+      "size": 13052,
+      "last_write_utc": "2026-10-28T05:01:36.316229+00:00"
+    },
+    {
+      "gate": 193,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\016_queue_scopes.sql",
+      "expected_sha256": "3165f9157ed719a58310378aec8e1cc5dd133fd0eeaeb315391e8df03185e6ba",
+      "actual_sha256": "3165f9157ed719a58310378aec8e1cc5dd133fd0eeaeb315391e8df03185e6ba",
+      "matches": true,
+      "size": 11846,
+      "last_write_utc": "2026-10-28T06:34:02.493994+00:00"
+    },
+    {
+      "gate": 183,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_queue_scope_regressions.py",
+      "expected_sha256": "3bf4483e53fcca2143611dfa6693c618307546f69f449243a603dd14d46e4d59",
+      "actual_sha256": "3bf4483e53fcca2143611dfa6693c618307546f69f449243a603dd14d46e4d59",
+      "matches": true,
+      "size": 7533,
+      "last_write_utc": "2026-10-28T05:06:48.331084+00:00"
+    },
+    {
+      "gate": 186,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_claim_receipts_schema.py",
+      "expected_sha256": "25ce81c9ba9af03ef6c0f8039e0443a5b515752906c7eda52974961c3f76b86c",
+      "actual_sha256": "25ce81c9ba9af03ef6c0f8039e0443a5b515752906c7eda52974961c3f76b86c",
+      "matches": true,
+      "size": 16875,
+      "last_write_utc": "2026-10-28T05:25:14.042731+00:00"
+    },
+    {
+      "gate": 185,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\017_claim_receipts.sql",
+      "expected_sha256": "32fa2f9361d298fa06d13cec06297bce7f16d151416c9a312e2998cfe316bde9",
+      "actual_sha256": "32fa2f9361d298fa06d13cec06297bce7f16d151416c9a312e2998cfe316bde9",
+      "matches": true,
+      "size": 13523,
+      "last_write_utc": "2026-10-28T05:21:36.967553+00:00"
+    },
+    {
+      "gate": 187,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_claim_receipt_regressions.py",
+      "expected_sha256": "866999a42bc4be24f465b164b1296ecee1752e95fae6dbf97fb807b6a5f9ca50",
+      "actual_sha256": "866999a42bc4be24f465b164b1296ecee1752e95fae6dbf97fb807b6a5f9ca50",
+      "matches": true,
+      "size": 11343,
+      "last_write_utc": "2026-10-28T05:28:09.114227+00:00"
+    },
+    {
+      "gate": 190,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_request_leases_schema.py",
+      "expected_sha256": "f920da23f291a47868854cfbe8776127d81fcf34f31eef982b72d7f3a095ca8a",
+      "actual_sha256": "f920da23f291a47868854cfbe8776127d81fcf34f31eef982b72d7f3a095ca8a",
+      "matches": true,
+      "size": 14330,
+      "last_write_utc": "2026-10-28T05:49:06.341162+00:00"
+    },
+    {
+      "gate": 194,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\018_request_leases.sql",
+      "expected_sha256": "32966e5df3ced1fffd9c888a3405822f39abc4b7d1cae8f7d519866134665bb1",
+      "actual_sha256": "32966e5df3ced1fffd9c888a3405822f39abc4b7d1cae8f7d519866134665bb1",
+      "matches": true,
+      "size": 24837,
+      "last_write_utc": "2026-10-28T06:36:26.362134+00:00"
+    },
+    {
+      "gate": 202,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_request_lease_regressions.py",
+      "expected_sha256": "759a1a8509402eab1df09b123d3bfb47e21028fd672f07857072a991fb7fc4d8",
+      "actual_sha256": "759a1a8509402eab1df09b123d3bfb47e21028fd672f07857072a991fb7fc4d8",
+      "matches": true,
+      "size": 13310,
+      "last_write_utc": "2026-10-28T10:40:11.229810+00:00"
+    },
+    {
+      "gate": 192,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_queue_forward_install.py",
+      "expected_sha256": "69d36accde1af6af0f00ae55963bfa9a03991f0491ca196420e943bae8eb3502",
+      "actual_sha256": "69d36accde1af6af0f00ae55963bfa9a03991f0491ca196420e943bae8eb3502",
+      "matches": true,
+      "size": 9797,
+      "last_write_utc": "2026-10-28T06:31:15.449996+00:00"
+    },
+    {
+      "gate": 195,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_queue_guard_schema.py",
+      "expected_sha256": "fdfeafe67c62ba849e49873b039b1931eeb3991056f663866654db0795d32090",
+      "actual_sha256": "fdfeafe67c62ba849e49873b039b1931eeb3991056f663866654db0795d32090",
+      "matches": true,
+      "size": 19717,
+      "last_write_utc": "2026-10-28T06:59:25.422455+00:00"
+    },
+    {
+      "gate": 199,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\019_queue_guards.sql",
+      "expected_sha256": "5a913e69075e9d14cb7c37914d55dacc1a0d17c33014d12e91a663900358d0b4",
+      "actual_sha256": "5a913e69075e9d14cb7c37914d55dacc1a0d17c33014d12e91a663900358d0b4",
+      "matches": true,
+      "size": 32494,
+      "last_write_utc": "2026-10-28T07:33:55.225214+00:00"
+    },
+    {
+      "gate": 197,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_queue_guard_regressions.py",
+      "expected_sha256": "efd78697dd0945dc041e87c87540ef263a9568d25609312e86723434b2a60bb8",
+      "actual_sha256": "efd78697dd0945dc041e87c87540ef263a9568d25609312e86723434b2a60bb8",
+      "matches": true,
+      "size": 14283,
+      "last_write_utc": "2026-10-28T07:20:12.964498+00:00"
+    },
+    {
+      "gate": 198,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_queue_lifecycle_schema.py",
+      "expected_sha256": "0639155ab61a061b8b194aef2eedc5a005f8372a9ffe627c676a23e6e4b79b0f",
+      "actual_sha256": "0639155ab61a061b8b194aef2eedc5a005f8372a9ffe627c676a23e6e4b79b0f",
+      "matches": true,
+      "size": 17974,
+      "last_write_utc": "2026-10-28T07:31:47.479556+00:00"
+    },
+    {
+      "gate": 200,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\020_queue_lifecycle.sql",
+      "expected_sha256": "f1abd9d4e5d4e62f51b08d0e54447829086aba4d500ba23e7f30f4034332dd62",
+      "actual_sha256": "f1abd9d4e5d4e62f51b08d0e54447829086aba4d500ba23e7f30f4034332dd62",
+      "matches": true,
+      "size": 18045,
+      "last_write_utc": "2026-10-28T09:22:06.304116+00:00"
+    },
+    {
+      "gate": 201,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_queue_lifecycle_regressions.py",
+      "expected_sha256": "6347a212d0232f93e8b47a95e3ab74ec6b01320fdb5e4e3a62dc48203deedf48",
+      "actual_sha256": "6347a212d0232f93e8b47a95e3ab74ec6b01320fdb5e4e3a62dc48203deedf48",
+      "matches": true,
+      "size": 14101,
+      "last_write_utc": "2026-10-28T09:34:44.907922+00:00"
+    },
+    {
+      "gate": 203,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_queue_snapshot_schema.py",
+      "expected_sha256": "eaf49dfcd0728df8c9c210fa455258e51d0180890603d290c08852c9ed5dace0",
+      "actual_sha256": "eaf49dfcd0728df8c9c210fa455258e51d0180890603d290c08852c9ed5dace0",
+      "matches": true,
+      "size": 6933,
+      "last_write_utc": "2026-10-28T10:44:27.516650+00:00"
+    },
+    {
+      "gate": 204,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\021_queue_snapshot.sql",
+      "expected_sha256": "82f8976f94c1a8d07555816ef86a388a6d04c6e6087f0bbbd98542119a2a21c8",
+      "actual_sha256": "82f8976f94c1a8d07555816ef86a388a6d04c6e6087f0bbbd98542119a2a21c8",
+      "matches": true,
+      "size": 9131,
+      "last_write_utc": "2026-10-28T10:49:26.684137+00:00"
+    },
+    {
+      "gate": 233,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_queue_control.py",
+      "expected_sha256": "95c4b69968acbece0f09aa931f7d0dbe645226649adeeeb81b534393e90fee53",
+      "actual_sha256": "95c4b69968acbece0f09aa931f7d0dbe645226649adeeeb81b534393e90fee53",
+      "matches": true,
+      "size": 18885,
+      "last_write_utc": "2026-10-28T15:34:39.673295+00:00"
+    },
+    {
+      "gate": 232,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\queue_control.py",
+      "expected_sha256": "a69a10529176d12e0b2b8ccbde9bfa0c4ab00d2c2b3ddf43cf85247628b06558",
+      "actual_sha256": "a69a10529176d12e0b2b8ccbde9bfa0c4ab00d2c2b3ddf43cf85247628b06558",
+      "matches": true,
+      "size": 16153,
+      "last_write_utc": "2026-10-28T15:27:41.883396+00:00"
+    },
+    {
+      "gate": 210,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_worker_hook.py",
+      "expected_sha256": "21424af5eded6d0b77a6fdcb339068a836df15f2294eede00b0baed4b717e549",
+      "actual_sha256": "21424af5eded6d0b77a6fdcb339068a836df15f2294eede00b0baed4b717e549",
+      "matches": true,
+      "size": 8214,
+      "last_write_utc": "2026-10-28T11:54:57.207507+00:00"
+    },
+    {
+      "gate": 270,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\fms_worker.py",
+      "expected_sha256": "f94970922b67b475ddba61c16549d0b5158d7185366cc9e5e31333aef33c44e6",
+      "actual_sha256": "f94970922b67b475ddba61c16549d0b5158d7185366cc9e5e31333aef33c44e6",
+      "matches": true,
+      "size": 23718,
+      "last_write_utc": "2026-10-28T23:33:20.507279+00:00"
+    },
+    {
+      "gate": 211,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\022_publication_fences.sql",
+      "expected_sha256": "daf01ff4ad8e941f13898f6840c28b5f7c6c51a53ef842d3e28d61c7e5745a9c",
+      "actual_sha256": "daf01ff4ad8e941f13898f6840c28b5f7c6c51a53ef842d3e28d61c7e5745a9c",
+      "matches": true,
+      "size": 16865,
+      "last_write_utc": "2026-10-28T11:58:31.881288+00:00"
+    },
+    {
+      "gate": 212,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_publication_fences.py",
+      "expected_sha256": "932ea9ce25e33e5264f3eb603f421e3f907a0e1d1ba795bc38a667b304ac04e6",
+      "actual_sha256": "932ea9ce25e33e5264f3eb603f421e3f907a0e1d1ba795bc38a667b304ac04e6",
+      "matches": true,
+      "size": 9044,
+      "last_write_utc": "2026-10-28T12:03:30.577859+00:00"
+    },
+    {
+      "gate": 213,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\publication_control.py",
+      "expected_sha256": "9a408682b6c4c7bc1c06f0aea530b405547ade8e0e36b9e779b52e3e5bea53ae",
+      "actual_sha256": "9a408682b6c4c7bc1c06f0aea530b405547ade8e0e36b9e779b52e3e5bea53ae",
+      "matches": true,
+      "size": 18273,
+      "last_write_utc": "2026-10-28T12:20:27.752628+00:00"
+    },
+    {
+      "gate": 214,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_publication_control.py",
+      "expected_sha256": "0ade29a1977eef88f9149713c64328b73abd1d316b3b1cab1303461397947492",
+      "actual_sha256": "0ade29a1977eef88f9149713c64328b73abd1d316b3b1cab1303461397947492",
+      "matches": true,
+      "size": 11748,
+      "last_write_utc": "2026-10-28T12:26:57.794748+00:00"
+    },
+    {
+      "gate": 220,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_projection_forward_install.py",
+      "expected_sha256": "0a41054d0a1e9b163e9a57fa5ef9d2128c2d10aad99e5272b88d44414fda47c4",
+      "actual_sha256": "0a41054d0a1e9b163e9a57fa5ef9d2128c2d10aad99e5272b88d44414fda47c4",
+      "matches": true,
+      "size": 4101,
+      "last_write_utc": "2026-10-28T12:49:24.151466+00:00"
+    },
+    {
+      "gate": 223,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\023_effective_selections.sql",
+      "expected_sha256": "99630556057bb7a40087df89dc0905817ad23c7e033e4ad2035971cde91640bd",
+      "actual_sha256": "99630556057bb7a40087df89dc0905817ad23c7e033e4ad2035971cde91640bd",
+      "matches": true,
+      "size": 26619,
+      "last_write_utc": "2026-10-28T13:43:09.916502+00:00"
+    },
+    {
+      "gate": 222,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_effective_selections.py",
+      "expected_sha256": "d9ffb2346fa2b4a03f44d22abfbf539d97a8033556a94edf0cd289457211c5f0",
+      "actual_sha256": "d9ffb2346fa2b4a03f44d22abfbf539d97a8033556a94edf0cd289457211c5f0",
+      "matches": true,
+      "size": 16302,
+      "last_write_utc": "2026-10-28T13:36:24.267839+00:00"
+    },
+    {
+      "gate": 226,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_selection_eligibility.py",
+      "expected_sha256": "014349bda9dceb89b9ec8e6d570a3ba56bcd708fb0969fb18251792d93bf3c84",
+      "actual_sha256": "014349bda9dceb89b9ec8e6d570a3ba56bcd708fb0969fb18251792d93bf3c84",
+      "matches": true,
+      "size": 6916,
+      "last_write_utc": "2026-10-28T14:10:33.855418+00:00"
+    },
+    {
+      "gate": 256,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\024_offer_projection.sql",
+      "expected_sha256": "291f3ad9d18e5d0c6c985b9b39b8104bea50c06d392df9589646228d1a939913",
+      "actual_sha256": "291f3ad9d18e5d0c6c985b9b39b8104bea50c06d392df9589646228d1a939913",
+      "matches": true,
+      "size": 73254,
+      "last_write_utc": "2026-10-28T22:09:36.044156+00:00"
+    },
+    {
+      "gate": 228,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_offer_projection.py",
+      "expected_sha256": "e08bc651ae5903c4a62bb45fa71dbefa85a264cd17a54adcc57f38af8e6a55bc",
+      "actual_sha256": "e08bc651ae5903c4a62bb45fa71dbefa85a264cd17a54adcc57f38af8e6a55bc",
+      "matches": true,
+      "size": 23168,
+      "last_write_utc": "2026-10-28T15:02:57.316769+00:00"
+    },
+    {
+      "gate": 230,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\projection_stores.py",
+      "expected_sha256": "4c5bf6a424d5c87629de26a49a67ee8ca93d8cbadbd14b79995561625cc32114",
+      "actual_sha256": "4c5bf6a424d5c87629de26a49a67ee8ca93d8cbadbd14b79995561625cc32114",
+      "matches": true,
+      "size": 7648,
+      "last_write_utc": "2026-10-28T15:08:55.771171+00:00"
+    },
+    {
+      "gate": 231,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_projection_stores.py",
+      "expected_sha256": "ced4711ac76202738a5ce8f434354f81d795249cb80d8ca66f688317bb07e475",
+      "actual_sha256": "ced4711ac76202738a5ce8f434354f81d795249cb80d8ca66f688317bb07e475",
+      "matches": true,
+      "size": 15811,
+      "last_write_utc": "2026-10-28T15:14:43.653537+00:00"
+    },
+    {
+      "gate": 234,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\025_normalization_seals.sql",
+      "expected_sha256": "06533268d07b5bbaa671f1a8e7faaf853abd0c5a299273b26fd4f0ab846a4898",
+      "actual_sha256": "06533268d07b5bbaa671f1a8e7faaf853abd0c5a299273b26fd4f0ab846a4898",
+      "matches": true,
+      "size": 16134,
+      "last_write_utc": "2026-10-28T19:07:58.200635+00:00"
+    },
+    {
+      "gate": 235,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_normalization_seals.py",
+      "expected_sha256": "8ebcf7b2c0eb3234fbb2b21b6700cd9ea7be47646dcd84234677b0ce2843fc9d",
+      "actual_sha256": "8ebcf7b2c0eb3234fbb2b21b6700cd9ea7be47646dcd84234677b0ce2843fc9d",
+      "matches": true,
+      "size": 19805,
+      "last_write_utc": "2026-10-28T19:16:40.060656+00:00"
+    },
+    {
+      "gate": 236,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\026_pending_publications.sql",
+      "expected_sha256": "8260d4bf89d6c50f8e04671e6fe5e273642535de25292bc0bc81fa3848796512",
+      "actual_sha256": "8260d4bf89d6c50f8e04671e6fe5e273642535de25292bc0bc81fa3848796512",
+      "matches": true,
+      "size": 17196,
+      "last_write_utc": "2026-10-28T19:22:35.024098+00:00"
+    },
+    {
+      "gate": 237,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_pending_publications.py",
+      "expected_sha256": "2ae6d6de11daa28a6327ba89d8c55befb34f4ecb1d7207e3d13645336ca1814f",
+      "actual_sha256": "2ae6d6de11daa28a6327ba89d8c55befb34f4ecb1d7207e3d13645336ca1814f",
+      "matches": true,
+      "size": 17255,
+      "last_write_utc": "2026-10-28T19:32:22.615136+00:00"
+    },
+    {
+      "gate": 238,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\normalization_seal_store.py",
+      "expected_sha256": "84a17e95a421eb86863ff9d71b73145960a36f23057fbac621a89d6a1b70acad",
+      "actual_sha256": "84a17e95a421eb86863ff9d71b73145960a36f23057fbac621a89d6a1b70acad",
+      "matches": true,
+      "size": 10847,
+      "last_write_utc": "2026-10-28T19:39:32.940401+00:00"
+    },
+    {
+      "gate": 239,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_normalization_seal_store.py",
+      "expected_sha256": "ff549d17e24b0002e0f6221b98acc77415dec361d9d37ebf51cf9a8eb6bd5d53",
+      "actual_sha256": "ff549d17e24b0002e0f6221b98acc77415dec361d9d37ebf51cf9a8eb6bd5d53",
+      "matches": true,
+      "size": 13150,
+      "last_write_utc": "2026-10-28T19:42:59.201251+00:00"
+    },
+    {
+      "gate": 253,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\sealed_journal_store.py",
+      "expected_sha256": "7b6ddf311f6bb144075ee9de649963c3bcb8fcead5e49d0e777923f76c71f9bb",
+      "actual_sha256": "7b6ddf311f6bb144075ee9de649963c3bcb8fcead5e49d0e777923f76c71f9bb",
+      "matches": true,
+      "size": 31725,
+      "last_write_utc": "2026-10-28T21:51:23.005123+00:00"
+    },
+    {
+      "gate": 244,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_sealed_journal_store.py",
+      "expected_sha256": "569cecc36eb180147e1ea5fc923e68365cb9ccf01f0a1dd9fd785084e3e2b3c8",
+      "actual_sha256": "569cecc36eb180147e1ea5fc923e68365cb9ccf01f0a1dd9fd785084e3e2b3c8",
+      "matches": true,
+      "size": 19485,
+      "last_write_utc": "2026-10-28T20:18:15.821215+00:00"
+    },
+    {
+      "gate": 245,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\027_journal_closures.sql",
+      "expected_sha256": "b6637cfef160c7bd480148ed07869ac58f583e242900a563beae9c1df9f8a282",
+      "actual_sha256": "b6637cfef160c7bd480148ed07869ac58f583e242900a563beae9c1df9f8a282",
+      "matches": true,
+      "size": 23920,
+      "last_write_utc": "2026-10-28T20:36:10.119131+00:00"
+    },
+    {
+      "gate": 246,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_journal_closures.py",
+      "expected_sha256": "6564faa9e1cb4aa9c5a470f52f2969b3c90d609bf2533741ffd274d96ef8e62c",
+      "actual_sha256": "6564faa9e1cb4aa9c5a470f52f2969b3c90d609bf2533741ffd274d96ef8e62c",
+      "matches": true,
+      "size": 17319,
+      "last_write_utc": "2026-10-28T20:49:59.754120+00:00"
+    },
+    {
+      "gate": 247,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\028_source_input_revisions.sql",
+      "expected_sha256": "15b326111441c104cb1eb340d2f6dc5b352191b6d082f630bfeedf019520421a",
+      "actual_sha256": "15b326111441c104cb1eb340d2f6dc5b352191b6d082f630bfeedf019520421a",
+      "matches": true,
+      "size": 9741,
+      "last_write_utc": "2026-10-28T21:13:26.165710+00:00"
+    },
+    {
+      "gate": 248,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_source_input_revisions.py",
+      "expected_sha256": "aefc4f0a9445f7dfc24dbd3824ddb6c348c9c0a8fef21d4a12adef6fee0ad69d",
+      "actual_sha256": "aefc4f0a9445f7dfc24dbd3824ddb6c348c9c0a8fef21d4a12adef6fee0ad69d",
+      "matches": true,
+      "size": 5149,
+      "last_write_utc": "2026-10-28T21:14:38.106149+00:00"
+    },
+    {
+      "gate": 249,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\029_source_inventory.sql",
+      "expected_sha256": "b11173cfe887fb1cab864b3c9ed44d80eaea076475b92d8fbba0c74ed7edec62",
+      "actual_sha256": "b11173cfe887fb1cab864b3c9ed44d80eaea076475b92d8fbba0c74ed7edec62",
+      "matches": true,
+      "size": 11090,
+      "last_write_utc": "2026-10-28T21:20:59.242795+00:00"
+    },
+    {
+      "gate": 250,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_source_inventory.py",
+      "expected_sha256": "316aafcae8e0bfd6bac27199587003fffb2bed16b05f28ac54c4b35268b72aa4",
+      "actual_sha256": "316aafcae8e0bfd6bac27199587003fffb2bed16b05f28ac54c4b35268b72aa4",
+      "matches": true,
+      "size": 5659,
+      "last_write_utc": "2026-10-28T21:26:16.110336+00:00"
+    },
+    {
+      "gate": 251,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\030_known_grain_pending.sql",
+      "expected_sha256": "90a2e80ee5f09d2bf61bfcab1f1a3d745cc1e14ea5efcd161eb16de10a5300a8",
+      "actual_sha256": "90a2e80ee5f09d2bf61bfcab1f1a3d745cc1e14ea5efcd161eb16de10a5300a8",
+      "matches": true,
+      "size": 12636,
+      "last_write_utc": "2026-10-28T21:38:11.709651+00:00"
+    },
+    {
+      "gate": 252,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_known_grain_pending.py",
+      "expected_sha256": "0d0ff41c2bb70ac4981d9d9a3fcf7ae827bb828d0684309e2054183840a347db",
+      "actual_sha256": "0d0ff41c2bb70ac4981d9d9a3fcf7ae827bb828d0684309e2054183840a347db",
+      "matches": true,
+      "size": 8325,
+      "last_write_utc": "2026-10-28T21:48:08.285948+00:00"
+    },
+    {
+      "gate": 254,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\sealed_history_store.py",
+      "expected_sha256": "0c5561b20f4321fab02c4a3ea732db63808478537f1d30863b4e092f984f3c39",
+      "actual_sha256": "0c5561b20f4321fab02c4a3ea732db63808478537f1d30863b4e092f984f3c39",
+      "matches": true,
+      "size": 7680,
+      "last_write_utc": "2026-10-28T21:54:33.738904+00:00"
+    },
+    {
+      "gate": 255,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_sealed_history_store.py",
+      "expected_sha256": "c4ca4b6c150a6ca678728ff61aab75b2b9048a673f9ea83da4a05f92312d7e1e",
+      "actual_sha256": "c4ca4b6c150a6ca678728ff61aab75b2b9048a673f9ea83da4a05f92312d7e1e",
+      "matches": true,
+      "size": 14101,
+      "last_write_utc": "2026-10-28T22:04:34.902214+00:00"
+    },
+    {
+      "gate": 257,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_projection_moq.py",
+      "expected_sha256": "c7858692a099c4ae34bdcd7cbc832ba7cdbffda7b9996015d307b9a717c18115",
+      "actual_sha256": "c7858692a099c4ae34bdcd7cbc832ba7cdbffda7b9996015d307b9a717c18115",
+      "matches": true,
+      "size": 7399,
+      "last_write_utc": "2026-10-28T22:14:06.784230+00:00"
+    },
+    {
+      "gate": 288,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\publisher.py",
+      "expected_sha256": "b14ac45dcd803f1318f7562f2b4f34d6b9e54e1ddc0c480e6948d8cb903ed69b",
+      "actual_sha256": "b14ac45dcd803f1318f7562f2b4f34d6b9e54e1ddc0c480e6948d8cb903ed69b",
+      "matches": true,
+      "size": 20630,
+      "last_write_utc": "2026-10-29T01:25:30.659325+00:00"
+    },
+    {
+      "gate": 259,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_publisher.py",
+      "expected_sha256": "2534f0b77713a9830112691ebbe999a2c56ddc42f058935960b4b6eeef349258",
+      "actual_sha256": "2534f0b77713a9830112691ebbe999a2c56ddc42f058935960b4b6eeef349258",
+      "matches": true,
+      "size": 15514,
+      "last_write_utc": "2026-10-28T22:41:12.160242+00:00"
+    },
+    {
+      "gate": 260,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\031_child_claim_reload.sql",
+      "expected_sha256": "25221200f7a0457a3e31a7208c632b7d0e60d4e6142cd1dd49835c12224ccdc9",
+      "actual_sha256": "25221200f7a0457a3e31a7208c632b7d0e60d4e6142cd1dd49835c12224ccdc9",
+      "matches": true,
+      "size": 6548,
+      "last_write_utc": "2026-10-28T22:49:45.090345+00:00"
+    },
+    {
+      "gate": 261,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_child_claim_reload.py",
+      "expected_sha256": "0190e73d763ebe11272832ceba1e1da3b2d3a1a78c18478bd4c54dfaf9a503e2",
+      "actual_sha256": "0190e73d763ebe11272832ceba1e1da3b2d3a1a78c18478bd4c54dfaf9a503e2",
+      "matches": true,
+      "size": 7477,
+      "last_write_utc": "2026-10-28T22:55:03.020018+00:00"
+    },
+    {
+      "gate": 262,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\child_reference.py",
+      "expected_sha256": "15228a4e07caa4a34cee348ee9ddc4d7f6ed23acb0cda5c5dfeb4350900243ed",
+      "actual_sha256": "15228a4e07caa4a34cee348ee9ddc4d7f6ed23acb0cda5c5dfeb4350900243ed",
+      "matches": true,
+      "size": 8558,
+      "last_write_utc": "2026-10-28T23:00:05.229130+00:00"
+    },
+    {
+      "gate": 263,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_child_reference.py",
+      "expected_sha256": "093183f4a7848ee7311dbccb74c28512019ee84de2112d4fa2a2acdeb89fce60",
+      "actual_sha256": "093183f4a7848ee7311dbccb74c28512019ee84de2112d4fa2a2acdeb89fce60",
+      "matches": true,
+      "size": 6738,
+      "last_write_utc": "2026-10-28T23:08:50.305853+00:00"
+    },
+    {
+      "gate": 277,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\032_publication_window_headroom.sql",
+      "expected_sha256": "148c850650611fb566acc7f51daff953593c3c9b276d18f505f69e8ad12770ef",
+      "actual_sha256": "148c850650611fb566acc7f51daff953593c3c9b276d18f505f69e8ad12770ef",
+      "matches": true,
+      "size": 5626,
+      "last_write_utc": "2026-10-28T23:55:10.028132+00:00"
+    },
+    {
+      "gate": 265,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_window_headroom.py",
+      "expected_sha256": "8d56ac49a1f503bdfe9d883655ae41608518fcdb29272c723acb314f39939d7b",
+      "actual_sha256": "8d56ac49a1f503bdfe9d883655ae41608518fcdb29272c723acb314f39939d7b",
+      "matches": true,
+      "size": 5413,
+      "last_write_utc": "2026-10-28T23:21:15.381110+00:00"
+    },
+    {
+      "gate": 274,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\child_windows.py",
+      "expected_sha256": "87764ac7e286521597cfb98e2c1716a36ace3d09c653bed916aec80208b1bf51",
+      "actual_sha256": "87764ac7e286521597cfb98e2c1716a36ace3d09c653bed916aec80208b1bf51",
+      "matches": true,
+      "size": 8546,
+      "last_write_utc": "2026-10-28T23:43:47.481658+00:00"
+    },
+    {
+      "gate": 275,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_child_windows.py",
+      "expected_sha256": "69a4510c7b7e164b44703bfa9234e3a2a11f105738f0d29032df2b2333fa915e",
+      "actual_sha256": "69a4510c7b7e164b44703bfa9234e3a2a11f105738f0d29032df2b2333fa915e",
+      "matches": true,
+      "size": 8237,
+      "last_write_utc": "2026-10-28T23:45:57.814902+00:00"
+    },
+    {
+      "gate": 268,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\window_control.py",
+      "expected_sha256": "bd005d0017d01074177adbffb5014b375e77b6571270b5e2cb901010eff222e1",
+      "actual_sha256": "bd005d0017d01074177adbffb5014b375e77b6571270b5e2cb901010eff222e1",
+      "matches": true,
+      "size": 3629,
+      "last_write_utc": "2026-10-28T23:28:01.956025+00:00"
+    },
+    {
+      "gate": 269,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_window_control.py",
+      "expected_sha256": "b77184c5e8d97dd0aec699b1da5bd5564a5f1a13dbb9551557cb3565a5291072",
+      "actual_sha256": "b77184c5e8d97dd0aec699b1da5bd5564a5f1a13dbb9551557cb3565a5291072",
+      "matches": true,
+      "size": 5537,
+      "last_write_utc": "2026-10-28T23:32:20.153969+00:00"
+    },
+    {
+      "gate": 271,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_worker_control_hook.py",
+      "expected_sha256": "4ac4857c3cc9e353e7cea81a45891745149c5f659b99d74286c1b8288ae4f12b",
+      "actual_sha256": "4ac4857c3cc9e353e7cea81a45891745149c5f659b99d74286c1b8288ae4f12b",
+      "matches": true,
+      "size": 3789,
+      "last_write_utc": "2026-10-28T23:35:36.206725+00:00"
+    },
+    {
+      "gate": 272,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\child_session.py",
+      "expected_sha256": "b8c5ca958fa54ea8eb8a697da65b68c2968f27b6604bab898944da5ac10769b8",
+      "actual_sha256": "b8c5ca958fa54ea8eb8a697da65b68c2968f27b6604bab898944da5ac10769b8",
+      "matches": true,
+      "size": 5181,
+      "last_write_utc": "2026-10-28T23:38:58.846315+00:00"
+    },
+    {
+      "gate": 273,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_child_session.py",
+      "expected_sha256": "14aa1ce9f3a78c2f60a7c68fc15e0fa139a47413ba4df567e9afaa62e80da73f",
+      "actual_sha256": "14aa1ce9f3a78c2f60a7c68fc15e0fa139a47413ba4df567e9afaa62e80da73f",
+      "matches": true,
+      "size": 6661,
+      "last_write_utc": "2026-10-28T23:41:51.342568+00:00"
+    },
+    {
+      "gate": 276,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\windowed_preparation.py",
+      "expected_sha256": "0bdbdbc8916ed4a40590279dbf53327240e8ae1c7e93a6c140cb270f3f32f7f1",
+      "actual_sha256": "0bdbdbc8916ed4a40590279dbf53327240e8ae1c7e93a6c140cb270f3f32f7f1",
+      "matches": true,
+      "size": 4104,
+      "last_write_utc": "2026-10-28T23:52:53.430731+00:00"
+    },
+    {
+      "gate": 278,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_headroom_replay.py",
+      "expected_sha256": "b35e2bad5ce1b630948f808e8986e068425e6e86c9a590ac97e31e4b650a7603",
+      "actual_sha256": "b35e2bad5ce1b630948f808e8986e068425e6e86c9a590ac97e31e4b650a7603",
+      "matches": true,
+      "size": 5349,
+      "last_write_utc": "2026-10-28T23:57:14.042193+00:00"
+    },
+    {
+      "gate": 279,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_windowed_preparation.py",
+      "expected_sha256": "e0f2a334607274a2569d483cd0324817d642a78102f4547e60123e969da83bcf",
+      "actual_sha256": "e0f2a334607274a2569d483cd0324817d642a78102f4547e60123e969da83bcf",
+      "matches": true,
+      "size": 8763,
+      "last_write_utc": "2026-10-29T00:04:21.081008+00:00"
+    },
+    {
+      "gate": 280,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\033_lost_request_reaper.sql",
+      "expected_sha256": "7cc0adb2cabf5ff937893a8d4c8cb3444c67b0297f3c51624b94938b046c8eb1",
+      "actual_sha256": "7cc0adb2cabf5ff937893a8d4c8cb3444c67b0297f3c51624b94938b046c8eb1",
+      "matches": true,
+      "size": 4613,
+      "last_write_utc": "2026-10-29T00:08:17.089697+00:00"
+    },
+    {
+      "gate": 281,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_lost_request_reaper.py",
+      "expected_sha256": "94b41de13938787268088ac41e8a50399698d64f46b5194d5d396fdf5d2ede55",
+      "actual_sha256": "94b41de13938787268088ac41e8a50399698d64f46b5194d5d396fdf5d2ede55",
+      "matches": true,
+      "size": 8132,
+      "last_write_utc": "2026-10-29T00:13:11.872681+00:00"
+    },
+    {
+      "gate": 282,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\queue_reaper.py",
+      "expected_sha256": "e27d36e1e544dbeb57899bbcf0db80a71b8cd87434d3ba15cde7827147bc014e",
+      "actual_sha256": "e27d36e1e544dbeb57899bbcf0db80a71b8cd87434d3ba15cde7827147bc014e",
+      "matches": true,
+      "size": 3294,
+      "last_write_utc": "2026-10-29T00:15:40.276321+00:00"
+    },
+    {
+      "gate": 283,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_queue_reaper.py",
+      "expected_sha256": "2c0d33dcbc4e03fed99b084f3ea8ca3a94bd4f528e1d8654f65c3414339e252b",
+      "actual_sha256": "2c0d33dcbc4e03fed99b084f3ea8ca3a94bd4f528e1d8654f65c3414339e252b",
+      "matches": true,
+      "size": 7093,
+      "last_write_utc": "2026-10-29T00:18:26.781011+00:00"
+    },
+    {
+      "gate": 311,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\child_context.py",
+      "expected_sha256": "af5a074f0c32d40ceba49b0fb4292a4e6f16a27b7aff47e4fc3f5d185a854c16",
+      "actual_sha256": "af5a074f0c32d40ceba49b0fb4292a4e6f16a27b7aff47e4fc3f5d185a854c16",
+      "matches": true,
+      "size": 10475,
+      "last_write_utc": "2026-10-29T03:50:52.146477+00:00"
+    },
+    {
+      "gate": 285,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_child_context.py",
+      "expected_sha256": "a781eb401e933b226a87f39c5e10a4fa2d6caeb1769f344dd63529f7e23c957a",
+      "actual_sha256": "a781eb401e933b226a87f39c5e10a4fa2d6caeb1769f344dd63529f7e23c957a",
+      "matches": true,
+      "size": 8983,
+      "last_write_utc": "2026-10-29T00:30:03.845598+00:00"
+    },
+    {
+      "gate": 286,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\034_publication_qualifications.sql",
+      "expected_sha256": "48843fdadcfbcb0d7dc50bad753a81958d3ae8a86bf77477e186f21dfed14d85",
+      "actual_sha256": "48843fdadcfbcb0d7dc50bad753a81958d3ae8a86bf77477e186f21dfed14d85",
+      "matches": true,
+      "size": 65426,
+      "last_write_utc": "2026-10-29T01:19:25.638834+00:00"
+    },
+    {
+      "gate": 287,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_publication_qualifications.py",
+      "expected_sha256": "1b4b820bea4954d6a4c840861e389bd7e089337995ef19eabffd5a23ab9d4428",
+      "actual_sha256": "1b4b820bea4954d6a4c840861e389bd7e089337995ef19eabffd5a23ab9d4428",
+      "matches": true,
+      "size": 18111,
+      "last_write_utc": "2026-10-29T01:22:58.615049+00:00"
+    },
+    {
+      "gate": 289,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_publisher_qualifications.py",
+      "expected_sha256": "70b0dcee532761fe3a12726dad6746cba5ee63718b165dca2d6b8a276275bfc2",
+      "actual_sha256": "70b0dcee532761fe3a12726dad6746cba5ee63718b165dca2d6b8a276275bfc2",
+      "matches": true,
+      "size": 5643,
+      "last_write_utc": "2026-10-29T01:28:10.311671+00:00"
+    },
+    {
+      "gate": 291,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_child_publication.py",
+      "expected_sha256": "0bca08efe6f17730191d0adfd6c947f8e47710f3083a0e4f537cca85a725dc6b",
+      "actual_sha256": "0bca08efe6f17730191d0adfd6c947f8e47710f3083a0e4f537cca85a725dc6b",
+      "matches": true,
+      "size": 6865,
+      "last_write_utc": "2026-10-29T01:33:35.316760+00:00"
+    },
+    {
+      "gate": 299,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\035_account_download_budget.sql",
+      "expected_sha256": "99139cf1afecaa92eb35ff847db4877c676869310333bbf9f00443754a0301ca",
+      "actual_sha256": "99139cf1afecaa92eb35ff847db4877c676869310333bbf9f00443754a0301ca",
+      "matches": true,
+      "size": 29281,
+      "last_write_utc": "2026-10-29T02:30:52.670582+00:00"
+    },
+    {
+      "gate": 293,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_account_download_budget.py",
+      "expected_sha256": "f6c7847bf422fd59850bee942761e7d21d6c9a17bea525c7b996c189a9393461",
+      "actual_sha256": "f6c7847bf422fd59850bee942761e7d21d6c9a17bea525c7b996c189a9393461",
+      "matches": true,
+      "size": 24173,
+      "last_write_utc": "2026-10-29T01:56:51.319549+00:00"
+    },
+    {
+      "gate": 300,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\account_download_models.py",
+      "expected_sha256": "d79945175d74dbd344f7938e2354dd6769c6d237aa02145bb5c2c27777bbb8f9",
+      "actual_sha256": "d79945175d74dbd344f7938e2354dd6769c6d237aa02145bb5c2c27777bbb8f9",
+      "matches": true,
+      "size": 5849,
+      "last_write_utc": "2026-10-29T02:40:39.571439+00:00"
+    },
+    {
+      "gate": 295,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_account_download_models.py",
+      "expected_sha256": "d04c0359244cea74ef2092ba6cc9f8a0a50c2ae03f9bd29fb6ecf1b67b0b8c5d",
+      "actual_sha256": "d04c0359244cea74ef2092ba6cc9f8a0a50c2ae03f9bd29fb6ecf1b67b0b8c5d",
+      "matches": true,
+      "size": 5227,
+      "last_write_utc": "2026-10-29T02:04:56.550054+00:00"
+    },
+    {
+      "gate": 301,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\account_download_store.py",
+      "expected_sha256": "58500c8ba1070be08e9f6787dca39993bc3a5002ac98120cb236bc1dc60fe941",
+      "actual_sha256": "58500c8ba1070be08e9f6787dca39993bc3a5002ac98120cb236bc1dc60fe941",
+      "matches": true,
+      "size": 8345,
+      "last_write_utc": "2026-10-29T02:42:16.722338+00:00"
+    },
+    {
+      "gate": 297,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_account_download_store.py",
+      "expected_sha256": "575a25eb100e21502b5a846f9551311702d644bde39876db25960eb2ba11d0e1",
+      "actual_sha256": "575a25eb100e21502b5a846f9551311702d644bde39876db25960eb2ba11d0e1",
+      "matches": true,
+      "size": 13203,
+      "last_write_utc": "2026-10-29T02:21:56.730685+00:00"
+    },
+    {
+      "gate": 298,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\036_account_staging_completion.sql",
+      "expected_sha256": "668e3445bc4e0220ec45bd71f6ae79bff0f13dacd93e2b8176399d646f9d1ebb",
+      "actual_sha256": "668e3445bc4e0220ec45bd71f6ae79bff0f13dacd93e2b8176399d646f9d1ebb",
+      "matches": true,
+      "size": 21138,
+      "last_write_utc": "2026-10-29T02:29:52.537088+00:00"
+    },
+    {
+      "gate": 302,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_account_staging_completion.py",
+      "expected_sha256": "04b18f2f0090a0a14308ba9ce71c9fc03bd9295fbe5fa847a2319148b2e9df84",
+      "actual_sha256": "04b18f2f0090a0a14308ba9ce71c9fc03bd9295fbe5fa847a2319148b2e9df84",
+      "matches": true,
+      "size": 22478,
+      "last_write_utc": "2026-10-29T02:47:59.620366+00:00"
+    },
+    {
+      "gate": 303,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\windowed_api_acquisition.py",
+      "expected_sha256": "901c90af624a79e1d16394bea04658bd7e020fb8177e6cb87ae21aab3a449424",
+      "actual_sha256": "901c90af624a79e1d16394bea04658bd7e020fb8177e6cb87ae21aab3a449424",
+      "matches": true,
+      "size": 7779,
+      "last_write_utc": "2026-10-29T02:55:39.056526+00:00"
+    },
+    {
+      "gate": 304,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_windowed_api_acquisition.py",
+      "expected_sha256": "b9ea43f6ca19791377fa9d1b7d528395e1e3e1be4add5bd060af465937453811",
+      "actual_sha256": "b9ea43f6ca19791377fa9d1b7d528395e1e3e1be4add5bd060af465937453811",
+      "matches": true,
+      "size": 27869,
+      "last_write_utc": "2026-10-29T03:09:31.645967+00:00"
+    },
+    {
+      "gate": 306,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_child_api_acquisition.py",
+      "expected_sha256": "755178a42853e3953b8bb6215bb05d56b1828cdca9f3f01f1c9eb949a4188a3f",
+      "actual_sha256": "755178a42853e3953b8bb6215bb05d56b1828cdca9f3f01f1c9eb949a4188a3f",
+      "matches": true,
+      "size": 9025,
+      "last_write_utc": "2026-10-29T03:18:59.509418+00:00"
+    },
+    {
+      "gate": 307,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\child_api_download.py",
+      "expected_sha256": "77cf277d17ec90ae1546d52f09996d7d398e0f47083f4497a3ff5eab7c7f09e0",
+      "actual_sha256": "77cf277d17ec90ae1546d52f09996d7d398e0f47083f4497a3ff5eab7c7f09e0",
+      "matches": true,
+      "size": 4329,
+      "last_write_utc": "2026-10-29T03:23:17.344118+00:00"
+    },
+    {
+      "gate": 308,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_child_api_download.py",
+      "expected_sha256": "b2e54cdfd52096fdd35960080c1d90a1cd47595ee9879eab1daa3f1de9595163",
+      "actual_sha256": "b2e54cdfd52096fdd35960080c1d90a1cd47595ee9879eab1daa3f1de9595163",
+      "matches": true,
+      "size": 10633,
+      "last_write_utc": "2026-10-29T03:30:16.246251+00:00"
+    },
+    {
+      "gate": 309,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\windowed_api_profile_preparation.py",
+      "expected_sha256": "1a6219d3d37a0a09754a0b8361024157450c031a1d1d9899ea91fac73e39e6ea",
+      "actual_sha256": "1a6219d3d37a0a09754a0b8361024157450c031a1d1d9899ea91fac73e39e6ea",
+      "matches": true,
+      "size": 5090,
+      "last_write_utc": "2026-10-29T03:38:26.223349+00:00"
+    },
+    {
+      "gate": 310,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_windowed_api_profile_preparation.py",
+      "expected_sha256": "2724d7a61122900f270eaca0d6468f32006829d8a94ce4effa0e26ec9a5a1ae4",
+      "actual_sha256": "2724d7a61122900f270eaca0d6468f32006829d8a94ce4effa0e26ec9a5a1ae4",
+      "matches": true,
+      "size": 10918,
+      "last_write_utc": "2026-10-29T03:48:09.215491+00:00"
+    },
+    {
+      "gate": 312,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_child_profile_preparation.py",
+      "expected_sha256": "f98b1a70a0382776663e2a5322193afd8d318f7cf351176b125b51ae82ee978b",
+      "actual_sha256": "f98b1a70a0382776663e2a5322193afd8d318f7cf351176b125b51ae82ee978b",
+      "matches": true,
+      "size": 2378,
+      "last_write_utc": "2026-10-29T03:53:32.579466+00:00"
+    },
+    {
+      "gate": 313,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\037_inventory_node_metadata.sql",
+      "expected_sha256": "95528a43b40aecea98887dc36d72ad5472177da98dba2d59092cfa0407e45742",
+      "actual_sha256": "95528a43b40aecea98887dc36d72ad5472177da98dba2d59092cfa0407e45742",
+      "matches": true,
+      "size": 8034,
+      "last_write_utc": "2026-10-29T04:02:44.837197+00:00"
+    },
+    {
+      "gate": 314,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_inventory_node_metadata.py",
+      "expected_sha256": "c546c4fe010c8118f0a0f3a72616ada2c3553ad56d5fcac458472aea2c6399e6",
+      "actual_sha256": "c546c4fe010c8118f0a0f3a72616ada2c3553ad56d5fcac458472aea2c6399e6",
+      "matches": true,
+      "size": 12419,
+      "last_write_utc": "2026-10-29T04:10:51.463969+00:00"
+    },
+    {
+      "gate": 317,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\038_inventory_build_headers.sql",
+      "expected_sha256": "421e4f5642e5b0e120bee233595497a3bb14b9733b71ddc70ef39d272486b4eb",
+      "actual_sha256": "421e4f5642e5b0e120bee233595497a3bb14b9733b71ddc70ef39d272486b4eb",
+      "matches": true,
+      "size": 28838,
+      "last_write_utc": "2026-10-29T05:17:25.946494+00:00"
+    },
+    {
+      "gate": 316,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_inventory_build_headers.py",
+      "expected_sha256": "41b4f6063964817f5c8e9a20622ca05950675dca4f1c1887a1c02158c92feb85",
+      "actual_sha256": "41b4f6063964817f5c8e9a20622ca05950675dca4f1c1887a1c02158c92feb85",
+      "matches": true,
+      "size": 18133,
+      "last_write_utc": "2026-10-29T05:13:28.621935+00:00"
+    },
+    {
+      "gate": 318,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_inventory_header_upgrade_guard.py",
+      "expected_sha256": "2fb004cfa36e0193bf324dbf650ff4bf9ebc9752a3f9fc7af4dbdf35eeb74590",
+      "actual_sha256": "2fb004cfa36e0193bf324dbf650ff4bf9ebc9752a3f9fc7af4dbdf35eeb74590",
+      "matches": true,
+      "size": 7959,
+      "last_write_utc": "2026-10-29T05:24:14.975448+00:00"
+    },
+    {
+      "gate": 319,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\039_inventory_keyset_indexes.sql",
+      "expected_sha256": "17da9cf4fd6e90d374ab47be1a1e24072e60d837795522fa9f3a45eebd1309a4",
+      "actual_sha256": "17da9cf4fd6e90d374ab47be1a1e24072e60d837795522fa9f3a45eebd1309a4",
+      "matches": true,
+      "size": 4196,
+      "last_write_utc": "2026-10-29T05:26:58.652516+00:00"
+    },
+    {
+      "gate": 320,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_inventory_keyset_indexes.py",
+      "expected_sha256": "d527f326b23afe1df9bdb08587a94e1dfe41e3b2eac33bea9c9a9283f08e53ee",
+      "actual_sha256": "d527f326b23afe1df9bdb08587a94e1dfe41e3b2eac33bea9c9a9283f08e53ee",
+      "matches": true,
+      "size": 11972,
+      "last_write_utc": "2026-10-29T05:29:12.158047+00:00"
+    },
+    {
+      "gate": 321,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\040_inventory_build_pages.sql",
+      "expected_sha256": "c3eb55df42cacca13b2ac5708618056b43efbfc717d2127f3511e95e36a7be60",
+      "actual_sha256": "c3eb55df42cacca13b2ac5708618056b43efbfc717d2127f3511e95e36a7be60",
+      "matches": true,
+      "size": 28406,
+      "last_write_utc": "2026-10-29T05:35:26.188432+00:00"
+    },
+    {
+      "gate": 322,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_inventory_build_pages.py",
+      "expected_sha256": "46e73028c20285c07a802db5e870e0515a3672ade695829d868c7d97d9d9ffde",
+      "actual_sha256": "46e73028c20285c07a802db5e870e0515a3672ade695829d868c7d97d9d9ffde",
+      "matches": true,
+      "size": 21625,
+      "last_write_utc": "2026-10-29T05:41:37.519100+00:00"
+    },
+    {
+      "gate": 323,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\041_inventory_build_seals.sql",
+      "expected_sha256": "44da977b2f44fdd0e75671afe4ddd9b1cdfbbd0733d737a4af1f6fe4ea58db36",
+      "actual_sha256": "44da977b2f44fdd0e75671afe4ddd9b1cdfbbd0733d737a4af1f6fe4ea58db36",
+      "matches": true,
+      "size": 26946,
+      "last_write_utc": "2026-10-29T05:49:22.200711+00:00"
+    },
+    {
+      "gate": 324,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_inventory_build_seals.py",
+      "expected_sha256": "ac07c23fd5bc470ed1df2ab37983394b62385ef51252ea5565447493117ebb47",
+      "actual_sha256": "ac07c23fd5bc470ed1df2ab37983394b62385ef51252ea5565447493117ebb47",
+      "matches": true,
+      "size": 23343,
+      "last_write_utc": "2026-10-29T05:55:05.334898+00:00"
+    },
+    {
+      "gate": 325,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\042_inventory_build_readers.sql",
+      "expected_sha256": "b7916a35239693d2720fb8730ef387c7a41302bd530b871185c2e8e7e35aaf15",
+      "actual_sha256": "b7916a35239693d2720fb8730ef387c7a41302bd530b871185c2e8e7e35aaf15",
+      "matches": true,
+      "size": 13258,
+      "last_write_utc": "2026-10-29T06:04:12.681557+00:00"
+    },
+    {
+      "gate": 326,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_inventory_build_readers.py",
+      "expected_sha256": "1039696b6d0643b8a96f44d645149684bc55b0d10b90c0b86f85c75596808980",
+      "actual_sha256": "1039696b6d0643b8a96f44d645149684bc55b0d10b90c0b86f85c75596808980",
+      "matches": true,
+      "size": 21816,
+      "last_write_utc": "2026-10-29T06:11:02.062580+00:00"
+    },
+    {
+      "gate": 327,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\043_inventory_member_enumeration.sql",
+      "expected_sha256": "2eb703d163e4946d654d156c773e45b77e36e9c3e10582a245a42b885de45766",
+      "actual_sha256": "2eb703d163e4946d654d156c773e45b77e36e9c3e10582a245a42b885de45766",
+      "matches": true,
+      "size": 9887,
+      "last_write_utc": "2026-10-29T06:28:06.876753+00:00"
+    },
+    {
+      "gate": 328,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_inventory_member_enumeration.py",
+      "expected_sha256": "c0bfe829b2a50eb1b9b79d3524861c84f00de8915f5954ba620964405052399f",
+      "actual_sha256": "c0bfe829b2a50eb1b9b79d3524861c84f00de8915f5954ba620964405052399f",
+      "matches": true,
+      "size": 20462,
+      "last_write_utc": "2026-10-29T06:45:47.725071+00:00"
+    },
+    {
+      "gate": 329,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\itscope\\bounded_reconcile.py",
+      "expected_sha256": "5c5ea699008815b8c6163eef4d437434913bcbe59c7e3f727f3a8c5aa0f9115f",
+      "actual_sha256": "5c5ea699008815b8c6163eef4d437434913bcbe59c7e3f727f3a8c5aa0f9115f",
+      "matches": true,
+      "size": 11356,
+      "last_write_utc": "2026-10-29T07:02:58.713103+00:00"
+    },
+    {
+      "gate": 330,
+      "path": "E:\\Scraper-app-verified_MIGRATED\\services\\feed-management\\tests\\test_itscope_bounded_reconcile.py",
+      "expected_sha256": "c71b042a9ab7b0d13d2002611ac1d2cc38f46dc6f25718059451185d6cd3b4b7",
+      "actual_sha256": "c71b042a9ab7b0d13d2002611ac1d2cc38f46dc6f25718059451185d6cd3b4b7",
+      "matches": true,
+      "size": 11332,
+      "last_write_utc": "2026-10-29T07:13:49.368390+00:00"
+    }
+  ],
+  "git": {
+    "FMS_head": {
+      "returncode": 0,
+      "output": "e251cdef5f973efd92a0279e0d5a69d053bbb28d\n",
+      "stderr": ""
+    },
+    "FMS_status": {
+      "returncode": 0,
+      "output": " M docs/agent-sync/IMPLEMENTATION_LEDGER.md\n M packages/connectors/proxy_adapter.py\n M services/feed-management/adapters/vendor_a_csv.py\n M services/feed-management/fms_worker.py\n M services/worker-hard-target/main.py\n?? services/feed-management/itscope/\n?? services/feed-management/tests/test_itscope_account_download_budget.py\n?? services/feed-management/tests/test_itscope_account_download_models.py\n?? services/feed-management/tests/test_itscope_account_download_store.py\n?? services/feed-management/tests/test_itscope_account_staging_completion.py\n?? services/feed-management/tests/test_itscope_api_acquisition_store.py\n?? services/feed-management/tests/test_itscope_api_acquisitions_schema.py\n?? services/feed-management/tests/test_itscope_api_base_replay.py\n?? services/feed-management/tests/test_itscope_api_base_replay_concurrency.py\n?? services/feed-management/tests/test_itscope_api_capture.py\n?? services/feed-management/tests/test_itscope_api_kind_store.py\n?? services/feed-management/tests/test_itscope_api_profile.py\n?? services/feed-management/tests/test_itscope_api_profile_binding_store.py\n?? services/feed-management/tests/test_itscope_api_profile_consumers_schema.py\n?? services/feed-management/tests/test_itscope_api_profile_history_loader.py\n?? services/feed-management/tests/test_itscope_api_profile_history_store.py\n?? services/feed-management/tests/test_itscope_api_profile_normalization_concurrency.py\n?? services/feed-management/tests/test_itscope_api_profile_normalization_store.py\n?? services/feed-management/tests/test_itscope_api_profile_proofs_schema.py\n?? services/feed-management/tests/test_itscope_api_profile_registry_concurrency.py\n?? services/feed-management/tests/test_itscope_api_profile_registry_schema.py\n?? services/feed-management/tests/test_itscope_api_profile_store.py\n?? services/feed-management/tests/test_itscope_api_profile_unit_evidence.py\n?? services/feed-management/tests/test_itscope_binding_concurrency.py\n?? services/feed-management/tests/test_itscope_binding_extension_contract.py\n?? services/feed-management/tests/test_itscope_binding_store.py\n?? services/feed-management/tests/test_itscope_bindings.py\n?? services/feed-management/tests/test_itscope_bounded_reconcile.py\n?? services/feed-management/tests/test_itscope_child_api_acquisition.py\n?? services/feed-management/tests/test_itscope_child_api_download.py\n?? services/feed-management/tests/test_itscope_child_claim_reload.py\n?? services/feed-management/tests/test_itscope_child_context.py\n?? services/feed-management/tests/test_itscope_child_profile_preparation.py\n?? services/feed-management/tests/test_itscope_child_publication.py\n?? services/feed-management/tests/test_itscope_child_reference.py\n?? services/feed-management/tests/test_itscope_child_session.py\n?? services/feed-management/tests/test_itscope_child_windows.py\n?? services/feed-management/tests/test_itscope_claim_receipt_regressions.py\n?? services/feed-management/tests/test_itscope_claim_receipts_schema.py\n?? services/feed-management/tests/test_itscope_client.py\n?? services/feed-management/tests/test_itscope_commercial_store.py\n?? services/feed-management/tests/test_itscope_component_binding.py\n?? services/feed-management/tests/test_itscope_component_normalize.py\n?? services/feed-management/tests/test_itscope_component_store.py\n?? services/feed-management/tests/test_itscope_config.py\n?? services/feed-management/tests/test_itscope_direct_binding_store.py\n?? services/feed-management/tests/test_itscope_direct_bindings_schema.py\n?? services/feed-management/tests/test_itscope_direct_candidate.py\n?? services/feed-management/tests/test_itscope_direct_capture.py\n?? services/feed-management/tests/test_itscope_direct_commercial_store.py\n?? services/feed-management/tests/test_itscope_direct_config.py\n?? services/feed-management/tests/test_itscope_direct_identity.py\n?? services/feed-management/tests/test_itscope_direct_models.py\n?? services/feed-management/tests/test_itscope_direct_normalize.py\n?? services/feed-management/tests/test_itscope_direct_normalized_schema.py\n?? services/feed-management/tests/test_itscope_direct_normalized_store.py\n?? services/feed-management/tests/test_itscope_direct_offer_bindings.py\n?? services/feed-management/tests/test_itscope_direct_policy.py\n?? services/feed-management/tests/test_itscope_direct_policy_registry_schema.py\n?? services/feed-management/tests/test_itscope_direct_policy_store.py\n?? services/feed-management/tests/test_itscope_direct_raw.py\n?? services/feed-management/tests/test_itscope_direct_raw_schema.py\n?? services/feed-management/tests/test_itscope_direct_raw_store.py\n?? services/feed-management/tests/test_itscope_direct_reconcile.py\n?? services/feed-management/tests/test_itscope_effective_selections.py\n?? services/feed-management/tests/test_itscope_headroom_replay.py\n?? services/feed-management/tests/test_itscope_history_loader_extension_contract.py\n?? services/feed-management/tests/test_itscope_inventory_build_headers.py\n?? services/feed-management/tests/test_itscope_inventory_build_pages.py\n?? services/feed-management/tests/test_itscope_inventory_build_readers.py\n?? services/feed-management/tests/test_itscope_inventory_build_seals.py\n?? services/feed-management/tests/test_itscope_inventory_header_upgrade_guard.py\n?? services/feed-management/tests/test_itscope_inventory_keyset_indexes.py\n?? services/feed-management/tests/test_itscope_inventory_member_enumeration.py\n?? services/feed-management/tests/test_itscope_inventory_node_metadata.py\n?? services/feed-management/tests/test_itscope_journal_closures.py\n?? services/feed-management/tests/test_itscope_known_grain_pending.py\n?? services/feed-management/tests/test_itscope_lost_request_reaper.py\n?? services/feed-management/tests/test_itscope_models.py\n?? services/feed-management/tests/test_itscope_normalization_seal_store.py\n?? services/feed-management/tests/test_itscope_normalization_seals.py\n?? services/feed-management/tests/test_itscope_normalize.py\n?? services/feed-management/tests/test_itscope_offer_bindings.py\n?? services/feed-management/tests/test_itscope_offer_projection.py\n?? services/feed-management/tests/test_itscope_pending_publications.py\n?? services/feed-management/tests/test_itscope_product_bindings.py\n?? services/feed-management/tests/test_itscope_profile_interpretation.py\n?? services/feed-management/tests/test_itscope_profile_tokens.py\n?? services/feed-management/tests/test_itscope_projection_forward_install.py\n?? services/feed-management/tests/test_itscope_projection_moq.py\n?? services/feed-management/tests/test_itscope_projection_stores.py\n?? services/feed-management/tests/test_itscope_publication_control.py\n?? services/feed-management/tests/test_itscope_publication_fences.py\n?? services/feed-management/tests/test_itscope_publication_qualifications.py\n?? services/feed-management/tests/test_itscope_publisher.py\n?? services/feed-management/tests/test_itscope_publisher_qualifications.py\n?? services/feed-management/tests/test_itscope_purchase_history_loader.py\n?? services/feed-management/tests/test_itscope_purchase_history_store.py\n?? services/feed-management/tests/test_itscope_purchase_observations_schema.py\n?? services/feed-management/tests/test_itscope_queue_control.py\n?? services/feed-management/tests/test_itscope_queue_forward_install.py\n?? services/feed-management/tests/test_itscope_queue_guard_regressions.py\n?? services/feed-management/tests/test_itscope_queue_guard_schema.py\n?? services/feed-management/tests/test_itscope_queue_lifecycle_regressions.py\n?? services/feed-management/tests/test_itscope_queue_lifecycle_schema.py\n?? services/feed-management/tests/test_itscope_queue_models.py\n?? services/feed-management/tests/test_itscope_queue_reaper.py\n?? services/feed-management/tests/test_itscope_queue_scope_regressions.py\n?? services/feed-management/tests/test_itscope_queue_scope_schema.py\n?? services/feed-management/tests/test_itscope_queue_snapshot_schema.py\n?? services/feed-management/tests/test_itscope_reconcile.py\n?? services/feed-management/tests/test_itscope_request_lease_regressions.py\n?? services/feed-management/tests/test_itscope_request_leases_schema.py\n?? services/feed-management/tests/test_itscope_schema.py\n?? services/feed-management/tests/test_itscope_sealed_history_store.py\n?? services/feed-management/tests/test_itscope_sealed_journal_store.py\n?? services/feed-management/tests/test_itscope_selection_eligibility.py\n?? services/feed-management/tests/test_itscope_source_input_revisions.py\n?? services/feed-management/tests/test_itscope_source_inventory.py\n?? services/feed-management/tests/test_itscope_source_kind.py\n?? services/feed-management/tests/test_itscope_store.py\n?? services/feed-management/tests/test_itscope_store_extension_contract.py\n?? services/feed-management/tests/test_itscope_window_control.py\n?? services/feed-management/tests/test_itscope_window_headroom.py\n?? services/feed-management/tests/test_itscope_windowed_api_acquisition.py\n?? services/feed-management/tests/test_itscope_windowed_api_profile_preparation.py\n?? services/feed-management/tests/test_itscope_windowed_preparation.py\n?? services/feed-management/tests/test_itscope_worker_capabilities_schema.py\n?? services/feed-management/tests/test_itscope_worker_control_hook.py\n?? services/feed-management/tests/test_itscope_worker_hook.py\n?? tests/unit/test_iproyal_provider.py\n",
+      "stderr": ""
+    },
+    "Amazon_head": {
+      "returncode": 0,
+      "output": "f98794ef4ba13f3bb8d7812935175bd2e86a0e1b\n",
+      "stderr": ""
+    },
+    "Amazon_status": {
+      "returncode": 0,
+      "output": " M .control-room/ledger.jsonl\n M config/s3_protected_file_hashes.json\n M docs/FUNNEL_ADMIN_CONTROLS.md\n M docs/PRODUCT_FUNNEL_PLAN.md\n M docs/ROADMAP_P2P_FUNNEL_FINAL_2026-10-05.md\n M reports/codex_backlog.md\n M reports/db_schema_map/DB_SCHEMA_MAP_LATEST.html\n M reports/db_schema_map/DB_SCHEMA_MAP_LATEST.xlsx\n M reports/qa/s3p_payment_readiness.json\n M reports/task_code_log/Claude_Task_Code_Log.xlsx\n M roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-pricing-bridge.php\n M roadmap/phase2/amazon_own/theme2exsel/assets/js/theme.js\n M roadmap/phase2/amazon_own/theme2exsel/assets/js/theme.min.js\n M roadmap/phase2/amazon_own/theme2exsel/inc/enqueue.php\n M roadmap/phase2/amazon_own/theme2exsel/inc/template-tags.php\n M roadmap/phase2/amazon_own/theme2exsel/page-cart.php\n M roadmap/phase2/amazon_own/theme2exsel/page-checkout.php\n M scripts/keepa/api_landing.py\n M scripts/keepa/test_api_landing.py\n M scripts/oneshot/funnel_eligibility.py\n M scripts/oneshot/generate_s3p_payment_readiness.py\n M services/pod-engine/README.md\n M services/pod-engine/app.py\n M services/pod-engine/eushipments.py\n M services/pod-engine/tests/test_eushipments_poller.py\n M tests/fixtures/funnel_negative/cases.json\n M tests/test_build_product_funnel.py\n M tests/test_product_funnel_phase3.py\n M tests/test_s3p_payment_presentation.py\n?? docs/architecture/ITSCOPE_FMS_MEDIA360_IMPLEMENTATION_PLAN_2026-10-27.md\n?? integrations/yousell/\n?? output/\n?? prompts/execution/CLAUDE_FIVE_PROVIDER_LIVE_PROOF_20261026.md\n?? prompts/execution/FUNNEL_GAP_CLOSURE_AND_ASSERTION_RECONCILIATION_20261024.md\n?? qa/e5-3pl-fee-codex-20261027/\n?? qa/e5-pricing-codex-20261027/\n?? qa/envision-connect/\n?? qa/funnel-audit/\n?? qa/funnel-repair/\n?? qa/itscope-implementation-20261027/\n?? qa/itscope-strategy-claude-20261027/\n?? qa/itscope-strategy-revision2-20261027/\n?? qa/itscope-strategy-revision3-final-20261027/\n?? qa/platform-architecture/\n?? qa/prompt-validation/2026-10-24/\n?? qa/prompt-validation/2026-10-25/\n?? qa/prompt-validation/2026-10-27/\n?? qa/prompt-validation/2026-10-28/\n?? qa/prompt-validation/funnel-audit-20261024/\n?? qa/prompt-validation/funnel-closure-20261024/\n?? qa/prompt-validation/spine-audit-20261024/\n?? qa/yousell-acceptance-20261028/\n?? qa/yousell-donut-20261029/\n?? qa/yousell-email-20261029/\n?? qa/yousell-finish-20261028/\n?? qa/yousell-global-20261028/\n?? qa/yousell-onepage-20261028/\n?? qa/yousell-refine-20261029/\n?? qa/yousell-search-20261028/\n?? qa/yousell-services-redesign-20261028/\n?? qa/yousell-signal-20261028/\n?? qa/yousell-stripe-20261028/\n?? qa/yousell-vibrant-20261028/\n?? reports/handover/SHEET_RESTORE_HANDOVER_2026-10-27.md\n?? reports/itscope_architecture_20261027/\n?? reports/moq/\n?? research/merchandising/\n?? research/prompts/Funnel-Disk-Implementation-Audit-20261024.md\n?? research/prompts/Spine-Disk-Implementation-Audit-20261024.md\n?? scripts/oneshot/e5_apply_canonicals.py\n?? scripts/oneshot/funnel_full_qa_scope_inventory.py\n?? scripts/oneshot/yousell_e5_build.py\n?? scripts/oneshot/yousell_e5_content.py\n?? scripts/oneshot/yousell_e5_fulfil.py\n?? scripts/oneshot/yousell_e5_fulfil_task.ps1\n?? scripts/oneshot/yousell_e5_inputs.py\n?? scripts/oneshot/yousell_e5_render.py\n?? scripts/oneshot/yousell_e5_reports.py\n?? scripts/oneshot/yousell_handover_page.py\n?? scripts/oneshot/yousell_onepage_build.py\n?? scripts/oneshot/yousell_onepage_content.py\n?? scripts/oneshot/yousell_ranked_snapshot.py\n?? scripts/oneshot/yousell_search_build.py\n?? scripts/oneshot/yousell_services_design.py\n?? scripts/oneshot/yousell_site_inventory.py\n?? scripts/oneshot/yousell_vat_setup.py\n?? scripts/oneshot/yousell_vibrant_design.py\n?? services/pod-engine/.dockerignore\n?? services/pod-engine/Dockerfile\n?? services/pod-engine/config/envision-staged.yaml\n?? services/pod-engine/deployment_start.py\n?? services/pod-engine/railway.toml\n?? services/pod-engine/tests/test_carrier_contact_history.py\n?? services/pod-engine/tests/test_deployment_start.py\n?? tests/fixtures/payments/\n?? tests/test_funnel_full_qa_scope_inventory.py\n?? tests/test_yousell_completion.py\n?? tests/test_yousell_search.py\n?? tests/test_yousell_services_design.py\n",
+      "stderr": ""
+    }
+  },
+  "post_review_observed_at_utc": "2026-10-29T11:18:46.947995+00:00",
+  "implementation_changes_during_audit": [],
+  "final_observed_at_utc": "2026-10-29T11:21:08.674256+00:00"
+}

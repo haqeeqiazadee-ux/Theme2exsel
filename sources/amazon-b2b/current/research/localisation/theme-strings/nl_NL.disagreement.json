@@ -1,0 +1,73 @@
+{
+ "generated_utc": "2026-09-25T20:09:50Z",
+ "locale": "nl_NL",
+ "pod": {
+  "endpoint": "https://dv15nvh4gml1g3-11434.proxy.runpod.net",
+  "pod_id": "dv15nvh4gml1g3"
+ },
+ "counts": {
+  "total": 444,
+  "agree": 0,
+  "minor": 0,
+  "disagree": 444
+ },
+ "gate": {
+  "draft_a": {
+   "model": "gemma3:27b",
+   "available": true,
+   "verdict": "FAIL",
+   "entries": 444,
+   "failures": 449,
+   "failure_rate": 1.0113,
+   "warnings": 354,
+   "failures_by_check": {
+    "untranslated": 449
+   }
+  },
+  "draft_b": {
+   "model": "translategemma:27b",
+   "available": true,
+   "verdict": "FAIL",
+   "entries": 444,
+   "failures": 205,
+   "failure_rate": 0.4617,
+   "warnings": 174,
+   "failures_by_check": {
+    "untranslated": 52,
+    "lexicon:register-u": 31,
+    "length": 79,
+    "lexicon:register-uw": 27,
+    "lexicon:register-u-kunt": 2,
+    "split-compound": 5,
+    "lexicon:alstublieft": 1,
+    "placeholders": 2,
+    "cta-verb-first": 2,
+    "pofilter-numbers": 2,
+    "pofilter-printf": 2
+   }
+  }
+ },
+ "latency": {
+  "draft_a": {
+   "model": "gemma3:27b",
+   "wall_s": 3045.064,
+   "errors": 23,
+   "calls": 0,
+   "avg_s": 0.0,
+   "total_s": 0.0
+  },
+  "draft_b": {
+   "model": "translategemma:27b",
+   "wall_s": 6895.551,
+   "errors": 52,
+   "calls": 397,
+   "avg_s": 1.543,
+   "total_s": 612.693
+  }
+ },
+ "files": {
+  "second_draft_po": "research/localisation/theme-strings/nl_NL.second-draft.po",
+  "csv": "research/localisation/theme-strings/nl_NL.disagreement-review.csv",
+  "primary_draft_po": "research/localisation/theme-strings/nl_NL.draft.po"
+ }
+}

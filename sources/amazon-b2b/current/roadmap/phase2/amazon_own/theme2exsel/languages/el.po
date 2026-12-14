@@ -1,0 +1,3338 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: theme2exsel 1.2.0-dev\n"
+"POT-Creation-Date: 2026-10-10 00:00+0000\n"
+"PO-Revision-Date: 2026-10-27 00:00+0000\n"
+"Last-Translator: Machine drafts, native review pending: RunPod Ollama draft history for rows present before 2026-10-27; agent:claude I008 machine drafts for the 19 rows whose origin comment is agent:claude/machine_draft/native_review_pending/I008/2026-10-27\n"
+"Language-Team: el native review pending\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Draft-Provenance: I008 2026-10-27: 19 entries appended by agent:claude as machine_draft; no native, legal, launch or production approval\n"
+"X-Generator: scripts/localisation/locale_pipeline.py\n"
+"X-Owner-Approval: 2026-09-26 machine wording applies only to rows present before 2026-10-27; the 19 agent:claude I008 rows of 2026-10-27 are not owner-approved; native review pending; rows added 2026-12-08 are Codex machine drafts and not owner-approved\n"
+"X-Register: formal (εσείς)\n"
+"X-Review-State: machine_draft_owner_approved_soft=10_blocked=0\n"
+"X-Soft-Count-Scope: owner_approved_soft counts the offline soft-warning pass mode. It includes 0 new agent:claude I008 entries that carry no owner approval.\n"
+
+# origin: existing_pack
+#: 404.php:15 inc/template-tags.php:370
+msgid "Page not found"
+msgstr "Σελίδα μη διαθέσιμη"
+
+# origin: existing_pack
+#: 404.php:16
+msgid "That address does not lead to a page on this store. Search the catalogue, start from a department, or ask a person."
+msgstr "Αυτή η διεύθυνση δεν οδηγεί σε σελίδα σε αυτό το κατάστημα. Αναζητήστε στον κατάλογο, ξεκινήστε από ένα τμήμα ή επικοινωνήστε με κάποιον."
+
+# origin: existing_pack
+#: 404.php:16
+msgid "That address does not lead to a page on this store. Search the catalogue or start from a department."
+msgstr "Αυτή η διεύθυνση δεν οδηγεί σε σελίδα σε αυτό το κατάστημα. Αναζητήστε στον κατάλογο ή ξεκινήστε από ένα τμήμα."
+
+# origin: existing_pack
+#: 404.php:19
+msgid "Find what you were looking for"
+msgstr "Βρείτε αυτό που ψάχνατε"
+
+# origin: existing_pack
+#: 404.php:21
+msgid "Search the catalogue"
+msgstr "Αναζήτηση στον κατάλογο"
+
+# origin: existing_pack
+#: 404.php:24 search.php:216
+msgid "Largest departments by item count"
+msgstr "Μεγαλύτερα τμήματα κατά αριθμό ειδών"
+
+# origin: existing_pack
+#: 404.php:30 inc/assistant.php:49 inc/home.php:252
+msgid "Question from the website"
+msgstr "Ερώτηση από τον ιστότοπο"
+
+# origin: existing_pack
+#: 404.php:32 404.php:32 inc/assistant.php:41 inc/home.php:254 inc/product.php:196 search.php:170
+msgid "Ask a person"
+msgstr "Επικοινωνήστε με κάποιον"
+
+# origin: existing_pack
+#: 404.php:32 search.php:170 search.php:228
+msgid "Tell us what you need; a person replies."
+msgstr "Πείτε μας τι χρειάζεστε· κάποιος θα απαντήσει."
+
+# origin: existing_pack
+#: front-page.php:69
+msgid "Shop by brand"
+msgstr "Αγοράστε ανά μάρκα"
+
+# origin: existing_pack
+#: front-page.php:73
+msgid "See all departments"
+msgstr "Δείτε όλα τα τμήματα"
+
+# origin: existing_pack
+#: front-page.php:87 inc/customizer.php:118 inc/locale-home.php:21 inc/locale-home.php:37
+msgid "Shop by department"
+msgstr "Αγοράστε ανά τμήμα"
+
+# origin: existing_pack
+#: header.php:19
+msgid "Skip to product"
+msgstr "Μεταβείτε στο προϊόν"
+
+# origin: existing_pack
+#: header.php:19
+msgid "Skip to main content"
+msgstr "Μεταβείτε στην κύρια ενότητα περιεχομένου"
+
+# origin: existing_pack
+#: inc/assistant.php:146 inc/home.php:222 inc/locale-home.php:13 inc/locale-home.php:49 inc/template-tags.php:253 inc/template-tags.php:786
+msgid "Find a product"
+msgstr "Εντοπίστε ένα προϊόν"
+
+# origin: existing_pack
+#: inc/assistant.php:147 inc/customizer.php:39 inc/home.php:223 inc/template-tags.php:456 inc/template-tags.php:779
+msgid "Delivery"
+msgstr "Παράδοση"
+
+# origin: existing_pack
+#: inc/assistant.php:148 inc/customizer.php:45 inc/home.php:224 inc/template-tags.php:205 inc/template-tags.php:809
+msgid "Returns"
+msgstr "Επιστροφές"
+
+# origin: existing_pack
+#: inc/assistant.php:149 inc/customizer.php:69 inc/home.php:225
+msgid "Warranty"
+msgstr "Εγγύηση"
+
+# origin: existing_pack
+#: inc/assistant.php:150 inc/home.php:226
+msgid "Getting a price"
+msgstr "Λήψη τιμής"
+
+# origin: existing_pack
+#: inc/assistant.php:151 inc/home.php:227
+msgid "Ordering as a business"
+msgstr "Παραγγελία ως επιχείρηση"
+
+# origin: pod_machine_draft
+#: inc/assistant.php:152 inc/home.php:251
+msgid "My quote list"
+msgstr "Η λίστα προσφορών μου"
+
+# origin: existing_pack
+#. translators: %s: clause link
+#: inc/assistant.php:193 inc/template-tags.php:1119 inc/template-tags.php:1145 inc/template-tags.php:1154
+#, php-format
+msgid "Source: %s"
+msgstr "Πηγή: %s"
+
+# origin: existing_pack
+#: inc/assistant.php:210
+msgid "our contact page"
+msgstr "η σελίδα επικοινωνίας μας"
+
+# origin: existing_pack
+#. translators: %s: the site name (Settings > General)
+#: inc/assistant.php:25
+#, php-format
+msgid "Help from %s — automated"
+msgstr "Βοήθεια από %s — αυτοματοποιημένη"
+
+# origin: existing_pack
+#. translators: %s: the site name (Settings > General)
+#: inc/assistant.php:26
+msgid "This is an automated helper; it answers from this page and our published terms. A person replies to anything it can't:"
+msgstr "Αυτό είναι ένα αυτοματοποιημένο βοηθό· απαντά από αυτήν τη σελίδα και τους δημοσιευμένους όρους μας. Ένα άτομο απαντά σε οτιδήποτε δεν μπορεί:"
+
+# origin: existing_pack
+#. translators: %s: the site name (Settings > General)
+#: inc/assistant.php:27
+msgid "Help"
+msgstr "Βοήθεια"
+
+# origin: existing_pack
+#: inc/assistant.php:28
+msgid "Close help"
+msgstr "Κλείσιμο βοήθειας"
+
+# origin: existing_pack
+#: inc/assistant.php:29
+msgid "Common questions"
+msgstr "Συχνές ερωτήσεις"
+
+# origin: existing_pack
+#: inc/assistant.php:30
+msgid "Ask a question about this page"
+msgstr "Υποβάλετε μια ερώτηση σχετικά με αυτήν τη σελίδα"
+
+# origin: existing_pack
+#: inc/assistant.php:31
+msgid "Ask"
+msgstr "Ερώτηση"
+
+# origin: existing_pack
+#: inc/assistant.php:32
+msgid "You asked"
+msgstr "Εσείς ρωτήσατε"
+
+# origin: existing_pack
+#: inc/assistant.php:33
+msgid "Automated answer from this page"
+msgstr "Αυτόματη απάντηση από αυτήν τη σελίδα"
+
+# origin: existing_pack
+#: inc/assistant.php:34
+msgid "Automated answer from our published terms"
+msgstr "Αυτόματη απάντηση από τους δημοσιευμένους όρους μας"
+
+# origin: existing_pack
+#: inc/assistant.php:35
+msgid "Automated answer"
+msgstr "Αυτόματη απάντηση"
+
+# origin: existing_pack
+#: inc/assistant.php:36
+msgid "Type what you are looking for: a product name, brand, part number or EAN."
+msgstr "Πληκτρολογήστε αυτό που ψάχνετε: όνομα προϊόντος, μάρκα, αριθμός εξαρτήματος ή EAN."
+
+# origin: existing_pack
+#: inc/assistant.php:37
+msgid "Matching products loaded on this page:"
+msgstr "Τα προϊόντα που ταιριάζουν έχουν φορτωθεί σε αυτήν τη σελίδα:"
+
+# origin: existing_pack
+#: inc/assistant.php:38
+msgid "Matching departments on this page:"
+msgstr "Τμήματα που ταιριάζουν σε αυτήν τη σελίδα:"
+
+# origin: existing_pack
+#: inc/assistant.php:39
+msgid "Nothing loaded on this page matches that."
+msgstr "Τίποτα σε αυτήν τη σελίδα δεν ταιριάζει με αυτό."
+
+# origin: existing_pack
+#: inc/assistant.php:40
+msgid "Search the whole catalogue for it"
+msgstr "Αναζητήστε το σε ολόκληρο τον κατάλογο"
+
+# origin: existing_pack
+#: inc/assistant.php:42
+msgid "Not what you needed? Ask a person"
+msgstr "Δεν ήταν αυτό που χρειάζεστε; Ρωτήστε ένα άτομο"
+
+# origin: existing_pack
+#: inc/assistant.php:43
+msgid "I can't answer that from this page or our terms, and I won't guess. A person can: send us the question and we reply."
+msgstr "Δεν μπορώ να απαντήσω σε αυτό από αυτήν τη σελίδα ή τους όρους μας, και δεν θα μαντέψω. Ένα άτομο μπορεί: στείλτε μας την ερώτηση και θα σας απαντήσουμε."
+
+# origin: existing_pack
+#: inc/assistant.php:44
+msgid "Send your question to a person"
+msgstr "Στείλτε την ερώτησή σας σε ένα άτομο"
+
+# origin: existing_pack
+#: inc/assistant.php:45
+msgid "Your quote list holds"
+msgstr "Η λίστα προσφορών σας περιέχει"
+
+# origin: existing_pack
+#: inc/assistant.php:46
+msgid "Your quote list is empty. Use Add to quote list on any product."
+msgstr "Η λίστα προσφορών σας είναι άδεια. Χρησιμοποιήστε το Προσθήκη στη λίστα προσφορών σε οποιοδήποτε προϊόν."
+
+# origin: existing_pack
+#: inc/assistant.php:47
+msgid "It is saved in this browser only."
+msgstr "Αποθηκεύεται μόνο σε αυτόν τον περιηγητή."
+
+# origin: existing_pack
+#: inc/assistant.php:48
+msgid "Open your quote list"
+msgstr "Ανοίξτε τη λίστα προσφορών σας"
+
+# origin: existing_pack
+#: inc/assistant.php:50
+msgid "Ask a person instead"
+msgstr "Ρωτήστε ένα άτομο αντ' αυτού"
+
+# origin: existing_pack
+#. translators: %s: number of items
+#: inc/catalogue-data.php:552 inc/catalogue-data.php:760
+#, php-format
+msgid "%s items for trade buyers"
+msgstr "%s είδη για επαγγελματίες αγοραστές"
+
+# origin: existing_pack
+#: inc/catalogue-data.php:555 inc/home.php:34
+msgid "Shop now"
+msgstr "Αγοράστε τώρα"
+
+# origin: existing_pack
+#: inc/catalogue-data.php:555 inc/home.php:313 inc/template-tags.php:766
+msgid "Open a trade account"
+msgstr "Δημιουργήστε έναν εμπορικό λογαριασμό"
+
+# origin: existing_pack
+#. translators: %s: billing country name
+#: inc/checkout-fields.php:100
+#, php-format
+msgid "Enter a VAT number valid for %s: 8 to 15 letters and digits."
+msgstr "Εισαγάγετε έναν έγκυρο αριθμό ΦΠΑ για %s: 8 έως 15 γράμματα και ψηφία."
+
+# origin: existing_pack
+#: inc/checkout-fields.php:120
+msgid "Purchase order number"
+msgstr "Αριθμός παραγγελίας"
+
+# origin: existing_pack
+#: inc/checkout-fields.php:121
+msgid "Printed on our invoice so your accounts team can match it."
+msgstr "Εμφανίζεται στο τιμολόγιό μας, ώστε η λογιστική σας ομάδα να το αντιστοιχίσει."
+
+# origin: existing_pack
+#: inc/checkout-fields.php:130
+msgid "VAT number"
+msgstr "Αριθμός ΦΠΑ"
+
+# origin: existing_pack
+#: inc/checkout-fields.php:131
+msgid "With the country prefix, for example NL123456789B01."
+msgstr "Με το πρόθεμα της χώρας, για παράδειγμα NL123456789B01."
+
+# origin: existing_pack
+#: inc/checkout-fields.php:163
+msgid "This VAT number could not be confirmed with the EU VAT register (VIES). Check it, or leave the field empty and we will contact you."
+msgstr "Αυτός ο αριθμός ΦΠΑ δεν μπόρεσε να επιβεβαιωθεί με το ευρωπαϊκό μητρώο ΦΠΑ (VIES). Ελέγξτε τον ή αφήστε το πεδίο κενό και θα επικοινωνήσουμε μαζί σας."
+
+# origin: existing_pack
+#: inc/checkout-fields.php:169
+msgid "Use letters, numbers, spaces, dots, dashes and slashes only, up to 35 characters."
+msgstr "Χρησιμοποιήστε μόνο γράμματα, αριθμούς, κενά, τελείες, παύλες και κάθετες γραμμές, έως 35 χαρακτήρες."
+
+# origin: existing_pack
+#. translators: 1: billing country name, 2: format example such as NL123456789B01
+#: inc/checkout-fields.php:97
+#, php-format
+msgid "Enter a VAT number valid for %1$s, for example %2$s."
+msgstr "Εισαγάγετε έναν έγκυρο αριθμό ΦΠΑ για %1$s, για παράδειγμα %2$s."
+
+# origin: existing_pack
+#: inc/customizer.php:109
+msgid "United Kingdom"
+msgstr "Ηνωμένο Βασίλειο"
+
+# origin: existing_pack
+#: inc/customizer.php:116
+msgid "Get to know us"
+msgstr "Μάθετε για εμάς"
+
+# origin: existing_pack
+#: inc/customizer.php:117
+msgid "Trade with us"
+msgstr "Συνεργαστείτε μαζί μας"
+
+# origin: existing_pack
+#: inc/customizer.php:119
+msgid "Let us help you"
+msgstr "Αφήστε μας να σας βοηθήσουμε"
+
+# origin: existing_pack
+#: inc/customizer.php:215
+msgid "theme2exsel shows prices only while WooCommerce calculates tax. Switch on WooCommerce > Settings > General > \"Enable tax rates and calculations\", then switch Show prices on. How each price is laid out (excluding VAT with VAT listed separately, one total price, or US sales tax) follows the destination and is set by the theme. Until then every page stays on price on enquiry."
+msgstr "Το theme2exsel εμφανίζει τιμές μόνο ενώ το WooCommerce υπολογίζει τον φόρο. Ενεργοποιήστε το WooCommerce > Ρυθμίσεις > Γενικά > \"Ενεργοποίηση συντελεστών και υπολογισμών φόρου\", στη συνέχεια ενεργοποιήστε την Εμφάνιση τιμών. Ο τρόπος παρουσίασης κάθε τιμής (χωρίς ΦΠΑ με ΦΠΑ που αναφέρεται ξεχωριστά, μία συνολική τιμή ή φόρος πωλήσεων ΗΠΑ) ακολουθεί τον προορισμό και ορίζεται από το θέμα. Μέχρι τότε, κάθε σελίδα παραμένει σε τιμή κατόπιν αιτήματος."
+
+# origin: existing_pack
+#: inc/customizer.php:224
+msgid "theme2exsel: prices are switched on, but no destination price presentation is available (the region layer is not active), so every page stays on price on enquiry and the basket, checkout and account pages are closed."
+msgstr "theme2exsel: οι τιμές είναι ενεργοποιημένες, αλλά δεν είναι διαθέσιμη η παρουσίαση τιμών προορισμού (η στρώση περιοχής δεν είναι ενεργή), επομένως κάθε σελίδα παραμένει σε τιμή κατόπιν αιτήματος και οι σελίδες καλαθιού, ολοκλήρωσης παραγγελίας και λογαριασμού είναι κλειστές."
+
+# origin: existing_pack
+#: inc/customizer.php:266
+msgid "theme2exsel: the basket, checkout and account pages are closed to shoppers (\"Basket unavailable until pricing is configured\"). Switch on WooCommerce > Settings > General > \"Enable tax rates and calculations\"."
+msgstr "theme2exsel: οι σελίδες καλαθιού, ολοκλήρωσης παραγγελίας και λογαριασμού είναι κλειστές για τους αγοραστές (\"Καλάθι μη διαθέσιμο έως ότου διαμορφωθεί η τιμολόγηση\"). Ενεργοποιήστε το WooCommerce > Ρυθμίσεις > Γενικά > \"Ενεργοποίηση συντελεστών και υπολογισμών φόρου\"."
+
+# origin: existing_pack
+#: inc/customizer.php:27
+msgid "Pricing"
+msgstr "Τιμολόγηση"
+
+# origin: existing_pack
+#. translators: %s: minimum order quantity
+#: inc/customizer.php:33 inc/product.php:356
+msgid "Quantity"
+msgstr "Ποσότητα"
+
+# origin: existing_pack
+#: inc/customizer.php:419 inc/template-tags.php:636 woocommerce/content-single-product.php:303
+msgid "This page carries no price: trade terms are quoted per customer."
+msgstr "Αυτή η σελίδα δεν περιέχει τιμή: οι εμπορικοί όροι αναφέρονται ανά πελάτη."
+
+# origin: existing_pack
+#: inc/customizer.php:420
+msgid "Trade terms are quoted per customer."
+msgstr "Οι εμπορικοί όροι αναφέρονται ανά πελάτη."
+
+# origin: pod_machine_draft
+#: inc/customizer.php:502
+msgid "theme2exsel"
+msgstr "theme2exsel"
+
+# origin: existing_pack
+#: inc/customizer.php:503
+msgid "Store-wide options. Defaults are the certified theme2exsel values."
+msgstr "Επιλογές σε επίπεδο καταστήματος. Οι προεπιλογές είναι οι πιστοποιημένες τιμές theme2exsel."
+
+# origin: existing_pack
+#: inc/customizer.php:509
+msgid "Store and prices"
+msgstr "Κατάστημα και τιμές"
+
+# origin: existing_pack
+#: inc/customizer.php:51
+msgid "Cancellation"
+msgstr "Ακύρωση"
+
+# origin: existing_pack
+#: inc/customizer.php:523
+msgid "Show prices"
+msgstr "Εμφάνιση τιμών"
+
+# origin: existing_pack
+#: inc/customizer.php:524
+msgid "Off (default): every catalogue and product page says \"Price on enquiry\" and offers the quote list. On: the price in the presentation of the destination (excluding VAT with VAT listed separately for the United Kingdom and the Netherlands, one total price elsewhere, US sales tax for the United States), the add-to-basket form, and Product structured data with an offer. Needs WooCommerce tax calculation enabled and a destination price presentation; otherwise it stays off."
+msgstr "Απενεργοποιημένο (προεπιλογή): κάθε σελίδα καταλόγου και προϊόντος αναφέρει \"Τιμή κατόπιν αιτήματος\" και προσφέρει τη λίστα προσφοράς. Ενεργοποιημένο: η τιμή στην παρουσίαση του προορισμού (χωρίς ΦΠΑ με ΦΠΑ που αναφέρεται ξεχωριστά για το Ηνωμένο Βασίλειο και τις Κάτω Χώρες, μία συνολική τιμή αλλού, φόρος πωλήσεων ΗΠΑ για τις Ηνωμένες Πολιτείες), η φόρμα προσθήκης στο καλάθι και τα δομημένα δεδομένα προϊόντος με μια προσφορά. Απαιτείται ενεργοποίηση του υπολογισμού φόρου WooCommerce και παρουσίαση τιμών προορισμού· διαφορετικά παραμένει απενεργοποιημένο."
+
+# origin: existing_pack
+#: inc/customizer.php:529
+msgid "Contact page (a human route for questions when there is no enquiry email; none = no automated helper without an email)"
+msgstr "Σελίδα επικοινωνίας (ένας ανθρώπινος τρόπος για ερωτήσεις όταν δεν υπάρχει email επικοινωνίας· κανένα = καμία αυτοματοποιημένη βοήθεια χωρίς email)"
+
+# origin: existing_pack
+#: inc/customizer.php:531
+msgid "Locale pills (footer, comma-separated)"
+msgstr "Γλωσσικές επιλογές (υποσέλιδο, διαχωρισμένες με κόμμα)"
+
+# origin: existing_pack
+#: inc/customizer.php:532
+msgid "Automated helper endpoint (same-origin path, empty = answers from the page only)"
+msgstr "Τερματικό σημείο αυτοματοποιημένης βοήθειας (διαδρομή ίδιου προελεύσεως, κενό = απαντήσεις μόνο από τη σελίδα)"
+
+# origin: existing_pack
+#: inc/customizer.php:543
+msgid "Trade terms (nine rows)"
+msgstr "Εμπορικοί όροι (εννέα γραμμές)"
+
+# origin: existing_pack
+#: inc/customizer.php:545
+msgid "Shown in the footer, the buy box, the trade FAQ and the automated helper. Restate your published terms only; cite the clause."
+msgstr "Εμφανίζεται στο υποσέλιδο, στο πλαίσιο αγοράς, στις συχνές ερωτήσεις για τους εμπορικούς όρους και στην αυτοματοποιημένη βοήθεια. Αναφέρετε μόνο τους δημοσιευμένους όρους σας· παραθέστε την παράγραφο."
+
+# origin: existing_pack
+#. translators: 1: row number, 2: field name
+#: inc/customizer.php:565
+#, php-format
+msgid "Term %1$d: %2$s"
+msgstr "Όρος %1$d: %2$s"
+
+# origin: existing_pack
+#: inc/customizer.php:57
+msgid "Resold goods"
+msgstr "Μεταπωληθέντα είδη"
+
+# origin: existing_pack
+#: inc/customizer.php:575
+msgid "Home hero tiles (six)"
+msgstr "Πλακίδια αρχικής σελίδας (έξι)"
+
+# origin: existing_pack
+#: inc/customizer.php:577
+msgid "Leave a field empty to use the default: the six largest product categories that have a thumbnail, their item counts, links and product photos."
+msgstr "Αφήστε ένα πεδίο κενό για να χρησιμοποιήσετε την προεπιλογή: τις έξι μεγαλύτερες κατηγορίες προϊόντων που έχουν μικρογραφία, τον αριθμό των ειδών τους, συνδέσμους και φωτογραφίες προϊόντων."
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:586
+#, php-format
+msgid "Tile %d title"
+msgstr "Τίτλος πλακιδίου %d"
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:589
+#, php-format
+msgid "Tile %d line"
+msgstr "Γραμμή πλακιδίου %d"
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:592
+#, php-format
+msgid "Tile %d ground colour"
+msgstr "Χρώμα φόντου πλακιδίου %d"
+
+# origin: existing_pack
+#. translators: %d: tile number
+#: inc/customizer.php:595
+#, php-format
+msgid "Tile %d link"
+msgstr "Σύνδεσμος πλακιδίου %d"
+
+# origin: existing_pack
+#. translators: 1: tile number, 2: image number
+#: inc/customizer.php:607
+#, php-format
+msgid "Tile %1$d image %2$d"
+msgstr "Εικόνα πλακιδίου %1$d %2$d"
+
+# origin: existing_pack
+#: inc/customizer.php:615
+msgid "Home answer card"
+msgstr "Κάρτα απάντησης αρχικής σελίδας"
+
+# origin: existing_pack
+#: inc/customizer.php:617
+msgid "Kicker"
+msgstr "Επικεφαλίδα"
+
+# origin: existing_pack
+#: inc/customizer.php:618
+msgid "Heading (H1; empty = site name and tagline)"
+msgstr "Επικεφαλίδα (H1· κενό = όνομα και σύνθημα ιστότοπου)"
+
+# origin: existing_pack
+#: inc/customizer.php:619
+msgid "Answer paragraph (empty = built from your largest departments)"
+msgstr "Παράγραφος απάντησης (κενό = δημιουργείται από τα μεγαλύτερα τμήματά σας)"
+
+# origin: existing_pack
+#: inc/customizer.php:620
+msgid "New-in rail length (4 to 24)"
+msgstr "Μήκος νέας σειράς (4 έως 24)"
+
+# origin: existing_pack
+#: inc/customizer.php:63
+msgid "Damage"
+msgstr "Ζημιά"
+
+# origin: existing_pack
+#: inc/customizer.php:631
+msgid "Footer link columns"
+msgstr "Στήλες συνδέσμων υποσέλιδου"
+
+# origin: existing_pack
+#: inc/customizer.php:633
+msgid "Each column shows the menu assigned to Footer column N; with no menu it lists the store pages that exist (shop, account, basket, privacy policy, terms)."
+msgstr "Κάθε στήλη εμφανίζει το μενού που έχει ανατεθεί στη στήλη υποσέλιδου N· αν δεν υπάρχει μενού, εμφανίζει τις σελίδες καταστήματος που υπάρχουν (κατάστημα, λογαριασμός, καλάθι, πολιτική απορρήτου, όροι)."
+
+# origin: existing_pack
+#. translators: %d: column number
+#: inc/customizer.php:640
+#, php-format
+msgid "Column %d heading"
+msgstr "Επικεφαλίδα στήλης %d"
+
+# origin: existing_pack
+#: inc/customizer.php:65 inc/template-tags.php:780 inc/template-tags.php:858
+msgid "Returns policy"
+msgstr "Πολιτική Επιστροφών"
+
+# origin: existing_pack
+#: inc/customizer.php:75
+msgid "Account"
+msgstr "Λογαριασμός"
+
+# origin: existing_pack
+#: inc/customizer.php:90
+msgid "Blue (white type)"
+msgstr "Μπλε (λευκός τύπος)"
+
+# origin: existing_pack
+#: inc/customizer.php:91
+msgid "Orange (ink type)"
+msgstr "Πορτοκαλί (μελάνι)"
+
+# origin: existing_pack
+#: inc/customizer.php:92
+msgid "Purple (white type)"
+msgstr "Μωβ (λευκός τύπος)"
+
+# origin: existing_pack
+#: inc/customizer.php:93
+msgid "Lilac (ink type)"
+msgstr "Λιλά (μελάνι)"
+
+# origin: existing_pack
+#: inc/customizer.php:94
+msgid "Lime (ink type)"
+msgstr "Λάιμ (μελάνι)"
+
+# origin: existing_pack
+#: inc/customizer.php:95
+msgid "Ink (white type)"
+msgstr "Μελάνι (λευκός τύπος)"
+
+# origin: existing_pack
+#: inc/dmcc.php:151
+msgid "excl. VAT"
+msgstr "χωρίς ΦΠΑ"
+
+# origin: existing_pack
+#: inc/dmcc.php:157 inc/price-presentation.php:654 inc/price-presentation.php:657
+msgid "plus applicable sales tax"
+msgstr "συν τον ισχύοντα φόρο πωλήσεων"
+
+# origin: existing_pack
+#: inc/dmcc.php:373
+msgid "Trade catalogue"
+msgstr "Εμπορικός κατάλογος"
+
+# origin: existing_pack
+#. translators: %d: product ID
+#: inc/dmcc.php:414
+#, php-format
+msgid "Product %d"
+msgstr "Προϊόν %d"
+
+# origin: existing_pack
+#: inc/enqueue.php:100
+msgid "Quantity must be a whole number from 1 to 999."
+msgstr "Η ποσότητα πρέπει να είναι ένας ακέραιος αριθμός από 1 έως 999."
+
+# origin: existing_pack
+#: inc/enqueue.php:101
+msgid "Could not save in this browser (storage blocked). Use \"Ask a question\" instead."
+msgstr "Δεν ήταν δυνατή η αποθήκευση σε αυτόν τον περιηγητή (αποκλειμένος αποθηκευτικός χώρος). Χρησιμοποιήστε το \"Υποβάλετε μια ερώτηση\" αντ' αυτού."
+
+# origin: existing_pack
+#: inc/enqueue.php:102
+#, php-format
+msgid "Removed %s."
+msgstr "Αφαιρέθηκε το %s."
+
+# origin: existing_pack
+#: inc/enqueue.php:103
+#, php-format
+msgid "%d items left."
+msgstr "Απομένουν %d αντικείμενα."
+
+# origin: existing_pack
+#: inc/enqueue.php:104
+#, php-format
+msgid "Quantity for %1$s set to %2$d."
+msgstr "Η ποσότητα για το %1$s ορίστηκε σε %2$d."
+
+# origin: existing_pack
+#: inc/enqueue.php:105
+msgid "Remove"
+msgstr "Αφαίρεση"
+
+# origin: existing_pack
+#: inc/enqueue.php:106
+#, php-format
+msgid "Quantity for %s"
+msgstr "Ποσότητα για %s"
+
+# origin: existing_pack
+#: inc/enqueue.php:107
+#, php-format
+msgid "Quote request (%d items)"
+msgstr "Αίτημα προσφοράς (%d αντικείμενα)"
+
+# origin: existing_pack
+#. translators: %d: number of lines
+#: inc/enqueue.php:108 page-cart.php:56
+msgid "Please quote trade pricing, availability and lead time."
+msgstr "Παρακαλούμε να αναφέρετε τις τιμές χονδρικής, τη διαθεσιμότητα και τον χρόνο παράδοσης."
+
+# origin: existing_pack
+#. translators: %d: number of lines
+#: inc/enqueue.php:109 page-cart.php:57
+msgid ""
+"Company:\n"
+"Contact name:\n"
+"Delivery postcode:\n"
+"VAT number:\n"
+"Needed by:"
+msgstr ""
+"Εταιρεία:\n"
+"Όνομα επικοινωνίας:\n"
+"Ταχυδρομικός κώδικας παράδοσης:\n"
+"ΑΦΜ:\n"
+"Απαιτείται έως:"
+
+# origin: existing_pack
+#: inc/enqueue.php:110
+#, php-format
+msgid "Loading page %1$d of %2$d..."
+msgstr "Φόρτωση σελίδας %1$d από %2$d..."
+
+# origin: existing_pack
+#: inc/enqueue.php:111
+#, php-format
+msgid "Showing page %1$d of %2$d."
+msgstr "Εμφάνιση σελίδας %1$d από %2$d."
+
+# origin: existing_pack
+#: inc/enqueue.php:112
+msgid "Could not load the next page. Use the button or the page links below."
+msgstr "Δεν ήταν δυνατή η φόρτωση της επόμενης σελίδας. Χρησιμοποιήστε το κουμπί ή τους συνδέσμους σελίδας παρακάτω."
+
+# origin: existing_pack
+#: inc/enqueue.php:113 inc/template-tags.php:600
+msgid "You have reached the end of the list."
+msgstr "Έχετε φτάσει στο τέλος της λίστας."
+
+# origin: existing_pack
+#: inc/enqueue.php:114
+#, php-format
+msgid "%1$d of %2$d loaded results match your filters."
+msgstr "Τα %1$d από %2$d φορτωμένα αποτελέσματα ταιριάζουν με τα φίλτρα σας."
+
+# origin: existing_pack
+#: inc/enqueue.php:115
+#, php-format
+msgid "%1$d of %2$d rows match"
+msgstr "Οι %1$d από %2$d γραμμές ταιριάζουν"
+
+# origin: existing_pack
+#: inc/enqueue.php:116
+#, php-format
+msgid "%d answers on this page"
+msgstr "%d απαντήσεις σε αυτήν τη σελίδα"
+
+# origin: existing_pack
+#: inc/enqueue.php:117
+msgid "Reference copied."
+msgstr "Αντιγραφή αναφοράς."
+
+# origin: existing_pack
+#: inc/enqueue.php:118
+msgid "Reference selected - press Ctrl+C (Cmd+C on a Mac) to copy it."
+msgstr "Επιλέχθηκε αναφορά - πατήστε Ctrl+C (Cmd+C σε Mac) για να την αντιγράψετε."
+
+# origin: existing_pack
+#: inc/enqueue.php:120
+msgid "Nothing on this page answers that. The closest facts we hold are below - send us the question and we will answer it."
+msgstr "Τίποτα σε αυτήν τη σελίδα δεν απαντά σε αυτό. Τα πλησιέστερα δεδομένα που διαθέτουμε είναι παρακάτω - στείλτε μας την ερώτηση και θα σας απαντήσουμε."
+
+# origin: existing_pack
+#: inc/enqueue.php:120
+msgid "Nothing on this page answers that. The closest facts we hold are below."
+msgstr "Τίποτα σε αυτήν τη σελίδα δεν απαντά σε αυτό. Τα πλησιέστερα δεδομένα που διαθέτουμε είναι παρακάτω."
+
+# origin: existing_pack
+#: inc/enqueue.php:121
+msgid "Nothing on this page answers that - send it to us below and we will."
+msgstr "Τίποτα σε αυτήν τη σελίδα δεν απαντά σε αυτό - στείλτε το σε εμάς παρακάτω και θα το κάνουμε."
+
+# origin: existing_pack
+#: inc/enqueue.php:121
+msgid "Nothing on this page answers that."
+msgstr "Τίποτα σε αυτήν τη σελίδα δεν απαντά σε αυτό."
+
+# origin: existing_pack
+#: inc/enqueue.php:122 inc/home.php:45
+msgid "Pause slideshow"
+msgstr "Παύση προβολής διαφανειών"
+
+# origin: existing_pack
+#: inc/enqueue.php:123
+msgid "Play slideshow"
+msgstr "Έναρξη προβολής διαφανειών"
+
+# origin: existing_pack
+#: inc/enqueue.php:124
+msgid "Continue with your quote list"
+msgstr "Συνεχίστε με τη λίστα προσφοράς σας"
+
+# origin: existing_pack
+#: inc/enqueue.php:125
+#, php-format
+msgid "Open your quote list (%d)"
+msgstr "Ανοίξτε τη λίστα προσφοράς σας (%d)"
+
+# origin: existing_pack
+#: inc/enqueue.php:126
+#, php-format
+msgid "Qty %d"
+msgstr "Ποσότητα %d"
+
+# origin: existing_pack
+#: inc/enqueue.php:127
+#, php-format
+msgid "%1$d of %2$d loaded results contain those words. Press Refine to search the whole catalogue."
+msgstr "%1$d από %2$d φορτωμένα αποτελέσματα περιέχουν αυτές τις λέξεις. Πατήστε Βελτίωση για να αναζητήσετε ολόκληρο τον κατάλογο."
+
+# origin: existing_pack
+#: inc/enqueue.php:97
+msgid "Added to your quote list"
+msgstr "Προστέθηκε στη λίστα προσφοράς σας"
+
+# origin: existing_pack
+#: inc/enqueue.php:98
+#, php-format
+msgid "Added %d to your quote list."
+msgstr "Προστέθηκαν %d στη λίστα προσφοράς σας."
+
+# origin: existing_pack
+#: inc/enqueue.php:99
+#, php-format
+msgid "Your quote list already holds %d of this item; the maximum per line is 999."
+msgstr "Η λίστα προσφοράς σας περιέχει ήδη %d από αυτό το αντικείμενο· το μέγιστο ανά γραμμή είναι 999."
+
+# origin: existing_pack
+#: inc/home.php:143 inc/template-tags.php:805
+msgid "Start a quote list"
+msgstr "Ξεκινήστε μια λίστα προσφοράς"
+
+# origin: existing_pack
+#: inc/home.php:147 inc/home.php:245 inc/locale-home.php:16 inc/locale-home.php:22 inc/locale-home.php:50 inc/template-tags.php:254
+msgid "How trade buying works"
+msgstr "Πώς λειτουργούν οι εμπορικές αγορές"
+
+# origin: existing_pack
+#: inc/home.php:174 inc/home.php:298
+msgid "New in"
+msgstr "Νεοαφιχθέντα"
+
+# origin: existing_pack
+#: inc/home.php:175
+msgid "See all new in"
+msgstr "Δείτε όλα τα νεοαφιχθέντα"
+
+# origin: existing_pack
+#. translators: 1: number of items, 2: department
+#: inc/home.php:197
+#, php-format
+msgid "%1$s items in %2$s"
+msgstr "%1$s είδη σε %2$s"
+
+# origin: existing_pack
+#. translators: 1: number of items, 2: department
+#: inc/home.php:199
+msgid "and"
+msgstr "και"
+
+# origin: existing_pack
+#: inc/home.php:205
+msgid "Prices excl. VAT; VAT shown separately at checkout. Add to your basket, or build a quote list and we reply with trade terms."
+msgstr "Τιμές χωρίς ΦΠΑ· ο ΦΠΑ εμφανίζεται ξεχωριστά στο ταμείο. Προσθέστε στο καλάθι σας ή δημιουργήστε μια λίστα προσφοράς και θα σας απαντήσουμε με τους εμπορικούς όρους."
+
+# origin: existing_pack
+#: inc/home.php:208
+msgid "Sales tax calculated at checkout. Add to your basket, or build a quote list and we reply with trade terms."
+msgstr "Ο φόρος πωλήσεων υπολογίζεται στο ταμείο. Προσθέστε στο καλάθι σας ή δημιουργήστε μια λίστα προσφοράς και θα σας απαντήσουμε με τους εμπορικούς όρους."
+
+# origin: existing_pack
+#: inc/home.php:211
+msgid "Total prices shown. Add to your basket, or build a quote list and we reply with trade terms."
+msgstr "Εμφανίζονται οι συνολικές τιμές. Προσθέστε στο καλάθι σας ή δημιουργήστε μια λίστα προσφοράς και θα σας απαντήσουμε με τους εμπορικούς όρους."
+
+# origin: existing_pack
+#: inc/home.php:214 inc/locale-home.php:48
+msgid "Price on enquiry, single units welcome: build a quote list and we reply with trade pricing."
+msgstr "Τιμή κατόπιν αιτήματος, δεχόμαστε και μεμονωμένες μονάδες: δημιουργήστε μια λίστα προσφοράς και θα σας απαντήσουμε με τις τιμές χονδρικής."
+
+# origin: existing_pack
+#. translators: 1: site name, 2: department list, 3: closing sentence
+#: inc/home.php:217
+#, php-format
+msgid "%1$s supplies UK trade buyers: %2$s. %3$s"
+msgstr "%1$s προμηθεύει επαγγελματίες αγοραστές στο Ηνωμένο Βασίλειο: %2$s. %3$s"
+
+# origin: existing_pack
+#. translators: %s: department
+#: inc/home.php:241
+#, php-format
+msgid "Browse %s"
+msgstr "Εξερευνήστε %s"
+
+# origin: existing_pack
+#: inc/home.php:247 inc/locale-home.php:51
+msgid "How can we help?"
+msgstr "Πώς μπορούμε να σας βοηθήσουμε;"
+
+# origin: existing_pack
+#: inc/home.php:247
+msgid "Answers come from our published terms; a person replies to anything else."
+msgstr "Οι απαντήσεις προέρχονται από τους δημοσιευμένους όρους μας· ένα άτομο απαντά σε οτιδήποτε άλλο."
+
+# origin: existing_pack
+#: inc/home.php:247
+msgid "Answers come from our published terms."
+msgstr "Οι απαντήσεις προέρχονται από τους δημοσιευμένους όρους μας."
+
+# origin: existing_pack
+#. translators: 1: slide number, 2: slide count, 3: title
+#: inc/home.php:25
+#, php-format
+msgid "Show slide %1$d of %2$d: %3$s"
+msgstr "Εμφάνιση διαφάνειας %1$d από %2$d: %3$s"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: inc/home.php:252 search.php:166 search.php:224 template-parts/product-listing.php:113
+msgid "Page:"
+msgstr "Σελίδα:"
+
+# origin: existing_pack
+#: inc/home.php:289 inc/price-presentation.php:699 inc/product.php:350 inc/template-tags.php:477 inc/template-tags.php:805
+msgid "Price on enquiry"
+msgstr "Τιμή κατόπιν αιτήματος"
+
+# origin: existing_pack
+#: inc/home.php:296
+msgid "Recently added products, newest first."
+msgstr "Πρόσφατα προστιθέμενα προϊόντα, με τα πιο πρόσφατα πρώτα."
+
+# origin: existing_pack
+#: inc/home.php:297
+msgid "Recently added products, newest first. Every item is priced on enquiry."
+msgstr "Πρόσφατα προστιθέμενα προϊόντα, με τα πιο πρόσφατα πρώτα. Κάθε είδος τιμολογείται κατόπιν αιτήματος."
+
+# origin: pod_machine_draft
+#: inc/home.php:299
+msgid "Scroll left"
+msgstr "Μετακινηθείτε προς τα αριστερά"
+
+# origin: pod_machine_draft
+#: inc/home.php:300
+msgid "Scroll right"
+msgstr "Μετακινηθείτε προς τα δεξιά"
+
+# origin: existing_pack
+#: inc/home.php:313 inc/locale-home.php:15 inc/locale-home.php:23 inc/template-tags.php:263 inc/template-tags.php:282 inc/template-tags.php:807
+msgid "Trade account"
+msgstr "Εμπορικός λογαριασμός"
+
+# origin: existing_pack
+#: inc/home.php:313
+msgid "Sign in for your saved quotes, orders and trade terms"
+msgstr "Συνδεθείτε για τις αποθηκευμένες προσφορές, τις παραγγελίες και τους εμπορικούς σας όρους"
+
+# origin: existing_pack
+#: inc/home.php:313 inc/template-tags.php:767
+msgid "Sign in"
+msgstr "Σύνδεση"
+
+# origin: existing_pack
+#: inc/home.php:313
+msgid "New customer?"
+msgstr "Νέος πελάτης;"
+
+# origin: existing_pack
+#. translators: 1: slide number, 2: slide count, 3: title
+#: inc/home.php:40
+#, php-format
+msgid "%1$d of %2$d: %3$s"
+msgstr "%1$d από %2$d: %3$s"
+
+# origin: existing_pack
+#. translators: 1: slide number, 2: slide count, 3: title
+#: inc/home.php:41
+msgid "slide"
+msgstr "διαφάνεια"
+
+# origin: existing_pack
+#: inc/home.php:44
+msgid "carousel"
+msgstr "καρουζέλ"
+
+# origin: existing_pack
+#: inc/home.php:44 inc/locale-home.php:28
+msgid "Featured departments"
+msgstr "Επιλεγμένες κατηγορίες"
+
+# origin: existing_pack
+#: inc/home.php:47
+msgid "Choose a slide"
+msgstr "Επιλέξτε μια διαφάνεια"
+
+# origin: existing_pack
+#: inc/home.php:48
+msgid "Previous slide"
+msgstr "Προηγούμενη διαφάνεια"
+
+# origin: existing_pack
+#: inc/home.php:49
+msgid "Next slide"
+msgstr "Επόμενη διαφάνεια"
+
+# origin: existing_pack
+#. translators: %s: card title
+#: inc/home.php:66 inc/home.php:84 inc/locale-home.php:31
+msgid "See more"
+msgstr "Δείτε περισσότερα"
+
+# origin: existing_pack
+#. translators: %s: number of items
+#: inc/home.php:78
+#, php-format
+msgid "%s items"
+msgstr "είδη %s"
+
+# origin: existing_pack
+#. translators: %s: card title
+#: inc/home.php:86
+#, php-format
+msgid "in %s"
+msgstr "σε %s"
+
+# origin: existing_pack
+#: inc/locale-home.php:17 inc/locale-home.php:24 inc/locale-home.php:52 inc/template-tags.php:255 inc/template-tags.php:761
+msgid "About us"
+msgstr "Σχετικά με εμάς"
+
+# origin: existing_pack
+#: inc/locale-home.php:18 inc/locale-home.php:53 inc/template-tags.php:256 inc/template-tags.php:762
+msgid "Contact us"
+msgstr "Επικοινωνήστε μαζί μας"
+
+# origin: curated_payment_label
+#: inc/payment-presentation.php:14
+msgid "Payment"
+msgstr "Πληρωμή"
+
+# origin: pod_machine_draft
+#. translators: 1: lowest price, 2: highest price
+#: inc/price-presentation.php:611
+#, php-format
+msgid "%1$s – %2$s"
+msgstr "%1$s – %2$s"
+
+# origin: existing_pack
+#. translators: label after a single all-inclusive price; localise to the legal wording for the locale (for example "incl. VAT", "inkl. MwSt.", "TTC")
+#: inc/price-presentation.php:622
+msgid "total price"
+msgstr "συνολική τιμή"
+
+# origin: existing_pack
+#. translators: %s: price excluding VAT
+#: inc/price-presentation.php:638
+#, php-format
+msgid "%s excl. VAT"
+msgstr "%s χωρίς ΦΠΑ"
+
+# origin: existing_pack
+#. translators: %s: VAT amount
+#: inc/price-presentation.php:642
+#, php-format
+msgid "VAT %s"
+msgstr "ΦΠΑ %s"
+
+# origin: existing_pack
+#. translators: %s: price including VAT
+#: inc/price-presentation.php:645
+#, php-format
+msgid "Total incl. VAT %s"
+msgstr "Σύνολο συμπεριλαμβανομένου του ΦΠΑ %s"
+
+# origin: existing_pack
+#. translators: %s: sales tax amount
+#: inc/price-presentation.php:660
+#, php-format
+msgid "Sales tax %s"
+msgstr "Φόρος πωλήσεων %s"
+
+# origin: existing_pack
+#. translators: %s: total including sales tax
+#: inc/price-presentation.php:662
+#, php-format
+msgid "Total %s"
+msgstr "Σύνολο %s"
+
+# origin: existing_pack
+#: inc/price-presentation.php:669
+msgid "Reverse charge: VAT is accounted for by the buyer."
+msgstr "Μεταφορά χρέωσης: ο ΦΠΑ λογίζεται από τον αγοραστή."
+
+# origin: existing_pack
+#: inc/price-presentation.php:714
+msgid "Prices are shown excluding VAT, with the VAT amount listed separately."
+msgstr "Οι τιμές εμφανίζονται χωρίς ΦΠΑ, με το ποσό του ΦΠΑ να αναγράφεται ξεχωριστά."
+
+# origin: existing_pack
+#: inc/price-presentation.php:716
+msgid "Each price shown is the total price."
+msgstr "Κάθε τιμή που εμφανίζεται είναι η συνολική τιμή."
+
+# origin: existing_pack
+#: inc/price-presentation.php:718
+msgid "Prices exclude applicable sales tax, which is shown before you pay."
+msgstr "Οι τιμές δεν περιλαμβάνουν τον ισχύοντα φόρο πωλήσεων, ο οποίος εμφανίζεται πριν την πληρωμή."
+
+# origin: existing_pack
+#: inc/product.php:116
+msgid "Weight"
+msgstr "Βάρος"
+
+# origin: existing_pack
+#: inc/product.php:119
+msgid "Dimensions"
+msgstr "Διαστάσεις"
+
+# origin: existing_pack
+#: inc/product.php:122
+msgid "Product details"
+msgstr "Λεπτομέρειες προϊόντος"
+
+# origin: existing_pack
+#: inc/product.php:188
+msgid "Not answered here? Send us the question with the product reference attached and we will answer it with your quotation."
+msgstr "Δεν απαντήθηκε εδώ; Στείλτε μας την ερώτηση με την αναφορά του προϊόντος επισυναπτόμενη και θα σας απαντήσουμε με την προσφορά σας."
+
+# origin: existing_pack
+#: inc/product.php:189
+msgid "Email this question"
+msgstr "Στείλτε αυτήν την ερώτηση μέσω email"
+
+# origin: existing_pack
+#. translators: %s: the product reference (EAN or SKU), shown as copyable code
+#: inc/product.php:193
+#, php-format
+msgid "Ask a person on our contact page - quote the product reference %s in your message."
+msgstr "Ρωτήστε ένα άτομο στη σελίδα επικοινωνίας μας - αναφέρετε την αναφορά του προϊόντος %s στο μήνυμά σας."
+
+# origin: existing_pack
+#. translators: %s: the product reference (EAN or SKU), shown as copyable code
+#: inc/product.php:194
+msgid "Copy reference"
+msgstr "Αντιγράψτε αναφορά"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/product.php:214
+msgid "manufacturer specification"
+msgstr "προδιαγραφή του κατασκευαστή"
+
+# origin: existing_pack
+#. translators: 1: product name, 2: reference
+#: inc/product.php:333
+#, php-format
+msgid "Enquiry: %1$s (%2$s)"
+msgstr "Ερώτηση: %1$s (%2$s)"
+
+# origin: existing_pack
+#: inc/product.php:344 inc/template-tags.php:480 template-parts/product-listing.php:54
+msgid "In stock"
+msgstr "Σε απόθεμα"
+
+# origin: existing_pack
+#: inc/product.php:344 inc/template-tags.php:481
+msgid "Availability on request"
+msgstr "Διαθεσιμότητα κατόπιν αιτήματος"
+
+# origin: existing_pack
+#. translators: %s: minimum order quantity
+#: inc/product.php:354
+#, php-format
+msgid "Minimum order: %s"
+msgstr "Ελάχιστη παραγγελία: %s"
+
+# origin: existing_pack
+#: inc/product.php:361
+msgid "Ask a question"
+msgstr "Υποβάλετε μια ερώτηση"
+
+# origin: pod_machine_draft
+#. translators: %s: EAN or SKU
+#: inc/product.php:368
+msgid "UK business supplier"
+msgstr "Προμηθευτής επιχειρήσεων του Ηνωμένου Βασιλείου"
+
+# origin: existing_pack
+#. translators: %s: EAN or SKU
+#: inc/product.php:368
+msgid "Manufacturer-supplied specifications"
+msgstr "Τεχνικές προδιαγραφές που παρέχονται από τον κατασκευαστή"
+
+# origin: existing_pack
+#: inc/product.php:370 inc/template-tags.php:828
+msgid "Buying as a business"
+msgstr "Αγοράζοντας ως επιχείρηση"
+
+# origin: existing_pack
+#: inc/product.php:388
+msgid "Quick actions"
+msgstr "Γρήγορες ενέργειες"
+
+# origin: existing_pack
+#. translators: 1: product name, 2: photo number, 3: photo count
+#: inc/product.php:39
+#, php-format
+msgid "%1$s, photo %2$d of %3$d"
+msgstr "%1$s, φωτογραφία %2$d από %3$d"
+
+# origin: existing_pack
+#: inc/product.php:394
+msgid "Full-size product photo"
+msgstr "Φωτογραφία προϊόντος σε πλήρες μέγεθος"
+
+# origin: existing_pack
+#: inc/product.php:395 inc/template-tags.php:903
+msgid "Close"
+msgstr "Κλείσιμο"
+
+# origin: existing_pack
+#: inc/product.php:397
+msgid "Previous photo"
+msgstr "Προηγούμενη φωτογραφία"
+
+# origin: existing_pack
+#: inc/product.php:398
+msgid "Next photo"
+msgstr "Επόμενη φωτογραφία"
+
+# origin: existing_pack
+#. translators: %s: image description
+#: inc/product.php:65
+#, php-format
+msgid "Show: %s"
+msgstr "Εμφάνιση: %s"
+
+# origin: existing_pack
+#: inc/product.php:70
+msgid "Product photos"
+msgstr "Φωτογραφίες προϊόντων"
+
+# origin: existing_pack
+#: inc/product.php:73
+msgid "Zoom: open full-size photo"
+msgstr "Μεγέθυνση: άνοιγμα φωτογραφίας σε πλήρες μέγεθος"
+
+# origin: existing_pack
+#: inc/product.php:73
+msgid "Zoom"
+msgstr "Μεγέθυνση"
+
+# origin: existing_pack
+#: inc/quote.php:49
+msgid "Add to quote list"
+msgstr "Προσθήκη στη λίστα προσφοράς"
+
+# origin: existing_pack
+#. translators: 1: product name, 2: SKU suffix
+#: inc/quote.php:61
+#, php-format
+msgid "Quote request: %1$s%2$s"
+msgstr "Αίτημα προσφοράς: %1$s%2$s"
+
+# origin: existing_pack
+#: inc/quote.php:66
+msgid "Ask for a quote"
+msgstr "Ζητήστε μια προσφορά"
+
+# origin: existing_pack
+#. translators: %s: product name
+#: inc/seo.php:117
+#, php-format
+msgid "%s: specifications, documents and trade terms. Pricing on enquiry."
+msgstr "%s: προδιαγραφές, έγγραφα και εμπορικοί όροι. Τιμολόγηση κατόπιν αιτήματος."
+
+# origin: existing_pack
+#. translators: 1: department, 2: site name
+#: inc/seo.php:124
+#, php-format
+msgid "%1$s at %2$s: browse by department or brand and build a quote list; we reply with trade pricing, availability and lead time."
+msgstr "%1$s στο %2$s: περιηγηθείτε ανά τμήμα ή μάρκα και δημιουργήστε μια λίστα προσφοράς· θα σας απαντήσουμε με τιμές χονδρικής, διαθεσιμότητα και χρόνο παράδοσης."
+
+# origin: existing_pack
+#. translators: 1: department, 2: site name
+#: inc/seo.php:124 inc/template-tags.php:336 inc/template-tags.php:1053 template-parts/product-listing.php:15
+msgid "This department"
+msgstr "Αυτό το τμήμα"
+
+# origin: existing_pack
+#: inc/setup.php:62
+msgid "Department strip (under the header belt)"
+msgstr "Λωρίδα τμήματος (κάτω από τη ζώνη κεφαλίδας)"
+
+# origin: existing_pack
+#: inc/setup.php:63
+msgid "Footer column 1"
+msgstr "Στήλη υποσέλιδου 1"
+
+# origin: existing_pack
+#: inc/setup.php:64
+msgid "Footer column 2"
+msgstr "Στήλη υποσέλιδου 2"
+
+# origin: existing_pack
+#: inc/setup.php:65
+msgid "Footer column 3"
+msgstr "Στήλη υποσέλιδου 3"
+
+# origin: existing_pack
+#: inc/setup.php:66
+msgid "Footer column 4"
+msgstr "Στήλη υποσέλιδου 4"
+
+# origin: existing_pack
+#: inc/setup.php:79 woocommerce/content-single-product.php:270
+msgid "At a glance"
+msgstr "Με μια ματιά"
+
+# origin: existing_pack
+#: inc/setup.php:83 inc/setup.php:84 woocommerce/content-single-product.php:135
+msgid "Product information"
+msgstr "Πληροφορίες προϊόντος"
+
+# origin: existing_pack
+#: inc/setup.php:92 inc/template-tags.php:871
+msgid "Footer"
+msgstr "Υποσέλιδο"
+
+# origin: existing_pack
+#: inc/template-tags.php:1024 inc/template-tags.php:1025 search.php:96 search.php:97
+msgid "Refine results"
+msgstr "Βελτίωση αποτελεσμάτων"
+
+# origin: existing_pack
+#: inc/template-tags.php:1026 search.php:99
+msgid "Department"
+msgstr "Κλάδος"
+
+# origin: existing_pack
+#: inc/template-tags.php:1069 search.php:116
+msgid "Availability"
+msgstr "Διαθεσιμότητα"
+
+# origin: existing_pack
+#: inc/template-tags.php:1070 search.php:117
+msgid "In stock now"
+msgstr "Διαθέσιμο τώρα"
+
+# origin: existing_pack
+#: inc/template-tags.php:1073 search.php:119
+msgid "Filters narrow the results already loaded on this page; the links above open the full department lists."
+msgstr "Τα φίλτρα περιορίζουν τα αποτελέσματα που έχουν ήδη φορτωθεί σε αυτήν τη σελίδα· οι σύνδεσμοι παραπάνω ανοίγουν τις πλήρεις λίστες κλάδων."
+
+# origin: existing_pack
+#: inc/template-tags.php:1085
+msgid "this product"
+msgstr "αυτό το προϊόν"
+
+# origin: existing_pack
+#. translators: %s: product or department
+#: inc/template-tags.php:1088
+#, php-format
+msgid "How do I get a price for %s?"
+msgstr "Πώς μπορώ να λάβω μια τιμή για %s;"
+
+# origin: existing_pack
+#. translators: %s: product or department
+#: inc/template-tags.php:1089
+msgid "Can I order a single unit?"
+msgstr "Μπορώ να παραγγείλω μια μόνο μονάδα;"
+
+# origin: pod_machine_draft
+#. translators: %s: product or department
+#: inc/template-tags.php:1090
+msgid "Can you deliver direct to my customer?"
+msgstr "Μπορείτε να παραδώσετε απευθείας στον πελάτη μου;"
+
+# origin: existing_pack
+#: inc/template-tags.php:1091
+msgid "How do I return an item?"
+msgstr "Πώς μπορώ να επιστρέψω ένα αντικείμενο;"
+
+# origin: existing_pack
+#: inc/template-tags.php:1092
+msgid "What warranty applies?"
+msgstr "Τι εγγύηση ισχύει;"
+
+# origin: existing_pack
+#: inc/template-tags.php:1093
+msgid "Do I need a trade account to order?"
+msgstr "Χρειάζομαι έναν εμπορικό λογαριασμό για να παραγγείλω;"
+
+# origin: existing_pack
+#: inc/template-tags.php:1133
+msgid "Who you are buying from"
+msgstr "Από ποιον αγοράζετε"
+
+# origin: existing_pack
+#. translators: 1: store name, 2: email link
+#: inc/template-tags.php:1136
+#, php-format
+msgid "You are buying from %1$s. Questions: %2$s."
+msgstr "Αγοράζετε από %1$s. Ερωτήσεις: %2$s."
+
+# origin: existing_pack
+#. translators: %s: store name
+#: inc/template-tags.php:1138
+#, php-format
+msgid "You are buying from %s."
+msgstr "Αγοράζετε από %s."
+
+# origin: existing_pack
+#: inc/template-tags.php:1143
+msgid "VAT"
+msgstr "ΦΠΑ"
+
+# origin: existing_pack
+#: inc/template-tags.php:1143
+msgid "VAT is shown on our VAT invoice."
+msgstr "Ο ΦΠΑ εμφανίζεται στο ΦΠΑ τιμολόγιό μας."
+
+# origin: existing_pack
+#. translators: %s: clause link
+#: inc/template-tags.php:1156 woocommerce/content-single-product.php:191
+msgid "Buying from us"
+msgstr "Αγορές από εμάς"
+
+# origin: existing_pack
+#: inc/template-tags.php:1185
+msgid "This page shows no prices until pricing is configured for your destination."
+msgstr "Αυτή η σελίδα δεν εμφανίζει τιμές έως ότου διαμορφωθεί η τιμολόγηση για τον προορισμό σας."
+
+# origin: existing_pack
+#: inc/template-tags.php:1188
+msgid "Basket unavailable until pricing is configured"
+msgstr "Καλάθι μη διαθέσιμο έως ότου διαμορφωθεί η τιμολόγηση"
+
+# origin: existing_pack
+#: inc/template-tags.php:1192
+msgid "Prices, VAT and delivery come from the store at the moment this page is shown."
+msgstr "Οι τιμές, ο ΦΠΑ και η παράδοση προέρχονται από το κατάστημα τη στιγμή που εμφανίζεται αυτή η σελίδα."
+
+# origin: curated_footer_label
+#: inc/template-tags.php:179
+msgid "Legal information"
+msgstr "Νομικές πληροφορίες"
+
+# origin: existing_pack
+#. translators: %s: customer's display name
+#: inc/template-tags.php:196
+#, php-format
+msgid "Hello, %s"
+msgstr "Γεια σας, %s"
+
+# origin: existing_pack
+#. translators: %s: customer's display name
+#: inc/template-tags.php:197
+msgid "Hello, sign in"
+msgstr "Γεια σας, συνδεθείτε"
+
+# origin: existing_pack
+#: inc/template-tags.php:202
+msgid "Deliver to"
+msgstr "Παράδοση σε"
+
+# origin: existing_pack
+#: inc/template-tags.php:204
+msgid "Account & Lists"
+msgstr "Λογαριασμός & Λίστες"
+
+# origin: existing_pack
+#: inc/template-tags.php:205
+msgid "& Orders"
+msgstr "& Παραγγελίες"
+
+# origin: existing_pack
+#: inc/template-tags.php:206
+msgid "Your"
+msgstr "Δικός σας"
+
+# origin: existing_pack
+#: inc/template-tags.php:206
+msgid "Quote list"
+msgstr "Λίστα προσφοράς"
+
+# origin: existing_pack
+#: inc/template-tags.php:208 inc/template-tags.php:769
+msgid "Basket"
+msgstr "Καλάθι"
+
+# origin: existing_pack
+#: inc/template-tags.php:211 template-parts/product-listing.php:52
+msgid "Departments"
+msgstr "Τμήματα"
+
+# origin: existing_pack
+#: inc/template-tags.php:249
+msgid "All"
+msgstr "Όλα"
+
+# origin: existing_pack
+#: inc/template-tags.php:306 inc/template-tags.php:307
+msgid "In this department"
+msgstr "Σε αυτό το τμήμα"
+
+# origin: existing_pack
+#: inc/template-tags.php:316
+msgid "Home"
+msgstr "Αρχική"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: inc/template-tags.php:323 search.php:65 search.php:185
+#, php-format
+msgid "Results for “%s”"
+msgstr "Αποτελέσματα για “%s”"
+
+# origin: existing_pack
+#: inc/template-tags.php:341 inc/template-tags.php:777 template-parts/product-listing.php:15
+msgid "All departments"
+msgstr "Όλα τα τμήματα"
+
+# origin: existing_pack
+#: inc/template-tags.php:361
+msgid "Product"
+msgstr "Προϊόν"
+
+# origin: existing_pack
+#: inc/template-tags.php:366 page.php:33 page.php:45
+msgid "Page"
+msgstr "Σελίδα"
+
+# origin: existing_pack
+#: inc/template-tags.php:373 index.php:19
+msgid "Archive"
+msgstr "Αρχείο"
+
+# origin: existing_pack
+#: inc/template-tags.php:393
+msgid "Breadcrumb"
+msgstr "Ψιχουλάκια"
+
+# origin: existing_pack
+#: inc/template-tags.php:443 inc/template-tags.php:1062 search.php:110
+msgid "Brand"
+msgstr "Μάρκα"
+
+# origin: pod_machine_draft
+#: inc/template-tags.php:446
+msgid "MPN / SKU"
+msgstr "MPN / SKU"
+
+# origin: existing_pack
+#: inc/template-tags.php:449 woocommerce/content-single-product.php:260
+msgid "EAN"
+msgstr "EAN"
+
+# origin: existing_pack
+#: inc/template-tags.php:452
+msgid "Available"
+msgstr "Διαθέσιμο"
+
+# origin: existing_pack
+#: inc/template-tags.php:460
+msgid "Min. order"
+msgstr "Ελάχ. παραγγελία"
+
+# origin: existing_pack
+#: inc/template-tags.php:477
+msgid "Trade terms quoted per customer"
+msgstr "Εμπορικοί όροι ανά πελάτη"
+
+# origin: existing_pack
+#: inc/template-tags.php:484
+msgid "Add to basket"
+msgstr "Προσθήκη στο καλάθι"
+
+# origin: existing_pack
+#: inc/template-tags.php:498
+msgid "Full specification"
+msgstr "Πλήρης προδιαγραφή"
+
+# origin: existing_pack
+#: inc/template-tags.php:529
+msgid "Featured"
+msgstr "Επιλεγμένα"
+
+# origin: existing_pack
+#: inc/template-tags.php:530
+msgid "Newest first"
+msgstr "Νεότερα πρώτα"
+
+# origin: existing_pack
+#: inc/template-tags.php:531
+msgid "Price: low to high"
+msgstr "Τιμή: χαμηλή προς υψηλή"
+
+# origin: existing_pack
+#: inc/template-tags.php:532
+msgid "Price: high to low"
+msgstr "Τιμή: από υψηλή προς χαμηλή"
+
+# origin: existing_pack
+#: inc/template-tags.php:536
+msgid "Relevance"
+msgstr "Σχετικότητα"
+
+# origin: existing_pack
+#. translators: 1: first result number, 2: last result number, 3: total, 4: where
+#: inc/template-tags.php:545
+#, php-format
+msgid "%1$s of %2$s %3$s"
+msgstr "%1$s από %2$s %3$s"
+
+# origin: existing_pack
+#: inc/template-tags.php:549
+msgid "Sort by"
+msgstr "Ταξινόμηση κατά"
+
+# origin: existing_pack
+#: inc/template-tags.php:557
+msgid "Go"
+msgstr "Μετάβαση"
+
+# origin: existing_pack
+#: inc/template-tags.php:576 index.php:62
+msgid "Previous"
+msgstr "Προηγούμενο"
+
+# origin: existing_pack
+#: inc/template-tags.php:582 index.php:63
+msgid "Next"
+msgstr "Επόμενο"
+
+# origin: existing_pack
+#. translators: 1: page number, 2: page count
+#: inc/template-tags.php:585
+#, php-format
+msgid "Page %1$s of %2$s"
+msgstr "Σελίδα %1$s από %2$s"
+
+# origin: existing_pack
+#. translators: 1: page number, 2: page count
+#: inc/template-tags.php:586
+msgid "Pagination"
+msgstr "Αρίθμηση σελίδων"
+
+# origin: existing_pack
+#: inc/template-tags.php:606
+msgid "Load more"
+msgstr "Φόρτωση περισσότερων"
+
+# origin: existing_pack
+#: inc/template-tags.php:606
+msgid "results"
+msgstr "αποτελέσματα"
+
+# origin: existing_pack
+#. translators: %s: date
+#: inc/template-tags.php:633 woocommerce/content-single-product.php:298
+#, php-format
+msgid "Page generated %s."
+msgstr "Σελίδα που δημιουργήθηκε %s."
+
+# origin: existing_pack
+#. translators: %s: date
+#: inc/template-tags.php:634 woocommerce/content-single-product.php:300
+msgid "No ratings and no reviews of any kind are shown on this page."
+msgstr "Δεν εμφανίζονται αξιολογήσεις ή κριτικές σε αυτήν τη σελίδα."
+
+# origin: existing_pack
+#: inc/template-tags.php:638 woocommerce/content-single-product.php:292
+msgid "Data provenance."
+msgstr "Προέλευση δεδομένων."
+
+# origin: existing_pack
+#: inc/template-tags.php:666
+msgid "Product data from our catalogue."
+msgstr "Δεδομένα προϊόντων από τον κατάλογό μας."
+
+# origin: existing_pack
+#. translators: %s: date
+#: inc/template-tags.php:669 woocommerce/content-single-product.php:295
+#, php-format
+msgid "Product data from our catalogue, last updated %s."
+msgstr "Δεδομένα προϊόντων από τον κατάλογό μας, τελευταία ενημέρωση %s."
+
+# origin: existing_pack
+#: inc/template-tags.php:755
+msgid "Quote request"
+msgstr "Αίτημα προσφοράς"
+
+# origin: existing_pack
+#: inc/template-tags.php:757 inc/template-tags.php:758
+msgid "Automated help"
+msgstr "Αυτοματοποιημένη βοήθεια"
+
+# origin: pod_machine_draft
+#: inc/template-tags.php:763 inc/template-tags.php:808
+msgid "Dropshipping"
+msgstr "Dropshipping"
+
+# origin: existing_pack
+#: inc/template-tags.php:781
+msgid "Your orders"
+msgstr "Οι παραγγελίες σας"
+
+# origin: existing_pack
+#: inc/template-tags.php:782 inc/template-tags.php:893
+msgid "Your quote list"
+msgstr "Η λίστα προσφορών σας"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#. translators: %s: number of items in a department
+#: inc/template-tags.php:798
+#, php-format
+msgid "%s item"
+msgid_plural "%s items"
+msgstr[0] "%s είδος"
+msgstr[1] "%s είδη"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:804
+msgid "Every department"
+msgstr "Όλες οι κατηγορίες"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:806
+msgid "Trade pricing by reply"
+msgstr "Επαγγελματικές τιμές στην απάντησή μας"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:807
+msgid "Saved quotes and orders"
+msgstr "Αποθηκευμένες προσφορές και παραγγελίες"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:808
+msgid "Delivered to your customer"
+msgstr "Παράδοση στον πελάτη σας"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:809
+msgid "Policy and process"
+msgstr "Πολιτική και διαδικασία"
+
+# origin: existing_pack
+#: inc/template-tags.php:833
+msgid "Most stocked departments"
+msgstr "Οι πιο αποθηκευμένοι κλάδοι"
+
+# origin: existing_pack
+#: inc/template-tags.php:856
+msgid "Terms & conditions"
+msgstr "Όροι και προϋποθέσεις"
+
+# origin: existing_pack
+#: inc/template-tags.php:857
+msgid "Privacy policy"
+msgstr "Πολιτική απορρήτου"
+
+# origin: existing_pack
+#: inc/template-tags.php:870
+msgid "Back to top"
+msgstr "Επιστροφή στην κορυφή"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: inc/template-tags.php:876
+msgid "Legal"
+msgstr "Νομικά"
+
+# origin: existing_pack
+#: inc/template-tags.php:895
+msgid "Nothing saved yet. Use \"Add to quote list\" on any product."
+msgstr "Δεν έχει αποθηκευτεί τίποτα ακόμα. Χρησιμοποιήστε το \"Προσθήκη στη λίστα προσφοράς\" σε οποιοδήποτε προϊόν."
+
+# origin: existing_pack
+#: inc/template-tags.php:899
+msgid "Email this quote request"
+msgstr "Αποστολή αυτού του αιτήματος προσφοράς μέσω email"
+
+# origin: existing_pack
+#. translators: %s: enquiry email address
+#: inc/template-tags.php:908
+#, php-format
+msgid "Saved in this browser only. The email goes to %s with your items listed; we reply with trade pricing and availability."
+msgstr "Αποθηκευμένο μόνο σε αυτόν τον περιηγητή. Το email αποστέλλεται στο %s με τα είδη σας· σας απαντάμε με τις τιμές χονδρικής και τη διαθεσιμότητα."
+
+# origin: existing_pack
+#. translators: %s: enquiry email address
+#: inc/template-tags.php:910
+msgid "Saved in this browser only."
+msgstr "Αποθηκευμένο μόνο σε αυτόν τον περιηγητή."
+
+# origin: existing_pack
+#: index.php:17
+msgid "Articles"
+msgstr "Άρθρα"
+
+# origin: existing_pack
+#: index.php:21 index.php:45 search.php:135
+msgid "Article"
+msgstr "Άρθρο"
+
+# origin: existing_pack
+#: index.php:46
+msgid "Published"
+msgstr "Δημοσιεύτηκε"
+
+# origin: existing_pack
+#: index.php:68
+msgid "Nothing is published here yet."
+msgstr "Τίποτα δεν έχει δημοσιευτεί εδώ ακόμα."
+
+# origin: existing_pack
+#. translators: %s: customer's display name
+#: page-account.php:19
+#, php-format
+msgid "Signed in as %s. Orders, addresses and account details are on the tabs below."
+msgstr "Έχετε συνδεθεί ως %s. Οι παραγγελίες, οι διευθύνσεις και τα στοιχεία λογαριασμού βρίσκονται στις καρτέλες παρακάτω."
+
+# origin: existing_pack
+#: page-account.php:23
+msgid "Sign in, or register for a trade account, to see your orders, addresses and trade terms."
+msgstr "Συνδεθείτε, ή εγγραφείτε για έναν εμπορικό λογαριασμό, για να δείτε τις παραγγελίες σας, τις διευθύνσεις σας και τους εμπορικούς όρους."
+
+# origin: existing_pack
+#: page-account.php:26
+msgid "Your trade account"
+msgstr "Ο εμπορικός σας λογαριασμός"
+
+# origin: existing_pack
+#: page-cart.php:24
+msgid "Prices excl. VAT; VAT shown separately at checkout, and delivery is shown here before checkout."
+msgstr "Τιμές χωρίς ΦΠΑ· ο ΦΠΑ εμφανίζεται ξεχωριστά στο ταμείο, και η παράδοση εμφανίζεται εδώ πριν από το ταμείο."
+
+# origin: existing_pack
+#: page-cart.php:27
+msgid "Sales tax calculated at checkout, and delivery is shown here before checkout."
+msgstr "Ο φόρος πωλήσεων υπολογίζεται στο ταμείο, και η παράδοση εμφανίζεται εδώ πριν από το ταμείο."
+
+# origin: existing_pack
+#: page-cart.php:30
+msgid "Total prices shown, and delivery is shown here before checkout."
+msgstr "Εμφανίζονται οι συνολικές τιμές, και η παράδοση εμφανίζεται εδώ πριν από το ταμείο."
+
+# origin: existing_pack
+#: page-cart.php:33
+msgid "Delivery is shown here before checkout."
+msgstr "Η παράδοση εμφανίζεται εδώ πριν από το ταμείο."
+
+# origin: existing_pack
+#: page-cart.php:37
+msgid "Your basket is empty. Add products from any department, or build a quote list instead."
+msgstr "Το καλάθι σας είναι άδειο. Προσθέστε προϊόντα από οποιοδήποτε τμήμα, ή δημιουργήστε μια λίστα προσφοράς αντ' αυτού."
+
+# origin: existing_pack
+#. translators: %d: number of lines
+#: page-cart.php:55
+#, php-format
+msgid "Quote request for basket (%d item)"
+msgid_plural "Quote request for basket (%d items)"
+msgstr[0] "Αίτημα προσφοράς για το καλάθι (%d είδος)"
+msgstr[1] "Αίτημα προσφοράς για το καλάθι (%d είδη)"
+
+# origin: existing_pack
+#: page-cart.php:59
+msgid "Request a quote for this basket"
+msgstr "Ζητήστε μια προσφορά για αυτό το καλάθι"
+
+# origin: existing_pack
+#: page-cart.php:59
+msgid "We reply by email with trade pricing, availability and lead time."
+msgstr "Σας απαντούμε μέσω email με τις τιμές χονδρικής, τη διαθεσιμότητα και τον χρόνο παράδοσης."
+
+# origin: existing_pack
+#: page-cart.php:62
+msgid "Your basket"
+msgstr "Το καλάθι σας"
+
+# origin: existing_pack
+#: page-checkout.php:32
+msgid "Checkout"
+msgstr "Ολοκλήρωση παραγγελίας"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:126
+#, php-format
+msgid "results for “%s”"
+msgstr "αποτελέσματα για “%s”"
+
+# origin: existing_pack
+#: search.php:147
+msgid "Didn’t find it?"
+msgstr "Δεν το βρήκατε;"
+
+# origin: existing_pack
+#: search.php:148
+msgid "Narrow these results, browse the department, or ask a person."
+msgstr "Περιορίστε αυτά τα αποτελέσματα, περιηγηθείτε στο τμήμα, ή ρωτήστε ένα άτομο."
+
+# origin: existing_pack
+#: search.php:148
+msgid "Narrow these results or browse the department."
+msgstr "Περιορίστε αυτά τα αποτελέσματα ή περιηγηθείτε στην κατηγορία."
+
+# origin: existing_pack
+#: search.php:150
+msgid "Refine within these results"
+msgstr "Βελτιώστε τα αποτελέσματα αυτά."
+
+# origin: existing_pack
+#: search.php:151
+msgid "Add words to narrow these results"
+msgstr "Προσθέστε λέξεις για να περιορίσετε αυτά τα αποτελέσματα."
+
+# origin: existing_pack
+#: search.php:151
+msgid "Refine"
+msgstr "Βελτίωση"
+
+# origin: existing_pack
+#: search.php:156
+msgid "Browse the department"
+msgstr "Περιηγηθείτε στην κατηγορία."
+
+# origin: existing_pack
+#. translators: %s: department
+#: search.php:159
+#, php-format
+msgid "Browse all of %s"
+msgstr "Περιηγηθείτε σε όλα τα %s."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:166
+#, php-format
+msgid "I searched for “%s” and need help finding the right item."
+msgstr "Έψαξα για το “%s” και χρειάζομαι βοήθεια για να βρω το κατάλληλο είδος."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:174 search.php:232
+#, php-format
+msgid "Ask us about “%s”"
+msgstr "Ρωτήστε μας σχετικά με το “%s”."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:176 search.php:234 template-parts/product-listing.php:108
+msgid "Ask the automated helper"
+msgstr "Ρωτήστε τον αυτοματοποιημένο βοηθό."
+
+# origin: existing_pack
+#. translators: 1: query, 2: site
+#: search.php:194
+#, php-format
+msgid "No products match “%1$s” at %2$s. Try different words or a department below, or ask a person: we reply."
+msgstr "Δεν βρέθηκαν προϊόντα που να ταιριάζουν με το “%1$s” στο %2$s. Δοκιμάστε διαφορετικές λέξεις ή μια κατηγορία από κάτω, ή ρωτήστε ένα άτομο: θα απαντήσουμε."
+
+# origin: existing_pack
+#. translators: 1: query, 2: site
+#: search.php:196
+#, php-format
+msgid "No products match “%1$s” at %2$s. Try different words or a department below."
+msgstr "Δεν βρέθηκαν προϊόντα που να ταιριάζουν με το “%1$s” στο %2$s. Δοκιμάστε διαφορετικές λέξεις ή μια κατηγορία από κάτω."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:206
+#, php-format
+msgid "Nothing matched “%s”"
+msgstr "Δεν βρέθηκαν αποτελέσματα για το “%s”."
+
+# origin: existing_pack
+#: search.php:209
+msgid "Try different words, start from a department, or ask a person."
+msgstr "Δοκιμάστε διαφορετικές λέξεις, ξεκινήστε από μια κατηγορία ή ρωτήστε ένα άτομο."
+
+# origin: existing_pack
+#: search.php:209
+msgid "Try different words or start from a department."
+msgstr "Δοκιμάστε διαφορετικές λέξεις ή ξεκινήστε από μια κατηγορία."
+
+# origin: existing_pack
+#: search.php:211
+msgid "Search again"
+msgstr "Αναζήτηση ξανά."
+
+# origin: existing_pack
+#: search.php:212
+msgid "Try fewer or different words"
+msgstr "Δοκιμάστε λιγότερες ή διαφορετικές λέξεις."
+
+# origin: existing_pack
+#: search.php:212 searchform.php:37
+msgid "Search"
+msgstr "Αναζήτηση"
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:224
+#, php-format
+msgid "I searched for “%s” and could not find what I need."
+msgstr "Έψαξα για το “%s” και δεν μπόρεσα να βρω αυτό που χρειάζομαι."
+
+# origin: existing_pack
+#. translators: %s: search query
+#: search.php:55 template-parts/product-listing.php:111
+#, php-format
+msgid "Product enquiry: %s"
+msgstr "Ερώτηση προϊόντος: %s"
+
+# origin: existing_pack
+#. translators: 1: number of results, 2: query, 3: site
+#: search.php:71
+#, php-format
+msgid "%1$s result for “%2$s” at %3$s"
+msgid_plural "%1$s results for “%2$s” at %3$s"
+msgstr[0] "%1$s αποτέλεσμα για το “%2$s” στο %3$s"
+msgstr[1] "%1$s αποτελέσματα για το “%2$s” στο %3$s"
+
+# origin: existing_pack
+#. translators: %s: brand names
+#: search.php:74
+#, php-format
+msgid ", led by %s"
+msgstr ", με επικεφαλής τον %s"
+
+# origin: existing_pack
+#: search.php:77
+msgid ". Add to your basket, or build a quote list and we reply with trade terms."
+msgstr ". Προσθέστε στο καλάθι σας ή δημιουργήστε μια λίστα προσφοράς και θα σας απαντήσουμε με τους εμπορικούς όρους."
+
+# origin: existing_pack
+#: search.php:78
+msgid ". Pricing is on enquiry: add items to a quote list and we reply with trade pricing."
+msgstr ". Η τιμολόγηση γίνεται κατόπιν αιτήματος: προσθέστε αντικείμενα σε μια λίστα προσφοράς και θα σας απαντήσουμε με τις τιμές χονδρικής."
+
+# origin: existing_pack
+#: search.php:82 template-parts/product-listing.php:46
+msgid "Key facts"
+msgstr "Βασικά στοιχεία"
+
+# origin: existing_pack
+#: search.php:83 search.php:123 search.php:201 template-parts/product-listing.php:62
+msgid "Results"
+msgstr "Αποτελέσματα"
+
+# origin: existing_pack
+#: search.php:85
+msgid "Brands on this page"
+msgstr "Μάρκες σε αυτήν τη σελίδα"
+
+# origin: existing_pack
+#: search.php:88
+msgid "Departments on this page"
+msgstr "Τμήματα σε αυτήν τη σελίδα"
+
+# origin: existing_pack
+#: search.php:91
+msgid "In stock on this page"
+msgstr "Σε απόθεμα σε αυτήν τη σελίδα"
+
+# origin: existing_pack
+#. translators: %s: site host or name
+#: searchform.php:18
+#, php-format
+msgid "Search %s"
+msgstr "Αναζήτηση %s"
+
+# origin: existing_pack
+#: searchform.php:24
+msgid "Search in department"
+msgstr "Αναζήτηση σε τμήμα"
+
+# origin: existing_pack
+#: searchform.php:24
+msgid "All Departments"
+msgstr "Όλα τα Τμήματα"
+
+# origin: existing_pack
+#. Description of the theme
+#: style.css
+msgid "A trade-catalogue theme for WordPress and WooCommerce. The proven information architecture of a large marketplace - header belt with department search, department strip, list-row results with a refinement sidebar, a datasheet product page with a sticky buy box, card-row home page - rendered in its own teal and amber design system. Price on enquiry by default with a client-side quote list; prices rendered per destination (excluding VAT with VAT shown separately, one VAT-inclusive total, or plus applicable sales tax, depending on where the buyer is) and the WooCommerce basket when switched on. No sale flashes, was-prices, star ratings, reviews or best-seller badges, ever. A first-party automated helper answers from the page and your published terms. One JSON-LD graph per page, AI search crawlers allowed in robots.txt. Fonts, scripts and styles are all local: no third-party request at page load; manufacturer documents open on demand as plain links."
+msgstr "Ένα θέμα καταλόγου για το WordPress και το WooCommerce. Η αποδεδειγμένη αρχιτεκτονική πληροφοριών μιας μεγάλης αγοράς - ζώνη κεφαλίδας με αναζήτηση τμημάτων, λωρίδα τμημάτων, αποτελέσματα λίστας-σειράς με πλαϊνή μπάρα βελτίωσης, σελίδα προϊόντος φύλλου δεδομένων με ένα κολλώδες πλαίσιο αγοράς, αρχική σελίδα σειράς καρτών - αποδοθείσα στο δικό της σχέδιο teal και amber. Τιμή κατόπιν αιτήματος από προεπιλογή με μια λίστα προσφοράς στην πλευρά του πελάτη· τιμές που αποδίδονται ανά προορισμό (χωρίς ΦΠΑ με ΦΠΑ που εμφανίζεται ξεχωριστά, ένα συνολικό ποσό με ΦΠΑ ή συν ισχύον φόρο πωλήσεων, ανάλογα με την τοποθεσία του αγοραστή) και το καλάθι του WooCommerce όταν ενεργοποιηθεί. Καμία φλας πώλησης, τιμές που ήταν, αξιολογήσεις με αστέρια, κριτικές ή σήματα με τις καλύτερες πωλήσεις, ποτέ. Ένας αυτοματοποιημένος βοηθός πρώτου μέρους απαντά από τη σελίδα και τους δημοσιευμένους όρους σας. Ένα γράφημα JSON-LD ανά σελίδα, επιτρέπονται crawlers αναζήτησης AI στο robots.txt. Γραμματοσειρές, σενάρια και στυλ είναι όλα τοπικά: καμία αίτηση τρίτου μέρους κατά τη φόρτωση της σελίδας· έγγραφα κατασκευαστών ανοίγουν κατ' απαίτηση ως απλοί σύνδεσμοι."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:103
+msgid "Open a department in the list on the left to see only that kind of product."
+msgstr "Ανοίξτε ένα τμήμα στη λίστα στα αριστερά για να δείτε μόνο αυτό το είδος προϊόντος."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:105
+msgid "Check availability on each row: In stock, or Availability on request, with the delivery time where the store publishes it."
+msgstr "Ελέγξτε τη διαθεσιμότητα σε κάθε σειρά: Σε απόθεμα ή Διαθεσιμότητα κατόπιν αιτήματος, με τον χρόνο παράδοσης όπου το κατάστημα το δημοσιεύει."
+
+# origin: existing_pack
+#. translators: %s: department
+#: template-parts/product-listing.php:113
+#, php-format
+msgid "I need help choosing from %s."
+msgstr "Χρειάζομαι βοήθεια για να επιλέξω από %s."
+
+# origin: existing_pack
+#. translators: %s: department
+#: template-parts/product-listing.php:129
+#, php-format
+msgid "Buying %s from us"
+msgstr "Αγοράζοντας %s από εμάς"
+
+# origin: existing_pack
+#. translators: 1: department, 2: site, 3: products, 4: brands
+#: template-parts/product-listing.php:25
+#, php-format
+msgid "%1$s at %2$s: %3$s products from %4$s brands"
+msgstr "%1$s στο %2$s: %3$s προϊόντα από %4$s μάρκες"
+
+# origin: existing_pack
+#. translators: 1: department, 2: site, 3: products
+#: template-parts/product-listing.php:28
+#, php-format
+msgid "%1$s at %2$s: %3$s products"
+msgstr "%1$s στο %2$s: %3$s προϊόντα"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:31
+msgid ". Browse by department or brand, add to your basket, or build a quote list and we reply with trade terms."
+msgstr ". Περιηγηθείτε κατά τμήμα ή μάρκα, προσθέστε στο καλάθι σας ή δημιουργήστε μια λίστα προσφοράς και θα σας απαντήσουμε με τους εμπορικούς όρους."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:32
+msgid ", supplied to trade with pricing on enquiry. Browse by department or brand, add what you need to a quote list, and we reply with trade pricing, availability and lead time."
+msgstr ", παρέχεται για εμπορική χρήση με τιμολόγηση κατόπιν αιτήματος. Περιηγηθείτε ανά τμήμα ή μάρκα, προσθέστε ό,τι χρειάζεστε σε μια λίστα προσφοράς και θα σας απαντήσουμε με τις εμπορικές τιμές, τη διαθεσιμότητα και τον χρόνο παράδοσης."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:47
+msgid "Products"
+msgstr "Προϊόντα"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:49
+msgid "Brands"
+msgstr "Μάρκες"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:56
+msgid "List updated"
+msgstr "Η λίστα ενημερώθηκε"
+
+# origin: existing_pack
+#. translators: %s: department
+#: template-parts/product-listing.php:69
+#, php-format
+msgid "results in %s"
+msgstr "αποτελέσματα σε %s"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:85
+msgid "No products are listed in this department yet. Ask us: we source trade products on request."
+msgstr "Δεν υπάρχουν ακόμη προϊόντα καταχωρημένα σε αυτό το τμήμα. Επικοινωνήστε μαζί μας: προμηθευόμαστε εμπορικά προϊόντα κατόπιν αιτήματος."
+
+# origin: existing_pack
+#: template-parts/product-listing.php:90
+msgid "Need help choosing?"
+msgstr "Χρειάζεστε βοήθεια στην επιλογή;"
+
+# origin: existing_pack
+#: template-parts/product-listing.php:91
+msgid "A short guide built only from the facts listed on this page."
+msgstr "Ένας σύντομος οδηγός που βασίζεται μόνο στα στοιχεία που αναφέρονται σε αυτήν τη σελίδα."
+
+# origin: existing_pack
+#. translators: %s: brand names
+#: template-parts/product-listing.php:98
+#, php-format
+msgid "Narrow by brand under Refine results: this page lists %s and others."
+msgstr "Περιορίστε ανά μάρκα κάτω από Βελτίωση αποτελεσμάτων: αυτή η σελίδα καταγράφει %s και άλλα."
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:115
+#, php-format
+msgid "%s’s own product video"
+msgstr "Το βίντεο προϊόντος της %s"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:132
+msgid "Filter specifications"
+msgstr "Φίλτρο προδιαγραφών"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:137
+msgid "Specifications as listed in our catalogue. Rows naming a price, rating, review or rank are never shown."
+msgstr "Προδιαγραφές όπως αναφέρονται στον κατάλογό μας. Οι γραμμές που αναφέρουν τιμή, αξιολόγηση, κριτική ή κατάταξη δεν εμφανίζονται ποτέ."
+
+# origin: existing_pack
+#. translators: %s: document name
+#: woocommerce/content-single-product.php:151
+#, php-format
+msgid "Open %s in a new tab"
+msgstr "Άνοιγμα %s σε μια νέα καρτέλα"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:161
+msgid "Product guides & documents"
+msgstr "Οδηγοί & έγγραφα προϊόντων"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:174
+msgid "What’s in the box"
+msgstr "Τι περιλαμβάνεται στη συσκευασία"
+
+# origin: existing_pack
+#. translators: 1: product name, 2: reference
+#: woocommerce/content-single-product.php:180
+#, php-format
+msgid "Question: %1$s (%2$s)"
+msgstr "Ερώτηση: %1$s (%2$s)"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:186
+msgid "About this product"
+msgstr "Σχετικά με αυτό το προϊόν"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:187
+msgid "Ask the automated helper about this product"
+msgstr "Ρωτήστε τον αυτοματοποιημένο βοηθό σχετικά με αυτό το προϊόν"
+
+# origin: pod_machine_draft
+#: woocommerce/content-single-product.php:188
+msgid "e.g. which interfaces, can you deliver to my customer"
+msgstr "π.χ. ποιες διεπαφές, μπορείτε να παραδώσετε στον πελάτη μου;"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:195
+msgid "Questions and answers"
+msgstr "Ερωτήσεις και απαντήσεις"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:232
+msgid "Questions"
+msgstr "Ερωτήσεις"
+
+# origin: agent:claude/machine_draft/native_review_pending/I008/2026-10-27
+#: woocommerce/content-single-product.php:233
+msgid "Similar products"
+msgstr "Παρόμοια προϊόντα"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:248 woocommerce/content-single-product.php:248
+msgid "On this page"
+msgstr "Σε αυτήν τη σελίδα"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:253
+msgid "Only you can see this note: the product title is not shown to shoppers because it fails the theme’s DMCC content gate (a promotion name, a price, rating, rank or urgency claim, or a number that binds to no unit). Shoppers see the SKU as the heading and the product is hidden from listings until the title is edited."
+msgstr "Μόνο εσείς μπορείτε να δείτε αυτήν τη σημείωση: ο τίτλος του προϊόντος δεν εμφανίζεται στους αγοραστές επειδή αποτυγχάνει η πύλη περιεχομένου DMCC του θέματος (ένα όνομα προώθησης, μια τιμή, βαθμολογία, κατάταξη ή αξίωση επείγοντος ή ένας αριθμός που συνδέεται με καμία μονάδα). Οι αγοραστές βλέπουν το SKU ως επικεφαλίδα και το προϊόν είναι κρυφό από τις λίστες μέχρι να επεξεργαστεί ο τίτλος."
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:277
+msgid "About this item"
+msgstr "Σχετικά με αυτό το είδος"
+
+# origin: existing_pack
+#: woocommerce/content-single-product.php:96
+msgid "Product description"
+msgstr "Περιγραφή προϊόντος"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/category-v2.php:486 template-parts/category-v2.php:48
+msgid "Ready to order online"
+msgstr "Διαθέσιμα για online παραγγελία"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/category-v2.php:487 template-parts/category-v2.php:47
+msgid "New to our range"
+msgstr "Νέα προϊόντα στη γκάμα μας"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/category-v2.php:488 inc/m360.php:391 inc/m360.php:393
+msgid "Accessories and spares"
+msgstr "Αξεσουάρ και ανταλλακτικά"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: department or brand
+#: inc/category-v2.php:490
+#, php-format
+msgid "Our picks in %s"
+msgstr "Οι επιλογές μας στην κατηγορία %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: department or brand
+#: inc/category-v2.php:490
+#, php-format
+msgid "Our picks from %s"
+msgstr "Οι επιλογές μας από %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: department or brand
+#: inc/category-v2.php:491
+msgid "Available in quantity"
+msgstr "Διαθέσιμο σε μεγάλες ποσότητες"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: sub-department
+#: inc/category-v2.php:493
+#, php-format
+msgid "Spotlight: %s"
+msgstr "Στο επίκεντρο: %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: minimum order quantity
+#: inc/category-v2.php:565
+#, php-format
+msgid "Min order %s"
+msgstr "Ελάχιστη παραγγελία %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: units
+#: inc/category-v2.php:591
+#, php-format
+msgid "In stock · %s available"
+msgstr "Σε απόθεμα · %s διαθέσιμα"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/category-v2.php:594
+msgid "Lead time on quote"
+msgstr "Χρόνος παράδοσης στην προσφορά"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: part number
+#: inc/category-v2.php:598
+#, php-format
+msgid "Part no. %s"
+msgstr "Κωδικός είδους %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: minimum order quantity, 2: the delivery sentence
+#: inc/category-v2.php:601
+#, php-format
+msgid "Min order %1$s · %2$s"
+msgstr "Ελάχιστη παραγγελία %1$s · %2$s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/category-v2.php:607
+msgid "Delivery priced at checkout or with your quote"
+msgstr "Το κόστος παράδοσης υπολογίζεται κατά την ολοκλήρωση παραγγελίας ή στην προσφορά σας"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: department or brand
+#: inc/category-v2.php:745
+#, php-format
+msgid "No products match these filters in %s"
+msgstr "Κανένα προϊόν δεν αντιστοιχεί σε αυτά τα φίλτρα στην κατηγορία %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: first, 2: last, 3: total
+#: inc/category-v2.php:748
+#, php-format
+msgid "%1$s-%2$s of %3$s results for"
+msgstr "%1$s-%2$s από %3$s αποτελέσματα για"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:132
+msgid "country"
+msgstr "χώρα"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: delivery region, for example "UK and the Netherlands"
+#: inc/customizer.php:142
+#, php-format
+msgid "Delivers across the whole %s"
+msgstr "Παράδοση σε ολόκληρη την περιοχή %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:27
+msgid "Prices and how tax is shown are set out on each product page and in our terms."
+msgstr "Οι τιμές και ο τρόπος εμφάνισης των φόρων αναφέρονται στη σελίδα κάθε προϊόντος και στους όρους μας."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:28
+msgid "Single units are welcome; ask us for larger quantities."
+msgstr "Μπορείτε να παραγγείλετε και μεμονωμένα τεμάχια· επικοινωνήστε μαζί μας για μεγαλύτερες ποσότητες."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:29
+msgid "Delivery options, times and charges are shown at checkout and on our delivery page."
+msgstr "Οι επιλογές, οι χρόνοι και οι χρεώσεις παράδοσης εμφανίζονται κατά την ολοκλήρωση παραγγελίας και στη σελίδα παράδοσης."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:30
+msgid "How to return an item, and the time limits, are set out in our returns policy."
+msgstr "Ο τρόπος επιστροφής ενός είδους και οι σχετικές προθεσμίες αναφέρονται στην πολιτική επιστροφών μας."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:31
+msgid "Your cancellation rights are set out in our terms."
+msgstr "Τα δικαιώματα ακύρωσής σας αναφέρονται στους όρους μας."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:32
+msgid "Goods bought for resale follow our trade terms."
+msgstr "Τα αγαθά που αγοράζονται για μεταπώληση υπόκεινται στους εμπορικούς όρους μας."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:33
+msgid "Tell us promptly about any item that arrives faulty, damaged or wrong."
+msgstr "Ενημερώστε μας άμεσα για οποιοδήποτε είδος παραληφθεί ελαττωματικό, κατεστραμμένο ή διαφορετικό από αυτό που παραγγείλατε."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:34
+msgid "Manufacturer warranties apply as set out in our terms."
+msgstr "Οι εγγυήσεις του κατασκευαστή ισχύουν όπως ορίζεται στους όρους μας."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:35
+msgid "A free account keeps your orders, quotes and invoices in one place."
+msgstr "Ένας δωρεάν λογαριασμός συγκεντρώνει τις παραγγελίες, τις προσφορές και τα τιμολόγιά σας σε ένα σημείο."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:559
+msgid "Deliver-to label (header, languages other than English)"
+msgstr "Ετικέτα προορισμού παράδοσης (κεφαλίδα, για γλώσσες εκτός αγγλικών)"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:560
+msgid "Delivery region (every delivery statement reads: Delivers across the whole ...)"
+msgstr "Περιοχή παράδοσης (κάθε δήλωση παράδοσης αρχίζει με: Παράδοση σε ολόκληρη την περιοχή ...)"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:584
+msgid "Show the trade terms"
+msgstr "Εμφάνιση εμπορικών όρων"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:585
+msgid "Off until you have replaced the starting wording below with your own published terms."
+msgstr "Ανενεργό μέχρι να αντικαταστήσετε το αρχικό κείμενο παρακάτω με τους δικούς σας δημοσιευμένους όρους."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:594
+msgid "Do not link policy pages containing"
+msgstr "Να μη συνδέονται σελίδες πολιτικών που περιέχουν"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:595
+msgid "Comma-separated words. A terms, returns or privacy page whose text contains one of them is not linked from the theme (useful while an inherited policy is being rewritten)."
+msgstr "Λέξεις χωρισμένες με κόμματα. Το θέμα δεν δημιουργεί σύνδεσμο προς σελίδα όρων, επιστροφών ή απορρήτου που περιέχει κάποια από αυτές τις λέξεις (χρήσιμο κατά την επανεγγραφή μιας προϋπάρχουσας πολιτικής)."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:688
+msgid "Home shows priced products only"
+msgstr "Η αρχική σελίδα εμφανίζει μόνο προϊόντα με τιμή"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:689
+msgid "Off (default): the home shows your departments and newest products. On: product tiles, brand cards, the tall card and the rail show only products with a price, and cards with prices come first. Needs \"Show prices\" on. With fewer than four priced products that have a photo, the normal home is shown."
+msgstr "Ανενεργό (προεπιλογή): η αρχική σελίδα εμφανίζει τις κατηγορίες και τα νεότερα προϊόντα σας. Ενεργό: τα πλακίδια προϊόντων, οι κάρτες επωνυμιών, η ψηλή κάρτα και η λωρίδα προϊόντων εμφανίζουν μόνο προϊόντα με τιμή, ενώ οι κάρτες με τιμές προηγούνται. Απαιτεί ενεργή την επιλογή «Εμφάνιση τιμών». Αν υπάρχουν λιγότερα από τέσσερα προϊόντα με τιμή και φωτογραφία, εμφανίζεται η κανονική αρχική σελίδα."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:704
+msgid "Departments to leave out (category slugs, comma-separated)"
+msgstr "Κατηγορίες προς εξαίρεση (αναγνωριστικά URL κατηγοριών, χωρισμένα με κόμματα)"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/customizer.php:705
+msgid "These product categories and their sub-categories are left out of the hero, the home cards, the department bar and the footer department lists. Their products and category pages stay available."
+msgstr "Αυτές οι κατηγορίες προϊόντων και οι υποκατηγορίες τους εξαιρούνται από την κεντρική ενότητα, τις κάρτες της αρχικής σελίδας, τη γραμμή κατηγοριών και τις λίστες κατηγοριών του υποσέλιδου. Τα προϊόντα και οι σελίδες των κατηγοριών τους παραμένουν διαθέσιμα."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: brand name
+#: inc/home.php:686 template-parts/category-v2.php:176
+#, php-format
+msgid "Shop %s"
+msgstr "Αγοράστε προϊόντα %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/home.php:723 inc/home.php:784
+msgid "Priced products"
+msgstr "Προϊόντα με τιμή"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/home.php:723
+msgid "More priced products"
+msgstr "Περισσότερα προϊόντα με τιμή"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/home.php:748
+msgid "See priced products"
+msgstr "Δείτε προϊόντα με τιμή"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/home.php:784
+msgid "Products with a price, newest first."
+msgstr "Προϊόντα με τιμή, με τα νεότερα πρώτα."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/home.php:857
+msgid "Trade prices shown online, with a quote for anything else."
+msgstr "Εμπορικές τιμές online και προσφορά για τα υπόλοιπα προϊόντα."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:304
+msgid "Item"
+msgstr "Είδος"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:304
+msgid "Detail"
+msgstr "Λεπτομέρεια"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:352 inc/pdp-v2.php:358 woocommerce/content-single-product.php:173
+msgid "Part number"
+msgstr "Κωδικός είδους"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:352
+msgid "What it is"
+msgstr "Περιγραφή προϊόντος"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:387
+msgid "Other versions in this product family"
+msgstr "Άλλες εκδόσεις αυτής της οικογένειας προϊόντων"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:389
+msgid "Versions and variants"
+msgstr "Εκδόσεις και παραλλαγές"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:389
+msgid "Versions the manufacturer lists in the same family. Check the part number before you order: specifications differ between versions."
+msgstr "Εκδόσεις που ο κατασκευαστής κατατάσσει στην ίδια οικογένεια. Ελέγξτε τον κωδικό είδους πριν παραγγείλετε: οι προδιαγραφές διαφέρουν μεταξύ εκδόσεων."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:393
+msgid "Parts the manufacturer lists for this model. Parts we sell link to their page."
+msgstr "Ανταλλακτικά που παραθέτει ο κατασκευαστής για αυτό το μοντέλο. Όσα πωλούνται εδώ έχουν σύνδεσμο προς τη σελίδα τους."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:396
+msgid "Safety and compliance"
+msgstr "Ασφάλεια και συμμόρφωση"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:396
+msgid "Conformity, safety and origin details as the manufacturer publishes them."
+msgstr "Στοιχεία συμμόρφωσης, ασφάλειας και προέλευσης, όπως τα δημοσιεύει ο κατασκευαστής."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:397
+msgid "Sustainability and repair"
+msgstr "Βιωσιμότητα και επισκευή"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:397
+msgid "Only statements the manufacturer makes for this product or its family."
+msgstr "Μόνο δηλώσεις του κατασκευαστή για αυτό το προϊόν ή την οικογένειά του."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:407
+msgid "Manufacturer warranty and support"
+msgstr "Εγγύηση και υποστήριξη κατασκευαστή"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:423
+msgid "Our terms for this product"
+msgstr "Οι όροι μας για αυτό το προϊόν"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:457
+msgid "Warranty, returns and support"
+msgstr "Εγγύηση, επιστροφές και υποστήριξη"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:457
+msgid "Our terms restate the clause they cite; the full text is on the linked page."
+msgstr "Οι όροι μας επαναλαμβάνουν τη ρήτρα στην οποία παραπέμπουν· το πλήρες κείμενο βρίσκεται στη συνδεδεμένη σελίδα."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:460
+msgid "Security updates and support life"
+msgstr "Ενημερώσεις ασφαλείας και διάρκεια υποστήριξης"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:462
+msgid "Security and support life"
+msgstr "Ασφάλεια και διάρκεια υποστήριξης"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:462
+msgid "How long the manufacturer supports this product and, for connected products, its security updates and how to report a vulnerability."
+msgstr "Για πόσο διάστημα υποστηρίζει ο κατασκευαστής αυτό το προϊόν και, για συνδεδεμένα προϊόντα, οι ενημερώσεις ασφαλείας και ο τρόπος αναφοράς ευπάθειας."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:464 inc/m360.php:466
+msgid "Licence and delivery"
+msgstr "Άδεια χρήσης και παράδοση"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:471
+msgid "Product lists use the store’s own catalogue order by default, and can also be sorted by newest."
+msgstr "Οι λίστες προϊόντων ακολουθούν από προεπιλογή τη σειρά του καταλόγου του καταστήματος και μπορούν επίσης να ταξινομηθούν με τα νεότερα πρώτα."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:472
+msgid "No list is ordered by sales or popularity."
+msgstr "Καμία λίστα δεν ταξινομείται βάσει πωλήσεων ή δημοτικότητας."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:473
+msgid "Similar products are chosen by category and brand, not by sales."
+msgstr "Τα παρόμοια προϊόντα επιλέγονται βάσει κατηγορίας και επωνυμίας, όχι πωλήσεων."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:475
+msgid "How we rank products"
+msgstr "Πώς κατατάσσουμε τα προϊόντα"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:496 inc/m360.php:496 inc/m360.php:542
+msgid "Staff only: Media-360 data"
+msgstr "Μόνο για το προσωπικό: δεδομένα Media-360"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:496
+msgid "No 360 record has been written for this product."
+msgstr "Δεν έχει καταχωριστεί εγγραφή 360 για αυτό το προϊόν."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: fields, 2: with a value, 3: read time
+#: inc/m360.php:501
+#, php-format
+msgid "%1$d contract fields, %2$d with a value. Read %3$s."
+msgstr "%1$d πεδία σύμβασης δεδομένων, %2$d με τιμή. Ανάγνωση: %3$s."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: dimension, 2: fields, 3: with a value
+#: inc/m360.php:529
+#, php-format
+msgid "%1$s: %2$d fields, %3$d with a value"
+msgstr "%1$s: %2$d πεδία, %3$d με τιμή"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: dimension, 2: fields, 3: with a value
+#: inc/m360.php:530
+msgid "Field"
+msgstr "Πεδίο"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: dimension, 2: fields, 3: with a value
+#: inc/m360.php:530
+msgid "Value, or why there is none"
+msgstr "Τιμή ή αιτία απουσίας της"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: dimension, 2: fields, 3: with a value
+#: inc/m360.php:530
+msgid "Source"
+msgstr "Πηγή"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: dimension, 2: fields, 3: with a value
+#: inc/m360.php:530
+msgid "Tier"
+msgstr "Επίπεδο"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: dimension, 2: fields, 3: with a value
+#: inc/m360.php:530
+msgid "Shown in"
+msgstr "Εμφανίζεται σε"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:540
+msgid "Marketplace listing facts (seller-entered, unverified, never shown to buyers)"
+msgstr "Στοιχεία καταχώρισης στην πλατφόρμα πωλήσεων (εισαγωγή από πωλητή, μη επαληθευμένα, δεν εμφανίζονται ποτέ στους αγοραστές)"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/m360.php:543
+msgid "Visible only to signed-in staff who can edit products. Buyers and search engines never receive this panel."
+msgstr "Ορατό μόνο σε συνδεδεμένα μέλη του προσωπικού με δικαίωμα επεξεργασίας προϊόντων. Οι αγοραστές και οι μηχανές αναζήτησης δεν λαμβάνουν ποτέ αυτό το πλαίσιο."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:104
+msgid "Delivery terms"
+msgstr "Όροι παράδοσης"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:389
+msgid "e.g. speed, voltage, size"
+msgstr "π.χ. ταχύτητα, τάση, μέγεθος"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:391
+msgid "Technical details"
+msgstr "Τεχνικά στοιχεία"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:392
+msgid "Additional information"
+msgstr "Πρόσθετες πληροφορίες"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:463 woocommerce/content-single-product.php:128
+msgid "From the manufacturer"
+msgstr "Από τον κατασκευαστή"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: brand
+#: inc/pdp-v2.php:466
+#, php-format
+msgid "In %s’s words, from its product data, with its own images. Claims with conditions attached, and any not supported by the specification table, are omitted."
+msgstr "Με τη διατύπωση της %s, από τα δεδομένα προϊόντος και με τις δικές της εικόνες. Παραλείπονται ισχυρισμοί που υπόκεινται σε προϋποθέσεις ή δεν υποστηρίζονται από τον πίνακα προδιαγραφών."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:488 inc/pdp-v2.php:508
+msgctxt "video title"
+msgid "Product video"
+msgstr "Βίντεο προϊόντος"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: video title
+#: inc/pdp-v2.php:494 inc/pdp-v2.php:497 inc/pdp-v2.php:510
+#, php-format
+msgid "Play video: %s"
+msgstr "Αναπαραγωγή βίντεο: %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:518
+msgid "Product video"
+msgid_plural "Product videos"
+msgstr[0] "Βίντεο προϊόντος"
+msgstr[1] "Βίντεο προϊόντος"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:520
+msgid "From the manufacturer’s own YouTube channel. Nothing loads from YouTube until you press play."
+msgstr "Από το κανάλι του ίδιου του κατασκευαστή στο YouTube. Δεν φορτώνεται τίποτα από το YouTube μέχρι να πατήσετε αναπαραγωγή."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:520
+msgid "Played from the manufacturer’s own file, only when you press play."
+msgstr "Αναπαραγωγή από το αρχείο του ίδιου του κατασκευαστή, μόνο όταν πατήσετε αναπαραγωγή."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:536
+msgid "Sign in or open a trade account to order online."
+msgstr "Συνδεθείτε ή ανοίξτε εμπορικό λογαριασμό για online παραγγελίες."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:537
+msgid "Create an account"
+msgstr "Δημιουργία λογαριασμού"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:609
+msgid "Recently viewed"
+msgstr "Πρόσφατες προβολές"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: part number
+#: inc/pdp-v2.php:61
+#, php-format
+msgid "%s is not sold on this site"
+msgstr "Το %s δεν πωλείται σε αυτόν τον ιστότοπο"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:610
+msgid "Kept in this browser only, for 30 days."
+msgstr "Αποθηκεύεται μόνο σε αυτό το πρόγραμμα περιήγησης, για 30 ημέρες."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:610
+msgid "Clear this list"
+msgstr "Εκκαθάριση λίστας"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:67
+msgid "Versions"
+msgstr "Εκδόσεις"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: part number
+#: inc/pdp-v2.php:69
+#, php-format
+msgid "This item (%s)"
+msgstr "Αυτό το είδος (%s)"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: part number
+#: inc/pdp-v2.php:69
+msgid "This item"
+msgstr "Αυτό το είδος"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: part number
+#: inc/pdp-v2.php:70
+msgid "Versions with a link are sold here. Check the part number before you order."
+msgstr "Οι εκδόσεις με σύνδεσμο πωλούνται εδώ. Ελέγξτε τον κωδικό είδους πριν παραγγείλετε."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/pdp-v2.php:99
+msgid "Sold by"
+msgstr "Πωλείται από"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/product.php:406
+msgid "Buy this product"
+msgstr "Αγορά αυτού του προϊόντος"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/product.php:411
+msgid "Free delivery: the price includes delivery."
+msgstr "Δωρεάν παράδοση: η τιμή περιλαμβάνει την παράδοση."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/product.php:434 inc/product.php:439
+msgid "Create a trade account"
+msgstr "Δημιουργία εμπορικού λογαριασμού"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/product.php:438 inc/product.php:503
+msgid "Sign in to buy"
+msgstr "Σύνδεση για αγορά"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/product.php:446
+msgid "Ask for a quote and we reply with trade pricing, availability and lead time."
+msgstr "Ζητήστε προσφορά και θα απαντήσουμε με εμπορικές τιμές, διαθεσιμότητα και χρόνο παράδοσης."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: EAN or SKU
+#: inc/product.php:466
+#, php-format
+msgid "Product reference: %s"
+msgstr "Κωδικός αναφοράς προϊόντος: %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/product.php:501
+msgid "Buy now"
+msgstr "Αγορά τώρα"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/results-v2.php:128 inc/results-v2.php:184
+msgid "All products"
+msgstr "Όλα τα προϊόντα"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: search words
+#: inc/results-v2.php:91
+#, php-format
+msgid "“%s”"
+msgstr "«%s»"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/search-ai.php:610
+msgid "See all results for"
+msgstr "Δείτε όλα τα αποτελέσματα για"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/search-ai.php:611
+msgid "No match yet. Press Enter to search every product."
+msgstr "Δεν βρέθηκε ακόμη αντιστοιχία. Πατήστε Enter για αναζήτηση σε όλα τα προϊόντα."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/seo.php:328
+msgid "Ask about this product"
+msgstr "Ρωτήστε για αυτό το προϊόν"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:100
+msgid "Two or three sentences on what you sell, who you sell to and why they can rely on you."
+msgstr "Δύο ή τρεις προτάσεις για το τι πουλάτε, σε ποιους απευθύνεστε και γιατί μπορούν να σας εμπιστευτούν."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:102
+msgid "Browse the catalogue"
+msgstr "Περιήγηση στον κατάλογο"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:113
+msgid "Numbered steps"
+msgstr "Αριθμημένα βήματα"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:114
+msgid "Three numbered cards, for \"how it works\" pages."
+msgstr "Τρεις αριθμημένες κάρτες για σελίδες «Πώς λειτουργεί»."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:117
+msgid "Find the right product"
+msgstr "Βρείτε το κατάλληλο προϊόν"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:117
+msgid "Search by department, brand or model."
+msgstr "Αναζητήστε ανά κατηγορία, επωνυμία ή μοντέλο."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:118
+msgid "Ask or order"
+msgstr "Ρωτήστε ή παραγγείλετε"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:118
+msgid "Buy online, or send us the items and quantities for a quote."
+msgstr "Αγοράστε online ή στείλτε μας τα είδη και τις ποσότητες για προσφορά."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:119
+msgid "Delivered to you"
+msgstr "Παράδοση σε εσάς"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:119
+msgid "We confirm delivery and send tracking as soon as it ships."
+msgstr "Επιβεβαιώνουμε την παράδοση και στέλνουμε στοιχεία παρακολούθησης μόλις αποσταλεί η παραγγελία."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:123
+msgid "Call-to-action panel"
+msgstr "Πλαίσιο προτροπής για ενέργεια"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:126
+msgid "Talk to our team"
+msgstr "Μιλήστε με την ομάδα μας"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:127
+msgid "Have a specific product or project in mind? Send us the details and a person will reply."
+msgstr "Έχετε κάποιο συγκεκριμένο προϊόν ή έργο υπόψη; Στείλτε μας τις λεπτομέρειες και θα σας απαντήσει ένας συνεργάτης μας."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:162
+msgid "theme2exsel works best with its companion plugin, theme2exsel Core."
+msgstr "Το theme2exsel λειτουργεί καλύτερα με το συνοδευτικό πρόσθετο theme2exsel Core."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:163
+msgid "It adds the setup wizard, demo content, invoices, cookie consent, trade enquiries and search features."
+msgstr "Προσθέτει οδηγό ρύθμισης, δοκιμαστικό περιεχόμενο, τιμολόγια, συγκατάθεση για cookie, εμπορικά αιτήματα και λειτουργίες αναζήτησης."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:164
+msgid "Activate theme2exsel Core"
+msgstr "Ενεργοποίηση του theme2exsel Core"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:164
+msgid "Install and activate theme2exsel Core"
+msgstr "Εγκατάσταση και ενεργοποίηση του theme2exsel Core"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:165
+msgid "Dismiss"
+msgstr "Κλείσιμο"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:172
+msgid "You are not allowed to install plugins."
+msgstr "Δεν έχετε άδεια εγκατάστασης πρόσθετων."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:185
+msgid "The plugin package is missing from the theme. Upload theme2exsel-core.zip from Plugins → Add New."
+msgstr "Το πακέτο του πρόσθετου λείπει από το θέμα. Μεταφορτώστε το theme2exsel-core.zip από το Πρόσθετα → Προσθήκη νέου."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:191
+msgid "The plugin could not be installed. Upload theme2exsel-core.zip from Plugins → Add New."
+msgstr "Δεν ήταν δυνατή η εγκατάσταση του πρόσθετου. Μεταφορτώστε το theme2exsel-core.zip από το Πρόσθετα → Προσθήκη νέου."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:211
+msgid "Legal page"
+msgstr "Νομικές πληροφορίες"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:212
+msgid "Centred page"
+msgstr "Κεντραρισμένη σελίδα"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:94
+msgid "Page hero"
+msgstr "Κεντρική ενότητα σελίδας"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:95
+msgid "An eyebrow line, a large heading, an introduction and two buttons."
+msgstr "Ένας υπέρτιτλος, μια μεγάλη επικεφαλίδα, μια εισαγωγή και δύο κουμπιά."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/setup.php:99
+msgid "A short promise to your customers"
+msgstr "Μια σύντομη υπόσχεση προς τους πελάτες σας"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/template-tags.php:211
+msgid "Delivers across the whole"
+msgstr "Παράδοση σε ολόκληρη την περιοχή"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: product name
+#: inc/template-tags.php:498
+#, php-format
+msgid "%s: image not available yet"
+msgstr "%s: η εικόνα δεν είναι ακόμη διαθέσιμη"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: product name
+#: inc/template-tags.php:498 inc/template-tags.php:499
+msgid "Image not available yet"
+msgstr "Η εικόνα δεν είναι ακόμη διαθέσιμη"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: inc/template-tags.php:891
+msgid "All brands"
+msgstr "Όλες οι επωνυμίες"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: number of brands
+#: page-brands.php:41
+#, php-format
+msgid "%1$s brands supplied to trade. %2$s. Open a brand to see its products by department."
+msgstr "%1$s επωνυμίες για επαγγελματίες. %2$s. Ανοίξτε μια επωνυμία για να δείτε τα προϊόντα της ανά κατηγορία."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: page-brands.php:46
+msgid "Brands with the most products"
+msgstr "Επωνυμίες με τα περισσότερα προϊόντα"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: products
+#: page-brands.php:52
+#, php-format
+msgid "%s product"
+msgid_plural "%s products"
+msgstr[0] "%s προϊόν"
+msgstr[1] "%s προϊόντα"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: page-brands.php:59
+msgid "Brands by letter"
+msgstr "Επωνυμίες ανά γράμμα"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: page-cart.php:17
+msgid "Review the items in your basket."
+msgstr "Ελέγξτε τα είδη στο καλάθι σας."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: page-checkout.php:20
+msgid "Your details, delivery and payment on one page. Prices excl. VAT; VAT shown separately at checkout, and delivery availability and the final total are shown below."
+msgstr "Τα στοιχεία σας, η παράδοση και η πληρωμή σε μία σελίδα. Τιμές χωρίς ΦΠΑ· ο ΦΠΑ εμφανίζεται χωριστά κατά την ολοκλήρωση παραγγελίας, ενώ η διαθεσιμότητα παράδοσης και το τελικό σύνολο εμφανίζονται παρακάτω."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: page-checkout.php:23
+msgid "Your details, delivery and payment on one page. Sales tax calculated at checkout, and delivery availability and the final total are shown below."
+msgstr "Τα στοιχεία σας, η παράδοση και η πληρωμή σε μία σελίδα. Ο φόρος πωλήσεων υπολογίζεται κατά την ολοκλήρωση παραγγελίας, ενώ η διαθεσιμότητα παράδοσης και το τελικό σύνολο εμφανίζονται παρακάτω."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: page-checkout.php:26
+msgid "Your details, delivery and payment on one page. Total prices shown, and delivery availability and the final total are shown below."
+msgstr "Τα στοιχεία σας, η παράδοση και η πληρωμή σε μία σελίδα. Εμφανίζονται συνολικές τιμές, ενώ η διαθεσιμότητα παράδοσης και το τελικό σύνολο εμφανίζονται παρακάτω."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: page-checkout.php:29
+msgid "Your details, delivery and payment on one page. Review delivery availability and the final total below."
+msgstr "Τα στοιχεία σας, η παράδοση και η πληρωμή σε μία σελίδα. Ελέγξτε παρακάτω τη διαθεσιμότητα παράδοσης και το τελικό σύνολο."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: date the page was last changed
+#: page.php:38
+#, php-format
+msgid "Last updated %s"
+msgstr "Τελευταία ενημέρωση %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:100 template-parts/results-v2.php:94
+msgid "Last 90 days"
+msgstr "Τελευταίες 90 ημέρες"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:102 template-parts/results-v2.php:96
+msgid "Stock"
+msgstr "Απόθεμα"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:104 template-parts/results-v2.php:98
+msgid "100 or more available"
+msgstr "100 ή περισσότερα διαθέσιμα"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:105 template-parts/results-v2.php:99
+msgid "Apply filters"
+msgstr "Εφαρμογή φίλτρων"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:106 template-parts/results-v2.php:100
+msgid "Clear all filters"
+msgstr "Εκκαθάριση όλων των φίλτρων"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: linked departments
+#: template-parts/category-v2.php:120
+#, php-format
+msgid "Browse our range of %s"
+msgstr "Περιηγηθείτε στη γκάμα μας: %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: brands
+#: template-parts/category-v2.php:123
+#, php-format
+msgid ", from %s and more."
+msgstr ", από %s και άλλες επωνυμίες."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: product count
+#: template-parts/category-v2.php:130 template-parts/results-v2.php:36
+#, php-format
+msgid "%1$s products, supplied to trade with pricing on enquiry. %2$s."
+msgstr "%1$s προϊόντα για επαγγελματίες, με τιμή κατόπιν αιτήματος. %2$s."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: department, lower case
+#: template-parts/category-v2.php:143
+#, php-format
+msgid "Kit out your business with %s"
+msgstr "Εξοπλίστε την επιχείρησή σας με %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: brand
+#: template-parts/category-v2.php:145
+#, php-format
+msgid "%s, supplied to trade"
+msgstr "%s, για επαγγελματίες"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:157
+msgid "Featured categories"
+msgstr "Επιλεγμένες κατηγορίες"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: brand, 2: department
+#: template-parts/category-v2.php:174
+#, php-format
+msgid "%1$s %2$s, supplied to trade. %3$s."
+msgstr "%1$s %2$s, για επαγγελματίες. %3$s."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:196 template-parts/results-v2.php:119
+msgid "See more results"
+msgstr "Δείτε περισσότερα αποτελέσματα"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: department or brand, 2: site
+#: template-parts/category-v2.php:203
+#, php-format
+msgid "%1$s at %2$s"
+msgstr "%1$s στο %2$s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: department or brand, 2: product count
+#: template-parts/category-v2.php:207
+#, php-format
+msgid "Our %1$s range lists %2$s products for trade buyers. Each product shows its online price where one exists, otherwise Price on enquiry. Add products to a quote list and we reply with trade pricing, availability and lead time; where the store sets a minimum order it is shown on each product. %3$s, with delivery priced at checkout or in your quote."
+msgstr "Η γκάμα %1$s περιλαμβάνει %2$s προϊόντα για επαγγελματίες αγοραστές. Κάθε προϊόν εμφανίζει την online τιμή του, εφόσον υπάρχει, διαφορετικά την ένδειξη Τιμή κατόπιν αιτήματος. Προσθέστε προϊόντα σε μια λίστα προσφορών και θα απαντήσουμε με εμπορικές τιμές, διαθεσιμότητα και χρόνο παράδοσης· όπου το κατάστημα ορίζει ελάχιστη παραγγελία, αυτή εμφανίζεται σε κάθε προϊόν. %3$s, με το κόστος παράδοσης να υπολογίζεται κατά την ολοκλήρωση παραγγελίας ή στην προσφορά σας."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: department or brand, 2: product count
+#: template-parts/category-v2.php:209
+msgid "Browse every product"
+msgstr "Περιήγηση σε όλα τα προϊόντα"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:26 template-parts/results-v2.php:25
+msgid "Newest arrivals"
+msgstr "Νεότερες αφίξεις"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:27 template-parts/results-v2.php:26
+msgid "Name A to Z"
+msgstr "Όνομα Α έως Ω"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:31 template-parts/results-v2.php:40
+msgid "Show results"
+msgstr "Εμφάνιση αποτελεσμάτων"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:33
+msgid "Departments for this brand"
+msgstr "Κατηγορίες για αυτή την επωνυμία"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:42 template-parts/category-v2.php:110 template-parts/results-v2.php:44 template-parts/results-v2.php:104
+msgid "Filters"
+msgstr "Φίλτρα"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:43 template-parts/results-v2.php:45
+msgid "Trade services"
+msgstr "Υπηρεσίες για επαγγελματίες"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:46
+msgid "Discover"
+msgstr "Ανακαλύψτε"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:64 template-parts/results-v2.php:60
+msgid "Ready to order"
+msgstr "Διαθέσιμο για παραγγελία"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:65 template-parts/results-v2.php:61
+msgid "Online price available"
+msgstr "Διαθέσιμη online τιμή"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:68 template-parts/results-v2.php:64
+msgid "Netherlands"
+msgstr "Κάτω Χώρες"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:69 template-parts/results-v2.php:65
+msgid "delivery is priced at checkout or with your quote."
+msgstr "το κόστος παράδοσης υπολογίζεται κατά την ολοκλήρωση παραγγελίας ή στην προσφορά σας."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:86 template-parts/results-v2.php:83
+msgid "Price"
+msgstr "Τιμή"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:89 template-parts/results-v2.php:85
+msgid "Minimum price"
+msgstr "Ελάχιστη τιμή"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:90 template-parts/results-v2.php:86
+msgid "Maximum price"
+msgstr "Μέγιστη τιμή"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:93
+msgid "to filter by trade price."
+msgstr "για φιλτράρισμα βάσει εμπορικής τιμής."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:95 template-parts/results-v2.php:89
+msgid "Condition"
+msgstr "Κατάσταση"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:96 template-parts/results-v2.php:90
+msgid "New"
+msgstr "Καινούργιο"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:98 template-parts/results-v2.php:92
+msgid "New arrivals"
+msgstr "Νέες αφίξεις"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/category-v2.php:99 template-parts/results-v2.php:93
+msgid "Last 30 days"
+msgstr "Τελευταίες 30 ημέρες"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: template-parts/results-v2.php:24
+msgid "Best match"
+msgstr "Καλύτερη αντιστοιχία"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: search words
+#: template-parts/results-v2.php:30
+#, php-format
+msgid "Results for %s"
+msgstr "Αποτελέσματα για %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: 1: number of products, 2: search words
+#: template-parts/results-v2.php:32
+#, php-format
+msgid "%1$s product matches %2$s. Narrow them with the filters, or ask us for anything you cannot find."
+msgid_plural "%1$s products match %2$s. Narrow them with the filters, or ask us for anything you cannot find."
+msgstr[0] "%1$s προϊόν αντιστοιχεί στο %2$s. Περιορίστε τα αποτελέσματα με τα φίλτρα ή επικοινωνήστε μαζί μας για ό,τι δεν μπορείτε να βρείτε."
+msgstr[1] "%1$s προϊόντα αντιστοιχούν στο %2$s. Περιορίστε τα αποτελέσματα με τα φίλτρα ή επικοινωνήστε μαζί μας για ό,τι δεν μπορείτε να βρείτε."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:104
+msgid "Product answers restate the manufacturer’s specification; trade answers restate our published terms. We do not publish other customers’ questions or answers."
+msgstr "Οι απαντήσεις για προϊόντα επαναλαμβάνουν τις προδιαγραφές του κατασκευαστή· οι εμπορικές απαντήσεις επαναλαμβάνουν τους δημοσιευμένους όρους μας. Δεν δημοσιεύουμε ερωτήσεις ή απαντήσεις άλλων πελατών."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:117
+msgid "From the same category on this site. Compare the specifications before you order."
+msgstr "Από την ίδια κατηγορία σε αυτόν τον ιστότοπο. Συγκρίνετε τις προδιαγραφές πριν παραγγείλετε."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:119
+#, php-format
+msgid "More from %s"
+msgstr "Περισσότερα από %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:127
+msgid "Details"
+msgstr "Λεπτομέρειες"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:129
+msgid "Videos"
+msgstr "Βίντεο"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:131
+msgid "Warranty and returns"
+msgstr "Εγγύηση και επιστροφές"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:152
+msgid "Product videos"
+msgstr "Βίντεο προϊόντων"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: video title
+#: woocommerce/content-single-product.php:154
+#, php-format
+msgid "Video: %s"
+msgstr "Βίντεο: %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#. translators: %s: brand
+#: woocommerce/content-single-product.php:162
+#, php-format
+msgid "Brand: %s · more from %s"
+msgstr "Επωνυμία: %s · περισσότερα από %s"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:188
+msgid "See more product details"
+msgstr "Δείτε περισσότερες λεπτομέρειες προϊόντος"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:213
+msgid "Customers who ordered this also ordered"
+msgstr "Πελάτες που παρήγγειλαν αυτό παρήγγειλαν επίσης"
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:213
+msgid "From our own orders: shown once at least five different customers have ordered both products."
+msgstr "Από τις δικές μας παραγγελίες: εμφανίζεται αφού τουλάχιστον πέντε διαφορετικοί πελάτες έχουν παραγγείλει και τα δύο προϊόντα."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:231
+msgid "Prices are shown to signed-in business customers."
+msgstr "Οι τιμές εμφανίζονται σε συνδεδεμένους επαγγελματίες πελάτες."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:77
+msgid "Manufacturer documents, opened here and loaded only when you open them."
+msgstr "Έγγραφα κατασκευαστή που ανοίγουν εδώ και φορτώνονται μόνο όταν τα ανοίξετε."
+
+# origin: agent:codex/machine_draft/native_review_pending/2026-12-08
+#: woocommerce/content-single-product.php:84
+msgid "Package contents for this part number."
+msgstr "Περιεχόμενα συσκευασίας για αυτόν τον κωδικό είδους."

@@ -1,0 +1,56 @@
+name: php-qa
+
+# Offline PHP contract tests for the Envision store plugins and theme (no WordPress, no network, no orders).
+# Added 2026-12-03 after test_trade_api_access.php and test_vies_bridge.php sat red outside CI for weeks.
+on:
+  pull_request:
+    paths:
+      - "qa/**"
+      - "roadmap/phase2/amazon_own/**"
+      - "security/**"
+      - ".github/workflows/php-qa.yml"
+  push:
+    branches: [main]
+    paths:
+      - "qa/**"
+      - "roadmap/phase2/amazon_own/**"
+      - "security/**"
+      - ".github/workflows/php-qa.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  php-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            qa
+            roadmap/phase2/amazon_own
+            security
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install offline widget test dependency
+        run: npm install --prefix /tmp/widget-qa --no-package-lock --no-save --ignore-scripts jsdom@26.1.0
+      - name: Run assistant widget contracts
+        env:
+          T2X_JSDOM: /tmp/widget-qa/node_modules/jsdom
+        run: node qa/envision-connect/test_assistant_widget.js
+      - name: PHP and mbstring present
+        run: |
+          php -v | head -1
+          php -m | grep -qx mbstring || { sudo apt-get update -qq && sudo apt-get install -y -qq php-cli php-mbstring; }
+          php -m | grep -x mbstring
+      - name: Run the offline PHP contract suites (qa test_*.php, plugin tests, exsel-shield, exsel-consent; the *_harness.php files are WordPress live-QA fixtures, not tests)
+        run: |
+          fail=0; n=0
+          for f in qa/envision-connect/test_*.php qa/envisionconnect-shop/test_*.php qa/theme2exsel/test_*.php roadmap/phase2/amazon_own/envision-connect/tests/*_test.php security/exsel-shield/tests/hook_dispatch_test.php security/exsel-shield/tests/run_tests.php security/exsel-consent/tests/run_tests.php; do
+            n=$((n+1))
+            if php "$f" </dev/null >/tmp/out.txt 2>&1; then echo "ok   $f"; else echo "FAIL $f"; tail -3 /tmp/out.txt; fail=1; fi
+          done
+          echo "ran $n files"
+          exit $fail

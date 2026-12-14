@@ -1,0 +1,611 @@
+{
+ "ean": "0196337379985",
+ "asin": "B0CFG1PB4P",
+ "images": [
+  {
+   "orig_w": 3300,
+   "orig_h": 2805,
+   "orig_bytes": 2831454,
+   "thumb": "img-01-thumb.webp",
+   "thumb_bytes": 442,
+   "variants": {
+    "1600": {
+     "w": 1600,
+     "h": 1360,
+     "webp": "img-01-1600.webp",
+     "jpg": "img-01-1600.jpg",
+     "webp_bytes": 19092,
+     "jpg_bytes": 86261
+    },
+    "800": {
+     "w": 800,
+     "h": 680,
+     "webp": "img-01-800.webp",
+     "jpg": "img-01-800.jpg",
+     "webp_bytes": 6348,
+     "jpg_bytes": 22302
+    },
+    "400": {
+     "w": 400,
+     "h": 340,
+     "webp": "img-01-400.webp",
+     "jpg": "img-01-400.jpg",
+     "webp_bytes": 2416,
+     "jpg_bytes": 7900
+    }
+   },
+   "i": 1,
+   "hash": "2803679052c6f997c3917621fe90593b0f006295",
+   "source": "drive (DriveFS: 05_Media/B0CFG1PB4P (2))",
+   "icecat_url": "https://images.icecat.biz/img/gallery/2803679052c6f997c3917621fe90593b0f006295.jpg",
+   "drive_id": "1Bza0kjzLoMxIW8puX_RHdW-iyfvSuZjr"
+  },
+  {
+   "orig_w": 2000,
+   "orig_h": 2000,
+   "orig_bytes": 847949,
+   "thumb": "img-02-thumb.webp",
+   "thumb_bytes": 930,
+   "variants": {
+    "1600": {
+     "w": 1600,
+     "h": 1600,
+     "webp": "img-02-1600.webp",
+     "jpg": "img-02-1600.jpg",
+     "webp_bytes": 37176,
+     "jpg_bytes": 109893
+    },
+    "800": {
+     "w": 800,
+     "h": 800,
+     "webp": "img-02-800.webp",
+     "jpg": "img-02-800.jpg",
+     "webp_bytes": 14490,
+     "jpg_bytes": 33098
+    },
+    "400": {
+     "w": 400,
+     "h": 400,
+     "webp": "img-02-400.webp",
+     "jpg": "img-02-400.jpg",
+     "webp_bytes": 5740,
+     "jpg_bytes": 11668
+    }
+   },
+   "i": 2,
+   "hash": "93efe9571bbce64063f05041d5742a0f6cbb90c4",
+   "source": "icecat-cdn (Referer-gated; Drive copy hash-verified)",
+   "icecat_url": "https://images.icecat.biz/img/gallery/93efe9571bbce64063f05041d5742a0f6cbb90c4.jpg",
+   "drive_id": "1ZE00ik73JPYkoK4Mw4rpp9W6jj3VlI-J"
+  },
+  {
+   "orig_w": 3300,
+   "orig_h": 2805,
+   "orig_bytes": 2422694,
+   "thumb": "img-03-thumb.webp",
+   "thumb_bytes": 790,
+   "variants": {
+    "1600": {
+     "w": 1600,
+     "h": 1360,
+     "webp": "img-03-1600.webp",
+     "jpg": "img-03-1600.jpg",
+     "webp_bytes": 31786,
+     "jpg_bytes": 85277
+    },
+    "800": {
+     "w": 800,
+     "h": 680,
+     "webp": "img-03-800.webp",
+     "jpg": "img-03-800.jpg",
+     "webp_bytes": 11654,
+     "jpg_bytes": 25384
+    },
+    "400": {
+     "w": 400,
+     "h": 340,
+     "webp": "img-03-400.webp",
+     "jpg": "img-03-400.jpg",
+     "webp_bytes": 4554,
+     "jpg_bytes": 9494
+    }
+   },
+   "i": 3,
+   "hash": "c46cd5b249a47adc937b4e44f182fa61309b89e8",
+   "source": "icecat-cdn (Referer-gated; Drive copy hash-verified)",
+   "icecat_url": "https://images.icecat.biz/img/gallery/c46cd5b249a47adc937b4e44f182fa61309b89e8.jpg",
+   "drive_id": "1AVn9mPzgWNGBe6EcjPIvpu9bv9ns22tV"
+  },
+  {
+   "orig_w": 2000,
+   "orig_h": 2000,
+   "orig_bytes": 732679,
+   "thumb": "img-04-thumb.webp",
+   "thumb_bytes": 2130,
+   "variants": {
+    "1600": {
+     "w": 1600,
+     "h": 1600,
+     "webp": "img-04-1600.webp",
+     "jpg": "img-04-1600.jpg",
+     "webp_bytes": 89028,
+     "jpg_bytes": 173372
+    },
+    "800": {
+     "w": 800,
+     "h": 800,
+     "webp": "img-04-800.webp",
+     "jpg": "img-04-800.jpg",
+     "webp_bytes": 39802,
+     "jpg_bytes": 67298
+    },
+    "400": {
+     "w": 400,
+     "h": 400,
+     "webp": "img-04-400.webp",
+     "jpg": "img-04-400.jpg",
+     "webp_bytes": 16200,
+     "jpg_bytes": 25050
+    }
+   },
+   "i": 4,
+   "hash": "42899d86d5011c7f72480d3c1381df65cc0adc16",
+   "source": "icecat-cdn (Referer-gated; Drive copy hash-verified)",
+   "icecat_url": "https://images.icecat.biz/img/gallery/42899d86d5011c7f72480d3c1381df65cc0adc16.jpg",
+   "drive_id": "1s9fswC3bW-WrwLTugzvlNuuj-FpoJTWW"
+  },
+  {
+   "orig_w": 2000,
+   "orig_h": 2000,
+   "orig_bytes": 503668,
+   "thumb": "img-05-thumb.webp",
+   "thumb_bytes": 1698,
+   "variants": {
+    "1600": {
+     "w": 1600,
+     "h": 1600,
+     "webp": "img-05-1600.webp",
+     "jpg": "img-05-1600.jpg",
+     "webp_bytes": 54420,
+     "jpg_bytes": 125117
+    },
+    "800": {
+     "w": 800,
+     "h": 800,
+     "webp": "img-05-800.webp",
+     "jpg": "img-05-800.jpg",
+     "webp_bytes": 24656,
+     "jpg_bytes": 49440
+    },
+    "400": {
+     "w": 400,
+     "h": 400,
+     "webp": "img-05-400.webp",
+     "jpg": "img-05-400.jpg",
+     "webp_bytes": 10766,
+     "jpg_bytes": 19389
+    }
+   },
+   "i": 5,
+   "hash": "8c0f098cba91767db86615c68d68e4c189a8b4bf",
+   "source": "icecat-cdn (Referer-gated; Drive copy hash-verified)",
+   "icecat_url": "https://images.icecat.biz/img/gallery/8c0f098cba91767db86615c68d68e4c189a8b4bf.jpg",
+   "drive_id": "18DFqsiZqX154ryG30a-HHOU4ei9_ahMr"
+  },
+  {
+   "orig_w": 2000,
+   "orig_h": 2000,
+   "orig_bytes": 1409035,
+   "thumb": "img-06-thumb.webp",
+   "thumb_bytes": 1490,
+   "variants": {
+    "1600": {
+     "w": 1600,
+     "h": 1600,
+     "webp": "img-06-1600.webp",
+     "jpg": "img-06-1600.jpg",
+     "webp_bytes": 78460,
+     "jpg_bytes": 198514
+    },
+    "800": {
+     "w": 800,
+     "h": 800,
+     "webp": "img-06-800.webp",
+     "jpg": "img-06-800.jpg",
+     "webp_bytes": 22416,
+     "jpg_bytes": 50904
+    },
+    "400": {
+     "w": 400,
+     "h": 400,
+     "webp": "img-06-400.webp",
+     "jpg": "img-06-400.jpg",
+     "webp_bytes": 9724,
+     "jpg_bytes": 17839
+    }
+   },
+   "i": 6,
+   "hash": "b43fc7cae0f43aa6b5f31f6b6cb1307fba30b1ac",
+   "source": "icecat-cdn (Referer-gated; Drive copy hash-verified)",
+   "icecat_url": "https://images.icecat.biz/img/gallery/b43fc7cae0f43aa6b5f31f6b6cb1307fba30b1ac.jpg",
+   "drive_id": "1mfhMKOI70Y2T6ptgR_nDbHQPZ6_7exB0"
+  },
+  {
+   "orig_w": 2000,
+   "orig_h": 2000,
+   "orig_bytes": 3099048,
+   "thumb": "img-07-thumb.webp",
+   "thumb_bytes": 2948,
+   "variants": {
+    "1600": {
+     "w": 1600,
+     "h": 1600,
+     "webp": "img-07-1600.webp",
+     "jpg": "img-07-1600.jpg",
+     "webp_bytes": 302240,
+     "jpg_bytes": 406529
+    },
+    "800": {
+     "w": 800,
+     "h": 800,
+     "webp": "img-07-800.webp",
+     "jpg": "img-07-800.jpg",
+     "webp_bytes": 52228,
+     "jpg_bytes": 95369
+    },
+    "400": {
+     "w": 400,
+     "h": 400,
+     "webp": "img-07-400.webp",
+     "jpg": "img-07-400.jpg",
+     "webp_bytes": 18072,
+     "jpg_bytes": 29479
+    }
+   },
+   "i": 7,
+   "hash": "d4a85760bb9ab283af32ef457f919bc08311f7c2",
+   "source": "icecat-cdn (Referer-gated; Drive copy hash-verified)",
+   "icecat_url": "https://images.icecat.biz/img/gallery/d4a85760bb9ab283af32ef457f919bc08311f7c2.jpg",
+   "drive_id": "1qyJPlOvAgO0EMf2-OkAE3ltJNI1slIjt"
+  },
+  {
+   "orig_w": 2000,
+   "orig_h": 2000,
+   "orig_bytes": 2173105,
+   "thumb": "img-08-thumb.webp",
+   "thumb_bytes": 4280,
+   "variants": {
+    "1600": {
+     "w": 1600,
+     "h": 1600,
+     "webp": "img-08-1600.webp",
+     "jpg": "img-08-1600.jpg",
+     "webp_bytes": 272734,
+     "jpg_bytes": 431760
+    },
+    "800": {
+     "w": 800,
+     "h": 800,
+     "webp": "img-08-800.webp",
+     "jpg": "img-08-800.jpg",
+     "webp_bytes": 103196,
+     "jpg_bytes": 142349
+    },
+    "400": {
+     "w": 400,
+     "h": 400,
+     "webp": "img-08-400.webp",
+     "jpg": "img-08-400.jpg",
+     "webp_bytes": 34314,
+     "jpg_bytes": 43364
+    }
+   },
+   "i": 8,
+   "hash": "78e272626c7875fd1aa9c9e42faadb21d751dac9",
+   "source": "icecat-cdn (Referer-gated; Drive copy hash-verified)",
+   "icecat_url": "https://images.icecat.biz/img/gallery/78e272626c7875fd1aa9c9e42faadb21d751dac9.jpg",
+   "drive_id": "1TInqy8f9RVrpR82MLado5LIymKrnjXMy"
+  },
+  {
+   "orig_w": 2000,
+   "orig_h": 2000,
+   "orig_bytes": 2401558,
+   "thumb": "img-09-thumb.webp",
+   "thumb_bytes": 3600,
+   "variants": {
+    "1600": {
+     "w": 1600,
+     "h": 1600,
+     "webp": "img-09-1600.webp",
+     "jpg": "img-09-1600.jpg",
+     "webp_bytes": 169466,
+     "jpg_bytes": 324719
+    },
+    "800": {
+     "w": 800,
+     "h": 800,
+     "webp": "img-09-800.webp",
+     "jpg": "img-09-800.jpg",
+     "webp_bytes": 57312,
+     "jpg_bytes": 98780
+    },
+    "400": {
+     "w": 400,
+     "h": 400,
+     "webp": "img-09-400.webp",
+     "jpg": "img-09-400.jpg",
+     "webp_bytes": 23126,
+     "jpg_bytes": 34379
+    }
+   },
+   "i": 9,
+   "hash": "fa567129430b9fafb07fec3eeb003d1ef0bb6659",
+   "source": "icecat-cdn (Referer-gated; Drive copy hash-verified)",
+   "icecat_url": "https://images.icecat.biz/img/gallery/fa567129430b9fafb07fec3eeb003d1ef0bb6659.jpg",
+   "drive_id": "1CTZNBQJ9wwHmVCxDqns6xApnA_2KrYBo"
+  },
+  {
+   "orig_w": 2000,
+   "orig_h": 2000,
+   "orig_bytes": 736957,
+   "thumb": "img-10-thumb.webp",
+   "thumb_bytes": 422,
+   "variants": {
+    "1600": {
+     "w": 1600,
+     "h": 1600,
+     "webp": "img-10-1600.webp",
+     "jpg": "img-10-1600.jpg",
+     "webp_bytes": 18886,
+     "jpg_bytes": 81432
+    },
+    "800": {
+     "w": 800,
+     "h": 800,
+     "webp": "img-10-800.webp",
+     "jpg": "img-10-800.jpg",
+     "webp_bytes": 6146,
+     "jpg_bytes": 20564
+    },
+    "400": {
+     "w": 400,
+     "h": 400,
+     "webp": "img-10-400.webp",
+     "jpg": "img-10-400.jpg",
+     "webp_bytes": 2296,
+     "jpg_bytes": 7448
+    }
+   },
+   "i": 10,
+   "hash": "2d86a66f24155e8904f18dde379c2dd36759077c",
+   "source": "icecat-cdn (Referer-gated; Drive copy hash-verified)",
+   "icecat_url": "https://images.icecat.biz/img/gallery/2d86a66f24155e8904f18dde379c2dd36759077c.jpg",
+   "drive_id": "1I4HAAtnyy3lN19zue8xPk4YYTaGww4hJ"
+  },
+  {
+   "orig_w": 3300,
+   "orig_h": 2805,
+   "orig_bytes": 4518966,
+   "thumb": "img-11-thumb.webp",
+   "thumb_bytes": 468,
+   "variants": {
+    "1600": {
+     "w": 1600,
+     "h": 1360,
+     "webp": "img-11-1600.webp",
+     "jpg": "img-11-1600.jpg",
+     "webp_bytes": 37996,
+     "jpg_bytes": 126690
+    },
+    "800": {
+     "w": 800,
+     "h": 680,
+     "webp": "img-11-800.webp",
+     "jpg": "img-11-800.jpg",
+     "webp_bytes": 8016,
+     "jpg_bytes": 25942
+    },
+    "400": {
+     "w": 400,
+     "h": 340,
+     "webp": "img-11-400.webp",
+     "jpg": "img-11-400.jpg",
+     "webp_bytes": 2920,
+     "jpg_bytes": 8793
+    }
+   },
+   "i": 11,
+   "hash": "c495796c682cc12840098772ca1b9431",
+   "source": "icecat-cdn (Referer-gated; Drive copy hash-verified)",
+   "icecat_url": "https://images.icecat.biz/img/gallery/c495796c682cc12840098772ca1b9431.jpg",
+   "drive_id": "1QfXUQpyp20JQ9XK3Ct5Fpsr4PBs1qKJf"
+  },
+  {
+   "orig_w": 830,
+   "orig_h": 830,
+   "orig_bytes": 104315,
+   "thumb": "img-12-thumb.webp",
+   "thumb_bytes": 490,
+   "variants": {
+    "800": {
+     "w": 800,
+     "h": 800,
+     "webp": "img-12-800.webp",
+     "jpg": "img-12-800.jpg",
+     "webp_bytes": 9024,
+     "jpg_bytes": 34019
+    },
+    "400": {
+     "w": 400,
+     "h": 400,
+     "webp": "img-12-400.webp",
+     "jpg": "img-12-400.jpg",
+     "webp_bytes": 3318,
+     "jpg_bytes": 10014
+    }
+   },
+   "i": 12,
+   "hash": "a33fd9928ad44acb70e53ead89b071c818e950b9",
+   "source": "icecat-cdn (Referer-gated; Drive copy hash-verified)",
+   "icecat_url": "https://images.icecat.biz/img/gallery/a33fd9928ad44acb70e53ead89b071c818e950b9.jpg",
+   "drive_id": "1YPAv_sBSI_W9IqCc5qeYjB5Mr_JgOQCE"
+  },
+  {
+   "orig_w": 3300,
+   "orig_h": 2805,
+   "orig_bytes": 3135453,
+   "thumb": "img-13-thumb.webp",
+   "thumb_bytes": 1098,
+   "variants": {
+    "1600": {
+     "w": 1600,
+     "h": 1360,
+     "webp": "img-13-1600.webp",
+     "jpg": "img-13-1600.jpg",
+     "webp_bytes": 58436,
+     "jpg_bytes": 119326
+    },
+    "800": {
+     "w": 800,
+     "h": 680,
+     "webp": "img-13-800.webp",
+     "jpg": "img-13-800.jpg",
+     "webp_bytes": 19292,
+     "jpg_bytes": 35489
+    },
+    "400": {
+     "w": 400,
+     "h": 340,
+     "webp": "img-13-400.webp",
+     "jpg": "img-13-400.jpg",
+     "webp_bytes": 6948,
+     "jpg_bytes": 12405
+    }
+   },
+   "i": 13,
+   "hash": "68e26b371c71020bc476dfa107049813d4667643",
+   "source": "icecat-cdn (Referer-gated; Drive copy hash-verified)",
+   "icecat_url": "https://images.icecat.biz/img/gallery/68e26b371c71020bc476dfa107049813d4667643.jpg",
+   "drive_id": "104sLf7jRRklWDy8uUMInj9e4u5d9XkAd"
+  },
+  {
+   "orig_w": 3300,
+   "orig_h": 2805,
+   "orig_bytes": 2362978,
+   "thumb": "img-14-thumb.webp",
+   "thumb_bytes": 428,
+   "variants": {
+    "1600": {
+     "w": 1600,
+     "h": 1360,
+     "webp": "img-14-1600.webp",
+     "jpg": "img-14-1600.jpg",
+     "webp_bytes": 15438,
+     "jpg_bytes": 65589
+    },
+    "800": {
+     "w": 800,
+     "h": 680,
+     "webp": "img-14-800.webp",
+     "jpg": "img-14-800.jpg",
+     "webp_bytes": 5248,
+     "jpg_bytes": 19124
+    },
+    "400": {
+     "w": 400,
+     "h": 340,
+     "webp": "img-14-400.webp",
+     "jpg": "img-14-400.jpg",
+     "webp_bytes": 2078,
+     "jpg_bytes": 7248
+    }
+   },
+   "i": 14,
+   "hash": "c3a257c8aa4ffc645ec62012d72173bdd9dc4ec3",
+   "source": "icecat-cdn (Referer-gated; Drive copy hash-verified)",
+   "icecat_url": "https://images.icecat.biz/img/gallery/c3a257c8aa4ffc645ec62012d72173bdd9dc4ec3.jpg",
+   "drive_id": "1TVvYJFVWLfSgSJ7gDeoi7xY6TZCy79Xg"
+  },
+  {
+   "orig_w": 3300,
+   "orig_h": 2805,
+   "orig_bytes": 2356389,
+   "thumb": "img-15-thumb.webp",
+   "thumb_bytes": 474,
+   "variants": {
+    "1600": {
+     "w": 1600,
+     "h": 1360,
+     "webp": "img-15-1600.webp",
+     "jpg": "img-15-1600.jpg",
+     "webp_bytes": 14480,
+     "jpg_bytes": 67786
+    },
+    "800": {
+     "w": 800,
+     "h": 680,
+     "webp": "img-15-800.webp",
+     "jpg": "img-15-800.jpg",
+     "webp_bytes": 5888,
+     "jpg_bytes": 19039
+    },
+    "400": {
+     "w": 400,
+     "h": 340,
+     "webp": "img-15-400.webp",
+     "jpg": "img-15-400.jpg",
+     "webp_bytes": 2332,
+     "jpg_bytes": 7249
+    }
+   },
+   "i": 15,
+   "hash": "ae3062761122389827762ba66bda13014a36447d",
+   "source": "icecat-cdn (Referer-gated; Drive copy hash-verified)",
+   "icecat_url": "https://images.icecat.biz/img/gallery/ae3062761122389827762ba66bda13014a36447d.jpg",
+   "drive_id": "1GsjaCRkE6sf3EZcHd_5VXOo-zSagSmR3"
+  },
+  {
+   "orig_w": 3300,
+   "orig_h": 2805,
+   "orig_bytes": 3272801,
+   "thumb": "img-16-thumb.webp",
+   "thumb_bytes": 376,
+   "variants": {
+    "1600": {
+     "w": 1600,
+     "h": 1360,
+     "webp": "img-16-1600.webp",
+     "jpg": "img-16-1600.jpg",
+     "webp_bytes": 19814,
+     "jpg_bytes": 96822
+    },
+    "800": {
+     "w": 800,
+     "h": 680,
+     "webp": "img-16-800.webp",
+     "jpg": "img-16-800.jpg",
+     "webp_bytes": 5004,
+     "jpg_bytes": 18985
+    },
+    "400": {
+     "w": 400,
+     "h": 340,
+     "webp": "img-16-400.webp",
+     "jpg": "img-16-400.jpg",
+     "webp_bytes": 2062,
+     "jpg_bytes": 6860
+    }
+   },
+   "i": 16,
+   "hash": "227c0ae846c853eed75a2af5bd439e3e8c36eb48",
+   "source": "icecat-cdn (Referer-gated; Drive copy hash-verified)",
+   "icecat_url": "https://images.icecat.biz/img/gallery/227c0ae846c853eed75a2af5bd439e3e8c36eb48.jpg",
+   "drive_id": "1JRjEcLIO3oFvAIldebU2H2FW436OPPPY"
+  }
+ ],
+ "sources": {
+  "drive": 1,
+  "cdn": 15,
+  "note": "Drive API get_media returned 403 (token scope is metadata-only); the hero came via the DriveFS mount, the rest via the CDN with a Referer. All 16 hashes match the Drive Index Ledger."
+ }
+}

@@ -1,0 +1,200 @@
+{
+  "task_id": "NL-LOC-M1-QA-20260925",
+  "generated_at_utc": "2026-09-25T13:27:58Z",
+  "authority": "Codex final QA",
+  "overall_verdict": "PASS_WITH_FIXES",
+  "constraints_observed": {
+    "code_fixed": false,
+    "git_mutated": false,
+    "credential_files_opened": false,
+    "paid_or_icecat_api_called": false,
+    "persistent_files_written": [
+      "research/localisation/qa/NL-LOC-M1-QA-20260925-verdict.md",
+      "research/localisation/qa/NL-LOC-M1-QA-20260925-verdict.json",
+      "research/localisation/qa/nl_loc_m1_qa_helper.py"
+    ]
+  },
+  "slices": {
+    "A_region_runtime_and_destination_contract": {
+      "verdict": "PASS_WITH_FIXES",
+      "criteria": {
+        "SYNTAX": "PASS_WITH_INFRA_LIMITATION",
+        "SEMANTIC": "PASS_WITH_FIXES",
+        "LOGIC": "PASS_WITH_FIXES",
+        "SECURITY": "PASS",
+        "BUSINESS_RELEVANCE": "PASS_WITH_FIXES"
+      }
+    },
+    "B_nl_NL_theme_string_pipeline": {
+      "verdict": "PASS_WITH_FIXES",
+      "criteria": {
+        "SYNTAX": "PASS_WITH_INFRA_LIMITATION",
+        "SEMANTIC": "PASS_WITH_FIXES",
+        "LOGIC": "PASS_WITH_FIXES",
+        "SECURITY": "PASS",
+        "BUSINESS_RELEVANCE": "PASS_WITH_FIXES"
+      }
+    }
+  },
+  "findings": [
+    {
+      "id": "A-HIGH-001",
+      "slice": "A",
+      "severity": "HIGH",
+      "criteria": ["SEMANTIC", "LOGIC", "BUSINESS_RELEVANCE"],
+      "finding": "The destination-commerce validator accepts an NL all_inclusive offer when presentation_rule_id is unrecognized, and accepts an incorrect presentation_effective_date for the known D3 rule.",
+      "evidence": [
+        "unknown_rule_wrong_NL_mode []",
+        "wrong_effective_date []",
+        "scripts/oneshot/check_destination_commerce_contract.py:201"
+      ],
+      "required_fix": "Allowlist the complete presentation rule tuple. For schema 1.0 require the exact D3 rule id, effective date and destination table; fail unknown rules."
+    },
+    {
+      "id": "B-HIGH-001",
+      "slice": "B",
+      "severity": "HIGH",
+      "criteria": ["SEMANTIC", "BUSINESS_RELEVANCE"],
+      "finding": "Add to quote list/Add to quote are translated as In offertelijst, which is not a verb-first CTA and contradicts founder D1 and the style guide; two help strings repeat it.",
+      "evidence": [
+        "scripts/localisation/locales/nl_NL/drafter_opus_nl_NL.jsonl",
+        "research/localisation/theme-strings/nl_NL.draft.po"
+      ],
+      "required_fix": "Use a natural verb-first CTA such as Zet op offertelijst, update dependent strings, rerun pipeline and native review."
+    },
+    {
+      "id": "A-MED-002",
+      "slice": "A",
+      "severity": "MEDIUM",
+      "criteria": ["LOGIC"],
+      "finding": "A non-identity FX timestamp after generated_at is accepted.",
+      "evidence": ["future_fx_timestamp []"],
+      "required_fix": "Reject future FX timestamps with an explicitly bounded clock-skew allowance and add tests."
+    },
+    {
+      "id": "B-MED-002",
+      "slice": "B",
+      "severity": "MEDIUM",
+      "criteria": ["LOGIC"],
+      "finding": "Cross-minute reruns change PO-Revision-Date and therefore the PO, check JSON, MO, PHP and receipt hashes.",
+      "evidence": [
+        "snapshot PO-Revision-Date 2026-09-25 13:21+0000",
+        "rerun PO-Revision-Date 2026-09-25 13:25+0000"
+      ],
+      "required_fix": "Use reproducible build metadata such as SOURCE_DATE_EPOCH or separate volatile receipt time from byte-stable deliverables."
+    },
+    {
+      "id": "B-MED-003",
+      "slice": "B",
+      "severity": "MEDIUM",
+      "criteria": ["SEMANTIC", "BUSINESS_RELEVANCE"],
+      "finding": "Eight further sampled Dutch entries need native edits: one legal clause loses the second finite verb, two VAT/display sentences are literal or awkward, and five admin labels use unnatural noun strings.",
+      "evidence": [
+        "sample index 71: missing repeated mailen verb before Reserveringsbevestiging",
+        "sample indices 311 and 313: awkward/literal VAT display wording",
+        "sample indices 93, 94, 95, 97, 108: Titel/Regel/Achtergrondkleur/Link tegel and Kop kolom"
+      ],
+      "required_fix": "Native-review and revise, then rerun all checks and compiled round trips."
+    }
+  ],
+  "followups": [
+    {
+      "id": "A-FOLLOWUP-003",
+      "status": "DOCUMENTED_NOT_LOST",
+      "detail": "Edge must keep cookie-bearing requests off shared no-cookie cache; IP suggestion requires an uncached channel."
+    },
+    {
+      "id": "A-FOLLOWUP-004",
+      "status": "OUT_OF_SCOPE_BEFORE_NL_LAUNCH",
+      "detail": "ff-amz-payment-presentation.php still reads removed bundle language and must move to URL locale before nl is reviewed_native."
+    }
+  ],
+  "theme_sample": {
+    "size": 60,
+    "strata": {
+      "plurals": 5,
+      "vat": 15,
+      "legal": 10,
+      "ctas": 12,
+      "placeholders": 13,
+      "fragments": 5
+    },
+    "entries_requiring_edit": 9,
+    "high": 1,
+    "medium": 8,
+    "classification_109": "ACCEPTED",
+    "owner_routing": "ACCEPTED"
+  },
+  "deviation_rulings": {
+    "plus_6_character_floor": "ACCEPTED",
+    "ask_a_person_length_waiver": "ACCEPTED_PENDING_STAGING_AND_NATIVE_REVIEW",
+    "sku_to_art_nr_override": "ACCEPTED",
+    "quote_list_override": "REJECTED"
+  },
+  "verification": [
+    {
+      "command": "C:/Python314/python.exe -m pytest tests/test_region_bootstrap_contract.py tests/test_region_bootstrap_behavior.py tests/test_destination_commerce_contract.py -q",
+      "exit_code": 1,
+      "result": "125 failed, 126 passed in 11.92s",
+      "classification": "HOST_BLOCKED_PHP_EXECUTION"
+    },
+    {
+      "command": "C:/Python314/python.exe -m pytest tests/test_region_bootstrap_contract.py tests/test_destination_commerce_contract.py -q",
+      "exit_code": 0,
+      "result": "113 passed in 0.59s"
+    },
+    {
+      "command": "C:/Python314/python.exe scripts/oneshot/check_region_contract_drift.py --shop-only",
+      "exit_code": 0,
+      "result": "REGION-CONTRACT SHOP-PARITY OK sha256=81f8d221e7d51e6ef315e845472719b48c17e6f429279a2f6db8ad590cb376d0 bytes=15695"
+    },
+    {
+      "command": "C:/Python314/python.exe scripts/oneshot/check_region_contract_drift.py",
+      "exit_code": 1,
+      "result": "REGION-CONTRACT DRIFT step=workspace-config shop_sha256=81f8d221e7d51e6e passport_sha256=778fa60876aa17b6",
+      "classification": "EXPECTED_PRE_EXISTING_CROSS_REPO_DRIFT"
+    },
+    {
+      "command": "C:/Python314/python.exe scripts/oneshot/check_destination_commerce_contract.py",
+      "exit_code": 0,
+      "result": "DESTINATION-COMMERCE-CONTRACT OK schema=1.0 cases=8 offers=15 invariants=13"
+    },
+    {
+      "command": "php -l roadmap/phase2/amazon_own/ff-amz-region.php",
+      "exit_code": 1,
+      "result": "Access is denied",
+      "classification": "HOST_BLOCKED_WINGET_PHP_EXECUTION",
+      "exsel_php_bin": "C:/Users/PC/AppData/Local/Microsoft/WinGet/Packages/PHP.PHP.8.3_Microsoft.Winget.Source_8wekyb3d8bbwe/php.exe"
+    },
+    {
+      "command": "C:/Python314/python.exe scripts/localisation/run_theme_strings.py --locale nl_NL --register je (twice, isolated copy)",
+      "exit_code": 0,
+      "result": "both PASS stages=7/7; entries=423 translated=423 failures=0 pofilter=on:0 mo_entries=423 php_messages=423"
+    },
+    {
+      "command": "C:/Python314/python.exe scripts/localisation/check_po.py --selftest",
+      "exit_code": 0,
+      "result": "cases=15 caught=15 missed=0 clean_control_failures=0"
+    },
+    {
+      "command": "C:/Python314/python.exe -m py_compile <all touched Python files>",
+      "exit_code": 0,
+      "result": "PY_COMPILE touched_py=14 exit=0"
+    },
+    {
+      "command": "C:/Python314/python.exe scripts/oneshot/validate_prompt_contract.py .control-room/cards/NL-LOC-M1-QA-20260925-codex-prompt.md",
+      "exit_code": 0,
+      "result": "PASS 111/111 (100.0%)"
+    },
+    {
+      "command": "C:/Python314/python.exe research/localisation/qa/nl_loc_m1_qa_helper.py --print-sample",
+      "exit_code": 0,
+      "result": "INDEPENDENT-I18N pot=423 po=423 mo=423 php_messages=423 parity_problems=0 mo_problems=0 php_problems=0 php_shape=ok sample=60"
+    }
+  ],
+  "records": {
+    "markdown": "research/localisation/qa/NL-LOC-M1-QA-20260925-verdict.md",
+    "json": "research/localisation/qa/NL-LOC-M1-QA-20260925-verdict.json",
+    "helper": "research/localisation/qa/nl_loc_m1_qa_helper.py"
+  }
+}

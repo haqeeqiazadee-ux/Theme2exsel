@@ -1,0 +1,31 @@
+{
+  "bytes": 184024330,
+  "sha256": "47552cb03ea0aa77ba62aba7e4744eaa0fae9e33fcd3503750175a6d2f142079",
+  "parts": [
+    {
+      "file": "integration-history-0.bundle.part-000",
+      "bytes": 41943040,
+      "sha256": "ffb7067f169458975db6b3d3fdf2557d8bea77d3f7f69e374a922e82abe41ffb"
+    },
+    {
+      "file": "integration-history-0.bundle.part-001",
+      "bytes": 41943040,
+      "sha256": "4dcc85b7995b1ed454dcf8dc0b6f5650940a469de8cc7509848e9189a299bab3"
+    },
+    {
+      "file": "integration-history-0.bundle.part-002",
+      "bytes": 41943040,
+      "sha256": "07b487ab9d6f23fa2f2fc382949055ed8f4d64ff152524a91e6f3d00dfeee460"
+    },
+    {
+      "file": "integration-history-0.bundle.part-003",
+      "bytes": 41943040,
+      "sha256": "83ba8faead92d30c4b7a5c4c575d00886d2d78e39b9588cd00586d75d57525c8"
+    },
+    {
+      "file": "integration-history-0.bundle.part-004",
+      "bytes": 16252170,
+      "sha256": "acb6f5ac36e973bd4990d24b46e6e0550a4863beccc100d0b84afbeffd312bd3"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "theme": "theme2exsel-services",
+  "parent": "theme2exsel",
+  "packages": [
+    {
+      "key": "management-block",
+      "price": "149",
+      "gate": "no",
+      "purchasable": false,
+      "unresolved": false
+    },
+    {
+      "key": "pl-management",
+      "price": "269",
+      "gate": "no",
+      "purchasable": false,
+      "unresolved": false
+    },
+    {
+      "key": "ppc-block",
+      "price": "99",
+      "gate": "no",
+      "purchasable": false,
+      "unresolved": false
+    },
+    {
+      "key": "supplier-analysis",
+      "price": "49",
+      "gate": "no",
+      "purchasable": false,
+      "unresolved": false
+    },
+    {
+      "key": "listing-aplus",
+      "price": "249",
+      "gate": "no",
+      "purchasable": false,
+      "unresolved": false
+    },
+    {
+      "key": "dropship-bundle",
+      "price": "209",
+      "gate": "no",
+      "purchasable": false,
+      "unresolved": false
+    },
+    {
+      "key": "profit-passports",
+      "price": "49",
+      "gate": "no",
+      "purchasable": false,
+      "unresolved": false
+    },
+    {
+      "key": "listing-gap-report",
+      "price": "39",
+      "gate": "no",
+      "purchasable": false,
+      "unresolved": false
+    },
+    {
+      "key": "route-plan",
+      "price": "79",
+      "gate": "no",
+      "purchasable": false,
+      "unresolved": false
+    },
+    {
+      "key": "wholesale-block",
+      "price": "179",
+      "gate": "no",
+      "purchasable": false,
+      "unresolved": false
+    },
+    {
+      "key": "account-audit",
+      "price": "99",
+      "gate": "no",
+      "purchasable": false,
+      "unresolved": false
+    },
+    {
+      "key": "account-setup",
+      "price": "89",
+      "gate": "no",
+      "purchasable": false,
+      "unresolved": false
+    },
+    {
+      "key": "dropship-setup",
+      "price": "149",
+      "gate": "no",
+      "purchasable": false,
+      "unresolved": false
+    },
+    {
+      "key": "expansion-check",
+      "price": "79",
+      "gate": "no",
+      "purchasable": false,
+      "unresolved": false
+    },
+    {
+      "key": "research-brief",
+      "price": "79",
+      "gate": "no",
+      "purchasable": false,
+      "unresolved": false
+    }
+  ],
+  "pages": [
+    {
+      "id": 1189,
+      "published": true,
+      "length": 20630
+    },
+    {
+      "id": 2373,
+      "published": true,
+      "length": 22592
+    },
+    {
+      "id": 3976,
+      "published": true,
+      "length": 6462
+    },
+    {
+      "id": 3990,
+      "published": true,
+      "length": 7245
+    },
+    {
+      "id": 2619,
+      "published": true,
+      "length": 3627
+    },
+    {
+      "id": 37,
+      "published": true,
+      "length": 225
+    },
+    {
+      "id": 2622,
+      "published": true,
+      "length": 10669
+    },
+    {
+      "id": 2625,
+      "published": true,
+      "length": 4027
+    },
+    {
+      "id": 11,
+      "published": true,
+      "length": 4743
+    },
+    {
+      "id": 12,
+      "published": true,
+      "length": 67
+    }
+  ]
+}

@@ -1,0 +1,1822 @@
+{
+ "wp": {
+  "dev.fairfields.shop": {
+   "plan": "cloud_professional",
+   "siteurl": "https://dev.fairfields.shop",
+   "gateways_enabled": [
+    "stripe",
+    "bacs"
+   ],
+   "gla_active": true,
+   "gla_version": "3.7.3",
+   "gla_changelog_mentions_merchant_api": false,
+   "gla_connected": false
+  },
+  "envisionconnect.shop": {
+   "plan": "cloud_professional",
+   "siteurl": "https://envisionconnect.shop",
+   "gateways_enabled": [
+    "stripe",
+    "stripe_link",
+    "bacs"
+   ],
+   "gla_active": true,
+   "gla_version": "3.7.3",
+   "gla_changelog_mentions_merchant_api": false,
+   "gla_connected": false
+  },
+  "fairfieldsdistribution.co.uk": {
+   "plan": "cloud_professional",
+   "siteurl": "https://fairfieldsdistribution.co.uk",
+   "gateways_enabled": [
+    "woocommerce_payments_apple_pay",
+    "woocommerce_payments_google_pay",
+    "bacs",
+    "access_worldpay_checkout"
+   ],
+   "gla_active": false
+  },
+  "itsprime.co.uk": {
+   "plan": "cloud_professional",
+   "siteurl": "http://itsprime.co.uk",
+   "gateways_enabled": [
+    "bacs"
+   ],
+   "gla_active": false,
+   "plan_signal_counts": {
+    "per_month": 81,
+    "per_year": 20,
+    "subscription_words": 54,
+    "paypal_subscription": 0,
+    "stripe_links": 1,
+    "other_billing": 0
+   },
+   "plan_signal_pages": [
+    {
+     "type": "page",
+     "title": "Amazon Services",
+     "signals": [
+      "per_month",
+      "per_year",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Terms of Service",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Ecommerce Solutions",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Testimonials",
+     "signals": [
+      "per_month"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "SEO Services",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Content Creation Services",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Website Design & Development Services",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Social Media Marketing Services",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Search Engine Marketing Services",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Email Marketing",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Amazon Wholesale",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Amazon Private Label",
+     "signals": [
+      "per_month",
+      "per_year"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Amazon Account Creation",
+     "signals": [
+      "per_month"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "How to sell on amazon",
+     "signals": [
+      "per_year",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Shopify Services",
+     "signals": [
+      "per_month",
+      "per_year"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Marketplaces",
+     "signals": [
+      "per_month",
+      "per_year",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Wordpress Services",
+     "signals": [
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Ecommerce Plans",
+     "signals": [
+      "per_month",
+      "subscription_words",
+      "stripe_links"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Digital Marketing Plans",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "TikTok Shop",
+     "signals": [
+      "per_month"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Homepage",
+     "signals": [
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "eBay Plans",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Dropshipping Plans",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Winning Products Access Plan",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Digital Marketing Plans",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Amazon Plans",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Tiktok Shop Management",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Courses Plans",
+     "signals": [
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "post",
+     "title": "Why Digital Marketing in the UK is Essential for Your Business in 2024",
+     "signals": [
+      "per_month"
+     ]
+    },
+    {
+     "type": "post",
+     "title": "Are Digital Marketing Services Significant for UK Companies?",
+     "signals": [
+      "per_month"
+     ]
+    },
+    {
+     "type": "post",
+     "title": "A Comprehensive Guide to Google Pay-Per-Click (PPC)",
+     "signals": [
+      "per_month"
+     ]
+    },
+    {
+     "type": "post",
+     "title": "Amazon Trends 2024: What Every Seller Needs to Know",
+     "signals": [
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "post",
+     "title": "How to Start an Amazon FBA Business: Step-by-Step Guide for New Entrepreneurs",
+     "signals": [
+      "per_month"
+     ]
+    },
+    {
+     "type": "post",
+     "title": "Ecommerce Success: Which Platform Is Best for Your Business?",
+     "signals": [
+      "per_month"
+     ]
+    },
+    {
+     "type": "post",
+     "title": "The Benefits of 3PL Services for Amazon Sellers: A 2024 Perspective",
+     "signals": [
+      "per_year"
+     ]
+    },
+    {
+     "type": "post",
+     "title": "The Secret to Amazon FBA Success: Wholesale Supplier Management by Prime Ecommerce Solutions",
+     "signals": [
+      "per_year"
+     ]
+    },
+    {
+     "type": "post",
+     "title": "Prime Ecommerce Solutions: Your Partner for Comprehensive Sales Estimation in the Amazon Marketplace",
+     "signals": [
+      "per_month",
+      "per_year"
+     ]
+    },
+    {
+     "type": "post",
+     "title": "Boost Your Business ROI With Expert Pay-Per-Click (PPC) Services in the UK",
+     "signals": [
+      "per_month"
+     ]
+    },
+    {
+     "type": "post",
+     "title": "10 Ways Content Marketing Can Skyrocket Your ROI in the UK Market",
+     "signals": [
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "post",
+     "title": "How Professional Website Design Can Boost Your UK Business Revenue",
+     "signals": [
+      "per_month"
+     ]
+    }
+   ],
+   "plan_products": [
+    {
+     "t": "Amazon Account Creation",
+     "price": "149"
+    },
+    {
+     "t": "Amazon Account Management",
+     "price": "199"
+    },
+    {
+     "t": "Amazon Private Label Account Management",
+     "price": "129"
+    },
+    {
+     "t": "Amazon Private Label Account Management",
+     "price": "499"
+    },
+    {
+     "t": "Amazon Private Label Account Management",
+     "price": "125"
+    },
+    {
+     "t": "Amazon Private Label Full Package",
+     "price": "250"
+    },
+    {
+     "t": "Amazon Seller Account Creation",
+     "price": "99"
+    },
+    {
+     "t": "Amazon Seller Account Creation (Amazon Private Label)",
+     "price": "29"
+    },
+    {
+     "t": "Amazon Wholesale Account Creation",
+     "price": "29"
+    },
+    {
+     "t": "Amazon Wholesale Account Management (Individual)",
+     "price": "49"
+    },
+    {
+     "t": "Amazon Wholesale Account Management (Professional)",
+     "price": "99"
+    },
+    {
+     "t": "ARVO Natural Jute Twine, 50 m / 164 ft – 2 mm 3-ply Rustic Brown Garden Twine String for Crafts, Floristry, Gift Wrapping & Plant Tying",
+     "price": "4.17"
+    },
+    {
+     "t": "CMS Starter Plan (Web Development)",
+     "price": "249"
+    },
+    {
+     "t": "Commerce Pro Plan (Web Development)",
+     "price": "362"
+    },
+    {
+     "t": "Custom Code Plan (Web Development)",
+     "price": "625"
+    },
+    {
+     "t": "eBay Seller Account Creation",
+     "price": "49"
+    },
+    {
+     "t": "eBay Seller Account Creation",
+     "price": "49"
+    },
+    {
+     "t": "Ebay Seller Account Creation",
+     "price": "99"
+    },
+    {
+     "t": "eBay Seller Account Management",
+     "price": "199"
+    },
+    {
+     "t": "Ebay Seller Account Management",
+     "price": "99"
+    },
+    {
+     "t": "Girl-Care Cozy Winter: Cute and Comfy Coloring Book for Adults & Teens Featuring Winter Forest Scenes, Whimsical Plants, Flowers, Mushrooms & Adorable Gnome-Like Friends",
+     "price": "9.59"
+    },
+    {
+     "t": "Individual Amazon Account (Starter Plan)",
+     "price": "9"
+    },
+    {
+     "t": "Into Gardens: Bold & Easy Coloring Book Featuring Plants, Flowers, and Cute Animals for Adults and Teens",
+     "price": "8.97"
+    },
+    {
+     "t": "Multivitamin Enriched Black Seed Complete Care Hair Mask 500g With black seed, soybean & henna Blended with essential multivitamins (Pack of 1) (Package may vary).Hair Care & Styling, Hair Dye",
+     "price": "6.36"
+    },
+    {
+     "t": "Product Hunting Package",
+     "price": "49"
+    },
+    {
+     "t": "Professional Amazon Account (Starter Plan)",
+     "price": "19"
+    },
+    {
+     "t": "Ramadan Activity Book: Over 50 Fun Islamic Activities, Including Coloring Pages, Mazes, Word Searches, Drawing, a Planner, and More",
+     "price": "5.97"
+    },
+    {
+     "t": "SEO Advanced Plan",
+     "price": "799"
+    },
+    {
+     "t": "SEO Basic Plan",
+     "price": "499"
+    },
+    {
+     "t": "Shopify / Woocommerce (Advanced Plan)",
+     "price": "250"
+    },
+    {
+     "t": "Shopify / Woocommerce (Basic Plan)",
+     "price": "120"
+    },
+    {
+     "t": "Tiktok Shop Account Creation",
+     "price": "99"
+    },
+    {
+     "t": "Tiktok Shop Management",
+     "price": "99"
+    },
+    {
+     "t": "Winning Products Access Subscription",
+     "price": "20"
+    }
+   ],
+   "orders_by_payment_method": [
+    {
+     "m": "bacs",
+     "c": "239"
+    },
+    {
+     "m": "stripe",
+     "c": "131"
+    },
+    {
+     "m": "square_credit_card",
+     "c": "61"
+    },
+    {
+     "m": "access_worldpay_checkout",
+     "c": "51"
+    },
+    {
+     "m": "",
+     "c": "33"
+    },
+    {
+     "m": "ppcp-credit-card-gateway",
+     "c": "24"
+    },
+    {
+     "m": "ppcp",
+     "c": "16"
+    },
+    {
+     "m": "ppcp-gateway",
+     "c": "13"
+    },
+    {
+     "m": "ppcp_card",
+     "c": "11"
+    },
+    {
+     "m": "stripe_link",
+     "c": "3"
+    }
+   ],
+   "orders_by_status": [
+    {
+     "s": "wc-on-hold",
+     "c": "238"
+    },
+    {
+     "s": "wc-processing",
+     "c": "155"
+    },
+    {
+     "s": "wc-pending",
+     "c": "130"
+    },
+    {
+     "s": "wc-cancelled",
+     "c": "26"
+    },
+    {
+     "s": "wc-completed",
+     "c": "15"
+    },
+    {
+     "s": "wc-failed",
+     "c": "14"
+    },
+    {
+     "s": "wc-refunded",
+     "c": "3"
+    },
+    {
+     "s": "wc-wps_renewal",
+     "c": "1"
+    }
+   ],
+   "orders_date_range": {
+    "first": "2024-11-20 15:27:17",
+    "last": "2026-06-22 08:27:38"
+   },
+   "orders_last_12m": 255
+  },
+  "sellonamazon.uk": {
+   "plan": "cloud_professional",
+   "siteurl": "https://sellonamazon.uk",
+   "gateways_enabled": [],
+   "gla_active": false,
+   "plan_signal_counts": {
+    "per_month": 3,
+    "per_year": 0,
+    "subscription_words": 3,
+    "paypal_subscription": 0,
+    "stripe_links": 0,
+    "other_billing": 0
+   },
+   "plan_signal_pages": [
+    {
+     "type": "page",
+     "title": "Home",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Price &amp; Plans",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Terms of Service",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    }
+   ],
+   "plan_products": [],
+   "orders_by_payment_method": [],
+   "orders_by_status": [],
+   "orders_date_range": {
+    "first": null,
+    "last": null
+   },
+   "orders_last_12m": 0
+  },
+  "sellontiktok.co.uk": {
+   "plan": "cloud_professional",
+   "siteurl": "https://sellontiktok.co.uk",
+   "gateways_enabled": [
+    "bacs"
+   ],
+   "gla_active": false,
+   "plan_signal_counts": {
+    "per_month": 4,
+    "per_year": 0,
+    "subscription_words": 1,
+    "paypal_subscription": 0,
+    "stripe_links": 0,
+    "other_billing": 0
+   },
+   "plan_signal_pages": [
+    {
+     "type": "page",
+     "title": "Pricing",
+     "signals": [
+      "per_month"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Home",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Price &amp; Plans",
+     "signals": [
+      "per_month"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Terms & Conditions",
+     "signals": [
+      "per_month"
+     ]
+    }
+   ],
+   "plan_products": [],
+   "orders_by_payment_method": [],
+   "orders_by_status": [],
+   "orders_date_range": {
+    "first": null,
+    "last": null
+   },
+   "orders_last_12m": 0
+  },
+  "shop.exsel.ai": {
+   "plan": "cloud_professional",
+   "siteurl": "https://exsel.shop",
+   "gateways_enabled": [
+    "bacs"
+   ],
+   "gla_active": true,
+   "gla_version": "3.7.3",
+   "gla_changelog_mentions_merchant_api": false,
+   "gla_connected": false
+  },
+  "xtreme-sols.com": {
+   "plan": "cloud_professional",
+   "siteurl": "https://envision-connect.com",
+   "gateways_enabled": [
+    "stripe",
+    "stripe_klarna",
+    "stripe_link",
+    "woocommerce_payments",
+    "woocommerce_payments_ideal",
+    "woocommerce_payments_klarna",
+    "woocommerce_payments_apple_pay",
+    "woocommerce_payments_google_pay",
+    "bacs",
+    "ppcp-credit-card-gateway",
+    "ppcp-googlepay",
+    "ppcp-applepay",
+    "ppcp-gateway",
+    "ppcp-bancontact",
+    "ppcp-blik",
+    "ppcp-eps",
+    "ppcp-ideal",
+    "ppcp-mybank",
+    "ppcp-p24",
+    "ppcp-trustly",
+    "ppcp-multibanco",
+    "amazon_payments_advanced",
+    "amazon_payments_advanced_express"
+   ],
+   "gla_active": false
+  },
+  "yousell.online": {
+   "plan": "cloud_professional",
+   "siteurl": "https://yousell.online",
+   "gateways_enabled": [
+    "bacs"
+   ],
+   "gla_active": false,
+   "plan_signal_counts": {
+    "per_month": 5,
+    "per_year": 0,
+    "subscription_words": 2,
+    "paypal_subscription": 0,
+    "stripe_links": 0,
+    "other_billing": 0
+   },
+   "plan_signal_pages": [
+    {
+     "type": "page",
+     "title": "Pricing",
+     "signals": [
+      "per_month"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "You Sell online",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Price &amp; Plans",
+     "signals": [
+      "per_month"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Terms & Conditions",
+     "signals": [
+      "per_month"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Product Catalogue",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    }
+   ],
+   "plan_products": [
+    {
+     "t": "TikTok Account Creation",
+     "price": "10"
+    }
+   ],
+   "orders_by_payment_method": [],
+   "orders_by_status": [],
+   "orders_date_range": {
+    "first": null,
+    "last": null
+   },
+   "orders_last_12m": 0
+  },
+  "digital-mindset.co": {
+   "plan": "cloud_enterprise",
+   "siteurl": "https://digital-mindset.co",
+   "gateways_enabled": [
+    "bacs",
+    "ppcp"
+   ],
+   "gla_active": false,
+   "plan_signal_counts": {
+    "per_month": 21,
+    "per_year": 5,
+    "subscription_words": 24,
+    "paypal_subscription": 0,
+    "stripe_links": 1,
+    "other_billing": 0
+   },
+   "plan_signal_pages": [
+    {
+     "type": "page",
+     "title": "Amazon Services",
+     "signals": [
+      "per_month",
+      "per_year",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Terms of Service",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Ecommerce Solutions",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Testimonials",
+     "signals": [
+      "per_month"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "SEO Services",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Content Creation Services",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Website Design & Development Services",
+     "signals": [
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Social Media Marketing Services",
+     "signals": [
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Search Engine Marketing Services",
+     "signals": [
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Email Marketing",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Amazon Wholesale",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Amazon Private Label",
+     "signals": [
+      "per_month",
+      "per_year"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Amazon Account Creation",
+     "signals": [
+      "per_month"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "How to sell on amazon",
+     "signals": [
+      "per_year",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Shopify Services",
+     "signals": [
+      "per_month",
+      "per_year"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Marketplaces",
+     "signals": [
+      "per_month",
+      "per_year",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Wordpress Services",
+     "signals": [
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Ecommerce Plans",
+     "signals": [
+      "per_month",
+      "subscription_words",
+      "stripe_links"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Digital Marketing Plans",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Social Commerce",
+     "signals": [
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Facebook Shop",
+     "signals": [
+      "per_month"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "TikTok Shop",
+     "signals": [
+      "per_month"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Digital Mindset | AI-Powered Ecommerce Automation & Digital Marketing",
+     "signals": [
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Amazon Plans",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "eBay Plans",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Dropshipping Plans",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Winning Products Access Plan",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Digital Marketing Plans",
+     "signals": [
+      "per_month",
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "page",
+     "title": "Digital Mindset | Decision Intelligence for Global Ecommerce",
+     "signals": [
+      "subscription_words"
+     ]
+    },
+    {
+     "type": "product",
+     "title": "Winning Products Access Subscription",
+     "signals": [
+      "subscription_words"
+     ]
+    }
+   ],
+   "plan_products": [
+    {
+     "t": "Amazon Account Creation",
+     "price": "149"
+    },
+    {
+     "t": "Amazon Private Label Account Management",
+     "price": "129"
+    },
+    {
+     "t": "Amazon Private Label Account Management",
+     "price": "99"
+    },
+    {
+     "t": "Amazon Private Label Account Management",
+     "price": "125"
+    },
+    {
+     "t": "Amazon Private Label Full Package",
+     "price": "250"
+    },
+    {
+     "t": "Amazon Seller Account Creation",
+     "price": "49"
+    },
+    {
+     "t": "Amazon Seller Account Creation (Amazon Private Label)",
+     "price": "29"
+    },
+    {
+     "t": "Amazon Wholesale Account Creation",
+     "price": "29"
+    },
+    {
+     "t": "Amazon Wholesale Account Management (Individual)",
+     "price": "49"
+    },
+    {
+     "t": "Amazon Wholesale Account Management (Professional)",
+     "price": "99"
+    },
+    {
+     "t": "CMS Starter Plan (Web Development)",
+     "price": "249"
+    },
+    {
+     "t": "Commerce Pro Plan (Web Development)",
+     "price": "362"
+    },
+    {
+     "t": "Custom Code Plan (Web Development)",
+     "price": "625"
+    },
+    {
+     "t": "eBay Seller Account Creation",
+     "price": "49"
+    },
+    {
+     "t": "eBay Seller Account Creation",
+     "price": "49"
+    },
+    {
+     "t": "eBay Seller Account Management",
+     "price": "99"
+    },
+    {
+     "t": "Ebay Seller Account Management",
+     "price": "99"
+    },
+    {
+     "t": "Individual Amazon Account (Starter Plan)",
+     "price": "9"
+    },
+    {
+     "t": "Product Hunting Package",
+     "price": "49"
+    },
+    {
+     "t": "Professional Amazon Account (Starter Plan)",
+     "price": "19"
+    },
+    {
+     "t": "Winning Products Access Subscription",
+     "price": "20"
+    }
+   ],
+   "orders_by_payment_method": [
+    {
+     "m": "stripe",
+     "c": "108"
+    },
+    {
+     "m": "bacs",
+     "c": "80"
+    },
+    {
+     "m": "access_worldpay_checkout",
+     "c": "51"
+    },
+    {
+     "m": "",
+     "c": "31"
+    },
+    {
+     "m": "ppcp-credit-card-gateway",
+     "c": "24"
+    },
+    {
+     "m": "ppcp",
+     "c": "16"
+    },
+    {
+     "m": "ppcp-gateway",
+     "c": "13"
+    },
+    {
+     "m": "ppcp_card",
+     "c": "11"
+    },
+    {
+     "m": "stripe_link",
+     "c": "3"
+    },
+    {
+     "m": "square_credit_card",
+     "c": "1"
+    }
+   ],
+   "orders_by_status": [
+    {
+     "s": "wc-pending",
+     "c": "107"
+    },
+    {
+     "s": "wc-processing",
+     "c": "105"
+    },
+    {
+     "s": "wc-on-hold",
+     "c": "80"
+    },
+    {
+     "s": "wc-cancelled",
+     "c": "23"
+    },
+    {
+     "s": "wc-completed",
+     "c": "14"
+    },
+    {
+     "s": "wc-failed",
+     "c": "5"
+    },
+    {
+     "s": "wc-refunded",
+     "c": "3"
+    },
+    {
+     "s": "wc-wps_renewal",
+     "c": "1"
+    }
+   ],
+   "orders_date_range": {
+    "first": "2024-11-20 15:27:17",
+    "last": "2025-11-03 13:28:15"
+   },
+   "orders_last_12m": 11
+  },
+  "exsel.trade": {
+   "plan": "cloud_enterprise",
+   "siteurl": "https://exsel.trade",
+   "gateways_enabled": [],
+   "gla_active": false,
+   "gla_version": "3.7.3",
+   "gla_changelog_mentions_merchant_api": false,
+   "gla_connected": false
+  },
+  "fairfieldsdistribution-co-uk-406491.hostingersite.com": {
+   "plan": "cloud_enterprise",
+   "siteurl": "https://fairfieldsdistribution-co-uk-406491.hostingersite.com",
+   "gateways_enabled": [
+    "woocommerce_payments_apple_pay",
+    "woocommerce_payments_google_pay",
+    "bacs",
+    "access_worldpay_checkout"
+   ],
+   "gla_active": false
+  }
+ },
+ "public": {
+  "https://exsel.shop/": {
+   "robots": {
+    "status": 200,
+    "ai_groups": [
+     {
+      "agents": [
+       "OAI-SearchBot"
+      ],
+      "rules": [
+       "allow: /"
+      ]
+     },
+     {
+      "agents": [
+       "PerplexityBot"
+      ],
+      "rules": [
+       "allow: /"
+      ]
+     },
+     {
+      "agents": [
+       "ClaudeBot"
+      ],
+      "rules": [
+       "allow: /"
+      ]
+     }
+    ],
+    "star_disallows_root": false,
+    "sitemap_lines": 2
+   },
+   "user_agents": {
+    "browser": {
+     "status": 200,
+     "bytes": 180350,
+     "hcdn": "HIT"
+    },
+    "Googlebot": {
+     "status": 200,
+     "bytes": 180350,
+     "hcdn": "HIT"
+    },
+    "Bingbot": {
+     "status": 200,
+     "bytes": 180350,
+     "hcdn": "HIT"
+    },
+    "GPTBot": {
+     "status": 200,
+     "bytes": 180350,
+     "hcdn": "HIT"
+    },
+    "OAI-SearchBot": {
+     "status": 200,
+     "bytes": 180350,
+     "hcdn": "HIT"
+    },
+    "ChatGPT-User": {
+     "error": "ConnectionError"
+    },
+    "PerplexityBot": {
+     "status": 200,
+     "bytes": 180350,
+     "hcdn": "HIT"
+    },
+    "ClaudeBot": {
+     "status": 200,
+     "bytes": 180350,
+     "hcdn": "HIT"
+    },
+    "Claude-User": {
+     "status": 200,
+     "bytes": 180350,
+     "hcdn": "HIT"
+    },
+    "Applebot": {
+     "status": 200,
+     "bytes": 180350,
+     "hcdn": "HIT"
+    }
+   }
+  },
+  "https://exsel.trade/": {
+   "robots": {
+    "status": 200,
+    "ai_groups": [],
+    "star_disallows_root": false,
+    "sitemap_lines": 1
+   },
+   "user_agents": {
+    "browser": {
+     "status": 200,
+     "bytes": 179190,
+     "hcdn": "HIT"
+    },
+    "Googlebot": {
+     "status": 200,
+     "bytes": 179190,
+     "hcdn": "HIT"
+    },
+    "Bingbot": {
+     "status": 200,
+     "bytes": 179190,
+     "hcdn": "HIT"
+    },
+    "GPTBot": {
+     "status": 200,
+     "bytes": 179190,
+     "hcdn": "HIT"
+    },
+    "OAI-SearchBot": {
+     "status": 200,
+     "bytes": 179190,
+     "hcdn": "HIT"
+    },
+    "ChatGPT-User": {
+     "status": 200,
+     "bytes": 179190,
+     "hcdn": "HIT"
+    },
+    "PerplexityBot": {
+     "status": 200,
+     "bytes": 179190,
+     "hcdn": "HIT"
+    },
+    "ClaudeBot": {
+     "status": 200,
+     "bytes": 179190,
+     "hcdn": "HIT"
+    },
+    "Claude-User": {
+     "status": 200,
+     "bytes": 179190,
+     "hcdn": "MISS"
+    },
+    "Applebot": {
+     "status": 200,
+     "bytes": 179190,
+     "hcdn": "HIT"
+    }
+   }
+  },
+  "https://envision-connect.com/": {
+   "robots": {
+    "status": 200,
+    "ai_groups": [
+     {
+      "agents": [
+       "OAI-SearchBot"
+      ],
+      "rules": [
+       "allow: /"
+      ]
+     },
+     {
+      "agents": [
+       "PerplexityBot"
+      ],
+      "rules": [
+       "allow: /"
+      ]
+     },
+     {
+      "agents": [
+       "ClaudeBot"
+      ],
+      "rules": [
+       "allow: /"
+      ]
+     }
+    ],
+    "star_disallows_root": false,
+    "sitemap_lines": 2
+   },
+   "user_agents": {
+    "browser": {
+     "status": 200,
+     "bytes": 178982,
+     "hcdn": null
+    },
+    "Googlebot": {
+     "status": 200,
+     "bytes": 178982,
+     "hcdn": null
+    },
+    "Bingbot": {
+     "status": 200,
+     "bytes": 178982,
+     "hcdn": null
+    },
+    "GPTBot": {
+     "status": 200,
+     "bytes": 178982,
+     "hcdn": null
+    },
+    "OAI-SearchBot": {
+     "status": 200,
+     "bytes": 178982,
+     "hcdn": null
+    },
+    "ChatGPT-User": {
+     "status": 200,
+     "bytes": 178982,
+     "hcdn": null
+    },
+    "PerplexityBot": {
+     "status": 200,
+     "bytes": 178982,
+     "hcdn": null
+    },
+    "ClaudeBot": {
+     "status": 200,
+     "bytes": 178982,
+     "hcdn": null
+    },
+    "Claude-User": {
+     "status": 200,
+     "bytes": 178982,
+     "hcdn": null
+    },
+    "Applebot": {
+     "status": 200,
+     "bytes": 178982,
+     "hcdn": null
+    }
+   }
+  },
+  "https://dev.fairfields.shop/": {
+   "robots": {
+    "status": 200,
+    "ai_groups": [],
+    "star_disallows_root": false,
+    "sitemap_lines": 1
+   },
+   "user_agents": {
+    "browser": {
+     "status": 200,
+     "bytes": 192498,
+     "hcdn": "DYNAMIC"
+    },
+    "Googlebot": {
+     "status": 200,
+     "bytes": 192498,
+     "hcdn": "DYNAMIC"
+    },
+    "Bingbot": {
+     "status": 200,
+     "bytes": 192498,
+     "hcdn": "DYNAMIC"
+    },
+    "GPTBot": {
+     "status": 429,
+     "bytes": 0,
+     "hcdn": null
+    },
+    "OAI-SearchBot": {
+     "status": 200,
+     "bytes": 192498,
+     "hcdn": "DYNAMIC"
+    },
+    "ChatGPT-User": {
+     "status": 200,
+     "bytes": 192498,
+     "hcdn": "DYNAMIC"
+    },
+    "PerplexityBot": {
+     "status": 200,
+     "bytes": 192498,
+     "hcdn": "DYNAMIC"
+    },
+    "ClaudeBot": {
+     "status": 200,
+     "bytes": 192498,
+     "hcdn": "DYNAMIC"
+    },
+    "Claude-User": {
+     "status": 200,
+     "bytes": 192498,
+     "hcdn": "DYNAMIC"
+    },
+    "Applebot": {
+     "status": 200,
+     "bytes": 192498,
+     "hcdn": "DYNAMIC"
+    }
+   }
+  },
+  "https://envisionconnect.shop/": {
+   "robots": {
+    "status": 200,
+    "ai_groups": [],
+    "star_disallows_root": false,
+    "sitemap_lines": 1
+   },
+   "user_agents": {
+    "browser": {
+     "status": 200,
+     "bytes": 236341,
+     "hcdn": "DYNAMIC"
+    },
+    "Googlebot": {
+     "status": 200,
+     "bytes": 236341,
+     "hcdn": "DYNAMIC"
+    },
+    "Bingbot": {
+     "status": 200,
+     "bytes": 236341,
+     "hcdn": "DYNAMIC"
+    },
+    "GPTBot": {
+     "status": 429,
+     "bytes": 0,
+     "hcdn": null
+    },
+    "OAI-SearchBot": {
+     "status": 200,
+     "bytes": 236341,
+     "hcdn": "DYNAMIC"
+    },
+    "ChatGPT-User": {
+     "status": 200,
+     "bytes": 236341,
+     "hcdn": "DYNAMIC"
+    },
+    "PerplexityBot": {
+     "status": 200,
+     "bytes": 236341,
+     "hcdn": "DYNAMIC"
+    },
+    "ClaudeBot": {
+     "status": 200,
+     "bytes": 236341,
+     "hcdn": "DYNAMIC"
+    },
+    "Claude-User": {
+     "status": 200,
+     "bytes": 236341,
+     "hcdn": "DYNAMIC"
+    },
+    "Applebot": {
+     "status": 200,
+     "bytes": 236341,
+     "hcdn": "DYNAMIC"
+    }
+   }
+  },
+  "https://fairfieldsdistribution.co.uk/": {
+   "robots": {
+    "status": 200,
+    "ai_groups": [],
+    "star_disallows_root": false,
+    "sitemap_lines": 2
+   },
+   "user_agents": {
+    "browser": {
+     "status": 200,
+     "bytes": 146929,
+     "hcdn": null
+    },
+    "Googlebot": {
+     "status": 200,
+     "bytes": 146929,
+     "hcdn": null
+    },
+    "Bingbot": {
+     "status": 200,
+     "bytes": 146929,
+     "hcdn": null
+    },
+    "GPTBot": {
+     "status": 200,
+     "bytes": 146929,
+     "hcdn": null
+    },
+    "OAI-SearchBot": {
+     "status": 200,
+     "bytes": 146929,
+     "hcdn": null
+    },
+    "ChatGPT-User": {
+     "status": 200,
+     "bytes": 146929,
+     "hcdn": null
+    },
+    "PerplexityBot": {
+     "status": 200,
+     "bytes": 146929,
+     "hcdn": null
+    },
+    "ClaudeBot": {
+     "status": 200,
+     "bytes": 146929,
+     "hcdn": null
+    },
+    "Claude-User": {
+     "status": 200,
+     "bytes": 146929,
+     "hcdn": null
+    },
+    "Applebot": {
+     "status": 200,
+     "bytes": 146929,
+     "hcdn": null
+    }
+   }
+  },
+  "https://yousell.online/": {
+   "robots": {
+    "status": 200,
+    "ai_groups": [],
+    "star_disallows_root": false,
+    "sitemap_lines": 1
+   },
+   "user_agents": {
+    "browser": {
+     "status": 200,
+     "bytes": 459318,
+     "hcdn": "DYNAMIC"
+    },
+    "Googlebot": {
+     "status": 200,
+     "bytes": 459318,
+     "hcdn": "DYNAMIC"
+    },
+    "Bingbot": {
+     "status": 200,
+     "bytes": 459318,
+     "hcdn": "DYNAMIC"
+    },
+    "GPTBot": {
+     "status": 429,
+     "bytes": 0,
+     "hcdn": null
+    },
+    "OAI-SearchBot": {
+     "status": 200,
+     "bytes": 459318,
+     "hcdn": "DYNAMIC"
+    },
+    "ChatGPT-User": {
+     "status": 200,
+     "bytes": 459318,
+     "hcdn": "DYNAMIC"
+    },
+    "PerplexityBot": {
+     "status": 200,
+     "bytes": 459318,
+     "hcdn": "DYNAMIC"
+    },
+    "ClaudeBot": {
+     "status": 200,
+     "bytes": 459318,
+     "hcdn": "DYNAMIC"
+    },
+    "Claude-User": {
+     "status": 200,
+     "bytes": 459318,
+     "hcdn": "DYNAMIC"
+    },
+    "Applebot": {
+     "status": 200,
+     "bytes": 459318,
+     "hcdn": "DYNAMIC"
+    }
+   }
+  },
+  "https://digital-mindset.co/": {
+   "robots": {
+    "status": 200,
+    "ai_groups": [],
+    "star_disallows_root": false,
+    "sitemap_lines": 0
+   },
+   "user_agents": {
+    "browser": {
+     "status": 200,
+     "bytes": 269302,
+     "hcdn": null
+    },
+    "Googlebot": {
+     "status": 200,
+     "bytes": 269302,
+     "hcdn": null
+    },
+    "Bingbot": {
+     "status": 200,
+     "bytes": 269302,
+     "hcdn": null
+    },
+    "GPTBot": {
+     "status": 429,
+     "bytes": 0,
+     "hcdn": null
+    },
+    "OAI-SearchBot": {
+     "status": 200,
+     "bytes": 269302,
+     "hcdn": null
+    },
+    "ChatGPT-User": {
+     "status": 200,
+     "bytes": 269302,
+     "hcdn": null
+    },
+    "PerplexityBot": {
+     "status": 200,
+     "bytes": 269302,
+     "hcdn": null
+    },
+    "ClaudeBot": {
+     "status": 200,
+     "bytes": 269302,
+     "hcdn": null
+    },
+    "Claude-User": {
+     "status": 200,
+     "bytes": 269302,
+     "hcdn": null
+    },
+    "Applebot": {
+     "status": 200,
+     "bytes": 269302,
+     "hcdn": null
+    }
+   }
+  },
+  "https://digisel.co.uk/": {
+   "robots": {
+    "status": 200,
+    "ai_groups": [],
+    "star_disallows_root": false,
+    "sitemap_lines": 1
+   },
+   "user_agents": {
+    "browser": {
+     "status": 200,
+     "bytes": 207447,
+     "hcdn": "DYNAMIC"
+    },
+    "Googlebot": {
+     "status": 200,
+     "bytes": 207447,
+     "hcdn": "DYNAMIC"
+    },
+    "Bingbot": {
+     "status": 200,
+     "bytes": 207447,
+     "hcdn": "DYNAMIC"
+    },
+    "GPTBot": {
+     "status": 429,
+     "bytes": 0,
+     "hcdn": null
+    },
+    "OAI-SearchBot": {
+     "status": 200,
+     "bytes": 207447,
+     "hcdn": "DYNAMIC"
+    },
+    "ChatGPT-User": {
+     "status": 200,
+     "bytes": 207447,
+     "hcdn": "DYNAMIC"
+    },
+    "PerplexityBot": {
+     "status": 200,
+     "bytes": 207447,
+     "hcdn": "DYNAMIC"
+    },
+    "ClaudeBot": {
+     "status": 200,
+     "bytes": 207447,
+     "hcdn": "DYNAMIC"
+    },
+    "Claude-User": {
+     "status": 200,
+     "bytes": 207447,
+     "hcdn": "DYNAMIC"
+    },
+    "Applebot": {
+     "status": 200,
+     "bytes": 207447,
+     "hcdn": "DYNAMIC"
+    }
+   }
+  }
+ }
+}

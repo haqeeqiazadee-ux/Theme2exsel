@@ -1,0 +1,4072 @@
+{
+  "c0746e5a607815d0": {
+    "forms": [
+      "Treci la produs"
+    ],
+    "origin": "existing_pack"
+  },
+  "2cbd69858a888b2f": {
+    "forms": [
+      "Găsește un produs"
+    ],
+    "origin": "existing_pack"
+  },
+  "49aa96618bbb5092": {
+    "forms": [
+      "Livrare"
+    ],
+    "origin": "existing_pack"
+  },
+  "41b31ee9ed0ba391": {
+    "forms": [
+      "Returnări"
+    ],
+    "origin": "existing_pack"
+  },
+  "239cc0504adedea4": {
+    "forms": [
+      "Obținerea unui preț"
+    ],
+    "origin": "existing_pack"
+  },
+  "a834c64becbc4d79": {
+    "forms": [
+      "Comandă ca și firmă"
+    ],
+    "origin": "existing_pack"
+  },
+  "2474e4b39bc31640": {
+    "forms": [
+      "Introduceți ce căutați: un nume de produs, marcă, număr de piesă sau EAN."
+    ],
+    "origin": "existing_pack"
+  },
+  "a9cf1025e9681ce9": {
+    "forms": [
+      "Produse corespunzătoare încărcate pe această pagină:"
+    ],
+    "origin": "existing_pack"
+  },
+  "91b392a0ee7b4b42": {
+    "forms": [
+      "Lista dumneavoastră de oferte conține"
+    ],
+    "origin": "existing_pack"
+  },
+  "bec09538e853049e": {
+    "forms": [
+      "Lista dumneavoastră de oferte este goală. Utilizați Adaugă în lista de oferte pe orice produs."
+    ],
+    "origin": "existing_pack"
+  },
+  "5c43d046cf5c7586": {
+    "forms": [
+      "Deschideți lista dumneavoastră de oferte"
+    ],
+    "origin": "existing_pack"
+  },
+  "e36ec8d50af8a53d": {
+    "forms": [
+      "Introduceți un număr de TVA valid pentru %s: 8 până la 15 litere și cifre."
+    ],
+    "origin": "existing_pack"
+  },
+  "5f5852e2244d270b": {
+    "forms": [
+      "Număr comandă"
+    ],
+    "origin": "existing_pack"
+  },
+  "5c457a779bac1f4e": {
+    "forms": [
+      "Imprimat pe factura noastră pentru a fi identificat de echipa dumneavoastră de contabilitate."
+    ],
+    "origin": "existing_pack"
+  },
+  "105f87244979b055": {
+    "forms": [
+      "Număr de TVA"
+    ],
+    "origin": "existing_pack"
+  },
+  "e1a6f12180abfb62": {
+    "forms": [
+      "Introduceți un număr de TVA valid pentru %1$s, de exemplu %2$s."
+    ],
+    "origin": "existing_pack"
+  },
+  "669101cb03da98b3": {
+    "forms": [
+      "Unități individuale binevenite; orice cantitate este cotată."
+    ],
+    "origin": "existing_pack"
+  },
+  "87e642c7e47f70d8": {
+    "forms": [
+      "Această pagină nu afișează prețuri: condițiile comerciale sunt cotate pentru fiecare client."
+    ],
+    "origin": "existing_pack"
+  },
+  "fb58e28b6ad36113": {
+    "forms": [
+      "Condițiile comerciale sunt cotate pentru fiecare client."
+    ],
+    "origin": "existing_pack"
+  },
+  "6acf60a6ea159b96": {
+    "forms": [
+      "Politica de returnare și Termeni și condiții 12"
+    ],
+    "origin": "existing_pack"
+  },
+  "828816a1f7e39e9b": {
+    "forms": [
+      "Magazin și prețuri"
+    ],
+    "origin": "existing_pack"
+  },
+  "eefc9b16c80c5798": {
+    "forms": [
+      "Afișați prețurile"
+    ],
+    "origin": "existing_pack"
+  },
+  "46d0bbd16ecfcf35": {
+    "forms": [
+      "O comandă anulată după expediție implică o taxă de reaprovizionare; suma este specificată în termeni și condiții."
+    ],
+    "origin": "existing_pack"
+  },
+  "4b016dfb3551f49f": {
+    "forms": [
+      "Odată ce ați revândut un articol, nu îl puteți returna, cu excepția cazului în care este găsit defect în termen de 7 zile de la livrare."
+    ],
+    "origin": "existing_pack"
+  },
+  "8379b3d0b73887d1": {
+    "forms": [
+      "Politica de returnare"
+    ],
+    "origin": "existing_pack"
+  },
+  "cbfd0409ed89e395": {
+    "forms": [
+      "Cont"
+    ],
+    "origin": "existing_pack"
+  },
+  "9a04dd714b4acdf3": {
+    "forms": [
+      "fără TVA"
+    ],
+    "origin": "existing_pack"
+  },
+  "0ab912203a153a54": {
+    "forms": [
+      "Produs %d"
+    ],
+    "origin": "existing_pack"
+  },
+  "a0668dee58245a2b": {
+    "forms": [
+      "Cerere de ofertă (%d articole)"
+    ],
+    "origin": "existing_pack"
+  },
+  "59771ba7959663f7": {
+    "forms": [
+      "Continuați cu lista dumneavoastră de oferte"
+    ],
+    "origin": "existing_pack"
+  },
+  "6dbc6f071a7add05": {
+    "forms": [
+      "Deschideți lista dumneavoastră de oferte (%d)"
+    ],
+    "origin": "existing_pack"
+  },
+  "5f151b4732ccc668": {
+    "forms": [
+      "Adăugat la lista dumneavoastră de oferte"
+    ],
+    "origin": "existing_pack"
+  },
+  "659fa9fa2b051efd": {
+    "forms": [
+      "Ați adăugat %d la lista dumneavoastră de oferte."
+    ],
+    "origin": "existing_pack"
+  },
+  "621dbf31175601e0": {
+    "forms": [
+      "Lista dumneavoastră de oferte conține deja %d din acest articol; cantitatea maximă pe linie este 999."
+    ],
+    "origin": "existing_pack"
+  },
+  "2ce96781fb17e007": {
+    "forms": [
+      "Începeți o listă de oferte"
+    ],
+    "origin": "existing_pack"
+  },
+  "6482177de4c4e69e": {
+    "forms": [
+      "Pagina nu a fost găsită"
+    ],
+    "origin": "existing_pack"
+  },
+  "85552995b9019a2a": {
+    "forms": [
+      "Această adresă nu duce la o pagină pe acest magazin. Căutați în catalog, începeți de la o categorie sau contactați o persoană."
+    ],
+    "origin": "existing_pack"
+  },
+  "60c8d18dc0ed3685": {
+    "forms": [
+      "Această adresă nu duce la o pagină pe acest magazin. Căutați în catalog sau începeți de la o categorie."
+    ],
+    "origin": "existing_pack"
+  },
+  "1466c8d301ff485a": {
+    "forms": [
+      "Găsiți ceea ce căutați"
+    ],
+    "origin": "existing_pack"
+  },
+  "127016a964515e16": {
+    "forms": [
+      "Căutați în catalog"
+    ],
+    "origin": "existing_pack"
+  },
+  "7d3bf7fff5a8b8fc": {
+    "forms": [
+      "Cele mai mari categorii după numărul de articole"
+    ],
+    "origin": "existing_pack"
+  },
+  "7c46ae627fcf7223": {
+    "forms": [
+      "Întrebare de pe site"
+    ],
+    "origin": "existing_pack"
+  },
+  "439aac70363945d2": {
+    "forms": [
+      "Contactați o persoană"
+    ],
+    "origin": "existing_pack"
+  },
+  "7fb277602567a89d": {
+    "forms": [
+      "Cumpărați după marcă"
+    ],
+    "origin": "existing_pack"
+  },
+  "a97bd1ebbc2dd56f": {
+    "forms": [
+      "Vedeți toate categoriile"
+    ],
+    "origin": "existing_pack"
+  },
+  "c22ddfd34915c0d5": {
+    "forms": [
+      "Cumpărați după categorie"
+    ],
+    "origin": "existing_pack"
+  },
+  "f52255522fb386d0": {
+    "forms": [
+      "Treci la conținutul principal"
+    ],
+    "origin": "existing_pack"
+  },
+  "283ef3c90bc3855d": {
+    "forms": [
+      "Garanție"
+    ],
+    "origin": "existing_pack"
+  },
+  "0d6dd4f37dec1cc5": {
+    "forms": [
+      "Sursă: %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "148607b73fb89b63": {
+    "forms": [
+      "pagina noastră de contact"
+    ],
+    "origin": "existing_pack"
+  },
+  "aa7dfd8ee9df710e": {
+    "forms": [
+      "Asistență de la %s — automat"
+    ],
+    "origin": "existing_pack"
+  },
+  "e8c96716a5373b47": {
+    "forms": [
+      "Acesta este un asistent automat; răspunde de pe această pagină și din termenii și condițiile noastre publicate. O persoană răspunde la orice nu poate:"
+    ],
+    "origin": "existing_pack"
+  },
+  "e5cf4ed5b1946e40": {
+    "forms": [
+      "Ajutor"
+    ],
+    "origin": "existing_pack"
+  },
+  "01c704397f007197": {
+    "forms": [
+      "Închide ajutor"
+    ],
+    "origin": "existing_pack"
+  },
+  "2375264ed8f73fa4": {
+    "forms": [
+      "Întrebări frecvente"
+    ],
+    "origin": "existing_pack"
+  },
+  "b4416c4dc461519d": {
+    "forms": [
+      "Adresați o întrebare despre această pagină"
+    ],
+    "origin": "existing_pack"
+  },
+  "63656fe48a33c9f5": {
+    "forms": [
+      "Întreabă"
+    ],
+    "origin": "existing_pack"
+  },
+  "93bf4ca2b18471ac": {
+    "forms": [
+      "Ați întrebat"
+    ],
+    "origin": "existing_pack"
+  },
+  "e805a3ccc1fb1fe9": {
+    "forms": [
+      "Răspuns automat de pe această pagină"
+    ],
+    "origin": "existing_pack"
+  },
+  "5a85d8fd342d776d": {
+    "forms": [
+      "Răspuns automat din termenii și condițiile noastre publicate"
+    ],
+    "origin": "existing_pack"
+  },
+  "b6ac140993f64ade": {
+    "forms": [
+      "Răspuns automat"
+    ],
+    "origin": "existing_pack"
+  },
+  "f2b59787e5adaa85": {
+    "forms": [
+      "Departamente corespunzătoare pe această pagină:"
+    ],
+    "origin": "existing_pack"
+  },
+  "586ad14856967467": {
+    "forms": [
+      "Nimic pe această pagină nu corespunde căutării dumneavoastră."
+    ],
+    "origin": "existing_pack"
+  },
+  "1c981ff1a1853f9f": {
+    "forms": [
+      "Căutați în întregul catalog"
+    ],
+    "origin": "existing_pack"
+  },
+  "6627714914ba179c": {
+    "forms": [
+      "Trimiteți întrebarea dumneavoastră unei persoane"
+    ],
+    "origin": "existing_pack"
+  },
+  "988bb3c889e3e434": {
+    "forms": [
+      "Este salvat doar în acest browser."
+    ],
+    "origin": "existing_pack"
+  },
+  "207ffa9573aa15f0": {
+    "forms": [
+      "%s articole pentru cumpărători profesioniști"
+    ],
+    "origin": "existing_pack"
+  },
+  "5031b1390bb93b25": {
+    "forms": [
+      "Cu prefixul țării, de exemplu NL123456789B01."
+    ],
+    "origin": "existing_pack"
+  },
+  "9bdf60dde37d804d": {
+    "forms": [
+      "Utilizați doar litere, numere, spații, puncte, cratime și bare, până la 35 de caractere."
+    ],
+    "origin": "existing_pack"
+  },
+  "28a4168933a97fce": {
+    "forms": [
+      "Regatul Unit"
+    ],
+    "origin": "existing_pack"
+  },
+  "9c34d61dd383f4ab": {
+    "forms": [
+      "Titlu (H1; gol = nume site și slogan)"
+    ],
+    "origin": "existing_pack"
+  },
+  "bad52f63886cb78c": {
+    "forms": [
+      "Paragraf de răspuns (gol = construit din cele mai mari departamente ale dumneavoastră)"
+    ],
+    "origin": "existing_pack"
+  },
+  "9f36f4a96abbcdae": {
+    "forms": [
+      "Lungime șină noutăți (4 până la 24)"
+    ],
+    "origin": "existing_pack"
+  },
+  "104e7308810e4493": {
+    "forms": [
+      "Coloane link-uri footer"
+    ],
+    "origin": "existing_pack"
+  },
+  "5b92bb49c788f1be": {
+    "forms": [
+      "Fiecare coloană afișează meniul atribuit coloanei N din footer; dacă nu există meniu, listează paginile magazinului care există (magazin, cont, coș, politica de confidențialitate, termeni)."
+    ],
+    "origin": "existing_pack"
+  },
+  "7bc87553841da549": {
+    "forms": [
+      "Deteriorare"
+    ],
+    "origin": "existing_pack"
+  },
+  "7ba87a39211bb777": {
+    "forms": [
+      "Titlu coloană %d"
+    ],
+    "origin": "existing_pack"
+  },
+  "4ad407b33ab32fcc": {
+    "forms": [
+      "Raportați articolele defecte, deteriorate sau greșite în termen de 3 zile lucrătoare de la primire."
+    ],
+    "origin": "existing_pack"
+  },
+  "bef2541215e71221": {
+    "forms": [
+      "Termeni 10.1"
+    ],
+    "origin": "existing_pack"
+  },
+  "a82e390ea168a8d9": {
+    "forms": [
+      "Termeni 4.1 și 9.8"
+    ],
+    "origin": "existing_pack"
+  },
+  "8a4eb04d06a85932": {
+    "forms": [
+      "Albastru (text alb)"
+    ],
+    "origin": "existing_pack"
+  },
+  "408823b97df15bc9": {
+    "forms": [
+      "Portocaliu (text cerneală)"
+    ],
+    "origin": "existing_pack"
+  },
+  "04cc9e6e43c790d7": {
+    "forms": [
+      "Violet (text alb)"
+    ],
+    "origin": "existing_pack"
+  },
+  "ddd9686976ff492f": {
+    "forms": [
+      "Liliac (text cerneală)"
+    ],
+    "origin": "existing_pack"
+  },
+  "012575f8a4974e6c": {
+    "forms": [
+      "Verde-lime (text cerneală)"
+    ],
+    "origin": "existing_pack"
+  },
+  "1f293f46d9fbc0cf": {
+    "forms": [
+      "Cerneală (text alb)"
+    ],
+    "origin": "existing_pack"
+  },
+  "9c49e1d0e5c6b89a": {
+    "forms": [
+      "plus taxa de vânzări aplicabilă"
+    ],
+    "origin": "existing_pack"
+  },
+  "1e1b754ee80d8a48": {
+    "forms": [
+      "Nu s-a putut salva în acest browser (stocare blocată). Utilizați \"Puneți o întrebare\" în schimb."
+    ],
+    "origin": "existing_pack"
+  },
+  "796c9ddac0bf6a6d": {
+    "forms": [
+      "Regatul Unit, engleză"
+    ],
+    "origin": "existing_pack"
+  },
+  "e4f80c3d14005ec9": {
+    "forms": [
+      "Să ne cunoașteți"
+    ],
+    "origin": "existing_pack"
+  },
+  "ff6e4cd7bffee7fa": {
+    "forms": [
+      "Comercializați cu noi"
+    ],
+    "origin": "existing_pack"
+  },
+  "0bf67c9c8c3bc597": {
+    "forms": [
+      "theme2exsel afișează prețuri doar în timp ce WooCommerce calculează taxa. Activați WooCommerce > Setări > General > \"Activați ratele și calculele taxelor\", apoi activați Afișați prețurile. Modul în care este prezentat fiecare preț (fără TVA cu TVA listată separat, un preț total sau taxa de vânzări din SUA) urmează destinația și este stabilit de temă. Până atunci, fiecare pagină rămâne la preț la cerere."
+    ],
+    "origin": "existing_pack"
+  },
+  "2c93e5c1a588c5ed": {
+    "forms": [
+      "theme2exsel: prețurile sunt activate, dar nu este disponibilă nicio prezentare a prețurilor pentru destinație (stratificarea regiunii nu este activă), astfel încât fiecare pagină rămâne la preț la cerere, iar paginile coș, finalizare comandă și cont sunt închise."
+    ],
+    "origin": "existing_pack"
+  },
+  "103976938026ec68": {
+    "forms": [
+      "theme2exsel: paginile coș, finalizare comandă și cont sunt închise cumpărătorilor (\"Coș indisponibil până la configurarea prețurilor\"). Activați WooCommerce > Setări > General > \"Activați ratele și calculele taxelor\"."
+    ],
+    "origin": "existing_pack"
+  },
+  "d6114a3b8af2d93c": {
+    "forms": [
+      "Prețuri"
+    ],
+    "origin": "existing_pack"
+  },
+  "65738f476a9e8237": {
+    "forms": [
+      "Această pagină nu afișează preț: condițiile comerciale sunt cotate pentru fiecare client. Un preț cotat este exclusiv TVA, iar TVA este percepută pe factura noastră cu TVA."
+    ],
+    "origin": "existing_pack"
+  },
+  "90c8499b67f6485e": {
+    "forms": [
+      "Termeni 9.3"
+    ],
+    "origin": "existing_pack"
+  },
+  "a8d91131f648a1b5": {
+    "forms": [
+      "Cantitate"
+    ],
+    "origin": "existing_pack"
+  },
+  "1d22c40d77bac991": {
+    "forms": [
+      "Pagina de dropshipping"
+    ],
+    "origin": "existing_pack"
+  },
+  "525aaee1da14f800": {
+    "forms": [
+      "Termeni 5.4, 5.5 și 6.1"
+    ],
+    "origin": "existing_pack"
+  },
+  "5ee16c2e42df5fb1": {
+    "forms": [
+      "Solicitați o returnare în termen de 14 zile de la livrare, prin e-mail, citând numărul facturii. Returnările autorizate de hardware trebuie să fie neutilizate și complete în ambalajul original sigilat, returnate pe cheltuiala dumneavoastră în termen de 28 de zile lucrătoare de la autorizare."
+    ],
+    "origin": "existing_pack"
+  },
+  "083600097c9f5f69": {
+    "forms": [
+      "Opțiuni la nivel de magazin. Valorile implicite sunt valorile certificate theme2exsel."
+    ],
+    "origin": "existing_pack"
+  },
+  "8e64f0179e97350b": {
+    "forms": [
+      "Anulare"
+    ],
+    "origin": "existing_pack"
+  },
+  "8cdd028a9fce5efc": {
+    "forms": [
+      "Oprit (implicit): fiecare pagină de catalog și produs afișează \"Preț la cerere\" și oferă lista de oferte. Pornit: prețul în prezentarea destinației (fără TVA cu TVA listată separat pentru Regatul Unit și Țările de Jos, un preț total în altă parte, taxa de vânzări din SUA), formularul de adăugare în coș și date structurate ale produsului cu o ofertă. Necesită calculul taxelor WooCommerce activat și o prezentare a prețurilor pentru destinație; altfel, rămâne oprit."
+    ],
+    "origin": "existing_pack"
+  },
+  "218616dbc97cb77c": {
+    "forms": [
+      "Pagina de contact (o rută umană pentru întrebări atunci când nu există o adresă de e-mail pentru întrebări; fără = fără asistent automat fără o adresă de e-mail)"
+    ],
+    "origin": "existing_pack"
+  },
+  "97f62fac151a22c5": {
+    "forms": [
+      "Etichetă adresă de livrare (antet)"
+    ],
+    "origin": "existing_pack"
+  },
+  "c648c7253d4074a0": {
+    "forms": [
+      "Pildule de localizare (subsol, separate prin virgulă)"
+    ],
+    "origin": "existing_pack"
+  },
+  "ebccb6ae55f3cdd8": {
+    "forms": [
+      "Punct final al asistentului automat (cale de același domeniu, gol = răspunsuri doar de pe pagină)"
+    ],
+    "origin": "existing_pack"
+  },
+  "b0ff080cd4cded49": {
+    "forms": [
+      "Termeni 6"
+    ],
+    "origin": "existing_pack"
+  },
+  "644b76ef489eef93": {
+    "forms": [
+      "Termeni comerciali (nouă rânduri)"
+    ],
+    "origin": "existing_pack"
+  },
+  "30a9151fadf19905": {
+    "forms": [
+      "Afișat în subsol, în caseta de cumpărare, în întrebările frecvente comerciale și în asistentul automat. Restabiliți doar termenii dumneavoastră publicați; citați clauza."
+    ],
+    "origin": "existing_pack"
+  },
+  "9d94400ff06d816c": {
+    "forms": [
+      "Termenul %1$d: %2$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "3f9b0b2916dd93d0": {
+    "forms": [
+      "Tile-uri hero pentru pagina principală (șase)"
+    ],
+    "origin": "existing_pack"
+  },
+  "db3e5ba069f31677": {
+    "forms": [
+      "Lăsați un câmp gol pentru a utiliza valoarea implicită: cele șase cele mai mari categorii de produse care au o miniatură, numărul de articole, link-uri și fotografii ale produselor."
+    ],
+    "origin": "existing_pack"
+  },
+  "32e6343f0646e77f": {
+    "forms": [
+      "Produse revândute"
+    ],
+    "origin": "existing_pack"
+  },
+  "df9ecc7aa0d0cdac": {
+    "forms": [
+      "Titlu tile %d"
+    ],
+    "origin": "existing_pack"
+  },
+  "31359081278b091d": {
+    "forms": [
+      "Linie tile %d"
+    ],
+    "origin": "existing_pack"
+  },
+  "5b511ae75bb5694f": {
+    "forms": [
+      "Culoare de fundal tile %d"
+    ],
+    "origin": "existing_pack"
+  },
+  "bf35f3514778bb7e": {
+    "forms": [
+      "Link tile %d"
+    ],
+    "origin": "existing_pack"
+  },
+  "0a379f42f7d629f7": {
+    "forms": [
+      "Termeni 12"
+    ],
+    "origin": "existing_pack"
+  },
+  "034931520765bef3": {
+    "forms": [
+      "Imagine tile %1$d %2$d"
+    ],
+    "origin": "existing_pack"
+  },
+  "85bbbd18dcc5c15c": {
+    "forms": [
+      "Titlu secundar"
+    ],
+    "origin": "existing_pack"
+  },
+  "70fdb2a5c192080a": {
+    "forms": [
+      "Eliminat %s."
+    ],
+    "origin": "existing_pack"
+  },
+  "9897fb36a83d0385": {
+    "forms": [
+      "%d articole rămase."
+    ],
+    "origin": "existing_pack"
+  },
+  "47cda6c913f37917": {
+    "forms": [
+      "Cantitatea pentru %1$s a fost setată la %2$d."
+    ],
+    "origin": "existing_pack"
+  },
+  "3b823bca83751d64": {
+    "forms": [
+      "Elimină"
+    ],
+    "origin": "existing_pack"
+  },
+  "611e54807c2d8ddf": {
+    "forms": [
+      "Cantitate pentru %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "b2ee4cb4d26be286": {
+    "forms": [
+      "Companie:\nNume contact:\nCod poștal livrare:\nNumăr TVA:\nNecesar până la:"
+    ],
+    "origin": "existing_pack"
+  },
+  "13c772db870d6b7a": {
+    "forms": [
+      "Se încarcă pagina %1$d din %2$d..."
+    ],
+    "origin": "existing_pack"
+  },
+  "5d2f3f5c98d7e015": {
+    "forms": [
+      "Se afișează pagina %1$d din %2$d."
+    ],
+    "origin": "existing_pack"
+  },
+  "872086fdcb8beca5": {
+    "forms": [
+      "Nu s-a putut încărca pagina următoare. Utilizați butonul sau linkurile de pagină de mai jos."
+    ],
+    "origin": "existing_pack"
+  },
+  "cea2b1e3fb0d571f": {
+    "forms": [
+      "Ați ajuns la sfârșitul listei."
+    ],
+    "origin": "existing_pack"
+  },
+  "830d178db5bf2414": {
+    "forms": [
+      "%1$d din %2$d rezultate încărcate corespund filtrelor dumneavoastră."
+    ],
+    "origin": "existing_pack"
+  },
+  "dd5d29b173dbd905": {
+    "forms": [
+      "%1$d din %2$d rânduri corespund"
+    ],
+    "origin": "existing_pack"
+  },
+  "e87d34f4570255f3": {
+    "forms": [
+      "%d răspunsuri pe această pagină"
+    ],
+    "origin": "existing_pack"
+  },
+  "e9a4d9a91824daba": {
+    "forms": [
+      "Referință copiată."
+    ],
+    "origin": "existing_pack"
+  },
+  "8f9f14859620df8e": {
+    "forms": [
+      "Referință selectată - apăsați Ctrl+C (Cmd+C pe un Mac) pentru a o copia."
+    ],
+    "origin": "existing_pack"
+  },
+  "e793931199386edc": {
+    "forms": [
+      "Nimic pe această pagină nu răspunde la aceasta. Cele mai apropiate informații pe care le deținem sunt mai jos - trimiteți-ne întrebarea și vom răspunde."
+    ],
+    "origin": "existing_pack"
+  },
+  "90168683916886b4": {
+    "forms": [
+      "Nimic pe această pagină nu răspunde la aceasta. Cele mai apropiate informații pe care le deținem sunt mai jos."
+    ],
+    "origin": "existing_pack"
+  },
+  "7015c58784ddbc02": {
+    "forms": [
+      "Nimic pe această pagină nu răspunde la aceasta - trimiteți-o mai jos și vom răspunde."
+    ],
+    "origin": "existing_pack"
+  },
+  "170c4f4738025da2": {
+    "forms": [
+      "Nimic pe această pagină nu răspunde la aceasta."
+    ],
+    "origin": "existing_pack"
+  },
+  "2f25ec491f3805e4": {
+    "forms": [
+      "Pauză prezentare"
+    ],
+    "origin": "existing_pack"
+  },
+  "0f439dd0d0b34f5d": {
+    "forms": [
+      "Redare prezentare"
+    ],
+    "origin": "existing_pack"
+  },
+  "3e63d36d3864769b": {
+    "forms": [
+      "Cantitate %d"
+    ],
+    "origin": "existing_pack"
+  },
+  "7cd4825c783472e0": {
+    "forms": [
+      "%1$d din %2$d rezultate încărcate conțin aceste cuvinte. Apăsați Refine pentru a căuta întregul catalog."
+    ],
+    "origin": "existing_pack"
+  },
+  "8ff412c7b176afad": {
+    "forms": [
+      "Cantitatea trebuie să fie un număr întreg de la 1 la 999."
+    ],
+    "origin": "existing_pack"
+  },
+  "00fd69cfc459f538": {
+    "forms": [
+      "Cum funcționează cumpărăturile comerciale"
+    ],
+    "origin": "existing_pack"
+  },
+  "15d2f617c7eaf031": {
+    "forms": [
+      "Noutăți"
+    ],
+    "origin": "existing_pack"
+  },
+  "e720e2425c96f393": {
+    "forms": [
+      "Vezi toate noutățile"
+    ],
+    "origin": "existing_pack"
+  },
+  "69aa1473de65006f": {
+    "forms": [
+      "%1$s articole în %2$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "02cfee03c68270c3": {
+    "forms": [
+      "și"
+    ],
+    "origin": "existing_pack"
+  },
+  "a2f456658f5931e9": {
+    "forms": [
+      "%1$s furnizează cumpărători comerciali din Marea Britanie: %2$s. %3$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "17d7c25799a1adb3": {
+    "forms": [
+      "Răsfoiește %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "52b8fbad86ed629c": {
+    "forms": [
+      "Răspunsurile provin din termenii noștri publicați; o persoană răspunde la orice altceva."
+    ],
+    "origin": "existing_pack"
+  },
+  "a7be3ac20e5af8d7": {
+    "forms": [
+      "Răspunsurile provin din termenii noștri publicați."
+    ],
+    "origin": "existing_pack"
+  },
+  "afbbac97f1dccd7c": {
+    "forms": [
+      "Pagina:"
+    ],
+    "origin": "existing_pack"
+  },
+  "50027feed801f1d7": {
+    "forms": [
+      "Afișează diapozitivul %1$d din %2$d: %3$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "95cd886e7482450e": {
+    "forms": [
+      "Preț la cerere"
+    ],
+    "origin": "existing_pack"
+  },
+  "1ce5200afd6e5e17": {
+    "forms": [
+      "Produse adăugate recent, începând cu cele mai noi."
+    ],
+    "origin": "existing_pack"
+  },
+  "41914b21d49a1635": {
+    "forms": [
+      "Produse adăugate recent, începând cu cele mai noi. Prețul fiecărui articol este disponibil la cerere."
+    ],
+    "origin": "existing_pack"
+  },
+  "84e7e3f5b2132dd5": {
+    "forms": [
+      "Derulați la stânga"
+    ],
+    "origin": "existing_pack"
+  },
+  "e734b556640db014": {
+    "forms": [
+      "Derulați la dreapta"
+    ],
+    "origin": "existing_pack"
+  },
+  "06b54c6341cbcab1": {
+    "forms": [
+      "Cont comercial"
+    ],
+    "origin": "existing_pack"
+  },
+  "186a460939f102ca": {
+    "forms": [
+      "Autentificare"
+    ],
+    "origin": "existing_pack"
+  },
+  "9a5b71c882f5e270": {
+    "forms": [
+      "Client nou?"
+    ],
+    "origin": "existing_pack"
+  },
+  "8f604f1e5b4e7e0b": {
+    "forms": [
+      "Deschideți un cont comercial"
+    ],
+    "origin": "existing_pack"
+  },
+  "55f2c187407e8c44": {
+    "forms": [
+      "Cumpărați acum"
+    ],
+    "origin": "existing_pack"
+  },
+  "915053aed3597448": {
+    "forms": [
+      "%1$d din %2$d: %3$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "b1353b4c614a2018": {
+    "forms": [
+      "glisare"
+    ],
+    "origin": "existing_pack"
+  },
+  "3ca9f8b653e9c371": {
+    "forms": [
+      "carusel"
+    ],
+    "origin": "existing_pack"
+  },
+  "cf9483c24c14efce": {
+    "forms": [
+      "Departamente recomandate"
+    ],
+    "origin": "existing_pack"
+  },
+  "f1cb30a2dea59708": {
+    "forms": [
+      "Alegeți o glisare"
+    ],
+    "origin": "existing_pack"
+  },
+  "6ea69d845316fdaa": {
+    "forms": [
+      "Glisare anterioară"
+    ],
+    "origin": "existing_pack"
+  },
+  "6fa56d19fd4e0536": {
+    "forms": [
+      "Glisare următoare"
+    ],
+    "origin": "existing_pack"
+  },
+  "ed94b1b90b677f5a": {
+    "forms": [
+      "Vezi mai multe"
+    ],
+    "origin": "existing_pack"
+  },
+  "0068b17ec3220ef0": {
+    "forms": [
+      "%s articole"
+    ],
+    "origin": "existing_pack"
+  },
+  "4d34d21f2a80d635": {
+    "forms": [
+      "în %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "7408577c907a8793": {
+    "forms": [
+      "Disponibilitate la cerere"
+    ],
+    "origin": "existing_pack"
+  },
+  "27f556ec3e8c9ea3": {
+    "forms": [
+      "Disponibilitate: confirmată în ofertă"
+    ],
+    "origin": "existing_pack"
+  },
+  "08c23f181f982441": {
+    "forms": [
+      "Comandă minimă: %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "dc715e4d9b735f8c": {
+    "forms": [
+      "Adresați o întrebare"
+    ],
+    "origin": "existing_pack"
+  },
+  "3f166ed77fbd241e": {
+    "forms": [
+      "Referință anchetă: %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "2d414de829a01adc": {
+    "forms": [
+      "Furnizor de afaceri din Marea Britanie"
+    ],
+    "origin": "existing_pack"
+  },
+  "5d27f3e8a9487a01": {
+    "forms": [
+      "Specificații furnizate de producător"
+    ],
+    "origin": "existing_pack"
+  },
+  "444a77ce2d4c382c": {
+    "forms": [
+      "Cumpărare ca și firmă"
+    ],
+    "origin": "existing_pack"
+  },
+  "dc1d729f753951b7": {
+    "forms": [
+      "Acțiuni rapide"
+    ],
+    "origin": "existing_pack"
+  },
+  "6fda51a1f9625430": {
+    "forms": [
+      "Adaugă în ofertă"
+    ],
+    "origin": "existing_pack"
+  },
+  "852a058ef453d31d": {
+    "forms": [
+      "Fotografie de produs la dimensiune completă"
+    ],
+    "origin": "existing_pack"
+  },
+  "3445f4690e9b43b3": {
+    "forms": [
+      "Închide"
+    ],
+    "origin": "existing_pack"
+  },
+  "5a76f06319c690b9": {
+    "forms": [
+      "Fotografie anterioară"
+    ],
+    "origin": "existing_pack"
+  },
+  "90af490d5dcade21": {
+    "forms": [
+      "Fotografie următoare"
+    ],
+    "origin": "existing_pack"
+  },
+  "b2eed3cddfe38951": {
+    "forms": [
+      "%1$s, fotografie %2$d din %3$d"
+    ],
+    "origin": "existing_pack"
+  },
+  "a08255e3f120c6cb": {
+    "forms": [
+      "Afișează: %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "0f4573d103507ed7": {
+    "forms": [
+      "Fotografii produs"
+    ],
+    "origin": "existing_pack"
+  },
+  "72a87bdbf89fdbb9": {
+    "forms": [
+      "Zoom: deschide fotografia la dimensiune completă"
+    ],
+    "origin": "existing_pack"
+  },
+  "da9f36f5552d5ad9": {
+    "forms": [
+      "Adăugați în lista de oferte"
+    ],
+    "origin": "existing_pack"
+  },
+  "7fbf318104be3aa4": {
+    "forms": [
+      "preț total"
+    ],
+    "origin": "existing_pack"
+  },
+  "7669a8ed4d0d51a7": {
+    "forms": [
+      "%s fără TVA"
+    ],
+    "origin": "existing_pack"
+  },
+  "4dcabb4c813f5cce": {
+    "forms": [
+      "TVA %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "c1931b676ca38cdd": {
+    "forms": [
+      "Total incl. TVA %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "a8e7bd5dc2ce1eef": {
+    "forms": [
+      "Taxă de vânzări %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "db5b2b39965cf5c9": {
+    "forms": [
+      "Taxare inversă: TVA este suportată de cumpărător."
+    ],
+    "origin": "existing_pack"
+  },
+  "5b294244a17331fe": {
+    "forms": [
+      "Prețurile sunt afișate fără TVA, cu suma TVA listată separat."
+    ],
+    "origin": "existing_pack"
+  },
+  "613c440082da908f": {
+    "forms": [
+      "Fiecare preț afișat este prețul total."
+    ],
+    "origin": "existing_pack"
+  },
+  "88162b38c0a845fb": {
+    "forms": [
+      "Prețurile nu includ taxa de vânzări aplicabilă, care este afișată înainte de a efectua plata."
+    ],
+    "origin": "existing_pack"
+  },
+  "ae5e6667fe773cc2": {
+    "forms": [
+      "Greutate"
+    ],
+    "origin": "existing_pack"
+  },
+  "14aa1980e1102191": {
+    "forms": [
+      "Dimensiuni"
+    ],
+    "origin": "existing_pack"
+  },
+  "5d731f18c4ac2452": {
+    "forms": [
+      "Detalii produs"
+    ],
+    "origin": "existing_pack"
+  },
+  "be879cef805fde4c": {
+    "forms": [
+      "Trimiteți această întrebare prin email"
+    ],
+    "origin": "existing_pack"
+  },
+  "95db262a8684618b": {
+    "forms": [
+      "Copiază referință"
+    ],
+    "origin": "existing_pack"
+  },
+  "e81ec1e56ec06007": {
+    "forms": [
+      "Întrebare: %1$s (%2$s)"
+    ],
+    "origin": "existing_pack"
+  },
+  "f39a010e6f06e0e2": {
+    "forms": [
+      "Întrebați despre acest produs"
+    ],
+    "origin": "existing_pack"
+  },
+  "64ec3ba00d0fd490": {
+    "forms": [
+      "În stoc"
+    ],
+    "origin": "existing_pack"
+  },
+  "0f5b1ce7bb08f9d6": {
+    "forms": [
+      "Cerere de ofertă: %1$s%2$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "8d837895967e9a19": {
+    "forms": [
+      "Solicitați o ofertă"
+    ],
+    "origin": "existing_pack"
+  },
+  "8429e96826b193e9": {
+    "forms": [
+      "%s: specificații, documente și termeni comerciali. Prețuri la cerere."
+    ],
+    "origin": "existing_pack"
+  },
+  "00ff3a0fc23e8292": {
+    "forms": [
+      "Acest departament"
+    ],
+    "origin": "existing_pack"
+  },
+  "7be099185738a896": {
+    "forms": [
+      "Bara de departamente (sub centura de antet)"
+    ],
+    "origin": "existing_pack"
+  },
+  "b0dea387c018be13": {
+    "forms": [
+      "Coloana 1 din subsol"
+    ],
+    "origin": "existing_pack"
+  },
+  "d7244f143f9c5e70": {
+    "forms": [
+      "Coloana 2 din subsol"
+    ],
+    "origin": "existing_pack"
+  },
+  "08bba592ac3e454b": {
+    "forms": [
+      "Coloana 3 din subsol"
+    ],
+    "origin": "existing_pack"
+  },
+  "f23125dba13203df": {
+    "forms": [
+      "Coloana 4 din subsol"
+    ],
+    "origin": "existing_pack"
+  },
+  "5c88f1b763f4d5ba": {
+    "forms": [
+      "Bună ziua, %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "04ebaa1b1c7e494b": {
+    "forms": [
+      "Livrare la"
+    ],
+    "origin": "existing_pack"
+  },
+  "175e9be1c603c876": {
+    "forms": [
+      "Cont și liste"
+    ],
+    "origin": "existing_pack"
+  },
+  "1ecfcb1a05da0a53": {
+    "forms": [
+      "și comenzi"
+    ],
+    "origin": "existing_pack"
+  },
+  "0cb8346e4c98b3f2": {
+    "forms": [
+      "A dumneavoastră"
+    ],
+    "origin": "existing_pack"
+  },
+  "37f86a94714b4b06": {
+    "forms": [
+      "Lista de oferte"
+    ],
+    "origin": "existing_pack"
+  },
+  "f6e1539fb40d9118": {
+    "forms": [
+      "Coș"
+    ],
+    "origin": "existing_pack"
+  },
+  "80d82332fde02e78": {
+    "forms": [
+      "Departamente"
+    ],
+    "origin": "existing_pack"
+  },
+  "01f2523fca72b1c8": {
+    "forms": [
+      "Toate"
+    ],
+    "origin": "existing_pack"
+  },
+  "a90833fc38cdf8f5": {
+    "forms": [
+      "În acest departament"
+    ],
+    "origin": "existing_pack"
+  },
+  "e4bcbd847955f824": {
+    "forms": [
+      "Acasă"
+    ],
+    "origin": "existing_pack"
+  },
+  "15b15cfa4dc16214": {
+    "forms": [
+      "Rezultate pentru “%s”"
+    ],
+    "origin": "existing_pack"
+  },
+  "93806d0ea809f62a": {
+    "forms": [
+      "Toate departamentele"
+    ],
+    "origin": "existing_pack"
+  },
+  "6d2ee1a990bdeb7b": {
+    "forms": [
+      "Marcă"
+    ],
+    "origin": "existing_pack"
+  },
+  "c5f9cda0ff7ad7a1": {
+    "forms": [
+      "EAN"
+    ],
+    "origin": "existing_pack"
+  },
+  "f1a07dd9b5a65c2d": {
+    "forms": [
+      "Disponibil"
+    ],
+    "origin": "existing_pack"
+  },
+  "f16ca176ce6b9b76": {
+    "forms": [
+      "Comandă minimă"
+    ],
+    "origin": "existing_pack"
+  },
+  "8b25e256519deae2": {
+    "forms": [
+      "Condiții comerciale cotate pentru fiecare client"
+    ],
+    "origin": "existing_pack"
+  },
+  "858d931ce7a034de": {
+    "forms": [
+      "Adăugați în coș"
+    ],
+    "origin": "existing_pack"
+  },
+  "162fe3312f5a137c": {
+    "forms": [
+      "Specificații complete"
+    ],
+    "origin": "existing_pack"
+  },
+  "474026d2e5576cf8": {
+    "forms": [
+      "Recomandate"
+    ],
+    "origin": "existing_pack"
+  },
+  "73aa99a469a84900": {
+    "forms": [
+      "Cele mai noi întâi"
+    ],
+    "origin": "existing_pack"
+  },
+  "7af97bc02dbc97b8": {
+    "forms": [
+      "Preț: de la cel mai mic la cel mai mare"
+    ],
+    "origin": "existing_pack"
+  },
+  "b972a3f86a75d2f7": {
+    "forms": [
+      "Preț: de la mare la mic"
+    ],
+    "origin": "existing_pack"
+  },
+  "e95c2a52ae696167": {
+    "forms": [
+      "Relevanță"
+    ],
+    "origin": "existing_pack"
+  },
+  "d94376cd3d07b399": {
+    "forms": [
+      "%1$s din %2$s %3$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "bec706d1920ecce1": {
+    "forms": [
+      "Sortare după"
+    ],
+    "origin": "existing_pack"
+  },
+  "6c1b33343bd7e0e7": {
+    "forms": [
+      "Mergi"
+    ],
+    "origin": "existing_pack"
+  },
+  "351acbe33a76ecce": {
+    "forms": [
+      "Anterior"
+    ],
+    "origin": "existing_pack"
+  },
+  "7e4e8da770968702": {
+    "forms": [
+      "Următor"
+    ],
+    "origin": "existing_pack"
+  },
+  "b5400087c55aa6cb": {
+    "forms": [
+      "Pagina %1$s din %2$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "57b46a1e87bd909d": {
+    "forms": [
+      "Paginare"
+    ],
+    "origin": "existing_pack"
+  },
+  "140a6c089deba3ca": {
+    "forms": [
+      "Încarcă mai multe"
+    ],
+    "origin": "existing_pack"
+  },
+  "9bf8514dfc21c026": {
+    "forms": [
+      "rezultate"
+    ],
+    "origin": "existing_pack"
+  },
+  "6e4d9fdf981ab59b": {
+    "forms": [
+      "Pagina generată %s."
+    ],
+    "origin": "existing_pack"
+  },
+  "6be9663633d2624f": {
+    "forms": [
+      "Nu sunt afișate evaluări sau recenzii de niciun fel pe această pagină."
+    ],
+    "origin": "existing_pack"
+  },
+  "c06be57752a4e97a": {
+    "forms": [
+      "Proveniența datelor."
+    ],
+    "origin": "existing_pack"
+  },
+  "3bdef46e81cd496b": {
+    "forms": [
+      "Date despre produs din catalogul nostru."
+    ],
+    "origin": "existing_pack"
+  },
+  "e93b8c59b92133ba": {
+    "forms": [
+      "Date despre produs din catalogul nostru, actualizate ultima dată %s."
+    ],
+    "origin": "existing_pack"
+  },
+  "dacc18f328aa582a": {
+    "forms": [
+      "Cerere de ofertă"
+    ],
+    "origin": "existing_pack"
+  },
+  "9c271b119ec0417f": {
+    "forms": [
+      "Asistență automată"
+    ],
+    "origin": "existing_pack"
+  },
+  "9af5eb680c30f909": {
+    "forms": [
+      "Despre noi"
+    ],
+    "origin": "existing_pack"
+  },
+  "d53993fa5441906e": {
+    "forms": [
+      "Contactați-ne"
+    ],
+    "origin": "existing_pack"
+  },
+  "61a6c82db60b0917": {
+    "forms": [
+      "Solicită o ofertă"
+    ],
+    "origin": "existing_pack"
+  },
+  "c9fbe61a5512451d": {
+    "forms": [
+      "Comenzile dumneavoastră"
+    ],
+    "origin": "existing_pack"
+  },
+  "6f026990bb818cb5": {
+    "forms": [
+      "Lista dumneavoastră de oferte"
+    ],
+    "origin": "existing_pack"
+  },
+  "4e84ba2e9fb4e9f0": {
+    "forms": [
+      "Politica de confidențialitate"
+    ],
+    "origin": "existing_pack"
+  },
+  "6c011d16def3725f": {
+    "forms": [
+      "Termeni și condiții"
+    ],
+    "origin": "existing_pack"
+  },
+  "f58a016cd4467b6d": {
+    "forms": [
+      "articole"
+    ],
+    "origin": "existing_pack"
+  },
+  "33e0e2b95495dd31": {
+    "forms": [
+      "Cele mai bine aprovizionate departamente"
+    ],
+    "origin": "existing_pack"
+  },
+  "4566ef3030ced14b": {
+    "forms": [
+      "Înapoi în sus"
+    ],
+    "origin": "existing_pack"
+  },
+  "3161135746d50cac": {
+    "forms": [
+      "Subsol"
+    ],
+    "origin": "existing_pack"
+  },
+  "06917a4d5cea07e8": {
+    "forms": [
+      "Nimic salvat încă. Utilizați \"Adaugă în lista de oferte\" pe orice produs."
+    ],
+    "origin": "existing_pack"
+  },
+  "f82815087a9eac7d": {
+    "forms": [
+      "Trimiteți această cerere de ofertă prin e-mail"
+    ],
+    "origin": "existing_pack"
+  },
+  "207aeb83ca64ac87": {
+    "forms": [
+      "Salvat doar în acest browser."
+    ],
+    "origin": "existing_pack"
+  },
+  "a8448311020e252b": {
+    "forms": [
+      "Rafinați rezultatele"
+    ],
+    "origin": "existing_pack"
+  },
+  "d379916bb5af6a14": {
+    "forms": [
+      "Departament"
+    ],
+    "origin": "existing_pack"
+  },
+  "45067f35a854da92": {
+    "forms": [
+      "Disponibilitate"
+    ],
+    "origin": "existing_pack"
+  },
+  "2a9a192b4e17ec92": {
+    "forms": [
+      "În stoc acum"
+    ],
+    "origin": "existing_pack"
+  },
+  "c3efb9efcd653abb": {
+    "forms": [
+      "Filtrele restrâng rezultatele deja încărcate pe această pagină; linkurile de mai sus deschid listele complete de departamente."
+    ],
+    "origin": "existing_pack"
+  },
+  "296c8e0c68f823fd": {
+    "forms": [
+      "acest produs"
+    ],
+    "origin": "existing_pack"
+  },
+  "76d7bffcf8017864": {
+    "forms": [
+      "Cum pot obține un preț pentru %s?"
+    ],
+    "origin": "existing_pack"
+  },
+  "859aced843584b64": {
+    "forms": [
+      "Pot comanda o singură unitate?"
+    ],
+    "origin": "existing_pack"
+  },
+  "4ebc8fcf2ccfebfb": {
+    "forms": [
+      "Puteți livra direct la clientul meu?"
+    ],
+    "origin": "existing_pack"
+  },
+  "404229397c6c12d6": {
+    "forms": [
+      "Cum returnez un articol?"
+    ],
+    "origin": "existing_pack"
+  },
+  "ff7c782e15338347": {
+    "forms": [
+      "Ce garanție se aplică?"
+    ],
+    "origin": "existing_pack"
+  },
+  "0b2ac7b89ec5a805": {
+    "forms": [
+      "Am nevoie de un cont comercial pentru a comanda?"
+    ],
+    "origin": "existing_pack"
+  },
+  "2a68cdfb30ea3b37": {
+    "forms": [
+      "De la cine cumpărați"
+    ],
+    "origin": "existing_pack"
+  },
+  "c0d36c106c8b227d": {
+    "forms": [
+      "Cumpărați de la %1$s. Întrebări: %2$s."
+    ],
+    "origin": "existing_pack"
+  },
+  "4e98bddb0b38463e": {
+    "forms": [
+      "Cumpărați de la %s."
+    ],
+    "origin": "existing_pack"
+  },
+  "f1d999d3fb702dcf": {
+    "forms": [
+      "TVA"
+    ],
+    "origin": "existing_pack"
+  },
+  "b604c2d5cb8c39ce": {
+    "forms": [
+      "TVA este afișată pe factura noastră cu TVA."
+    ],
+    "origin": "existing_pack"
+  },
+  "9cd8c1c6d29c4ff1": {
+    "forms": [
+      "Cumpărături de la noi"
+    ],
+    "origin": "existing_pack"
+  },
+  "2b1b3f1e11377b57": {
+    "forms": [
+      "Această pagină nu afișează prețuri până când prețurile sunt configurate pentru destinația dumneavoastră."
+    ],
+    "origin": "existing_pack"
+  },
+  "2d8c074218827208": {
+    "forms": [
+      "Coșul nu este disponibil până când prețurile sunt configurate."
+    ],
+    "origin": "existing_pack"
+  },
+  "9c6e48cc7e0a841f": {
+    "forms": [
+      "Prețurile, TVA și livrarea provin de la magazin în momentul în care această pagină este afișată."
+    ],
+    "origin": "existing_pack"
+  },
+  "c42ae48b2fc95efb": {
+    "forms": [
+      "Publicat"
+    ],
+    "origin": "existing_pack"
+  },
+  "3dc0a320beb95a6f": {
+    "forms": [
+      "Nu este publicat nimic aici încă."
+    ],
+    "origin": "existing_pack"
+  },
+  "8cd40b541e6b3393": {
+    "forms": [
+      "Conectat ca %s. Comenzile, adresele și detaliile contului dumneavoastră se află pe filele de mai jos."
+    ],
+    "origin": "existing_pack"
+  },
+  "9fbc82119b2952ea": {
+    "forms": [
+      "Contul dumneavoastră comercial"
+    ],
+    "origin": "existing_pack"
+  },
+  "3211411d7222d73d": {
+    "forms": [
+      "Coșul dumneavoastră conține %d articol.",
+      "Coșul dumneavoastră conține %d articole.",
+      "Coșul dumneavoastră conține %d articole."
+    ],
+    "origin": "existing_pack"
+  },
+  "b8276828c5dc91d7": {
+    "forms": [
+      "Prețuri fără TVA; TVA afișată separat la finalizarea comenzii, iar livrarea este afișată aici înainte de finalizarea comenzii."
+    ],
+    "origin": "existing_pack"
+  },
+  "20293aaa1bcf6253": {
+    "forms": [
+      "Taxa de vânzări este calculată la finalizarea comenzii, iar livrarea este afișată aici înainte de finalizarea comenzii."
+    ],
+    "origin": "existing_pack"
+  },
+  "1df3a8b65007c733": {
+    "forms": [
+      "Prețurile totale sunt afișate, iar livrarea este afișată aici înainte de finalizarea comenzii."
+    ],
+    "origin": "existing_pack"
+  },
+  "07e6af78eaf0a3f7": {
+    "forms": [
+      "Livrarea este afișată aici înainte de finalizarea comenzii."
+    ],
+    "origin": "existing_pack"
+  },
+  "9d15bf2337b29074": {
+    "forms": [
+      "Coșul dumneavoastră este gol. Adăugați produse din orice departament sau creați o listă de oferte în schimb."
+    ],
+    "origin": "existing_pack"
+  },
+  "c17cc78837a75da2": {
+    "forms": [
+      "Cerere de ofertă pentru coș (%d articol)",
+      "Cerere de ofertă pentru coș (%d articole)",
+      "Cerere de ofertă pentru coș (%d articole)"
+    ],
+    "origin": "existing_pack"
+  },
+  "8c1a913303108960": {
+    "forms": [
+      "Solicitați o ofertă pentru acest coș"
+    ],
+    "origin": "existing_pack"
+  },
+  "a13068b797ee8940": {
+    "forms": [
+      "Coșul dumneavoastră"
+    ],
+    "origin": "existing_pack"
+  },
+  "8ac392072faca1cb": {
+    "forms": [
+      "Detalii, livrare și plată pe o singură pagină. Prețuri fără TVA; TVA afișată separat la finalizarea comenzii, iar totalul comenzii include livrarea."
+    ],
+    "origin": "existing_pack"
+  },
+  "14242103aaba6a7f": {
+    "forms": [
+      "Detalii, livrare și plată pe o singură pagină. Taxa de vânzări este calculată la finalizarea comenzii, iar totalul comenzii include livrarea."
+    ],
+    "origin": "existing_pack"
+  },
+  "639039e6df4ae979": {
+    "forms": [
+      "Detalii, livrare și plată pe o singură pagină. Prețurile totale sunt afișate, iar totalul comenzii include livrarea."
+    ],
+    "origin": "existing_pack"
+  },
+  "9c5afeed2fa1aa2e": {
+    "forms": [
+      "Detalii, livrare și plată pe o singură pagină. Totalul comenzii include livrarea."
+    ],
+    "origin": "existing_pack"
+  },
+  "724e8b02e8aaef5c": {
+    "forms": [
+      "Finalizare comandă"
+    ],
+    "origin": "existing_pack"
+  },
+  "5c0e00b52ebf4c3e": {
+    "forms": [
+      "Pagina"
+    ],
+    "origin": "existing_pack"
+  },
+  "890c7d4597fafe2a": {
+    "forms": [
+      "rezultate pentru “%s”"
+    ],
+    "origin": "existing_pack"
+  },
+  "590de92c6d6e32d0": {
+    "forms": [
+      "Nu l-ați găsit?"
+    ],
+    "origin": "existing_pack"
+  },
+  "92760df8f7ed1ecd": {
+    "forms": [
+      "Restrângeți aceste rezultate, răsfoiți departamentul sau contactați o persoană."
+    ],
+    "origin": "existing_pack"
+  },
+  "03ad7e25c75d3798": {
+    "forms": [
+      "Restrângeți aceste rezultate sau răsfoiți departamentul."
+    ],
+    "origin": "existing_pack"
+  },
+  "bfda690802568247": {
+    "forms": [
+      "Rafinați în cadrul acestor rezultate."
+    ],
+    "origin": "existing_pack"
+  },
+  "bc019c7a62fa82da": {
+    "forms": [
+      "Adăugați cuvinte pentru a restrânge aceste rezultate."
+    ],
+    "origin": "existing_pack"
+  },
+  "1a9057677b13822e": {
+    "forms": [
+      "Rafinați."
+    ],
+    "origin": "existing_pack"
+  },
+  "818127d7a9e90471": {
+    "forms": [
+      "Răsfoiți departamentul."
+    ],
+    "origin": "existing_pack"
+  },
+  "5e7b7452ae3cc57d": {
+    "forms": [
+      "Răsfoiți totul din %s."
+    ],
+    "origin": "existing_pack"
+  },
+  "067eb1cfb513db7f": {
+    "forms": [
+      "Am căutat “%s” și am nevoie de ajutor pentru a găsi articolul potrivit."
+    ],
+    "origin": "existing_pack"
+  },
+  "157ec9f879d3e0db": {
+    "forms": [
+      "Întrebați-ne despre “%s”."
+    ],
+    "origin": "existing_pack"
+  },
+  "c5f0867433bb2c5b": {
+    "forms": [
+      "Întrebați asistentul automat."
+    ],
+    "origin": "existing_pack"
+  },
+  "45a96462a0a6a34b": {
+    "forms": [
+      "Niciun produs nu corespunde cu “%1$s” la %2$s. Încercați cuvinte diferite sau un departament de mai jos."
+    ],
+    "origin": "existing_pack"
+  },
+  "47c6d1dec4292bdd": {
+    "forms": [
+      "Nimic nu a corespuns cu “%s”."
+    ],
+    "origin": "existing_pack"
+  },
+  "dd0939427c0c3f53": {
+    "forms": [
+      "Încercați cuvinte diferite, începeți de la un departament sau întrebați o persoană."
+    ],
+    "origin": "existing_pack"
+  },
+  "bf991c96958ab92c": {
+    "forms": [
+      "Încercați cuvinte diferite sau începeți de la un departament."
+    ],
+    "origin": "existing_pack"
+  },
+  "d9ad2c0b900da90d": {
+    "forms": [
+      "Căutați din nou."
+    ],
+    "origin": "existing_pack"
+  },
+  "b63cf8eec99762b4": {
+    "forms": [
+      "Încercați mai puține sau cuvinte diferite."
+    ],
+    "origin": "existing_pack"
+  },
+  "c8ab478e913b40d7": {
+    "forms": [
+      "Căutați."
+    ],
+    "origin": "existing_pack"
+  },
+  "184a51ab80096026": {
+    "forms": [
+      "Am căutat “%s” și nu am găsit ceea ce aveți nevoie."
+    ],
+    "origin": "existing_pack"
+  },
+  "f0e504daa882fe85": {
+    "forms": [
+      "Întrebare despre produs: %s."
+    ],
+    "origin": "existing_pack"
+  },
+  "fbaef773a043246b": {
+    "forms": [
+      "%1$s rezultat pentru “%2$s” la %3$s.",
+      "%1$s rezultate pentru “%2$s” la %3$s.",
+      "%1$s rezultate pentru “%2$s” la %3$s."
+    ],
+    "origin": "existing_pack"
+  },
+  "23b876b656e193bd": {
+    "forms": [
+      ", condus de %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "b672ca2a41520b19": {
+    "forms": [
+      "Fapte esențiale"
+    ],
+    "origin": "existing_pack"
+  },
+  "357fd39983d19301": {
+    "forms": [
+      "Rezultate"
+    ],
+    "origin": "existing_pack"
+  },
+  "bcaa3aa5292021b2": {
+    "forms": [
+      "Mărci pe această pagină"
+    ],
+    "origin": "existing_pack"
+  },
+  "9c08103ba6101980": {
+    "forms": [
+      "Departamente pe această pagină"
+    ],
+    "origin": "existing_pack"
+  },
+  "77d42fd3d0c2848d": {
+    "forms": [
+      "În stoc pe această pagină"
+    ],
+    "origin": "existing_pack"
+  },
+  "dcf461659d7b4e4a": {
+    "forms": [
+      "Caută %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "02ca3b76abbd5600": {
+    "forms": [
+      "Caută în departament"
+    ],
+    "origin": "existing_pack"
+  },
+  "0cfcbdb3f796cca6": {
+    "forms": [
+      "Toate departamentele"
+    ],
+    "origin": "existing_pack"
+  },
+  "87eea86828518f09": {
+    "forms": [
+      "O temă de catalog comercial pentru WordPress și WooCommerce. Arhitectura dovedită a unei piețe mari - bandă de antet cu căutare de departamente, bandă de departamente, rezultate în rânduri de listă cu o bară laterală de rafinare, o pagină de produs cu fișă de date cu o cutie de cumpărare lipicioasă, pagina principală în rânduri de carduri - redată în propriul sistem de design turcoaz și ambră. Preț la cerere în mod implicit cu o listă de oferte pe partea clientului; prețurile sunt afișate pe destinație (fără TVA, cu TVA afișată separat, un total inclusiv TVA sau plus taxa de vânzări aplicabilă, în funcție de locul în care se află cumpărătorul) și coșul WooCommerce atunci când este activat. Fără reduceri de vânzări, prețuri vechi, evaluări în stele, recenzii sau insigne de bestseller, niciodată. Un asistent automatizat de primă parte răspunde de pe pagină și de termenii dumneavoastră publicați. Un grafic JSON-LD pe pagină, crawlere de căutare AI permise în robots.txt. Fonturi, scripturi și stiluri sunt toate locale: nicio solicitare terță parte la încărcarea paginii; documentele producătorului se deschid la cerere ca link-uri simple."
+    ],
+    "origin": "existing_pack"
+  },
+  "f6b4379102cb2b15": {
+    "forms": [
+      "Deschideți un departament din lista din stânga pentru a vedea doar acel tip de produs."
+    ],
+    "origin": "existing_pack"
+  },
+  "00f08b2c62224a28": {
+    "forms": [
+      "Verificați disponibilitatea pe fiecare rând: În stoc sau Disponibilitate la cerere, cu ora de livrare acolo unde magazinul o publică."
+    ],
+    "origin": "existing_pack"
+  },
+  "e4ee24cc654eca12": {
+    "forms": [
+      "Am nevoie de ajutor pentru a alege din %s."
+    ],
+    "origin": "existing_pack"
+  },
+  "3ba116e4050a2ea7": {
+    "forms": [
+      "Cumpărarea %s de la noi"
+    ],
+    "origin": "existing_pack"
+  },
+  "3aa308a3450c4bcc": {
+    "forms": [
+      "%1$s la %2$s: %3$s produse de la %4$s mărci"
+    ],
+    "origin": "existing_pack"
+  },
+  "889e371c40ed92d7": {
+    "forms": [
+      "%1$s la %2$s: %3$s produse"
+    ],
+    "origin": "existing_pack"
+  },
+  "2e1cf1c3b7ced879": {
+    "forms": [
+      "Produse"
+    ],
+    "origin": "existing_pack"
+  },
+  "7139ace8e9d24fd4": {
+    "forms": [
+      "Mărci"
+    ],
+    "origin": "existing_pack"
+  },
+  "eac13ddc6286cfc6": {
+    "forms": [
+      "Listă actualizată"
+    ],
+    "origin": "existing_pack"
+  },
+  "151f76189a3158d8": {
+    "forms": [
+      "rezultate în %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "d17acbe8bf9b1232": {
+    "forms": [
+      "Încă nu sunt listate produse în această categorie. Întrebați-ne: găsim produse pentru comerț la cerere."
+    ],
+    "origin": "existing_pack"
+  },
+  "146b2d560cddd07e": {
+    "forms": [
+      "Aveți nevoie de ajutor pentru a alege?"
+    ],
+    "origin": "existing_pack"
+  },
+  "798ecbd6e3cffb63": {
+    "forms": [
+      "Un ghid scurt construit doar din faptele listate pe această pagină."
+    ],
+    "origin": "existing_pack"
+  },
+  "3ae8073dbb190831": {
+    "forms": [
+      "Restrângeți după marcă în Refine results: această pagină listează %s și altele."
+    ],
+    "origin": "existing_pack"
+  },
+  "cbd6a4d641c703c6": {
+    "forms": [
+      "%d fapt",
+      "%d fapte",
+      "%d de fapte"
+    ],
+    "origin": "existing_pack"
+  },
+  "a3099f559fb88134": {
+    "forms": [
+      "Filtrați specificațiile"
+    ],
+    "origin": "existing_pack"
+  },
+  "464cc389e902a960": {
+    "forms": [
+      "de exemplu, greutate, culoare, garanție"
+    ],
+    "origin": "existing_pack"
+  },
+  "906cf77222fe3591": {
+    "forms": [
+      "Informații despre produs"
+    ],
+    "origin": "existing_pack"
+  },
+  "a9b6680d3afac9f6": {
+    "forms": [
+      "Specificații așa cum sunt listate în catalogul nostru. Rândurile care indică un preț, evaluare, recenzie sau clasament nu sunt afișate niciodată."
+    ],
+    "origin": "existing_pack"
+  },
+  "6cb6cfeebe437284": {
+    "forms": [
+      "%1$d fapt în %2$d grupuri"
+    ],
+    "origin": "existing_pack"
+  },
+  "5b6d50e60f8f14b3": {
+    "forms": [
+      "Deschideți %s într-o filă nouă"
+    ],
+    "origin": "existing_pack"
+  },
+  "35a546b3e743cf69": {
+    "forms": [
+      "deschide site-ul producătorului"
+    ],
+    "origin": "existing_pack"
+  },
+  "2997905503ef3be2": {
+    "forms": [
+      "Ghiduri și documente despre produs"
+    ],
+    "origin": "existing_pack"
+  },
+  "c0580c350686e300": {
+    "forms": [
+      "Documente ale producătorului · se deschide aici, încărcate doar când îl deschideți"
+    ],
+    "origin": "existing_pack"
+  },
+  "514ff9b831440ddd": {
+    "forms": [
+      "Documente ale producătorului · link către site-ul producătorului"
+    ],
+    "origin": "existing_pack"
+  },
+  "c06344f2c77e714f": {
+    "forms": [
+      "Ce conține pachetul"
+    ],
+    "origin": "existing_pack"
+  },
+  "26184f7fb162e047": {
+    "forms": [
+      "Așa cum este specificat de producător."
+    ],
+    "origin": "existing_pack"
+  },
+  "5cecacdd344a4e7f": {
+    "forms": [
+      "Întrebare: %1$s (%2$s)"
+    ],
+    "origin": "existing_pack"
+  },
+  "67d35fc3c69f7cb0": {
+    "forms": [
+      "Adresați o întrebare asistentului automat despre acest produs"
+    ],
+    "origin": "existing_pack"
+  },
+  "7262f4db56e0a492": {
+    "forms": [
+      "De exemplu, ce interfețe, puteți livra la clientul meu"
+    ],
+    "origin": "existing_pack"
+  },
+  "fd3a7e2776c3189b": {
+    "forms": [
+      "Întrebări și răspunsuri"
+    ],
+    "origin": "existing_pack"
+  },
+  "5319c8a300727a1d": {
+    "forms": [
+      "Răspunsurile comerciale restatează termenii noștri publicați și menționează clauza. Nu publicăm întrebările sau răspunsurile altor clienți."
+    ],
+    "origin": "existing_pack"
+  },
+  "b01cfc186b3024d5": {
+    "forms": [
+      "%d întrebare răspunsă",
+      "%d întrebări răspuns",
+      "%d întrebări răspuns"
+    ],
+    "origin": "existing_pack"
+  },
+  "dd369e5ef91f984d": {
+    "forms": [
+      "Rezumat"
+    ],
+    "origin": "existing_pack"
+  },
+  "24275e81b4384578": {
+    "forms": [
+      "Puncte cheie"
+    ],
+    "origin": "existing_pack"
+  },
+  "3b8344caa5069e06": {
+    "forms": [
+      "Descriere"
+    ],
+    "origin": "existing_pack"
+  },
+  "e651695671a6bdc4": {
+    "forms": [
+      "Specificații"
+    ],
+    "origin": "existing_pack"
+  },
+  "1eb2489aed252b16": {
+    "forms": [
+      "Documente"
+    ],
+    "origin": "existing_pack"
+  },
+  "5b1b98241909bd36": {
+    "forms": [
+      "În cutie"
+    ],
+    "origin": "existing_pack"
+  },
+  "f9a0ba7c82b90bd9": {
+    "forms": [
+      "Întrebări"
+    ],
+    "origin": "existing_pack"
+  },
+  "606e7f15d9fdc7c1": {
+    "forms": [
+      "Cumpără"
+    ],
+    "origin": "existing_pack"
+  },
+  "f58e05da8490f124": {
+    "forms": [
+      "Pe această pagină"
+    ],
+    "origin": "existing_pack"
+  },
+  "99cef1ec0dcaf315": {
+    "forms": [
+      "Doar dumneavoastră puteți vedea această notă: titlul produsului nu este afișat cumpărătorilor deoarece nu trece de bariera de conținut DMCC a temei (un nume de promoție, un preț, o evaluare, un clasament sau o afirmație de urgență, sau un număr care nu se leagă de nicio unitate). Cumpărătorii văd SKU-ul ca titlu, iar produsul este ascuns din listări până când titlul este editat."
+    ],
+    "origin": "existing_pack"
+  },
+  "5eafcd42bcd275bd": {
+    "forms": [
+      "de"
+    ],
+    "origin": "existing_pack"
+  },
+  "ae33652a624545af": {
+    "forms": [
+      "SKU"
+    ],
+    "origin": "existing_pack"
+  },
+  "1ef15a8fe9c79ad9": {
+    "forms": [
+      "Dintr-o privire"
+    ],
+    "origin": "existing_pack"
+  },
+  "5cf068d648ce1426": {
+    "forms": [
+      "Despre acest articol"
+    ],
+    "origin": "existing_pack"
+  },
+  "4e9e5bc43e112377": {
+    "forms": [
+      "Produsul %1$s"
+    ],
+    "origin": "existing_pack"
+  },
+  "c891b4675b87b792": {
+    "forms": [
+      "(număr de piesă %s)"
+    ],
+    "origin": "existing_pack"
+  },
+  "7152e5d23bf4b023": {
+    "forms": [
+      "este fabricat de %s și"
+    ],
+    "origin": "existing_pack"
+  },
+  "c1c5cf4e158744e3": {
+    "forms": [
+      "este furnizat comerțului, iar oferte sunt disponibile pentru cantități mai mari."
+    ],
+    "origin": "existing_pack"
+  },
+  "877fd5e6323f4178": {
+    "forms": [
+      "este furnizat comerțului, cu prețuri la cerere."
+    ],
+    "origin": "existing_pack"
+  },
+  "43d602c0431e87e6": {
+    "forms": [
+      "În cuvintele %s"
+    ],
+    "origin": "existing_pack"
+  },
+  "bdbd8b1151d71a93": {
+    "forms": [
+      "Copie de la producător, reprodusă din datele produsului %s. Afirmațiile cu condiții atașate și cele care nu sunt susținute de tabelul cu specificații sunt omise."
+    ],
+    "origin": "existing_pack"
+  },
+  "c8459e6bf3eca7db": {
+    "forms": [
+      "Descrierea produsului"
+    ],
+    "origin": "existing_pack"
+  },
+  "cda7150644d10883": {
+    "forms": [
+      "Catalog comercial"
+    ],
+    "origin": "existing_pack"
+  },
+  "3a733658a9ab7fa3": {
+    "forms": [
+      "Produs"
+    ],
+    "origin": "existing_pack"
+  },
+  "e8cfdb2808f54a31": {
+    "forms": [
+      "Arhivă"
+    ],
+    "origin": "existing_pack"
+  },
+  "01d764825b039be1": {
+    "forms": [
+      "Articole"
+    ],
+    "origin": "existing_pack"
+  },
+  "08430a50316c6b26": {
+    "forms": [
+      "Articol"
+    ],
+    "origin": "existing_pack"
+  },
+  "f1b4af0ad10468ad": {
+    "forms": [
+      "Spuneți-ne de ce aveți nevoie; o persoană vă va răspunde.",
+      "Spuneți-ne de ce aveți nevoie; o persoană vă va răspunde.",
+      "Spuneți-ne de ce aveți nevoie; o persoană vă va răspunde."
+    ]
+  },
+  "a81342df4f5c4947": {
+    "forms": [
+      "Lista dumneavoastră de oferte",
+      "Lista dumneavoastră de oferte",
+      "Lista dumneavoastră de oferte"
+    ]
+  },
+  "2e167081eb5b95ae": {
+    "forms": [
+      "Nu ați găsit ceea ce căutați? Adresați-vă unei persoane",
+      "Nu ați găsit ceea ce căutați? Adresați-vă unei persoane",
+      "Nu ați găsit ceea ce căutați? Adresați-vă unei persoane"
+    ]
+  },
+  "484548b35fc667e8": {
+    "forms": [
+      "Nu pot răspunde la această întrebare de pe această pagină sau din termenii noștri, și nu voi ghici. O persoană poate: trimiteți-ne întrebarea și vă vom răspunde.",
+      "Nu pot răspunde la această întrebare de pe această pagină sau din termenii noștri, și nu voi ghici. O persoană poate: trimiteți-ne întrebarea și vă vom răspunde.",
+      "Nu pot răspunde la această întrebare de pe această pagină sau din termenii noștri, și nu voi ghici. O persoană poate: trimiteți-ne întrebarea și vă vom răspunde."
+    ]
+  },
+  "455a31a879a706c5": {
+    "forms": [
+      "Adresați-vă unei persoane în schimb",
+      "Adresați-vă unei persoane în schimb",
+      "Adresați-vă unei persoane în schimb"
+    ]
+  },
+  "2676e5f73de48ef6": {
+    "forms": [
+      "Acest număr de TVA nu a putut fi confirmat cu registrul TVA UE (VIES). Verificați-l sau lăsați câmpul gol și vă vom contacta.",
+      "Acest număr de TVA nu a putut fi confirmat cu registrul TVA UE (VIES). Verificați-l sau lăsați câmpul gol și vă vom contacta.",
+      "Acest număr de TVA nu a putut fi confirmat cu registrul TVA UE (VIES). Verificați-l sau lăsați câmpul gol și vă vom contacta."
+    ]
+  },
+  "5e26708bd0d596bf": {
+    "forms": [
+      "Aprovizionare comercială · Regatul Unit",
+      "Aprovizionare comercială · Regatul Unit",
+      "Aprovizionare comercială · Regatul Unit"
+    ]
+  },
+  "aed07c573d497b64": {
+    "forms": [
+      "Să vă ajutăm",
+      "Să vă ajutăm",
+      "Să vă ajutăm"
+    ]
+  },
+  "4d98195ada48db71": {
+    "forms": [
+      "La adresa dumneavoastră sau direct la clientul final. Contractul se formează atunci când vă trimitem o Confirmare de expediere - sau, pentru bunurile trimise direct clientului dumneavoastră, o Confirmare de rezervare.",
+      "La adresa dumneavoastră sau direct la clientul final. Contractul se formează atunci când vă trimitem o Confirmare de expediere - sau, pentru bunurile trimise direct clientului dumneavoastră, o Confirmare de rezervare.",
+      "La adresa dumneavoastră sau direct la clientul final. Contractul se formează atunci când vă trimitem o Confirmare de expediere - sau, pentru bunurile trimise direct clientului dumneavoastră, o Confirmare de rezervare."
+    ]
+  },
+  "c9aa8f5915f7f782": {
+    "forms": [
+      "theme2exsel",
+      "theme2exsel",
+      "theme2exsel"
+    ]
+  },
+  "9f0aef70648ef8df": {
+    "forms": [
+      "Card de răspuns pentru pagina principală"
+    ]
+  },
+  "a0e2246ae99e43f8": {
+    "forms": [
+      "Vă atribuim orice drepturi de garanție sau garanție pe care le deținem împotriva producătorului. Asta transferă drepturile noastre, nu le adaugă."
+    ]
+  },
+  "d80ed4cd9a04fb71": {
+    "forms": [
+      "Trebuie să vă înregistrați un cont și să treceți verificările noastre de credit înainte de a putea plasa o comandă; un cont de credit poate fi solicitat și poate fi refuzat."
+    ]
+  },
+  "9517cf31d56cac76": {
+    "forms": [
+      "Vă rugăm să oferiți prețuri comerciale, disponibilitate și termen de livrare."
+    ]
+  },
+  "325d761ae02db88d": {
+    "forms": [
+      "Prețuri fără TVA; TVA afișată separat la finalizarea comenzii. Adăugați în coș sau creați o listă de oferte și vă vom răspunde cu termeni comerciali."
+    ]
+  },
+  "03454937bb9c6b24": {
+    "forms": [
+      "Taxa de vânzări este calculată la finalizarea comenzii. Adăugați în coș sau creați o listă de oferte și vă vom răspunde cu termeni comerciali."
+    ]
+  },
+  "772002278c8cf944": {
+    "forms": [
+      "Prețurile totale sunt afișate. Adăugați în coș sau creați o listă de oferte și vă vom răspunde cu termeni comerciali."
+    ]
+  },
+  "81dde6784fee22f4": {
+    "forms": [
+      "Preț la cerere, unități individuale binevenite: creați o listă de oferte și vă vom răspunde cu prețuri comerciale."
+    ]
+  },
+  "301366e7582442c1": {
+    "forms": [
+      "Cu ce vă putem ajuta?"
+    ]
+  },
+  "7c58d89ab318560e": {
+    "forms": [
+      "Autentificați-vă pentru ofertele, comenzile și termenii comerciali salvate."
+    ]
+  },
+  "e8a20c2b76259d6f": {
+    "forms": [
+      "%1$s – %2$s",
+      "%1$s – %2$s",
+      "%1$s – %2$s"
+    ]
+  },
+  "b69f0160c4eee538": {
+    "forms": [
+      "Total %s",
+      "Total %s",
+      "Total %s"
+    ]
+  },
+  "a5e8306c834b3da5": {
+    "forms": [
+      "Nu ați găsit răspunsul aici? Trimiteți-ne întrebarea cu referința produsului atașată și vă vom răspunde împreună cu oferta dumneavoastră.",
+      "Nu ați găsit răspunsul aici? Trimiteți-ne întrebarea cu referința produsului atașată și vă vom răspunde împreună cu oferta dumneavoastră.",
+      "Nu ați găsit răspunsul aici? Trimiteți-ne întrebarea cu referința produsului atașată și vă vom răspunde împreună cu oferta dumneavoastră."
+    ]
+  },
+  "1666f7aba1925da7": {
+    "forms": [
+      "Adresați-vă unei persoane de pe pagina noastră de contact – menționați referința produsului %s în mesajul dumneavoastră.",
+      "Adresați-vă unei persoane de pe pagina noastră de contact – menționați referința produsului %s în mesajul dumneavoastră.",
+      "Adresați-vă unei persoane de pe pagina noastră de contact – menționați referința produsului %s în mesajul dumneavoastră."
+    ]
+  },
+  "d8fd86e47dd71be2": {
+    "forms": [
+      "Zoom",
+      "Zoom",
+      "Zoom"
+    ]
+  },
+  "bac2090945a9b655": {
+    "forms": [
+      "%1$s la %2$s: navigați după departament sau marcă și creați o listă de oferte; vă vom răspunde cu prețuri comerciale, disponibilitate și termen de livrare.",
+      "%1$s la %2$s: navigați după departament sau marcă și creați o listă de oferte; vă vom răspunde cu prețuri comerciale, disponibilitate și termen de livrare.",
+      "%1$s la %2$s: navigați după departament sau marcă și creați o listă de oferte; vă vom răspunde cu prețuri comerciale, disponibilitate și termen de livrare."
+    ]
+  },
+  "946c2ff4c2b65a26": {
+    "forms": [
+      "Bună ziua, autentificați-vă",
+      "Bună ziua, autentificați-vă",
+      "Bună ziua, autentificați-vă"
+    ]
+  },
+  "d544fa95b71c4c1c": {
+    "forms": [
+      "Breadcrumb",
+      "Breadcrumb",
+      "Breadcrumb"
+    ]
+  },
+  "ab2346573fcf7e13": {
+    "forms": [
+      "MPN / SKU",
+      "MPN / SKU",
+      "MPN / SKU"
+    ]
+  },
+  "a3ec25f9fc1bc12c": {
+    "forms": [
+      "Dropshipping",
+      "Dropshipping",
+      "Dropshipping"
+    ]
+  },
+  "934334b159b6a22e": {
+    "forms": [
+      "Salvat doar în acest browser. Emailul este trimis către %s cu articolele dumneavoastră listate; vă răspundem cu prețuri comerciale și disponibilitate.",
+      "Salvat doar în acest browser. Emailul este trimis către %s cu articolele dumneavoastră listate; vă răspundem cu prețuri comerciale și disponibilitate.",
+      "Salvat doar în acest browser. Emailul este trimis către %s cu articolele dumneavoastră listate; vă răspundem cu prețuri comerciale și disponibilitate."
+    ]
+  },
+  "f24469364b13d98a": {
+    "forms": [
+      "Autentificați-vă sau înregistrați-vă pentru un cont comercial pentru a vedea comenzile, adresele și condițiile comerciale dumneavoastră.",
+      "Autentificați-vă sau înregistrați-vă pentru un cont comercial pentru a vedea comenzile, adresele și condițiile comerciale dumneavoastră.",
+      "Autentificați-vă sau înregistrați-vă pentru un cont comercial pentru a vedea comenzile, adresele și condițiile comerciale dumneavoastră."
+    ]
+  },
+  "19c181c93853eca7": {
+    "forms": [
+      "Vă răspundem prin email cu prețuri comerciale, disponibilitate și termen de livrare.",
+      "Vă răspundem prin email cu prețuri comerciale, disponibilitate și termen de livrare.",
+      "Vă răspundem prin email cu prețuri comerciale, disponibilitate și termen de livrare."
+    ]
+  },
+  "f240a533cf662030": {
+    "forms": [
+      "Nu există produse care să corespundă cu “%1$s” la %2$s. Încercați cuvinte diferite sau un departament de mai jos, sau contactați o persoană: vă răspundem.",
+      "Nu există produse care să corespundă cu “%1$s” la %2$s. Încercați cuvinte diferite sau un departament de mai jos, sau contactați o persoană: vă răspundem.",
+      "Nu există produse care să corespundă cu “%1$s” la %2$s. Încercați cuvinte diferite sau un departament de mai jos, sau contactați o persoană: vă răspundem."
+    ]
+  },
+  "7f7e920ea0aa604e": {
+    "forms": [
+      ". Adăugați în coș sau creați o listă de oferte și vă răspundem cu termeni comerciali.",
+      ". Adăugați în coș sau creați o listă de oferte și vă răspundem cu termeni comerciali.",
+      ". Adăugați în coș sau creați o listă de oferte și vă răspundem cu termeni comerciali."
+    ]
+  },
+  "b7f807da94507496": {
+    "forms": [
+      ". Prețurile sunt disponibile la cerere: adăugați articole la o listă de oferte și vă răspundem cu prețuri comerciale.",
+      ". Prețurile sunt disponibile la cerere: adăugați articole la o listă de oferte și vă răspundem cu prețuri comerciale.",
+      ". Prețurile sunt disponibile la cerere: adăugați articole la o listă de oferte și vă răspundem cu prețuri comerciale."
+    ]
+  },
+  "2a2fafacf288291e": {
+    "forms": [
+      ". Răsfoiți pe departament sau marcă, adăugați în coș sau creați o listă de oferte și vă răspundem cu termeni comerciali.",
+      ". Răsfoiți pe departament sau marcă, adăugați în coș sau creați o listă de oferte și vă răspundem cu termeni comerciali.",
+      ". Răsfoiți pe departament sau marcă, adăugați în coș sau creați o listă de oferte și vă răspundem cu termeni comerciali."
+    ]
+  },
+  "a69ebda7530c342b": {
+    "forms": [
+      ", furnizat comerțului cu prețuri disponibile la cerere. Răsfoiți pe departament sau marcă, adăugați ce aveți nevoie la o listă de oferte și vă răspundem cu prețuri comerciale, disponibilitate și termen de livrare.",
+      ", furnizat comerțului cu prețuri disponibile la cerere. Răsfoiți pe departament sau marcă, adăugați ce aveți nevoie la o listă de oferte și vă răspundem cu prețuri comerciale, disponibilitate și termen de livrare.",
+      ", furnizat comerțului cu prețuri disponibile la cerere. Răsfoiți pe departament sau marcă, adăugați ce aveți nevoie la o listă de oferte și vă răspundem cu prețuri comerciale, disponibilitate și termen de livrare."
+    ]
+  },
+  "fba2b731dcef3977": {
+    "forms": [
+      "Plată"
+    ],
+    "origin": "curated_payment_label"
+  },
+  "4e0a23d1950a18c8": {
+    "forms": [
+      "Informații juridice"
+    ],
+    "origin": "curated_footer_label"
+  },
+  "dd8e72662a7435fc": {
+    "forms": [
+      "specificația producătorului"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "372357e94275f4b8": {
+    "forms": [
+      "%s articol",
+      "%s articole",
+      "%s de articole"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "6e832edb4aa3e289": {
+    "forms": [
+      "Toate categoriile"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "e256d0402de5cc83": {
+    "forms": [
+      "Prețuri pentru firme în răspunsul nostru"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "d92fd15550568b1c": {
+    "forms": [
+      "Oferte și comenzi salvate"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "e560217af77ebe5b": {
+    "forms": [
+      "Livrat clientului dumneavoastră"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "d60efedc049b95d9": {
+    "forms": [
+      "Politică și procedură"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "71fefa372269f18c": {
+    "forms": [
+      "Informații juridice"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "d10f86f2002a8882": {
+    "forms": [
+      "Browserul dumneavoastră nu poate reda acest fișier."
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "2841719ee7541bfc": {
+    "forms": [
+      "Deschideți direct fișierul video"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "1f0f27f8bf429d82": {
+    "forms": [
+      "Videoclip",
+      "Videoclipuri",
+      "Videoclipuri"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "0582cd13e22ecdb4": {
+    "forms": [
+      "Redat din fișierul propriu al producătorului, doar când apăsați pe redare. Nu este furnizată nicio pistă de subtitrări."
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "fbe64c9883164ced": {
+    "forms": [
+      "Videoclipul propriu de produs de la %s"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "0f9e02318283ba82": {
+    "forms": [
+      "Despre acest produs"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "c1639feb6aa6b240": {
+    "forms": [
+      "Răspunsurile despre produs reiau specificația producătorului; răspunsurile comerciale reiau termenii noștri publicați și indică clauza. Nu publicăm întrebările sau răspunsurile altor clienți."
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "2481100e69922e18": {
+    "forms": [
+      "Răspunsurile reiau specificația producătorului afișată pe această pagină. Nu publicăm întrebările sau răspunsurile altor clienți."
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "7cb57de50a4ed3a3": {
+    "forms": [
+      "Produse similare pe acest site"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "06a6e3be08c2a1a4": {
+    "forms": [
+      "Produse care au o pagină proprie aici, alese după categorie și marcă, nu potrivite cu acest model: comparați specificațiile înainte de a trimite o solicitare."
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "7108198f2a38caf6": {
+    "forms": [
+      "Produse similare"
+    ],
+    "origin": "agent:claude/machine_draft/native_review_pending/I008/2026-10-27"
+  },
+  "6d8622126378b825": {
+    "forms": [
+      "Disponibile pentru comandă online"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e3d963fa8cc527f5": {
+    "forms": [
+      "Noutăți în gama noastră"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "72d44836d9980275": {
+    "forms": [
+      "Accesorii și piese de schimb"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0cbb45f476973395": {
+    "forms": [
+      "Selecția noastră din categoria %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "b30be08a43155f4c": {
+    "forms": [
+      "Selecția noastră de la %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "9ea3c756e94c4413": {
+    "forms": [
+      "Disponibil în cantități mari"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "1a8201174688d92b": {
+    "forms": [
+      "În prim-plan: %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c95afe5d4c27bd24": {
+    "forms": [
+      "Comandă minimă %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "9f02a920344db98d": {
+    "forms": [
+      "În stoc · %s disponibile"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d40f67db93e8c446": {
+    "forms": [
+      "Termen de livrare precizat în ofertă"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "fafe32c241ad02e7": {
+    "forms": [
+      "Cod piesă %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8e5d4f2698fccd2a": {
+    "forms": [
+      "Comandă minimă %1$s · %2$s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bc25fe4306ee61ce": {
+    "forms": [
+      "Costul livrării se calculează la finalizarea comenzii sau în ofertă"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e13a4ba888905f90": {
+    "forms": [
+      "Niciun produs nu corespunde acestor filtre în %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e89c1657791e0a07": {
+    "forms": [
+      "%1$s-%2$s din %3$s rezultate pentru"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "62a7580eba1ffb0e": {
+    "forms": [
+      "țară"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2c601f61e09a7291": {
+    "forms": [
+      "Livrare în întreaga regiune %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8f5c21cdc63ee76e": {
+    "forms": [
+      "Prețurile și modul de afișare a taxelor sunt precizate pe pagina fiecărui produs și în termenii și condițiile noastre."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c3ad1438705be74f": {
+    "forms": [
+      "Se pot comanda și unități individuale; contactați-ne pentru cantități mai mari."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "7b74e3a340a9eb99": {
+    "forms": [
+      "Opțiunile, termenele și costurile livrării sunt afișate la finalizarea comenzii și pe pagina noastră despre livrare."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "125b0edb7745a6c3": {
+    "forms": [
+      "Procedura de returnare a unui articol și termenele aferente sunt precizate în politica noastră de returnare."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c588c67bf336c2a3": {
+    "forms": [
+      "Drepturile dumneavoastră de anulare sunt precizate în termenii și condițiile noastre."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e417222059f3f691": {
+    "forms": [
+      "Bunurile cumpărate pentru revânzare fac obiectul condițiilor noastre comerciale."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d14a41ac6aef17b7": {
+    "forms": [
+      "Anunțați-ne prompt dacă un articol ajunge defect, deteriorat sau nu corespunde comenzii."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4fe9dbf30047c6b4": {
+    "forms": [
+      "Garanțiile producătorului se aplică potrivit termenilor și condițiilor noastre."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2de7d5ba35b708ce": {
+    "forms": [
+      "Un cont gratuit păstrează comenzile, ofertele și facturile dumneavoastră într-un singur loc."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "eb4342829caa360c": {
+    "forms": [
+      "Eticheta destinației de livrare (antet, alte limbi decât engleza)"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "f4c952d4a12fa7da": {
+    "forms": [
+      "Regiunea de livrare (fiecare mențiune despre livrare începe cu: Livrare în întreaga regiune ...)"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "163b84627a0355b2": {
+    "forms": [
+      "Afișați condițiile comerciale"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "9fc7b7e1743218f7": {
+    "forms": [
+      "Dezactivat până când înlocuiți textul inițial de mai jos cu propriile condiții publicate."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "86998f7d82cc735a": {
+    "forms": [
+      "Nu creați linkuri către pagini de politici care conțin"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4576941de358fbb6": {
+    "forms": [
+      "Cuvinte separate prin virgulă. Tema nu afișează linkuri către pagini de termeni și condiții, returnare sau confidențialitate al căror text conține unul dintre aceste cuvinte (util în timpul rescrierii unei politici preluate)."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "f818ac5558e5ec54": {
+    "forms": [
+      "Pagina principală afișează doar produse cu preț"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "74ef4bdb41669d0b": {
+    "forms": [
+      "Dezactivat (implicit): pagina principală afișează categoriile și cele mai noi produse. Activat: dalele de produse, cardurile de mărci, cardul înalt și banda de produse afișează doar produse cu preț, iar cardurile cu preț apar primele. Necesită activarea opțiunii „Afișați prețurile”. Dacă există mai puțin de patru produse cu preț și fotografie, se afișează pagina principală obișnuită."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "277c35d8faf0ebb6": {
+    "forms": [
+      "Categorii de exclus (identificatori URL ai categoriilor, separați prin virgulă)"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bf9f04c84f7a3017": {
+    "forms": [
+      "Aceste categorii de produse și subcategoriile lor sunt excluse din secțiunea principală, cardurile paginii principale, bara de categorii și listele de categorii din subsol. Produsele și paginile categoriilor rămân disponibile."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "f168468c0a8dc32e": {
+    "forms": [
+      "Cumpărați produse %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2f993c60591827b2": {
+    "forms": [
+      "Produse cu preț"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "1bb3a1f937912903": {
+    "forms": [
+      "Mai multe produse cu preț"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "f5178e20729c3b0d": {
+    "forms": [
+      "Vedeți produsele cu preț"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "b2a8514dd5006e4a": {
+    "forms": [
+      "Produse cu preț, începând cu cele mai noi."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0b4c02c51a8a742a": {
+    "forms": [
+      "Prețuri comerciale afișate online și ofertă pentru celelalte produse."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "45c38a1b5e983616": {
+    "forms": [
+      "Articol"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "5d26af2a2d9bfdb2": {
+    "forms": [
+      "Detaliu"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "5647bf2b9bffd9b0": {
+    "forms": [
+      "Cod piesă"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "631642c8aa418408": {
+    "forms": [
+      "Descriere"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "86bf1da404aefd27": {
+    "forms": [
+      "Alte versiuni din această familie de produse"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "cee8c90925a4b53e": {
+    "forms": [
+      "Versiuni și variante"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "fddffe961b927c51": {
+    "forms": [
+      "Versiuni incluse de producător în aceeași familie. Verificați codul piesei înainte de a comanda: specificațiile diferă între versiuni."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "cfa9a9209f582853": {
+    "forms": [
+      "Piese indicate de producător pentru acest model. Piesele pe care le vindem au link către pagina lor."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "760e7c1d9c75b40f": {
+    "forms": [
+      "Siguranță și conformitate"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4977dedc37835d9b": {
+    "forms": [
+      "Detalii despre conformitate, siguranță și origine, așa cum sunt publicate de producător."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "b796f1cdb6f0fc15": {
+    "forms": [
+      "Sustenabilitate și reparații"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "124802d9cc482f03": {
+    "forms": [
+      "Doar afirmațiile producătorului despre acest produs sau familia sa."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "445fee5785734ec1": {
+    "forms": [
+      "Garanția și asistența producătorului"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ed1bdd8f5ad8f95a": {
+    "forms": [
+      "Termenii și condițiile noastre pentru acest produs"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "326e94edc3a39e35": {
+    "forms": [
+      "Garanție, returnare și asistență"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "87291951e0506137": {
+    "forms": [
+      "Termenii și condițiile noastre reiau clauza citată; textul integral se află pe pagina indicată prin link."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "3a0520a6b6e84366": {
+    "forms": [
+      "Actualizări de securitate și durata asistenței"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "6cfc8a259049e114": {
+    "forms": [
+      "Securitate și durata asistenței"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a95404c0b69a96e9": {
+    "forms": [
+      "Durata asistenței oferite de producător pentru acest produs și, pentru produsele conectate, actualizările de securitate și modul de raportare a unei vulnerabilități."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c1c65fff003bd285": {
+    "forms": [
+      "Licență și livrare"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "247b3f4ce15d7b71": {
+    "forms": [
+      "Listele de produse folosesc implicit ordinea din catalogul magazinului și pot fi sortate și începând cu cele mai noi."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "67408689b55f7db8": {
+    "forms": [
+      "Nicio listă nu este ordonată după vânzări sau popularitate."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "3dccad5e4ba5306a": {
+    "forms": [
+      "Produsele similare sunt alese după categorie și marcă, nu după vânzări."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "f0bb42bb7be4cd29": {
+    "forms": [
+      "Cum ordonăm produsele"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bde00fd2ae9c16e2": {
+    "forms": [
+      "Doar pentru personal: date Media-360"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "caae7c8280c7bd6d": {
+    "forms": [
+      "Nu a fost înregistrată nicio fișă 360 pentru acest produs."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bffb626b52de5d61": {
+    "forms": [
+      "%1$d câmpuri în contractul de date, %2$d cu valoare. Citit la %3$s."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2dc28ca2d006ae56": {
+    "forms": [
+      "%1$s: %2$d câmpuri, %3$d cu valoare"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8701727031adefbb": {
+    "forms": [
+      "Câmp"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d6301363364aed8f": {
+    "forms": [
+      "Valoare sau motivul absenței acesteia"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "9d248607386abbdc": {
+    "forms": [
+      "Sursă"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ccc4f179fa23c298": {
+    "forms": [
+      "Nivel"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d9135ae8ae1d6fc9": {
+    "forms": [
+      "Afișat în"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "05c23eed199c84d6": {
+    "forms": [
+      "Date din listarea de pe platforma comercială (introduse de vânzător, neverificate, niciodată afișate cumpărătorilor)"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "94b38947f1436d8b": {
+    "forms": [
+      "Vizibil doar personalului autentificat care poate edita produse. Acest panou nu este transmis niciodată cumpărătorilor sau motoarelor de căutare."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a7471303850e8527": {
+    "forms": [
+      "Condiții de livrare"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0f05f35e90a71581": {
+    "forms": [
+      "de ex. viteză, tensiune, dimensiune"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "5ea74f4016c7784d": {
+    "forms": [
+      "Detalii tehnice"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "acc1ebea2afdce73": {
+    "forms": [
+      "Informații suplimentare"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c1758ef26e7a6f1f": {
+    "forms": [
+      "De la producător"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d1cff8316afe24be": {
+    "forms": [
+      "În cuvintele %s, din datele sale despre produs, cu propriile imagini. Afirmațiile supuse unor condiții și cele care nu sunt susținute de tabelul de specificații sunt omise."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d945c38bed2081c4": {
+    "forms": [
+      "Videoclip despre produs"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "98a37d1e8df9f9d9": {
+    "forms": [
+      "Redați videoclipul: %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "918c02ffd430b5c3": {
+    "forms": [
+      "Videoclip despre produs",
+      "Videoclipuri despre produs",
+      "Videoclipuri despre produs"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a5f56fc160025982": {
+    "forms": [
+      "De pe canalul YouTube al producătorului. Nu se încarcă nimic de pe YouTube până când nu apăsați butonul de redare."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "28db899bb71344b4": {
+    "forms": [
+      "Redat din fișierul producătorului, doar când apăsați butonul de redare."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bc4801e8f07800f3": {
+    "forms": [
+      "Pentru a comanda online, este necesară autentificarea sau deschiderea unui cont comercial."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "91a5c1d601b09a7f": {
+    "forms": [
+      "Creați un cont"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8da34a673d1454e0": {
+    "forms": [
+      "Vizualizate recent"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ef17c035fcb0c807": {
+    "forms": [
+      "%s nu se vinde pe acest site"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e45a1d1684859175": {
+    "forms": [
+      "Păstrată doar în acest browser, timp de 30 de zile."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "57f64bdc53ef996c": {
+    "forms": [
+      "Goliți această listă"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "07528144362efb24": {
+    "forms": [
+      "Versiuni"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ddd12de84f47e20d": {
+    "forms": [
+      "Acest articol (%s)"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ef6c25cff77f724c": {
+    "forms": [
+      "Acest articol"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "42204fb2639b64c3": {
+    "forms": [
+      "Versiunile cu link se vând aici. Verificați codul piesei înainte de a comanda."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ed76f8230cb973ca": {
+    "forms": [
+      "Vândut de"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2a0b3d66b38df7b9": {
+    "forms": [
+      "Cumpărați acest produs"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "dcd4013a2f634e73": {
+    "forms": [
+      "Livrare gratuită: prețul include livrarea."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "49e6ce6ae9ea58f9": {
+    "forms": [
+      "Creați un cont comercial"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c2b73921b27f61b3": {
+    "forms": [
+      "Autentificare pentru cumpărare"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "32f0650115a59d2e": {
+    "forms": [
+      "Solicitați o ofertă și răspundem cu prețurile comerciale, disponibilitatea și termenul de livrare."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "67825cbf5795d044": {
+    "forms": [
+      "Referință produs: %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "f6d5de42c53945be": {
+    "forms": [
+      "Cumpărați acum"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8fbc17df86fa2b5d": {
+    "forms": [
+      "Toate produsele"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e846a5ca60ce9674": {
+    "forms": [
+      "„%s”"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0619efeea8ec36cf": {
+    "forms": [
+      "Vedeți toate rezultatele pentru"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "78bc4e6d36c1b94c": {
+    "forms": [
+      "Niciun rezultat deocamdată. Apăsați Enter pentru a căuta în toate produsele."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8cb40baab2fdb125": {
+    "forms": [
+      "Solicitați informații despre acest produs"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "6248bfd04cd65e51": {
+    "forms": [
+      "Două sau trei propoziții despre ce vindeți, cui vindeți și de ce clienții pot avea încredere în dumneavoastră."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a736e44827ffd785": {
+    "forms": [
+      "Răsfoiți catalogul"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e3b8fe8c8e83f392": {
+    "forms": [
+      "Pași numerotați"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8dbc3c4e933483c7": {
+    "forms": [
+      "Trei carduri numerotate, pentru paginile „Cum funcționează”."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "5ac03de60dfb324c": {
+    "forms": [
+      "Găsiți produsul potrivit"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "7501341182e7128c": {
+    "forms": [
+      "Căutați după categorie, marcă sau model."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "7b8d60e9be296fe4": {
+    "forms": [
+      "Întrebați sau comandați"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bf96b09b2c2cb548": {
+    "forms": [
+      "Cumpărați online sau trimiteți-ne articolele și cantitățile pentru o ofertă."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8e4cd8641603165d": {
+    "forms": [
+      "Livrare la dumneavoastră"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ce1e2de89215a58f": {
+    "forms": [
+      "Confirmăm livrarea și trimitem informațiile de urmărire imediat după expediere."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d60b85c4156ac047": {
+    "forms": [
+      "Panou de îndemn la acțiune"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "72c30546a0f43bb5": {
+    "forms": [
+      "Discutați cu echipa noastră"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "aa612d3bb1b6ea04": {
+    "forms": [
+      "Aveți în vedere un anumit produs sau proiect? Trimiteți-ne detaliile și un membru al echipei va răspunde."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "49400cb02d311665": {
+    "forms": [
+      "theme2exsel funcționează cel mai bine cu modulul său complementar, theme2exsel Core."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "43b602aeda43efdb": {
+    "forms": [
+      "Acesta adaugă asistentul de configurare, conținut demonstrativ, facturi, consimțământul pentru cookie-uri, solicitări comerciale și funcții de căutare."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8d36426f753d1a56": {
+    "forms": [
+      "Activați theme2exsel Core"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "adfc42449f1072a4": {
+    "forms": [
+      "Instalați și activați theme2exsel Core"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "402987af378e75b4": {
+    "forms": [
+      "Închideți"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "63919913ce649571": {
+    "forms": [
+      "Nu aveți permisiunea de a instala module."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "3cc104435ba5e6ba": {
+    "forms": [
+      "Pachetul modulului lipsește din temă. Încărcați theme2exsel-core.zip din Module → Adaugă modul nou."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "1baa9c41fbfe01f5": {
+    "forms": [
+      "Modulul nu a putut fi instalat. Încărcați theme2exsel-core.zip din Module → Adaugă modul nou."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "41b9ddc09abe18e1": {
+    "forms": [
+      "Pagină juridică"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d4a2a0e9fbe70612": {
+    "forms": [
+      "Pagină centrată"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2b8b02000e56b781": {
+    "forms": [
+      "Bloc principal de pagină"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c16ff36307742a09": {
+    "forms": [
+      "Un supratitlu, un titlu mare, o introducere și două butoane."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "18360ab219d81960": {
+    "forms": [
+      "O scurtă promisiune pentru clienții dumneavoastră"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c648a601567ab0af": {
+    "forms": [
+      "Livrare în întreaga regiune"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "cfe94f087a3c5799": {
+    "forms": [
+      "%s: imagine încă indisponibilă"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c6975942cfb98b52": {
+    "forms": [
+      "Imagine încă indisponibilă"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "9a444e6b7e820732": {
+    "forms": [
+      "Toate mărcile"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "edf59ea6f42ba4da": {
+    "forms": [
+      "%1$s mărci furnizate clienților comerciali. %2$s. Deschideți o marcă pentru a vedea produsele pe categorii."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d7fd1d324a1514fc": {
+    "forms": [
+      "Mărci cu cele mai multe produse"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "3fe83e015ddf3b83": {
+    "forms": [
+      "%s produs",
+      "%s produse",
+      "%s de produse"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "70c3b06e7e2a4e4f": {
+    "forms": [
+      "Mărci în ordine alfabetică"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "807827786cf50703": {
+    "forms": [
+      "Verificați articolele din coșul dumneavoastră."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "64cae0ee0661bd5a": {
+    "forms": [
+      "Datele dumneavoastră, livrarea și plata pe o singură pagină. Prețuri fără TVA; TVA este afișată separat la finalizarea comenzii, iar disponibilitatea livrării și totalul final sunt afișate mai jos."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "5a05b89c1b4813ad": {
+    "forms": [
+      "Datele dumneavoastră, livrarea și plata pe o singură pagină. Taxa de vânzări se calculează la finalizarea comenzii, iar disponibilitatea livrării și totalul final sunt afișate mai jos."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "7803da9689c00835": {
+    "forms": [
+      "Datele dumneavoastră, livrarea și plata pe o singură pagină. Sunt afișate prețurile totale, iar disponibilitatea livrării și totalul final sunt afișate mai jos."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ad6291934909e6ee": {
+    "forms": [
+      "Datele dumneavoastră, livrarea și plata pe o singură pagină. Verificați mai jos disponibilitatea livrării și totalul final."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "aa2b3e5894275058": {
+    "forms": [
+      "Ultima actualizare: %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "aec2d07384bb25da": {
+    "forms": [
+      "Ultimele 90 de zile"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "80fbb5981727e4bb": {
+    "forms": [
+      "Stoc"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "b51b20769960688b": {
+    "forms": [
+      "100 sau mai multe disponibile"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "8abf771fdec1a9de": {
+    "forms": [
+      "Aplicați filtrele"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ede56c993b859179": {
+    "forms": [
+      "Ștergeți toate filtrele"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "96eecabad475aceb": {
+    "forms": [
+      "Explorați gama noastră de %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2d6852b095fa589d": {
+    "forms": [
+      ", de la %s și alte mărci."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0c4d083f54676687": {
+    "forms": [
+      "%1$s produse, furnizate clienților comerciali, cu preț la cerere. %2$s."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ff76a6730db11f92": {
+    "forms": [
+      "Echipați afacerea dumneavoastră cu %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "853a93045073f4fe": {
+    "forms": [
+      "%s, pentru clienți comerciali"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "537d749a5e9bd374": {
+    "forms": [
+      "Categorii recomandate"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "300c86dc0a8a5eec": {
+    "forms": [
+      "%1$s %2$s, pentru clienți comerciali. %3$s."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a00945780cb53eae": {
+    "forms": [
+      "Vedeți mai multe rezultate"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4ee6222553c002b1": {
+    "forms": [
+      "%1$s la %2$s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ebeead1fef0835a0": {
+    "forms": [
+      "Gama noastră %1$s cuprinde %2$s produse pentru cumpărători comerciali. Fiecare produs afișează prețul online, dacă există, sau mențiunea Preț la cerere. Adăugați produse într-o listă de oferte și răspundem cu prețurile comerciale, disponibilitatea și termenul de livrare; dacă magazinul stabilește o comandă minimă, aceasta este afișată la fiecare produs. %3$s, iar costul livrării se calculează la finalizarea comenzii sau în ofertă."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d5ddc93066b72193": {
+    "forms": [
+      "Răsfoiți toate produsele"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "2a99069588dd1e07": {
+    "forms": [
+      "Cele mai noi produse"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a95c111927cd11bd": {
+    "forms": [
+      "Denumire de la A la Z"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4103a49253dddb5b": {
+    "forms": [
+      "Afișați rezultatele"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c418fb8dab53ce7a": {
+    "forms": [
+      "Categorii pentru această marcă"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "406df5ae0d7f9578": {
+    "forms": [
+      "Filtre"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "730bcbc49ed5f1ab": {
+    "forms": [
+      "Servicii pentru firme"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "b93255482e019960": {
+    "forms": [
+      "Descoperiți"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "1e899dff86f1f7d0": {
+    "forms": [
+      "Disponibil pentru comandă"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a6c7b34e906c5d7f": {
+    "forms": [
+      "Preț online disponibil"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "17f26f7f53906cb6": {
+    "forms": [
+      "Țările de Jos"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "28d312c3f5b411d9": {
+    "forms": [
+      "costul livrării se calculează la finalizarea comenzii sau în ofertă."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bb8b05bd45a816c1": {
+    "forms": [
+      "Preț"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "63076dae83c509b8": {
+    "forms": [
+      "Preț minim"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "afde3c23fafb0475": {
+    "forms": [
+      "Preț maxim"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "b5af0c564c04df2e": {
+    "forms": [
+      "pentru a filtra după prețul comercial."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "03af4b73b5e178cf": {
+    "forms": [
+      "Stare"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c2f667a349d80fa5": {
+    "forms": [
+      "Nou"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "3dc0c279c5062650": {
+    "forms": [
+      "Produse noi"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4f22460797c27626": {
+    "forms": [
+      "Ultimele 30 de zile"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "d7b06a6da559fdeb": {
+    "forms": [
+      "Cea mai bună potrivire"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "bb28e76a041ed7b5": {
+    "forms": [
+      "Rezultate pentru %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0324d2dc68907e1a": {
+    "forms": [
+      "%1$s produs corespunde căutării %2$s. Restrângeți rezultatele folosind filtrele sau contactați-ne pentru orice nu găsiți.",
+      "%1$s produse corespund căutării %2$s. Restrângeți rezultatele folosind filtrele sau contactați-ne pentru orice nu găsiți.",
+      "%1$s de produse corespund căutării %2$s. Restrângeți rezultatele folosind filtrele sau contactați-ne pentru orice nu găsiți."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "140d6042cf73f430": {
+    "forms": [
+      "Răspunsurile despre produse reiau specificațiile producătorului; răspunsurile comerciale reiau condițiile noastre publicate. Nu publicăm întrebările sau răspunsurile altor clienți."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "4f85eac06fa7165d": {
+    "forms": [
+      "Din aceeași categorie de pe acest site. Comparați specificațiile înainte de a comanda."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "5188c67dd64e7b34": {
+    "forms": [
+      "Mai multe de la %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "ae0552b537a833c6": {
+    "forms": [
+      "Detalii"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "a891e4e1b115e509": {
+    "forms": [
+      "Videoclipuri"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "41e9cfc33f8d9e2d": {
+    "forms": [
+      "Garanție și returnare"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "dbc410fd9b805f2d": {
+    "forms": [
+      "Videoclipuri despre produse"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "9470d81670a20bec": {
+    "forms": [
+      "Videoclip: %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "0c48fc54d1a53cc1": {
+    "forms": [
+      "Marcă: %s · mai multe de la %s"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "60fb86e2e38b7095": {
+    "forms": [
+      "Vedeți mai multe detalii despre produs"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "c0a3847b901326a2": {
+    "forms": [
+      "Clienții care au comandat acest produs au mai comandat"
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "64bb58d923aaa87d": {
+    "forms": [
+      "Din comenzile noastre: afișat după ce cel puțin cinci clienți diferiți au comandat ambele produse."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "e4dd91b5de56a3cb": {
+    "forms": [
+      "Prețurile sunt afișate clienților business autentificați."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "685d02c9af7cb4f5": {
+    "forms": [
+      "Documentele producătorului, deschise aici și încărcate doar când le deschideți."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  },
+  "fb5af9ee085db7b5": {
+    "forms": [
+      "Conținutul pachetului pentru acest cod de piesă."
+    ],
+    "origin": "agent:codex/machine_draft/native_review_pending/2026-12-08"
+  }
+}

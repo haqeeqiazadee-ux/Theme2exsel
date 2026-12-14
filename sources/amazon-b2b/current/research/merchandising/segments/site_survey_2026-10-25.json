@@ -1,0 +1,2383 @@
+{
+ "dev.fairfields.shop": {
+  "plan": "cloud_professional",
+  "wp": {
+   "blogname": "dev.fairfields.shop",
+   "tagline": "dev.fairfields.shop",
+   "siteurl": "https://dev.fairfields.shop",
+   "plugins": [
+    "advanced-woo-search",
+    "chatway-live-chat",
+    "classic-editor",
+    "contact-form-7",
+    "customer-reviews-woocommerce",
+    "dokan-lite",
+    "elementor",
+    "elementskit-lite",
+    "email-template-customizer-for-woo",
+    "emailkit",
+    "envato-market",
+    "facebook-conversion-pixel",
+    "facebook-for-woocommerce",
+    "getgenie",
+    "google-listings-and-ads",
+    "gutenkit-blocks-addon",
+    "kirki",
+    "litespeed-cache",
+    "mailchimp-for-wp",
+    "meta-box",
+    "metform",
+    "perfect-woocommerce-brands",
+    "popup-builder-block",
+    "product-import-export-for-woo",
+    "rox-appointment-booking",
+    "rox-dynamic-cpt-fields-engine",
+    "smart-manager-for-wp-e-commerce",
+    "wc-min-max-quantities",
+    "woocommerce-gateway-stripe",
+    "woocommerce",
+    "wordpress-seo",
+    "wp-all-export"
+   ],
+   "woo": true,
+   "currency": "GBP",
+   "country": "GB",
+   "calc_taxes": "yes",
+   "prices_include_tax": "yes",
+   "tax_display_shop": "incl",
+   "products_publish": 6722,
+   "products_priced": 6721,
+   "product_types": [
+    {
+     "slug": "simple",
+     "c": "6722"
+    }
+   ],
+   "top_cats": [
+    {
+     "name": "Printers &amp; Scanners",
+     "count": "1139"
+    },
+    {
+     "name": "Bulk Buy Deals",
+     "count": "1082"
+    },
+    {
+     "name": "Networking",
+     "count": "319"
+    },
+    {
+     "name": "Computer Components",
+     "count": "204"
+    },
+    {
+     "name": "Motherboards",
+     "count": "166"
+    },
+    {
+     "name": "Power Supplies",
+     "count": "164"
+    },
+    {
+     "name": "Permanent Colour",
+     "count": "146"
+    },
+    {
+     "name": "Hard Drives",
+     "count": "126"
+    },
+    {
+     "name": "TVs &amp; Monitors",
+     "count": "111"
+    },
+    {
+     "name": "Foundations",
+     "count": "110"
+    },
+    {
+     "name": "Memory",
+     "count": "107"
+    },
+    {
+     "name": "Computer Cables",
+     "count": "96"
+    }
+   ],
+   "orders": 8,
+   "pages": [
+    "About Us",
+    "Amazon Home",
+    "Blog",
+    "Cart",
+    "Checkout",
+    "Compare",
+    "Contact Us",
+    "Home",
+    "My account",
+    "Order Tracking",
+    "Privacy Policy",
+    "Refund and Returns Policy",
+    "Shop",
+    "Terms and Conditions",
+    "Trade prices on single units",
+    "Wishlist"
+   ],
+   "custom_post_types": {
+    "elementor_library": 5,
+    "wpcf7_contact_form": 4,
+    "metform-form": 3,
+    "metform-entry": 12
+   },
+   "posts_publish": 0,
+   "roles": [
+    "administrator",
+    "editor",
+    "author",
+    "contributor",
+    "subscriber",
+    "customer",
+    "shop_manager",
+    "seller",
+    "wpseo_manager",
+    "wpseo_editor",
+    "rox_appointment_booking_customer",
+    "rox_appointment_booking_agent"
+   ]
+  },
+  "public_url": "https://dev.fairfields.shop/",
+  "http": {
+   "status": 200,
+   "final_url": "https://dev.fairfields.shop/",
+   "title": "dev.fairfields.shop — Business & office supplies at trade prices",
+   "meta_description": null,
+   "h1": [
+    "Trade prices on business essentials"
+   ],
+   "h2": [
+    "Shop Ink & Toner",
+    "Shop Fragrance",
+    "Shop Beauty & Skincare",
+    "Shop Hair Care",
+    "Shop Health & Personal Care",
+    "Shop Networking & Wi-Fi",
+    "Trade accounts — bulk pricing",
+    "Shop Cables & Connectivity",
+    "Best sellers",
+    "Shop Keyboards & Mice"
+   ],
+   "nav": [
+    "All",
+    "Computers & Accessories",
+    "Beauty Products",
+    "Health & Personal Care",
+    "Baby Products",
+    "Home & Kitchen",
+    "Grocery",
+    "Bulk Buy Deals",
+    "Trade account"
+   ],
+   "signals": {
+    "add_to_cart": 0,
+    "quote": 0,
+    "wholesale_trade": 13,
+    "moq": 1,
+    "login_for_price": 0,
+    "reseller_distributor": 0,
+    "service_words": 27,
+    "booking": 0,
+    "subscription": 0,
+    "marketplace_vendor": 7,
+    "digital": 70
+   },
+   "currency_marks": {
+    "£": 2,
+    "€": 1,
+    "$": 5,
+    "rs.": 0
+   },
+   "generator": "WordPress 7.0.7"
+  }
+ },
+ "envisionconnect.shop": {
+  "plan": "cloud_professional",
+  "wp": {
+   "blogname": "envisionconnect.shop",
+   "tagline": "envisionconnect.shop",
+   "siteurl": "https://envisionconnect.shop",
+   "plugins": [
+    "fluent-smtp",
+    "advanced-woo-search",
+    "chatway-live-chat",
+    "classic-editor",
+    "contact-form-7",
+    "customer-reviews-woocommerce",
+    "dokan-lite",
+    "elementor",
+    "elementskit-lite",
+    "envato-market",
+    "facebook-conversion-pixel",
+    "facebook-for-woocommerce",
+    "getgenie",
+    "google-listings-and-ads",
+    "gutenkit-blocks-addon",
+    "kirki",
+    "litespeed-cache",
+    "mailchimp-for-wp",
+    "meta-box",
+    "metform",
+    "perfect-woocommerce-brands",
+    "popup-builder-block",
+    "product-import-export-for-woo",
+    "rox-appointment-booking",
+    "rox-dynamic-cpt-fields-engine",
+    "smart-manager-for-wp-e-commerce",
+    "wc-min-max-quantities",
+    "woocommerce-gateway-stripe",
+    "woocommerce",
+    "wordpress-seo",
+    "wp-all-export"
+   ],
+   "woo": true,
+   "currency": "GBP",
+   "country": "GB",
+   "calc_taxes": "yes",
+   "prices_include_tax": "yes",
+   "tax_display_shop": "incl",
+   "products_publish": 6722,
+   "products_priced": 6721,
+   "product_types": [
+    {
+     "slug": "simple",
+     "c": "6722"
+    }
+   ],
+   "top_cats": [
+    {
+     "name": "Printers &amp; Scanners",
+     "count": "1139"
+    },
+    {
+     "name": "Bulk Buy Deals",
+     "count": "1082"
+    },
+    {
+     "name": "Networking",
+     "count": "319"
+    },
+    {
+     "name": "Computer Components",
+     "count": "204"
+    },
+    {
+     "name": "Motherboards",
+     "count": "166"
+    },
+    {
+     "name": "Power Supplies",
+     "count": "164"
+    },
+    {
+     "name": "Permanent Colour",
+     "count": "146"
+    },
+    {
+     "name": "Hard Drives",
+     "count": "126"
+    },
+    {
+     "name": "TVs &amp; Monitors",
+     "count": "111"
+    },
+    {
+     "name": "Foundations",
+     "count": "110"
+    },
+    {
+     "name": "Memory",
+     "count": "107"
+    },
+    {
+     "name": "Computer Cables",
+     "count": "96"
+    }
+   ],
+   "orders": 8,
+   "pages": [
+    "About Us",
+    "Amazon Home",
+    "Blog",
+    "Cart",
+    "Checkout",
+    "Compare",
+    "Contact Us",
+    "Home",
+    "My account",
+    "Order Tracking",
+    "Privacy Policy",
+    "Refund and Returns Policy",
+    "Shop",
+    "Terms and Conditions",
+    "Trade prices on single units",
+    "Wishlist"
+   ],
+   "custom_post_types": {
+    "elementor_library": 5,
+    "wpcf7_contact_form": 4,
+    "metform-form": 3,
+    "metform-entry": 13
+   },
+   "posts_publish": 0,
+   "roles": [
+    "administrator",
+    "editor",
+    "author",
+    "contributor",
+    "subscriber",
+    "customer",
+    "shop_manager",
+    "seller",
+    "wpseo_manager",
+    "wpseo_editor",
+    "rox_appointment_booking_customer",
+    "rox_appointment_booking_agent"
+   ]
+  },
+  "public_url": "https://envisionconnect.shop/",
+  "http": {
+   "status": 200,
+   "final_url": "https://envisionconnect.shop/",
+   "title": "envisionconnect.shop — Business & office supplies at trade prices",
+   "meta_description": null,
+   "h1": [
+    "Trade prices on business essentials"
+   ],
+   "h2": [
+    "Shop Ink & Toner",
+    "Shop Fragrance",
+    "Shop Beauty & Skincare",
+    "Shop Hair Care",
+    "Shop Health & Personal Care",
+    "Shop Networking & Wi-Fi",
+    "Trade accounts — bulk pricing",
+    "Shop Cables & Connectivity",
+    "Best sellers",
+    "Shop Keyboards & Mice"
+   ],
+   "nav": [
+    "All",
+    "Computers & Accessories",
+    "Beauty Products",
+    "Health & Personal Care",
+    "Baby Products",
+    "Home & Kitchen",
+    "Grocery",
+    "Bulk Buy Deals",
+    "Trade account"
+   ],
+   "signals": {
+    "add_to_cart": 0,
+    "quote": 0,
+    "wholesale_trade": 11,
+    "moq": 1,
+    "login_for_price": 0,
+    "reseller_distributor": 0,
+    "service_words": 27,
+    "booking": 0,
+    "subscription": 0,
+    "marketplace_vendor": 10,
+    "digital": 69
+   },
+   "currency_marks": {
+    "£": 2,
+    "€": 1,
+    "$": 5,
+    "rs.": 0
+   },
+   "generator": "WordPress 7.0.7"
+  }
+ },
+ "fairfieldsdistribution.co.uk": {
+  "plan": "cloud_professional",
+  "wp": {
+   "blogname": "Fairfields Wholesale LTD",
+   "tagline": "Fairfields Wholesale LTD",
+   "siteurl": "https://fairfieldsdistribution.co.uk",
+   "plugins": [
+    "advanced-woo-search",
+    "bevesi-core",
+    "chatway-live-chat",
+    "classic-editor",
+    "contact-form-7",
+    "duplicate-page",
+    "elementor",
+    "envato-market",
+    "kirki",
+    "litespeed-cache",
+    "mailchimp-for-wp",
+    "meta-box",
+    "metform",
+    "wc-min-max-quantities",
+    "woocommerce-payments",
+    "woocommerce-services",
+    "woocommerce",
+    "wordpress-seo",
+    "worldpay",
+    "wp-file-manager",
+    "wp-robots-txt"
+   ],
+   "woo": true,
+   "currency": "GBP",
+   "country": "GB",
+   "calc_taxes": "yes",
+   "prices_include_tax": "no",
+   "tax_display_shop": "excl",
+   "products_publish": 2451,
+   "products_priced": 2451,
+   "product_types": [
+    {
+     "slug": "simple",
+     "c": "2451"
+    }
+   ],
+   "top_cats": [
+    {
+     "name": "Memory",
+     "count": "275"
+    },
+    {
+     "name": "Laptops",
+     "count": "263"
+    },
+    {
+     "name": "Networking",
+     "count": "197"
+    },
+    {
+     "name": "Hard Drives",
+     "count": "180"
+    },
+    {
+     "name": "Motherboards",
+     "count": "168"
+    },
+    {
+     "name": "Computer Monitors",
+     "count": "104"
+    },
+    {
+     "name": "Graphics Cards",
+     "count": "93"
+    },
+    {
+     "name": "Mice",
+     "count": "84"
+    },
+    {
+     "name": "Solid State Disk",
+     "count": "79"
+    },
+    {
+     "name": "Flat Screen",
+     "count": "71"
+    },
+    {
+     "name": "Desktop CPU",
+     "count": "63"
+    },
+    {
+     "name": "DESKTOPS",
+     "count": "54"
+    }
+   ],
+   "orders": 15,
+   "pages": [
+    "About Us",
+    "Blog",
+    "Cart",
+    "Checkout",
+    "Compare",
+    "Contact Us",
+    "Home",
+    "My account",
+    "Privacy Policy",
+    "Refund and Returns Policy",
+    "Shop",
+    "Terms and Conditions",
+    "Wishlist"
+   ],
+   "custom_post_types": {
+    "elementor_library": 96,
+    "wpcf7_contact_form": 4,
+    "mc4wp-form": 2,
+    "metform-form": 1,
+    "metform-entry": 66
+   },
+   "posts_publish": 0,
+   "roles": [
+    "administrator",
+    "editor",
+    "author",
+    "contributor",
+    "subscriber",
+    "customer",
+    "shop_manager",
+    "seller",
+    "wpseo_manager",
+    "wpseo_editor"
+   ]
+  },
+  "public_url": "https://fairfieldsdistribution.co.uk/",
+  "http": {
+   "status": 200,
+   "final_url": "https://fairfieldsdistribution.co.uk/",
+   "title": "Home - Fairfields Wholesale LTD",
+   "meta_description": null,
+   "h1": [],
+   "h2": [
+    "Zebra ZD220 Direct thermal 203 x 203 DPI 10",
+    "ZOTAC Gaming GeForce RTX 5070 Twin Edge GDDR7 G",
+    "Lexar Media DDR4 Modul 16 GB DIMM 288-PIN –",
+    "UbiQuiti UACC-CM-RJ45-1G Copper 1000 Mbit/s –",
+    "Gigabyte Z790 AORUS PRO X Motherboard Supports",
+    "Gigabyte Z890 EAGLE WIFI7 Mainboard Untersttzt",
+    "Gigabyte Z890 GAMING X WIFI7 Mainboard Unterst",
+    "Lenovo Tab M11 27.9 cm (11″) 1920 x 1200 pixe",
+    "AMD Ryzen 5 8600G 4.35GHz 6 Core AM5 Processor, 12 Threads,4.3GHz up to 5.0GHz Boost, 22MB Cache, 65W, with Wraith Stealth Cooler, Radeon Graphics",
+    "AMD Ryzen 5 5500GT 3.6GHz 6 Core AM4 Processor, 12 Threads, 3.6GHz up to 4.4GHz Boost, 19MB Cache, 65W, with Wraith Stealth Cooler, Radeon Graphics"
+   ],
+   "nav": [
+    "Logitech",
+    "HP",
+    "TP-Link",
+    "SanDisk",
+    "Corsair",
+    "AMD",
+    "Samsung",
+    "ARCTIC",
+    "Western Digital"
+   ],
+   "signals": {
+    "add_to_cart": 34,
+    "quote": 0,
+    "wholesale_trade": 13,
+    "moq": 0,
+    "login_for_price": 0,
+    "reseller_distributor": 314,
+    "service_words": 23,
+    "booking": 0,
+    "subscription": 0,
+    "marketplace_vendor": 6,
+    "digital": 24
+   },
+   "currency_marks": {
+    "£": 0,
+    "€": 0,
+    "$": 0,
+    "rs.": 2
+   },
+   "generator": "WordPress 7.0.7"
+  }
+ },
+ "itsprime.co.uk": {
+  "plan": "cloud_professional",
+  "wp": {
+   "blogname": "Prime Ecommerce Solutions",
+   "tagline": "Prime Ecommerce Solutions",
+   "siteurl": "http://itsprime.co.uk",
+   "plugins": [
+    "airlift",
+    "chatway-live-chat",
+    "classic-editor",
+    "cmb2",
+    "coming-soon",
+    "contact-form-7",
+    "elementor-pro",
+    "elementor",
+    "elementskit-lite",
+    "email-template-customizer-for-woo",
+    "essential-addons-for-elementor-lite",
+    "facebook-conversion-pixel",
+    "google-analytics-for-wordpress",
+    "header-footer-code-manager",
+    "litespeed-cache",
+    "metform",
+    "official-facebook-pixel",
+    "redirection",
+    "redux-framework",
+    "slide-everything-for-elementor",
+    "sticky-header-effects-for-elementor",
+    "user-switching",
+    "webteck-core",
+    "woo-smart-quick-view",
+    "woocommerce",
+    "wordpress-seo",
+    "wp-fastest-cache",
+    "wp-mail-smtp"
+   ],
+   "woo": true,
+   "currency": "GBP",
+   "country": "GB",
+   "calc_taxes": "yes",
+   "prices_include_tax": "no",
+   "tax_display_shop": "excl",
+   "products_publish": 495,
+   "products_priced": 495,
+   "product_types": [
+    {
+     "slug": "simple",
+     "c": "495"
+    }
+   ],
+   "top_cats": [
+    {
+     "name": "Uncategorized",
+     "count": "323"
+    },
+    {
+     "name": "Books",
+     "count": "95"
+    },
+    {
+     "name": "Grocery",
+     "count": "28"
+    },
+    {
+     "name": "Beauty",
+     "count": "13"
+    },
+    {
+     "name": "DIY &amp; Tools",
+     "count": "8"
+    },
+    {
+     "name": "Fashion",
+     "count": "6"
+    },
+    {
+     "name": "Sports &amp; Outdoors",
+     "count": "5"
+    },
+    {
+     "name": "Home &amp; Kitchen",
+     "count": "5"
+    },
+    {
+     "name": "Services",
+     "count": "5"
+    },
+    {
+     "name": "Computers &amp; Accessories",
+     "count": "2"
+    },
+    {
+     "name": "Large Appliances",
+     "count": "1"
+    },
+    {
+     "name": "Home &amp; Garden",
+     "count": "1"
+    }
+   ],
+   "orders": 582,
+   "pages": [
+    "About Us",
+    "Amazon A to Z",
+    "Amazon Account Creation",
+    "Amazon Plans",
+    "Amazon Private Label",
+    "Amazon Services",
+    "Amazon Wholesale",
+    "Blog",
+    "Book Your Free Consultancy",
+    "Cart",
+    "Checkout",
+    "Checkout",
+    "Company Formation Plans",
+    "Contact us",
+    "Content Creation Services",
+    "Courses",
+    "Courses Plans",
+    "Create Account",
+    "Custom Checkout",
+    "Custom Dashboard",
+    "Digital Marketing",
+    "Digital Marketing Plans",
+    "Digital Marketing Plans",
+    "Dropshipping Plans",
+    "eBay Plans",
+    "eBay Services",
+    "Ecommerce Plans",
+    "Ecommerce Solutions",
+    "Email Marketing",
+    "Fulfilment",
+    "Google My Business",
+    "Graphic Designing",
+    "Homepage",
+    "How to sell on amazon",
+    "Marketplaces",
+    "My Account",
+    "Nulssae",
+    "Pay Per Click (PPC)",
+    "Platform Account Creation",
+    "Privacy Policy"
+   ],
+   "custom_post_types": {
+    "elementor_library": 7,
+    "elementskit_content": 3,
+    "elementskit_template": 1,
+    "webteck_footer_build": 1,
+    "webteck_header": 3,
+    "wpcf7_contact_form": 9,
+    "metform-form": 24,
+    "metform-entry": 284
+   },
+   "posts_publish": 139,
+   "roles": [
+    "administrator",
+    "editor",
+    "author",
+    "contributor",
+    "subscriber",
+    "customer",
+    "shop_manager",
+    "shop_accountant",
+    "shop_worker",
+    "shop_vendor",
+    "wpseo_manager",
+    "wpseo_editor"
+   ]
+  },
+  "public_url": "https://itsprime.co.uk/",
+  "http": {
+   "status": 200,
+   "final_url": "https://itsprime.co.uk/",
+   "title": "Redirectingâ¦",
+   "meta_description": null,
+   "h1": [],
+   "h2": [],
+   "nav": [],
+   "signals": {
+    "add_to_cart": 0,
+    "quote": 0,
+    "wholesale_trade": 0,
+    "moq": 0,
+    "login_for_price": 0,
+    "reseller_distributor": 0,
+    "service_words": 0,
+    "booking": 0,
+    "subscription": 0,
+    "marketplace_vendor": 0,
+    "digital": 0
+   },
+   "currency_marks": {
+    "£": 0,
+    "€": 0,
+    "$": 0,
+    "rs.": 0
+   },
+   "generator": null
+  }
+ },
+ "itsprime.net": {
+  "plan": "cloud_professional",
+  "wp": {
+   "static": true,
+   "index": "index.php",
+   "title": "",
+   "top_files": "accounting-system.php active-clients-list.php add-call.php add-discussion.php add-new-user.php add-product-to-lead.php add-user-to-lead.php all-leads.php all-users.php amazon-services-dashboard.php amazon-services-management.php amazon-services.php answer-call.php api-connect-group.php assets auth.php b2b-sales-dashboard.php b2b-sales.php bills.php call-utils.php chat-message-utils.php check-call-session.php check-incoming-calls.php config.php contract.php "
+  },
+  "public_url": "https://itsprime.net/",
+  "http": {
+   "status": 200,
+   "final_url": "https://itsprime.net/",
+   "title": null,
+   "meta_description": null,
+   "h1": [],
+   "h2": [],
+   "nav": [],
+   "signals": {
+    "add_to_cart": 0,
+    "quote": 0,
+    "wholesale_trade": 0,
+    "moq": 0,
+    "login_for_price": 0,
+    "reseller_distributor": 0,
+    "service_words": 0,
+    "booking": 0,
+    "subscription": 0,
+    "marketplace_vendor": 0,
+    "digital": 0
+   },
+   "currency_marks": {
+    "£": 0,
+    "€": 0,
+    "$": 0,
+    "rs.": 0
+   },
+   "generator": null
+  }
+ },
+ "portal-itsprime.net": {
+  "plan": "cloud_professional",
+  "wp": {
+   "static": true,
+   "index": "index.php",
+   "title": "",
+   "top_files": "admin amazon api assets b2b_sales backups campaigns clients config cron dashboard dashboard.php database favicon.ico forgot_password.php gm hrm includes index.php leads login.php logistics logout.php marketing messenger "
+  },
+  "public_url": "https://portal-itsprime.net/",
+  "http": {
+   "status": 200,
+   "final_url": "https://portal-itsprime.net/login.php",
+   "title": "Login - PrimeFlowtics",
+   "meta_description": null,
+   "h1": [
+    "PrimeFlowtics"
+   ],
+   "h2": [],
+   "nav": [],
+   "signals": {
+    "add_to_cart": 0,
+    "quote": 0,
+    "wholesale_trade": 0,
+    "moq": 0,
+    "login_for_price": 0,
+    "reseller_distributor": 0,
+    "service_words": 0,
+    "booking": 0,
+    "subscription": 0,
+    "marketplace_vendor": 0,
+    "digital": 0
+   },
+   "currency_marks": {
+    "£": 0,
+    "€": 0,
+    "$": 0,
+    "rs.": 0
+   },
+   "generator": null
+  }
+ },
+ "sellonamazon.uk": {
+  "plan": "cloud_professional",
+  "wp": {
+   "blogname": "sellonamazon.uk",
+   "tagline": "",
+   "siteurl": "https://sellonamazon.uk",
+   "plugins": [
+    "case-theme-core",
+    "case-theme-import",
+    "case-theme-user",
+    "classic-editor",
+    "contact-form-7",
+    "elementor",
+    "elementskit-lite",
+    "emailkit",
+    "gutenkit-blocks-addon",
+    "litespeed-cache",
+    "mailchimp-for-wp",
+    "metform",
+    "popup-builder-block",
+    "redux-framework",
+    "revslider",
+    "shopengine",
+    "woo-smart-compare",
+    "woo-smart-quick-view",
+    "woo-smart-wishlist",
+    "woocommerce",
+    "wordpress-seo",
+    "wp-social",
+    "wp-ultimate-review"
+   ],
+   "woo": true,
+   "currency": "USD",
+   "country": "US:CA",
+   "calc_taxes": "no",
+   "prices_include_tax": "no",
+   "tax_display_shop": "excl",
+   "products_publish": 0,
+   "products_priced": 0,
+   "product_types": [],
+   "top_cats": [
+    {
+     "name": "App Development",
+     "count": "0"
+    },
+    {
+     "name": "Business",
+     "count": "0"
+    },
+    {
+     "name": "SEO Merketing",
+     "count": "0"
+    },
+    {
+     "name": "Solutions",
+     "count": "0"
+    },
+    {
+     "name": "Uncategorized",
+     "count": "0"
+    },
+    {
+     "name": "Web Development",
+     "count": "0"
+    }
+   ],
+   "orders": 0,
+   "pages": [
+    "About Us",
+    "Blog",
+    "Cart",
+    "Checkout",
+    "Contact Us",
+    "Home",
+    "Price &amp; Plans",
+    "Privacy Policy",
+    "Terms of Service"
+   ],
+   "custom_post_types": {
+    "portfolio": 10,
+    "elementor_library": 9,
+    "wpcf7_contact_form": 7,
+    "mc4wp-form": 1,
+    "metform-form": 2
+   },
+   "posts_publish": 3,
+   "roles": [
+    "administrator",
+    "editor",
+    "author",
+    "contributor",
+    "subscriber",
+    "customer",
+    "shop_manager",
+    "wpseo_manager",
+    "wpseo_editor"
+   ]
+  }
+ },
+ "sellontiktok.co.uk": {
+  "plan": "cloud_professional",
+  "wp": {
+   "blogname": "Sell On TikTok",
+   "tagline": "Sell On TikTok",
+   "siteurl": "https://sellontiktok.co.uk",
+   "plugins": [
+    "advanced-dynamic-pricing-for-woocommerce",
+    "airlift",
+    "better-search-replace",
+    "classic-editor",
+    "contact-form-7",
+    "elementor",
+    "emailkit",
+    "enable-media-replace",
+    "essential-addons-for-elementor-lite",
+    "essential-blocks",
+    "gutenkit-blocks-addon",
+    "litespeed-cache",
+    "metform",
+    "one-click-demo-import",
+    "popup-builder-block",
+    "reliable-core",
+    "rox-appointment-booking",
+    "rox-dynamic-cpt-fields-engine",
+    "shopengine",
+    "svg-support",
+    "templately",
+    "woo-product-slider",
+    "woocommerce",
+    "wordpress-seo"
+   ],
+   "woo": true,
+   "currency": "GBP",
+   "country": "GB",
+   "calc_taxes": "no",
+   "prices_include_tax": "no",
+   "tax_display_shop": "excl",
+   "products_publish": 12,
+   "products_priced": 12,
+   "product_types": [
+    {
+     "slug": "simple",
+     "c": "12"
+    }
+   ],
+   "top_cats": [
+    {
+     "name": "Semi-Permanent Hair Dye",
+     "count": "1"
+    },
+    {
+     "name": "Shampoo",
+     "count": "1"
+    },
+    {
+     "name": "Wallets",
+     "count": "1"
+    },
+    {
+     "name": "Disney Collectibles",
+     "count": "1"
+    },
+    {
+     "name": "Board Games",
+     "count": "1"
+    },
+    {
+     "name": "Card Games",
+     "count": "1"
+    },
+    {
+     "name": "Moisturiser",
+     "count": "1"
+    },
+    {
+     "name": "Ampoules &amp; Serums",
+     "count": "1"
+    },
+    {
+     "name": "Men's Cologne",
+     "count": "1"
+    },
+    {
+     "name": "Styling Products",
+     "count": "1"
+    },
+    {
+     "name": "Headsets",
+     "count": "1"
+    },
+    {
+     "name": "Belts",
+     "count": "1"
+    }
+   ],
+   "orders": 0,
+   "pages": [
+    "About Us",
+    "Agent &amp; Customer Dashboard",
+    "Blog",
+    "Cart",
+    "Checkout",
+    "Contact",
+    "Home",
+    "My Account",
+    "Price &amp; Plans",
+    "Pricing",
+    "Privacy Policy",
+    "Shop",
+    "Terms & Conditions"
+   ],
+   "custom_post_types": {
+    "elementor_library": 2,
+    "wpcf7_contact_form": 7,
+    "tf-header": 10,
+    "tf-footer": 4,
+    "services": 1,
+    "teams": 1,
+    "sp_wps_shortcodes": 1,
+    "metform-form": 3
+   },
+   "posts_publish": 3,
+   "roles": [
+    "administrator",
+    "editor",
+    "author",
+    "contributor",
+    "subscriber",
+    "customer",
+    "shop_manager",
+    "wpseo_manager",
+    "wpseo_editor",
+    "rox_appointment_booking_customer",
+    "rox_appointment_booking_agent"
+   ]
+  }
+ },
+ "shop.exsel.ai": {
+  "plan": "cloud_professional",
+  "wp": {
+   "blogname": "exsel.shop",
+   "tagline": "IT, office and business supplies for trade buyers",
+   "siteurl": "https://exsel.shop",
+   "plugins": [
+    "polylang-pro",
+    "advanced-woo-search",
+    "autolingo-polylang-translate",
+    "classic-editor",
+    "contact-form-7",
+    "customer-reviews-woocommerce",
+    "dokan-lite",
+    "elementor",
+    "elementskit-lite",
+    "email-template-customizer-for-woo",
+    "emailkit",
+    "envato-market",
+    "exsel-payment-bridge",
+    "getgenie",
+    "google-listings-and-ads",
+    "gutenkit-blocks-addon",
+    "litespeed-cache",
+    "mailchimp-for-wp",
+    "meta-box",
+    "metform",
+    "perfect-woocommerce-brands",
+    "polylang-wc",
+    "popup-builder-block",
+    "product-import-export-for-woo",
+    "rox-appointment-booking",
+    "rox-dynamic-cpt-fields-engine",
+    "smart-manager-for-wp-e-commerce",
+    "wc-min-max-quantities",
+    "woocommerce",
+    "wordpress-seo",
+    "wp-all-export"
+   ],
+   "woo": true,
+   "currency": "GBP",
+   "country": "GB",
+   "calc_taxes": "yes",
+   "prices_include_tax": "yes",
+   "tax_display_shop": "incl",
+   "products_publish": 7457,
+   "products_priced": 7380,
+   "product_types": [
+    {
+     "slug": "simple",
+     "c": "7457"
+    }
+   ],
+   "top_cats": [
+    {
+     "name": "Printers &amp; Scanners",
+     "count": "1139"
+    },
+    {
+     "name": "Bulk Buy Deals",
+     "count": "1082"
+    },
+    {
+     "name": "Printers en scanners",
+     "count": "659"
+    },
+    {
+     "name": "Networking",
+     "count": "319"
+    },
+    {
+     "name": "Computer Components",
+     "count": "204"
+    },
+    {
+     "name": "Motherboards",
+     "count": "180"
+    },
+    {
+     "name": "Power Supplies",
+     "count": "164"
+    },
+    {
+     "name": "Permanent Colour",
+     "count": "146"
+    },
+    {
+     "name": "Hard Drives",
+     "count": "126"
+    },
+    {
+     "name": "TVs &amp; Monitors",
+     "count": "111"
+    },
+    {
+     "name": "Foundations",
+     "count": "110"
+    },
+    {
+     "name": "Memory",
+     "count": "107"
+    }
+   ],
+   "orders": 8,
+   "pages": [
+    "„Бисквитки“ и сходни технологии",
+    "A fiókom",
+    "A minha conta",
+    "À propos d&#x27;Exsel",
+    "À propos d&#x27;Exsel",
+    "About Exsel",
+    "About Exsel",
+    "About Exsel",
+    "Acerca de Exsel",
+    "Adatvédelmi és személyes adatkezelési szabályzat",
+    "Afrekenen",
+    "Afrekenen",
+    "Agent &amp; Customer Dashboard",
+    "Aisíocaíochtaí, éilimh agus aisíocaíochtaí airgid",
+    "Amazon Home",
+    "Angebote, Zahlungsbedingungen und Währung",
+    "Angebote, Zahlungsbedingungen und Währung",
+    "Angebote, Zahlungsbedingungen und Währung",
+    "Apie „Exsel“",
+    "Apoio ao cliente, reclamações e resolução de litígios",
+    "Appoġġ, ilmenti u riżoluzzjoni tat-tilwim",
+    "Árajánlatok, fizetés és pénznem",
+    "Asistență, reclamații și soluționarea litigiilor",
+    "Assistance, plaintes et résolution des litiges",
+    "Assistance, plaintes et résolution des litiges",
+    "Assistenza, reclami e risoluzione delle controversie",
+    "Atbalsts, sūdzības un strīdu izskatīšana",
+    "Atgriešana, pretenzijas un naudas atmaksa",
+    "Atsiskaityti",
+    "Az Exselről",
+    "Beleid inzake privacy en persoonsgegevens",
+    "Beleid inzake privacy en persoonsgegevens",
+    "Bezpośrednia dostawa dla odbiorców hurtowych",
+    "Blagajna",
+    "Blog",
+    "Bolt",
+    "Boutique",
+    "Boutique",
+    "Butik",
+    "Butik"
+   ],
+   "custom_post_types": {
+    "elementor_library": 5,
+    "wpcf7_contact_form": 4,
+    "metform-form": 3,
+    "metform-entry": 12
+   },
+   "posts_publish": 0,
+   "roles": [
+    "administrator",
+    "editor",
+    "author",
+    "contributor",
+    "subscriber",
+    "customer",
+    "shop_manager",
+    "seller",
+    "wpseo_manager",
+    "wpseo_editor",
+    "rox_appointment_booking_customer",
+    "rox_appointment_booking_agent"
+   ]
+  },
+  "public_url": "https://exsel.shop/",
+  "http": {
+   "status": 200,
+   "final_url": "https://exsel.shop/",
+   "title": "Exsel AI - exsel.shop",
+   "meta_description": "Exsel brings IT, office and everyday business supplies into one catalogue for trade buyers. Browse products, build a quote list and tell us what your",
+   "h1": [
+    "exsel.shop: IT, office and business supplies for trade buyers"
+   ],
+   "h2": [
+    "Computers & Accessories",
+    "Printers & ink",
+    "Networking & Wi-Fi",
+    "Storage & drives",
+    "Trade account",
+    "Monitors & displays",
+    "Start a quote list",
+    "Computers & Accessories",
+    "Printers & ink",
+    "Networking & Wi-Fi"
+   ],
+   "nav": [
+    "All",
+    "Computers & Accessories",
+    "Beauty Products",
+    "Health & Personal Care",
+    "Baby Products",
+    "Ink Cartridges",
+    "Home & Kitchen",
+    "Grocery",
+    "Trade account",
+    "About us",
+    "Contact us",
+    "Dropshipping",
+    "Open a trade account",
+    "Sign in",
+    "Request a quote",
+    "Basket",
+    "All departments",
+    "Your orders",
+    "Trade terms and website conditions",
+    "Privacy and personal data policy",
+    "Cookies and similar technologies",
+    "Returns, claims and refunds",
+    "Shipping, delivery and cancellation",
+    "Quotes, payment and currency",
+    "International orders, tax and customs"
+   ],
+   "signals": {
+    "add_to_cart": 0,
+    "quote": 59,
+    "wholesale_trade": 14,
+    "moq": 1,
+    "login_for_price": 0,
+    "reseller_distributor": 6,
+    "service_words": 20,
+    "booking": 0,
+    "subscription": 0,
+    "marketplace_vendor": 8,
+    "digital": 11
+   },
+   "currency_marks": {
+    "£": 0,
+    "€": 0,
+    "$": 12,
+    "rs.": 4
+   },
+   "generator": "WordPress 7.0.7"
+  }
+ },
+ "xtreme-sols.com": {
+  "plan": "cloud_professional",
+  "wp": {
+   "blogname": "Envision Connect",
+   "tagline": "Envision Connect",
+   "siteurl": "https://envision-connect.com",
+   "plugins": [
+    "redux-framework",
+    "advanced-custom-fields",
+    "advanced-woo-search",
+    "classic-editor",
+    "code-snippets",
+    "elementor",
+    "elementskit-lite",
+    "email-template-customizer-for-woo",
+    "envato-market",
+    "export-media-urls",
+    "gtranslate",
+    "header-footer-code-manager",
+    "image-optimization",
+    "ithemeland-woo-bulk-product-editor-lite",
+    "litespeed-cache",
+    "mas-static-content",
+    "mas-woocommerce-brands",
+    "metform",
+    "one-click-demo-import",
+    "pro-elements",
+    "product-import-export-for-woo",
+    "revslider",
+    "tier-pricing-table",
+    "wc-min-max-quantities",
+    "woocommerce-gateway-amazon-payments-advanced",
+    "woocommerce-gateway-stripe",
+    "woocommerce-payments",
+    "woocommerce-paypal-payments",
+    "woocommerce",
+    "wordpress-seo",
+    "wp-all-import",
+    "wp-fastest-cache",
+    "wp-mail-smtp"
+   ],
+   "woo": true,
+   "currency": "EUR",
+   "country": "NL",
+   "calc_taxes": "yes",
+   "prices_include_tax": "no",
+   "tax_display_shop": "excl",
+   "products_publish": 11750,
+   "products_priced": 8074,
+   "product_types": [
+    {
+     "slug": "simple",
+     "c": "11750"
+    }
+   ],
+   "top_cats": [
+    {
+     "name": "Other IT Hardware",
+     "count": "846"
+    },
+    {
+     "name": "Toner Cartridges",
+     "count": "822"
+    },
+    {
+     "name": "Inkjet Ink Cartridges",
+     "count": "755"
+    },
+    {
+     "name": "Internal Hard Drives (HDD)",
+     "count": "559"
+    },
+    {
+     "name": "RAM",
+     "count": "425"
+    },
+    {
+     "name": "Audio &amp; Video",
+     "count": "358"
+    },
+    {
+     "name": "Batteries &amp; Power Supplies",
+     "count": "335"
+    },
+    {
+     "name": "Memory Cards",
+     "count": "334"
+    },
+    {
+     "name": "Screens &amp; Displays",
+     "count": "334"
+    },
+    {
+     "name": "Power Supplies (PSU)",
+     "count": "295"
+    },
+    {
+     "name": "Cables &amp; Adapters",
+     "count": "275"
+    },
+    {
+     "name": "Internal Hard Drives (HDD)",
+     "count": "267"
+    }
+   ],
+   "orders": 4,
+   "pages": [
+    "About Us",
+    "Blog",
+    "Cart",
+    "Checkout",
+    "Contact Us",
+    "FAQs",
+    "Home",
+    "Home",
+    "My Account",
+    "Price & Plans",
+    "Privacy Policy",
+    "Request a Quote",
+    "Returns Policy",
+    "Terms and Conditions of Sale",
+    "Thank You",
+    "Track your Order"
+   ],
+   "custom_post_types": {
+    "elementor_library": 93,
+    "mas_static_content": 25,
+    "metform-form": 14,
+    "metform-entry": 57
+   },
+   "posts_publish": 0,
+   "roles": [
+    "administrator",
+    "editor",
+    "author",
+    "contributor",
+    "subscriber",
+    "customer",
+    "shop_manager",
+    "wpseo_manager",
+    "wpseo_editor",
+    "translator"
+   ]
+  },
+  "public_url": "https://envision-connect.com/",
+  "http": {
+   "status": 200,
+   "final_url": "https://envision-connect.com/",
+   "title": "Home - Envision Connect",
+   "meta_description": null,
+   "h1": [
+    "Computer hardware, networking and printers for trade buyers"
+   ],
+   "h2": [
+    "Components",
+    "Printers & ink",
+    "Memory & storage",
+    "Monitors & displays",
+    "Trade account",
+    "Computers & laptops",
+    "Start a quote list",
+    "Components",
+    "Printers & Consumables",
+    "Other IT Hardware"
+   ],
+   "nav": [
+    "All",
+    "Components",
+    "Memory (RAM)",
+    "Internal SSDs",
+    "Monitors & Displays",
+    "Computers",
+    "Laptops",
+    "All-In-One Printers",
+    "Inkjet Ink Cartridges",
+    "Graphics Cards",
+    "Keyboards",
+    "Trade account",
+    "About us",
+    "Contact us",
+    "Open a trade account",
+    "Sign in",
+    "Request a quote",
+    "Basket",
+    "Printers & Consumables",
+    "Other IT Hardware",
+    "Peripherals",
+    "All departments",
+    "Your orders",
+    "Terms & conditions",
+    "Privacy policy"
+   ],
+   "signals": {
+    "add_to_cart": 0,
+    "quote": 65,
+    "wholesale_trade": 11,
+    "moq": 1,
+    "login_for_price": 0,
+    "reseller_distributor": 3,
+    "service_words": 19,
+    "booking": 0,
+    "subscription": 2,
+    "marketplace_vendor": 3,
+    "digital": 14
+   },
+   "currency_marks": {
+    "£": 0,
+    "€": 0,
+    "$": 35,
+    "rs.": 1
+   },
+   "generator": "WordPress 6.8.11"
+  }
+ },
+ "yousell.online": {
+  "plan": "cloud_professional",
+  "wp": {
+   "blogname": "YouSell.Online",
+   "tagline": "YouSell.Online",
+   "siteurl": "https://yousell.online",
+   "plugins": [
+    "ai-provider-for-anthropic",
+    "ai-provider-for-google",
+    "ai-provider-for-openai",
+    "ai",
+    "airlift",
+    "better-search-replace",
+    "classic-editor",
+    "contact-form-7",
+    "elementor",
+    "emailkit",
+    "enable-media-replace",
+    "essential-addons-for-elementor-lite",
+    "essential-blocks",
+    "gutenkit-blocks-addon",
+    "litespeed-cache",
+    "metform",
+    "novamira",
+    "one-click-demo-import",
+    "popup-builder-block",
+    "reliable-core",
+    "rox-appointment-booking",
+    "rox-dynamic-cpt-fields-engine",
+    "sg-ai-studio",
+    "shopengine",
+    "svg-support",
+    "templately",
+    "tiktok-for-business",
+    "woo-product-slider",
+    "woocommerce",
+    "wordpress-seo",
+    "wp-super-cache"
+   ],
+   "woo": true,
+   "currency": "GBP",
+   "country": "GB",
+   "calc_taxes": "no",
+   "prices_include_tax": "no",
+   "tax_display_shop": "excl",
+   "products_publish": 15,
+   "products_priced": 14,
+   "product_types": [
+    {
+     "slug": "simple",
+     "c": "15"
+    }
+   ],
+   "top_cats": [
+    {
+     "name": "Uncategorized",
+     "count": "3"
+    },
+    {
+     "name": "Disney Collectibles",
+     "count": "1"
+    },
+    {
+     "name": "Board Games",
+     "count": "1"
+    },
+    {
+     "name": "Card Games",
+     "count": "1"
+    },
+    {
+     "name": "Ampoules &amp; Serums",
+     "count": "1"
+    },
+    {
+     "name": "Belts",
+     "count": "1"
+    },
+    {
+     "name": "Wallets",
+     "count": "1"
+    },
+    {
+     "name": "Men's Cologne",
+     "count": "1"
+    },
+    {
+     "name": "Moisturiser",
+     "count": "1"
+    },
+    {
+     "name": "Headsets",
+     "count": "1"
+    },
+    {
+     "name": "Shampoo",
+     "count": "1"
+    },
+    {
+     "name": "Styling Products",
+     "count": "1"
+    }
+   ],
+   "orders": 0,
+   "pages": [
+    "About Us",
+    "Account Creation",
+    "Agent &amp; Customer Dashboard",
+    "Blog",
+    "Cart",
+    "Checkout",
+    "Contact",
+    "My Account",
+    "Price &amp; Plans",
+    "Pricing",
+    "Privacy Policy",
+    "Product Catalogue",
+    "Shop",
+    "Terms & Conditions",
+    "Third-party logistics services",
+    "You Sell online"
+   ],
+   "custom_post_types": {
+    "elementor_library": 2,
+    "wpcf7_contact_form": 7,
+    "tf-header": 10,
+    "tf-footer": 4,
+    "services": 1,
+    "teams": 1,
+    "sp_wps_shortcodes": 1,
+    "metform-form": 3
+   },
+   "posts_publish": 3,
+   "roles": [
+    "administrator",
+    "editor",
+    "author",
+    "contributor",
+    "subscriber",
+    "customer",
+    "shop_manager",
+    "wpseo_manager",
+    "wpseo_editor",
+    "rox_appointment_booking_customer",
+    "rox_appointment_booking_agent"
+   ]
+  },
+  "public_url": "https://yousell.online/",
+  "http": {
+   "status": 200,
+   "final_url": "https://yousell.online/",
+   "title": "You Sell online | TikTok Shop Setup & Growth Experts UK",
+   "meta_description": "We set up, stock and manage your TikTok Shop UK business — wholesale or private label. No inventory hassle, no guesswork. Get started today.",
+   "h1": [],
+   "h2": [
+    "Our #1 Service— Trusted for Trending, Data-Backed Products Amazon, Ebay, TikTok.",
+    "Account Creation",
+    "Product Catalogue",
+    "Third‑party logistics services",
+    "Our Services",
+    "Product Catalogue",
+    "Account Creation",
+    "Third‑party logistics services",
+    "Our Product Catalogue Is the Smartest Shortcut to Selling Online in the UK",
+    "Our Blogs"
+   ],
+   "nav": [
+    "You Sell online",
+    "About Us",
+    "My Account",
+    "Contact Us",
+    "Blog"
+   ],
+   "signals": {
+    "add_to_cart": 19,
+    "quote": 4,
+    "wholesale_trade": 18,
+    "moq": 0,
+    "login_for_price": 0,
+    "reseller_distributor": 1,
+    "service_words": 40,
+    "booking": 0,
+    "subscription": 1,
+    "marketplace_vendor": 0,
+    "digital": 272
+   },
+   "currency_marks": {
+    "£": 3,
+    "€": 0,
+    "$": 10,
+    "rs.": 19
+   },
+   "generator": "WordPress 7.1.3"
+  }
+ },
+ "digital-mindset.co": {
+  "plan": "cloud_enterprise",
+  "wp": {
+   "blogname": "Digital Mindset",
+   "tagline": "AI-Powered Ecommerce Automation &amp; Digital Marketing Agency",
+   "siteurl": "https://digital-mindset.co",
+   "plugins": [
+    "redux-framework",
+    "airlift",
+    "all-in-one-wp-migration",
+    "better-search-replace",
+    "chatway-live-chat",
+    "classic-editor",
+    "cmb2",
+    "coming-soon",
+    "contact-form-7",
+    "elementor-pro",
+    "elementor",
+    "elementskit-lite",
+    "email-template-customizer-for-woo",
+    "essential-addons-for-elementor-lite",
+    "facebook-conversion-pixel",
+    "google-analytics-for-wordpress",
+    "header-footer-code-manager",
+    "litespeed-cache",
+    "metform",
+    "official-facebook-pixel",
+    "pymntpl-paypal-woocommerce",
+    "redirection",
+    "slide-everything-for-elementor",
+    "sticky-header-effects-for-elementor",
+    "webteck-core",
+    "woo-smart-quick-view",
+    "woocommerce",
+    "wordpress-seo",
+    "wp-fastest-cache",
+    "wp-mail-smtp"
+   ],
+   "woo": true,
+   "currency": "GBP",
+   "country": "GB",
+   "calc_taxes": "yes",
+   "prices_include_tax": "no",
+   "tax_display_shop": "excl",
+   "products_publish": 230,
+   "products_priced": 230,
+   "product_types": [
+    {
+     "slug": "simple",
+     "c": "230"
+    }
+   ],
+   "top_cats": [
+    {
+     "name": "Uncategorized",
+     "count": "229"
+    },
+    {
+     "name": "Computers &amp; Accessories",
+     "count": "1"
+    },
+    {
+     "name": "Services",
+     "count": "0"
+    },
+    {
+     "name": "Amazon Services",
+     "count": "0"
+    }
+   ],
+   "orders": 338,
+   "pages": [
+    "About Us",
+    "Amazon A to Z",
+    "Amazon Account Creation",
+    "Amazon Plans",
+    "Amazon Private Label",
+    "Amazon Services",
+    "Amazon Wholesale",
+    "Blog",
+    "Book Your Free Consultancy",
+    "Cart",
+    "Checkout",
+    "Checkout",
+    "Contact us",
+    "Content Creation Services",
+    "Create Account",
+    "Custom Checkout",
+    "Custom Dashboard",
+    "Digital Marketing",
+    "Digital Marketing Plans",
+    "Digital Marketing Plans",
+    "Digital Mindset | AI-Powered Ecommerce Automation & Digital Marketing",
+    "Digital Mindset | Decision Intelligence for Global Ecommerce",
+    "Dropshipping Plans",
+    "eBay Plans",
+    "eBay Services",
+    "Ecommerce Plans",
+    "Ecommerce Solutions",
+    "Email Marketing",
+    "Facebook Shop",
+    "Fulfilment",
+    "Google My Business",
+    "Graphic Designing",
+    "How to sell on amazon",
+    "Marketplaces",
+    "My Account",
+    "Nulssae",
+    "Pay Per Click (PPC)",
+    "Privacy Policy",
+    "Product Hunting",
+    "Search Engine Marketing Services"
+   ],
+   "custom_post_types": {
+    "elementor_library": 8,
+    "elementskit_content": 3,
+    "elementskit_template": 1,
+    "webteck_footer_build": 1,
+    "webteck_header": 3,
+    "wpcf7_contact_form": 9,
+    "metform-form": 24,
+    "metform-entry": 283
+   },
+   "posts_publish": 0,
+   "roles": [
+    "administrator",
+    "editor",
+    "author",
+    "contributor",
+    "subscriber",
+    "customer",
+    "shop_manager",
+    "shop_accountant",
+    "shop_worker",
+    "shop_vendor",
+    "wpseo_manager",
+    "wpseo_editor"
+   ]
+  },
+  "public_url": "https://digital-mindset.co/",
+  "http": {
+   "status": 200,
+   "final_url": "https://digital-mindset.co/",
+   "title": "Digital Mindset | Decision Intelligence for Global Ecommerce - Digital Mindset",
+   "meta_description": null,
+   "h1": [
+    "Decision intelligence for global ecommerce."
+   ],
+   "h2": [
+    "One company. A connected ecommerce ecosystem.",
+    "A company built around commercial decisions",
+    "Ecommerce runs on spreadsheets. The decisions are worth billions.",
+    "The operator base is enormous. The decision layer is still empty.",
+    "Seven AI layers, composed into one decision.",
+    "Composed, grounded, governed. Our six operating principles.",
+    "One product, one identity, every fact with its source and its age.",
+    "One platform that runs your workflows, not just ours.",
+    "Every platform answers a different question. Together they cover the whole sale.",
+    "Know the economics before you buy."
+   ],
+   "nav": [
+    "About us",
+    "Problem & opportunity",
+    "Market in numbers",
+    "Why Digital Mindset",
+    "Business model",
+    "Traction & roadmap",
+    "Leadership",
+    "Offices",
+    "Intelligence ladder",
+    "Operating principles",
+    "Evidence spine",
+    "Exsel.ai iPaaS",
+    "Platforms",
+    "Product-to-Profit Passport",
+    "Solution suites",
+    "AI workflows",
+    "Who it’s for",
+    "How we work",
+    "Find your fit",
+    "Contact"
+   ],
+   "signals": {
+    "add_to_cart": 0,
+    "quote": 18,
+    "wholesale_trade": 34,
+    "moq": 0,
+    "login_for_price": 0,
+    "reseller_distributor": 9,
+    "service_words": 63,
+    "booking": 0,
+    "subscription": 8,
+    "marketplace_vendor": 4,
+    "digital": 94
+   },
+   "currency_marks": {
+    "£": 0,
+    "€": 0,
+    "$": 48,
+    "rs.": 10
+   },
+   "generator": "WordPress 7.1.3"
+  }
+ },
+ "exsel.trade": {
+  "plan": "cloud_enterprise",
+  "wp": {
+   "blogname": "exsel.trade",
+   "tagline": "IT, office and business supplies for trade buyers",
+   "siteurl": "https://exsel.trade",
+   "plugins": [
+    "polylang-pro",
+    "advanced-woo-search",
+    "classic-editor",
+    "contact-form-7",
+    "dokan-lite",
+    "elementor",
+    "elementskit-lite",
+    "gutenkit-blocks-addon",
+    "litespeed-cache",
+    "meta-box",
+    "metform",
+    "perfect-woocommerce-brands",
+    "polylang-wc",
+    "popup-builder-block",
+    "rox-dynamic-cpt-fields-engine",
+    "wc-min-max-quantities",
+    "woocommerce",
+    "wordpress-seo",
+    "hostinger"
+   ],
+   "woo": true,
+   "currency": "GBP",
+   "country": "GB",
+   "calc_taxes": "yes",
+   "prices_include_tax": "yes",
+   "tax_display_shop": "incl",
+   "products_publish": 7457,
+   "products_priced": 7380,
+   "product_types": [
+    {
+     "slug": "simple",
+     "c": "7457"
+    }
+   ],
+   "top_cats": [
+    {
+     "name": "Printers &amp; Scanners",
+     "count": "1139"
+    },
+    {
+     "name": "Bulk Buy Deals",
+     "count": "1082"
+    },
+    {
+     "name": "Printers en scanners",
+     "count": "659"
+    },
+    {
+     "name": "Networking",
+     "count": "319"
+    },
+    {
+     "name": "Computer Components",
+     "count": "204"
+    },
+    {
+     "name": "Motherboards",
+     "count": "180"
+    },
+    {
+     "name": "Power Supplies",
+     "count": "164"
+    },
+    {
+     "name": "Permanent Colour",
+     "count": "146"
+    },
+    {
+     "name": "Hard Drives",
+     "count": "126"
+    },
+    {
+     "name": "TVs &amp; Monitors",
+     "count": "111"
+    },
+    {
+     "name": "Foundations",
+     "count": "110"
+    },
+    {
+     "name": "Memory",
+     "count": "107"
+    }
+   ],
+   "orders": 0,
+   "pages": [
+    "„Бисквитки“ и сходни технологии",
+    "A fiókom",
+    "A minha conta",
+    "À propos d&#x27;Exsel",
+    "À propos d&#x27;Exsel",
+    "About Exsel",
+    "About Exsel",
+    "About Exsel",
+    "Acerca de Exsel",
+    "Adatvédelmi és személyes adatkezelési szabályzat",
+    "Afrekenen",
+    "Afrekenen",
+    "Agent &amp; Customer Dashboard",
+    "Aisíocaíochtaí, éilimh agus aisíocaíochtaí airgid",
+    "Amazon Home",
+    "Angebote, Zahlungsbedingungen und Währung",
+    "Angebote, Zahlungsbedingungen und Währung",
+    "Angebote, Zahlungsbedingungen und Währung",
+    "Apie „Exsel“",
+    "Apoio ao cliente, reclamações e resolução de litígios",
+    "Appoġġ, ilmenti u riżoluzzjoni tat-tilwim",
+    "Árajánlatok, fizetés és pénznem",
+    "Asistență, reclamații și soluționarea litigiilor",
+    "Assistance, plaintes et résolution des litiges",
+    "Assistance, plaintes et résolution des litiges",
+    "Assistenza, reclami e risoluzione delle controversie",
+    "Atbalsts, sūdzības un strīdu izskatīšana",
+    "Atgriešana, pretenzijas un naudas atmaksa",
+    "Atsiskaityti",
+    "Az Exselről",
+    "Beleid inzake privacy en persoonsgegevens",
+    "Beleid inzake privacy en persoonsgegevens",
+    "Bezpośrednia dostawa dla odbiorców hurtowych",
+    "Blagajna",
+    "Blog",
+    "Bolt",
+    "Boutique",
+    "Boutique",
+    "Butik",
+    "Butik"
+   ],
+   "custom_post_types": {
+    "elementor_library": 5,
+    "wpcf7_contact_form": 4,
+    "metform-form": 3,
+    "metform-entry": 12
+   },
+   "posts_publish": 0,
+   "roles": [
+    "administrator",
+    "editor",
+    "author",
+    "contributor",
+    "subscriber",
+    "customer",
+    "shop_manager",
+    "seller",
+    "wpseo_manager",
+    "wpseo_editor",
+    "rox_appointment_booking_customer",
+    "rox_appointment_booking_agent"
+   ]
+  },
+  "public_url": "https://exsel.trade/",
+  "http": {
+   "status": 200,
+   "final_url": "https://exsel.trade/",
+   "title": "Exsel AI - exsel.trade",
+   "meta_description": "Exsel brings IT, office and everyday business supplies into one catalogue for trade buyers. Browse products, build a quote list and tell us what your",
+   "h1": [
+    "exsel.trade: IT, office and business supplies for trade buyers"
+   ],
+   "h2": [
+    "Computers & Accessories",
+    "Printers & ink",
+    "Networking & Wi-Fi",
+    "Storage & drives",
+    "Trade account",
+    "Monitors & displays",
+    "Start a quote list",
+    "Computers & Accessories",
+    "Printers & ink",
+    "Networking & Wi-Fi"
+   ],
+   "nav": [
+    "All",
+    "Computers & Accessories",
+    "Beauty Products",
+    "Health & Personal Care",
+    "Baby Products",
+    "Ink Cartridges",
+    "Home & Kitchen",
+    "Grocery",
+    "Trade account",
+    "About us",
+    "Contact us",
+    "Dropshipping",
+    "Open a trade account",
+    "Sign in",
+    "Request a quote",
+    "Basket",
+    "All departments",
+    "Your orders",
+    "Trade terms and website conditions",
+    "Privacy and personal data policy",
+    "Cookies and similar technologies",
+    "Returns, claims and refunds",
+    "Shipping, delivery and cancellation",
+    "Quotes, payment and currency",
+    "International orders, tax and customs"
+   ],
+   "signals": {
+    "add_to_cart": 0,
+    "quote": 59,
+    "wholesale_trade": 14,
+    "moq": 1,
+    "login_for_price": 0,
+    "reseller_distributor": 6,
+    "service_words": 20,
+    "booking": 0,
+    "subscription": 0,
+    "marketplace_vendor": 8,
+    "digital": 11
+   },
+   "currency_marks": {
+    "£": 0,
+    "€": 0,
+    "$": 12,
+    "rs.": 4
+   },
+   "generator": "WordPress 7.1.3"
+  }
+ },
+ "fairfieldsdistribution-co-uk-406491.hostingersite.com": {
+  "plan": "cloud_enterprise",
+  "wp": {
+   "blogname": "Fairfields Wholesale LTD",
+   "tagline": "Fairfields Wholesale LTD",
+   "siteurl": "https://fairfieldsdistribution-co-uk-406491.hostingersite.com",
+   "plugins": [
+    "advanced-woo-search",
+    "all-in-one-wp-migration",
+    "bevesi-core",
+    "chatway-live-chat",
+    "classic-editor",
+    "contact-form-7",
+    "duplicate-page",
+    "elementor",
+    "envato-market",
+    "kirki",
+    "mailchimp-for-wp",
+    "meta-box",
+    "metform",
+    "wc-min-max-quantities",
+    "woocommerce-payments",
+    "woocommerce-services",
+    "woocommerce",
+    "wordpress-seo",
+    "worldpay"
+   ],
+   "woo": true,
+   "currency": "GBP",
+   "country": "GB",
+   "calc_taxes": "yes",
+   "prices_include_tax": "no",
+   "tax_display_shop": "excl",
+   "products_publish": 2451,
+   "products_priced": 2451,
+   "product_types": [
+    {
+     "slug": "simple",
+     "c": "2451"
+    }
+   ],
+   "top_cats": [
+    {
+     "name": "Memory",
+     "count": "275"
+    },
+    {
+     "name": "Laptops",
+     "count": "263"
+    },
+    {
+     "name": "Networking",
+     "count": "197"
+    },
+    {
+     "name": "Hard Drives",
+     "count": "180"
+    },
+    {
+     "name": "Motherboards",
+     "count": "168"
+    },
+    {
+     "name": "Computer Monitors",
+     "count": "104"
+    },
+    {
+     "name": "Graphics Cards",
+     "count": "93"
+    },
+    {
+     "name": "Mice",
+     "count": "84"
+    },
+    {
+     "name": "Solid State Disk",
+     "count": "79"
+    },
+    {
+     "name": "Flat Screen",
+     "count": "71"
+    },
+    {
+     "name": "Desktop CPU",
+     "count": "63"
+    },
+    {
+     "name": "DESKTOPS",
+     "count": "54"
+    }
+   ],
+   "orders": 8,
+   "pages": [
+    "About Us",
+    "Blog",
+    "Cart",
+    "Checkout",
+    "Compare",
+    "Contact Us",
+    "Home",
+    "My account",
+    "Privacy Policy",
+    "Refund and Returns Policy",
+    "Shop",
+    "Terms and Conditions",
+    "Wishlist"
+   ],
+   "custom_post_types": {
+    "elementor_library": 96,
+    "wpcf7_contact_form": 4,
+    "mc4wp-form": 2,
+    "metform-form": 1,
+    "metform-entry": 62
+   },
+   "posts_publish": 0,
+   "roles": [
+    "administrator",
+    "editor",
+    "author",
+    "contributor",
+    "subscriber",
+    "customer",
+    "shop_manager",
+    "seller",
+    "wpseo_manager",
+    "wpseo_editor"
+   ]
+  },
+  "public_url": "https://fairfieldsdistribution-co-uk-406491.hostingersite.com/",
+  "http": {
+   "status": 200,
+   "final_url": "https://fairfieldsdistribution-co-uk-406491.hostingersite.com/",
+   "title": "Home - Fairfields Wholesale LTD",
+   "meta_description": null,
+   "h1": [],
+   "h2": [
+    "Zebra ZD220 Direct thermal 203 x 203 DPI 10",
+    "ZOTAC Gaming GeForce RTX 5070 Twin Edge GDDR7 G",
+    "Lexar Media DDR4 Modul 16 GB DIMM 288-PIN –",
+    "UbiQuiti UACC-CM-RJ45-1G Copper 1000 Mbit/s –",
+    "Gigabyte Z790 AORUS PRO X Motherboard Supports",
+    "Gigabyte Z890 EAGLE WIFI7 Mainboard Untersttzt",
+    "Gigabyte Z890 GAMING X WIFI7 Mainboard Unterst",
+    "Lenovo Tab M11 27.9 cm (11″) 1920 x 1200 pixe",
+    "AMD Ryzen 5 8600G 4.35GHz 6 Core AM5 Processor, 12 Threads,4.3GHz up to 5.0GHz Boost, 22MB Cache, 65W, with Wraith Stealth Cooler, Radeon Graphics",
+    "AMD Ryzen 5 5500GT 3.6GHz 6 Core AM4 Processor, 12 Threads, 3.6GHz up to 4.4GHz Boost, 19MB Cache, 65W, with Wraith Stealth Cooler, Radeon Graphics"
+   ],
+   "nav": [
+    "Computers & Accessories",
+    "Components & Replacement Parts",
+    "Bluetooth Network Adapters",
+    "CABLES & ADAPTORS",
+    "Cases",
+    "CD & DVD Drives",
+    "Chargers & Power Supplies",
+    "Charging / Docking station",
+    "CompactFlash Cards",
+    "Computer & Server Racks",
+    "Computer Cases",
+    "Cameras",
+    "Memory",
+    "Laptops",
+    "All-in-One PCs /Workstations",
+    "Computer Monitors",
+    "CPUs",
+    "Motherboards",
+    "Graphics Cards",
+    "Solid State Disk",
+    "Networking",
+    "Mice",
+    "HP",
+    "Dell",
+    "ASUS",
+    "Logitech",
+    "GENIUS",
+    "EVO LABS",
+    "Corsair",
+    "TECWARE"
+   ],
+   "signals": {
+    "add_to_cart": 2,
+    "quote": 0,
+    "wholesale_trade": 14,
+    "moq": 0,
+    "login_for_price": 0,
+    "reseller_distributor": 504,
+    "service_words": 26,
+    "booking": 0,
+    "subscription": 0,
+    "marketplace_vendor": 8,
+    "digital": 25
+   },
+   "currency_marks": {
+    "£": 0,
+    "€": 0,
+    "$": 5,
+    "rs.": 2
+   },
+   "generator": "WordPress 6.8.11"
+  }
+ },
+ "fairfields.shop (not on Hostinger)": {
+  "plan": "not_on_hostinger",
+  "public_url": "https://fairfields.shop/",
+  "http": {
+   "error": "ConnectionError"
+  }
+ }
+}

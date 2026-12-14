@@ -1,0 +1,9 @@
+{
+ "spreadsheet_id": "PASTE_THE_ADS_CONTROL_SHEET_ID (or leave out and run ads_engine.py --execute --init once)",
+ "ad_list": {
+  "dir": "PATH_TO_THE_FOLDER_HOLDING_envision_active_products_profit_*.xlsx"
+ },
+ "certified": {
+  "path": "PATH_TO_certified_pages.json (written by the Product Page data integrity session; missing file = new pages held)"
+ }
+}

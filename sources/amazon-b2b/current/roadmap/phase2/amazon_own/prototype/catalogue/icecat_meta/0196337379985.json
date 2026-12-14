@@ -1,0 +1,104 @@
+{
+  "ean": "0196337379985",
+  "http_status": 200,
+  "lang": "en",
+  "fetched_utc": "2026-10-09T09:51:00.777940+00:00",
+  "category": {
+    "id": "304",
+    "name": "Multifunction Printers"
+  },
+  "groups": {
+    "68": {
+      "name": "Printing",
+      "sort": 10
+    },
+    "76": {
+      "name": "Copying",
+      "sort": 9
+    },
+    "75": {
+      "name": "Scanning",
+      "sort": 8
+    },
+    "20257": {
+      "name": "Features",
+      "sort": 6
+    },
+    "32073": {
+      "name": "Input & output capacity",
+      "sort": 5
+    },
+    "1381": {
+      "name": "Paper handling",
+      "sort": 4
+    },
+    "73": {
+      "name": "Ports & interfaces",
+      "sort": 3
+    },
+    "1424": {
+      "name": "Network",
+      "sort": 2
+    },
+    "11080": {
+      "name": "Performance",
+      "sort": 1
+    },
+    "11083": {
+      "name": "Design",
+      "sort": -1
+    },
+    "78": {
+      "name": "Power",
+      "sort": -2
+    },
+    "26535": {
+      "name": "Brand-specific features",
+      "sort": -3
+    },
+    "33704": {
+      "name": "System requirements",
+      "sort": -4
+    },
+    "1380": {
+      "name": "Operational conditions",
+      "sort": -5
+    },
+    "34001": {
+      "name": "Certificates",
+      "sort": -6
+    },
+    "72253": {
+      "name": "Sustainability",
+      "sort": -7
+    },
+    "79598": {
+      "name": "Carbon footprint",
+      "sort": -8
+    },
+    "72": {
+      "name": "Weight & dimensions",
+      "sort": -10
+    },
+    "2737": {
+      "name": "Packaging data",
+      "sort": -11
+    },
+    "33996": {
+      "name": "Packaging content",
+      "sort": -12
+    },
+    "32030": {
+      "name": "Logistics data",
+      "sort": -20
+    },
+    "34795": {
+      "name": "Technical details",
+      "sort": -20
+    },
+    "8652": {
+      "name": "Other features",
+      "sort": -100
+    }
+  }
+}

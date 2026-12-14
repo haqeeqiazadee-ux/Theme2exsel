@@ -1,0 +1,263 @@
+{
+ "schema": "theme2exsel-pdp-v2/receipt/v4",
+ "generated_utc": "2026-09-23T05:30:43+00:00",
+ "product": {
+  "ean": "0196337379985",
+  "asin": "B0CFG1PB4P",
+  "title": "HP DeskJet 4220e Wireless All-in-One Color Printer, Instant Ink; Copier, Scanner",
+  "brand": "HP",
+  "model": "588K4B#629"
+ },
+ "url_pattern": "https://fairfields.shop/product/hp-deskjet-4220e-wireless-all-in-one-color-printer-0196337379985/",
+ "url_note": "projected WooCommerce permalink; the product is not yet published on the store (product sitemap checked 2026-09-22)",
+ "html_bytes": 162564,
+ "html_sha256": "b139c2a73b936c56dfa5477452b690afd50dece6b63f451dc529c84b793529f8",
+ "sections": [
+  "jump",
+  "gallery",
+  "at-a-glance",
+  "about",
+  "buybox",
+  "frommaker",
+  "description",
+  "specs",
+  "videos",
+  "docs",
+  "box",
+  "variants",
+  "compare",
+  "compliance",
+  "related",
+  "faq",
+  "freshness"
+ ],
+ "counts": {
+  "gallery_images": 14,
+  "gallery_source_urls": 14,
+  "bullets": 4,
+  "reasons": 1,
+  "spec_groups": 24,
+  "spec_rows": 152,
+  "videos": 1,
+  "documents": 2,
+  "faq": 25,
+  "compliance_badges": 4,
+  "sibling_variants": 2
+ },
+ "jsonld_types": [
+  "Organization",
+  "WebSite",
+  "WebPage",
+  "Product",
+  "BreadcrumbList",
+  "FAQPage"
+ ],
+ "jsonld_notes": [
+  "offers omitted (policy s6; no price to publish)",
+  "VideoObject omitted (no first-publish date)",
+  "FAQPage kept for AEO/GEO; Google retired FAQ rich results in 2026",
+  "no aggregateRating (Tier R rule 6)"
+ ],
+ "provenance": {
+  "asin_source": "argument",
+  "icecat_fetched_utc": "2026-08-24T16:16:36.192820+00:00",
+  "rainforest_fetched_utc": "2026-07-12T13:40:15Z",
+  "keepa_rows": [
+   {
+    "country": "DE",
+    "fetched_utc": "2026-08-24T12:53:00.863834+00:00"
+   },
+   {
+    "country": "IT",
+    "fetched_utc": "2026-08-24T12:53:18.751100+00:00"
+   }
+  ],
+  "excluded": [
+   {
+    "what": "gallery images",
+    "items": [
+     {
+      "url": "https://images.icecat.biz/img/gallery/93efe9571bbce64063f05041d5742a0f6cbb90c4.jpg",
+      "reason": "subscription offer rendered in the image - '3 months of Instant Ink included with HP+'; HP+ terms are HP's and are not reproduced here (rev 5b alt-text vision pass)"
+     },
+     {
+      "url": "https://images.icecat.biz/img/gallery/d4a85760bb9ab283af32ef457f919bc08311f7c2.jpg",
+      "reason": "discount claim rendered in the image (Codex PDP2-02)"
+     }
+    ]
+   },
+   "rainforest images_json (Amazon CDN) - policy: no Amazon assets",
+   "rainforest feature_bullets_json - contaminated (Canon PIXMA text on an HP row)",
+   "Icecat glossary definitions on 69 spec rows: boilerplate that is identical on every Icecat-fed page, so it is duplicate content, and it dilutes retrieval by welding a generic definition to a specific value (final review, two lenses)",
+   "'In HP's words': 5 sentences dropped - footnote-qualified claims, unsupported capabilities (fax), or discount language",
+   "keepa aplus_content - cross-product carousel (2820e, ENVY 6520e), Amazon CDN, DE alt text",
+   "all prices (Keepa/Rainforest buybox)",
+   "sales ranks",
+   "ratings and review counts",
+   "offer counts, coupons, sellers",
+   "Keepa DE/IT titles, features, descriptions (language)",
+   "Keepa main/additional videos (Amazon HLS, DE/IT, influencer/customer)",
+   "Rainforest 'Controller Type: Android', 'Maximum Copy Speed 20 ppm', 'Processor Count' - unverifiable rows from a contaminated listing capture"
+  ],
+  "derived": [
+   "identifier leads for the numeric gate, from this product's own validated brand and model: ['588k4b#629', 'hp']",
+   "spec group names: Icecat group ids mapped to standard Icecat group labels (GROUP_NAMES)",
+   "comparison table: sibling models chosen by us from the Icecat cache (2820e is the Amazon variation twin); values are each model's own Icecat rows",
+   "related products: four live store listings chosen by us, HEAD-verified 2026-09-22 (store_related.json)",
+   "box contents: split on ';' from the Icecat 'Box contents' row; bracketed supplies note removed",
+   "breadcrumb: fixed printer category path, resolved against the store's product_cat sitemap snapshot (store_categories.json, read 2026-09-22); unresolvable steps render as text",
+   "at-a-glance paragraph: generated prose from the spec rows named print technology, Wi-Fi, auto document feeder (ADF) input capacity and duplex printing mode, plus the model number and our own trade line",
+   "FAQ questions and answers: generated from spec rows; every answer traces to a named row",
+   "key-facts grid labels: our labels for Icecat rows",
+   "image alt text: written by us from the images themselves (image_alt.json) - Icecat supplies no captions",
+   "CTA amber #F4B942: verified present on the live fairfields.shop home page beside the teal #087A78 (checked 2026-09-22), i.e. brand palette, not a marketplace convention"
+  ],
+  "conflicts": [
+   {
+    "name": "Print speed (ISO/IEC 24734) colour",
+    "shown": "5.5 ppm",
+    "dropped": "8.5 ipm",
+    "rule": "unit 'ppm' matches sibling row"
+   },
+   {
+    "name": "Processor frequency",
+    "shown": "1000 MHz",
+    "dropped": "1 GHz",
+    "rule": "first occurrence kept"
+   },
+   {
+    "name": "Box contents yield",
+    "shown": "yield removed from the box list, the 'Box contents' spec row and JSON-LD; 'Included cartridge capacity' rows carry the yield",
+    "dropped": "HP 305 Setup Black Cartridge (~120 pages yield)",
+    "rule": "setup-cartridge yield conflicts with 'Included cartridge capacity' rows; spec table wins"
+   },
+   {
+    "name": "Box contents yield",
+    "shown": "yield removed from the box list, the 'Box contents' spec row and JSON-LD; 'Included cartridge capacity' rows carry the yield",
+    "dropped": "HP 305 Setup Tri-Color Cartridge (~100 pages yield)",
+    "rule": "setup-cartridge yield conflicts with 'Included cartridge capacity' rows; spec table wins"
+   },
+   {
+    "name": "Pallet weight (EU)",
+    "shown": "(row dropped)",
+    "dropped": "331 g",
+    "rule": "same number as 'Pallet gross weight' = 331 kg but 1000x apart - a source unit error, so neither value can be trusted for this row"
+   },
+   {
+    "name": "Package weight",
+    "shown": "6.19 kg",
+    "dropped": "6.44 kg (Keepa package_weight_g)",
+    "rule": "manufacturer (Icecat) value wins over the marketplace listing"
+   }
+  ],
+  "attribution": {
+   "Listing data (Amazon.co.uk capture)": "7 rows from the Amazon.co.uk listing capture of 2026-07-12; not Icecat",
+   "description": "manufacturer copy as published on the Amazon.co.uk listing, captured 2026-07-12"
+  },
+  "tier_r": {
+   "decision": "OMITTED",
+   "reason": "only in-window ratings are Amazon.de / Amazon.it - foreign platforms for a UK page; the Amazon.co.uk capture is outside the 30-day window",
+   "keepa_age_days": [
+    30,
+    30
+   ],
+   "rainforest_age_days": 73
+  }
+ },
+ "images": {
+  "count": 14,
+  "source": [
+   "drive (DriveFS: 05_Media/B0CFG1PB4P (2))",
+   "icecat-cdn (Referer-gated; Drive copy hash-verified)"
+  ],
+  "manifest": "C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\roadmap\\phase2\\amazon_own\\prototype\\assets\\0196337379985\\manifest.json"
+ },
+ "drive_media360_census": {
+  "indexed": true,
+  "index": "drive_index_20260920_135335.sqlite3",
+  "asin_folder_entries": 46,
+  "asin_folders_named": 3,
+  "images": 28,
+  "videos_mp4": 1,
+  "streams_hls": 15,
+  "documents": 2,
+  "other": 0
+ },
+ "design": {
+  "stylesheet": "pdp_v2_styles.css",
+  "palette": "--ffo-* brand tokens (vibrancy pass 2026-08-21)",
+  "fonts": "Mulish 800 embedded (woff2 data URI) + system body stack",
+  "dark_mode": "opt-in only (data-theme=\"dark\"); never follows OS preference",
+  "external_requests": "Icecat objects CDN only (video poster/MP4/PDF on demand)"
+ },
+ "network": "none at build - local stores only; store taxonomy from store_categories.json snapshot",
+ "qa": {
+  "codex_round_1": "REJECT 2026-09-22 (C:/q/icqa/pdp_v2_qa) - addressed in rev 3",
+  "codex_round_2": "rev 3 run crashed before its receipt (cp1252 read of its own Lighthouse JSON); working notes gave 5 blockers - all addressed in rev 4",
+  "codex_round_3": "rev 4: first run INCOMPLETE (Codex declined raw-file reads under the graph-first rule); round 3b re-dispatched with explicit raw-file authorisation, returned REJECT with R4-01..R4-10 - all addressed in rev 5",
+  "lens_review_rev4": "6-lens adversarial workflow, 2 refuters per finding: 33 confirmed, 5 contested. Every confirmed finding is addressed in rev 5 except the three informational ones (grades and comparisons).",
+  "codex_round_4": "rev 5: REJECT with R5-01..R5-13, measured on a snapshot taken mid-repair. Status now: R5-01..R5-05 fixed and re-tested against Codex's own 90-phrase corpus (0 leaks, 0 false removals); R5-06 (delivery/returns terms), R5-07 (duplicate-EAN cap), R5-08 (mobile status), R5-09 (dark tokens), R5-10 (ADF boolean), R5-11 (harness probe) and R5-12 (leadership claims, meta wording) fixed; R5-13 was a moving-target hash - this build is the immutable one.",
+  "fail_closed_probes": "allowlist missing/empty/malformed/implausible and a hostile brand all ABORT the build (5/5)",
+  "open_for_founder": [
+   "the manufacturer video is LINKED, not embedded: its MP4 carries an audio track and HP supplies no captions, so embedding would break WCAG 1.2.2 - confirm that trade-off",
+   "'5 star hotel grade' is now BLOCKED: a machine cannot separate a star quality grade from a star rating, and the rating reading is the one with DMCC risk",
+   "the spec-name allowlist is one flat list of 181 reviewed names; pointing this builder at the wider catalogue will need per-category lists, and the build ABORTS rather than degrading if one is missing"
+  ],
+  "lighthouse_binding": "run_lighthouse.py records the sha256 of the HTML it measured; compare with html_sha256 above"
+ },
+ "claims_policy": {
+  "subjective_grade": "ALLOWED - 'Hotel-grade finish', 'Commercial-grade hinges': non-specific puffery, tolerated by UK CPRs/DMCC, the EU UCPD and FTC s.5 because no buyer can measure it",
+  "numbered_star": "BLOCKED - '5 star hotel grade': a number on 'star' is indistinguishable from a rating, and ratings are what DMCC bans here",
+  "certified_grade": "BLOCKED - 'Hotel-grade certified': asserts a certification. Name the scheme and certificate in the compliance section instead, or do not claim it",
+  "rule_of_thumb": "if a buyer could ask 'certified by whom, to what standard' and we could not answer, the words stay out"
+ },
+ "video_accessibility": {
+  "criterion": "1.2.2 Captions (Prerecorded)",
+  "status": "ADDRESSED 2026-09-22",
+  "finding": "the video contains NO SPEECH. Transcribed locally with faster-whisper medium.en (no speech returned; with voice detection disabled, only non-speech artefacts at no-speech probabilities 0.51/0.86/0.72) and confirmed against the waveform: continuous audio, median -11.8 dBFS, spectral flatness 0.24 (tonal, not speech)",
+  "captions": "assets/<ean>/captions-en.vtt states that the audio is instrumental music with no speech, which is what the criterion can ask for when there is no dialogue",
+  "text_description": "video_transcript.json - written by us from 73 frames sampled at 1 fps, read and independently re-checked; this carries the video's content to anyone who cannot see it, and to crawlers",
+  "not_verbatim_because": "the on-screen words are HP marketing copy; reproducing them would republish claims this page strips and copy HP's text",
+  "purchase_decision": "no captioning service bought - there was nothing to transcribe. Verified vendor rates if ever needed: Rev $1.99/min human, AssemblyAI $0.15/hr machine, faster-whisper free locally (read 2026-09-22)",
+  "frames_checked_for_commercial_wording": "no price, discount, star, rating, review count or save wording in any of the 73 frames"
+ },
+ "buyer_qa": {
+  "kind": "answers from this page only",
+  "why_not_user_qa": "no buyer Q&A exists in our caches, and republishing a marketplace's user questions would be someone else's content presented as ours",
+  "sources": [
+   "specification rows",
+   "FAQ",
+   "box contents",
+   "regional variants",
+   "compliance"
+  ],
+  "fallback": "unanswered questions go to admin@fairfields.shop with the product reference attached"
+ },
+ "content_gate": {
+  "kind": "fail-closed (rev 5b)",
+  "free_text": "every digit run must bind to a unit allowlist or an identifier context; unbound = sentence dropped",
+  "spec_names": "allowlist of 4285 reviewed names (spec_name_allowlist.json); unknown names dropped",
+  "spec_names_dropped": [],
+  "sentences_dropped": 11,
+  "sentences_dropped_sample": [
+   "The clock rate is the fundamental rate in cycles per second (measured in hertz) at which a computer performs its most basic operations such as adding two number",
+   "The leader in simple and serene printing.",
+   "The total mean carbon footprint value generated across various lifecycle stages (manufacturing, transportation / logistics, use and end of life) per unit (for o",
+   "Whether for labels or recipes, make life easier with the world leader in printing."
+  ],
+  "concept_lexicon": 46,
+  "replaces": "the rev-4 phrasing blocklist, which an independent control walked through with 62 unlisted phrasings"
+ },
+ "store_terms": {
+  "count": 9,
+  "checked": [
+   "2026-09-22"
+  ],
+  "sources": [
+   "https://fairfields.shop/dropshipping/",
+   "https://fairfields.shop/refund-and-returns-policy/",
+   "https://fairfields.shop/terms-and-conditions/"
+  ],
+  "note": "buy-box trade terms restate live store pages (returns policy, terms and conditions, dropshipping page); no price, no promise the store has not published"
+ }
+}

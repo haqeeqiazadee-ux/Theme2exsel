@@ -1,0 +1,320 @@
+{
+  "artifact": "dist/theme2exsel-1.0.4.zip",
+  "method": "Python zipfile direct read; one-based line numbering",
+  "zip_entries": 50,
+  "summary": {
+    "pass": 10,
+    "fail": 0,
+    "total": 10
+  },
+  "claims": [
+    {
+      "id": "T01",
+      "description": "Release zip contains 50 entries",
+      "expected": "50",
+      "status": "PASS",
+      "evidence": [
+        {
+          "line": 0,
+          "text": "zip_entry_count=50"
+        }
+      ]
+    },
+    {
+      "id": "T02",
+      "description": "Price display is locked to tax-inclusive mode",
+      "expected": "inc/customizer.php:148-161 and inc/dmcc.php:187 enforce inclusive display",
+      "status": "PASS",
+      "evidence": [
+        {
+          "file": "inc/customizer.php",
+          "line": 148,
+          "text": "function theme2exsel_prices_inclusive() {"
+        },
+        {
+          "file": "inc/customizer.php",
+          "line": 149,
+          "text": "\treturn theme2exsel_tax_enabled() && 'incl' === get_option( 'woocommerce_tax_display_shop' ) && 'incl' === get_option( 'woocommerce_tax_display_cart' );"
+        },
+        {
+          "file": "inc/customizer.php",
+          "line": 150,
+          "text": "}"
+        },
+        {
+          "file": "inc/customizer.php",
+          "line": 151,
+          "text": ""
+        },
+        {
+          "file": "inc/customizer.php",
+          "line": 152,
+          "text": "/**"
+        },
+        {
+          "file": "inc/customizer.php",
+          "line": 153,
+          "text": " * May the basket, checkout and account pages show money? Only while WooCommerce displays cart"
+        },
+        {
+          "file": "inc/customizer.php",
+          "line": 154,
+          "text": " * and checkout prices including tax (the founder's VAT-inclusive lock); otherwise those pages"
+        },
+        {
+          "file": "inc/customizer.php",
+          "line": 155,
+          "text": " * fail closed (theme2exsel_commerce_shell())."
+        },
+        {
+          "file": "inc/customizer.php",
+          "line": 156,
+          "text": " *"
+        },
+        {
+          "file": "inc/customizer.php",
+          "line": 157,
+          "text": " * @return bool"
+        },
+        {
+          "file": "inc/customizer.php",
+          "line": 158,
+          "text": " */"
+        },
+        {
+          "file": "inc/customizer.php",
+          "line": 159,
+          "text": "function theme2exsel_cart_prices_inclusive() {"
+        },
+        {
+          "file": "inc/customizer.php",
+          "line": 160,
+          "text": "\treturn theme2exsel_tax_enabled() && 'incl' === get_option( 'woocommerce_tax_display_cart' );"
+        },
+        {
+          "file": "inc/customizer.php",
+          "line": 161,
+          "text": "}"
+        },
+        {
+          "file": "inc/dmcc.php",
+          "line": 187,
+          "text": "\tif ( 'incl' !== get_option( 'woocommerce_tax_display_shop' ) ) {"
+        }
+      ]
+    },
+    {
+      "id": "T03",
+      "description": "Checkout VAT validation is UK-specific",
+      "expected": "inc/checkout-fields.php:66 contains a GB VAT-number regex",
+      "status": "PASS",
+      "evidence": [
+        {
+          "file": "inc/checkout-fields.php",
+          "line": 66,
+          "text": "\t\tif ( '' !== $vat && ! preg_match( '/^(GB)?(\\d{9}|\\d{12}|GD\\d{3}|HA\\d{3})$/', $vat ) ) {"
+        }
+      ]
+    },
+    {
+      "id": "T04",
+      "description": "Structured data hardcodes GB service countries",
+      "expected": "Every areaServed/applicableCountry occurrence is GB",
+      "status": "PASS",
+      "evidence": [
+        {
+          "file": "inc/seo.php",
+          "line": 207,
+          "text": "\t\t'areaServed' => 'GB',"
+        },
+        {
+          "file": "inc/seo.php",
+          "line": 216,
+          "text": "\t\t\t'applicableCountry'  => 'GB',"
+        }
+      ]
+    },
+    {
+      "id": "T05",
+      "description": "DMCC refusal and negation lexicons are English-only",
+      "expected": "inc/dmcc-gate.php:278-290 contains English trigger words",
+      "status": "PASS",
+      "evidence": [
+        {
+          "file": "inc/dmcc-gate.php",
+          "line": 278,
+          "text": "function theme2exsel_gate_words() {"
+        },
+        {
+          "file": "inc/dmcc-gate.php",
+          "line": 279,
+          "text": "\treturn array("
+        },
+        {
+          "file": "inc/dmcc-gate.php",
+          "line": 280,
+          "text": "\t\t'sep'     => array( '-', \"\\u{2013}\", \"\\u{2014}\", 'to', 'x', \"\\u{00d7}\", '/', 'and', 'or', ',', '+', '~', 'up', 'approx.', 'approx' ),"
+        },
+        {
+          "file": "inc/dmcc-gate.php",
+          "line": 281,
+          "text": "\t\t'mag'     => array( 'million', 'billion', 'thousand', 'hundred', 'k', 'm' ),"
+        },
+        {
+          "file": "inc/dmcc-gate.php",
+          "line": 282,
+          "text": "\t\t'neg'     => array( 'no', 'not', 'never', 'without', 'neither', 'nor', 'zero', 'hides', 'hidden' ),"
+        },
+        {
+          "file": "inc/dmcc-gate.php",
+          "line": 283,
+          "text": "\t\t'refused' => array("
+        },
+        {
+          "file": "inc/dmcc-gate.php",
+          "line": 284,
+          "text": "\t\t\t'save', 'saving', 'savings', 'discount', 'discounted', 'off', 'deal', 'deals', 'offer',"
+        },
+        {
+          "file": "inc/dmcc-gate.php",
+          "line": 285,
+          "text": "\t\t\t'offers', 'sale', 'sales', 'price', 'priced', 'prices', 'pricing', 'rrp', 'msrp', 'was',"
+        },
+        {
+          "file": "inc/dmcc-gate.php",
+          "line": 286,
+          "text": "\t\t\t'now', 'from', 'only', 'just', 'free', 'cheap', 'cheapest', 'bargain', 'clearance',"
+        },
+        {
+          "file": "inc/dmcc-gate.php",
+          "line": 287,
+          "text": "\t\t\t'rating', 'rated', 'rate', 'star', 'stars', 'review', 'reviews', 'rank', 'ranked',"
+        },
+        {
+          "file": "inc/dmcc-gate.php",
+          "line": 288,
+          "text": "\t\t\t'best', 'top', 'seller', 'bestseller', 'stock', 'coupon', 'voucher', 'cashback',"
+        },
+        {
+          "file": "inc/dmcc-gate.php",
+          "line": 289,
+          "text": "\t\t\t'percent', 'pct', 'vat', 'inc', 'excl', 'rebate', 'refund', 'credit', 'finance',"
+        },
+        {
+          "file": "inc/dmcc-gate.php",
+          "line": 290,
+          "text": "\t\t),"
+        }
+      ]
+    },
+    {
+      "id": "T06",
+      "description": "Assistant intent keywords are hardcoded in English",
+      "expected": "inc/assistant.php:62-68 contains English keyword arrays",
+      "status": "PASS",
+      "evidence": [
+        {
+          "file": "inc/assistant.php",
+          "line": 62,
+          "text": "\t\tarray( 'find', __( 'Find a product', 'theme2exsel' ), array(), array( 'find', 'looking', 'search', 'sell', 'stock', 'stocked', 'product', 'products', 'item', 'items', 'buy' ) ),"
+        },
+        {
+          "file": "inc/assistant.php",
+          "line": 63,
+          "text": "\t\tarray( 'delivery', __( 'Delivery', 'theme2exsel' ), array( 2 ), array( 'delivery', 'deliver', 'delivered', 'dispatch', 'dispatched', 'ship', 'shipping', 'shipped', 'carriage', 'courier', 'postage', 'dropship', 'dropshipping', 'direct' ) ),"
+        },
+        {
+          "file": "inc/assistant.php",
+          "line": 64,
+          "text": "\t\tarray( 'returns', __( 'Returns', 'theme2exsel' ), array( 3, 6, 5 ), array( 'return', 'returns', 'returned', 'refund', 'faulty', 'fault', 'damaged', 'damage', 'broken', 'wrong', 'exchange', 'resold', 'defective' ) ),"
+        },
+        {
+          "file": "inc/assistant.php",
+          "line": 65,
+          "text": "\t\tarray( 'warranty', __( 'Warranty', 'theme2exsel' ), array( 7 ), array( 'warranty', 'guarantee', 'guaranteed', 'repair', 'manufacturer' ) ),"
+        },
+        {
+          "file": "inc/assistant.php",
+          "line": 66,
+          "text": "\t\tarray( 'price', __( 'Getting a price', 'theme2exsel' ), array( 0, 1 ), array( 'price', 'prices', 'pricing', 'cost', 'costs', 'quote', 'quotation', 'vat', 'cheap', 'discount', 'single', 'unit', 'units', 'quantity', 'moq', 'minimum' ) ),"
+        },
+        {
+          "file": "inc/assistant.php",
+          "line": 67,
+          "text": "\t\tarray( 'business', __( 'Ordering as a business', 'theme2exsel' ), array( 8, 0, 4 ), array( 'account', 'business', 'trade', 'credit', 'register', 'registration', 'company', 'invoice', 'terms', 'cancel', 'cancellation', 'restocking', 'order', 'ordering' ) ),"
+        },
+        {
+          "file": "inc/assistant.php",
+          "line": 68,
+          "text": "\t\tarray( 'quote', __( 'My quote list', 'theme2exsel' ), array(), array( 'list', 'basket', 'cart', 'saved' ) ),"
+        }
+      ]
+    },
+    {
+      "id": "T07",
+      "description": "Customizer content values are stored in theme_mods",
+      "expected": "inc/customizer.php:126-129 calls get_theme_mod",
+      "status": "PASS",
+      "evidence": [
+        {
+          "file": "inc/customizer.php",
+          "line": 126,
+          "text": "function theme2exsel_opt( $key ) {"
+        },
+        {
+          "file": "inc/customizer.php",
+          "line": 127,
+          "text": "\t$defaults = theme2exsel_option_defaults();"
+        },
+        {
+          "file": "inc/customizer.php",
+          "line": 128,
+          "text": "\t$default  = array_key_exists( $key, $defaults ) ? $defaults[ $key ] : '';"
+        },
+        {
+          "file": "inc/customizer.php",
+          "line": 129,
+          "text": "\treturn get_theme_mod( $key, $default );"
+        }
+      ]
+    },
+    {
+      "id": "T08",
+      "description": "POT contains 424 msgid records including its header",
+      "expected": "424",
+      "status": "PASS",
+      "evidence": [
+        {
+          "file": "languages/theme2exsel.pot",
+          "line": 0,
+          "text": "msgid_count=424"
+        }
+      ]
+    },
+    {
+      "id": "T09",
+      "description": "Theme PHP has no hreflang implementation",
+      "expected": "zero hreflang hits in PHP",
+      "status": "PASS",
+      "evidence": [
+        {
+          "line": 0,
+          "text": "No case-insensitive 'hreflang' hit in theme PHP"
+        }
+      ]
+    },
+    {
+      "id": "T10",
+      "description": "Theme loads the theme2exsel text domain",
+      "expected": "load_theme_textdomain('theme2exsel', .../languages)",
+      "status": "PASS",
+      "evidence": [
+        {
+          "file": "inc/setup.php",
+          "line": 23,
+          "text": "\tload_theme_textdomain( 'theme2exsel', THEME2EXSEL_DIR . '/languages' );"
+        }
+      ]
+    }
+  ]
+}

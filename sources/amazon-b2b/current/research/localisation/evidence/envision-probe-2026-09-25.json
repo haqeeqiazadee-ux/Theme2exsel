@@ -1,0 +1,75 @@
+{
+ "fetch": {
+  "https://envision-connect.com/": {
+   "status": 200,
+   "len": 754280,
+   "ctype": "text/html; charset=UTF-8",
+   "server": "LiteSpeed",
+   "xpb": null,
+   "link": null
+  },
+  "https://envision-connect.com/robots.txt": {
+   "status": 200,
+   "len": 448,
+   "ctype": "text/plain; charset=utf-8",
+   "server": "LiteSpeed",
+   "xpb": null,
+   "link": null
+  },
+  "https://envision-connect.com/sitemap.xml": {
+   "status": 200,
+   "len": 2284,
+   "ctype": "text/xml; charset=UTF-8",
+   "server": "LiteSpeed",
+   "xpb": "PHP/8.2.33",
+   "link": null
+  },
+  "https://envision-connect.com/sitemap_index.xml": {
+   "status": 200,
+   "len": 2284,
+   "ctype": "text/xml; charset=UTF-8",
+   "server": "LiteSpeed",
+   "xpb": "PHP/8.2.33",
+   "link": null
+  },
+  "https://envision-connect.com/wp-sitemap.xml": {
+   "status": 200,
+   "len": 2284,
+   "ctype": "text/xml; charset=UTF-8",
+   "server": "LiteSpeed",
+   "xpb": "PHP/8.2.33",
+   "link": null
+  },
+  "https://envision-connect.com/wp-json/": {
+   "status": 200,
+   "len": 1503762,
+   "ctype": "application/json; charset=UTF-8",
+   "server": "LiteSpeed",
+   "xpb": "PHP/8.2.33",
+   "link": "<https://envision-connect.com/wp-json/>; rel=\"https://api.w.org/\""
+  }
+ },
+ "sig": {
+  "wp-content": 832,
+  "woocommerce": 1242,
+  "shopify": 0,
+  "elementor": 274,
+  "wix": 3,
+  "squarespace": 0,
+  "hreflang": 0,
+  "lang_attr": [
+   "en-GB"
+  ],
+  "title": [
+   "Computer Hardware, Networking &amp; Printers | Envision Connect"
+  ],
+  "generator": [
+   "WordPress 6.8.10",
+   "WooCommerce 10.7.0",
+   "Redux 4.5.14",
+   "Elementor 4.1.4; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap",
+   "Powered by Slider Revolution 6.7.19 - responsive, Mobile-Friendly Slider Plugin for WordPress with comfortable drag and drop interface."
+  ],
+  "nav_links": 303
+ }
+}

@@ -1,0 +1,164 @@
+{
+  "qa_id": "NL-LOC-EU-QA-20260926",
+  "date": "2026-09-26",
+  "authority": "Codex independent final QA",
+  "batch_verdict": "FAIL",
+  "acceptable_uncommitted_disk_handover_conditional_only_on_pod_completion_and_native_review": false,
+  "handover_statement": "No. Coverage incompleteness is honestly represented and is not the failing reason. The handover additionally requires multilingual DMCC gate redesign and proof, checksum/report reconciliation, and hermetic registry generation.",
+  "criteria": {
+    "syntax": {
+      "verdict": "PASS",
+      "evidence": ["pytest 11/11", "PHP lint 62/62", "locale harness 47/47", "price harness 279/279", "packager 291/291"]
+    },
+    "semantic": {
+      "verdict": "FAIL",
+      "evidence": "Required per-locale misleading-advertising gating does not generalise: 29/30 fresh misleading de/fr/pl phrasings were allowed."
+    },
+    "logic": {
+      "verdict": "FAIL",
+      "evidence": "Baseline DMCC 1494/1494 is self-confirming for generated locales; fresh probes passed 16/45 overall, with only 1/30 misleading claims refused and 15/15 legitimate controls accepted."
+    },
+    "security": {
+      "verdict": "PASS",
+      "evidence": ["unknown locale fails closed", "missing review state refused", "non-en_GB reviewed_native refused", "zero requested secret-pattern matches in source and zip"]
+    },
+    "business_relevance": {
+      "verdict": "FAIL",
+      "evidence": "Founder pricing and launch latches are present, but de/fr/pl gates allow prohibited scarcity, rating, price-comparison, social-proof and was-price claims."
+    }
+  },
+  "counts": {
+    "criteria_pass": 2,
+    "criteria_fail": 3,
+    "issues_critical": 0,
+    "issues_high": 1,
+    "issues_medium": 2,
+    "issues_low": 1,
+    "registry_rows": 30,
+    "compiled_packs": 27,
+    "entries_total": 13320,
+    "translated_total": 5786,
+    "blank_total": 7534
+  },
+  "verification": {
+    "registry": {
+      "rows": 30,
+      "cldr_rows_checked": 30,
+      "cldr_problems": 0,
+      "gnu_plural_locales_checked": ["pl_PL", "cs_CZ", "sk_SK", "lt_LT", "lv", "ro_RO", "sl_SI", "hr"],
+      "gnu_plural_problems": 0,
+      "offline_replay_semantic_non_availability_differences": 0,
+      "offline_replay_byte_identical": false,
+      "live_json_sha256": "c9086a3da72da80737cebe49e7ad17015f0c765a9d1ee8f4c2588d3f38e0ab12",
+      "offline_json_sha256": "e578176128f510b147a93281ab54a6f0285e645c9b8895933dbb0fe44af7bfe7"
+    },
+    "packs": {
+      "triples_checked": 27,
+      "po_mo_roundtrip_passed": 27,
+      "l10n_semantic_match_passed": 27,
+      "header_match_passed": 27,
+      "nontrivial_msgstr_equal_msgid": 0
+    },
+    "pytest": {"passed": 11, "total": 11},
+    "php_locale": {"passed": 47, "total": 47},
+    "php_price": {"passed": 279, "total": 279, "cldr_currency_matrix": "30/30"},
+    "dmcc_baseline": {"passed": 1494, "total": 1494, "corpus": 1121},
+    "dmcc_fresh": {
+      "passed": 16,
+      "total": 45,
+      "misleading_refused": 1,
+      "misleading_total": 30,
+      "legitimate_accepted": 15,
+      "legitimate_total": 15,
+      "by_locale": {
+        "de_DE": "5/15",
+        "fr_FR": "5/15",
+        "pl_PL": "6/15"
+      }
+    },
+    "packager": {
+      "self_test": "291/291",
+      "php_lint": "62/62",
+      "dmcc": "1494/1494",
+      "smoke": "20/20",
+      "packs": "27/27",
+      "files": 136,
+      "current_and_isolated_sha256": "d8227d42763cff82fb24948427aba09228cc6f183a302497a776dbbf6f97b123",
+      "reported_expected_sha256": "894ae90d4c182c4c4d1da2b6c7dd656c57cbfe3efd8f981b5bb8597c505be16e",
+      "reported_hash_matches": false,
+      "missing_review_state_refused": true,
+      "non_en_reviewed_native_refused": true
+    },
+    "protected_dist_1_0_4_git_status_empty": true,
+    "security_sweep": {
+      "source_rpa_token_matches": 0,
+      "source_icecat_assignment_matches": 0,
+      "source_licence_key_assignment_matches": 0,
+      "zip_rpa_token_matches": 0,
+      "zip_icecat_assignment_matches": 0,
+      "zip_licence_key_assignment_matches": 0
+    }
+  },
+  "issues": [
+    {
+      "id": "NLQA-001",
+      "severity": "HIGH",
+      "criteria": ["SEMANTIC", "LOGIC", "BUSINESS_RELEVANCE"],
+      "finding": "Generated multilingual DMCC regexes are escaped literal examples; 29/30 fresh misleading de/fr/pl claims bypassed the gate.",
+      "required_fix": "Implement native-reviewed concept patterns and correct negators per locale; add unseen adversarial/legitimate probes and mutation tests; require 100% before approval."
+    },
+    {
+      "id": "NLQA-002",
+      "severity": "MEDIUM",
+      "criteria": ["SEMANTIC"],
+      "finding": "Report/ledger ZIP size and SHA-256 are stale: reported 894ae90d... versus current and isolated d8227d42....",
+      "required_fix": "Freeze source, rebuild once, persist SHA-256 in the receipt, and update report/handover/ledger atomically."
+    },
+    {
+      "id": "NLQA-003",
+      "severity": "MEDIUM",
+      "criteria": ["SEMANTIC", "LOGIC"],
+      "finding": "Registry generation depends on live translate.wordpress.org data and is not byte-reproducible offline.",
+      "required_fix": "Pin a versioned availability snapshot or preserve it in ordinary builds; move network refresh behind an explicit provenance-recording command."
+    },
+    {
+      "id": "NLQA-004",
+      "severity": "LOW",
+      "criteria": ["BUSINESS_RELEVANCE"],
+      "finding": "Handover lists en_GB destination GB, while active region runtime maps locale en to NL and overrides the registry fallback.",
+      "required_fix": "Label the table as registry fallback and document the effective runtime override, or reconcile the sources."
+    }
+  ],
+  "coverage": [
+    {"locale":"en_GB","entries":444,"translated":0,"blank":444,"pack":false,"review_state":"reviewed_native"},
+    {"locale":"en_IE","entries":444,"translated":11,"blank":433,"pack":true,"review_state":"machine_draft_gated_failures=485"},
+    {"locale":"nl_NL","entries":444,"translated":436,"blank":8,"pack":true,"review_state":"in_review_gated_failures=8"},
+    {"locale":"nl_BE","entries":444,"translated":409,"blank":35,"pack":true,"review_state":"machine_draft_gated_failures=35"},
+    {"locale":"fr_FR","entries":444,"translated":417,"blank":27,"pack":true,"review_state":"machine_draft_gated_failures=27"},
+    {"locale":"fr_BE","entries":444,"translated":417,"blank":27,"pack":true,"review_state":"machine_draft_gated_failures=28"},
+    {"locale":"de_DE","entries":444,"translated":410,"blank":34,"pack":true,"review_state":"machine_draft_gated_failures=36"},
+    {"locale":"de_AT","entries":444,"translated":416,"blank":28,"pack":true,"review_state":"machine_draft_gated_failures=28"},
+    {"locale":"it_IT","entries":444,"translated":431,"blank":13,"pack":true,"review_state":"machine_draft_gated_failures=14"},
+    {"locale":"es_ES","entries":444,"translated":426,"blank":18,"pack":true,"review_state":"machine_draft_gated_failures=19"},
+    {"locale":"pt_PT","entries":444,"translated":430,"blank":14,"pack":true,"review_state":"machine_draft_gated_failures=15"},
+    {"locale":"pl_PL","entries":444,"translated":339,"blank":105,"pack":true,"review_state":"machine_draft_gated_failures=105"},
+    {"locale":"cs_CZ","entries":444,"translated":356,"blank":88,"pack":true,"review_state":"machine_draft_gated_failures=92"},
+    {"locale":"sk_SK","entries":444,"translated":317,"blank":127,"pack":true,"review_state":"machine_draft_gated_failures=131"},
+    {"locale":"hu_HU","entries":444,"translated":410,"blank":34,"pack":true,"review_state":"machine_draft_gated_failures=35"},
+    {"locale":"ro_RO","entries":444,"translated":123,"blank":321,"pack":true,"review_state":"machine_draft_gated_failures=331"},
+    {"locale":"bg_BG","entries":444,"translated":39,"blank":405,"pack":true,"review_state":"machine_draft_gated_failures=410"},
+    {"locale":"el","entries":444,"translated":38,"blank":406,"pack":true,"review_state":"machine_draft_gated_failures=411"},
+    {"locale":"hr","entries":444,"translated":39,"blank":405,"pack":true,"review_state":"machine_draft_gated_failures=415"},
+    {"locale":"sl_SI","entries":444,"translated":39,"blank":405,"pack":true,"review_state":"machine_draft_gated_failures=420"},
+    {"locale":"lt_LT","entries":444,"translated":39,"blank":405,"pack":true,"review_state":"machine_draft_gated_failures=415"},
+    {"locale":"lv","entries":444,"translated":39,"blank":405,"pack":true,"review_state":"machine_draft_gated_failures=415"},
+    {"locale":"et","entries":444,"translated":39,"blank":405,"pack":true,"review_state":"machine_draft_gated_failures=410"},
+    {"locale":"fi","entries":444,"translated":38,"blank":406,"pack":true,"review_state":"machine_draft_gated_failures=411"},
+    {"locale":"sv_SE","entries":444,"translated":39,"blank":405,"pack":true,"review_state":"machine_draft_gated_failures=410"},
+    {"locale":"da_DK","entries":444,"translated":25,"blank":419,"pack":true,"review_state":"machine_draft_gated_failures=424"},
+    {"locale":"mt_MT","entries":444,"translated":0,"blank":444,"pack":false,"review_state":"planned"},
+    {"locale":"ga","entries":444,"translated":0,"blank":444,"pack":false,"review_state":"planned"},
+    {"locale":"de_CH","entries":444,"translated":36,"blank":408,"pack":true,"review_state":"machine_draft_gated_failures=413"},
+    {"locale":"nb_NO","entries":444,"translated":28,"blank":416,"pack":true,"review_state":"machine_draft_gated_failures=421"}
+  ]
+}

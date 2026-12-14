@@ -1,0 +1,35 @@
+# =============================================================================
+# Railway Service - envision-assistant nightly ingest (cron, 02:30 UTC)
+# =============================================================================
+# Pattern: Scraper-app infrastructure/railway/itscope-fms.toml (same image as the service,
+# cronSchedule + restartPolicyType "never" + one replica). Card C1 section 6 / plan P1 "nightly refresh".
+#
+# One tick runs dist/ingest-cli.mjs (src/ingest-cli.ts), which calls the assistant's own
+# POST /internal/ingest for "products" (images are opt-in through ENVISION_INGEST_TARGETS: on Voyage's
+# default limits a full image run does not fit one night). The assistant holds a Redis ingest lease per
+# tenant and collection (src/knowledge/ingest-lease.ts), so a tick that overlaps a manual run gets
+# 409 ingest_busy and changes nothing. Voyage calls are paced by ENVISION_EMBED_TPM / _RPM on the
+# assistant: on the default limits a full catalogue run takes hours, so the CLI waits up to 6 h per
+# target and must use the PRIVATE assistant URL: the CLI refuses any host that is not
+# *.railway.internal or localhost unless run with --allow-public.
+#
+# Point a second Railway service in project `envision-assistant` (EU) at this file
+# (Settings > Config-as-code path), root directory = repository root, like railway.toml.
+#
+# Railway env (names only - values live in Railway, never in git):
+#   INGEST_BASE_URL=http://assistant.railway.internal:8787   (the assistant's private address)
+#   INTERNAL_INGEST_TOKEN      same value as on the assistant service
+#   ENVISION_INGEST_TARGETS    optional, default "products" ("products,images" to add the image index)
+#   ENVISION_INGEST_TIMEOUT_MS optional, default 21600000 (6 h)
+# =============================================================================
+
+[build]
+builder = "dockerfile"
+dockerfilePath = "services/envision-assistant/Dockerfile"
+watchPatterns = ["services/envision-assistant/**", "src/lib/**"]
+
+[deploy]
+startCommand = "node dist/ingest-cli.mjs"
+cronSchedule = "30 2 * * *"
+restartPolicyType = "never"
+numReplicas = 1

@@ -1,0 +1,853 @@
+{
+  "schema": "polylang-pro-spike-v1",
+  "card": ".control-room/cards/NL-LOC-POLYLANG-PRO-20260925.md",
+  "strategy_ref": "research/localisation/Exsel-Shop-EU-Localisation-Strategy-v2.md §3.5",
+  "generated_utc": "2026-09-26T00:10:25Z",
+  "host": {
+    "os": "Windows-11-10.0.26200-SP0",
+    "cpu": "Intel(R) Core(TM) i7-8700 CPU @ 3.20GHz",
+    "logical_cpus_host": "12",
+    "ram_bytes_host": "34180935680",
+    "docker": "29.8.0 (linux/amd64)",
+    "docker_vm": "Docker Desktop; kernel 6.18.33.2-microsoft-standard-WSL2; 12 vCPU; 16679317504 bytes",
+    "note": "Docker Desktop (WSL2) on a Windows workstation, client and server on the same machine: no network latency, shared CPU with the load generator. Not the production host."
+  },
+  "stack": {
+    "versions": {
+      "wordpress": "7.1.2",
+      "php": "8.3.33",
+      "mariadb": "11.8.9-MariaDB-ubu2404",
+      "woocommerce": "11.1.2",
+      "polylang": "3.8.9",
+      "polylang_pro": true,
+      "polylang_wc": "2.2.5",
+      "theme": "twentytwentyfive 1.5"
+    },
+    "active_plugins": [
+      {
+        "name": "polylang-wc",
+        "version": "2.2.5"
+      },
+      {
+        "name": "polylang-pro",
+        "version": "3.8.9"
+      },
+      {
+        "name": "woocommerce",
+        "version": "11.1.2"
+      }
+    ],
+    "polylang_setup": {
+      "en": "added",
+      "nl": "added",
+      "de": "added",
+      "options": {
+        "force_lang": 1,
+        "hide_default": true,
+        "rewrite": true,
+        "browser": false,
+        "post_types": [
+          "product"
+        ],
+        "taxonomies": [
+          "product_cat",
+          "product_tag"
+        ],
+        "sync": [],
+        "default_lang": "en"
+      },
+      "languages": {
+        "en": "en_US",
+        "nl": "nl_NL",
+        "de": "de_DE"
+      },
+      "pro": true,
+      "pllwc": "2.2.5",
+      "translated_taxonomies": [
+        "category",
+        "post_tag",
+        "product_cat",
+        "product_tag"
+      ],
+      "translated_post_types": [
+        "post",
+        "page",
+        "wp_block",
+        "product"
+      ]
+    },
+    "licence": {
+      "key_source": "Windows Credential Locker Exsel:Polylang:Pro/licence (never printed)",
+      "items": {
+        "polylang-pro": {
+          "license": "valid",
+          "success": true,
+          "expires": "2027-09-25 18:34:05",
+          "site_count": 0,
+          "license_limit": 1,
+          "activations_left": 1
+        },
+        "polylang-for-woocommerce": {
+          "license": "valid",
+          "success": true,
+          "expires": "2027-09-25 18:34:05",
+          "site_count": 0,
+          "license_limit": 1,
+          "activations_left": 1
+        }
+      }
+    }
+  },
+  "scale": {
+    "products_per_language": 12000,
+    "variations_per_language": 9000,
+    "languages": [
+      "en",
+      "nl",
+      "de"
+    ],
+    "catalogue": "staging/polylang-spike/fixtures/catalogue_12000_3l.json (synthetic, gen_catalogue.py --with-de)"
+  },
+  "pro_features_exercised": [
+    "Polylang Pro REST API: `lang` + `translations` on /wc/v3/products and /wc/v3/products/batch (per-item language queue for batch creates, PLLWC 2.2 REST\\Translated\\Batch)",
+    "Polylang Pro REST API: `lang` + `translations` on /wc/v3/products/<id>/variations (read)",
+    "Polylang Pro REST language filter: GET /wc/v3/products?sku=...&lang=<l>, /wc/v3/products/categories?lang=<l>",
+    "Polylang for WooCommerce CSV importer columns `Language` + `Translation group` (PLLWC_Product_Import)",
+    "Polylang for WooCommerce shared SKU across a translation group (per-language unique-SKU check)",
+    "Polylang for WooCommerce product metadata synchronisation (price, stock) incl. order stock path",
+    "Polylang for WooCommerce variation translation + attribute term mapping (PLLWC_Products::copy_variations)",
+    "Polylang for WooCommerce translated global attribute taxonomy (pa_colour) and product_cat",
+    "Polylang for WooCommerce data store API (PLLWC_Data_Store product_language: get_product_id_by_sku, copy)",
+    "Polylang Pro hreflang (per language) + directory-prefix URLs with the default language hidden",
+    "Polylang Pro licence activation through the plugin's own EDD licence class"
+  ],
+  "import_throughput_parents_per_min": {
+    "initial": {
+      "en": {
+        "path": "csv",
+        "parents_per_min": 361.5,
+        "wall_seconds": 1991.49,
+        "errors": 0,
+        "receipt": "staging/polylang-spike/results/polylang_pro/receipts/products-csv-en-20260925T201038Z.json"
+      },
+      "nl": {
+        "path": "csv",
+        "parents_per_min": 244.6,
+        "wall_seconds": 2943.17,
+        "errors": 0,
+        "receipt": "staging/polylang-spike/results/polylang_pro/receipts/products-csv-nl-20260925T205949Z.json"
+      },
+      "de": {
+        "path": "rest",
+        "parents_per_min": 324.6,
+        "wall_seconds": 2217.94,
+        "errors": 0,
+        "receipt": "staging/polylang-spike/results/polylang_pro/receipts/products-rest-de-20260925T213649Z.json"
+      }
+    },
+    "update_run": {
+      "en": {
+        "path": "csv",
+        "parents_per_min": 301.4,
+        "wall_seconds": 2388.5,
+        "errors": 0,
+        "receipt": "staging/polylang-spike/results/polylang_pro/receipts/products-csv-en-20260925T221907Z.json"
+      },
+      "nl": {
+        "path": "rest",
+        "parents_per_min": 345.3,
+        "wall_seconds": 2085.0,
+        "errors": 0,
+        "receipt": "staging/polylang-spike/results/polylang_pro/receipts/products-rest-nl-20260925T225353Z.json"
+      },
+      "de": {
+        "path": "csv",
+        "parents_per_min": 460.1,
+        "wall_seconds": 1564.8,
+        "errors": 0,
+        "receipt": "staging/polylang-spike/results/polylang_pro/receipts/products-csv-de-20260925T231958Z.json"
+      }
+    },
+    "nl_create_after_rollback_t09": {
+      "path": "csv",
+      "parents_per_min": 384.9,
+      "wall_seconds": 1870.59,
+      "errors": 0,
+      "receipt": "staging/polylang-spike/results/polylang_pro/receipts/products-csv-nl-20260926T000805Z.json",
+      "sync_workers": 3
+    },
+    "csv_sync_mode": {
+      "initial_en_nl": "serial group sync (importer as first built; receipts carry no sync_workers)",
+      "t02_t06_t09": "group sync pipelined, --sync-workers 3 (shipped default)"
+    }
+  },
+  "db_bytes": {
+    "bytes_empty_install": 2998272,
+    "bytes_single_language": 127598592,
+    "bytes_two_languages": 236421120,
+    "bytes_three_languages": 354172928,
+    "ratio_three_languages": 2.776
+  },
+  "glossary_term_path": [
+    {
+      "receipt": "scripts/localisation/polylang_import/receipts/terms-en,nl-20260926T001001Z.json",
+      "taxonomy": "product_cat",
+      "source_sha256": "fd2850de8d281ccc3f51b7e7244206347f68b04dbcb271373dcf7e4bf7fadad0",
+      "context": "category",
+      "terms": 50,
+      "created": 100,
+      "unchanged": 0,
+      "verified_groups": 50,
+      "ok": true
+    },
+    {
+      "receipt": "scripts/localisation/polylang_import/receipts/terms-en,nl-20260926T001003Z.json",
+      "taxonomy": "product_cat",
+      "source_sha256": "fd2850de8d281ccc3f51b7e7244206347f68b04dbcb271373dcf7e4bf7fadad0",
+      "context": "category",
+      "terms": 50,
+      "created": 0,
+      "unchanged": 91,
+      "verified_groups": 50,
+      "ok": true
+    },
+    {
+      "receipt": "scripts/localisation/polylang_import/receipts/terms-en,nl-20260926T001006Z.json",
+      "taxonomy": "pa_product-colour",
+      "source_sha256": "fd2850de8d281ccc3f51b7e7244206347f68b04dbcb271373dcf7e4bf7fadad0",
+      "context": "attribute_value:Product colour",
+      "terms": 3,
+      "created": 6,
+      "unchanged": 0,
+      "verified_groups": 3,
+      "ok": true
+    }
+  ],
+  "tests": {
+    "t01_rest_batch_lang": {
+      "status": "PASS",
+      "title": "REST POST /wc/v3/products/batch with lang + translations per item",
+      "recorded_utc": "2026-09-25T21:37:25Z",
+      "criteria": [
+        {
+          "criterion": "one batch, 30 items with lang en/nl/de interleaved: stored language = requested per item",
+          "required": 30,
+          "observed": 30,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "same SKU created in nl and de via `translations` (10 groups x 3 languages, stored lang)",
+          "required": 30,
+          "observed": 30,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "groups linked en+nl+de",
+          "required": 10,
+          "observed": 10,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "SKU shared inside each REST-created group",
+          "required": 10,
+          "observed": 10,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "12,000 de translations created through /wc/v3/products/batch, 0 errors",
+          "required": 12000,
+          "observed": {
+            "created": 12000,
+            "linked": 12000,
+            "errors": 0
+          },
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "de variations reachable over REST with lang=de + translations en/nl/de + shared SKU",
+          "required": true,
+          "observed": true,
+          "pass": true,
+          "pro_gated": false
+        }
+      ],
+      "notes": "A `translations` map REPLACES the translation group: the contract always sends the full group (see evidence.partial_translations_map_replaces_group). Categories sent at create time were stored in the default language, so the contract sets them in the link request.",
+      "evidence_file": "staging/polylang-spike/results/polylang_pro/t01_rest_batch_lang.json"
+    },
+    "t02_csv_importer_headless": {
+      "status": "PASS",
+      "title": "WooCommerce CSV importer via wp eval-file with Language + Translation group",
+      "recorded_utc": "2026-09-25T21:38:45Z",
+      "criteria": [
+        {
+          "criterion": "pass 1 (en, nl, de): no failed / skipped row, no unresolved category",
+          "required": 0,
+          "observed": 0,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "every (SKU, Language) landed as its own post with that language and name",
+          "required": 120,
+          "observed": 120,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "40 translation groups complete en+nl+de (from the Translation group column)",
+          "required": 40,
+          "observed": 40,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "variations present and linked in all three languages",
+          "required": 30,
+          "observed": 30,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "pass 2 (same files) creates nothing, groups intact",
+          "required": {
+            "created": 0,
+            "groups": 40
+          },
+          "observed": {
+            "created": 0,
+            "groups": 40
+          },
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "12,000 en (CSV, with 9,000 variations) + 12,000 nl (CSV) at scale, 0 errors",
+          "required": 0,
+          "observed": {
+            "en_errors": 0,
+            "nl_errors": 0,
+            "en_imported": 12000,
+            "en_imported_variations": 9000,
+            "nl_imported": 12000,
+            "nl_variable_synced": 3000
+          },
+          "pass": true,
+          "pro_gated": false
+        }
+      ],
+      "notes": "One locale per run (default first). In a single mixed-language run the importer parses every row before importing, so Translation group links and Parent lookups fail - observed in the probe, see report. Translation files carry parents only; variations are synced in a separate request (sync_variations.php).",
+      "evidence_file": "staging/polylang-spike/results/polylang_pro/t02_csv_importer_headless.json"
+    },
+    "t03_sku_across_languages": {
+      "status": "PASS",
+      "title": "SKU uniqueness across languages (shared per translation group)",
+      "recorded_utc": "2026-09-25T21:39:02Z",
+      "criteria": [
+        {
+          "criterion": "every nl + de translation carries the en SKU (12,000 groups)",
+          "required": 12000,
+          "observed": 12000,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "every translated variation carries the en variation SKU",
+          "required": 9000,
+          "observed": 9000,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "no duplicate SKU inside one locale",
+          "required": 0,
+          "observed": 0,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "a NEW product reusing another product's SKU is rejected in each locale (REST 400)",
+          "required": 3,
+          "observed": 3,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "SKU lookup per locale returns that locale's member of the group",
+          "required": true,
+          "observed": true,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "re-saving a translated product does not trip the unique-SKU check",
+          "required": 200,
+          "observed": 200,
+          "pass": true,
+          "pro_gated": false
+        }
+      ],
+      "notes": "",
+      "evidence_file": "staging/polylang-spike/results/polylang_pro/t03_sku_across_languages.json"
+    },
+    "t04_brand_shared": {
+      "status": "PASS",
+      "title": "Brand taxonomy (product_brand) shared, not duplicated",
+      "recorded_utc": "2026-09-25T21:39:07Z",
+      "criteria": [
+        {
+          "criterion": "product_brand terms not duplicated per language",
+          "required": 40,
+          "observed": 40,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "en + nl + de of every group carry the same brand term",
+          "required": 12000,
+          "observed": 12000,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "product_brand is language-neutral in this configuration",
+          "required": "no",
+          "observed": "no",
+          "pass": true,
+          "pro_gated": false
+        }
+      ],
+      "notes": "Polylang for WooCommerce 2.2.5 makes product_brand a TRANSLATED taxonomy by default (PLLWC_Brands::add_taxonomy). The stack keeps brands language-neutral with the 12-line mu-plugin mu-plugins/exsel-pll-brand-shared.php (pll_get_taxonomies, priority 20); this is a required configuration item for production.",
+      "evidence_file": "staging/polylang-spike/results/polylang_pro/t04_brand_shared.json"
+    },
+    "t05_variations_linked": {
+      "status": "PASS",
+      "title": "Variable products and variations linked per language",
+      "recorded_utc": "2026-09-25T21:39:07Z",
+      "criteria": [
+        {
+          "criterion": "every variable group has the catalogue's variation count in en, nl and de",
+          "required": 3000,
+          "observed": 3000,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "every en variation linked to its nl + de variation under the right parent",
+          "required": 9000,
+          "observed": 9000,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "each variation's colour term is in its own language and a translation of the en term",
+          "required": 9000,
+          "observed": 9000,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "price + stock equal across each variation group",
+          "required": 9000,
+          "observed": 9000,
+          "pass": true,
+          "pro_gated": false
+        }
+      ],
+      "notes": "",
+      "evidence_file": "staging/polylang-spike/results/polylang_pro/t05_variations_linked.json"
+    },
+    "t06_update_idempotent": {
+      "status": "PASS",
+      "title": "Update run is idempotent (no duplicates, translation group intact)",
+      "recorded_utc": "2026-09-25T23:20:03Z",
+      "criteria": [
+        {
+          "criterion": "update run creates nothing (en CSV, nl REST, de CSV)",
+          "required": 0,
+          "observed": 0,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "update run has no errors",
+          "required": 0,
+          "observed": 0,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "product post count unchanged",
+          "required": 36180,
+          "observed": 36180,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "variation post count unchanged",
+          "required": 27090,
+          "observed": 27090,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "translation groups intact (3 languages)",
+          "required": 12000,
+          "observed": 12000,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "variation links intact",
+          "required": 9000,
+          "observed": 9000,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "new prices (+10%) applied in every language (simple)",
+          "required": 9000,
+          "observed": 9000,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "new prices (+10%) applied in every language (variations)",
+          "required": 9000,
+          "observed": 9000,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "no orphans, no duplicate SKU in a locale",
+          "required": 0,
+          "observed": 0,
+          "pass": true,
+          "pro_gated": false
+        }
+      ],
+      "notes": "",
+      "evidence_file": "staging/polylang-spike/results/polylang_pro/t06_update_idempotent.json"
+    },
+    "t07_stock_price_sync": {
+      "status": "PASS",
+      "title": "Stock / price sync across the translation group",
+      "recorded_utc": "2026-09-25T21:39:13Z",
+      "criteria": [
+        {
+          "criterion": "price change on en reaches nl + de",
+          "required": 20,
+          "observed": 20,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "stock decrease on en reaches nl + de",
+          "required": 20,
+          "observed": 20,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "stock decrease on nl reaches en + de",
+          "required": 20,
+          "observed": 20,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "wc_product_meta_lookup consistent for all three members",
+          "required": 20,
+          "observed": 20,
+          "pass": true,
+          "pro_gated": false
+        }
+      ],
+      "notes": "10 simple products + 10 variations, through the WooCommerce CRUD API and wc_update_product_stock (the order path).",
+      "evidence_file": "staging/polylang-spike/results/polylang_pro/t07_stock_price_sync.json"
+    },
+    "t08_canonical_hreflang_jsonld": {
+      "status": "PASS",
+      "title": "Canonical + hreflang + one WebSite JSON-LD node per language",
+      "recorded_utc": "2026-09-25T23:20:23Z",
+      "criteria": [
+        {
+          "criterion": "hreflang_en_nl_de_xdefault_once (pages)",
+          "required": 27,
+          "observed": 27,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "hreflang_targets_correct (pages)",
+          "required": 27,
+          "observed": 27,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "html_lang (pages)",
+          "required": 27,
+          "observed": 27,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "http_200 (pages)",
+          "required": 27,
+          "observed": 27,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "listing_only_same_locale (pages)",
+          "required": 9,
+          "observed": 9,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "one_self_canonical (pages)",
+          "required": 27,
+          "observed": 27,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "one_website_node (pages)",
+          "required": 27,
+          "observed": 27,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "website_inlanguage (pages)",
+          "required": 27,
+          "observed": 27,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "website_node_is_locale_home (pages)",
+          "required": 27,
+          "observed": 27,
+          "pass": true,
+          "pro_gated": false
+        }
+      ],
+      "notes": "Canonical: WordPress core (singular) + mu-plugins/exsel-theme-standin.php (archives/front page), reproducing theme2exsel inc/seo.php; hreflang: Polylang Pro. Expectation per the theme: self-canonical per language (never nl->en), x-default -> en. Headline status is WITH the two-line theme adaptation (pll_home_url() for the WebSite node and an x-default via pll_rel_hreflang_attributes); the unadapted run is t08_canonical_hreflang_jsonld_theme_unadapted.json.",
+      "evidence_file": "staging/polylang-spike/results/polylang_pro/t08_canonical_hreflang_jsonld.json"
+    },
+    "t09_rollback_one_locale": {
+      "status": "PASS",
+      "title": "Rollback of one locale (nl) without touching en/de, then restore",
+      "recorded_utc": "2026-09-26T00:08:11Z",
+      "criteria": [
+        {
+          "criterion": "en + de byte-identical after rollback (sha256 over id, sku, name, price, stock, status, cats, brand, colour, group)",
+          "required": "01af7b21ec93801d0a31aac0fcb0bd4a74fe9b1963451cbfb37cbe230cf709f9",
+          "observed": "01af7b21ec93801d0a31aac0fcb0bd4a74fe9b1963451cbfb37cbe230cf709f9",
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "no nl objects remain",
+          "required": 0,
+          "observed": 0,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "no orphans (postmeta, term relationships, translation refs, lookup rows)",
+          "required": 0,
+          "observed": 0,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "en + de pages no longer advertise nl alternates",
+          "required": 0,
+          "observed": 0,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "rolled-back nl URLs return 404",
+          "required": [
+            404,
+            404,
+            404
+          ],
+          "observed": [
+            404,
+            404,
+            404
+          ],
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "re-import (import_terms + import_products nl) restores every group and variation link",
+          "required": {
+            "groups": 12000,
+            "variations": 9000
+          },
+          "observed": {
+            "groups": 12000,
+            "variations": 9000
+          },
+          "pass": true,
+          "pro_gated": false
+        }
+      ],
+      "notes": "",
+      "evidence_file": "staging/polylang-spike/results/polylang_pro/t09_rollback_one_locale.json"
+    },
+    "t10_performance_budgets": {
+      "status": "FAIL",
+      "title": "Performance at 12k x 3 languages with the §3.5 numeric budgets",
+      "recorded_utc": "2026-09-26T00:09:41Z",
+      "criteria": [
+        {
+          "criterion": "category listing p95 uncached <= 800 ms",
+          "required": 800,
+          "observed": 338.6,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "category listing p95 cached <= 200 ms",
+          "required": 200,
+          "observed": 28.0,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "product page p95 uncached <= 600 ms",
+          "required": 600,
+          "observed": 312.3,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "search p95 <= 1000 ms",
+          "required": 1000,
+          "observed": 352.2,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "admin product list p95 <= 2000 ms (authenticated, 200)",
+          "required": 2000,
+          "observed": 453.1,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "import >= 300 products/min per language (every language and path measured)",
+          "required": 300,
+          "observed": {
+            "en_csv_initial": 361.5,
+            "nl_csv_initial": 244.6,
+            "de_rest_initial": 324.6,
+            "en_csv_update": 301.4,
+            "nl_rest_update": 345.3,
+            "de_csv_update": 460.1
+          },
+          "pass": false,
+          "pro_gated": false
+        },
+        {
+          "criterion": "DB growth <= 3x single-language baseline (3 languages, measured)",
+          "required": 3.0,
+          "observed": 2.776,
+          "pass": true,
+          "pro_gated": false
+        }
+      ],
+      "notes": "Scale: 12000 products x 3 languages (+9,000 variations per language). 50 requests per surface spread over en/nl/de; TTFB from the same host (no network).",
+      "evidence_file": "staging/polylang-spike/results/polylang_pro/t10_performance_budgets.json"
+    },
+    "t08_canonical_hreflang_jsonld_theme_unadapted": {
+      "status": "FAIL",
+      "title": "Canonical + hreflang + one WebSite JSON-LD node per language",
+      "recorded_utc": "2026-09-25T23:20:13Z",
+      "criteria": [
+        {
+          "criterion": "hreflang_en_nl_de_xdefault_once (pages)",
+          "required": 27,
+          "observed": 0,
+          "pass": false,
+          "pro_gated": false
+        },
+        {
+          "criterion": "hreflang_targets_correct (pages)",
+          "required": 27,
+          "observed": 0,
+          "pass": false,
+          "pro_gated": false
+        },
+        {
+          "criterion": "html_lang (pages)",
+          "required": 27,
+          "observed": 27,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "http_200 (pages)",
+          "required": 27,
+          "observed": 27,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "listing_only_same_locale (pages)",
+          "required": 9,
+          "observed": 9,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "one_self_canonical (pages)",
+          "required": 27,
+          "observed": 25,
+          "pass": false,
+          "pro_gated": false
+        },
+        {
+          "criterion": "one_website_node (pages)",
+          "required": 27,
+          "observed": 27,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "website_inlanguage (pages)",
+          "required": 27,
+          "observed": 27,
+          "pass": true,
+          "pro_gated": false
+        },
+        {
+          "criterion": "website_node_is_locale_home (pages)",
+          "required": 27,
+          "observed": 9,
+          "pass": false,
+          "pro_gated": false
+        }
+      ],
+      "notes": "Canonical: WordPress core (singular) + mu-plugins/exsel-theme-standin.php (archives/front page), reproducing theme2exsel inc/seo.php; hreflang: Polylang Pro. Expectation per the theme: self-canonical per language (never nl->en), x-default -> en.",
+      "evidence_file": "staging/polylang-spike/results/polylang_pro/t08_canonical_hreflang_jsonld_theme_unadapted.json"
+    }
+  },
+  "summary": {
+    "pass": 9,
+    "fail": 1,
+    "missing": []
+  }
+}

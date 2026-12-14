@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	theme2exsel WPML / Polylang configuration (NL-LOC-THEME-G2-20260925).
+
+	Registers every customer-visible theme_mod (Customizer option) for translation. Both
+	WPML's String Translation and Polylang's theme_mods support read admin-texts from this
+	file at the theme root. theme_mods are stored as one serialized option per theme
+	(theme_mods_<stylesheet>), so each key is nested under that option name, per the WPML
+	admin-texts convention for theme_mods.
+
+	Enumerated (read-only) from inc/customizer.php (theme2exsel_option_defaults(),
+	theme2exsel_default_terms(), theme2exsel_customize_register()) and cross-checked against
+	every get_theme_mod() call in inc/home.php and inc/catalogue-data.php. Excluded on purpose:
+	t2x_show_prices (boolean switch), t2x_enquiry_email / t2x_contact_page (routing, not
+	content), t2x_assistant_endpoint (a same-origin path, not content), t2x_new_in_count (a
+	number), every _colour / _link / _img hero field and every term's _url (links, not prose).
+-->
+<wpml-config>
+	<admin-texts>
+		<key name="theme_mods_theme2exsel">
+			<key name="t2x_deliver_to" />
+			<key name="t2x_locale_pills" />
+			<key name="t2x_answer_kicker" />
+			<key name="t2x_answer_heading" />
+			<key name="t2x_answer_text" />
+			<key name="t2x_footer_h1" />
+			<key name="t2x_footer_h2" />
+			<key name="t2x_footer_h3" />
+			<key name="t2x_footer_h4" />
+			<!-- Nine trade terms (inc/customizer.php theme2exsel_default_terms(), i = 0..8) -->
+			<key name="t2x_term_0_label" />
+			<key name="t2x_term_0_text" />
+			<key name="t2x_term_0_cite" />
+			<key name="t2x_term_1_label" />
+			<key name="t2x_term_1_text" />
+			<key name="t2x_term_1_cite" />
+			<key name="t2x_term_2_label" />
+			<key name="t2x_term_2_text" />
+			<key name="t2x_term_2_cite" />
+			<key name="t2x_term_3_label" />
+			<key name="t2x_term_3_text" />
+			<key name="t2x_term_3_cite" />
+			<key name="t2x_term_4_label" />
+			<key name="t2x_term_4_text" />
+			<key name="t2x_term_4_cite" />
+			<key name="t2x_term_5_label" />
+			<key name="t2x_term_5_text" />
+			<key name="t2x_term_5_cite" />
+			<key name="t2x_term_6_label" />
+			<key name="t2x_term_6_text" />
+			<key name="t2x_term_6_cite" />
+			<key name="t2x_term_7_label" />
+			<key name="t2x_term_7_text" />
+			<key name="t2x_term_7_cite" />
+			<key name="t2x_term_8_label" />
+			<key name="t2x_term_8_text" />
+			<key name="t2x_term_8_cite" />
+			<!-- Six home hero tiles (inc/customizer.php, i = 0..5): title + line only -->
+			<key name="t2x_hero_0_title" />
+			<key name="t2x_hero_0_sub" />
+			<key name="t2x_hero_1_title" />
+			<key name="t2x_hero_1_sub" />
+			<key name="t2x_hero_2_title" />
+			<key name="t2x_hero_2_sub" />
+			<key name="t2x_hero_3_title" />
+			<key name="t2x_hero_3_sub" />
+			<key name="t2x_hero_4_title" />
+			<key name="t2x_hero_4_sub" />
+			<key name="t2x_hero_5_title" />
+			<key name="t2x_hero_5_sub" />
+		</key>
+	</admin-texts>
+</wpml-config>

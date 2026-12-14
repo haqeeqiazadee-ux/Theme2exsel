@@ -1,0 +1,270 @@
+{
+ "meta": {
+  "built_from": "store pull 2026-11-12 (7,676 published, catalogue-visible products), export record shape",
+  "built_on": "2026-11-14"
+ },
+ "cases": [
+  {
+   "id": "img-barcode-01",
+   "category": "barcode",
+   "image": {
+    "barcodes": [
+     "0065030869980"
+    ]
+   },
+   "expect": {
+    "rank1": "54966",
+    "confidence": "verified",
+    "match_type": "identifier"
+   }
+  },
+  {
+   "id": "img-barcode-02",
+   "category": "barcode",
+   "image": {
+    "barcodes": [
+     "5397184657126"
+    ]
+   },
+   "expect": {
+    "rank1": "71368",
+    "confidence": "verified",
+    "match_type": "identifier"
+   }
+  },
+  {
+   "id": "img-barcode-03",
+   "category": "barcode",
+   "image": {
+    "barcodes": [
+     "0191628481286"
+    ]
+   },
+   "expect": {
+    "rank1": "51882",
+    "confidence": "verified",
+    "match_type": "identifier"
+   }
+  },
+  {
+   "id": "img-barcode-04",
+   "category": "barcode",
+   "image": {
+    "barcodes": [
+     "4977766812795"
+    ]
+   },
+   "expect": {
+    "rank1": "70769",
+    "confidence": "verified",
+    "match_type": "identifier"
+   }
+  },
+  {
+   "id": "img-barcode-05",
+   "category": "barcode",
+   "image": {
+    "barcodes": [
+     "0196548449552"
+    ]
+   },
+   "expect": {
+    "rank1": "75910",
+    "confidence": "verified",
+    "match_type": "identifier"
+   }
+  },
+  {
+   "id": "img-barcode-06",
+   "category": "barcode",
+   "image": {
+    "barcodes": [
+     "0887758607756"
+    ]
+   },
+   "expect": {
+    "rank1": "80054",
+    "confidence": "verified",
+    "match_type": "identifier"
+   }
+  },
+  {
+   "id": "img-barcode-07",
+   "category": "barcode",
+   "image": {
+    "barcodes": [
+     "4549292098044"
+    ]
+   },
+   "expect": {
+    "rank1": "59121",
+    "confidence": "verified",
+    "match_type": "identifier"
+   }
+  },
+  {
+   "id": "img-barcode-08",
+   "category": "barcode",
+   "image": {
+    "barcodes": [
+     "0840080539898"
+    ]
+   },
+   "expect": {
+    "rank1": "70690",
+    "confidence": "verified",
+    "match_type": "identifier"
+   }
+  },
+  {
+   "id": "img-ocr-01",
+   "category": "ocr",
+   "image": {
+    "ocr_text": "HPE\nP/N: 765466-B21\nMade in China"
+   },
+   "expect": {
+    "rank1": "78307",
+    "confidence": "verified",
+    "match_type": "identifier"
+   }
+  },
+  {
+   "id": "img-ocr-02",
+   "category": "ocr",
+   "image": {
+    "ocr_text": "IBM\nP/N: 39J3696\nMade in China"
+   },
+   "expect": {
+    "rank1": "76366",
+    "confidence": "verified",
+    "match_type": "identifier"
+   }
+  },
+  {
+   "id": "img-ocr-03",
+   "category": "ocr",
+   "image": {
+    "ocr_text": "Lenovo\nP/N: 02JG889\nMade in China"
+   },
+   "expect": {
+    "rank1": "75553",
+    "confidence": "verified",
+    "match_type": "identifier"
+   }
+  },
+  {
+   "id": "img-ocr-04",
+   "category": "ocr",
+   "image": {
+    "ocr_text": "Dell\nP/N: 0XW5C\nMade in China"
+   },
+   "expect": {
+    "rank1": "75772",
+    "confidence": "verified",
+    "match_type": "identifier"
+   }
+  },
+  {
+   "id": "img-ocr-05",
+   "category": "ocr",
+   "image": {
+    "ocr_text": "Fujitsu\nP/N: A3C40145507\nMade in China"
+   },
+   "expect": {
+    "rank1": "79373",
+    "confidence": "verified",
+    "match_type": "identifier"
+   }
+  },
+  {
+   "id": "img-ocr-06",
+   "category": "ocr",
+   "image": {
+    "ocr_text": "Netgear\nP/N: AGM731F\nMade in China"
+   },
+   "expect": {
+    "rank1": "74524",
+    "confidence": "verified",
+    "match_type": "identifier"
+   }
+  },
+  {
+   "id": "img-visual-01",
+   "category": "visual",
+   "image": {
+    "photo_of_product": "70756"
+   },
+   "expect": {
+    "in_top": 3,
+    "product": "70756",
+    "confidence": "possible",
+    "match_type": "image"
+   }
+  },
+  {
+   "id": "img-visual-02",
+   "category": "visual",
+   "image": {
+    "photo_of_product": "52861"
+   },
+   "expect": {
+    "in_top": 3,
+    "product": "52861",
+    "confidence": "possible",
+    "match_type": "image"
+   }
+  },
+  {
+   "id": "img-visual-03",
+   "category": "visual",
+   "image": {
+    "photo_of_product": "73345"
+   },
+   "expect": {
+    "in_top": 3,
+    "product": "73345",
+    "confidence": "possible",
+    "match_type": "image"
+   }
+  },
+  {
+   "id": "img-visual-04",
+   "category": "visual",
+   "image": {
+    "photo_of_product": "56164"
+   },
+   "expect": {
+    "in_top": 3,
+    "product": "56164",
+    "confidence": "possible",
+    "match_type": "image"
+   }
+  },
+  {
+   "id": "img-visual-05",
+   "category": "visual",
+   "image": {
+    "photo_of_product": "58870"
+   },
+   "expect": {
+    "in_top": 3,
+    "product": "58870",
+    "confidence": "possible",
+    "match_type": "image"
+   }
+  },
+  {
+   "id": "img-visual-06",
+   "category": "visual",
+   "image": {
+    "photo_of_product": "72689"
+   },
+   "expect": {
+    "in_top": 3,
+    "product": "72689",
+    "confidence": "possible",
+    "match_type": "image"
+   }
+  }
+ ]
+}

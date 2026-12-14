@@ -1,0 +1,123 @@
+{
+    "created": [
+        {
+            "slug": "privacy-policy",
+            "en_id": 17024,
+            "id": 137360,
+            "status": "publish",
+            "slug_nl": "privacybeleid",
+            "url": "https:\/\/envision-connect.com\/nl\/privacybeleid\/"
+        },
+        {
+            "slug": "returns-policy",
+            "en_id": 17026,
+            "id": 137364,
+            "status": "publish",
+            "slug_nl": "retourbeleid",
+            "url": "https:\/\/envision-connect.com\/nl\/retourbeleid\/"
+        },
+        {
+            "slug": "terms-and-conditions-of-sale",
+            "en_id": 47791,
+            "id": 137368,
+            "status": "publish",
+            "slug_nl": "algemene-verkoopvoorwaarden",
+            "url": "https:\/\/envision-connect.com\/nl\/algemene-verkoopvoorwaarden\/"
+        },
+        {
+            "slug": "about-us",
+            "en_id": 17030,
+            "id": 137372,
+            "status": "publish",
+            "slug_nl": "over-ons",
+            "url": "https:\/\/envision-connect.com\/nl\/over-ons\/"
+        },
+        {
+            "slug": "request-quote",
+            "en_id": 69636,
+            "id": 137376,
+            "status": "publish",
+            "slug_nl": "offerte-aanvragen",
+            "url": "https:\/\/envision-connect.com\/nl\/offerte-aanvragen\/"
+        },
+        {
+            "slug": "thank-you",
+            "en_id": 83037,
+            "id": 137380,
+            "status": "publish",
+            "slug_nl": "bedankt",
+            "url": "https:\/\/envision-connect.com\/nl\/bedankt\/"
+        },
+        {
+            "slug": "contact-us",
+            "en_id": 60733,
+            "id": 137384,
+            "status": "publish",
+            "slug_nl": "contact",
+            "url": "https:\/\/envision-connect.com\/nl\/contact\/"
+        },
+        {
+            "slug": "faqs",
+            "en_id": 60856,
+            "id": 137388,
+            "status": "publish",
+            "slug_nl": "veelgestelde-vragen",
+            "url": "https:\/\/envision-connect.com\/nl\/veelgestelde-vragen\/"
+        },
+        {
+            "slug": "my-account",
+            "en_id": 3854,
+            "id": 137392,
+            "status": "publish",
+            "slug_nl": "mijn-account",
+            "url": "https:\/\/envision-connect.com\/nl\/mijn-account\/"
+        },
+        {
+            "slug": "cart",
+            "en_id": 3134,
+            "id": 137396,
+            "status": "publish",
+            "slug_nl": "winkelwagen",
+            "url": "https:\/\/envision-connect.com\/nl\/winkelwagen\/"
+        },
+        {
+            "slug": "checkout",
+            "en_id": 3135,
+            "id": 137400,
+            "status": "publish",
+            "slug_nl": "afrekenen",
+            "url": "https:\/\/envision-connect.com\/nl\/afrekenen\/"
+        },
+        {
+            "slug": "track-your-order",
+            "en_id": 2181,
+            "id": 137404,
+            "status": "publish",
+            "slug_nl": "bestelling-volgen",
+            "url": "https:\/\/envision-connect.com\/nl\/bestelling-volgen\/"
+        },
+        {
+            "slug": "(landing)",
+            "en_id": 111226,
+            "id": 137408,
+            "status": "publish",
+            "slug_nl": "home-nl",
+            "url": "https:\/\/envision-connect.com\/nl\/home-nl\/"
+        }
+    ],
+    "language": {
+        "was_active": false,
+        "active_now": true
+    },
+    "started": "2026-12-09T15:31:03+00:00",
+    "seo_prev": {
+        "title-home-wpseo": {
+            "source": "%%sitename%% %%page%% %%sep%% %%sitedesc%%",
+            "prev": null
+        }
+    },
+    "seo_strings": [
+        "title-home-wpseo"
+    ],
+    "applied": "2026-12-09T15:31:08+00:00"
+}

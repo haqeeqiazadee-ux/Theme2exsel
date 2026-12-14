@@ -1,0 +1,2125 @@
+{
+ "meta": {
+  "fx": 0.7503,
+  "ctr_top3": 0.1817,
+  "ctr_pos3": 0.11,
+  "cr_median": 0.026,
+  "cr_high": 0.061,
+  "weights_critic": {
+   "C1 service-seeking demand": 0.1849,
+   "C2 topic demand": 0.0986,
+   "C3 commercial value": 0.1537,
+   "C4 SEO difficulty": 0.2042,
+   "C5 trend": 0.1909,
+   "C6 own orders": 0.1677
+  },
+  "weights_entropy": {
+   "C1 service-seeking demand": 0.0767,
+   "C2 topic demand": 0.0309,
+   "C3 commercial value": 0.091,
+   "C4 SEO difficulty": 0.0819,
+   "C5 trend": 0.0853,
+   "C6 own orders": 0.6342
+  },
+  "spearman_equal_weights": 0.9834,
+  "spearman_entropy_weights": 0.993,
+  "spearman_leave_one_out": {
+   "C1 service-seeking demand": 0.9427,
+   "C2 topic demand": 0.998,
+   "C3 commercial value": 0.9869,
+   "C4 SEO difficulty": 0.8177,
+   "C5 trend": 0.9153,
+   "C6 own orders": 0.872
+  },
+  "intent_fallbacks": 0,
+  "fetch_cost_usd": 7.6903,
+  "fetch_errors": []
+ },
+ "plans": [
+  {
+   "id": "account_setup",
+   "name": "Account set-up for Amazon, eBay or TikTok Shop",
+   "status": "current",
+   "cls": "C",
+   "price": 89,
+   "keywords": 372,
+   "v_total": 30550,
+   "c1": 0.0,
+   "topic": 2216.9,
+   "c2": 5391.35,
+   "c3": 22.1,
+   "c4_raw": -0.3884,
+   "c5": 78,
+   "top": [
+    {
+     "keyword": "create ebay seller account",
+     "sv": 260,
+     "p_comm": 1.0,
+     "cpc_usd": 8.9
+    },
+    {
+     "keyword": "open amazon seller account",
+     "sv": 260,
+     "p_comm": 0.996,
+     "cpc_usd": 3.02
+    },
+    {
+     "keyword": "tiktok shop seller center united kingdom",
+     "sv": 480,
+     "p_comm": 0.491,
+     "cpc_usd": 0.28
+    },
+    {
+     "keyword": "setting up amazon seller account",
+     "sv": 260,
+     "p_comm": 0.535,
+     "cpc_usd": 3.55
+    }
+   ],
+   "c3_missing": false,
+   "c4": -0.392,
+   "score": 0.601,
+   "rank": 1,
+   "rank_equal_w": 1,
+   "rank_entropy_w": 1,
+   "loo_max_shift": 22,
+   "orders_mid": 0.0,
+   "orders_low": 0.0,
+   "orders_high": 0.0,
+   "verdict": "KEEP",
+   "why": "own sales",
+   "gate_stable": true,
+   "website": "KEEP"
+  },
+  {
+   "id": "wholesale_setup",
+   "name": "Wholesale set-up for Amazon",
+   "status": "current",
+   "cls": "C",
+   "price": 149,
+   "keywords": 126,
+   "v_total": 1430,
+   "c1": 6.9,
+   "topic": 315.1,
+   "c2": 256.39,
+   "c3": 2.0,
+   "c4_raw": -0.4744,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "ungated products on amazon",
+     "sv": 30,
+     "p_comm": 0.647,
+     "cpc_usd": 2.4
+    },
+    {
+     "keyword": "best amazon ungating service",
+     "sv": 10,
+     "p_comm": 0.69,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "brand approval on amazon",
+     "sv": 20,
+     "p_comm": 0.649,
+     "cpc_usd": 6.68
+    },
+    {
+     "keyword": "brand approval amazon",
+     "sv": 20,
+     "p_comm": 0.609,
+     "cpc_usd": 6.68
+    }
+   ],
+   "c3_missing": false,
+   "c4": -0.4736,
+   "score": 0.3561,
+   "rank": 13,
+   "rank_equal_w": 16,
+   "rank_entropy_w": 15,
+   "loo_max_shift": 19,
+   "orders_mid": 0.03,
+   "orders_low": 0.02,
+   "orders_high": 0.08,
+   "verdict": "HOLD",
+   "why": "none",
+   "gate_stable": true,
+   "website": "HOLD"
+  },
+  {
+   "id": "brand_setup",
+   "name": "Brand set-up for Amazon",
+   "status": "current",
+   "cls": "C",
+   "price": 149,
+   "keywords": 146,
+   "v_total": 3600,
+   "c1": 16.0,
+   "topic": 339.7,
+   "c2": 23.33,
+   "c3": 47.4,
+   "c4_raw": -0.0595,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "amazon brand store design services",
+     "sv": 10,
+     "p_comm": 0.929,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "benefits of amazon brand registry",
+     "sv": 20,
+     "p_comm": 0.916,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "amazon brand registry services",
+     "sv": 10,
+     "p_comm": 0.673,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "add products to amazon brand registry",
+     "sv": 10,
+     "p_comm": 1.0,
+     "cpc_usd": null
+    }
+   ],
+   "c3_missing": false,
+   "c4": -0.1531,
+   "score": 0.277,
+   "rank": 27,
+   "rank_equal_w": 26,
+   "rank_entropy_w": 26,
+   "loo_max_shift": 16,
+   "orders_mid": 0.08,
+   "orders_low": 0.05,
+   "orders_high": 0.18,
+   "verdict": "HOLD",
+   "why": "none",
+   "gate_stable": true,
+   "website": "HOLD"
+  },
+  {
+   "id": "dropship_one",
+   "name": "Dropship set-up, one marketplace",
+   "status": "current",
+   "cls": "C",
+   "price": 149,
+   "keywords": 482,
+   "v_total": 10890,
+   "c1": 17.4,
+   "topic": 6075.8,
+   "c2": 13113.7,
+   "c3": 6.3,
+   "c4_raw": -0.4606,
+   "c5": 16,
+   "top": [
+    {
+     "keyword": "amazon and dropshipping",
+     "sv": 1300,
+     "p_comm": 0.953,
+     "cpc_usd": 4.46
+    },
+    {
+     "keyword": "amazon dropshipping",
+     "sv": 1300,
+     "p_comm": 0.701,
+     "cpc_usd": 4.46
+    },
+    {
+     "keyword": "dropshipping through amazon",
+     "sv": 1300,
+     "p_comm": 0.538,
+     "cpc_usd": 4.25
+    },
+    {
+     "keyword": "ebay and dropshipping",
+     "sv": 320,
+     "p_comm": 0.963,
+     "cpc_usd": 3.84
+    }
+   ],
+   "c3_missing": false,
+   "c4": -0.4608,
+   "score": 0.5638,
+   "rank": 2,
+   "rank_equal_w": 2,
+   "rank_entropy_w": 2,
+   "loo_max_shift": 7,
+   "orders_mid": 0.08,
+   "orders_low": 0.05,
+   "orders_high": 0.19,
+   "verdict": "KEEP",
+   "why": "own sales",
+   "gate_stable": true,
+   "website": "KEEP"
+  },
+  {
+   "id": "supplier_list_analysis",
+   "name": "Supplier price-list analysis",
+   "status": "current",
+   "cls": "A",
+   "price": 49,
+   "keywords": 150,
+   "v_total": 5800,
+   "c1": 163.9,
+   "topic": 1286.9,
+   "c2": 1869.85,
+   "c3": 6.0,
+   "c4_raw": -0.0162,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "buybotpro",
+     "sv": 320,
+     "p_comm": 0.877,
+     "cpc_usd": 3.25
+    },
+    {
+     "keyword": "selleramp extension",
+     "sv": 40,
+     "p_comm": 0.843,
+     "cpc_usd": 4.51
+    },
+    {
+     "keyword": "selleramp sas uk",
+     "sv": 90,
+     "p_comm": 0.555,
+     "cpc_usd": 3.81
+    },
+    {
+     "keyword": "buybotpro extension",
+     "sv": 20,
+     "p_comm": 1.0,
+     "cpc_usd": 2
+    }
+   ],
+   "c3_missing": false,
+   "c4": -0.049,
+   "score": 0.4545,
+   "rank": 6,
+   "rank_equal_w": 7,
+   "rank_entropy_w": 8,
+   "loo_max_shift": 4,
+   "orders_mid": 0.77,
+   "orders_low": 0.47,
+   "orders_high": 1.82,
+   "verdict": "ADD-ON",
+   "why": "search (quarterly)",
+   "gate_stable": false,
+   "website": "ADD-ON"
+  },
+  {
+   "id": "profit_passports",
+   "name": "Profit passports, 10-pack",
+   "status": "current",
+   "cls": "A",
+   "price": 49,
+   "keywords": 203,
+   "v_total": 8920,
+   "c1": 1448.6,
+   "topic": 1448.6,
+   "c2": 3729.64,
+   "c3": 22.7,
+   "c4_raw": -0.4029,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "fba fees calculator",
+     "sv": 210,
+     "p_comm": 0.966,
+     "cpc_usd": 3.09
+    },
+    {
+     "keyword": "fba calculator revenue",
+     "sv": 260,
+     "p_comm": 0.772,
+     "cpc_usd": 4.52
+    },
+    {
+     "keyword": "amazon fba costs calculator",
+     "sv": 210,
+     "p_comm": 0.843,
+     "cpc_usd": 2.5
+    },
+    {
+     "keyword": "fba revenue calculator uk",
+     "sv": 170,
+     "p_comm": 0.727,
+     "cpc_usd": 12.26
+    }
+   ],
+   "c3_missing": false,
+   "c4": -0.4073,
+   "score": 0.362,
+   "rank": 12,
+   "rank_equal_w": 12,
+   "rank_entropy_w": 13,
+   "loo_max_shift": 12,
+   "orders_mid": 6.84,
+   "orders_low": 4.14,
+   "orders_high": 16.05,
+   "verdict": "KEEP",
+   "why": "search",
+   "gate_stable": true,
+   "website": "KEEP"
+  },
+  {
+   "id": "research_brief",
+   "name": "Product research brief",
+   "status": "current",
+   "cls": "A",
+   "price": 79,
+   "keywords": 406,
+   "v_total": 6320,
+   "c1": 341.6,
+   "topic": 3159.4,
+   "c2": 4811.26,
+   "c3": 12.0,
+   "c4_raw": -0.374,
+   "c5": 2,
+   "top": [
+    {
+     "keyword": "good products to sell on amazon",
+     "sv": 480,
+     "p_comm": 0.835,
+     "cpc_usd": 1.37
+    },
+    {
+     "keyword": "best products to sell on amazon",
+     "sv": 210,
+     "p_comm": 0.925,
+     "cpc_usd": 3.06
+    },
+    {
+     "keyword": "great products to sell on amazon",
+     "sv": 210,
+     "p_comm": 0.805,
+     "cpc_usd": 3.25
+    },
+    {
+     "keyword": "popular products to sell on amazon",
+     "sv": 140,
+     "p_comm": 0.79,
+     "cpc_usd": 2.52
+    }
+   ],
+   "c3_missing": false,
+   "c4": -0.377,
+   "score": 0.4501,
+   "rank": 7,
+   "rank_equal_w": 6,
+   "rank_entropy_w": 6,
+   "loo_max_shift": 3,
+   "orders_mid": 1.61,
+   "orders_low": 0.98,
+   "orders_high": 3.79,
+   "verdict": "KEEP",
+   "why": "search",
+   "gate_stable": false,
+   "website": "KEEP"
+  },
+  {
+   "id": "catalogue",
+   "name": "Product catalogue edition",
+   "status": "current",
+   "cls": "A",
+   "price": 39,
+   "keywords": 51,
+   "v_total": 680,
+   "c1": 23.4,
+   "topic": 107.9,
+   "c2": 195.12,
+   "c3": 10.9,
+   "c4_raw": -0.3716,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "list your product on amazon",
+     "sv": 10,
+     "p_comm": 0.989,
+     "cpc_usd": 4.78
+    },
+    {
+     "keyword": "where to buy wholesale products to sell on amazon",
+     "sv": 20,
+     "p_comm": 0.923,
+     "cpc_usd": 1.43
+    },
+    {
+     "keyword": "wholesale products to sell on amazon",
+     "sv": 20,
+     "p_comm": 0.907,
+     "cpc_usd": 7.12
+    },
+    {
+     "keyword": "amazon list product without upc",
+     "sv": 10,
+     "p_comm": 0.676,
+     "cpc_usd": null
+    }
+   ],
+   "c3_missing": false,
+   "c4": -0.4194,
+   "score": 0.333,
+   "rank": 19,
+   "rank_equal_w": 19,
+   "rank_entropy_w": 20,
+   "loo_max_shift": 7,
+   "orders_mid": 0.11,
+   "orders_low": 0.07,
+   "orders_high": 0.26,
+   "verdict": "HOLD",
+   "why": "none",
+   "gate_stable": true,
+   "website": "HOLD"
+  },
+  {
+   "id": "brand_target_list",
+   "name": "Brand target list",
+   "status": "current",
+   "cls": "A",
+   "price": 79,
+   "keywords": 8,
+   "v_total": 80,
+   "c1": 0.0,
+   "topic": 28.2,
+   "c2": 0.0,
+   "c3": 17.8,
+   "c4_raw": -0.2015,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "online wholesale marketplace for retailers & brands",
+     "sv": 10,
+     "p_comm": 0.964,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "best brands to sell on amazon",
+     "sv": 10,
+     "p_comm": 0.948,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "amazon wholesale brands",
+     "sv": 10,
+     "p_comm": 0.913,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "how to sell other brands on amazon",
+     "sv": 10,
+     "p_comm": 0,
+     "cpc_usd": null
+    }
+   ],
+   "c3_missing": true,
+   "c4": -0.4117,
+   "score": 0.2582,
+   "rank": 31,
+   "rank_equal_w": 32,
+   "rank_entropy_w": 31,
+   "loo_max_shift": 5,
+   "orders_mid": 0.0,
+   "orders_low": 0.0,
+   "orders_high": 0.0,
+   "verdict": "HOLD",
+   "why": "none",
+   "gate_stable": true,
+   "website": "HOLD"
+  },
+  {
+   "id": "verified_supplier",
+   "name": "Verified supplier report",
+   "status": "current",
+   "cls": "B",
+   "price": 149,
+   "keywords": 48,
+   "v_total": 930,
+   "c1": 16.2,
+   "topic": 760.4,
+   "c2": 1371.13,
+   "c3": 28.7,
+   "c4_raw": 0.272,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "wholesale suppliers for resellers uk",
+     "sv": 260,
+     "p_comm": 0.984,
+     "cpc_usd": 2.81
+    },
+    {
+     "keyword": "amazon wholesale suppliers",
+     "sv": 50,
+     "p_comm": 0.967,
+     "cpc_usd": 4.01
+    },
+    {
+     "keyword": "uk wholesale suppliers for amazon fba",
+     "sv": 50,
+     "p_comm": 0.959,
+     "cpc_usd": 4.49
+    },
+    {
+     "keyword": "authorised distributor certificate",
+     "sv": 50,
+     "p_comm": 0.914,
+     "cpc_usd": null
+    }
+   ],
+   "c3_missing": false,
+   "c4": 0.1856,
+   "score": 0.4282,
+   "rank": 8,
+   "rank_equal_w": 8,
+   "rank_entropy_w": 9,
+   "loo_max_shift": 19,
+   "orders_mid": 0.08,
+   "orders_low": 0.05,
+   "orders_high": 0.18,
+   "verdict": "HOLD",
+   "why": "none",
+   "gate_stable": true,
+   "website": "HOLD"
+  },
+  {
+   "id": "listing_gap",
+   "name": "Listing gap report",
+   "status": "current",
+   "cls": "A",
+   "price": 39,
+   "keywords": 168,
+   "v_total": 2610,
+   "c1": 492.2,
+   "topic": 1245.9,
+   "c2": 4678.06,
+   "c3": 11.6,
+   "c4_raw": -0.6597,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "amazon seo service",
+     "sv": 110,
+     "p_comm": 0.578,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "seo optimization amazon",
+     "sv": 260,
+     "p_comm": 0.464,
+     "cpc_usd": 15.54
+    },
+    {
+     "keyword": "seo amazon",
+     "sv": 260,
+     "p_comm": 0.394,
+     "cpc_usd": 15.54
+    },
+    {
+     "keyword": "keyword research for amazon",
+     "sv": 90,
+     "p_comm": 0.701,
+     "cpc_usd": 5.59
+    }
+   ],
+   "c3_missing": false,
+   "c4": -0.6457,
+   "score": 0.353,
+   "rank": 14,
+   "rank_equal_w": 13,
+   "rank_entropy_w": 12,
+   "loo_max_shift": 4,
+   "orders_mid": 2.32,
+   "orders_low": 1.41,
+   "orders_high": 5.45,
+   "verdict": "KEEP",
+   "why": "search",
+   "gate_stable": true,
+   "website": "KEEP"
+  },
+  {
+   "id": "route_plan",
+   "name": "Fulfilment route plan",
+   "status": "current",
+   "cls": "A",
+   "price": 79,
+   "keywords": 103,
+   "v_total": 3200,
+   "c1": 288.1,
+   "topic": 1068.2,
+   "c2": 2164.13,
+   "c3": 17.9,
+   "c4_raw": -0.4671,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "amazon uk fba fees calculator",
+     "sv": 720,
+     "p_comm": 0.338,
+     "cpc_usd": 5.01
+    },
+    {
+     "keyword": "fba fees amazon",
+     "sv": 480,
+     "p_comm": 0.31,
+     "cpc_usd": 4.76
+    },
+    {
+     "keyword": "fba vs fbm",
+     "sv": 70,
+     "p_comm": 0.686,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "amazon fba uk fees",
+     "sv": 170,
+     "p_comm": 0.245,
+     "cpc_usd": 3.77
+    }
+   ],
+   "c3_missing": false,
+   "c4": -0.4674,
+   "score": 0.3422,
+   "rank": 17,
+   "rank_equal_w": 15,
+   "rank_entropy_w": 17,
+   "loo_max_shift": 5,
+   "orders_mid": 1.36,
+   "orders_low": 0.82,
+   "orders_high": 3.19,
+   "verdict": "KEEP",
+   "why": "search",
+   "gate_stable": false,
+   "website": "KEEP"
+  },
+  {
+   "id": "expansion_check",
+   "name": "Marketplace expansion check",
+   "status": "current",
+   "cls": "A",
+   "price": 79,
+   "keywords": 834,
+   "v_total": 124750,
+   "c1": 562.7,
+   "topic": 40175.9,
+   "c2": 89108.46,
+   "c3": 20.5,
+   "c4_raw": 0.2178,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "sell on amazon",
+     "sv": 3600,
+     "p_comm": 0.76,
+     "cpc_usd": 3.05
+    },
+    {
+     "keyword": "selling fees on ebay",
+     "sv": 3600,
+     "p_comm": 0.697,
+     "cpc_usd": 2.01
+    },
+    {
+     "keyword": "charges for selling on ebay",
+     "sv": 3600,
+     "p_comm": 0.669,
+     "cpc_usd": 2.01
+    },
+    {
+     "keyword": "sell on ebay cost",
+     "sv": 2900,
+     "p_comm": 0.604,
+     "cpc_usd": 3.5
+    }
+   ],
+   "c3_missing": false,
+   "c4": 0.2161,
+   "score": 0.4957,
+   "rank": 4,
+   "rank_equal_w": 4,
+   "rank_entropy_w": 7,
+   "loo_max_shift": 7,
+   "orders_mid": 2.66,
+   "orders_low": 1.61,
+   "orders_high": 6.24,
+   "verdict": "KEEP",
+   "why": "search",
+   "gate_stable": true,
+   "website": "KEEP"
+  },
+  {
+   "id": "listing_aplus",
+   "name": "Listing + A+ content",
+   "status": "current",
+   "cls": "C",
+   "price": 249,
+   "keywords": 160,
+   "v_total": 2000,
+   "c1": 97.9,
+   "topic": 287.4,
+   "c2": 529.02,
+   "c3": 23.8,
+   "c4_raw": -0.5007,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "amazon listing optimization service",
+     "sv": 20,
+     "p_comm": 0.877,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "a plus content amazon",
+     "sv": 40,
+     "p_comm": 0.839,
+     "cpc_usd": 12.83
+    },
+    {
+     "keyword": "best amazon listing optimization service",
+     "sv": 10,
+     "p_comm": 0.934,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "freelancer for amazon product listing",
+     "sv": 10,
+     "p_comm": 0.929,
+     "cpc_usd": null
+    }
+   ],
+   "c3_missing": false,
+   "c4": -0.493,
+   "score": 0.2893,
+   "rank": 25,
+   "rank_equal_w": 23,
+   "rank_entropy_w": 25,
+   "loo_max_shift": 5,
+   "orders_mid": 0.46,
+   "orders_low": 0.28,
+   "orders_high": 1.08,
+   "verdict": "ADD-ON",
+   "why": "search (quarterly)",
+   "gate_stable": false,
+   "website": "ADD-ON"
+  },
+  {
+   "id": "audit",
+   "name": "Account and margin audit",
+   "status": "current",
+   "cls": "B",
+   "price": 99,
+   "keywords": 94,
+   "v_total": 1350,
+   "c1": 252.9,
+   "topic": 252.9,
+   "c2": 1026.15,
+   "c3": 13.2,
+   "c4_raw": -0.5402,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "amazon consultant services",
+     "sv": 30,
+     "p_comm": 0.897,
+     "cpc_usd": 36.24
+    },
+    {
+     "keyword": "amazon marketing consultant",
+     "sv": 50,
+     "p_comm": 0.303,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "amazon seo consultant",
+     "sv": 30,
+     "p_comm": 0.421,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "hire amazon consultant",
+     "sv": 10,
+     "p_comm": 0.999,
+     "cpc_usd": null
+    }
+   ],
+   "c3_missing": false,
+   "c4": -0.5206,
+   "score": 0.3432,
+   "rank": 16,
+   "rank_equal_w": 17,
+   "rank_entropy_w": 16,
+   "loo_max_shift": 3,
+   "orders_mid": 1.19,
+   "orders_low": 0.72,
+   "orders_high": 2.8,
+   "verdict": "KEEP",
+   "why": "search",
+   "gate_stable": false,
+   "website": "KEEP"
+  },
+  {
+   "id": "appeal",
+   "name": "Account appeal",
+   "status": "current",
+   "cls": "C",
+   "price": 499,
+   "keywords": 316,
+   "v_total": 3930,
+   "c1": 21.1,
+   "topic": 548.6,
+   "c2": 129.83,
+   "c3": 38.9,
+   "c4_raw": -0.234,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "amazon intellectual property rights infringement appeal",
+     "sv": 20,
+     "p_comm": 0.973,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "amazon plan of action late shipment example",
+     "sv": 30,
+     "p_comm": 0.601,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "amazon suspension experts",
+     "sv": 10,
+     "p_comm": 0.739,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "amazon suspension consultant",
+     "sv": 10,
+     "p_comm": 0.538,
+     "cpc_usd": null
+    }
+   ],
+   "c3_missing": false,
+   "c4": -0.2705,
+   "score": 0.2641,
+   "rank": 30,
+   "rank_equal_w": 29,
+   "rank_entropy_w": 30,
+   "loo_max_shift": 13,
+   "orders_mid": 0.1,
+   "orders_low": 0.06,
+   "orders_high": 0.23,
+   "verdict": "HOLD",
+   "why": "none",
+   "gate_stable": true,
+   "website": "HOLD"
+  },
+  {
+   "id": "reinstatement",
+   "name": "Single-listing reinstatement",
+   "status": "current",
+   "cls": "C",
+   "price": 199,
+   "keywords": 13,
+   "v_total": 130,
+   "c1": 0.0,
+   "topic": 0.0,
+   "c2": 0.0,
+   "c3": 17.8,
+   "c4_raw": -0.5458,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "why is my amazon listing suppressed",
+     "sv": 10,
+     "p_comm": 0,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "why is amazon listing suppressed",
+     "sv": 10,
+     "p_comm": 0,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "what is suppressed listing on amazon",
+     "sv": 10,
+     "p_comm": 0,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "amazon suppressed listing meaning",
+     "sv": 10,
+     "p_comm": 0,
+     "cpc_usd": null
+    }
+   ],
+   "c3_missing": true,
+   "c4": -0.471,
+   "score": 0.2419,
+   "rank": 33,
+   "rank_equal_w": 36,
+   "rank_entropy_w": 33,
+   "loo_max_shift": 4,
+   "orders_mid": 0.0,
+   "orders_low": 0.0,
+   "orders_high": 0.0,
+   "verdict": "HOLD",
+   "why": "none",
+   "gate_stable": true,
+   "website": "HOLD"
+  },
+  {
+   "id": "management",
+   "name": "30-day management block, one channel",
+   "status": "current",
+   "cls": "C",
+   "price": 149,
+   "keywords": 238,
+   "v_total": 4730,
+   "c1": 936.6,
+   "topic": 936.6,
+   "c2": 4816.65,
+   "c3": 12.1,
+   "c4_raw": -0.4891,
+   "c5": 3,
+   "top": [
+    {
+     "keyword": "amazon marketing agency",
+     "sv": 90,
+     "p_comm": 0.711,
+     "cpc_usd": 22.28
+    },
+    {
+     "keyword": "ad agency for amazon",
+     "sv": 170,
+     "p_comm": 0.308,
+     "cpc_usd": 38.18
+    },
+    {
+     "keyword": "full service amazon agency",
+     "sv": 50,
+     "p_comm": 0.805,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "amazon marketing agency uk",
+     "sv": 50,
+     "p_comm": 0.705,
+     "cpc_usd": 24.76
+    }
+   ],
+   "c3_missing": false,
+   "c4": -0.4874,
+   "score": 0.4567,
+   "rank": 5,
+   "rank_equal_w": 5,
+   "rank_entropy_w": 5,
+   "loo_max_shift": 3,
+   "orders_mid": 4.42,
+   "orders_low": 2.68,
+   "orders_high": 10.38,
+   "verdict": "KEEP",
+   "why": "search",
+   "gate_stable": true,
+   "website": "KEEP"
+  },
+  {
+   "id": "ppc_block",
+   "name": "30-day PPC block",
+   "status": "current",
+   "cls": "C",
+   "price": 99,
+   "keywords": 313,
+   "v_total": 5320,
+   "c1": 466.0,
+   "topic": 1510.5,
+   "c2": 9777.74,
+   "c3": 16.1,
+   "c4_raw": -0.6235,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "amazon ppc agencies",
+     "sv": 90,
+     "p_comm": 0.99,
+     "cpc_usd": 35.15
+    },
+    {
+     "keyword": "amazon ppc marketing",
+     "sv": 320,
+     "p_comm": 0.483,
+     "cpc_usd": 22.49
+    },
+    {
+     "keyword": "amazon ppc management agency",
+     "sv": 50,
+     "p_comm": 0.817,
+     "cpc_usd": 36.36
+    },
+    {
+     "keyword": "amazon ppc agencies uk",
+     "sv": 30,
+     "p_comm": 0.987,
+     "cpc_usd": 33.07
+    }
+   ],
+   "c3_missing": false,
+   "c4": -0.614,
+   "score": 0.3443,
+   "rank": 15,
+   "rank_equal_w": 14,
+   "rank_entropy_w": 14,
+   "loo_max_shift": 6,
+   "orders_mid": 2.2,
+   "orders_low": 1.33,
+   "orders_high": 5.16,
+   "verdict": "KEEP",
+   "why": "search",
+   "gate_stable": true,
+   "website": "KEEP"
+  },
+  {
+   "id": "wholesale_block",
+   "name": "30-day wholesale sourcing + management",
+   "status": "current",
+   "cls": "B",
+   "price": 179,
+   "keywords": 205,
+   "v_total": 2830,
+   "c1": 57.6,
+   "topic": 1589.6,
+   "c2": 1955.05,
+   "c3": 6.0,
+   "c4_raw": -0.3517,
+   "c5": 7,
+   "top": [
+    {
+     "keyword": "amazon wholesale",
+     "sv": 480,
+     "p_comm": 0.733,
+     "cpc_usd": 3.62
+    },
+    {
+     "keyword": "amazon wholesale uk",
+     "sv": 210,
+     "p_comm": 0.679,
+     "cpc_usd": 3.38
+    },
+    {
+     "keyword": "amazon fba wholesale",
+     "sv": 70,
+     "p_comm": 0.407,
+     "cpc_usd": 5.68
+    },
+    {
+     "keyword": "amazon business wholesale",
+     "sv": 40,
+     "p_comm": 0.627,
+     "cpc_usd": 3.47
+    }
+   ],
+   "c3_missing": false,
+   "c4": -0.3588,
+   "score": 0.5307,
+   "rank": 3,
+   "rank_equal_w": 3,
+   "rank_entropy_w": 3,
+   "loo_max_shift": 2,
+   "orders_mid": 0.27,
+   "orders_low": 0.16,
+   "orders_high": 0.64,
+   "verdict": "KEEP",
+   "why": "own sales",
+   "gate_stable": true,
+   "website": "KEEP"
+  },
+  {
+   "id": "pl_management",
+   "name": "30-day private label management",
+   "status": "current",
+   "cls": "C",
+   "price": 269,
+   "keywords": 7,
+   "v_total": 80,
+   "c1": 36.3,
+   "topic": 36.3,
+   "c2": 0.0,
+   "c3": 17.8,
+   "c4_raw": -0.662,
+   "c5": 6,
+   "top": [
+    {
+     "keyword": "amazon brand management companies",
+     "sv": 10,
+     "p_comm": 0.987,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "amazon brand management services",
+     "sv": 10,
+     "p_comm": 0.964,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "private label management",
+     "sv": 10,
+     "p_comm": 0.87,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "amazon brand management agency",
+     "sv": 10,
+     "p_comm": 0.474,
+     "cpc_usd": null
+    }
+   ],
+   "c3_missing": true,
+   "c4": -0.5219,
+   "score": 0.3978,
+   "rank": 9,
+   "rank_equal_w": 11,
+   "rank_entropy_w": 4,
+   "loo_max_shift": 21,
+   "orders_mid": 0.17,
+   "orders_low": 0.1,
+   "orders_high": 0.4,
+   "verdict": "KEEP",
+   "why": "own sales",
+   "gate_stable": true,
+   "website": "KEEP"
+  },
+  {
+   "id": "launch_kit",
+   "name": "Launch kit",
+   "status": "current",
+   "cls": "C",
+   "price": 549,
+   "keywords": 15,
+   "v_total": 160,
+   "c1": 9.4,
+   "topic": 20.0,
+   "c2": 0.0,
+   "c3": 2.0,
+   "c4_raw": -0.4941,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "best amazon launch service",
+     "sv": 10,
+     "p_comm": 0.937,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "amazon product launch",
+     "sv": 20,
+     "p_comm": 0.368,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "amazon product launch date",
+     "sv": 10,
+     "p_comm": 0.325,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "product launch formula amazon",
+     "sv": 10,
+     "p_comm": 0,
+     "cpc_usd": null
+    }
+   ],
+   "c3_missing": false,
+   "c4": -0.4748,
+   "score": 0.3381,
+   "rank": 18,
+   "rank_equal_w": 22,
+   "rank_entropy_w": 19,
+   "loo_max_shift": 16,
+   "orders_mid": 0.04,
+   "orders_low": 0.03,
+   "orders_high": 0.1,
+   "verdict": "HOLD",
+   "why": "none",
+   "gate_stable": true,
+   "website": "HOLD"
+  },
+  {
+   "id": "ppc_plan",
+   "name": "PPC keyword and budget plan",
+   "status": "candidate",
+   "cls": "A",
+   "price": 49,
+   "keywords": 28,
+   "v_total": 280,
+   "c1": 12.8,
+   "topic": 96.7,
+   "c2": 183.92,
+   "c3": 40.4,
+   "c4_raw": -0.5601,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "amazon ppc cost calculator",
+     "sv": 10,
+     "p_comm": 0.764,
+     "cpc_usd": 20.1
+    },
+    {
+     "keyword": "amazon ppc keyword tool",
+     "sv": 10,
+     "p_comm": 0.515,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "best amazon ppc strategy",
+     "sv": 10,
+     "p_comm": 0.919,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "best amazon advertising strategy",
+     "sv": 10,
+     "p_comm": 0.898,
+     "cpc_usd": null
+    }
+   ],
+   "c3_missing": false,
+   "c4": -0.5148,
+   "score": 0.1791,
+   "rank": 38,
+   "rank_equal_w": 38,
+   "rank_entropy_w": 38,
+   "loo_max_shift": 5,
+   "orders_mid": 0.06,
+   "orders_low": 0.04,
+   "orders_high": 0.14,
+   "verdict": "HOLD",
+   "why": "none",
+   "gate_stable": true,
+   "website": "HOLD"
+  },
+  {
+   "id": "competitor_storefront",
+   "name": "Competitor storefront report",
+   "status": "candidate",
+   "cls": "A",
+   "price": 79,
+   "keywords": 16,
+   "v_total": 260,
+   "c1": 45.4,
+   "topic": 69.4,
+   "c2": 0.0,
+   "c3": 17.0,
+   "c4_raw": -0.4181,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "amazon competitor analysis",
+     "sv": 10,
+     "p_comm": 0.953,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "amazon competitor research tool",
+     "sv": 10,
+     "p_comm": 0.927,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "amazon competitor analysis tool free",
+     "sv": 10,
+     "p_comm": 0.914,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "amazon competitor analysis tool",
+     "sv": 10,
+     "p_comm": 0.891,
+     "cpc_usd": null
+    }
+   ],
+   "c3_missing": false,
+   "c4": -0.4493,
+   "score": 0.2891,
+   "rank": 26,
+   "rank_equal_w": 30,
+   "rank_entropy_w": 27,
+   "loo_max_shift": 5,
+   "orders_mid": 0.21,
+   "orders_low": 0.13,
+   "orders_high": 0.5,
+   "verdict": "HOLD",
+   "why": "none",
+   "gate_stable": true,
+   "website": "HOLD"
+  },
+  {
+   "id": "listing_watch",
+   "name": "30-day listing watch",
+   "status": "candidate",
+   "cls": "A",
+   "price": 49,
+   "keywords": 95,
+   "v_total": 1370,
+   "c1": 74.9,
+   "topic": 736.2,
+   "c2": 330.63,
+   "c3": 25.8,
+   "c4_raw": -0.5121,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "amazon buy box",
+     "sv": 260,
+     "p_comm": 0.964,
+     "cpc_usd": 0.99
+    },
+    {
+     "keyword": "amazon buy box tool",
+     "sv": 10,
+     "p_comm": 0.996,
+     "cpc_usd": 14.42
+    },
+    {
+     "keyword": "winning buy box amazon",
+     "sv": 20,
+     "p_comm": 0.996,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "amazon buy box tracker",
+     "sv": 10,
+     "p_comm": 0.986,
+     "cpc_usd": 4.92
+    }
+   ],
+   "c3_missing": false,
+   "c4": -0.5072,
+   "score": 0.2747,
+   "rank": 28,
+   "rank_equal_w": 25,
+   "rank_entropy_w": 28,
+   "loo_max_shift": 6,
+   "orders_mid": 0.35,
+   "orders_low": 0.21,
+   "orders_high": 0.83,
+   "verdict": "ADD-ON",
+   "why": "search (quarterly)",
+   "gate_stable": true,
+   "website": "ADD-ON"
+  },
+  {
+   "id": "repricing",
+   "name": "Repricing advice report",
+   "status": "candidate",
+   "cls": "A",
+   "price": 39,
+   "keywords": 95,
+   "v_total": 1610,
+   "c1": 119.4,
+   "topic": 561.8,
+   "c2": 1674.19,
+   "c3": 15.5,
+   "c4_raw": -0.5316,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "informed repricer",
+     "sv": 90,
+     "p_comm": 0.854,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "ascent repricer",
+     "sv": 50,
+     "p_comm": 0.457,
+     "cpc_usd": 9.76
+    },
+    {
+     "keyword": "best repricing software",
+     "sv": 10,
+     "p_comm": 0.97,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "amazon repricing software comparison",
+     "sv": 10,
+     "p_comm": 0.966,
+     "cpc_usd": null
+    }
+   ],
+   "c3_missing": false,
+   "c4": -0.5224,
+   "score": 0.3289,
+   "rank": 20,
+   "rank_equal_w": 18,
+   "rank_entropy_w": 18,
+   "loo_max_shift": 3,
+   "orders_mid": 0.56,
+   "orders_low": 0.34,
+   "orders_high": 1.32,
+   "verdict": "ADD-ON",
+   "why": "search (quarterly)",
+   "gate_stable": false,
+   "website": "ADD-ON"
+  },
+  {
+   "id": "reorder_forecast",
+   "name": "Reorder forecast",
+   "status": "candidate",
+   "cls": "A",
+   "price": 49,
+   "keywords": 70,
+   "v_total": 990,
+   "c1": 143.3,
+   "topic": 270.8,
+   "c2": 109.89,
+   "c3": 41.7,
+   "c4_raw": -0.5308,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "amazon fba inventory management software",
+     "sv": 20,
+     "p_comm": 0.977,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "amazon seller inventory management software",
+     "sv": 20,
+     "p_comm": 0.934,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "inventory management for amazon sellers",
+     "sv": 20,
+     "p_comm": 0.864,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "fba inventory management software",
+     "sv": 10,
+     "p_comm": 0.995,
+     "cpc_usd": 9.35
+    }
+   ],
+   "c3_missing": false,
+   "c4": -0.5147,
+   "score": 0.225,
+   "rank": 35,
+   "rank_equal_w": 31,
+   "rank_entropy_w": 35,
+   "loo_max_shift": 12,
+   "orders_mid": 0.68,
+   "orders_low": 0.41,
+   "orders_high": 1.59,
+   "verdict": "ADD-ON",
+   "why": "search (quarterly)",
+   "gate_stable": false,
+   "website": "ADD-ON"
+  },
+  {
+   "id": "excess_stock",
+   "name": "Excess stock plan",
+   "status": "candidate",
+   "cls": "A",
+   "price": 49,
+   "keywords": 133,
+   "v_total": 3040,
+   "c1": 27.2,
+   "topic": 419.3,
+   "c2": 1029.61,
+   "c3": 13.1,
+   "c4_raw": -0.6224,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "sell excess stock uk",
+     "sv": 70,
+     "p_comm": 1.0,
+     "cpc_usd": 11.32
+    },
+    {
+     "keyword": "amazon cloud storage fees",
+     "sv": 50,
+     "p_comm": 0.838,
+     "cpc_usd": 2.02
+    },
+    {
+     "keyword": "amazon fba liquidation companies",
+     "sv": 10,
+     "p_comm": 0.972,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "liquidation companies amazon",
+     "sv": 10,
+     "p_comm": 0.929,
+     "cpc_usd": null
+    }
+   ],
+   "c3_missing": false,
+   "c4": -0.5932,
+   "score": 0.3105,
+   "rank": 23,
+   "rank_equal_w": 20,
+   "rank_entropy_w": 21,
+   "loo_max_shift": 6,
+   "orders_mid": 0.13,
+   "orders_low": 0.08,
+   "orders_high": 0.3,
+   "verdict": "HOLD",
+   "why": "none",
+   "gate_stable": true,
+   "website": "HOLD"
+  },
+  {
+   "id": "supplier_switch",
+   "name": "Supplier switch comparison",
+   "status": "candidate",
+   "cls": "A",
+   "price": 49,
+   "keywords": 5,
+   "v_total": 50,
+   "c1": 0.0,
+   "topic": 48.6,
+   "c2": 51.35,
+   "c3": 17.8,
+   "c4_raw": 0.0383,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "alternative clothing suppliers",
+     "sv": 10,
+     "p_comm": 0.987,
+     "cpc_usd": 0.39
+    },
+    {
+     "keyword": "alternative power suppliers",
+     "sv": 10,
+     "p_comm": 0.986,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "alternative clothing wholesale suppliers",
+     "sv": 10,
+     "p_comm": 0.979,
+     "cpc_usd": 3.06
+    },
+    {
+     "keyword": "alternative milk suppliers",
+     "sv": 10,
+     "p_comm": 0.972,
+     "cpc_usd": 1.59
+    }
+   ],
+   "c3_missing": true,
+   "c4": -0.3044,
+   "score": 0.2963,
+   "rank": 24,
+   "rank_equal_w": 28,
+   "rank_entropy_w": 24,
+   "loo_max_shift": 8,
+   "orders_mid": 0.0,
+   "orders_low": 0.0,
+   "orders_high": 0.0,
+   "verdict": "HOLD",
+   "why": "none",
+   "gate_stable": true,
+   "website": "HOLD"
+  },
+  {
+   "id": "po_plan",
+   "name": "Purchase order plan",
+   "status": "candidate",
+   "cls": "A",
+   "price": 49,
+   "keywords": 1,
+   "v_total": 10,
+   "c1": 0.0,
+   "topic": 0.0,
+   "c2": 0.0,
+   "c3": 17.8,
+   "c4_raw": 0.0,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "inventory planning amazon",
+     "sv": 10,
+     "p_comm": 0,
+     "cpc_usd": null
+    }
+   ],
+   "c3_missing": true,
+   "c4": -0.471,
+   "score": 0.2419,
+   "rank": 34,
+   "rank_equal_w": 37,
+   "rank_entropy_w": 34,
+   "loo_max_shift": 4,
+   "orders_mid": 0.0,
+   "orders_low": 0.0,
+   "orders_high": 0.0,
+   "verdict": "HOLD",
+   "why": "none",
+   "gate_stable": true,
+   "website": "HOLD"
+  },
+  {
+   "id": "launch_blueprint",
+   "name": "Launch blueprint",
+   "status": "candidate",
+   "cls": "A",
+   "price": 79,
+   "keywords": 6,
+   "v_total": 60,
+   "c1": 0.0,
+   "topic": 28.2,
+   "c2": 0.0,
+   "c3": 17.8,
+   "c4_raw": -0.2102,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "amazon fba product launch strategy",
+     "sv": 10,
+     "p_comm": 0.961,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "amazon product launch strategy",
+     "sv": 10,
+     "p_comm": 0.784,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "amazon fba launch strategy",
+     "sv": 10,
+     "p_comm": 0.448,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "amazon ppc launch strategy",
+     "sv": 10,
+     "p_comm": 0.371,
+     "cpc_usd": null
+    }
+   ],
+   "c3_missing": true,
+   "c4": -0.4136,
+   "score": 0.2578,
+   "rank": 32,
+   "rank_equal_w": 33,
+   "rank_entropy_w": 32,
+   "loo_max_shift": 5,
+   "orders_mid": 0.0,
+   "orders_low": 0.0,
+   "orders_high": 0.0,
+   "verdict": "HOLD",
+   "why": "none",
+   "gate_stable": true,
+   "website": "HOLD"
+  },
+  {
+   "id": "portfolio_scoreboard",
+   "name": "Portfolio scoreboard",
+   "status": "candidate",
+   "cls": "A",
+   "price": 49,
+   "keywords": 17,
+   "v_total": 200,
+   "c1": 43.2,
+   "topic": 104.0,
+   "c2": 358.48,
+   "c3": 17.8,
+   "c4_raw": -0.2998,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "amazon seller analytics software",
+     "sv": 10,
+     "p_comm": 0.828,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "amazon seller analytics tools",
+     "sv": 10,
+     "p_comm": 0.816,
+     "cpc_usd": 34.66
+    },
+    {
+     "keyword": "amazon small business empowerment report",
+     "sv": 10,
+     "p_comm": 0.791,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "amazon business net 30 report to credit bureaus",
+     "sv": 10,
+     "p_comm": 0.739,
+     "cpc_usd": null
+    }
+   ],
+   "c3_missing": false,
+   "c4": -0.3837,
+   "score": 0.3194,
+   "rank": 21,
+   "rank_equal_w": 21,
+   "rank_entropy_w": 22,
+   "loo_max_shift": 4,
+   "orders_mid": 0.2,
+   "orders_low": 0.12,
+   "orders_high": 0.48,
+   "verdict": "HOLD",
+   "why": "none",
+   "gate_stable": true,
+   "website": "HOLD"
+  },
+  {
+   "id": "pl_launch",
+   "name": "Private label launch (milestones)",
+   "status": "dropped",
+   "cls": "C",
+   "price": 2499,
+   "keywords": 117,
+   "v_total": 1310,
+   "c1": 8.2,
+   "topic": 553.8,
+   "c2": 324.58,
+   "c3": 21.3,
+   "c4_raw": -0.471,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "amazon private label",
+     "sv": 110,
+     "p_comm": 0.326,
+     "cpc_usd": 5.51
+    },
+    {
+     "keyword": "amazon private label services",
+     "sv": 10,
+     "p_comm": 0.824,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "amazon private label brands",
+     "sv": 20,
+     "p_comm": 0.779,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "start a private label business",
+     "sv": 10,
+     "p_comm": 1.0,
+     "cpc_usd": null
+    }
+   ],
+   "c3_missing": false,
+   "c4": -0.471,
+   "score": 0.2728,
+   "rank": 29,
+   "rank_equal_w": 27,
+   "rank_entropy_w": 29,
+   "loo_max_shift": 4,
+   "orders_mid": 0.04,
+   "orders_low": 0.02,
+   "orders_high": 0.09,
+   "verdict": "HOLD",
+   "why": "none",
+   "gate_stable": true,
+   "website": "BLOCKED: rules 1 and 3 (milestone billing, open-ended scope); returns only as a prepaid fixed-scope package"
+  },
+  {
+   "id": "pl_sourcing",
+   "name": "Private label sourcing, per product",
+   "status": "dropped",
+   "cls": "C",
+   "price": 299,
+   "keywords": 15,
+   "v_total": 150,
+   "c1": 6.9,
+   "topic": 78.4,
+   "c2": 80.25,
+   "c3": 39.4,
+   "c4_raw": -0.2459,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "amazon product sourcing service",
+     "sv": 10,
+     "p_comm": 0.694,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "ecommerce product sourcing",
+     "sv": 10,
+     "p_comm": 0.973,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "product sourcing for amazon fba",
+     "sv": 10,
+     "p_comm": 0.928,
+     "cpc_usd": 4.35
+    },
+    {
+     "keyword": "product sourcing for tiktok shop",
+     "sv": 10,
+     "p_comm": 0.923,
+     "cpc_usd": null
+    }
+   ],
+   "c3_missing": false,
+   "c4": -0.3721,
+   "score": 0.2059,
+   "rank": 37,
+   "rank_equal_w": 35,
+   "rank_entropy_w": 37,
+   "loo_max_shift": 9,
+   "orders_mid": 0.03,
+   "orders_low": 0.02,
+   "orders_high": 0.08,
+   "verdict": "HOLD",
+   "why": "none",
+   "gate_stable": true,
+   "website": "HOLD"
+  },
+  {
+   "id": "fulfilment_3pl",
+   "name": "3PL fulfilment (rate card)",
+   "status": "dropped",
+   "cls": "C",
+   "price": null,
+   "keywords": 181,
+   "v_total": 10150,
+   "c1": 360.6,
+   "topic": 3819.2,
+   "c2": 52114.84,
+   "c3": 3.1,
+   "c4_raw": -0.6068,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "fulfilment ecommerce",
+     "sv": 2900,
+     "p_comm": 0.695,
+     "cpc_usd": 13.61
+    },
+    {
+     "keyword": "ecommerce fulfilment services",
+     "sv": 110,
+     "p_comm": 0.952,
+     "cpc_usd": 35.34
+    },
+    {
+     "keyword": "ecommerce fulfilment uk",
+     "sv": 170,
+     "p_comm": 0.805,
+     "cpc_usd": 29.41
+    },
+    {
+     "keyword": "ecommerce fulfilment services uk",
+     "sv": 70,
+     "p_comm": 0.93,
+     "cpc_usd": null
+    }
+   ],
+   "c3_missing": false,
+   "c4": -0.6033,
+   "score": 0.3944,
+   "rank": 10,
+   "rank_equal_w": 9,
+   "rank_entropy_w": 10,
+   "loo_max_shift": 3,
+   "orders_mid": 1.7,
+   "orders_low": 1.03,
+   "orders_high": 4.0,
+   "verdict": "KEEP",
+   "why": "search",
+   "gate_stable": true,
+   "website": "BLOCKED: rule 6 (custody of goods); stays a partner-warehouse referral"
+  },
+  {
+   "id": "3pl_referral",
+   "name": "UK 3PL referral page (partner warehouses)",
+   "status": "candidate",
+   "cls": "A",
+   "price": null,
+   "keywords": 181,
+   "v_total": 10150,
+   "c1": 360.6,
+   "topic": 3819.2,
+   "c2": 52114.84,
+   "c3": 3.1,
+   "c4_raw": -0.6068,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "fulfilment ecommerce",
+     "sv": 2900,
+     "p_comm": 0.695,
+     "cpc_usd": 13.61
+    },
+    {
+     "keyword": "ecommerce fulfilment services",
+     "sv": 110,
+     "p_comm": 0.952,
+     "cpc_usd": 35.34
+    },
+    {
+     "keyword": "ecommerce fulfilment uk",
+     "sv": 170,
+     "p_comm": 0.805,
+     "cpc_usd": 29.41
+    },
+    {
+     "keyword": "ecommerce fulfilment services uk",
+     "sv": 70,
+     "p_comm": 0.93,
+     "cpc_usd": null
+    }
+   ],
+   "c3_missing": false,
+   "c4": -0.6033,
+   "score": 0.3944,
+   "rank": 11,
+   "rank_equal_w": 10,
+   "rank_entropy_w": 11,
+   "loo_max_shift": 3,
+   "orders_mid": 1.7,
+   "orders_low": 1.03,
+   "orders_high": 4.0,
+   "verdict": "KEEP",
+   "why": "search",
+   "gate_stable": true,
+   "website": "KEEP"
+  },
+  {
+   "id": "fba_reimbursement",
+   "name": "FBA reimbursement audit (M23, DATA_GAP)",
+   "status": "dropped",
+   "cls": "A",
+   "price": null,
+   "keywords": 38,
+   "v_total": 390,
+   "c1": 66.4,
+   "topic": 184.9,
+   "c2": 164.14,
+   "c3": 43.0,
+   "c4_raw": -0.4977,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "fba reimbursement software",
+     "sv": 10,
+     "p_comm": 0.999,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "fba reimbursement tool",
+     "sv": 10,
+     "p_comm": 0.995,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "fba reimbursement service",
+     "sv": 10,
+     "p_comm": 0.964,
+     "cpc_usd": 16.04
+    },
+    {
+     "keyword": "amazon reimbursement software",
+     "sv": 10,
+     "p_comm": 0.96,
+     "cpc_usd": null
+    }
+   ],
+   "c3_missing": false,
+   "c4": -0.4883,
+   "score": 0.2123,
+   "rank": 36,
+   "rank_equal_w": 34,
+   "rank_entropy_w": 36,
+   "loo_max_shift": 11,
+   "orders_mid": 0.31,
+   "orders_low": 0.19,
+   "orders_high": 0.74,
+   "verdict": "HOLD",
+   "why": "none",
+   "gate_stable": true,
+   "website": "BLOCKED: M23 is DATA_GAP and the market fee is a share of recovery (rule 4)"
+  },
+  {
+   "id": "restriction_check",
+   "name": "Restriction and IP check (M07)",
+   "status": "dropped",
+   "cls": "A",
+   "price": null,
+   "keywords": 65,
+   "v_total": 800,
+   "c1": 10.5,
+   "topic": 44.1,
+   "c2": 0.0,
+   "c3": 19.0,
+   "c4_raw": 0.2711,
+   "c5": 0,
+   "top": [
+    {
+     "keyword": "list of gated and ungated categories on amazon",
+     "sv": 10,
+     "p_comm": 0.472,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "selling hazmat on amazon",
+     "sv": 10,
+     "p_comm": 0.616,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "hazmat products list amazon",
+     "sv": 10,
+     "p_comm": 0.304,
+     "cpc_usd": null
+    },
+    {
+     "keyword": "amazon hazmat checker",
+     "sv": 10,
+     "p_comm": 0.279,
+     "cpc_usd": null
+    }
+   ],
+   "c3_missing": false,
+   "c4": -0.2439,
+   "score": 0.3111,
+   "rank": 22,
+   "rank_equal_w": 24,
+   "rank_entropy_w": 23,
+   "loo_max_shift": 6,
+   "orders_mid": 0.05,
+   "orders_low": 0.03,
+   "orders_high": 0.12,
+   "verdict": "HOLD",
+   "why": "none",
+   "gate_stable": true,
+   "website": "HOLD"
+  },
+  {
+   "id": "dropship_bundle",
+   "name": "Dropship set-up, Amazon + eBay",
+   "status": "current",
+   "cls": "C",
+   "price": 209,
+   "variant_of": "dropship_one",
+   "c5": 1,
+   "rank": null,
+   "verdict": "ADD-ON",
+   "website": "ADD-ON",
+   "why": "variant of Dropship set-up, one marketplace (KEEP)"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "utc": "20261027T192940Z",
+ "before": {
+  "options": {
+   "woocommerce_calc_taxes": "no",
+   "woocommerce_prices_include_tax": "no",
+   "woocommerce_tax_display_shop": "excl",
+   "woocommerce_tax_display_cart": "excl",
+   "woocommerce_tax_based_on": "shipping",
+   "woocommerce_tax_total_display": "itemized",
+   "woocommerce_default_country": "GB",
+   "woocommerce_currency": "GBP"
+  },
+  "rates": []
+ },
+ "planned": {
+  "options": {
+   "woocommerce_calc_taxes": "yes",
+   "woocommerce_prices_include_tax": "yes",
+   "woocommerce_tax_display_shop": "incl",
+   "woocommerce_tax_display_cart": "incl",
+   "woocommerce_tax_based_on": "billing",
+   "woocommerce_tax_total_display": "itemized"
+  },
+  "rate": {
+   "country": "GB",
+   "rate": "20.0000",
+   "name": "VAT",
+   "priority": 1,
+   "compound": 0,
+   "shipping": 1,
+   "class": ""
+  }
+ },
+ "mode": "apply",
+ "applied": {
+  "added_rate_id": 1
+ },
+ "after": {
+  "options": {
+   "woocommerce_calc_taxes": "yes",
+   "woocommerce_prices_include_tax": "yes",
+   "woocommerce_tax_display_shop": "incl",
+   "woocommerce_tax_display_cart": "incl",
+   "woocommerce_tax_based_on": "billing",
+   "woocommerce_tax_total_display": "itemized",
+   "woocommerce_default_country": "GB",
+   "woocommerce_currency": "GBP"
+  },
+  "rates": [
+   {
+    "tax_rate_id": "1",
+    "c": "GB",
+    "s": "",
+    "tax_rate": "20.0000",
+    "n": "VAT",
+    "cls": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+{"utc": "2026-10-29T11:48:44+00:00", "order": 4416, "key": "supplier-analysis", "outcome": "sent"}
+{"utc": "2026-10-29T11:49:00+00:00", "order": 4417, "key": "wholesale-block", "outcome": "sent"}
+{"utc": "2026-10-29T11:50:10+00:00", "order": 4418, "key": "listing-gap-report", "outcome": "sent"}
+{"utc": "2026-10-29T11:50:24+00:00", "order": 4419, "key": "expansion-check", "outcome": "deferred"}
+{"utc": "2026-10-29T11:50:40+00:00", "order": 4420, "key": "route-plan", "outcome": "sent"}
+{"utc": "2026-10-29T11:50:56+00:00", "order": 4421, "key": "account-audit", "outcome": "sent"}
+{"utc": "2026-10-29T11:52:36+00:00", "order": 4419, "key": "expansion-check", "outcome": "sent"}
+{"utc": "2026-10-29T12:00:33+00:00", "order": 4417, "key": "wholesale-block", "outcome": "sent"}
+{"utc": "2026-10-29T12:04:24+00:00", "order": 4420, "key": "route-plan", "outcome": "email retry sent"}
+{"utc": "2026-10-29T12:04:45+00:00", "order": 4422, "key": "profit-passports", "outcome": "sent"}
+{"utc": "2026-10-29T12:10:31+00:00", "order": 4417, "key": "wholesale-block", "outcome": "sent"}
+{"utc": "2026-10-29T12:12:11+00:00", "order": 4417, "key": "wholesale-block", "outcome": "sent"}
+{"utc": "2026-10-29T12:16:30+00:00", "order": 4417, "key": "wholesale-block", "outcome": "sent"}
+{"utc": "2026-10-29T12:22:15+00:00", "order": 4417, "key": "wholesale-block", "outcome": "service completed"}
+{"utc": "2026-10-29T12:38:52+00:00", "order": 4419, "key": "expansion-check", "outcome": "failed", "error": " (most recent call last):\n  File \"C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\scripts\\oneshot\\yousell_e5_fulfil.py\", line 134, in process\n    rep = run_report()\n  File \"C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\scripts\\oneshot\\yousell_e5_fulfil.py\", line 115, in run_report\n    return RP.run(key, inputs)\n           ~~~~~~^^^^^^^^^^^^^\n  File \"C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\scripts\\oneshot\\yousell_e5_reports.py\", line 270, in run\n    return workflows.run(key, inputs)\n           ~~~~~~~~~~~~~^^^^^^^^^^^^^\nRuntimeError: TikTok Shop US search failed; no prices or demand inferred.\n"}
+{"utc": "2026-10-29T12:38:52+00:00", "order": 4419, "key": "expansion-check", "outcome": "failed"}
+{"utc": "2026-10-29T12:47:11+00:00", "order": 4419, "key": "expansion-check", "outcome": "sent"}
+{"utc": "2026-10-29T12:51:32+00:00", "order": 4419, "key": "expansion-check", "outcome": "sent"}
+{"utc": "2026-10-29T13:26:56+00:00", "order": 4419, "key": "expansion-check", "outcome": "sent"}
+{"utc": "2026-10-29T13:38:12+00:00", "order": 4425, "key": "research-brief", "outcome": "failed", "error": "Traceback (most recent call last):\n  File \"C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\scripts\\oneshot\\yousell_e5_fulfil.py\", line 134, in process\n    rep = run_report()\n  File \"C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\scripts\\oneshot\\yousell_e5_fulfil.py\", line 115, in run_report\n    return RP.run(key, inputs)\n           ~~~~~~^^^^^^^^^^^^^\n  File \"C:\\Users\\PC\\Projects\\amazon-dropship-scoring\\scripts\\oneshot\\yousell_e5_reports.py\", line 261, in run\n    return RUNNERS[key](inputs)\n           ~~~~~~~~~~~~^^^^^^^^\nValueError: only 1 of 3 candidates are profitable at today's prices\n"}
+{"utc": "2026-10-29T13:38:12+00:00", "order": 4425, "key": "research-brief", "outcome": "failed"}
+{"utc": "2026-10-29T13:51:05+00:00", "order": 4425, "key": "research-brief", "outcome": "deferred"}
+{"utc": "2026-10-29T13:52:27+00:00", "order": 4425, "key": "research-brief", "outcome": "sent"}

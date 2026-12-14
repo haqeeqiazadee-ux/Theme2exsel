@@ -1,0 +1,117 @@
+{
+  "schema": "nl-loc-all-qa-verdict-v1",
+  "date": "2026-09-26",
+  "authority": "codex-independent-final-qa",
+  "batch_verdict": "FAIL",
+  "acceptance_decision": "REJECT_BATCH_COMMIT_QA_EVIDENCE_ONLY_NO_PUSH",
+  "verification": {
+    "pytest": {"status": "PASS", "passed": 292, "warning_count": 1},
+    "destination_contract": {"status": "PASS", "schema": "1.0", "cases": 12, "offers": 19, "invariants": 13},
+    "region_shop_parity": {"status": "PASS", "sha256": "81f8d221e7d51e6ef315e845472719b48c17e6f429279a2f6db8ad590cb376d0", "bytes": 15695},
+    "registry": {"status": "PASS", "rows": 30},
+    "po_selftest": {"status": "PASS", "caught": 16, "missed": 0, "clean_control_failures": 0},
+    "nl_required_command": {"status": "FAIL", "reason": "unrecognized argument --register"},
+    "nl_supported_replay": {"status": "PASS", "runs": 2, "identical": true, "digest": "b02f964808cca6bb369c68874d822b1ad7c5508e5d1c0f797a93d7ba9371c6fb", "translated": 436, "total": 444, "blank": 8},
+    "packager": {"status": "PASS_INTERNAL_FAIL_ACCEPTANCE", "selftest": "291/291", "php_lint": "62/62", "dmcc": "1494/1494", "smoke": "20/20", "packs": "27/27"},
+    "rebuilt_zip": {"status": "FAIL_CLAIMED_DIGEST", "sha256": "d8227d42763cff82fb24948427aba09228cc6f183a302497a776dbbf6f97b123", "claimed_sha256": "894ae90d4c182c4c4d1da2b6c7dd656c57cbfe3efd8f981b5bb8597c505be16e", "bytes": 1317599, "repeat_stable": true},
+    "protected_1_0_4": {"status": "PASS", "git_status_empty": true, "zip_sha256_prefix": "99fc4cd3", "receipt_sha256_prefix": "422136c7"},
+    "touched_php_lint": {"status": "PASS", "passed": 75, "failed": 0},
+    "price_harness": {"status": "PASS", "passed": 279, "total": 279},
+    "locale_harness": {"status": "PASS", "passed": 47, "total": 47},
+    "pack_roundtrip": {"status": "PASS", "packs": 27, "po_mo_errors": 0, "po_l10n_errors": 0, "copied_nontrivial_msgids": 0},
+    "new_dmcc_probe": {"status": "FAIL", "total": 45, "duplicates": 0, "prohibited": 30, "prohibited_missed": 28, "legitimate": 15, "legitimate_kept": 15},
+    "security": {"status": "PASS", "sensitive_env_hits": 0, "live_secret_hits": 0, "ollama_config_secret_free": true},
+    "prompt_contracts": {"status": "FAIL", "passed": 4, "total": 5, "failed_card": ".control-room/cards/NL-LOC-EU-QA-20260926-codex-prompt.md", "failed_score": "39/111"}
+  },
+  "areas": {
+    "strategy": {"syntax": "PASS", "semantic": "FAIL", "logic": "FAIL", "security": "PASS", "business_relevance": "FAIL", "decision": "REJECT"},
+    "region_runtime_destination_contract": {"syntax": "PASS", "semantic": "PASS", "logic": "PASS", "security": "PASS", "business_relevance": "PASS", "decision": "ACCEPT_AS_IS"},
+    "amazon_storefront_allowlist": {"syntax": "PASS", "semantic": "PASS", "logic": "PASS", "security": "PASS", "business_relevance": "PASS", "decision": "ACCEPT_AS_IS"},
+    "theme_source": {"syntax": "PASS", "semantic": "FAIL", "logic": "FAIL", "security": "PASS", "business_relevance": "FAIL", "decision": "REJECT"},
+    "theme_artifacts": {"syntax": "PASS", "semantic": "FAIL", "logic": "FAIL", "security": "PASS", "business_relevance": "FAIL", "decision": "REJECT"},
+    "localisation_pipeline": {"syntax": "PASS", "semantic": "PASS", "logic": "PASS", "security": "PASS", "business_relevance": "CONDITIONAL", "decision": "APPROVE_WITH_AMENDMENTS_NOT_LAUNCH"},
+    "pack_outputs": {"syntax": "PASS", "semantic": "PASS", "logic": "PASS", "security": "PASS", "business_relevance": "CONDITIONAL", "decision": "ACCEPT_REVIEW_EVIDENCE_ONLY"},
+    "content_drafts": {"syntax": "PASS", "semantic": "PASS_WITH_AMENDMENT", "logic": "PASS", "security": "PASS", "business_relevance": "CONDITIONAL", "decision": "ACCEPT_DRAFTS_ONLY"},
+    "counsel_packet": {"syntax": "PASS", "semantic": "PASS", "logic": "PASS", "security": "PASS", "business_relevance": "CONDITIONAL", "decision": "ACCEPT_FOUNDER_POSITIONS_NOT_COUNSEL"},
+    "polylang_spike_importer": {"syntax": "PASS", "semantic": "PASS", "logic": "PASS_WITH_LIMIT", "security": "PASS", "business_relevance": "CONDITIONAL", "decision": "ACCEPT_SPIKE_EVIDENCE_ONLY"},
+    "product_data_boundary": {"syntax": "NA", "semantic": "PASS", "logic": "PASS", "security": "PASS", "business_relevance": "PASS", "decision": "PASS_NO_THEME_LEAK"},
+    "runpod_lane": {"syntax": "PASS", "semantic": "PASS", "logic": "PASS", "security": "PASS", "business_relevance": "DEFERRED", "decision": "ACCEPT_STATUS_EVIDENCE_ONLY"},
+    "control_room": {"syntax": "PASS", "semantic": "FAIL", "logic": "FAIL", "security": "PASS", "business_relevance": "FAIL", "decision": "REJECT"}
+  },
+  "eu_build": {
+    "registry": "PASS",
+    "packs": "PASS_NON_LAUNCH_REVIEW_MATERIAL",
+    "gates": "FAIL",
+    "packager": "PASS_MECHANICAL_FAIL_RELEASE_GATE",
+    "handover_honesty": "FAIL_WITH_GOOD_LIMIT_DISCLOSURE"
+  },
+  "pack_coverage": {
+    "en_IE": [11, 444], "nl_NL": [436, 444], "nl_BE": [409, 444], "fr_FR": [417, 444], "fr_BE": [417, 444],
+    "de_DE": [410, 444], "de_AT": [416, 444], "it_IT": [431, 444], "es_ES": [426, 444], "pt_PT": [430, 444],
+    "pl_PL": [339, 444], "cs_CZ": [356, 444], "sk_SK": [317, 444], "hu_HU": [410, 444], "ro_RO": [123, 444],
+    "bg_BG": [39, 444], "el": [38, 444], "hr": [39, 444], "sl_SI": [39, 444], "lt_LT": [39, 444], "lv": [39, 444],
+    "et": [39, 444], "fi": [38, 444], "sv_SE": [39, 444], "da_DK": [25, 444], "de_CH": [36, 444], "nb_NO": [28, 444]
+  },
+  "issues": [
+    {"id": "NLQA-ALL-001", "severity": "CRITICAL", "evidence": "Locale-aware gate is not called by the production scrub; 28/30 new prohibited DE/FR/PL claims bypass direct locale gates and focused PL/FR claims survive production cleaning.", "required_fix": "Wire URL-locale-aware gating into every customer-visible free-text and HTML path, expand lexicons, add adversarial regressions, rerun full gates."},
+    {"id": "NLQA-ALL-002", "severity": "HIGH", "evidence": "Strategy v2.2 still treats Polylang Pro as undecided and does not reconcile later founder product-data/pod directives.", "required_fix": "Publish v2.3 or demote v2.2 to historical and incorporate latest founder rulings."},
+    {"id": "NLQA-ALL-003", "severity": "HIGH", "evidence": "Stable rebuild d8227d.../1,317,599 B differs from claimed 894ae90d.../1,317,593 B.", "required_fix": "After gate repair, rebuild from accepted source and align receipt, report, handover and ledger to one verified digest."},
+    {"id": "NLQA-ALL-004", "severity": "HIGH", "evidence": "EU QA execution prompt fails mandatory validator 39/111 with nine hard-failure sections.", "required_fix": "Create and validate a replacement execution prompt to 111/111 before use."},
+    {"id": "NLQA-ALL-005", "severity": "MEDIUM", "evidence": "Required NL replay command uses unsupported --register argument.", "required_fix": "Correct the handover command or implement a validated non-mutating register check."},
+    {"id": "NLQA-ALL-006", "severity": "MEDIUM", "evidence": "Content receipt calls all drafts clean while recording 3 legal and 3 customizer items needing review.", "required_fix": "Reword receipt note while retaining all draft/review gates."}
+  ],
+  "known_open_items": [
+    "RunPod balance blocks 13 low-coverage locales and three partial locales.",
+    "Native Dutch review has not started; legal drafts are not counsel-reviewed.",
+    "Polylang T10 fresh-load rerun and production canonical/WebSite/x-default/brand work remain pending.",
+    "yousell-admin Passport region-contract copy is stale outside this repository.",
+    "nl_NL second-draft measurement is invalid after pod timeouts.",
+    "Icecat launch-list audit and D6 remain in the media360 session."
+  ],
+  "accepted_as_is_paths": [
+    "config/exsel_region_contract.json",
+    "config/exsel_destination_commerce_contract.json",
+    "roadmap/phase2/amazon_own/ff-amz-region.php",
+    "scripts/oneshot/check_region_contract_drift.py",
+    "scripts/oneshot/generate_region_contract.py",
+    "scripts/oneshot/check_destination_commerce_contract.py",
+    "tests/test_region_bootstrap_contract.py",
+    "tests/test_region_bootstrap_behavior.py",
+    "tests/test_destination_commerce_contract.py",
+    "tests/php_harness/run_region_case.php",
+    "tests/fixtures/destination_commerce_golden.json",
+    "scripts/storefront_guard/**",
+    "scripts/oneshot/ranked_to_woo.py",
+    "tests/test_storefront_amazon_allowlist.py"
+  ],
+  "rejected_paths": [
+    "research/localisation/Exsel-Shop-EU-Localisation-Strategy-v2.md",
+    "roadmap/phase2/amazon_own/theme2exsel/**",
+    "dist/theme2exsel-1.1.0-dev.*",
+    "dist/theme2exsel-1.2.0-dev.*",
+    ".control-room/cards/NL-LOC-EU-QA-20260926-codex-prompt.md",
+    "research/localisation/HANDOVER-theme2exsel-multilanguage.md",
+    "research/localisation/HANDOVER-QA-ALL-20260926.md",
+    "research/localisation/reports/NL-LOC-EU-BUILD-20260925-report.md"
+  ],
+  "git": {
+    "product_acceptance_commits": [],
+    "qa_evidence_commit": "SELF",
+    "preexisting_commits_observed_during_qa": [
+      "e1371e76",
+      "97bca4f5",
+      "0b4d932b"
+    ],
+    "supersedes_verdict_commit": "0b4d932b",
+    "reason_no_product_acceptance_commit": "Batch failed. Another process committed the previously staged mixed batch during QA; its product commit intermixes accepted supporting slices with rejected theme, strategy and artifact bytes, so this final gate committed only its corrected verdict and ledger evidence.",
+    "pushed": false,
+    "protected_dist_1_0_4_touched": false,
+    "forbidden_paths_committed": false,
+    "future_commit_messages": [
+      "fix(localisation): wire and harden locale-aware content gates",
+      "docs(localisation): reconcile strategy and acceptance evidence",
+      "feat(localisation): add verified regional commerce and storefront guards"
+    ],
+    "required_trailer": "Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>"
+  }
+}

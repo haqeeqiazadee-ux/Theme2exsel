@@ -1,0 +1,51 @@
+rank,wave,segment,store_id,universal_id,product_key,title,brand,store_department,uk_bsr,price_ex_gbp,moq,store_status
+1,A,Consumer tech & gaming,112767,,,"Garmin Venu 3 GPS Smartwatch, 45 mm, Slate Bezel, Black (010-02784-01)",Garmin,Consumer & Other,335,187.6,10,publish
+2,A,Consumer tech & gaming,112776,,,"Garmin fēnix 8 GPS Smartwatch, 51 mm AMOLED, Slate Grey (010-02905-00)",Garmin,Consumer & Other,454,420.46,4,publish
+3,A,Print supplies,70813,GTIN-04977766821797,,Brother TN-248XLC High Yield Cyan Toner Cartridge (TN248XLC),Brother,Printers & Consumables,1127,73.67,10,publish
+4,A,Consumer tech & gaming,71292,GTIN-04025112095344,,"CHERRY DW 9100 SLIM Wireless Keyboard and Mouse Set, German QWERTZ Layout, Silver (JD-9100",Cherry,Peripherals,,87.81,8,publish
+5,A,IT & networking,111265,GTIN-00730143314930,,"AMD Ryzen 7 7800X3D Processor, Boxed (100-100000910WOF)",AMD,Components,,216.42,5,publish
+6,A,IT & networking,72382,GTIN-00097855170002,,"Logitech Tap IP Meeting Room Touch Controller, Graphite (952-000085)",Logitech,Unclassified,,413.57,3,publish
+7,A,IT & networking,81847,GTIN-00718037899817,,WD Red Plus 8 TB NAS Hard Drive (WD80EFPX),Western Digital,Storage,,264.33,4,publish
+8,A,IT & networking,52792,GTIN-00817882029698,,"Ubiquiti UniFi Switch Flex Mini, 5-Port Gigabit, PoE-Powered (USW-Flex-Mini)",Ubiquiti,Networking,,25.96,25,publish
+9,A,IT & networking,51286,GTIN-00810084695203,,Ubiquiti UniFi Cloud Gateway Ultra (UCG-Ultra),Ubiquiti,Networking,,88.68,15,publish
+10,A,IT & networking,53215,GTIN-00730143314190,,"AMD Ryzen 5 5600 Processor with Wraith Stealth Cooler, Boxed",AMD,Components,,96.21,25,publish
+11,A,IT & networking,73973,MPN-ubiquiti-uvcg5turretultra,,"Ubiquiti UniFi G5 Turret Ultra 2K PoE Camera, White (UVC-G5-Turret-Ultra)",Ubiquiti,Unclassified,,71.01,20,publish
+12,A,IT & networking,111308,GTIN-05032037279178,,"Intel Core i5-14500 Processor, Boxed (BX8071514500)",Intel,Components,,172.2,4,publish
+13,A,IT & networking,79676,GTIN-00649528905635,,Crucial 32 GB DDR5-4800 UDIMM (CT32G48C40U5),Crucial,Memory (RAM),,421.07,3,publish
+14,A,IT & networking,81723,GTIN-00810010071156,,Ubiquiti UniFi Switch Lite 8 PoE,Ubiquiti,Networking,,89.11,15,publish
+15,A,IT & networking,73863,GTIN-00810084691090,,Ubiquiti UniFi U6+ Wi-Fi 6 Access Point,Ubiquiti,Networking,,82.82,20,publish
+16,A,IT & networking,52910,GTIN-00810084693650,,Ubiquiti UniFi U7 Pro Wi-Fi 7 Access Point,Ubiquiti,Networking,,132.64,15,publish
+17,A,IT & networking,82494,GTIN-00810177160212,,"Ubiquiti UniFi Dream Router 7, WiFi 7 Cloud Gateway (UDR7)",Ubiquiti,Networking,,217.79,8,publish
+18,A,IT & networking,74037,MPN-ubiquiti-u7lite,,Ubiquiti UniFi U7 Lite Wi-Fi 7 Access Point (U7-Lite),Ubiquiti,Networking,,78.93,15,publish
+19,A,IT & networking,82244,GTIN-00810010076830,,Ubiquiti UniFi U6 Pro Wi-Fi 6 Access Point (U6-Pro),Ubiquiti,Networking,,127.67,12,publish
+20,A,IT & networking,73856,GTIN-04711174725045,,Synology E10G30-F2 Dual-Port 10GbE SFP+ Network Adapter (PCIe 3.0 x8),Synology,Networking,,202.44,8,publish
+21,A,IT & networking,67224,GTIN-00817882028554,,Ubiquiti UniFi Switch 24 PoE,Ubiquiti,Networking,,287.83,5,publish
+22,A,IT & networking,82914,GTIN-00730143315609,,"AMD Ryzen 5 9600X Processor, Boxed (100-100001405WOF)",AMD,Components,,109.29,20,publish
+23,A,IT & networking,57487,GTIN-04038986110723,,"AOC U34E2M 34-inch WQHD Monitor, 3440 x 1440, 100 Hz, VA",AOC,Monitors & Displays,,172.64,10,publish
+24,A,IT & networking,67150,GTIN-08719706009812,,Seagate IronWolf 8 TB NAS Hard Drive (ST8000VN004),Seagate,Storage,,346.39,4,publish
+25,A,IT & networking,75013,GTIN-00730143315289,,"AMD Ryzen 7 9800X3D Processor, Boxed (100-100001084WOF)",AMD,Components,,251.52,10,publish
+26,A,IT & networking,82370,GTIN-00730143315555,,"AMD Ryzen 9 9950X3D Processor, Boxed (100-100000719WOF)",AMD,Components,,385.14,5,publish
+27,A,Print supplies,54346,GTIN-08715946673028,,"Epson 405XL DURABrite Ultra Ink Multipack, 4 colours (C13T05H64010)",Epson,Printers & Consumables,,93.28,12,publish
+28,A,Print supplies,66909,GTIN-04549292136289,,"Canon i-SENSYS 057H Black Toner Cartridge, 10,000 pages (3010C002)",Canon,Printers & Consumables,,105.4,10,publish
+29,A,Print supplies,52074,GTIN-04549292169058,,"Canon GI-56 C Cyan Ink Bottle, 135 ml (4430C001)",Canon,Printers & Consumables,,14.54,60,publish
+30,A,Print supplies,67062,GTIN-00734646641692,,"Lexmark 51B2000 Return Programme Black Toner Cartridge, 2,500 pages",Lexmark,Printers & Consumables,,57.32,12,publish
+31,A,Print supplies,71046,GTIN-04549292136210,,Canon 056H High Capacity Black Toner Cartridge (3008C002),Canon,Printers & Consumables,,145.27,8,publish
+32,A,Print supplies,71185,GTIN-04549292096392,,Canon C-EXV 55 Black Toner Cartridge (2182C002),Canon,Printers & Consumables,,45.69,12,publish
+33,A,IT & networking,59823,GTIN-06935364084233,,TP-Link Omada OC200 Hardware Controller,TP-Link,Networking,,75.58,10,publish
+34,A,Print supplies,71649,GTIN-00888793376744,,"HP 62XL High Yield Black Original Ink Cartridge, UK and EU version (C2P05AE#ABE)",HP,Printers & Consumables,,44.51,15,publish
+35,B,Consumer tech & gaming,112783,,,"INSTAX mini 41 Instant Camera, Black (16844434)",Fujifilm,Unclassified,1711,88.89,1,publish
+36,B,Consumer tech & gaming,112819,,,DJI Osmo Pocket 3 (standard edition),DJI,Unclassified,4915,358.18,1,publish
+37,B,IT & networking,57238,MPN-wacom-dtk1660k0b,,Wacom Cintiq 16 pen display (DTK1660K0B),Wacom,Peripherals,5124,612.42,1,publish
+38,B,Print supplies,73517,GTIN-00095205842142,,"Xerox VersaLink C400/C405 Cyan Extra High Capacity Toner Cartridge (8,000 pages) (106R0353",Xerox,Printers & Consumables,5896,197.58,1,publish
+39,B,IT & networking,67780,,,Jabra Evolve2 75 - USB-A MS Teams - Black (27599-999-999),Jabra,Peripherals,9612,140.88,2,publish
+40,B,IT & networking,112863,,,WD Blue PC Desktop Hard Drive - 10TB (WD100EAGZ),Western Digital,Storage,9925,320.46,1,publish
+41,B,Consumer tech & gaming,72423,GTIN-05099206057302,,Logitech G G29 Driving Force Racing Wheel and Pedals (941-000112),Logitech,Unclassified,9945,261.95,1,publish
+42,B,Print supplies,73561,GTIN-00095205845969,,"Xerox VersaLink C7020/C7025/C7030 Extra High Capacity Magenta Toner Cartridge (16,500 page",Xerox,Printers & Consumables,12215,190.83,1,publish
+43,B,Consumer tech & gaming,112906,,,"Garmin fēnix 8 – 43 mm, AMOLED, Silver with Whitestone silicone band (010-02903-00)",Garmin,Unclassified,17770,636.85,1,publish
+44,B,IT & networking,112926,,,"Philips Brilliance 326P1H/00 LCD monitor with USB-C docking, 32 inch (31.5 inch) QHD 2560x",Philips,Monitors & Displays,18547,351.57,1,publish
+45,B,Consumer tech & gaming,112920,,,Alienware 18 Backpack - AW7825P (H099V),Alienware,Peripherals,23366,101.4,1,publish
+46,B,IT & networking,67152,MPN-synology-ds224,,Synology DiskStation DS224+ 2-bay NAS (diskless),Synology,Storage,24572,421.24,1,publish
+47,B,Print supplies,112899,,,Jabra Evolve2 85 - Link 390a UC Stereo Desk Stand - Black (28599-989-989),Jabra,Peripherals,24751,333.96,1,publish
+48,B,Print supplies,73510,GTIN-00095205068689,,Xerox B310/B305/B315 High Capacity Black Toner Cartridge (8000 pages) (006R04377),Xerox,Printers & Consumables,27320,162.37,1,publish
+49,B,Consumer tech & gaming,112913,,,"CHERRY MX 8.2 TKL Wireless gaming keyboard, German layout (QWERTZ), white, CHERRY MX2A Red",Cherry,Networking,32008,86.83,1,publish
+50,B,Print supplies,112952,,,HP DesignJet T630 24-in large-format printer (5HB09D),HP,Printers & Consumables,35755,651.81,1,publish

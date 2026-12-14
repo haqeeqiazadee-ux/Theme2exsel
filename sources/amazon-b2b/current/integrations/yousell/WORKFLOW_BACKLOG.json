@@ -1,0 +1,93 @@
+{
+  "updated": "2026-10-29",
+  "agent": "codex",
+  "status": "implemented_acceptance_passed_prelaunch",
+  "task": "YS-WORKFLOWS-20261029-01",
+  "workflows": [
+    {
+      "key": "listing-gap-report",
+      "name": "Listing review",
+      "status": "implemented_verified",
+      "public_route": "search_intake_with_launch_gate",
+      "sale_gate": "closed",
+      "missing": "Commercial launch release; no remaining runner implementation task in the documented offer scope.",
+      "inputs": "One ASIN and marketplace country.",
+      "acceptance": "Three evidenced competitor matches, dated comparisons and prioritised actions; reject missing listings rather than inventing findings.",
+      "implementation": "Live target and three category-relevant competitors; automatic Rainforest discovery; compares available text/content counts and price. Hidden keyword/conversion data is unavailable.",
+      "evidence": "qa/yousell-workflows-20261029/"
+    },
+    {
+      "key": "expansion-check",
+      "name": "Marketplace expansion check",
+      "status": "implemented_verified",
+      "public_route": "search_intake_with_launch_gate",
+      "sale_gate": "closed",
+      "missing": "Commercial launch release; no remaining runner implementation task in the documented offer scope.",
+      "inputs": "Up to 20 identifiers, source and target markets, business establishment, explicit standard-domestic UK/US fee comparison; one supplied TikTok product link per identifier for UK targets.",
+      "acceptance": "Per-product recommendations with sources, dated local fees and explicit unavailable data; never reuse UK fee/VAT rules globally.",
+      "implementation": "Amazon matches and local fees across six markets; eBay observations and UK/US category-verified fee components; TikHub US search candidates or supplied product links; supplied UK TikTok links with all variants and standard local commission examples. No unverified exact equivalence, cross-currency net profit, or complete seller payout is inferred.",
+      "evidence": "qa/yousell-workflows-20261029/"
+    },
+    {
+      "key": "route-plan",
+      "name": "Fulfilment cost comparison",
+      "status": "implemented_verified_quote_scope",
+      "public_route": "search_intake_with_launch_gate",
+      "sale_gate": "closed",
+      "missing": "Commercial launch release; no remaining runner implementation task in the documented offer scope.",
+      "inputs": "Products, dimensions, weights, origin, destination and applicable quotes.",
+      "acceptance": "Reconciled per-unit comparisons with storage, handling and shipping assumptions; only locally available fulfilment programmes.",
+      "implementation": "Secure local quote uploads; per-unit handling, shipping, storage and other costs reconciled; at least two routes per SKU. This does not acquire carrier contracts or tariffs automatically.",
+      "evidence": "qa/yousell-workflows-20261029/"
+    },
+    {
+      "key": "supplier-analysis",
+      "name": "Supplier price-list analysis",
+      "status": "implemented_verified",
+      "public_route": "search_intake_with_launch_gate",
+      "sale_gate": "closed",
+      "missing": "Commercial launch release; no remaining runner implementation task in the documented offer scope.",
+      "inputs": "Supplier spreadsheet or approved document upload, currency and target marketplace.",
+      "acceptance": "Up to 500 lines with matched/unmatched rows, buy-price provenance and required lookups; malicious files and formula injection rejected.",
+      "implementation": "Secure CSV/XLSX, preserved GTIN zeroes, local-currency costs, Amazon matches/fees, available demand/rank/restrictions and explicit unknowns. Bounded cached progress.",
+      "evidence": "qa/yousell-workflows-20261029/"
+    },
+    {
+      "key": "account-audit",
+      "name": "Account and margin audit",
+      "status": "implemented_verified",
+      "public_route": "search_intake_with_launch_gate",
+      "sale_gate": "closed",
+      "missing": "Commercial launch release; no remaining runner implementation task in the documented offer scope.",
+      "inputs": "Business, fee-preview and inventory reports for one seller account.",
+      "acceptance": "Account health, product margins and ten prioritised fixes with evidence; tenant isolation and deletion/retention handling verified.",
+      "implementation": "SKU reconciliation of actual sales, actual fees and inventory costs; optional health metrics; up to ten evidenced priorities. Included review call remains an order obligation.",
+      "evidence": "qa/yousell-workflows-20261029/"
+    },
+    {
+      "key": "wholesale-block",
+      "name": "Wholesale support: initial analysis",
+      "status": "implemented_verified",
+      "public_route": "search_intake_with_launch_gate",
+      "sale_gate": "closed",
+      "missing": "Commercial launch release; no remaining runner implementation task in the documented offer scope.",
+      "inputs": "Two supplier lists, up to 500 lines each, and the selected marketplace.",
+      "acceptance": "Initial analysis plus weekly checks for up to 20 products; distinguish the first report from ongoing service completion.",
+      "implementation": "Two supplier lists, initial report and four saved weekly checkpoints. All four deliveries and the 30-day boundary tested with fixture-only date advances. Agreed account edits remain a separate order obligation.",
+      "evidence": "qa/yousell-workflows-20261029/"
+    }
+  ],
+  "launch_ready": false,
+  "required_launch_channels": [
+    "Amazon",
+    "eBay",
+    "TikTok Shop"
+  ],
+  "required_tiktok_countries": [
+    "UK",
+    "US"
+  ],
+  "launch_decision_pending": "Require a UK TikTok product link, or verify a UK identifier-search source.",
+  "launch_release": "New package sale gates remain closed; this acceptance does not open LIVE sales.",
+  "acceptance_summary": "Eight Stripe TEST paid report types, actual browser signup/payment/download, twelve protected files with owner HTTP200/hash match and other/anonymous403, email failure/retry, four wholesale checkpoint advances and included-obligation guards. No real funds charged."
+}

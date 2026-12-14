@@ -1,0 +1,158 @@
+[
+ [
+  "0 clean rollback",
+  [
+   0,
+   "Success: rolled back 13 pages"
+  ]
+ ],
+ [
+  "  flag off + seed pre-existing SEO translation",
+  "nl_active=0 marked=[] seo_title=IT-hardware voor de zake seo_desc=none"
+ ],
+ [
+  "  seed",
+  "nl_active=0 marked=[] seo_title=PREEXISTING-TITLE seo_desc=none"
+ ],
+ [
+  "A after_insert: interrupted apply exit",
+  9
+ ],
+ [
+  "   state after interruption",
+  "nl_active=0 marked={\"draft\":1,\"publish\":1} seo_title=PREEXISTING-TITLE seo_desc=none"
+ ],
+ [
+  "   re-apply (expect refusal)",
+  "Error: incomplete page 137718 from an earlier run: run rollback first"
+ ],
+ [
+  "   rollback",
+  [
+   0,
+   "Success: rolled back 2 pages"
+  ]
+ ],
+ [
+  "   state after rollback (expect nl_active=0, marked={}, seo restored)",
+  "nl_active=0 marked=[] seo_title=PREEXISTING-TITLE seo_desc=none"
+ ],
+ [
+  "A after_link: interrupted apply exit",
+  9
+ ],
+ [
+  "   state after interruption",
+  "nl_active=0 marked={\"publish\":1,\"draft\":1} seo_title=PREEXISTING-TITLE seo_desc=none"
+ ],
+ [
+  "   re-apply (expect refusal)",
+  "Error: incomplete page 137723 from an earlier run: run rollback first"
+ ],
+ [
+  "   rollback",
+  [
+   0,
+   "Success: rolled back 2 pages"
+  ]
+ ],
+ [
+  "   state after rollback (expect nl_active=0, marked={}, seo restored)",
+  "nl_active=0 marked=[] seo_title=PREEXISTING-TITLE seo_desc=none"
+ ],
+ [
+  "A after_publish: interrupted apply exit",
+  9
+ ],
+ [
+  "   state after interruption",
+  "nl_active=0 marked={\"publish\":2} seo_title=PREEXISTING-TITLE seo_desc=none"
+ ],
+ [
+  "   re-apply (expect refusal)",
+  "skip (already has a Dutch translation): returns-policy\nSuccess: created 13 pages; nl active"
+ ],
+ [
+  "   rollback",
+  [
+   0,
+   "Success: rolled back 13 pages"
+  ]
+ ],
+ [
+  "   state after rollback (expect nl_active=0, marked={}, seo restored)",
+  "nl_active=0 marked=[] seo_title=PREEXISTING-TITLE seo_desc=none"
+ ],
+ [
+  "B verify with no pages (expect rc 1)",
+  [
+   1,
+   [
+    "VERIFY FAILED: ['all_dutch_pages_200', 'dutch_lang_attr', 'landing_has_hreflang_nl']"
+   ]
+  ]
+ ],
+ [
+  "C apply",
+  [
+   0,
+   "Success: created 13 pages; nl active"
+  ]
+ ],
+ [
+  "  state",
+  "nl_active=1 marked={\"publish\":13} seo_title=IT-hardware voor de zake seo_desc=none"
+ ],
+ [
+  "  verify (expect rc 0)",
+  [
+   0,
+   []
+  ]
+ ],
+ [
+  "D repeat apply (idempotent)",
+  [
+   0,
+   "Success: created 13 pages; nl active"
+  ]
+ ],
+ [
+  "  receipt",
+  {
+   "created": 13,
+   "language": {
+    "was_active": false,
+    "active_now": true
+   },
+   "seo_prev": {
+    "title-home-wpseo": "PREEXISTING-TITLE"
+   }
+  }
+ ],
+ [
+  "E rollback",
+  [
+   0,
+   "Success: rolled back 13 pages"
+  ]
+ ],
+ [
+  "  state (expect nl_active=0 marked={} seo_title=PREEXISTING-TITLE seo_desc=none)",
+  "nl_active=0 marked=[] seo_title=PREEXISTING-TITLE seo_desc=none"
+ ],
+ [
+  "F final apply for the staging copy",
+  [
+   0,
+   "Success: created 13 pages; nl active"
+  ]
+ ],
+ [
+  "  verify",
+  [
+   0,
+   []
+  ]
+ ]
+]

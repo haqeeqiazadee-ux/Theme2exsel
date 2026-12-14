@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "es2022",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "isolatedModules": true,
+    "resolveJsonModule": true,
+    "types": ["node"],
+    "typeRoots": ["./node_modules/@types"],
+    "baseUrl": ".",
+    "paths": {
+      "server-only": ["src/shims/server-only.ts"],
+      "@/lib/supabase": ["src/shims/supabase.ts"],
+      "@/*": ["../../src/*"],
+      "*": ["node_modules/@types/*", "node_modules/*"]
+    }
+  },
+  "include": ["src/**/*.ts", "test/**/*.ts", "eval/**/*.ts"]
+}

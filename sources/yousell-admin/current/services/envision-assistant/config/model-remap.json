@@ -1,0 +1,16 @@
+{
+  "_comment": "Build-time model remap applied by build.mjs to the bundled copy of yousell src/lib/ai/routing/decide.ts. The yousell source is never edited. Groq no longer serves 'llama-3.1-8b-instant' (spike 2026-11-14, GET /openai/v1/models). The build fails if the occurrence counts drift, so a yousell change to decide.ts forces a review of this file.",
+  "file": "src/lib/ai/routing/decide.ts",
+  "retired": "llama-3.1-8b-instant",
+  "expectedOccurrences": 7,
+  "anchored": [
+    {
+      "_comment": "LEAN_PRIMARIES.chat_response -> routeRequest('chat') = the answer node",
+      "pattern": "chat_response: \\{\\s*model: 'llama-3\\.1-8b-instant'",
+      "model": "openai/gpt-oss-120b",
+      "expectedMatches": 1
+    }
+  ],
+  "default": "openai/gpt-oss-20b",
+  "_defaultComment": "Every other occurrence (bulk_scoring -> routeRequest('scoring') = the route node, GROQ_FALLBACK, content_generation, trend/forecast/ad_copy fallbacks) goes to gpt-oss-20b."
+}

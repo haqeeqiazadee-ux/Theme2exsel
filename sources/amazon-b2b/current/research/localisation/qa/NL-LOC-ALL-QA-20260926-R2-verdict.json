@@ -1,0 +1,74 @@
+{
+  "schema": "nl-loc-all-qa-verdict-v2",
+  "date": "2026-09-26",
+  "authority": "codex-independent-final-qa-and-git-gate",
+  "reviewed_head_at_start": "005a6a17",
+  "concurrent_commit_observed": "86472e766aa09b3068ac60f22f9018a8af5d26fa",
+  "batch_verdict": "FAIL",
+  "acceptance_decision": "REJECT_BATCH_ACCEPT_QA_EVIDENCE_ONLY_NO_PUSH",
+  "round1_dispositions": {
+    "NLQA-ALL-001": "REOPENED_FAIL",
+    "NLQA-ALL-002": "CLOSED_PASS",
+    "NLQA-ALL-003": "REOPENED_FAIL",
+    "NLQA-ALL-004": "CLOSED_PASS",
+    "NLQA-ALL-005": "OPEN_FAIL",
+    "NLQA-ALL-006": "OPEN_FAIL"
+  },
+  "verification": {
+    "pytest": {"status": "PASS", "passed": 292, "warning_count": 1},
+    "destination_contract": {"status": "PASS", "schema": "1.0", "cases": 12, "offers": 19, "invariants": 13},
+    "region_shop_parity": {"status": "PASS", "sha256": "81f8d221e7d51e6ef315e845472719b48c17e6f429279a2f6db8ad590cb376d0", "bytes": 15695},
+    "registry": {"status": "PASS", "rows": 30},
+    "po_selftest": {"status": "PASS", "caught": 16, "missed": 0, "clean_control_failures": 0},
+    "prescribed_nl_replay": {"status": "FAIL", "runs": 2, "exit_code": 1, "reason": "unrecognized arguments: --register je"},
+    "supported_nl_replay": {"status": "FLAGGED", "runs": 2, "entries": 449, "translated": 436, "blank": 13, "gate_failures": 13, "po_mo_l10n_identical": true, "receipt_identical": false, "pod_calls_each": 1},
+    "packager": {"status": "PASS_MECHANICAL_FAIL_ACCEPTANCE", "runs": 2, "selftest": "293/293", "php_lint": "62/62", "dmcc": "1659/1659", "smoke": "20/20", "packs": "27/27", "repeat_stable": true},
+    "rebuilt_zip": {"status": "FAIL_CLAIMED_DIGEST", "sha256": "d0be9b158aa2526adf488e188cd685f09bd9d4c3af0ebea2d9403fbd5ca3ed77", "claimed_sha256": "8aa5170bb14ab8df5077a6fef4fd4e2693c0dde126dc7b5d28f78a344d923724", "bytes": 1323157},
+    "protected_1_0_4": {"status": "PASS", "git_status_empty": true, "zip_sha256": "99fc4cd374228276cdc5c4bac88b08a452ef02206a721bcf5d1b8ec2e4ac9f4e", "receipt_sha256": "422136c7134e793e67c9f71a57d3cd64199c48d9cc1c01e1667aff0f60684814"},
+    "php_lint_concurrent_commit": {"status": "PASS", "passed": 17, "failed": 0},
+    "production_scrub_harness": {"status": "PASS", "passed": 24, "total": 24},
+    "price_harness": {"status": "PASS", "passed": 279, "total": 279},
+    "locale_harness": {"status": "PASS", "passed": 47, "total": 47},
+    "new_adversarial_production_probes": {"status": "FAIL", "claims": 45, "duplicates": 0, "paths_per_claim": 2, "assertions_passed": 86, "assertions_total": 90, "prohibited_removed": 29, "prohibited_total": 30, "legitimate_retained": 14, "legitimate_total": 15},
+    "prompt_contracts": {"status": "PASS", "passed": 5, "total": 5, "score_each": "111/111"},
+    "security": {"status": "PASS_ADDED_BYTES", "new_secret_pattern_hits": 0, "ollama_sensitive_keys": 0, "historical_ledger_token_shape_outside_added_lines": 1}
+  },
+  "areas": {
+    "strategy": {"syntax": "PASS", "semantic": "PASS", "logic": "PASS", "security": "PASS", "business_relevance": "PASS", "decision": "ACCEPT_ISOLATED_DOCUMENTATION"},
+    "region_runtime_destination_contract": {"syntax": "PASS", "semantic": "PASS", "logic": "PASS", "security": "PASS", "business_relevance": "PASS", "decision": "ACCEPT_AS_IS"},
+    "amazon_storefront_allowlist": {"syntax": "PASS", "semantic": "PASS", "logic": "PASS", "security": "PASS", "business_relevance": "PASS", "decision": "ACCEPT_AS_IS"},
+    "theme_source": {"syntax": "PASS", "semantic": "FAIL", "logic": "FAIL", "security": "PASS", "business_relevance": "FAIL", "decision": "REJECT"},
+    "theme_artifacts": {"syntax": "PASS_INTERNAL", "semantic": "FAIL", "logic": "FAIL", "security": "PASS", "business_relevance": "FAIL", "decision": "REJECT"},
+    "localisation_pipeline": {"syntax": "PASS", "semantic": "FAIL", "logic": "FAIL", "security": "PASS", "business_relevance": "CONDITIONAL", "decision": "REJECT_CURRENT_REPLAY_CONTRACT"},
+    "pack_outputs": {"syntax": "PASS", "semantic": "PASS", "logic": "PASS", "security": "PASS", "business_relevance": "CONDITIONAL", "decision": "REVIEW_EVIDENCE_ONLY_NOT_LAUNCH"},
+    "content_drafts": {"syntax": "PASS", "semantic": "FAIL", "logic": "PASS", "security": "PASS", "business_relevance": "CONDITIONAL", "decision": "DRAFTS_ONLY_RECEIPT_REPAIR_REQUIRED"},
+    "counsel_packet": {"syntax": "PASS", "semantic": "PASS", "logic": "PASS", "security": "PASS", "business_relevance": "CONDITIONAL", "decision": "FOUNDER_POSITIONS_ONLY"},
+    "polylang_spike_importer": {"syntax": "PASS", "semantic": "PASS", "logic": "PASS_WITH_LIMIT", "security": "PASS", "business_relevance": "CONDITIONAL", "decision": "SPIKE_EVIDENCE_ONLY"},
+    "product_data_boundary": {"syntax": "NA", "semantic": "PASS", "logic": "PASS", "security": "PASS", "business_relevance": "PASS", "decision": "PASS"},
+    "runpod_lane": {"syntax": "PASS", "semantic": "FAIL", "logic": "FAIL", "security": "PASS", "business_relevance": "DEFERRED", "decision": "TERMINATED_CONFIG_ACCEPTED_REPLAY_REJECTED"},
+    "control_room": {"syntax": "PASS", "semantic": "FAIL", "logic": "FAIL", "security": "PASS", "business_relevance": "FAIL", "decision": "REJECT"}
+  },
+  "issues": [
+    {"id": "NLQA-ALL-001", "severity": "CRITICAL", "status": "OPEN", "evidence": "Fresh production-path probes pass 86/90 assertions: Polish Najtańsza claim survives plain and HTML; ordinary German besteht sentence is removed in both.", "required_fix": "Correct Polish morphology and German word boundaries; add all 45 probes and require 90/90."},
+    {"id": "NLQA-ALL-003", "severity": "HIGH", "status": "OPEN", "evidence": "Stable required rebuild is d0be9b15.../1323157 bytes, while handovers, reports and ledger claim 8aa5170b....", "required_fix": "Make replay deterministic/offline, rebuild twice and align all digest evidence."},
+    {"id": "NLQA-ALL-005", "severity": "MEDIUM", "status": "OPEN", "evidence": "Prescribed --register je command fails twice and remains in handover generator.", "required_fix": "Remove the stale flag or implement and test it."},
+    {"id": "NLQA-ALL-006", "severity": "MEDIUM", "status": "OPEN", "evidence": "Content receipt claims clean drafts while recording six needs_review items.", "required_fix": "Correct the receipt wording while preserving review gates."},
+    {"id": "NLQA-ALL-007", "severity": "HIGH", "status": "OPEN", "evidence": "Concurrent commit 86472e76 landed forbidden staging result volumes, logs/cache databases and QA-generated bytes before acceptance completed.", "required_fix": "Do not accept or push the commit; prepare an allowed-path-only commit after defects close; obtain founder direction for history cleanup."},
+    {"id": "NLQA-ALL-008", "severity": "MEDIUM", "status": "OPEN", "evidence": "Supported replay contacts a terminated pod, appends error logs and writes a timing-dependent receipt.", "required_fix": "Add an offline replay mode and separate volatile telemetry from deterministic receipts."}
+  ],
+  "git": {
+    "accepted_new_paths": [
+      "research/localisation/qa/NL-LOC-ALL-QA-20260926-R2-verdict.md",
+      "research/localisation/qa/NL-LOC-ALL-QA-20260926-R2-verdict.json",
+      ".control-room/ledger.jsonl"
+    ],
+    "product_acceptance_commit": null,
+    "qa_evidence_commit": "SELF",
+    "concurrent_commit_accepted": false,
+    "concurrent_commit": "86472e766aa09b3068ac60f22f9018a8af5d26fa",
+    "pushed": false,
+    "protected_dist_1_0_4_touched": false,
+    "forbidden_paths_in_qa_evidence_commit": false,
+    "required_trailer": "Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>"
+  }
+}

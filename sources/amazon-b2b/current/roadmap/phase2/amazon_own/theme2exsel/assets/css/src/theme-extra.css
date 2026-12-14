@@ -1,0 +1,536 @@
+/* ============================================================================
+   theme2exsel - theme glue. What a WordPress theme needs that the certified static
+   pages never had to style: page and post content, core block alignments, core
+   pagination, screen-reader text, the admin bar offset, and the WooCommerce
+   add-to-basket form in the buy box when prices are switched on.
+   Compiled last into assets/css/theme.css by package_theme.py.
+   ========================================================================== */
+
+/* ---- screen-reader text (WordPress core class) ---- */
+.screen-reader-text{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.screen-reader-text:focus{position:static!important;width:auto;height:auto;clip:auto;background:var(--surface);color:var(--ink);padding:8px 12px}
+
+/* ---- the scroller hides the pager and the Load more button with [hidden]; their display
+   rules would otherwise win over the attribute ---- */
+.pager[hidden],.scroll__more[hidden],.scroll__sentinel[hidden]{display:none}
+
+/* ---- admin bar: keep the desktop sticky header below it ---- */
+@media (min-width:1100px){body.admin-bar .hd{top:32px}}
+
+/* ---- pages and posts ---- */
+.page-main{padding-bottom:var(--s-7)}
+.entry{max-width:78ch}
+.entry-content{font-size:var(--fs-2);line-height:1.65;color:var(--ink-2)}
+.entry-content>*+*{margin-top:var(--s-4)}
+.entry-content h2,.entry-content h3{font-family:var(--display);color:var(--ink);letter-spacing:-.01em;line-height:1.25}
+.entry-content a{color:var(--link);text-decoration:underline}
+.entry-content img,.entry-content video,.entry-content iframe{max-width:100%;height:auto}
+.entry-content,.row__body{overflow-wrap:anywhere}
+.hd__custom-image{display:block;width:100%;max-height:180px;object-fit:cover}
+.ft__widgets{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:var(--s-5);padding-bottom:var(--s-5);color:var(--on-belt-2)}
+.ft__widget-title{color:var(--on-belt);font-family:var(--display);font-size:var(--fs-2);margin-bottom:var(--s-2)}
+.ft__widgets a{color:inherit;text-decoration:underline}
+.entry-content table{border-collapse:collapse;width:100%}
+.entry-content th,.entry-content td{border-bottom:1px solid var(--line);padding:8px 12px 8px 0;text-align:left}
+.entry-content .alignwide{width:min(1200px,calc(100vw - 32px));max-width:none;margin-left:50%;transform:translateX(-50%)}
+.entry-content .alignfull{width:100vw;max-width:none;margin-left:calc(50% - 50vw)}
+.alignleft{float:left;margin:0 var(--s-4) var(--s-3) 0}
+.alignright{float:right;margin:0 0 var(--s-3) var(--s-4)}
+.aligncenter{display:block;margin-left:auto;margin-right:auto}
+.wp-caption-text,.wp-element-caption{font-size:var(--fs-0);color:var(--muted-aa)}
+.gallery-caption{font-size:var(--fs-0);line-height:1.45;color:var(--muted-aa)}
+.bypostauthor>.comment-body{border-left:4px solid var(--belt-teal)}
+.hd__logo .t2x-custom-logo,.ft__logo .t2x-custom-logo{display:block;width:auto;max-width:220px;max-height:42px;height:auto;object-fit:contain}
+.ab--content{display:block;margin-bottom:var(--s-5)}
+.cat__desc{max-width:70ch;font-size:var(--fs-1);line-height:1.6;color:var(--ink-2);margin:0 0 var(--s-4)}
+.cat__desc p{margin:0 0 var(--s-2)}
+
+/* ---- post rows (blog, mixed search results) use the list-row rhythm without the side column ---- */
+.row.row--post{grid-template-columns:minmax(0,1fr)}
+.row__post-image{display:block;max-width:100%;margin-bottom:var(--s-3)}
+.row__post-image img{display:block;max-width:100%;height:auto;border-radius:var(--r-s)}
+.post-tags{display:flex;flex-wrap:wrap;gap:var(--s-2);margin-top:var(--s-4)}
+.post-tags a{color:var(--link);text-decoration:underline}
+.is-sticky .row__ttl::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--cta);margin-right:8px;vertical-align:middle}
+
+/* ---- core post/page comments ---- */
+.comments-area{max-width:78ch;margin-top:var(--s-5);padding-top:var(--s-5);border-top:1px solid var(--line);overflow-wrap:anywhere}
+.comments-title,.comment-reply-title{font:800 var(--fs-3)/1.3 var(--display);color:var(--ink)}
+.comment-list,.comment-list .children{list-style:none;margin:0;padding:0}
+.comment-list .children{margin-left:var(--s-4)}
+.comment-body{margin:var(--s-3) 0;padding:var(--s-3);background:var(--surface);border:1px solid var(--line);border-radius:var(--r-s)}
+.comment-author{display:flex;align-items:center;gap:var(--s-2);font-weight:700}
+.comment-author .avatar{width:48px;height:48px;border-radius:50%}
+.comment-metadata,.comment-awaiting-moderation{font-size:var(--fs-0);color:var(--muted-aa)}
+.comment-content{line-height:1.6;color:var(--ink-2)}
+.comment-content img{max-width:100%;height:auto}
+.comment-reply-link,.comment-navigation a{color:var(--link);text-decoration:underline}
+.comment-form label{display:block;margin:var(--s-3) 0 var(--s-1);font-weight:700}
+.comment-form input:not([type=checkbox]):not([type=submit]),.comment-form textarea{display:block;width:100%;max-width:100%;padding:var(--s-2);border:1px solid var(--line-strong);border-radius:var(--r-s);font:inherit}
+.comment-form .submit{width:auto;min-height:var(--tap);padding:0 var(--s-4);background:var(--cta);color:var(--cta-ink);border:0;border-radius:var(--r-pill);font-weight:800;cursor:pointer}
+.comment-form .submit:focus-visible,.comment-reply-link:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+
+/* ---- core pagination (the_posts_pagination) in the pager's pills ---- */
+.pager .nav-links{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.pager .page-numbers{display:inline-flex;min-width:var(--tap);min-height:var(--tap);align-items:center;justify-content:center;padding:0 12px;border:1px solid var(--line);border-radius:var(--r-pill);color:var(--ink-2)}
+.pager .page-numbers.current{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+/* ---- buy box with prices on: WooCommerce's add-to-basket form ---- */
+.bb__cart form.cart{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:var(--s-3) 0}
+.bb__cart .quantity .qty,.bb__cart input.qty{width:80px;min-height:var(--tap);border:1.5px solid var(--line-strong);border-radius:var(--r-s);padding:0 10px;font:inherit}
+.bb__cart .single_add_to_cart_button{flex:1 1 auto;min-height:var(--tap);border:0;border-radius:var(--r-pill);background:var(--cta);color:var(--cta-ink);font:700 var(--fs-2)/1 var(--body);cursor:pointer}
+.bb__cart .single_add_to_cart_button:hover{background:var(--cta-h)}
+.bb__price .woocommerce-price-suffix{font-size:var(--fs-0);font-weight:400;color:var(--muted)}
+.row__cart{margin-top:var(--s-2)}
+
+/* ---- price presentation per destination (inc/price-presentation.php, NL-LOC G1) ---- */
+.t2x-price{display:inline}
+div.t2x-price{display:flex;flex-direction:column;gap:2px}
+.t2x-price__main{font-variant-numeric:tabular-nums;white-space:nowrap}
+.t2x-price__line{font-size:var(--fs-1);font-weight:400;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.t2x-price__line--gross{color:var(--ink)}
+.t2x-price__line--reverse_charge,.t2x-price__line--tax_note{font-size:var(--fs-0);color:var(--muted)}
+.t2x-price .woocommerce-price-suffix,.row__price .woocommerce-price-suffix{font-size:var(--fs-0);font-weight:400;color:var(--muted)}
+
+/* ---- the search form outside the belt (404, empty archives) ---- */
+.help .hd__search{max-width:520px}
+
+/* ---- 44px targets (1.0.1, T2X-009): every non-inline control - header and department links,
+   refinement rows, facet labels, the sort select, footer and legal links, account buttons, the
+   hero slide dots - is at least var(--tap) in both dimensions. Inline text links (clause cites,
+   "See more", links inside running text) keep their size. ---- */
+.hd__nav-inner a,.subnav a,.tree a,.tree span,.facet label,.strip__sort select,
+.ft__cols a,.ft__btn,.ft__legal a,.ft__stock-list a,
+.ff-woo--account .woocommerce-orders-table .button,.hx__dot{min-height:var(--tap);min-width:var(--tap)}
+/* ---- Product page v2, Media-360 sections, click-to-load video, sign-in strip (2026-11-07..11): restored. The 2.0.0 recompile
+   dropped them from theme.css; they were never in this source file. Envision's own 'no quote list' rule is NOT here
+   (it belongs to that one store: mu-plugin envision-com-css.php). Kept ahead of the product page polish below, as on the live site. ---- */
+/* Media-360 sections and staff panel (2026-11-07) */
+:where(.single-product) .m360t table{width:100%;min-width:0;border-collapse:collapse}
+:where(.single-product) .m360t caption{text-align:left;font:600 var(--fs-0)/1.4 var(--body);color:var(--muted);padding:0 0 6px}
+:where(.single-product) .m360t th,:where(.single-product) .m360t td{padding:8px 12px;border-bottom:1px solid var(--div);font-size:var(--fs-1);vertical-align:top;text-align:left;overflow-wrap:anywhere}
+:where(.single-product) .m360t thead th{background:transparent;color:var(--muted);font:600 var(--fs-0)/1.3 var(--body);border-bottom:1px solid var(--line-strong)}
+:where(.single-product) .m360t tbody th{width:30%;background:var(--surface-2);color:var(--ink-2);font-weight:600}
+:where(.single-product) .m360t td{color:var(--ink);font-feature-settings:var(--num)}
+:where(.single-product) .m360t a{text-decoration:underline}
+:where(.single-product) .m360t__src{width:18%;color:var(--muted);font-size:var(--fs-0)}
+.m360seller{margin-top:var(--s-4)}
+.m360seller p{font-size:var(--fs-1);line-height:1.6;color:var(--ink-2);margin:0}
+.m360seller a,.m360trust a{text-decoration:underline}
+.m360seller__links{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0 0;padding:0;list-style:none}
+.m360seller__links a{display:inline-flex;align-items:center;min-height:var(--tap)}
+.m360trust{margin:0;padding-left:1.2em;font-size:var(--fs-1);line-height:1.6;color:var(--ink-2);max-width:78ch}
+.m360trust li{margin:4px 0}
+.m360staff{margin:var(--s-6) 0 0;padding:var(--s-4);border:2px dashed var(--line-strong);border-radius:8px;background:var(--surface-2)}
+.m360staff h2{font:800 var(--fs-3)/1.3 var(--display);margin:0 0 6px}
+.m360staff__lead{font-size:var(--fs-1);color:var(--ink-2);margin:0 0 var(--s-3)}
+.m360staff details{border-top:1px solid var(--div)}
+.m360staff summary{cursor:pointer;padding:10px 0;font-weight:600;min-height:var(--tap);display:flex;align-items:center}
+.m360staff table{width:100%;border-collapse:collapse;font-size:var(--fs-0)}
+.m360staff th,.m360staff td{padding:6px 8px;border-bottom:1px solid var(--div);text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.m360staff tbody th{width:28%;font-weight:600}
+.m360staff tbody th small{display:block;color:var(--muted);font-weight:400}
+.m360staff tr.is-n td:nth-child(2){color:var(--muted);font-style:italic}
+@media (max-width:767px){:where(.single-product) .m360t tbody th{width:auto}:where(.single-product) .m360t__src{width:auto}}
+:where(.single-product) .m360t thead th{overflow-wrap:normal;word-break:normal}
+
+/* Product page layout and price bar (2026-11-08, founder: approved structure, smooth scroll, no external links).
+   Desktop follows the approved structure: gallery | at a glance | buy box across the top, then every section at full
+   width. The buy box no longer scrolls inside itself (its own scrollbar captured the wheel, so the page stalled);
+   the price bar takes over once the buy box is out of view. */
+@media (min-width:1100px){
+  :where(.single-product) .pdp{grid-template-rows:auto 1fr auto;
+       grid-template-areas:"head head bb" "gal mid bb" "below below below"}
+  :where(.single-product) .bb{position:static;max-height:none;overflow:visible;overscroll-behavior:auto}
+  body.single-product .sticky{display:flex;position:fixed;left:0;right:0;bottom:0;top:auto;z-index:60;
+       padding:10px max(var(--s-5),calc((100vw - var(--maxw)) / 2 + var(--s-5)));
+       transform:translateY(110%);transition:transform .2s var(--ease);visibility:hidden}
+  body.single-product .sticky.is-on{transform:none;visibility:visible}
+}
+@media (min-width:768px) and (max-width:1099px){
+  :where(.single-product) .bb{position:static;max-height:none;overflow:visible}
+}
+.sticky__price{flex:0 0 auto;font:700 var(--fs-2)/1.2 var(--body);color:var(--ink);white-space:nowrap}
+@media (max-width:560px){.sticky b{display:none}.sticky__price{flex:1 1 auto}}
+/* full-width sections: no reading-width caps below the top row */
+:where(.single-product) .pdp__below :is(#desc-body p,.faq dd,.sec__note,.m360trust,.sec__h){max-width:none}
+/* the buy box shows the first three trade terms; all nine are in Warranty, returns and support and Buying from us */
+:where(.single-product) .bb__terms>div:nth-child(n+4){display:none}
+/* former external links: plain text */
+.extl{color:inherit}
+/* click-to-load YouTube (founder 2026-11-08) */
+.ytf{position:relative;display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--line);padding:0;margin:0;cursor:pointer;background:#000;border-radius:var(--r);overflow:hidden}
+.ytf img{width:100%;height:100%;object-fit:cover;display:block}
+.ytf__play{position:absolute;left:50%;top:50%;width:72px;height:50px;margin:-25px 0 0 -36px;border-radius:12px;background:rgba(15,23,42,.86);transition:background .15s}
+.ytf__play::after{content:"";position:absolute;left:29px;top:15px;border-style:solid;border-width:10px 0 10px 17px;border-color:transparent transparent transparent #fff}
+.ytf:hover .ytf__play,.ytf:focus-visible .ytf__play{background:var(--cta)}
+.ytf__frame{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:var(--r);background:#000}
+:where(.single-product) #videos .video{max-width:960px}
+@media screen{:where(.single-product) .bb .bb__signup,:where(.single-product) .bb .bb__signin{display:flex;width:100%;justify-content:center;margin-top:var(--s-2)}}
+
+/* Product page structure v2 (2026-11-08, founder: approved Media-360 data on a marketplace layout).
+   Phones: title, gallery, price, versions, buy box, key facts, about. Tablets: gallery | details, buy box under details.
+   Desktop: gallery (stays in view) | details | buy box, then the rest at full width. */
+.single-product .pdp--v2{grid-template-columns:minmax(0,1fr);grid-template-areas:none;grid-template-rows:none;gap:var(--s-4)}
+.single-product .pdp--v2 :is(.pdp__head,.pdp__gal,.pdp__mid,.pdp__bb,.pdp__below){grid-area:auto;min-width:0}
+.single-product .pdp--v2 .pdp__mid{display:contents}
+.single-product .pdp--v2 .pdp__head{order:1}.single-product .pdp--v2 .pdp__gal{order:2}.single-product .pdp--v2 .v2mid__price{order:3}
+.single-product .pdp--v2 .v2var{order:4}.single-product .pdp--v2 .pdp__bb{order:5}.single-product .pdp--v2 .v2facts{order:6}
+.single-product .pdp--v2 .about{order:7}.single-product .pdp--v2 .pdp__below{order:8}
+@media (min-width:768px){
+  .single-product .pdp--v2{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"gal mid" "gal bb" "below below";gap:var(--s-5)}
+  .single-product .pdp--v2 .pdp__gal{grid-area:gal;align-self:start}.single-product .pdp--v2 .pdp__mid{grid-area:mid;display:block}
+  .single-product .pdp--v2 .pdp__bb{grid-area:bb;align-self:start}.single-product .pdp--v2 .pdp__below{grid-area:below}
+}
+@media (min-width:1100px){
+  .single-product .pdp--v2{grid-template-columns:minmax(0,5fr) minmax(0,4fr) 320px;grid-template-areas:"gal mid bb" "below below below"}
+  .single-product .pdp--v2 .pdp__gal{position:static}
+}
+/* gallery: one column of thumbnails, a large stage, video thumbnails underneath; dots and swipe on phones */
+@media (min-width:768px){
+  .single-product .pdp--v2 .gal{grid-template-columns:68px minmax(0,1fr)}
+  .single-product .pdp--v2 .gal__thumbs{grid-template-columns:62px;grid-auto-rows:62px}
+  .single-product .pdp--v2 .gal__thumb{width:62px;height:62px}
+  .single-product .pdp--v2 .gal__dots{display:none}
+  .single-product .pdp--v2 .gal__vids{padding-left:80px}
+}
+.single-product .pdp--v2 .gal__vids{display:flex;flex-wrap:wrap;gap:var(--s-2);margin-top:var(--s-3)}
+.single-product .pdp--v2 .gal__vid{position:relative;display:block;width:96px;aspect-ratio:16/9;border:1px solid var(--line);border-radius:var(--r-s);overflow:hidden;background:#000}
+.single-product .pdp--v2 .gal__vid img{width:100%;height:100%;object-fit:cover;display:block;opacity:.9}
+.single-product .pdp--v2 .gal__vidplay{position:absolute;left:50%;top:50%;width:26px;height:18px;margin:-9px 0 0 -13px;border-radius:5px;background:rgba(15,23,42,.86)}
+.single-product .pdp--v2 .gal__vidplay::after{content:"";position:absolute;left:10px;top:5px;border-style:solid;border-width:4px 0 4px 7px;border-color:transparent transparent transparent #fff}
+.single-product .pdp--v2 .gal__dots{display:flex;justify-content:center;gap:8px;margin-top:var(--s-2)}
+.single-product .pdp--v2 .gal__dots button{width:9px;height:9px;min-height:0;padding:0;border-radius:50%;border:0;background:var(--line)}
+.single-product .pdp--v2 .gal__dots button.is-on{background:var(--ink)}
+@media (max-width:767px){.single-product .pdp--v2 .gal{grid-template-columns:minmax(0,1fr)}.single-product .pdp--v2 .gal__thumbs{display:none}}
+/* middle column */
+.single-product .pdp--v2 .byline{margin:0 0 var(--s-1);font-size:var(--fs-1)}
+.single-product .pdp--v2 .codes{margin-top:var(--s-1)}
+.single-product .pdp--v2 .v2price{font:800 var(--fs-5,1.6rem)/1.2 var(--display);color:var(--ink);margin:var(--s-3) 0;padding:var(--s-3) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.single-product .pdp--v2 .v2price--guest{font:700 var(--fs-3)/1.3 var(--body)}
+.single-product .pdp--v2 .v2var{margin:var(--s-3) 0}
+.single-product .pdp--v2 .v2var__h{font-weight:700;margin:0 0 var(--s-2)}
+.single-product .pdp--v2 .v2var__row{display:flex;flex-wrap:wrap;gap:var(--s-2)}
+.single-product .pdp--v2 .v2chip{display:inline-flex;align-items:center;min-height:40px;padding:6px 12px;border:1px solid var(--line);border-radius:var(--r-s);font-size:var(--fs-1);color:var(--ink);text-decoration:none;background:var(--bg,#fff)}
+.single-product .pdp--v2 a.v2chip:hover{border-color:var(--link)}
+.single-product .pdp--v2 .v2chip--on{border:2px solid var(--link);font-weight:700}
+.single-product .pdp--v2 .v2chip--off{color:var(--muted);border-style:dashed}
+.single-product .pdp--v2 .v2var__note{font-size:var(--fs-0);color:var(--muted);margin:var(--s-2) 0 0}
+.single-product .pdp--v2 .v2facts{margin:var(--s-3) 0}
+.single-product .pdp--v2 .v2facts__h,.single-product .pdp--v2 .about h2{font:800 var(--fs-2)/1.3 var(--display);margin:0 0 var(--s-2)}
+.single-product .pdp--v2 .v2facts table,.single-product .pdp--v2 .bb__rows{width:100%;border-collapse:collapse;font-size:var(--fs-1)}
+.single-product .pdp--v2 .v2facts th,.single-product .pdp--v2 .v2facts td{padding:6px 4px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.single-product .pdp--v2 .v2facts th{width:42%;font-weight:700}
+.single-product .pdp--v2 .about{margin:var(--s-4) 0 0}
+.single-product .pdp--v2 .about__more{margin:var(--s-2) 0 0;font-size:var(--fs-1)}
+/* buy box rows */
+.single-product .pdp--v2 .bb__rows{margin-top:var(--s-3)}
+.single-product .pdp--v2 .bb__rows th,.single-product .pdp--v2 .bb__rows td{padding:5px 2px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;font-size:var(--fs-0)}
+.single-product .pdp--v2 .bb__rows th{width:38%;color:var(--muted);font-weight:600}
+/* product rows */
+.single-product .v2row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(150px,190px);gap:var(--s-4);overflow-x:auto;scroll-snap-type:x proximity;padding:2px 2px var(--s-3);scrollbar-width:thin}
+.single-product .v2card{scroll-snap-align:start;display:flex;flex-direction:column;gap:var(--s-2);color:var(--ink);text-decoration:none;font-size:var(--fs-1);line-height:1.35}
+.single-product .v2card img,.single-product .v2card__ph{width:100%;aspect-ratio:1;object-fit:contain;background:var(--img-bg);border:1px solid var(--line);border-radius:var(--r-s);padding:6px}
+.single-product .v2card:hover span{color:var(--link);text-decoration:underline}
+.single-product .v2card span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+/* specifications: two tables */
+.single-product .v2spec{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--s-5)}
+@media (min-width:900px){.single-product .v2spec{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.single-product .v2spec__h{font:800 var(--fs-2)/1.3 var(--display);margin:0 0 var(--s-2)}
+.single-product .v2spec__t{width:100%;border-collapse:collapse;font-size:var(--fs-1)}
+.single-product .v2spec__t th,.single-product .v2spec__t td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.single-product .v2spec__t th{width:45%;background:var(--wash);font-weight:600}
+.single-product .v2spec__grp th{background:none;width:auto;font:800 var(--fs-0)/1.3 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding-top:var(--s-4)}
+/* smaller sections as lines that open in place */
+.single-product .v2lines{border-top:1px solid var(--line);margin:var(--s-5) 0}
+.single-product .v2line{border-bottom:1px solid var(--line)}
+.single-product .v2line>summary{display:flex;align-items:center;gap:var(--s-4);padding:var(--s-3) var(--s-1);cursor:pointer;list-style:none;min-height:var(--tap)}
+.single-product .v2line>summary::-webkit-details-marker{display:none}
+.single-product .v2line__t{font:700 var(--fs-2)/1.3 var(--display)}
+.single-product .v2line__s{margin-left:auto;color:var(--muted);font-size:var(--fs-1);text-align:right}
+.single-product .v2line>summary::after{content:"+";font:700 1.2rem/1 var(--body);color:var(--link);margin-left:var(--s-2)}
+.single-product .v2line[open]>summary::after{content:"−"}
+.single-product .v2line__b{padding:0 var(--s-1) var(--s-4)}
+/* from the manufacturer */
+.single-product .v2ban{margin:0 0 var(--s-4)}
+.single-product .v2ban img{width:100%;max-height:440px;object-fit:cover;border-radius:var(--r);display:block}
+.single-product .v2tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:var(--s-4)}
+.single-product .v2tile{background:var(--wash);border-radius:var(--r);padding:var(--s-3);min-width:0}
+.single-product .v2tile__img{aspect-ratio:4/3;background:var(--img-bg);border-radius:var(--r-s);overflow:hidden;margin-bottom:var(--s-3);display:grid;place-items:center}
+.single-product .v2tile__img img{width:100%;height:100%;object-fit:contain;padding:var(--s-2)}
+.single-product .v2tile h3{font:800 var(--fs-2)/1.3 var(--display);margin:0 0 var(--s-1)}
+.single-product .v2tile p{margin:0;font-size:var(--fs-1);color:var(--ink-2)}
+/* videos: one player and a list */
+.single-product .v2vid--list{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--s-4)}
+@media (min-width:900px){.single-product .v2vid--list{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}}
+.single-product .v2vid__list{list-style:none;margin:0;padding:0;display:grid;gap:var(--s-2);align-content:start}
+.single-product .v2vid__item{display:grid;grid-template-columns:120px minmax(0,1fr);gap:var(--s-3);align-items:center;width:100%;text-align:left;background:none;border:1px solid var(--line);border-radius:var(--r-s);padding:6px;cursor:pointer;font-size:var(--fs-1);color:var(--ink)}
+.single-product .v2vid__item img,.single-product .v2vid__ph{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:#000}
+.single-product .v2vid__item.is-on{border:2px solid var(--link)}
+.single-product .v2vid .video{max-width:none}
+/* how we rank and buying from us | questions */
+.single-product .v2two{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--s-6);align-items:start}
+@media (min-width:900px){.single-product .v2two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.single-product .v2trade{margin-top:var(--s-5)}
+/* guests: sign-in strip */
+.single-product .v2sign{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s-3);background:var(--wash);border-radius:var(--r);padding:var(--s-4) var(--s-5);margin:var(--s-6) 0}
+.single-product .v2sign p{margin:0 auto 0 0;font:700 var(--fs-2)/1.3 var(--display)}
+.single-product #jump{margin:var(--s-5) 0 0}
+
+/* v2 fixes: gallery dots on phones only; guests see the sign-in prompt once on phones (in the buy box); strip buttons size to text */
+.single-product .pdp--v2 .gal__dots{display:none}
+@media (max-width:767px){.single-product .pdp--v2 .gal__dots{display:flex}.single-product .pdp--v2 .v2price--guest{display:none}}
+.single-product .v2sign .btn{width:auto;flex:0 0 auto;margin:0}
+
+.single-product .linkbtn{background:none;border:0;padding:0;color:var(--link);text-decoration:underline;cursor:pointer;font:inherit}
+
+/* v2 acceptance fixes (Codex QA 2026-11-08): on phones the price or sign-in line stays third in the order and the buy box
+   no longer repeats it; table captions that repeat their section heading are kept for screen readers only. */
+@media (max-width:767px){.single-product .pdp--v2 .v2price--guest{display:block}.single-product .pdp--v2 .pdp__bb .bb__price{display:none}}
+.single-product :is(#accessories,.v2line__b) caption{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* product page, 2026-11-11: sign-in strip buttons had no side padding (text ran to the pill edge on phones);
+   "Copy reference" is a compact button beside the reference instead of a second full-size pill */
+.single-product .v2sign .btn{padding:0 var(--s-5);white-space:nowrap}
+.single-product .qa__ask .qa__copy{display:inline-flex;width:auto;min-height:32px;padding:0 12px;margin:4px 0 0 6px;font-size:var(--fs-1);vertical-align:middle}
+.single-product .qa__ref{overflow-wrap:anywhere}
+
+/* min-width above replaces min-width:auto, which let the flex row shrink these to the tap size so their text overlapped */
+.subnav a,.subnav__lbl{flex:none}
+
+/* ---- product documents on another host: plain links, never embedded (T2X-005) ---- */
+.docs__ext{list-style:none;margin:var(--s-2) 0 0;padding:0;font-size:var(--fs-1)}
+.docs__ext li{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;min-height:var(--tap);border-bottom:1px solid var(--div)}
+.docs__ext a{display:inline-flex;align-items:center;min-height:var(--tap);font-weight:700;color:var(--link);text-decoration:underline}
+.docs__ext span,.doc__ext{color:var(--muted-aa);font-size:var(--fs-0)}
+
+/* ---- the admin-only note on a product whose title fails the content gate (T2X-004) ---- */
+.t2x-admin-note{margin:var(--s-2) 0;padding:var(--s-2) var(--s-3);border-left:4px solid var(--cta);background:var(--tint);font-size:var(--fs-1);color:var(--ink)}
+
+/* ---- basket / checkout / account closed until cart prices display including VAT (T2X-011) ---- */
+.cx-locked{margin:0 0 var(--s-6);padding:var(--s-4);border:1px solid var(--line);border-left:4px solid var(--cta);border-radius:var(--r-s);background:var(--tint);font-size:var(--fs-2);color:var(--ink)}
+
+/* The payment rail uses the same buy-box hierarchy and controls as the theme. */
+.ff-woo--checkout .t2x-pay-intro{display:flex;align-items:center;justify-content:space-between;gap:var(--s-3);padding:0 0 var(--s-3);border-bottom:1px solid var(--line);margin:0 0 var(--s-3)}
+.ff-woo--checkout .t2x-pay-intro__title{font:800 var(--fs-3)/1.25 var(--display);letter-spacing:-.01em;color:var(--ink);margin:0}
+.ff-woo--checkout .t2x-pay-intro__currency{font:800 var(--fs-0)/1 var(--body);letter-spacing:.05em;color:var(--ink-2);background:var(--tint);border:1px solid var(--line);border-radius:var(--r-pill);padding:8px 10px;white-space:nowrap}
+.ff-woo--checkout #payment ul.payment_methods li{min-width:0;background:var(--surface);transition:border-color .15s ease,background-color .15s ease}
+.ff-woo--checkout #payment ul.payment_methods li:hover{border-color:var(--link)}
+.ff-woo--checkout #payment ul.payment_methods li:focus-within{outline:3px solid var(--link);outline-offset:2px}
+.ff-woo--checkout #payment ul.payment_methods li label{display:inline;cursor:pointer;font:700 var(--fs-2)/1.35 var(--body);color:var(--ink)}
+.ff-woo--checkout #payment ul.payment_methods li img{max-height:28px;width:auto;vertical-align:middle}
+.ff-woo--checkout #payment .payment_box{background:var(--surface-2);border:1px solid var(--line);color:var(--ink-2);line-height:1.5;overflow-wrap:anywhere}
+.ff-woo--checkout #payment .payment_box p:last-child{margin-bottom:0}
+.ff-woo--checkout #payment .payment_box iframe{max-width:100%}
+.ff-woo--checkout #payment .place-order{border-top:1px solid var(--line);margin-top:var(--s-4)}
+.ff-woo--checkout #payment .place-order .woocommerce-terms-and-conditions-wrapper{line-height:1.5}
+.ff-woo--checkout #payment .place-order a{color:var(--link);text-decoration:underline;text-underline-offset:2px}
+@media(max-width:680px){.ff-woo--checkout #payment ul.payment_methods li{padding:var(--s-3)}.ff-woo--checkout .t2x-pay-intro{align-items:baseline}}
+
+/* ---- the product Q&A is an automated helper: its disclosure line (T2X-016) ---- */
+.qa__disc{margin:0 0 var(--s-2);font-size:var(--fs-1);color:var(--ink-2)}
+.qa__disc a{color:var(--link);text-decoration:underline}
+
+/* ---- the contact-page hand-off: the product reference as copyable text (T2X-017) ---- */
+.qa__ref{padding:2px 6px;border:1px solid var(--line);border-radius:var(--r-s);background:var(--tint);font-size:var(--fs-1);user-select:all}
+.qa__copy{margin-left:var(--s-2)}
+.qa__copied{font-size:var(--fs-0);color:var(--ink-2)}
+
+/* Country homepages present the translated storefront before product catalogues are ready. */
+.locale-home{background:var(--ground-2)}
+.locale-home__hero{display:grid;grid-auto-flow:column;grid-auto-columns:300px;gap:8px;padding-block:8px 22px;overflow-x:auto;scroll-snap-type:x proximity}
+.locale-home__tile{min-height:292px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:16px;border-radius:8px;color:#fff;background:#2167ef;scroll-snap-align:start}
+.locale-home__tile:hover,.locale-home__tile:focus-visible{color:#fff;box-shadow:var(--shadow-2);transform:translateY(-2px)}
+.locale-home__tile--orange{background:#fa6a09}.locale-home__tile--purple{background:#6040d3}.locale-home__tile--lavender{background:#ad94e7;color:#101827}.locale-home__tile--ink{background:#0f172a}.locale-home__tile--teal{background:#087a78}
+.locale-home__tile--lavender:hover,.locale-home__tile--lavender:focus-visible{color:#101827}
+.locale-home__tile-copy{position:relative;z-index:1;display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.locale-home__tile strong{font:800 clamp(1.05rem,1.4vw,1.45rem)/1.18 var(--display);overflow-wrap:anywhere}
+.locale-home__cta{font:800 .8rem/1 var(--display);border-radius:999px;padding:11px 14px;background:#fff;color:#0f172a}
+.locale-home__tile-art{position:relative;display:grid;place-items:center;align-self:center;width:100%;height:125px;border-radius:12px;background:rgba(255,255,255,.88);color:#0f172a;box-shadow:0 12px 26px rgba(0,0,0,.12)}
+.locale-home__tile-art:before,.locale-home__tile-art:after{content:"";position:absolute;width:64px;height:64px;border:13px solid currentColor;border-radius:18px;transform:rotate(-22deg);opacity:.13}
+.locale-home__tile-art:before{translate:-26px -12px}.locale-home__tile-art:after{translate:28px 16px}
+.locale-home__tile-art span{font:800 3rem/1 var(--display);opacity:.76}
+.locale-home__cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding-block:0 12px}
+.locale-home__card{background:#fff;padding:14px;min-width:0}
+.locale-home__card h2{font:800 1.2rem/1.25 var(--display);margin:0 0 12px;color:var(--ink)}
+.locale-home__links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.locale-home__links a{display:flex;flex-direction:column;gap:6px;min-width:0;color:var(--ink-2);font-size:.83rem;line-height:1.3}
+.locale-home__links a:hover span:last-child{text-decoration:underline}
+.locale-home__link-art{display:grid;place-items:center;aspect-ratio:1.55;background:#f1f4f5;color:#1e293b;font:800 2.2rem/1 var(--display);border-radius:3px}
+.locale-home__intro{margin:0 0 18px}
+@media(max-width:1000px){.locale-home__hero{grid-auto-columns:calc((100% - 16px)/3)}.locale-home__cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.locale-home__hero{grid-auto-columns:78%}.locale-home__tile{min-height:220px;padding:13px}.locale-home__tile-art{height:90px}.locale-home__cards{grid-template-columns:1fr}.locale-home__tile strong{font-size:1rem}}
+.ft__language{padding:0 0 22px;color:#fff}
+.ft__language details{border:1px solid #334155;border-radius:8px;padding:0 14px}
+.ft__language summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:8px;font-weight:800}
+.ft__language ul{list-style:none;margin:0;padding:12px 0 18px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px 16px;border-top:1px solid #334155;max-height:320px;overflow:auto}
+.ft__language a{color:#cbd5e1;display:block;padding:8px 4px;min-height:40px}
+.ft__language a:hover,.ft__language a[aria-current]{color:#5fc9c4;text-decoration:underline}
+@media(max-width:680px){.ft__language ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Policy review links follow the shopper's current task and language. */
+.legal-review-notice{margin:var(--s-4) 0;padding:var(--s-4);border:2px solid #a66300;border-radius:8px;background:#fff4d8;color:#211500;font-size:1rem;line-height:1.5}
+.legal-review-notice strong{display:block;font-weight:800}
+.legal-review-notice p{margin:.4rem 0 0}
+.legal-context{margin:var(--s-5) 0;padding:var(--s-4);border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+.legal-context h2{margin:0 0 var(--s-3);font:800 var(--fs-3)/1.3 var(--display);color:var(--ink)}
+.legal-context ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:var(--s-2) var(--s-4);margin:0;padding:0;list-style:none}
+.legal-context li{min-width:0}
+.legal-context a{display:flex;align-items:center;min-height:var(--tap);color:var(--link);font-weight:700;line-height:1.35;text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}
+.legal-context a:hover{color:var(--link-h)}
+
+/* ---- Footer v2 (2026-10-09): Amazon's anatomy in the theme's navy palette ----------------
+   bands, top to bottom: back-to-top bar (lightest) / four link columns / brand line with locale
+   chips / dense directory (darkest) / legal line. Scoped to .ft--amz so the v1 rules above stay
+   inert for any template still printing the old markup. The directory keeps the v1 hooks
+   (.ft__stock-list, .ft__route-grid, .ft__term, #ft-terms) and restyles them as one dense grid. */
+.ft.ft--amz{--fz-top:#37475A;--fz-top-h:#485769;--fz-nav:#232F3E;--fz-dir:#131A22;--fz-line:#3A4553;--fz-text:#DDDDDD;--fz-dim:#999999;
+  background:var(--fz-nav);color:var(--fz-text);font:400 14px/1.4 var(--body)}
+.ft.ft--amz a{color:var(--fz-text);text-decoration:none}
+.ft.ft--amz a:hover{color:#FFFFFF;text-decoration:underline}
+.ft.ft--amz .ft__top{display:flex;align-items:center;justify-content:center;min-height:50px;background:var(--fz-top);color:#FFFFFF;font:400 13px/1 var(--body);text-decoration:none}
+.ft.ft--amz .ft__top:hover{background:var(--fz-top-h);text-decoration:none}
+
+.ftz__nav{background:var(--fz-nav)}
+.ftz__cols{display:flex;flex-wrap:wrap;justify-content:center;gap:28px 9%;max-width:1060px;margin:0 auto;padding:40px var(--s-4) 36px}
+.ft.ft--amz .ft__col{min-width:150px}
+.ft.ft--amz .ft__col h2{font:700 16px/1.25 var(--display);color:#FFFFFF;margin:6px 0 14px;letter-spacing:0}
+.ft.ft--amz .ft__col ul{list-style:none;margin:0;padding:0}
+.ft.ft--amz .ft__col li{margin:0 0 10px;line-height:1.2}
+.ft.ft--amz .ft__col a,.ft.ft--amz .ft__btn{display:inline;min-height:0;padding:0;font:inherit;font-size:14px;color:var(--fz-text);background:none;border:0;cursor:pointer;text-align:left}
+.ft.ft--amz .ft__btn:hover{color:#FFFFFF;text-decoration:underline}
+.ft.ft--amz .ft__btn[hidden]{display:none}
+
+.ftz__brand{background:var(--fz-nav);border-top:1px solid var(--fz-line)}
+.ftz__brand-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 42px;padding-top:30px;padding-bottom:34px}
+.ft.ft--amz a.ft__logo{display:inline-flex;align-items:center;min-height:36px;margin:0;color:#FFFFFF;font:800 22px/1 var(--display);letter-spacing:-.02em;text-decoration:none}
+.ft.ft--amz a.ft__logo:hover{text-decoration:none;opacity:.92}
+.ftz__chips{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px}
+.ftz__chip,.ftz__lang summary{display:inline-flex;align-items:center;gap:8px;min-height:34px;padding:0 12px;border:1px solid #848688;border-radius:3px;color:#CCCCCC;font-size:13px;line-height:1;background:transparent}
+.ftz__ico{flex:0 0 auto;color:#CCCCCC}
+.ft.ft--amz .ftz__lang{position:relative;margin:0;padding:0}
+.ft.ft--amz .ftz__lang details{border:0;padding:0}
+.ftz__lang summary{cursor:pointer;list-style:none;font-weight:400}
+.ftz__lang summary::-webkit-details-marker{display:none}
+.ftz__lang summary span{font-size:12px}
+.ftz__lang summary::after{content:"";width:0;height:0;border:4px solid transparent;border-top-color:#CCCCCC;margin-top:4px}
+.ft.ft--amz .ftz__lang ul{position:absolute;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%);z-index:5;display:grid;grid-template-columns:repeat(2,minmax(130px,1fr));gap:2px 12px;max-height:300px;overflow:auto;margin:0;padding:10px 14px;border:1px solid #D5D9D9;border-radius:8px;background:#FFFFFF;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.ft.ft--amz .ftz__lang a{display:block;padding:6px 2px;min-height:0;color:#0F1111}
+.ft.ft--amz .ftz__lang a:hover,.ft.ft--amz .ftz__lang a[aria-current]{color:#C7511F;text-decoration:underline}
+
+/* directory: departments, then the buying routes (or the approved trade terms) on the same grid */
+.ftz__dir{background:var(--fz-dir);padding:30px 0 18px}
+.ftz__dir>.wrap{max-width:1080px}
+.ft.ft--amz .ft__stock-list,.ft.ft--amz .ft__route-grid,.ft.ft--amz .ft__term-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));grid-auto-flow:row;grid-template-rows:none;gap:18px 26px;margin:0;padding:0;list-style:none}
+.ft.ft--amz .ft__stock-list+.ft__routes,.ft.ft--amz .ft__stock-list+.ft__terms{margin-top:18px}
+.ft.ft--amz .ft__routes,.ft.ft--amz .ft__terms{min-width:0;margin:0;padding:0;border:0}
+.ft.ft--amz .ft__stock-list li,.ft.ft--amz .ft__route-grid li{display:block;min-width:0}
+.ft.ft--amz .ft__stock-list a,.ft.ft--amz .ft__route-grid a{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:2px;min-height:0;margin:0;padding:0;border:0;border-radius:0;background:none;color:var(--fz-text);text-decoration:none}
+.ft.ft--amz .ft__stock-list a span,.ft.ft--amz .ft__route-grid a span{font-size:12px;line-height:1.3;color:var(--fz-text);text-align:left}
+.ft.ft--amz .ft__stock-list a small,.ft.ft--amz .ft__route-grid a small{font-size:12px;line-height:1.3;color:var(--fz-dim);font-feature-settings:var(--num)}
+.ft.ft--amz .ft__stock-list a:hover span,.ft.ft--amz .ft__route-grid a:hover span,.ft.ft--amz .ft__stock-list a:hover small,.ft.ft--amz .ft__route-grid a:hover small{text-decoration:underline}
+.ft.ft--amz .ft__stock-list a:hover span,.ft.ft--amz .ft__route-grid a:hover span{color:#FFFFFF}
+.ft.ft--amz .ft__route-grid a span{font-weight:700}
+.ft.ft--amz .ft__terms h2{font:700 13px/1.3 var(--body);color:#FFFFFF;margin:0 0 12px}
+.ft.ft--amz .ft__term-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.ft.ft--amz .ft__term{min-width:0;margin:0;padding:0;border:0}
+.ft.ft--amz .ft__term h3{font:700 12px/1.3 var(--body);color:var(--fz-text);margin:0 0 2px}
+.ft.ft--amz .ft__term p{margin:0 0 2px;font-size:12px;line-height:1.35;color:var(--fz-dim)}
+.ft.ft--amz .ft__term a,.ft.ft--amz .ft__term span{display:inline;min-height:0;font-size:12px;color:var(--fz-text)}
+
+.ftz__legal{background:var(--fz-dir);padding:6px 0 30px;font-size:12px;line-height:1.5}
+.ftz__legal-links{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 26px;margin:0 0 6px;padding:0;list-style:none}
+.ft.ft--amz .ftz__legal-links a{display:inline;min-height:0;color:var(--fz-text)}
+.ftz__copy{margin:0 0 10px;text-align:center;color:var(--fz-text)}
+.ft.ft--amz .ftz__prov{max-width:96ch;margin:0 auto;text-align:center}
+.ft.ft--amz .ftz__prov .fresh{margin:0;padding:0;border:0;background:none;font-size:11px;line-height:1.55;color:var(--fz-dim)}
+.ft.ft--amz .ftz__prov .fresh b{color:#BBBBBB;font-weight:600}
+
+@media (max-width:1099px){.ft.ft--amz .ft__stock-list,.ft.ft--amz .ft__route-grid{grid-template-columns:repeat(5,minmax(0,1fr))}.ft.ft--amz .ft__term-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ftz__cols{gap:28px 6%}}
+@media (max-width:767px){
+  .ftz__cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 18px;padding:26px var(--s-4) 22px}
+  .ft.ft--amz .ft__col{min-width:0}
+  .ft.ft--amz .ft__col li{margin:0}
+  .ft.ft--amz .ft__col a,.ft.ft--amz .ft__btn{display:inline-flex;align-items:center;min-height:var(--tap)}
+  .ftz__brand-in{flex-direction:column;gap:14px;padding-top:22px;padding-bottom:24px}
+  .ft.ft--amz .ft__stock-list,.ft.ft--amz .ft__route-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px}
+  .ft.ft--amz .ft__stock-list+.ft__routes,.ft.ft--amz .ft__stock-list+.ft__terms{margin-top:14px}
+  .ft.ft--amz .ft__stock-list li:nth-child(n+13){display:none}
+  .ft.ft--amz .ft__stock-list a,.ft.ft--amz .ft__route-grid a{flex-direction:column;align-items:flex-start;min-height:var(--tap);justify-content:center}
+  .ft.ft--amz .ft__term-grid{grid-template-columns:minmax(0,1fr);gap:14px}
+  .ft.ft--amz .ft__term a{display:inline-flex;align-items:center;min-height:var(--tap)}
+  .ft.ft--amz .ftz__legal-links a{display:inline-flex;align-items:center;min-height:var(--tap)}
+  .ft.ft--amz .ftz__lang ul{left:0;transform:none;grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:767px){:where(body:not(.single-product)) .ftz__legal{padding-bottom:84px}}
+@media (prefers-color-scheme:dark){.ft.ft--amz{--fz-nav:#1B2430;--fz-top:#2C3846;--fz-top-h:#3A4757;--fz-dir:#0E141B}}
+
+/* ---- product page polish (2026-11-27) ---- */
+/* a product title of 80+ characters ran to four lines at 36px and pushed the price below the fold */
+@media (min-width:1100px){.single-product .pdp__head .ttl{font-size:30px;line-height:1.2;letter-spacing:-.015em}}
+/* maker tiles: auto-fit spreads the tiles across the row instead of leaving empty tracks */
+.single-product .v2tiles{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+/* the cookie settings button (consent module) sits above the sticky product bar */
+.single-product .xsc-fab{bottom:88px}
+/* sticky bar price on two lines: net, then total */
+.single-product .sticky__price{display:flex;flex-direction:column;align-items:flex-end;gap:2px;white-space:nowrap}
+.single-product .sticky__gross{font-weight:400;font-size:13px;color:var(--ink-2,#374151)}
+/* minimum-order message under the quantity box */
+.single-product .bb__qtymsg{margin:8px 0 0;padding:8px 10px;border-radius:6px;background:#fff4e5;color:#7a3e00;font-size:14px;line-height:1.35}
+.single-product .bb__qtymsg[hidden]{display:none}
+.single-product .bb form.cart .qty.is-invalid{border-color:#b45309;box-shadow:0 0 0 2px rgba(180,83,9,.25)}
+/* quantity price table (Tier Pricing Table): headings take their column's alignment; price right, even-width digits */
+.single-product .tiered-pricing-table th,.single-product .tiered-pricing-table td{text-align:left}
+.single-product .tiered-pricing-table th:last-child,.single-product .tiered-pricing-table td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+
+/* ---- Page templates and page patterns (2.0.0) ------------------------------------------------------
+   Legal page: titled header + "On this page" contents list. Centred page: one readable column.
+   Page patterns: hero, numbered steps grid, call-to-action panel, pill buttons. */
+.t2x-legal{max-width:1180px;padding-bottom:var(--s-7)}
+.t2x-legal__head{background:var(--surface-2);border:1px solid var(--line);border-radius:var(--r-s);padding:clamp(24px,4vw,44px);margin:0 0 var(--s-5)}
+.t2x-legal__eyebrow,.t2x-page__eyebrow{font-size:.82rem;font-weight:800;letter-spacing:.11em;text-transform:uppercase;color:var(--link);margin:0 0 var(--s-2)}
+.t2x-legal__head h1{font:800 clamp(1.75rem,1.2rem + 1.9vw,2.75rem)/1.12 var(--display);letter-spacing:-.025em;color:var(--ink);margin:0}
+.t2x-legal__meta{margin:var(--s-4) 0 0;color:var(--ink-2);font-size:var(--fs-1);line-height:1.6}
+.t2x-legal__layout{display:block}
+.t2x-legal--toc .t2x-legal__layout{display:grid;grid-template-columns:270px minmax(0,1fr);gap:var(--s-5);align-items:start}
+.t2x-legal__toc{position:sticky;top:120px;max-height:calc(100vh - 136px);overflow:auto;border:1px solid var(--line);border-radius:var(--r-s);padding:var(--s-4);background:var(--surface);font-size:var(--fs-1);line-height:1.35}
+.t2x-legal__toc p{font-weight:800;color:var(--ink);margin:0 0 var(--s-2)}
+.t2x-legal__toc ol{list-style:none;margin:0;padding:0}
+.t2x-legal__toc a{display:block;padding:6px 8px;margin:0 -8px;border-radius:6px;color:var(--ink-2);text-decoration:none}
+.t2x-legal__toc a:hover,.t2x-legal__toc a:focus-visible{background:var(--surface-2);color:var(--link)}
+.t2x-legal__body{min-width:0;border:1px solid var(--line);border-radius:var(--r-s);background:var(--surface);padding:clamp(20px,3.5vw,44px)}
+.t2x-legal__body h2{font-size:1.35rem;margin-top:var(--s-6);padding-top:var(--s-5);border-top:1px solid var(--div);scroll-margin-top:124px}
+.t2x-legal__body h2:first-child{margin-top:0;padding-top:0;border-top:0}
+.t2x-legal__body ul,.t2x-legal__body ol{padding-left:1.4em}
+@media(max-width:900px){.t2x-legal--toc .t2x-legal__layout{display:block}.t2x-legal__toc{display:none}}
+.t2x-centred{max-width:880px;padding-bottom:var(--s-7)}
+.t2x-centred .entry-content>*{max-width:100%}
+.t2x-page__hero{padding:clamp(28px,4vw,56px);border-radius:var(--r-s);background:var(--surface-2);margin:var(--s-4) 0 var(--s-5)}
+.t2x-page__hero h1{max-width:900px;margin:0 0 18px;font:800 clamp(2rem,3.2vw,3.25rem)/1.09 var(--display);letter-spacing:-.035em;color:var(--ink)}
+.t2x-page__hero>p:not(.t2x-page__eyebrow){max-width:820px;font-size:1.1rem;line-height:1.65;margin:0}
+.t2x-page__actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.t2x-page__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:16px 0}
+.t2x-page__card,.t2x-page__panel{padding:28px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-s)}
+.t2x-page__panel{margin:16px 0}
+.t2x-page__number{font-size:.87rem;font-weight:800;letter-spacing:.08em;color:var(--link);margin:0}
+.t2x-page__card h2,.t2x-page__panel h2{font-size:1.25rem;line-height:1.3;margin:12px 0;color:var(--ink)}
+.t2x-page__card p,.t2x-page__panel p{line-height:1.6;margin:0}
+.t2x-btn--primary .wp-block-button__link,.t2x-btn--secondary .wp-block-button__link{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:12px 23px;border-radius:999px;font-weight:700;text-decoration:none}
+.t2x-btn--primary .wp-block-button__link{background:var(--cta,#f8ba3c);color:var(--cta-ink,#101827);border:1px solid var(--cta,#f8ba3c)}
+.t2x-btn--secondary .wp-block-button__link{background:var(--surface);color:var(--ink);border:1px solid var(--line-strong)}
+@media(max-width:800px){.t2x-page__grid{grid-template-columns:1fr}.t2x-page__hero{padding:26px}}
+
+/* ---- Help button above the product page's quick-actions bar (2.0.0) ---- */
+/*
+ * DRAFT - append to assets/css/theme.css (and rebuild theme.min.css).
+ *
+ * Product pages: the quick-actions bar (.sticky, shown with .is-on once the buy box scrolls away) shows at
+ * every screen width, but the theme lifts the floating Help launcher (.as-launch) above it only below
+ * 1100px, so on a desktop the launcher covered the bar's buttons. Lift the launcher above the bar whenever
+ * the bar is showing, at any width, and let it drop back when the bar hides.
+ */
+body.single-product .as-launch{transition:bottom .2s ease}
+body.single-product:has(.sticky.is-on) .as-launch{bottom:calc(var(--bar-h,72px) + 16px + env(safe-area-inset-bottom))}
+@media (prefers-reduced-motion:reduce){body.single-product .as-launch{transition:none}}
+/* Help launcher (.as-launch) is fixed bottom-right; give the end of the footer room so the last line of a long page is never under it (phone check 2 Dec 2026). */
+body:has(.as-launch) .ft::after{content:"";display:block;height:calc(var(--tap,44px) + 32px + env(safe-area-inset-bottom))}

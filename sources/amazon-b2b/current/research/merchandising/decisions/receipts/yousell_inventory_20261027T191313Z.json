@@ -1,0 +1,1243 @@
+{
+  "wp": "7.1.3",
+  "wc": "11.2.0",
+  "site": {
+    "name": "YouSell.Online",
+    "tagline": "YouSell.Online",
+    "url": "https://yousell.online",
+    "permalinks": "/%postname%/",
+    "show_on_front": "page",
+    "page_on_front": 1189,
+    "page_for_posts": 29
+  },
+  "theme": {
+    "name": "Reliable",
+    "version": "1.0.0",
+    "stylesheet": "reliable",
+    "template": "reliable"
+  },
+  "plugins": [
+    {
+      "file": "ai/ai.php",
+      "name": "AI",
+      "version": "1.3.0",
+      "active": true
+    },
+    {
+      "file": "sg-ai-studio/sg-ai-studio.php",
+      "name": "AI Agent by SiteGround",
+      "version": "1.3.0",
+      "active": true
+    },
+    {
+      "file": "ai-provider-for-anthropic/plugin.php",
+      "name": "AI Provider for Anthropic",
+      "version": "1.0.4",
+      "active": true
+    },
+    {
+      "file": "ai-provider-for-google/plugin.php",
+      "name": "AI Provider for Google",
+      "version": "1.1.1",
+      "active": true
+    },
+    {
+      "file": "ai-provider-for-openai/plugin.php",
+      "name": "AI Provider for OpenAI",
+      "version": "1.1.0",
+      "active": true
+    },
+    {
+      "file": "airlift/airlift.php",
+      "name": "AirLift",
+      "version": "6.77",
+      "active": true
+    },
+    {
+      "file": "better-search-replace/better-search-replace.php",
+      "name": "Better Search Replace",
+      "version": "1.4.11",
+      "active": true
+    },
+    {
+      "file": "classic-editor/classic-editor.php",
+      "name": "Classic Editor",
+      "version": "1.7.0",
+      "active": true
+    },
+    {
+      "file": "contact-form-7/wp-contact-form-7.php",
+      "name": "Contact Form 7",
+      "version": "6.1.7",
+      "active": true
+    },
+    {
+      "file": "rox-dynamic-cpt-fields-engine/rox-dynamic-cpt-fields-engine.php",
+      "name": "Dynamic Fields Engine",
+      "version": "1.0.9",
+      "active": true
+    },
+    {
+      "file": "elementor/elementor.php",
+      "name": "Elementor",
+      "version": "4.3.5",
+      "active": true
+    },
+    {
+      "file": "emailkit/EmailKit.php",
+      "name": "EmailKit",
+      "version": "1.6.9",
+      "active": true
+    },
+    {
+      "file": "enable-media-replace/enable-media-replace.php",
+      "name": "Enable Media Replace",
+      "version": "4.2.2",
+      "active": true
+    },
+    {
+      "file": "essential-addons-for-elementor-lite/essential_adons_elementor.php",
+      "name": "Essential Addons for Elementor",
+      "version": "6.8.7",
+      "active": true
+    },
+    {
+      "file": "essential-blocks/essential-blocks.php",
+      "name": "Essential Blocks",
+      "version": "6.4.6",
+      "active": true
+    },
+    {
+      "file": "gutenkit-blocks-addon/gutenkit-blocks-addon.php",
+      "name": "GutenKit Blocks",
+      "version": "2.5.1",
+      "active": true
+    },
+    {
+      "file": "litespeed-cache/litespeed-cache.php",
+      "name": "LiteSpeed Cache",
+      "version": "7.9.2",
+      "active": true
+    },
+    {
+      "file": "metform/metform.php",
+      "name": "MetForm",
+      "version": "4.3.3",
+      "active": true
+    },
+    {
+      "file": "novamira/novamira.php",
+      "name": "Novamira",
+      "version": "1.12.4",
+      "active": true
+    },
+    {
+      "file": "one-click-demo-import/one-click-demo-import.php",
+      "name": "One Click Demo Import",
+      "version": "3.4.1",
+      "active": true
+    },
+    {
+      "file": "popup-builder-block/popup-builder-block.php",
+      "name": "PopupKit",
+      "version": "2.3.6",
+      "active": true
+    },
+    {
+      "file": "reliable-core/reliable-core.php",
+      "name": "Reliable Core",
+      "version": "1.0.0",
+      "active": true
+    },
+    {
+      "file": "woo-product-slider/main.php",
+      "name": "Reno Product Slider (formerly Product Slider for WooCommerce)",
+      "version": "2.9.0",
+      "active": true
+    },
+    {
+      "file": "rox-appointment-booking/rox-appointment-booking.php",
+      "name": "Rox Appointment Booking",
+      "version": "1.2.8",
+      "active": true
+    },
+    {
+      "file": "shopengine/shopengine.php",
+      "name": "ShopEngine",
+      "version": "4.9.6",
+      "active": true
+    },
+    {
+      "file": "svg-support/svg-support.php",
+      "name": "SVG Support",
+      "version": "2.6.1",
+      "active": true
+    },
+    {
+      "file": "templately/templately.php",
+      "name": "Templately",
+      "version": "3.7.5",
+      "active": true
+    },
+    {
+      "file": "tiktok-for-business/tiktok-for-woocommerce.php",
+      "name": "TikTok",
+      "version": "1.4.2",
+      "active": true
+    },
+    {
+      "file": "woocommerce/woocommerce.php",
+      "name": "WooCommerce",
+      "version": "11.2.0",
+      "active": true
+    },
+    {
+      "file": "wp-fastest-cache/wpFastestCache.php",
+      "name": "WP Fastest Cache",
+      "version": "1.5.2",
+      "active": false
+    },
+    {
+      "file": "wp-super-cache/wp-cache.php",
+      "name": "WP Super Cache",
+      "version": "3.1.3",
+      "active": true
+    },
+    {
+      "file": "wordpress-seo/wp-seo.php",
+      "name": "Yoast SEO",
+      "version": "28.5",
+      "active": true
+    }
+  ],
+  "pages": [
+    {
+      "id": 4004,
+      "title": "Elementor Page #4004",
+      "slug": "",
+      "status": "draft",
+      "parent": 0,
+      "modified": "2026-09-02 14:57:27",
+      "template": "",
+      "elementor": "builder",
+      "len": 0,
+      "blocks": [],
+      "shortcodes": []
+    },
+    {
+      "id": 3990,
+      "title": "Third-party logistics services",
+      "slug": "third-party-logistics-services",
+      "status": "publish",
+      "parent": 0,
+      "modified": "2026-09-16 11:54:15",
+      "template": "elementor_header_footer",
+      "elementor": "builder",
+      "len": 26556,
+      "blocks": [],
+      "shortcodes": []
+    },
+    {
+      "id": 3986,
+      "title": "Product Catalogue",
+      "slug": "product-catalogue",
+      "status": "publish",
+      "parent": 0,
+      "modified": "2026-09-09 16:29:49",
+      "template": "elementor_header_footer",
+      "elementor": "builder",
+      "len": 38356,
+      "blocks": [],
+      "shortcodes": []
+    },
+    {
+      "id": 3976,
+      "title": "Account Creation",
+      "slug": "account-creation",
+      "status": "publish",
+      "parent": 0,
+      "modified": "2026-09-10 16:52:17",
+      "template": "elementor_header_footer",
+      "elementor": "builder",
+      "len": 25882,
+      "blocks": [],
+      "shortcodes": []
+    },
+    {
+      "id": 3792,
+      "title": "Agent &amp; Customer Dashboard",
+      "slug": "rox-appointment-dashboard",
+      "status": "publish",
+      "parent": 0,
+      "modified": "2026-08-13 11:46:59",
+      "template": "",
+      "elementor": "",
+      "len": 70,
+      "blocks": [
+        "core/shortcode"
+      ],
+      "shortcodes": []
+    },
+    {
+      "id": 3486,
+      "title": "Elementor Page #3486",
+      "slug": "",
+      "status": "draft",
+      "parent": 0,
+      "modified": "2026-07-08 13:21:29",
+      "template": "",
+      "elementor": "builder",
+      "len": 0,
+      "blocks": [],
+      "shortcodes": []
+    },
+    {
+      "id": 2625,
+      "title": "Privacy Policy",
+      "slug": "privacy-policy",
+      "status": "publish",
+      "parent": 0,
+      "modified": "2026-09-08 12:57:52",
+      "template": "default",
+      "elementor": "",
+      "len": 927,
+      "blocks": [],
+      "shortcodes": []
+    },
+    {
+      "id": 2622,
+      "title": "Terms & Conditions",
+      "slug": "terms-conditions",
+      "status": "publish",
+      "parent": 0,
+      "modified": "2026-09-15 15:20:13",
+      "template": "default",
+      "elementor": "",
+      "len": 11019,
+      "blocks": [],
+      "shortcodes": []
+    },
+    {
+      "id": 2619,
+      "title": "About Us",
+      "slug": "about-us",
+      "status": "publish",
+      "parent": 0,
+      "modified": "2026-09-08 12:09:56",
+      "template": "default",
+      "elementor": "",
+      "len": 2051,
+      "blocks": [],
+      "shortcodes": []
+    },
+    {
+      "id": 2373,
+      "title": "Price &amp; Plans",
+      "slug": "price-plans",
+      "status": "publish",
+      "parent": 0,
+      "modified": "2026-07-06 11:33:06",
+      "template": "elementor_header_footer",
+      "elementor": "builder",
+      "len": 4294,
+      "blocks": [],
+      "shortcodes": []
+    },
+    {
+      "id": 10,
+      "title": "Cart",
+      "slug": "cart",
+      "status": "publish",
+      "parent": 0,
+      "modified": "2026-08-25 12:52:54",
+      "template": "",
+      "elementor": "",
+      "len": 5449,
+      "blocks": [
+        "woocommerce/cart"
+      ],
+      "shortcodes": []
+    },
+    {
+      "id": 11,
+      "title": "Checkout",
+      "slug": "checkout",
+      "status": "publish",
+      "parent": 0,
+      "modified": "2026-01-27 08:58:09",
+      "template": "",
+      "elementor": "",
+      "len": 4216,
+      "blocks": [
+        "woocommerce/checkout"
+      ],
+      "shortcodes": []
+    },
+    {
+      "id": 12,
+      "title": "My Account",
+      "slug": "my-account",
+      "status": "publish",
+      "parent": 0,
+      "modified": "2026-01-28 09:04:15",
+      "template": "default",
+      "elementor": "",
+      "len": 67,
+      "blocks": [
+        "core/shortcode"
+      ],
+      "shortcodes": [
+        "woocommerce_my_account"
+      ]
+    },
+    {
+      "id": 1189,
+      "title": "You Sell online",
+      "slug": "https-sellontiktok-co-uk",
+      "status": "publish",
+      "parent": 0,
+      "modified": "2026-09-09 15:49:58",
+      "template": "elementor_header_footer",
+      "elementor": "builder",
+      "len": 55780,
+      "blocks": [],
+      "shortcodes": []
+    },
+    {
+      "id": 37,
+      "title": "Contact",
+      "slug": "contact",
+      "status": "publish",
+      "parent": 0,
+      "modified": "2026-09-09 16:58:12",
+      "template": "elementor_header_footer",
+      "elementor": "builder",
+      "len": 225,
+      "blocks": [],
+      "shortcodes": []
+    },
+    {
+      "id": 33,
+      "title": "Pricing",
+      "slug": "pricing",
+      "status": "publish",
+      "parent": 0,
+      "modified": "2026-01-27 09:04:04",
+      "template": "elementor_header_footer",
+      "elementor": "builder",
+      "len": 18088,
+      "blocks": [],
+      "shortcodes": []
+    },
+    {
+      "id": 29,
+      "title": "Blog",
+      "slug": "blog",
+      "status": "publish",
+      "parent": 0,
+      "modified": "2026-09-08 13:09:48",
+      "template": "",
+      "elementor": "",
+      "len": 0,
+      "blocks": [],
+      "shortcodes": []
+    },
+    {
+      "id": 2202,
+      "title": "Shop",
+      "slug": "shop",
+      "status": "publish",
+      "parent": 0,
+      "modified": "2026-09-08 13:36:47",
+      "template": "default",
+      "elementor": "",
+      "len": 0,
+      "blocks": [],
+      "shortcodes": []
+    }
+  ],
+  "products": [
+    {
+      "id": 3748,
+      "name": "Fulfillment/Shipping Fee",
+      "slug": "fulfillment-shipping-fee",
+      "status": "publish",
+      "type": "simple",
+      "price": "1",
+      "regular": "1",
+      "sale": "",
+      "virtual": false,
+      "downloadable": false,
+      "sold_individually": false,
+      "tax_status": "taxable",
+      "cats": [
+        "uncategorized"
+      ],
+      "sales": 0,
+      "modified": "2026-08-12T14:16:09+00:00"
+    },
+    {
+      "id": 3746,
+      "name": "Product Catalogue",
+      "slug": "product-catalogue",
+      "status": "publish",
+      "type": "simple",
+      "price": "0",
+      "regular": "0",
+      "sale": "",
+      "virtual": false,
+      "downloadable": false,
+      "sold_individually": false,
+      "tax_status": "taxable",
+      "cats": [
+        "uncategorized"
+      ],
+      "sales": 0,
+      "modified": "2026-08-12T14:16:19+00:00"
+    },
+    {
+      "id": 3741,
+      "name": "TikTok Account Creation",
+      "slug": "tiktok-account-creation",
+      "status": "publish",
+      "type": "simple",
+      "price": "10",
+      "regular": "10",
+      "sale": "",
+      "virtual": false,
+      "downloadable": false,
+      "sold_individually": false,
+      "tax_status": "taxable",
+      "cats": [
+        "uncategorized"
+      ],
+      "sales": 0,
+      "modified": "2026-10-03T09:24:03+00:00"
+    },
+    {
+      "id": 3613,
+      "name": "Jabra Engage 50 II - USB-C UC Stereo",
+      "slug": "jabra-engage-50-ii-usb-c-uc-stereo",
+      "status": "publish",
+      "type": "simple",
+      "price": "115.8",
+      "regular": "115.8",
+      "sale": "",
+      "virtual": false,
+      "downloadable": false,
+      "sold_individually": false,
+      "tax_status": "taxable",
+      "cats": [
+        "headsets"
+      ],
+      "sales": 0,
+      "modified": "2026-08-10T11:50:11+00:00"
+    },
+    {
+      "id": 3609,
+      "name": "SKIN1004 Madagascar Centella Ampoule 100ml",
+      "slug": "skin1004-madagascar-centella-ampoule-100ml",
+      "status": "publish",
+      "type": "simple",
+      "price": "7.59",
+      "regular": "7.59",
+      "sale": "",
+      "virtual": false,
+      "downloadable": false,
+      "sold_individually": false,
+      "tax_status": "taxable",
+      "cats": [
+        "ampoules-serums"
+      ],
+      "sales": 0,
+      "modified": "2026-08-10T11:50:07+00:00"
+    },
+    {
+      "id": 3605,
+      "name": "Quorum – Quorum EDT Vapo 100 ml",
+      "slug": "quorum-quorum-edt-vapo-100-ml",
+      "status": "publish",
+      "type": "simple",
+      "price": "6.06",
+      "regular": "6.06",
+      "sale": "",
+      "virtual": false,
+      "downloadable": false,
+      "sold_individually": false,
+      "tax_status": "taxable",
+      "cats": [
+        "mens-cologne"
+      ],
+      "sales": 0,
+      "modified": "2026-08-10T11:50:06+00:00"
+    },
+    {
+      "id": 3607,
+      "name": "Thayers Soak Your Skin 80hr Liquid Moisturiser 75ml",
+      "slug": "thayers-soak-your-skin-80hr-liquid-moisturiser-75ml",
+      "status": "publish",
+      "type": "simple",
+      "price": "6.06",
+      "regular": "6.06",
+      "sale": "",
+      "virtual": false,
+      "downloadable": false,
+      "sold_individually": false,
+      "tax_status": "taxable",
+      "cats": [
+        "moisturiser"
+      ],
+      "sales": 0,
+      "modified": "2026-08-10T11:50:06+00:00"
+    },
+    {
+      "id": 3602,
+      "name": "Leather Belts",
+      "slug": "leather-belts",
+      "status": "publish",
+      "type": "simple",
+      "price": "10",
+      "regular": "10",
+      "sale": "",
+      "virtual": false,
+      "downloadable": false,
+      "sold_individually": false,
+      "tax_status": "taxable",
+      "cats": [
+        "belts"
+      ],
+      "sales": 0,
+      "modified": "2026-09-03T12:56:34+00:00"
+    },
+    {
+      "id": 3598,
+      "name": "Leather wallets",
+      "slug": "leather-wallets",
+      "status": "publish",
+      "type": "simple",
+      "price": "20",
+      "regular": "20",
+      "sale": "",
+      "virtual": false,
+      "downloadable": false,
+      "sold_individually": false,
+      "tax_status": "taxable",
+      "cats": [
+        "wallets"
+      ],
+      "sales": 0,
+      "modified": "2026-09-03T13:31:07+00:00"
+    },
+    {
+      "id": 3594,
+      "name": "TOP TRUMPS WEDNESDAY",
+      "slug": "top-trumps-wednesday",
+      "status": "publish",
+      "type": "simple",
+      "price": "5.7",
+      "regular": "5.7",
+      "sale": "",
+      "virtual": false,
+      "downloadable": false,
+      "sold_individually": false,
+      "tax_status": "taxable",
+      "cats": [
+        "card-games"
+      ],
+      "sales": 0,
+      "modified": "2026-08-10T11:49:39+00:00"
+    },
+    {
+      "id": 3592,
+      "name": "CLUEDO JUNIOR",
+      "slug": "cluedo-junior",
+      "status": "publish",
+      "type": "simple",
+      "price": "17.11",
+      "regular": "17.11",
+      "sale": "",
+      "virtual": false,
+      "downloadable": false,
+      "sold_individually": false,
+      "tax_status": "taxable",
+      "cats": [
+        "board-games"
+      ],
+      "sales": 0,
+      "modified": "2026-08-10T11:49:35+00:00"
+    },
+    {
+      "id": 3590,
+      "name": "BULLYLAND - DISNEY BO PEEP 12778",
+      "slug": "bullyland-disney-bo-peep-12778",
+      "status": "publish",
+      "type": "simple",
+      "price": "7.05",
+      "regular": "7.05",
+      "sale": "",
+      "virtual": false,
+      "downloadable": false,
+      "sold_individually": false,
+      "tax_status": "taxable",
+      "cats": [
+        "disney-collectibles"
+      ],
+      "sales": 0,
+      "modified": "2026-08-10T11:49:32+00:00"
+    },
+    {
+      "id": 3588,
+      "name": "Ogx Purple Toning Shampoo",
+      "slug": "ogx-purple-toning-shampoo",
+      "status": "publish",
+      "type": "simple",
+      "price": "6.19",
+      "regular": "6.19",
+      "sale": "",
+      "virtual": false,
+      "downloadable": false,
+      "sold_individually": false,
+      "tax_status": "taxable",
+      "cats": [
+        "shampoo"
+      ],
+      "sales": 0,
+      "modified": "2026-08-10T11:49:31+00:00"
+    },
+    {
+      "id": 3586,
+      "name": "Alfaparf Milano Alfaparf Style And C 300ml",
+      "slug": "alfaparf-milano-alfaparf-style-and-c-300ml",
+      "status": "publish",
+      "type": "simple",
+      "price": "13.62",
+      "regular": "13.62",
+      "sale": "",
+      "virtual": false,
+      "downloadable": false,
+      "sold_individually": false,
+      "tax_status": "taxable",
+      "cats": [
+        "styling-products"
+      ],
+      "sales": 0,
+      "modified": "2026-08-10T11:49:30+00:00"
+    },
+    {
+      "id": 3584,
+      "name": "Manic Panic Pillarbox Red Classic",
+      "slug": "manic-panic-pillarbox-red-classic",
+      "status": "publish",
+      "type": "simple",
+      "price": "8.5",
+      "regular": "8.5",
+      "sale": "",
+      "virtual": false,
+      "downloadable": false,
+      "sold_individually": false,
+      "tax_status": "taxable",
+      "cats": [
+        "semi-permanent-hair-dye"
+      ],
+      "sales": 0,
+      "modified": "2026-08-10T11:49:29+00:00"
+    }
+  ],
+  "product_cats": [
+    {
+      "id": 15,
+      "slug": "uncategorized",
+      "name": "Uncategorized",
+      "count": 0
+    },
+    {
+      "id": 53,
+      "slug": "accessories",
+      "name": "Accessories",
+      "count": 0
+    },
+    {
+      "id": 118,
+      "slug": "ampoules-serums",
+      "name": "Ampoules &amp; Serums",
+      "count": 1
+    },
+    {
+      "id": 193,
+      "slug": "audio-accessories",
+      "name": "Audio &amp; Accessories",
+      "count": 1
+    },
+    {
+      "id": 202,
+      "slug": "backpacks",
+      "name": "Backpacks",
+      "count": 0
+    },
+    {
+      "id": 201,
+      "slug": "bags-cases",
+      "name": "Bags &amp; Cases",
+      "count": 0
+    },
+    {
+      "id": 141,
+      "slug": "belts",
+      "name": "Belts",
+      "count": 1
+    },
+    {
+      "id": 98,
+      "slug": "board-games",
+      "name": "Board Games",
+      "count": 1
+    },
+    {
+      "id": 62,
+      "slug": "books",
+      "name": "Books",
+      "count": 0
+    },
+    {
+      "id": 105,
+      "slug": "card-games",
+      "name": "Card Games",
+      "count": 1
+    },
+    {
+      "id": 170,
+      "slug": "cat-litter",
+      "name": "Cat Litter",
+      "count": 0
+    },
+    {
+      "id": 33,
+      "slug": "clothing",
+      "name": "Clothing",
+      "count": 0
+    },
+    {
+      "id": 63,
+      "slug": "colouring-books",
+      "name": "Colouring Books",
+      "count": 0
+    },
+    {
+      "id": 185,
+      "slug": "computer-accessories",
+      "name": "Computer Accessories",
+      "count": 0
+    },
+    {
+      "id": 34,
+      "slug": "decor",
+      "name": "Decor",
+      "count": 0
+    },
+    {
+      "id": 92,
+      "slug": "disney-collectibles",
+      "name": "Disney Collectibles",
+      "count": 1
+    },
+    {
+      "id": 176,
+      "slug": "electronics",
+      "name": "Electronics",
+      "count": 0
+    },
+    {
+      "id": 126,
+      "slug": "face",
+      "name": "Face",
+      "count": 0
+    },
+    {
+      "id": 136,
+      "slug": "fashion-accessories",
+      "name": "Fashion Accessories",
+      "count": 2
+    },
+    {
+      "id": 91,
+      "slug": "figures",
+      "name": "Figures",
+      "count": 1
+    },
+    {
+      "id": 143,
+      "slug": "fragrance",
+      "name": "Fragrance",
+      "count": 1
+    },
+    {
+      "id": 70,
+      "slug": "hair-care",
+      "name": "Hair Care",
+      "count": 3
+    },
+    {
+      "id": 194,
+      "slug": "headsets",
+      "name": "Headsets",
+      "count": 1
+    },
+    {
+      "id": 112,
+      "slug": "home-kitchen",
+      "name": "Home &amp; Kitchen",
+      "count": 0
+    },
+    {
+      "id": 38,
+      "slug": "hoodies",
+      "name": "Hoodies",
+      "count": 0
+    },
+    {
+      "id": 162,
+      "slug": "household",
+      "name": "Household",
+      "count": 0
+    },
+    {
+      "id": 178,
+      "slug": "ink-paper",
+      "name": "Ink &amp; Paper",
+      "count": 0
+    },
+    {
+      "id": 113,
+      "slug": "kitchen-utensils",
+      "name": "Kitchen Utensils",
+      "count": 0
+    },
+    {
+      "id": 125,
+      "slug": "makeup",
+      "name": "Makeup",
+      "count": 0
+    },
+    {
+      "id": 144,
+      "slug": "mens-cologne",
+      "name": "Men's Cologne",
+      "count": 1
+    },
+    {
+      "id": 186,
+      "slug": "mice",
+      "name": "Mice",
+      "count": 0
+    },
+    {
+      "id": 150,
+      "slug": "moisturiser",
+      "name": "Moisturiser",
+      "count": 1
+    },
+    {
+      "id": 44,
+      "slug": "music",
+      "name": "Music",
+      "count": 0
+    },
+    {
+      "id": 169,
+      "slug": "pet-supplies",
+      "name": "Pet Supplies",
+      "count": 0
+    },
+    {
+      "id": 177,
+      "slug": "printers",
+      "name": "Printers",
+      "count": 0
+    },
+    {
+      "id": 71,
+      "slug": "semi-permanent-hair-dye",
+      "name": "Semi-Permanent Hair Dye",
+      "count": 1
+    },
+    {
+      "id": 127,
+      "slug": "setting-powder",
+      "name": "Setting Powder",
+      "count": 0
+    },
+    {
+      "id": 84,
+      "slug": "shampoo",
+      "name": "Shampoo",
+      "count": 1
+    },
+    {
+      "id": 117,
+      "slug": "skincare",
+      "name": "Skincare",
+      "count": 2
+    },
+    {
+      "id": 78,
+      "slug": "styling-products",
+      "name": "Styling Products",
+      "count": 1
+    },
+    {
+      "id": 163,
+      "slug": "tissues-paper-products",
+      "name": "Tissues &amp; Paper Products",
+      "count": 0
+    },
+    {
+      "id": 90,
+      "slug": "toys-games",
+      "name": "Toys &amp; Games",
+      "count": 3
+    },
+    {
+      "id": 51,
+      "slug": "tshirts",
+      "name": "Tshirts",
+      "count": 0
+    },
+    {
+      "id": 137,
+      "slug": "wallets",
+      "name": "Wallets",
+      "count": 1
+    }
+  ],
+  "gateways": [
+    {
+      "id": "bacs",
+      "enabled": "yes",
+      "title": "Direct bank transfer",
+      "method": "Direct bank transfer"
+    },
+    {
+      "id": "cheque",
+      "enabled": "no",
+      "title": "Check payments",
+      "method": "Check payments"
+    },
+    {
+      "id": "cod",
+      "enabled": "no",
+      "title": "Cash on delivery",
+      "method": "Cash on delivery"
+    }
+  ],
+  "wc_options": {
+    "woocommerce_currency": "GBP",
+    "woocommerce_default_country": "GB",
+    "woocommerce_calc_taxes": "no",
+    "woocommerce_prices_include_tax": "no",
+    "woocommerce_checkout_page_id": "11",
+    "woocommerce_cart_page_id": "10",
+    "woocommerce_shop_page_id": "2202",
+    "woocommerce_myaccount_page_id": "12",
+    "woocommerce_terms_page_id": "",
+    "wp_page_for_privacy_policy": "0",
+    "woocommerce_enable_guest_checkout": "yes",
+    "woocommerce_enable_coupons": "yes",
+    "woocommerce_coming_soon": "no",
+    "woocommerce_store_pages_only": "yes",
+    "woocommerce_feature_order_attribution_enabled": "yes"
+  },
+  "menus": {
+    "locations": {
+      "main-menu": 56,
+      "max_mega_menu_1": 56
+    },
+    "menus": [
+      {
+        "id": 54,
+        "name": "Main Menu",
+        "items": [
+          {
+            "title": "Multipage",
+            "url": "#0",
+            "parent": 1719,
+            "object_id": 2196
+          },
+          {
+            "title": "You Sell online",
+            "url": "https://yousell.online/",
+            "parent": 2196,
+            "object_id": 1189
+          },
+          {
+            "title": "Onepage",
+            "url": "#0",
+            "parent": 1719,
+            "object_id": 2197
+          },
+          {
+            "title": "Services Details",
+            "url": "https://yousell.online/tx-services/explore-it-solution-services/",
+            "parent": 1713,
+            "object_id": 67
+          },
+          {
+            "title": "Pages",
+            "url": "#0",
+            "parent": 0,
+            "object_id": 1720
+          },
+          {
+            "title": "Team Details",
+            "url": "https://yousell.online/tx-teams/leslie-alexander/",
+            "parent": 1714,
+            "object_id": 204
+          },
+          {
+            "title": "Pricing",
+            "url": "https://yousell.online/pricing/",
+            "parent": 1720,
+            "object_id": 33
+          },
+          {
+            "title": "Shop",
+            "url": "https://yousell.online/shop/",
+            "parent": 1720,
+            "object_id": 2202
+          },
+          {
+            "title": "Blog",
+            "url": "https://yousell.online/blog/",
+            "parent": 0,
+            "object_id": 29
+          },
+          {
+            "title": "Contact",
+            "url": "https://yousell.online/contact/",
+            "parent": 0,
+            "object_id": 37
+          }
+        ]
+      },
+      {
+        "id": 61,
+        "name": "no menu",
+        "items": []
+      },
+      {
+        "id": 55,
+        "name": "One Page Menu",
+        "items": [
+          {
+            "title": "Home",
+            "url": "#home",
+            "parent": 0,
+            "object_id": 2146
+          },
+          {
+            "title": "About",
+            "url": "#about",
+            "parent": 0,
+            "object_id": 2147
+          },
+          {
+            "title": "Team",
+            "url": "#team",
+            "parent": 0,
+            "object_id": 2151
+          },
+          {
+            "title": "Services",
+            "url": "#services",
+            "parent": 0,
+            "object_id": 2148
+          },
+          {
+            "title": "Blog",
+            "url": "#blog",
+            "parent": 0,
+            "object_id": 2149
+          },
+          {
+            "title": "Contact",
+            "url": "#contact",
+            "parent": 0,
+            "object_id": 2150
+          }
+        ]
+      },
+      {
+        "id": 57,
+        "name": "Pages",
+        "items": [
+          {
+            "title": "You Sell online",
+            "url": "https://yousell.online/",
+            "parent": 0,
+            "object_id": 1189
+          },
+          {
+            "title": "About Us",
+            "url": "https://yousell.online/about-us/",
+            "parent": 0,
+            "object_id": 2619
+          },
+          {
+            "title": "Contact Us",
+            "url": "https://yousell.online/contact/",
+            "parent": 0,
+            "object_id": 37
+          },
+          {
+            "title": "Privacy Policy",
+            "url": "https://yousell.online/privacy-policy/",
+            "parent": 0,
+            "object_id": 2625
+          },
+          {
+            "title": "Terms &#038; Conditions",
+            "url": "https://yousell.online/terms-conditions/",
+            "parent": 0,
+            "object_id": 2622
+          }
+        ]
+      },
+      {
+        "id": 56,
+        "name": "Primary Menu",
+        "items": [
+          {
+            "title": "You Sell online",
+            "url": "https://yousell.online/",
+            "parent": 0,
+            "object_id": 1189
+          },
+          {
+            "title": "About Us",
+            "url": "https://yousell.online/about-us/",
+            "parent": 0,
+            "object_id": 2619
+          },
+          {
+            "title": "My Account",
+            "url": "https://yousell.online/my-account/",
+            "parent": 0,
+            "object_id": 12
+          },
+          {
+            "title": "Contact Us",
+            "url": "https://yousell.online/contact/",
+            "parent": 0,
+            "object_id": 37
+          },
+          {
+            "title": "Blog",
+            "url": "https://yousell.online/blog/",
+            "parent": 0,
+            "object_id": 29
+          }
+        ]
+      }
+    ]
+  },
+  "elementor_kit": 7
+}

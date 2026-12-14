@@ -1,0 +1,1506 @@
+{
+ "po": "research/localisation/theme-strings/nl_NL.draft.po",
+ "po_sha256": "1f5d34d5576305fcdf5c1cec8415d4166292739a2085550cab5940491fd824cf",
+ "summary": {
+  "entries": 444,
+  "translated": 444,
+  "failures": 0,
+  "warnings": 31,
+  "length_waived": 2,
+  "flagged_strings": 123,
+  "presentation_bound_vat": 11,
+  "failures_by_check": {},
+  "warnings_by_check": {
+   "length-waived": 2,
+   "termbase-not-used": 16,
+   "cta-verb-first": 7,
+   "identical-to-source": 6
+  },
+  "flags_by_type": {
+   "fragment-concatenation": 39,
+   "source-i18n-defect": 8,
+   "vat-mention": 28,
+   "market-bound-uk": 7,
+   "presentation-bound-vat": 11,
+   "legal-terms": 14
+  },
+  "pofilter": {
+   "available": true,
+   "tests": [
+    "printf",
+    "xmltags",
+    "numbers"
+   ],
+   "issues": 0
+  },
+  "verdict": "PASS"
+ },
+ "failures": [],
+ "warnings": [
+  {
+   "key": "Ask a person",
+   "check": "length-waived",
+   "detail": "20 chars > budget 18.0 (source 12); waiver: Label is 20 chars against an 18-char budget; every verb-first form that keeps \"medewerker\" is longer."
+  },
+  {
+   "key": "To your address, or direct to your end customer. The contract forms when we email a Dispatch Confirmation - or, for goods sent straight to your customer, a Reservation Confirmation.",
+   "check": "termbase-not-used",
+   "detail": "G25 dispatch -> verzending"
+  },
+  {
+   "key": "Show prices",
+   "check": "cta-verb-first",
+   "detail": "msgid starts with a CTA verb but msgstr 'Prijzen tonen' is not verb-first"
+  },
+  {
+   "key": "Off (default): every catalogue and product page says \"Price on enquiry\" and offers the quote list. On: the price in the presentation of the destination (excluding VAT with VAT listed separately for the United Kingdom and the Netherlands, one total price elsewhere, US sales tax for the United States), the add-to-basket form, and Product structured data with an offer. Needs WooCommerce tax calculation enabled and a destination price presentation; otherwise it stays off.",
+   "check": "termbase-not-used",
+   "detail": "G39 structured data -> gestructureerde gegevens"
+  },
+  {
+   "key": "Trade terms (nine rows)",
+   "check": "termbase-not-used",
+   "detail": "G08 trade terms -> zakelijke voorwaarden"
+  },
+  {
+   "key": "Resold goods",
+   "check": "termbase-not-used",
+   "detail": "G40 restock / resold goods -> doorverkochte goederen"
+  },
+  {
+   "key": "Account",
+   "check": "identical-to-source",
+   "detail": "Account"
+  },
+  {
+   "key": "Product %d",
+   "check": "identical-to-source",
+   "detail": "Product %d"
+  },
+  {
+   "key": "Remove",
+   "check": "cta-verb-first",
+   "detail": "msgid starts with a CTA verb but msgstr 'Verwijderen' is not verb-first"
+  },
+  {
+   "key": "Company:\nContact name:\nDelivery postcode:\nVAT number:\nNeeded by:",
+   "check": "termbase-not-used",
+   "detail": "G24 delivery -> levering"
+  },
+  {
+   "key": "in %s",
+   "check": "identical-to-source",
+   "detail": "in %s"
+  },
+  {
+   "key": "Sales tax %s",
+   "check": "identical-to-source",
+   "detail": "Sales tax %s"
+  },
+  {
+   "key": "Ask a person on our contact page - quote the product reference %s in your message.",
+   "check": "termbase-not-used",
+   "detail": "G04 quote -> offerte"
+  },
+  {
+   "key": "Add to quote",
+   "check": "length-waived",
+   "detail": "19 chars > budget 18.0 (source 12); waiver: Same label as \"Add to quote list\" (B-HIGH-001 fix), so the two quote buttons read the same; 19 chars > this msgid's own 18-char budget."
+  },
+  {
+   "key": "Close",
+   "check": "cta-verb-first",
+   "detail": "msgid starts with a CTA verb but msgstr 'Sluiten' is not verb-first"
+  },
+  {
+   "key": "Home",
+   "check": "identical-to-source",
+   "detail": "Home"
+  },
+  {
+   "key": "Add to basket",
+   "check": "cta-verb-first",
+   "detail": "msgid starts with a CTA verb but msgstr 'In winkelwagen' is not verb-first"
+  },
+  {
+   "key": "Go",
+   "check": "cta-verb-first",
+   "detail": "msgid starts with a CTA verb but msgstr 'Sorteer' is not verb-first"
+  },
+  {
+   "key": "Dropshipping",
+   "check": "identical-to-source",
+   "detail": "Dropshipping"
+  },
+  {
+   "key": "Prices excl. VAT; VAT shown separately at checkout, and delivery is shown here before checkout.",
+   "check": "termbase-not-used",
+   "detail": "G24 delivery -> levering"
+  },
+  {
+   "key": "Sales tax calculated at checkout, and delivery is shown here before checkout.",
+   "check": "termbase-not-used",
+   "detail": "G24 delivery -> levering"
+  },
+  {
+   "key": "Total prices shown, and delivery is shown here before checkout.",
+   "check": "termbase-not-used",
+   "detail": "G24 delivery -> levering"
+  },
+  {
+   "key": "Delivery is shown here before checkout.",
+   "check": "termbase-not-used",
+   "detail": "G24 delivery -> levering"
+  },
+  {
+   "key": "Your details, delivery and payment on one page. Prices excl. VAT; VAT shown separately at checkout, and the order total includes delivery.",
+   "check": "termbase-not-used",
+   "detail": "G24 delivery -> levering"
+  },
+  {
+   "key": "Your details, delivery and payment on one page. Sales tax calculated at checkout, and the order total includes delivery.",
+   "check": "termbase-not-used",
+   "detail": "G24 delivery -> levering"
+  },
+  {
+   "key": "Your details, delivery and payment on one page. Total prices shown, and the order total includes delivery.",
+   "check": "termbase-not-used",
+   "detail": "G24 delivery -> levering"
+  },
+  {
+   "key": "Add words to narrow these results",
+   "check": "cta-verb-first",
+   "detail": "msgid starts with a CTA verb but msgstr 'Verfijn met extra zoekwoorden' is not verb-first"
+  },
+  {
+   "key": "Add words to narrow these results",
+   "check": "termbase-not-used",
+   "detail": "G33 result -> resultaat / resultaten"
+  },
+  {
+   "key": "Search",
+   "check": "cta-verb-first",
+   "detail": "msgid starts with a CTA verb but msgstr 'Zoeken' is not verb-first"
+  },
+  {
+   "key": "A trade-catalogue theme for WordPress and WooCommerce. The proven information architecture of a large marketplace - header belt with department search, department strip, list-row results with a refinement sidebar, a datasheet product page with a sticky buy box, card-row home page - rendered in its own teal and amber design system. Price on enquiry by default with a client-side quote list; prices rendered per destination (excluding VAT with VAT shown separately, one VAT-inclusive total, or plus applicable sales tax, depending on where the buyer is) and the WooCommerce basket when switched on. No sale flashes, was-prices, star ratings, reviews or best-seller badges, ever. A first-party automated helper answers from the page and your published terms. One JSON-LD graph per page, AI search crawlers allowed in robots.txt. Fonts, scripts and styles are all local: no third-party request at page load; manufacturer documents open on demand as plain links.",
+   "check": "termbase-not-used",
+   "detail": "G05 department -> categorie"
+  },
+  {
+   "key": "Check availability on each row: In stock, or Availability on request, with the delivery time where the store publishes it.",
+   "check": "termbase-not-used",
+   "detail": "G24 delivery -> levering"
+  }
+ ],
+ "flagged": [
+  {
+   "key": "Ask a person",
+   "msgid": "Ask a person",
+   "msgstr": "Vraag een medewerker",
+   "flags": [],
+   "note": "Verb-first CTA that keeps \"a person\" (the human route beside the automated helper). Shorter options lose the meaning (\"Vraag het ons\") or the verb (\"Medewerker vragen\").",
+   "length_waiver": "Label is 20 chars against an 18-char budget; every verb-first form that keeps \"medewerker\" is longer.",
+   "origin": "termbase G19"
+  },
+  {
+   "key": "Skip to product",
+   "msgid": "Skip to product",
+   "msgstr": "Ga naar het product",
+   "flags": [],
+   "note": "Skip link. Uses the same \"Ga naar ...\" pattern as 13.",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "Skip to main content",
+   "msgid": "Skip to main content",
+   "msgstr": "Ga naar de inhoud",
+   "flags": [],
+   "note": "Skip link. Uses the WordPress core nl_NL convention \"Ga naar de inhoud\".",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "Returns",
+   "msgid": "Returns",
+   "msgstr": "Retourneren",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "The TM seed \"Retourneren\" is also rendered in the header as the small line above \"& bestellingen\" (236). Check the header pair on the rendered page.",
+   "length_waiver": "",
+   "origin": "tm seed=40"
+  },
+  {
+   "key": "Getting a price",
+   "msgid": "Getting a price",
+   "msgstr": "Prijs aanvragen",
+   "flags": [
+    "source-i18n-defect"
+   ],
+   "note": "Intent label. The helper's intent keywords are hard-coded English in inc/assistant.php ('price', 'quote', 'vat', ...). Dutch questions will not match any intent until the theme localises that keyword list. This needs a code change and cannot be fixed in the .po.",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "our contact page",
+   "msgid": "our contact page",
+   "msgstr": "onze contactpagina",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "This is an automated helper; it answers from this page and our published terms. A person replies to anything it can't:",
+   "msgid": "This is an automated helper; it answers from this page and our published terms. A person replies to anything it can't:",
+   "msgstr": "Dit is een automatische assistent: hij antwoordt op basis van deze pagina en onze gepubliceerde voorwaarden. Wat hij niet kan beantwoorden, beantwoordt een medewerker:",
+   "flags": [],
+   "note": "\"hij\" refers to \"de assistent\". The sentence ends in a colon because the PHP appends the contact link.",
+   "length_waiver": "",
+   "origin": "termbase G18,G19"
+  },
+  {
+   "key": "Close help",
+   "msgid": "Close help",
+   "msgstr": "Sluit hulp",
+   "flags": [],
+   "note": "verb-first CTA (2026-09-25 CTA sweep, NL-LOC-FIX-M1B); was noun-first \"Hulp sluiten\".",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "Your quote list holds",
+   "msgid": "Your quote list holds",
+   "msgstr": "Je offertelijst bevat",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "The JavaScript appends the item count (\"Je offertelijst bevat 3 artikelen\").",
+   "length_waiver": "",
+   "origin": "termbase G02,G04"
+  },
+  {
+   "key": "Your quote list is empty. Use Add to quote list on any product.",
+   "msgid": "Your quote list is empty. Use Add to quote list on any product.",
+   "msgstr": "Je offertelijst is leeg. Gebruik \"Zet op offertelijst\" bij elk product.",
+   "flags": [],
+   "note": "Quotes the button label of 221/211 (now \"Zet op offertelijst\", B-HIGH-001 fix).",
+   "length_waiver": "",
+   "origin": "termbase G02,G04"
+  },
+  {
+   "key": "%s items for trade buyers",
+   "msgid": "%s items for trade buyers",
+   "msgstr": "%s artikelen voor zakelijke klanten",
+   "flags": [
+    "source-i18n-defect"
+   ],
+   "note": "The count is not passed through _n(). \"1 artikelen\" is possible, as it is in English.",
+   "length_waiver": "",
+   "origin": "termbase G06,G32"
+  },
+  {
+   "key": "Enter a VAT number valid for %s: 8 to 15 letters and digits.",
+   "msgid": "Enter a VAT number valid for %s: 8 to 15 letters and digits.",
+   "msgstr": "Voer een btw-nummer in dat geldig is voor %s: 8 tot 15 letters en cijfers.",
+   "flags": [
+    "vat-mention"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G12,G36"
+  },
+  {
+   "key": "Printed on our invoice so your accounts team can match it.",
+   "msgid": "Printed on our invoice so your accounts team can match it.",
+   "msgstr": "We vermelden het op onze factuur, zodat je administratie de factuur kan koppelen.",
+   "flags": [],
+   "note": "The source says \"so your accounts team can match it\". Rendered as: we print it on our invoice so your administration can match the invoice.",
+   "length_waiver": "",
+   "origin": "termbase G27"
+  },
+  {
+   "key": "VAT number",
+   "msgid": "VAT number",
+   "msgstr": "Btw-nummer",
+   "flags": [
+    "vat-mention"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "tm seed=48"
+  },
+  {
+   "key": "This VAT number could not be confirmed with the EU VAT register (VIES). Check it, or leave the field empty and we will contact you.",
+   "msgid": "This VAT number could not be confirmed with the EU VAT register (VIES). Check it, or leave the field empty and we will contact you.",
+   "msgstr": "Dit btw-nummer kon niet worden bevestigd in het EU-btw-register (VIES). Controleer het nummer, of laat het veld leeg, dan nemen we contact met je op.",
+   "flags": [
+    "vat-mention"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G12,G36"
+  },
+  {
+   "key": "Enter a VAT number valid for %1$s, for example %2$s.",
+   "msgid": "Enter a VAT number valid for %1$s, for example %2$s.",
+   "msgstr": "Voer een btw-nummer in dat geldig is voor %1$s, bijvoorbeeld %2$s.",
+   "flags": [
+    "vat-mention"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G12,G36"
+  },
+  {
+   "key": "United Kingdom",
+   "msgid": "United Kingdom",
+   "msgstr": "Verenigd Koninkrijk",
+   "flags": [
+    "market-bound-uk"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "United Kingdom, English",
+   "msgid": "United Kingdom, English",
+   "msgstr": "Verenigd Koninkrijk, Engels",
+   "flags": [
+    "market-bound-uk"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "Trade supply · UK",
+   "msgid": "Trade supply · UK",
+   "msgstr": "Zakelijke levering · VK",
+   "flags": [
+    "market-bound-uk"
+   ],
+   "note": "UK is rendered \"VK\". Also the default kicker in the Customizer.",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "theme2exsel shows prices only while WooCommerce calculates tax. Switch on WooCommerce > Settings > General > \"Enable tax rates and calculations\", then switch Show prices on. How each price is laid out (excluding VAT with VAT listed separately, one total price, or US sales tax) follows the destination and is set by the theme. Until then every page stays on price on enquiry.",
+   "msgid": "theme2exsel shows prices only while WooCommerce calculates tax. Switch on WooCommerce > Settings > General > \"Enable tax rates and calculations\", then switch Show prices on. How each price is laid out (excluding VAT with VAT listed separately, one total price, or US sales tax) follows the destination and is set by the theme. Until then every page stays on price on enquiry.",
+   "msgstr": "theme2exsel toont prijzen alleen als WooCommerce btw berekent. Schakel WooCommerce > Instellingen > Algemeen > \"Belastingtarieven en -berekeningen inschakelen\" in en zet Prijzen tonen aan. Hoe elke prijs wordt weergegeven (exclusief btw met btw apart vermeld, één totaalprijs, of Amerikaanse sales tax) volgt de bestemming en wordt bepaald door het thema. Tot die tijd blijft elke pagina op prijs op aanvraag staan.",
+   "flags": [
+    "fragment-concatenation",
+    "presentation-bound-vat",
+    "vat-mention"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G10,G11,G12"
+  },
+  {
+   "key": "theme2exsel: prices are switched on, but no destination price presentation is available (the region layer is not active), so every page stays on price on enquiry and the basket, checkout and account pages are closed.",
+   "msgid": "theme2exsel: prices are switched on, but no destination price presentation is available (the region layer is not active), so every page stays on price on enquiry and the basket, checkout and account pages are closed.",
+   "msgstr": "theme2exsel: prijzen staan aan, maar er is geen prijsweergave voor de bestemming beschikbaar (de regiolaag is niet actief), dus elke pagina blijft op prijs op aanvraag staan en de winkelwagen, het afrekenen en de accountpagina's zijn gesloten.",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G01,G10,G11,G26"
+  },
+  {
+   "key": "theme2exsel: the basket, checkout and account pages are closed to shoppers (\"Basket unavailable until pricing is configured\"). Switch on WooCommerce > Settings > General > \"Enable tax rates and calculations\".",
+   "msgid": "theme2exsel: the basket, checkout and account pages are closed to shoppers (\"Basket unavailable until pricing is configured\"). Switch on WooCommerce > Settings > General > \"Enable tax rates and calculations\".",
+   "msgstr": "theme2exsel: de winkelwagen, het afrekenen en de accountpagina's zijn gesloten voor bezoekers (\"Winkelwagen niet beschikbaar totdat de prijzen zijn ingesteld\"). Schakel WooCommerce > Instellingen > Algemeen > \"Belastingtarieven en -berekeningen inschakelen\" in.",
+   "flags": [
+    "fragment-concatenation",
+    "vat-mention"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G01,G26"
+  },
+  {
+   "key": "This page carries no price: trade terms are quoted per customer. A quoted price is exclusive of VAT, and VAT is charged on our VAT invoice.",
+   "msgid": "This page carries no price: trade terms are quoted per customer. A quoted price is exclusive of VAT, and VAT is charged on our VAT invoice.",
+   "msgstr": "Deze pagina toont geen prijs: zakelijke voorwaarden stellen we per klant op. Een geoffreerde prijs is exclusief btw; de btw brengen we in rekening op onze btw-factuur.",
+   "flags": [
+    "presentation-bound-vat",
+    "vat-mention"
+   ],
+   "note": "Reverse charge: for an intra-EU B2B sale with a valid VAT id, btw is reverse-charged (\"btw verlegd\"), not \"charged on our VAT invoice\". The source sentence is wrong for cross-border B2B. It needs a destination-aware string.",
+   "length_waiver": "",
+   "origin": "termbase G08,G12,G13,G27"
+  },
+  {
+   "key": "Terms 9.3",
+   "msgid": "Terms 9.3",
+   "msgstr": "Voorwaarden 9.3",
+   "flags": [
+    "legal-terms"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "Single units welcome; any quantity quoted.",
+   "msgid": "Single units welcome; any quantity quoted.",
+   "msgstr": "Losse stuks welkom; we offreren elk aantal.",
+   "flags": [],
+   "note": "\"offreren\" is standard Dutch B2B usage.",
+   "length_waiver": "",
+   "origin": "termbase G35"
+  },
+  {
+   "key": "To your address, or direct to your end customer. The contract forms when we email a Dispatch Confirmation - or, for goods sent straight to your customer, a Reservation Confirmation.",
+   "msgid": "To your address, or direct to your end customer. The contract forms when we email a Dispatch Confirmation - or, for goods sent straight to your customer, a Reservation Confirmation.",
+   "msgstr": "Naar je eigen adres of rechtstreeks naar je eindklant. De overeenkomst komt tot stand zodra we een Verzendbevestiging mailen, of bij levering rechtstreeks aan je klant een Reserveringsbevestiging.",
+   "flags": [
+    "legal-terms"
+   ],
+   "note": "Capitalised as defined contract terms (Verzendbevestiging, Reserveringsbevestiging), mirroring the source. The NL terms must define them.",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "Terms 5.4, 5.5 and 6.1",
+   "msgid": "Terms 5.4, 5.5 and 6.1",
+   "msgstr": "Voorwaarden 5.4, 5.5 en 6.1",
+   "flags": [
+    "legal-terms"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "Request a return within 14 days of delivery, by email, quoting the invoice number. Authorised hardware returns must be unused and complete in unopened original packaging, returned at your cost within 28 business days of authorisation.",
+   "msgid": "Request a return within 14 days of delivery, by email, quoting the invoice number. Authorised hardware returns must be unused and complete in unopened original packaging, returned at your cost within 28 business days of authorisation.",
+   "msgstr": "Meld een retour binnen 14 dagen na levering per e-mail aan en vermeld het factuurnummer. Goedgekeurde hardwareretouren moeten ongebruikt en compleet zijn, in de ongeopende originele verpakking, en op jouw kosten binnen 28 werkdagen na goedkeuring worden teruggestuurd.",
+   "flags": [
+    "legal-terms"
+   ],
+   "note": "Restates UK trade terms (14 days, 28 business days). Counsel must confirm them against the NL algemene voorwaarden.",
+   "length_waiver": "",
+   "origin": "termbase G24,G27"
+  },
+  {
+   "key": "Returns policy and Terms 12",
+   "msgid": "Returns policy and Terms 12",
+   "msgstr": "Retourbeleid en Voorwaarden 12",
+   "flags": [
+    "legal-terms"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G30"
+  },
+  {
+   "key": "theme2exsel",
+   "msgid": "theme2exsel",
+   "msgstr": "theme2exsel",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "Off (default): every catalogue and product page says \"Price on enquiry\" and offers the quote list. On: the price in the presentation of the destination (excluding VAT with VAT listed separately for the United Kingdom and the Netherlands, one total price elsewhere, US sales tax for the United States), the add-to-basket form, and Product structured data with an offer. Needs WooCommerce tax calculation enabled and a destination price presentation; otherwise it stays off.",
+   "msgid": "Off (default): every catalogue and product page says \"Price on enquiry\" and offers the quote list. On: the price in the presentation of the destination (excluding VAT with VAT listed separately for the United Kingdom and the Netherlands, one total price elsewhere, US sales tax for the United States), the add-to-basket form, and Product structured data with an offer. Needs WooCommerce tax calculation enabled and a destination price presentation; otherwise it stays off.",
+   "msgstr": "Uit (standaard): elke catalogus- en productpagina toont \"Prijs op aanvraag\" en biedt de offertelijst aan. Aan: de prijs in de weergave van de bestemming (exclusief btw met btw apart vermeld voor het Verenigd Koninkrijk en Nederland, één totaalprijs voor overige bestemmingen, Amerikaanse sales tax voor de Verenigde Staten), het formulier om toe te voegen aan de winkelwagen, en gestructureerde productdata met een aanbieding. Vereist dat WooCommerce btw berekent en een prijsweergave voor de bestemming; anders blijft de optie uit.",
+   "flags": [
+    "market-bound-uk",
+    "presentation-bound-vat",
+    "vat-mention"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G02,G04,G10,G11,G12,G20"
+  },
+  {
+   "key": "An order cancelled after dispatch carries a restocking fee; the amount is set out in the terms.",
+   "msgid": "An order cancelled after dispatch carries a restocking fee; the amount is set out in the terms.",
+   "msgstr": "Voor een bestelling die na verzending wordt geannuleerd, rekenen we herinslagkosten; het bedrag staat in de voorwaarden.",
+   "flags": [
+    "legal-terms"
+   ],
+   "note": "\"herinslagkosten\" (restocking fee) is a proposed term (termbase G28). The reviewer must confirm it against the NL terms.",
+   "length_waiver": "",
+   "origin": "termbase G25,G28"
+  },
+  {
+   "key": "Deliver-to label (header)",
+   "msgid": "Deliver-to label (header)",
+   "msgstr": "Label 'Leveren aan' (header)",
+   "flags": [],
+   "note": "Admin label. The quoted value is the front-end string 234.",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "Terms 6",
+   "msgid": "Terms 6",
+   "msgstr": "Voorwaarden 6",
+   "flags": [
+    "legal-terms"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "Trade terms (nine rows)",
+   "msgid": "Trade terms (nine rows)",
+   "msgstr": "Voorwaarden (negen rijen)",
+   "flags": [],
+   "note": "\"Trade\" dropped to fit the budget. Admin-only section title.",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "Resold goods",
+   "msgid": "Resold goods",
+   "msgstr": "Doorverkoop",
+   "flags": [],
+   "note": "Short row label \"Doorverkoop\" (resale). \"Doorverkochte goederen\" breaks the label budget.",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "Once you have resold an item you cannot return it, unless it is found defective within 7 days of delivery.",
+   "msgid": "Once you have resold an item you cannot return it, unless it is found defective within 7 days of delivery.",
+   "msgstr": "Heb je een artikel doorverkocht, dan kun je het niet meer retourneren, tenzij het binnen 7 dagen na levering defect blijkt.",
+   "flags": [
+    "legal-terms"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G24,G32"
+  },
+  {
+   "key": "Terms 12",
+   "msgid": "Terms 12",
+   "msgstr": "Voorwaarden 12",
+   "flags": [
+    "legal-terms"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "Kicker",
+   "msgid": "Kicker",
+   "msgstr": "Bovenkop",
+   "flags": [],
+   "note": "Customizer label for the small line above the H1 (\"kicker\"). \"Bovenkop\" is the Dutch editorial term.",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "Report faulty, damaged or wrong items within 3 working days of receipt.",
+   "msgid": "Report faulty, damaged or wrong items within 3 working days of receipt.",
+   "msgstr": "Meld defecte, beschadigde of verkeerde artikelen binnen 3 werkdagen na ontvangst.",
+   "flags": [
+    "legal-terms"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G16,G32"
+  },
+  {
+   "key": "We assign to you whatever guarantee or warranty rights we hold against the manufacturer. That transfers our rights; it does not add to them.",
+   "msgid": "We assign to you whatever guarantee or warranty rights we hold against the manufacturer. That transfers our rights; it does not add to them.",
+   "msgstr": "We dragen alle garantierechten die we tegenover de fabrikant hebben aan je over. Zo gaan onze rechten op je over; ze worden daarmee niet uitgebreid.",
+   "flags": [
+    "legal-terms"
+   ],
+   "note": "Assignment of manufacturer warranty rights. Counsel must confirm the Dutch legal wording (cessie van garantierechten).",
+   "length_waiver": "",
+   "origin": "termbase P139,G34"
+  },
+  {
+   "key": "Terms 10.1",
+   "msgid": "Terms 10.1",
+   "msgstr": "Voorwaarden 10.1",
+   "flags": [
+    "legal-terms"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "You must register an account and pass our credit checks before you can place an order; a credit account can be applied for and may be refused.",
+   "msgid": "You must register an account and pass our credit checks before you can place an order; a credit account can be applied for and may be refused.",
+   "msgstr": "Om te bestellen moet je een account registreren en onze kredietcontrole doorstaan. Kopen op rekening kun je aanvragen; we kunnen een aanvraag weigeren.",
+   "flags": [
+    "legal-terms"
+   ],
+   "note": "\"kopen op rekening\" renders \"credit account\". Counsel must confirm.",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "Terms 4.1 and 9.8",
+   "msgid": "Terms 4.1 and 9.8",
+   "msgstr": "Voorwaarden 4.1 en 9.8",
+   "flags": [
+    "legal-terms"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "Lime (ink type)",
+   "msgid": "Lime (ink type)",
+   "msgstr": "Lime (donkere tekst)",
+   "flags": [],
+   "note": "Colour-swatch name. \"Lime\" is kept because Dutch uses it for this colour (\"limegroen\").",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "Ink (white type)",
+   "msgid": "Ink (white type)",
+   "msgstr": "Inkt (witte tekst)",
+   "flags": [],
+   "note": "\"Ink\" is the theme's dark navy colour name, rendered literally as \"Inkt\".",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "excl. VAT",
+   "msgid": "excl. VAT",
+   "msgstr": "excl. btw",
+   "flags": [
+    "fragment-concatenation",
+    "presentation-bound-vat",
+    "vat-mention"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G12"
+  },
+  {
+   "key": "plus applicable sales tax",
+   "msgid": "plus applicable sales tax",
+   "msgstr": "plus toepasselijke sales tax",
+   "flags": [
+    "fragment-concatenation",
+    "vat-mention"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "Could not save in this browser (storage blocked). Use \"Ask a question\" instead.",
+   "msgid": "Could not save in this browser (storage blocked). Use \"Ask a question\" instead.",
+   "msgstr": "Opslaan in deze browser is niet gelukt (opslag geblokkeerd). Gebruik in plaats daarvan \"Stel een vraag\".",
+   "flags": [],
+   "note": "Quotes the button label 205 (\"Stel een vraag\").",
+   "length_waiver": "",
+   "origin": "termbase P023"
+  },
+  {
+   "key": "%d items left.",
+   "msgid": "%d items left.",
+   "msgstr": "Nog %d artikelen.",
+   "flags": [
+    "source-i18n-defect"
+   ],
+   "note": "The count is not passed through _n(). \"Nog 1 artikelen.\" is possible.",
+   "length_waiver": "",
+   "origin": "termbase G32"
+  },
+  {
+   "key": "Quote request (%d items)",
+   "msgid": "Quote request (%d items)",
+   "msgstr": "Offerteaanvraag (%d artikelen)",
+   "flags": [
+    "source-i18n-defect"
+   ],
+   "note": "The count is not passed through _n().",
+   "length_waiver": "",
+   "origin": "termbase G03,G04,G32"
+  },
+  {
+   "key": "Please quote trade pricing, availability and lead time.",
+   "msgid": "Please quote trade pricing, availability and lead time.",
+   "msgstr": "Graag ontvang ik een offerte met zakelijke prijzen, beschikbaarheid en levertijd.",
+   "flags": [],
+   "note": "Email body written by the customer to the shop (first person \"ik\").",
+   "length_waiver": "",
+   "origin": "termbase G04,G07,G14,G15"
+  },
+  {
+   "key": "Company:\nContact name:\nDelivery postcode:\nVAT number:\nNeeded by:",
+   "msgid": "Company:\nContact name:\nDelivery postcode:\nVAT number:\nNeeded by:",
+   "msgstr": "Bedrijf:\nContactpersoon:\nPostcode afleveradres:\nBtw-nummer:\nGewenste leverdatum:",
+   "flags": [
+    "vat-mention"
+   ],
+   "note": "Email form scaffold written by the customer. \"Needed by\" is rendered \"Gewenste leverdatum\". Line breaks are preserved (4).",
+   "length_waiver": "",
+   "origin": "termbase G12,G36"
+  },
+  {
+   "key": "%d answers on this page",
+   "msgid": "%d answers on this page",
+   "msgstr": "%d antwoorden op deze pagina",
+   "flags": [
+    "source-i18n-defect"
+   ],
+   "note": "The count is not passed through _n().",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "Open your quote list (%d)",
+   "msgid": "Open your quote list (%d)",
+   "msgstr": "Open je offertelijst (%d)",
+   "flags": [
+    "source-i18n-defect"
+   ],
+   "note": "The count in brackets is fine in both forms.",
+   "length_waiver": "",
+   "origin": "termbase G02,G04"
+  },
+  {
+   "key": "%1$d of %2$d loaded results contain those words. Press Refine to search the whole catalogue.",
+   "msgid": "%1$d of %2$d loaded results contain those words. Press Refine to search the whole catalogue.",
+   "msgstr": "%1$d van %2$d geladen resultaten bevatten die woorden. Druk op Verfijnen om de hele catalogus te doorzoeken.",
+   "flags": [],
+   "note": "\"Verfijnen\" quotes the button label 336.",
+   "length_waiver": "",
+   "origin": "termbase G20,G33"
+  },
+  {
+   "key": "See all new in",
+   "msgid": "See all new in",
+   "msgstr": "Bekijk nieuwkomers",
+   "flags": [],
+   "note": "\"nieuwkomers\" is used to stay within the label budget. The alternative \"Alle nieuwe producten\" is 1 char over.",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "%1$s items in %2$s",
+   "msgid": "%1$s items in %2$s",
+   "msgstr": "%1$s artikelen in %2$s",
+   "flags": [
+    "source-i18n-defect"
+   ],
+   "note": "The count is not passed through _n(). This is part of the home sentence built by 164.",
+   "length_waiver": "",
+   "origin": "termbase G32"
+  },
+  {
+   "key": "and",
+   "msgid": "and",
+   "msgstr": "en",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "Prices excl. VAT; VAT shown separately at checkout. Add to your basket, or build a quote list and we reply with trade terms.",
+   "msgid": "Prices excl. VAT; VAT shown separately at checkout. Add to your basket, or build a quote list and we reply with trade terms.",
+   "msgstr": "Prijzen excl. btw; btw wordt apart getoond bij het afrekenen. Leg artikelen in je winkelwagen, of stel een offertelijst samen, dan sturen we je onze zakelijke voorwaarden.",
+   "flags": [
+    "presentation-bound-vat",
+    "vat-mention"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G01,G02,G04,G08,G12,G26"
+  },
+  {
+   "key": "Sales tax calculated at checkout. Add to your basket, or build a quote list and we reply with trade terms.",
+   "msgid": "Sales tax calculated at checkout. Add to your basket, or build a quote list and we reply with trade terms.",
+   "msgstr": "Sales tax wordt berekend bij het afrekenen. Leg artikelen in je winkelwagen, of stel een offertelijst samen, dan sturen we je onze zakelijke voorwaarden.",
+   "flags": [
+    "vat-mention"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G01,G02,G04,G08,G26"
+  },
+  {
+   "key": "%1$s supplies UK trade buyers: %2$s. %3$s",
+   "msgid": "%1$s supplies UK trade buyers: %2$s. %3$s",
+   "msgstr": "%1$s levert aan zakelijke klanten in het VK: %2$s. %3$s",
+   "flags": [
+    "market-bound-uk"
+   ],
+   "note": "The sentence is joined from 160, 161 and the tail 162/163. Check the rendered home page.",
+   "length_waiver": "",
+   "origin": "termbase G06"
+  },
+  {
+   "key": "Shop now",
+   "msgid": "Shop now",
+   "msgstr": "Bekijk nu",
+   "flags": [],
+   "note": "Hero-tile CTA. The shop is price-on-enquiry by default, so \"Bekijk nu\" is used instead of a buy verb.",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "slide",
+   "msgid": "slide",
+   "msgstr": "dia",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "carousel",
+   "msgid": "carousel",
+   "msgstr": "carrousel",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "See more",
+   "msgid": "See more",
+   "msgstr": "Bekijk meer",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "A visually hidden \" in %s\" (191) follows it: \"Bekijk meer in Servers\".",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "%s items",
+   "msgid": "%s items",
+   "msgstr": "%s artikelen",
+   "flags": [
+    "source-i18n-defect"
+   ],
+   "note": "The count is not passed through _n().",
+   "length_waiver": "",
+   "origin": "termbase G32"
+  },
+  {
+   "key": "in %s",
+   "msgid": "in %s",
+   "msgstr": "in %s",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "total price",
+   "msgid": "total price",
+   "msgstr": "totaalprijs",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "%s excl. VAT",
+   "msgid": "%s excl. VAT",
+   "msgstr": "%s excl. btw",
+   "flags": [
+    "presentation-bound-vat",
+    "vat-mention"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G12"
+  },
+  {
+   "key": "VAT %s",
+   "msgid": "VAT %s",
+   "msgstr": "Btw %s",
+   "flags": [
+    "vat-mention"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G12"
+  },
+  {
+   "key": "Total incl. VAT %s",
+   "msgid": "Total incl. VAT %s",
+   "msgstr": "Totaal incl. btw %s",
+   "flags": [
+    "presentation-bound-vat",
+    "vat-mention"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G12"
+  },
+  {
+   "key": "Sales tax %s",
+   "msgid": "Sales tax %s",
+   "msgstr": "Sales tax %s",
+   "flags": [
+    "vat-mention"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "Reverse charge: VAT is accounted for by the buyer.",
+   "msgid": "Reverse charge: VAT is accounted for by the buyer.",
+   "msgstr": "Btw verlegd: de btw wordt door de afnemer aangegeven.",
+   "flags": [
+    "vat-mention"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G12"
+  },
+  {
+   "key": "Prices are shown excluding VAT, with the VAT amount listed separately.",
+   "msgid": "Prices are shown excluding VAT, with the VAT amount listed separately.",
+   "msgstr": "Prijzen worden getoond exclusief btw, met het btw-bedrag apart vermeld.",
+   "flags": [
+    "presentation-bound-vat",
+    "vat-mention"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G12"
+  },
+  {
+   "key": "Prices exclude applicable sales tax, which is shown before you pay.",
+   "msgid": "Prices exclude applicable sales tax, which is shown before you pay.",
+   "msgstr": "Prijzen zijn exclusief geldende sales tax, die wordt getoond voordat je betaalt.",
+   "flags": [
+    "vat-mention"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "Enquire about this product",
+   "msgid": "Enquire about this product",
+   "msgstr": "Informeer naar dit product",
+   "flags": [],
+   "note": "\"Informeer naar\" is the natural Dutch CTA for \"Enquire about\".",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "Minimum order: %s",
+   "msgid": "Minimum order: %s",
+   "msgstr": "Minimumafname: %s",
+   "flags": [],
+   "note": "\"Minimumafname\" is Dutch B2B usage for minimum order quantity.",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "UK business supplier",
+   "msgid": "UK business supplier",
+   "msgstr": "B2B-leverancier in het VK",
+   "flags": [
+    "market-bound-uk"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "Add to quote",
+   "msgid": "Add to quote",
+   "msgstr": "Zet op offertelijst",
+   "flags": [],
+   "note": "Same label as 221, so the two quote buttons read the same.",
+   "length_waiver": "Same label as \"Add to quote list\" (B-HIGH-001 fix), so the two quote buttons read the same; 19 chars > this msgid's own 18-char budget.",
+   "origin": "termbase G04"
+  },
+  {
+   "key": "Hello, sign in",
+   "msgid": "Hello, sign in",
+   "msgstr": "Hallo, log in",
+   "flags": [],
+   "note": "Amazon.nl uses \"Hallo, inloggen\". The imperative \"log in\" follows the verb-first CTA rule.",
+   "length_waiver": "",
+   "origin": "termbase G17"
+  },
+  {
+   "key": "Account & Lists",
+   "msgid": "Account & Lists",
+   "msgstr": "Account en lijsten",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "Header pair with 232/233 (small line) above this bold line.",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "& Orders",
+   "msgid": "& Orders",
+   "msgstr": "& bestellingen",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "Header bold line under 42 \"Retourneren\". Renders \"Retourneren / & bestellingen\".",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "Your",
+   "msgid": "Your",
+   "msgstr": "Jouw",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "Header small line above 238 \"Offertelijst\". Renders \"Jouw / Offertelijst\".",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "MPN / SKU",
+   "msgid": "MPN / SKU",
+   "msgstr": "MPN / art.nr.",
+   "flags": [],
+   "note": "MPN is kept (international). \"art.nr.\" is lowercase after the slash to fit the code row.",
+   "length_waiver": "",
+   "origin": "termbase G22"
+  },
+  {
+   "key": "%1$s of %2$s %3$s",
+   "msgid": "%1$s of %2$s %3$s",
+   "msgstr": "%1$s van %2$s %3$s",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "Rendered as \"<b>1–24</b> van <b>109</b> resultaten\".",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "Sort by",
+   "msgid": "Sort by",
+   "msgstr": "Sorteer op",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "tm seed=34"
+  },
+  {
+   "key": "Go",
+   "msgid": "Go",
+   "msgstr": "Sorteer",
+   "flags": [],
+   "note": "No-JS submit button of the sort form, so \"Sorteer\" is used instead of a literal \"Ga\".",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "results",
+   "msgid": "results",
+   "msgstr": "resultaten",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "Visually hidden suffix of \"Laad meer\" (267).",
+   "length_waiver": "",
+   "origin": "termbase G33"
+  },
+  {
+   "key": "items",
+   "msgid": "items",
+   "msgstr": "artikelen",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "Visually hidden suffix after a count in the footer.",
+   "length_waiver": "",
+   "origin": "termbase G32"
+  },
+  {
+   "key": "Footer",
+   "msgid": "Footer",
+   "msgstr": "Voettekst",
+   "flags": [],
+   "note": "ARIA landmark label for the footer. \"Voettekst\" is used instead of the English \"Footer\".",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "Nothing saved yet. Use \"Add to quote list\" on any product.",
+   "msgid": "Nothing saved yet. Use \"Add to quote list\" on any product.",
+   "msgstr": "Nog niets bewaard. Gebruik \"Zet op offertelijst\" bij elk product.",
+   "flags": [],
+   "note": "Quotes the button label (now \"Zet op offertelijst\", B-HIGH-001 fix).",
+   "length_waiver": "",
+   "origin": "termbase G02,G04"
+  },
+  {
+   "key": "this product",
+   "msgid": "this product",
+   "msgstr": "dit product",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "How do I get a price for %s?",
+   "msgid": "How do I get a price for %s?",
+   "msgstr": "Hoe krijg ik een prijs voor %s?",
+   "flags": [],
+   "note": "FAQ question in the buyer's voice (\"ik\"). The shop's answers use \"je\".",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "Can you deliver direct to my customer?",
+   "msgid": "Can you deliver direct to my customer?",
+   "msgstr": "Kunnen jullie rechtstreeks aan mijn klant leveren?",
+   "flags": [],
+   "note": "The buyer's voice addresses the shop as \"jullie\". This is correct in the je register.",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "VAT",
+   "msgid": "VAT",
+   "msgstr": "Btw",
+   "flags": [
+    "vat-mention"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G12"
+  },
+  {
+   "key": "VAT is shown on our VAT invoice.",
+   "msgid": "VAT is shown on our VAT invoice.",
+   "msgstr": "De btw staat op onze btw-factuur.",
+   "flags": [
+    "vat-mention"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G12,G13,G27"
+  },
+  {
+   "key": "Prices, VAT and delivery come from the store at the moment this page is shown.",
+   "msgid": "Prices, VAT and delivery come from the store at the moment this page is shown.",
+   "msgstr": "Prijzen, btw en levering komen uit de winkel op het moment dat deze pagina wordt getoond.",
+   "flags": [
+    "vat-mention"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G12,G24"
+  },
+  {
+   "key": "Your trade account",
+   "msgid": "Your trade account",
+   "msgstr": "Je zakelijke account",
+   "flags": [],
+   "note": "Uses \"je zakelijke account\" (possessive with inflected adjective). 176 uses \"Zakelijk account\" (het-word, no article).",
+   "length_waiver": "",
+   "origin": "termbase G09"
+  },
+  {
+   "key": "Prices excl. VAT; VAT shown separately at checkout, and delivery is shown here before checkout.",
+   "msgid": "Prices excl. VAT; VAT shown separately at checkout, and delivery is shown here before checkout.",
+   "msgstr": "Prijzen excl. btw; btw wordt apart getoond bij het afrekenen, en de verzendkosten zie je hier voordat je afrekent.",
+   "flags": [
+    "presentation-bound-vat",
+    "vat-mention"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G12,G26"
+  },
+  {
+   "key": "Sales tax calculated at checkout, and delivery is shown here before checkout.",
+   "msgid": "Sales tax calculated at checkout, and delivery is shown here before checkout.",
+   "msgstr": "Sales tax wordt berekend bij het afrekenen, en de verzendkosten zie je hier voordat je afrekent.",
+   "flags": [
+    "vat-mention"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G26"
+  },
+  {
+   "key": "Your details, delivery and payment on one page. Prices excl. VAT; VAT shown separately at checkout, and the order total includes delivery.",
+   "msgid": "Your details, delivery and payment on one page. Prices excl. VAT; VAT shown separately at checkout, and the order total includes delivery.",
+   "msgstr": "Je gegevens, verzending en betaling op één pagina. Prijzen excl. btw; btw wordt apart getoond bij het afrekenen, en het totaalbedrag van de bestelling is inclusief verzendkosten.",
+   "flags": [
+    "presentation-bound-vat",
+    "vat-mention"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G12,G26"
+  },
+  {
+   "key": "Your details, delivery and payment on one page. Sales tax calculated at checkout, and the order total includes delivery.",
+   "msgid": "Your details, delivery and payment on one page. Sales tax calculated at checkout, and the order total includes delivery.",
+   "msgstr": "Je gegevens, verzending en betaling op één pagina. Sales tax wordt berekend bij het afrekenen, en het totaalbedrag van de bestelling is inclusief verzendkosten.",
+   "flags": [
+    "vat-mention"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G26"
+  },
+  {
+   "key": "results for “%s”",
+   "msgid": "results for “%s”",
+   "msgstr": "resultaten voor “%s”",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G33"
+  },
+  {
+   "key": ", led by %s",
+   "msgid": ", led by %s",
+   "msgstr": ", vooral van %s",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "Appended to 352: \"12 resultaten voor “ssd” bij X, vooral van Samsung, Kingston\".",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": ". Add to your basket, or build a quote list and we reply with trade terms.",
+   "msgid": ". Add to your basket, or build a quote list and we reply with trade terms.",
+   "msgstr": ". Leg artikelen in je winkelwagen, of stel een offertelijst samen, dan sturen we je onze zakelijke voorwaarden.",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G01,G02,G04,G08"
+  },
+  {
+   "key": ". Pricing is on enquiry: add items to a quote list and we reply with trade pricing.",
+   "msgid": ". Pricing is on enquiry: add items to a quote list and we reply with trade pricing.",
+   "msgstr": ". Prijs op aanvraag: zet artikelen op een offertelijst, dan sturen we je zakelijke prijzen.",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G02,G04,G07,G11,G32"
+  },
+  {
+   "key": "A trade-catalogue theme for WordPress and WooCommerce. The proven information architecture of a large marketplace - header belt with department search, department strip, list-row results with a refinement sidebar, a datasheet product page with a sticky buy box, card-row home page - rendered in its own teal and amber design system. Price on enquiry by default with a client-side quote list; prices rendered per destination (excluding VAT with VAT shown separately, one VAT-inclusive total, or plus applicable sales tax, depending on where the buyer is) and the WooCommerce basket when switched on. No sale flashes, was-prices, star ratings, reviews or best-seller badges, ever. A first-party automated helper answers from the page and your published terms. One JSON-LD graph per page, AI search crawlers allowed in robots.txt. Fonts, scripts and styles are all local: no third-party request at page load; manufacturer documents open on demand as plain links.",
+   "msgid": "A trade-catalogue theme for WordPress and WooCommerce. The proven information architecture of a large marketplace - header belt with department search, department strip, list-row results with a refinement sidebar, a datasheet product page with a sticky buy box, card-row home page - rendered in its own teal and amber design system. Price on enquiry by default with a client-side quote list; prices rendered per destination (excluding VAT with VAT shown separately, one VAT-inclusive total, or plus applicable sales tax, depending on where the buyer is) and the WooCommerce basket when switched on. No sale flashes, was-prices, star ratings, reviews or best-seller badges, ever. A first-party automated helper answers from the page and your published terms. One JSON-LD graph per page, AI search crawlers allowed in robots.txt. Fonts, scripts and styles are all local: no third-party request at page load; manufacturer documents open on demand as plain links.",
+   "msgstr": "Een handelscatalogusthema voor WordPress en WooCommerce. De bewezen informatiearchitectuur van een grote marktplaats - een headerbalk met zoeken per afdeling, een afdelingenstrook, resultaten in lijstrijen met een verfijningszijbalk, een productpagina als datasheet met een vaste bestelbox en een homepage van kaartrijen - weergegeven in een eigen ontwerpsysteem in teal en amber. Standaard prijs op aanvraag met een offertelijst in de browser; prijzen worden per bestemming weergegeven (exclusief btw met de btw apart vermeld, één totaalprijs inclusief btw, of vermeerderd met de geldende sales tax, afhankelijk van waar de koper zich bevindt) en de WooCommerce-winkelwagen zodra die is ingeschakeld. Nooit uitverkoopmeldingen, van-voor-prijzen, sterrenbeoordelingen, reviews of bestsellerbadges. Een automatische hulpfunctie van de site zelf antwoordt op basis van de pagina en je gepubliceerde voorwaarden. Eén JSON-LD-graaf per pagina; AI-zoekcrawlers toegestaan in robots.txt. Lettertypen, scripts en stijlen staan allemaal lokaal: geen verzoek aan derden bij het laden van de pagina; documenten van fabrikanten openen op verzoek als gewone links.",
+   "flags": [
+    "presentation-bound-vat",
+    "vat-mention"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase P139,G01,G02,G04,G10,G11,G12,G18,G33,G34"
+  },
+  {
+   "key": ". Browse by department or brand, add to your basket, or build a quote list and we reply with trade terms.",
+   "msgid": ". Browse by department or brand, add to your basket, or build a quote list and we reply with trade terms.",
+   "msgstr": ". Blader per categorie of merk, leg artikelen in je winkelwagen, of stel een offertelijst samen, dan sturen we je onze zakelijke voorwaarden.",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G01,G02,G04,G05,G08"
+  },
+  {
+   "key": ", supplied to trade with pricing on enquiry. Browse by department or brand, add what you need to a quote list, and we reply with trade pricing, availability and lead time.",
+   "msgid": ", supplied to trade with pricing on enquiry. Browse by department or brand, add what you need to a quote list, and we reply with trade pricing, availability and lead time.",
+   "msgstr": ", voor zakelijke klanten met prijs op aanvraag. Zoek op categorie of merk, zet wat je nodig hebt op een offertelijst, dan antwoorden we met zakelijke prijzen, beschikbaarheid en levertijd.",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G02,G04,G05,G07,G11,G14,G15"
+  },
+  {
+   "key": "results in %s",
+   "msgid": "results in %s",
+   "msgstr": "resultaten in %s",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G33"
+  },
+  {
+   "key": "%d fact",
+   "msgid": "%d fact",
+   "msgstr": {
+    "0": "%d kenmerk",
+    "1": "%d kenmerken"
+   },
+   "flags": [],
+   "note": "\"facts\" (spec rows) is counted as kenmerk/kenmerken. The heading 356 uses \"Kerngegevens\".",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "e.g. weight, colour, warranty",
+   "msgid": "e.g. weight, colour, warranty",
+   "msgstr": "bijv. gewicht, kleur, garantie",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase P133,P135"
+  },
+  {
+   "key": "opens the manufacturer’s site",
+   "msgid": "opens the manufacturer’s site",
+   "msgstr": "opent de website van de fabrikant",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase P139,G34"
+  },
+  {
+   "key": "e.g. which interfaces, can you deliver to my customer",
+   "msgid": "e.g. which interfaces, can you deliver to my customer",
+   "msgstr": "bijv. welke aansluitingen, kunnen jullie aan mijn klant leveren",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "Placeholder example in the buyer's voice (\"jullie\").",
+   "length_waiver": "",
+   "origin": "termbase P130"
+  },
+  {
+   "key": "Only you can see this note: the product title is not shown to shoppers because it fails the theme’s DMCC content gate (a promotion name, a price, rating, rank or urgency claim, or a number that binds to no unit). Shoppers see the SKU as the heading and the product is hidden from listings until the title is edited.",
+   "msgid": "Only you can see this note: the product title is not shown to shoppers because it fails the theme’s DMCC content gate (a promotion name, a price, rating, rank or urgency claim, or a number that binds to no unit). Shoppers see the SKU as the heading and the product is hidden from listings until the title is edited.",
+   "msgstr": "Alleen jij ziet deze melding: de producttitel wordt niet aan bezoekers getoond, omdat hij niet door de DMCC-contentcontrole van het thema komt (een actienaam, een prijs, beoordeling, ranking of urgentieclaim, of een getal zonder eenheid). Bezoekers zien het artikelnummer als kop, en het product is verborgen in overzichten tot je de titel aanpast.",
+   "flags": [
+    "market-bound-uk"
+   ],
+   "note": "Admin-only note (visible to shop managers). Names the UK DMCC content gate.",
+   "length_waiver": "",
+   "origin": "termbase G22"
+  },
+  {
+   "key": "by",
+   "msgid": "by",
+   "msgstr": "van",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "Byline before the brand link: \"van Samsung\".",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "The %1$s",
+   "msgid": "The %1$s",
+   "msgstr": "%1$s",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "The English article \"The\" is dropped: the Dutch article (de/het) depends on the product noun, and a brand-led product name reads correctly without one. The full sentence is 415 + 416 + 417 + 418/419: \"<b>Naam</b> (fabrikantnummer X) is gemaakt door Merk en wordt zakelijk geleverd ...\".",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "(part number %s)",
+   "msgid": "(part number %s)",
+   "msgstr": "(fabrikantnummer %s)",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "The PHP passes the SKU into this \"part number\" slot. It is rendered with the termbase \"fabrikantnummer\" as in the source. The reviewer should decide whether it should say \"artikelnummer\".",
+   "length_waiver": "",
+   "origin": "termbase G21"
+  },
+  {
+   "key": "is made by %s and",
+   "msgid": "is made by %s and",
+   "msgstr": "is gemaakt door %s en",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "See 415.",
+   "length_waiver": "",
+   "origin": "draft"
+  },
+  {
+   "key": "is supplied to trade, and quotes are available for larger quantities.",
+   "msgid": "is supplied to trade, and quotes are available for larger quantities.",
+   "msgstr": "wordt zakelijk geleverd, en voor grotere aantallen kun je een offerte aanvragen.",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G04"
+  },
+  {
+   "key": "is supplied to trade with pricing on enquiry.",
+   "msgid": "is supplied to trade with pricing on enquiry.",
+   "msgstr": "wordt zakelijk geleverd, met prijs op aanvraag.",
+   "flags": [
+    "fragment-concatenation"
+   ],
+   "note": "",
+   "length_waiver": "",
+   "origin": "termbase G11"
+  },
+  {
+   "key": "In %s’s words",
+   "msgid": "In %s’s words",
+   "msgstr": "Volgens %s",
+   "flags": [],
+   "note": "\"Volgens %s\" (according to Brand) is used because \"In de woorden van %s\" breaks the budget.",
+   "length_waiver": "",
+   "origin": "draft"
+  }
+ ]
+}

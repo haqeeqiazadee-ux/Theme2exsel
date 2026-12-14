@@ -1,0 +1,41 @@
+name: T2X brand count and ad script tests
+
+on:
+  pull_request:
+    paths:
+      - 'scripts/marketing/qualified_brand_count.py'
+      - 'scripts/t2x_envision/launch48h/dynamic/google_ads_script.js'
+      - 'tests/marketing/test_qualified_brand_count.py'
+      - 'tests/t2x_envision/test_ad_copy_r47.py'
+      - '.github/workflows/t2x-brand-count-tests.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/marketing/qualified_brand_count.py'
+      - 'scripts/t2x_envision/launch48h/dynamic/google_ads_script.js'
+      - 'tests/marketing/test_qualified_brand_count.py'
+      - 'tests/t2x_envision/test_ad_copy_r47.py'
+      - '.github/workflows/t2x-brand-count-tests.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  offline-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTEST_DISABLE_PLUGIN_AUTOLOAD: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install test dependencies
+        run: python -m pip install pytest openpyxl
+      # No credentials or live services: the Ads script is read as text, the brand count runs on fixtures.
+      - name: Run offline tests from repository root
+        run: >-
+          python -m pytest -q
+          tests/marketing/test_qualified_brand_count.py
+          tests/t2x_envision/test_ad_copy_r47.py

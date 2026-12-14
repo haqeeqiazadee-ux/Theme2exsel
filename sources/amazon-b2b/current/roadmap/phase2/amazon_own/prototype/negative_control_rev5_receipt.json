@@ -1,0 +1,52 @@
+{
+ "channels": [
+  "spec_value",
+  "spec_value_appended",
+  "spec_name",
+  "bullet",
+  "reason",
+  "icecat_description",
+  "icecat_title",
+  "doc_label",
+  "rf_description",
+  "rf_spec"
+ ],
+ "corpus": {
+  "forbidden": 179,
+  "positive": 53,
+  "bad_names": 23,
+  "from_codex_round_4": {
+   "forbidden": 90,
+   "positive": 30
+  },
+  "intentionally_blocked": {
+   "5 star hotel grade finish": "a machine cannot tell a star QUALITY grade from a star RATING, and on a product page the rating reading is the one that carries DMCC risk. Rev 4 kept this as a positive control; rev 5 blocks it and says so here."
+  }
+ },
+ "dead_channels": [],
+ "leaks": [],
+ "positives_removed": [],
+ "names_rendered": [],
+ "live": {
+  "spec_value": "html+jsonld",
+  "spec_value_appended": "html+jsonld",
+  "spec_name": "html+jsonld",
+  "bullet": "html",
+  "reason": "html",
+  "icecat_description": "+jsonld",
+  "icecat_title": "html+jsonld",
+  "doc_label": "html",
+  "rf_description": "html",
+  "rf_spec": "html+jsonld"
+ },
+ "glossary_path_closed": true,
+ "verdict": "PASS",
+ "jobs": 10,
+ "counts": {
+  "leaks": 0,
+  "positives_removed": 0,
+  "names_rendered": 0,
+  "dead_channels": 0,
+  "cases": 3666
+ }
+}

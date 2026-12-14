@@ -1,0 +1,26 @@
+{
+  "task_id": "CODEX-20261208-PR890-SCHEDULER",
+  "agent": "codex",
+  "files": [
+    {
+      "path": "S:\\q\\wp2-wt\\qa\\envision-connect\\test_assistant_bridge_runtime.php",
+      "sha256": "6a080f10446116ac8dc09f0a98c94ae4e21afe53552490bfdc6c32e23fa45b7e"
+    },
+    {
+      "path": "S:\\q\\wp2-wt\\qa\\envision-connect\\validation\\pr890-stub-fix\\change.patch",
+      "sha256": "cdeb26829f499d19e1150abe52703841b38b537e45ed7498963d307f767baf05"
+    },
+    {
+      "path": "S:\\q\\wp2-wt\\qa\\envision-connect\\validation\\pr890-stub-fix\\review.txt",
+      "sha256": "9667acfd48190f5b00ccf8fab7030ffe6f412990e535cbb7895ac7ea98f6a784"
+    },
+    {
+      "path": "S:\\q\\wp2-wt\\qa\\envision-connect\\validation\\pr890-stub-fix\\scan.py",
+      "sha256": "32a3a28d355a63eb2eda209e1693851424562f0b37b2d5b8ff09f7b5c2122d06"
+    },
+    {
+      "path": "S:\\q\\wp2-wt\\qa\\envision-connect\\validation\\pr890-stub-fix\\scan.txt",
+      "sha256": "af4d84b661f0815ee0374d9d548fd0cc9852abd5cf0aa6beb4eb91bdd392e307"
+    }
+  ]
+}

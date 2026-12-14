@@ -1,0 +1,22 @@
+{
+ "change": "M13b feed id = live Woo SKU verbatim else Woo product id (UPI contract s6); store_read reads sku; scope-file SKU map removed",
+ "path": "C:/q/envision-48h-launch/dynamic/ads_engine.py",
+ "after_sha256": "7568b2cf3819f2da63d0922fa199c8759c852d79039f9735a88589693b5d6fe6",
+ "backup": "C:/q/envision-48h-launch/dynamic/ads_engine.py.bak_m13b_20261130",
+ "before_sha256": "e5f027dd009766df4777ca0d6e2451d3e5a4404fc667dcf57161db882208ef91",
+ "diff": "C:/q/icqa/m12/codex-r1/in/ads_engine.diff",
+ "diff_sha256": "2681f21ab64da0285728ccf12696714bb9c95c986637180da5d361564211136c",
+ "revert": "copy the backup over ads_engine.py",
+ "date": "2026-11-30",
+ "approved_by": "UPI lead accepted correction; controller FOUNDER-DELEGATED APPROVAL",
+ "repo_copy": "scripts/t2x_envision/launch48h/dynamic/ads_engine.py (sanitized import, PROVENANCE.md); this PR ports the same diff",
+ "parity": "406/406 ids match across Meta feed, Meta pixel, Google tag and Merchant feed; 4 case-only changes accepted by the UPI lead",
+ "p2fix_20261201": {
+  "change": "decide() reads page.get('sku'); item_id() treats None as empty (Codex PR604-R1-01)",
+  "before_sha256": "7568b2cf3819f2da63d0922fa199c8759c852d79039f9735a88589693b5d6fe6",
+  "after_sha256": "504293985c8632d8b509100c05b5ace5ee85e5a2f70c330c2fa5c67b836101f8",
+  "backup": "C:/q/envision-48h-launch/dynamic/ads_engine.py.bak_p2fix_20261201",
+  "diff": "C:/q/icqa/m12/ae_p2fix_live.diff",
+  "revert": "copy the backup over ads_engine.py"
+ }
+}

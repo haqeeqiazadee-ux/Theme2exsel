@@ -1,0 +1,56 @@
+{
+  "agent": "codex",
+  "reviewer": "Claude Opus",
+  "resolved_model": "claude-opus-5-5",
+  "review_mode": "Full supplied prompt text only; no website or repository inspection by reviewer",
+  "reviewer_tool_calls": 0,
+  "prompt_sha256": "487c9dd2bed5f65d9d4ab24e10aaea2aaa7cb189f4d78daa67953062b04cbee0",
+  "review_sha256": "4dbbad34e39ba272a03741b16af2b185e17a768e8765d50d7e106395c53fd667",
+  "verdict": "PASS WITH CHANGES",
+  "score": 7.5,
+  "codex_execution_verdict": "Revise the prompt before design execution; no website or original prompt changed in this QA task.",
+  "findings": {
+    "F1": {
+      "decision": "ACCEPT",
+      "reason": "The generic identifier/category trigger contradicts file-first services. Explicit per-service entry slots are required."
+    },
+    "F2": {
+      "decision": "ACCEPT AS DESIGN IMPROVEMENT",
+      "reason": "The palette is a proposed creative direction, not inherently a defect or founder requirement. Two contrasting compositions and a brand-specific rejection test reduce repeated generic outcomes."
+    },
+    "F3": {
+      "decision": "PARTIAL",
+      "reason": "The values were verified in the preceding website task, so calling them never verified would be inaccurate. Clarify previously verified on29October2026, require current source/date provenance and recheck before publication; no hard-coded stale assertions."
+    },
+    "F4": {
+      "decision": "ACCEPT",
+      "reason": "Specify interactive vs static state coverage and separate prototype lab/baseline evidence from production release claims."
+    },
+    "F5": {
+      "decision": "ACCEPT",
+      "reason": "Name integrations/yousell/theme2exsel-services explicitly."
+    },
+    "F6": {
+      "decision": "ACCEPT",
+      "reason": "Differentiate primary totals from secondary service and cross-sell pricing while preserving readability."
+    },
+    "F7": {
+      "decision": "ACCEPT",
+      "reason": "State GBP charge currency for worldwide visitors and do not imply unsupported currency conversion."
+    },
+    "F8": {
+      "decision": "ACCEPT",
+      "reason": "Translate product-equivalence uncertainty into buyer-facing wording rather than describing search mechanics."
+    },
+    "F9": {
+      "decision": "ACCEPT",
+      "reason": "Define five-second intent as heuristic until tested; explicit radio keyboard semantics and logged-in/session-expiry states improve acceptance."
+    },
+    "F10": {
+      "decision": "REJECT AS STATED",
+      "reason": "The supplied founder protocol explicitly requests a quick Codex sanity pass, not a mandatory Claude pass. Keep Codex final QA; record the independently authorized Claude Opus review without rewriting the rule."
+    }
+  },
+  "changes_applied_to_original_prompt": false,
+  "initial_access_failure": "First Opus attempt could not read local files; no alternate file access attempted. A new text-only Opus review received the authorized prompt text and used zero tools."
+}

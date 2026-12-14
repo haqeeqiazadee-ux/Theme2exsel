@@ -1,0 +1,130 @@
+[
+ [
+  "0 rollback + off + seed",
+  [
+   [
+    0,
+    "Success: rolled back 13 pages"
+   ],
+   "nl_active=0 marked=[] seo_title=PREEXISTING-TITLE seo_desc=none",
+   "nl_active=0 marked=[] seo_title=PREEXISTING-TITLE seo_desc=none"
+  ]
+ ],
+ [
+  "X after-persist-before-export: interrupted apply exit",
+  9
+ ],
+ [
+  "   state (seed visible = SEO not yet written; ours = written)",
+  "nl_active=1 marked={\"publish\":13} seo_title=PREEXISTING-TITLE seo_desc=none"
+ ],
+ [
+  "   receipt seo_prev persisted",
+  {
+   "title-home-wpseo": "PREEXISTING-TITLE"
+  }
+ ],
+ [
+  "   clean re-apply",
+  [
+   0,
+   "Success: created 13 pages; nl active"
+  ]
+ ],
+ [
+  "   state",
+  "nl_active=1 marked={\"publish\":13} seo_title=IT-hardware voor de zake seo_desc=none"
+ ],
+ [
+  "   seo_prev after re-apply (must still be the ORIGINAL)",
+  {
+   "title-home-wpseo": "PREEXISTING-TITLE"
+  }
+ ],
+ [
+  "   rollback",
+  [
+   0,
+   "Success: rolled back 13 pages"
+  ]
+ ],
+ [
+  "   state (expect nl_active=0 marked={} seo_title=PREEXISTING-TITLE)",
+  "nl_active=0 marked=[] seo_title=PREEXISTING-TITLE seo_desc=none"
+ ],
+ [
+  "Y after-export: interrupted apply exit",
+  9
+ ],
+ [
+  "   state (seed visible = SEO not yet written; ours = written)",
+  "nl_active=1 marked={\"publish\":13} seo_title=IT-hardware voor de zake seo_desc=none"
+ ],
+ [
+  "   receipt seo_prev persisted",
+  {
+   "title-home-wpseo": "PREEXISTING-TITLE"
+  }
+ ],
+ [
+  "   clean re-apply",
+  [
+   0,
+   "Success: created 13 pages; nl active"
+  ]
+ ],
+ [
+  "   state",
+  "nl_active=1 marked={\"publish\":13} seo_title=IT-hardware voor de zake seo_desc=none"
+ ],
+ [
+  "   seo_prev after re-apply (must still be the ORIGINAL)",
+  {
+   "title-home-wpseo": "PREEXISTING-TITLE"
+  }
+ ],
+ [
+  "   rollback",
+  [
+   0,
+   "Success: rolled back 13 pages"
+  ]
+ ],
+ [
+  "   state (expect nl_active=0 marked={} seo_title=PREEXISTING-TITLE)",
+  "nl_active=0 marked=[] seo_title=PREEXISTING-TITLE seo_desc=none"
+ ],
+ [
+  "L interrupted apply (draft left)",
+  9
+ ],
+ [
+  "L run_loader apply rc (expect non-zero, refusal text)",
+  [
+   1,
+   "loader failed with exit 1"
+  ]
+ ],
+ [
+  "L rollback",
+  [
+   0,
+   "Success: rolled back 2 pages"
+  ]
+ ],
+ [
+  "   state",
+  "nl_active=0 marked=[] seo_title=PREEXISTING-TITLE seo_desc=none"
+ ],
+ [
+  "F final apply",
+  [
+   0,
+   "Success: created 13 pages; nl active"
+  ]
+ ],
+ [
+  "   verify rc",
+  0
+ ]
+]

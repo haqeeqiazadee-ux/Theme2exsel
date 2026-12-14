@@ -1,0 +1,2380 @@
+{
+  "schema": "polylang-spike-v1",
+  "card": ".control-room/cards/NL-LOC-POLYLANG-SPIKE-20260925.md",
+  "strategy_ref": "research/localisation/Exsel-Shop-EU-Localisation-Strategy-v2.md §3.5",
+  "generated_utc": "2026-09-25T16:25:05Z",
+  "host": {
+    "os": "Windows-11-10.0.26200-SP0",
+    "cpu": "Intel(R) Core(TM) i7-8700 CPU @ 3.20GHz",
+    "logical_cpus_host": "12",
+    "ram_bytes_host": "34180935680",
+    "docker": "29.8.0 (linux/amd64)",
+    "docker_vm": "Docker Desktop; kernel 6.18.33.2-microsoft-standard-WSL2; 12 vCPU; 16679317504 bytes",
+    "note": "Docker Desktop (WSL2) on a Windows workstation, client and server on the same machine: no network latency, shared CPU with the load generator. Not the production host."
+  },
+  "architectures": {
+    "polylang_free": {
+      "load": {
+        "db_bytes_empty": 2752512,
+        "tag": "initial",
+        "products_per_locale": 3000,
+        "locales": {
+          "en": {
+            "created": 3000,
+            "updated": 0,
+            "variations_created": 2250,
+            "variations_updated": 0,
+            "sku_rejected": 0,
+            "errors": [],
+            "wall_seconds": 313.4,
+            "products_per_min": 574.4
+          },
+          "nl": {
+            "created": 3000,
+            "updated": 0,
+            "variations_created": 2250,
+            "variations_updated": 0,
+            "sku_rejected": 5250,
+            "errors": [],
+            "sku_rejected_first": "EXS-000001: Invalid or duplicated SKU.",
+            "wall_seconds": 358.2,
+            "products_per_min": 502.5
+          }
+        },
+        "db_bytes_after_en": 30523392,
+        "db_bytes_after_nl": 58245120,
+        "versions": {
+          "wordpress": "7.1.2",
+          "php": "8.3.33",
+          "mariadb": "11.8.9-MariaDB-ubu2404",
+          "woocommerce": "11.1.2",
+          "polylang": "3.8.9",
+          "theme": "twentytwentyfive 1.5"
+        }
+      },
+      "tests": {
+        "t01_rest_batch_lang": {
+          "test_id": "t01_rest_batch_lang",
+          "architecture": "polylang_free",
+          "recorded_utc": "2026-09-25T15:43:04Z",
+          "title": "REST POST /wc/v3/products/batch with lang + translations per item",
+          "status": "BLOCKED_NEEDS_PRO",
+          "criteria": [
+            {
+              "criterion": "10 en products created with lang=en",
+              "required": 10,
+              "observed": 10,
+              "pass": true,
+              "pro_gated": true
+            },
+            {
+              "criterion": "lang=nl honoured on a single item with a unique SKU (no translation)",
+              "required": "nl",
+              "observed": "nl",
+              "pass": true,
+              "pro_gated": true
+            },
+            {
+              "criterion": "10 nl products created (same SKU as their en translation)",
+              "required": 10,
+              "observed": 0,
+              "pass": false,
+              "pro_gated": true
+            },
+            {
+              "criterion": "nl items carry lang=nl",
+              "required": 10,
+              "observed": 0,
+              "pass": false,
+              "pro_gated": true
+            },
+            {
+              "criterion": "nl items linked to their en translation via `translations`",
+              "required": 10,
+              "observed": 0,
+              "pass": false,
+              "pro_gated": true
+            },
+            {
+              "criterion": "nl items keep the shared SKU",
+              "required": 10,
+              "observed": 0,
+              "pass": false,
+              "pro_gated": true
+            },
+            {
+              "criterion": "variation created per language and linked",
+              "required": true,
+              "observed": false,
+              "pass": false,
+              "pro_gated": true
+            }
+          ],
+          "evidence": {
+            "sku_prefix": "R350948",
+            "en_http": 200,
+            "en_item_errors": [],
+            "nl_http": 200,
+            "nl_item_errors": [
+              "Invalid or duplicated SKU."
+            ],
+            "response_has_lang_field": false,
+            "variable": {
+              "en_parent": 16166,
+              "en_parent_http": 201,
+              "en_variation": 16167,
+              "en_variation_error": null,
+              "nl_parent": null,
+              "nl_parent_http": 400
+            },
+            "lang_only_probe": {
+              "http": 201,
+              "id": 16168,
+              "stored_lang": "nl"
+            },
+            "post_info_sample": {
+              "16156": {
+                "type": "simple",
+                "sku": "R350948-0000",
+                "lang": "en",
+                "translations": {
+                  "en": 16156
+                },
+                "parent": 0,
+                "name": "REST probe 0 EN",
+                "price": "19.99",
+                "stock": null
+              },
+              "16157": {
+                "type": "simple",
+                "sku": "R350948-0001",
+                "lang": "en",
+                "translations": {
+                  "en": 16157
+                },
+                "parent": 0,
+                "name": "REST probe 1 EN",
+                "price": "19.99",
+                "stock": null
+              }
+            },
+            "diag_unique_sku_batch": {
+              "16169": {
+                "lang": "en",
+                "translations": {
+                  "en": 16169
+                },
+                "sku": "R350948D-0000"
+              },
+              "16170": {
+                "lang": "en",
+                "translations": {
+                  "en": 16170
+                },
+                "sku": "R350948D-0001"
+              },
+              "16171": {
+                "lang": "en",
+                "translations": {
+                  "en": 16171
+                },
+                "sku": "R350948D-0002"
+              }
+            },
+            "rest_throughput": {
+              "en": {
+                "created": 100,
+                "wall_seconds": 9.95,
+                "products_per_min": 603.0
+              },
+              "nl": {
+                "created": 100,
+                "wall_seconds": 9.86,
+                "products_per_min": 608.5
+              }
+            }
+          },
+          "notes": "",
+          "pro_feature": "Polylang for WooCommerce + Polylang Pro: 'Ability to use the WooCommerce REST API (available with Polylang Pro)' - the lang/translations parameters on /wc/v3/products."
+        },
+        "t02_csv_importer_headless": {
+          "test_id": "t02_csv_importer_headless",
+          "architecture": "polylang_free",
+          "recorded_utc": "2026-09-25T14:38:54Z",
+          "title": "WooCommerce CSV importer via wp eval-file with Language + Translation group",
+          "status": "BLOCKED_NEEDS_PRO",
+          "criteria": [
+            {
+              "criterion": "pass 1: no row failed or skipped",
+              "required": 0,
+              "observed": 70,
+              "pass": false,
+              "pro_gated": true
+            },
+            {
+              "criterion": "every (SKU, Language) row landed as its own post with that language and name",
+              "required": 80,
+              "observed": 40,
+              "pass": false,
+              "pro_gated": true
+            },
+            {
+              "criterion": "40 groups linked across en + nl",
+              "required": 80,
+              "observed": 0,
+              "pass": false,
+              "pro_gated": true
+            },
+            {
+              "criterion": "nl posts keep the group SKU",
+              "required": 40,
+              "observed": 0,
+              "pass": false,
+              "pro_gated": true
+            },
+            {
+              "criterion": "variations landed per language (30 + 30)",
+              "required": {
+                "en": 30,
+                "nl": 30
+              },
+              "observed": {
+                "parent:en": 30
+              },
+              "pass": false,
+              "pro_gated": true
+            },
+            {
+              "criterion": "pass 2 (update_existing) creates no new posts",
+              "required": 70,
+              "observed": 70,
+              "pass": true,
+              "pro_gated": true
+            },
+            {
+              "criterion": "pass 2 never overwrites an en post with nl content",
+              "required": 0,
+              "observed": 40,
+              "pass": false,
+              "pro_gated": true
+            }
+          ],
+          "evidence": {
+            "pass1": {
+              "seconds": 5.086,
+              "imported": 40,
+              "updated": 0,
+              "skipped": 70,
+              "failed": 0,
+              "failed_messages": [
+                "A product with this SKU already exists."
+              ]
+            },
+            "pass2_update_existing": {
+              "seconds": 2.872,
+              "imported": 0,
+              "updated": 140,
+              "skipped": 0,
+              "failed": 0,
+              "failed_messages": []
+            },
+            "pass1_parent_landing": 40,
+            "pass1_variations_by_lang": {
+              "parent:en": 30
+            },
+            "pass2_objects": 70,
+            "sample_landed": [
+              {
+                "id": 10622,
+                "type": "variable",
+                "sku": "CSV-003004",
+                "name": "BrandonAG Lightweight Phone Stand 484 CSV",
+                "lang": "en",
+                "linked": 1,
+                "status": "publish"
+              },
+              {
+                "id": 10623,
+                "type": "variable",
+                "sku": "CSV-003008",
+                "name": "BrandonAI Foldable Desk Lamp 425 CSV",
+                "lang": "en",
+                "linked": 1,
+                "status": "publish"
+              },
+              {
+                "id": 10624,
+                "type": "variable",
+                "sku": "CSV-003012",
+                "name": "BrandonBI Stainless Bike Light 578 CSV",
+                "lang": "en",
+                "linked": 1,
+                "status": "publish"
+              }
+            ],
+            "brands_column": "not mapped: core importer has no brand field"
+          },
+          "notes": "",
+          "pro_feature": "Polylang for WooCommerce: 'Compatibility with the native WooCommerce CSV import & export tool' - the Language / Translation group importer columns."
+        },
+        "t03_sku_across_languages": {
+          "test_id": "t03_sku_across_languages",
+          "architecture": "polylang_free",
+          "recorded_utc": "2026-09-25T14:38:55Z",
+          "title": "SKU uniqueness across languages (shared per translation group)",
+          "status": "BLOCKED_NEEDS_PRO",
+          "criteria": [
+            {
+              "criterion": "every nl translation carries the en SKU (bulk catalogue)",
+              "required": 3000,
+              "observed": 0,
+              "pass": false,
+              "pro_gated": true
+            },
+            {
+              "criterion": "translation can be given its group SKU via WC CRUD",
+              "required": true,
+              "observed": false,
+              "pass": false,
+              "pro_gated": true
+            },
+            {
+              "criterion": "no duplicate SKU inside one locale",
+              "required": 0,
+              "observed": 0,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "duplicate SKU inside a locale is still rejected",
+              "required": true,
+              "observed": true,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "re-saving an en product does not trip the unique-SKU check",
+              "required": true,
+              "observed": true,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "SKU lookup (default locale) returns the en post",
+              "required": true,
+              "observed": true,
+              "pass": true,
+              "pro_gated": false
+            }
+          ],
+          "evidence": {
+            "probe": {
+              "sku": "EXS-000201",
+              "a_translation_carries_group_sku": false,
+              "a_error": "Invalid or duplicated SKU.",
+              "b_duplicate_in_locale_rejected": true,
+              "c_resave_en_ok": true,
+              "d_lookup_en": true
+            },
+            "groups_both_locales": 3000,
+            "sample": "EXS-000001 nl sku=''"
+          },
+          "notes": "",
+          "pro_feature": "Polylang for WooCommerce: 'Products metadata synchronization' - shared SKU, price, stock and variation translation across a product's translation group."
+        },
+        "t04_brand_shared": {
+          "test_id": "t04_brand_shared",
+          "architecture": "polylang_free",
+          "recorded_utc": "2026-09-25T14:38:55Z",
+          "title": "Brand taxonomy (product_brand) shared, not duplicated",
+          "status": "PASS",
+          "criteria": [
+            {
+              "criterion": "product_brand terms not duplicated per language",
+              "required": 40,
+              "observed": 40,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "en + nl posts of every group share the same brand term",
+              "required": 3000,
+              "observed": 3000,
+              "pass": true,
+              "pro_gated": false
+            }
+          ],
+          "evidence": {
+            "brand_terms": 40,
+            "brand_terms_catalogue": 40,
+            "brand_shared": 3000,
+            "groups_both_locales": 3000
+          },
+          "notes": ""
+        },
+        "t05_variations_linked": {
+          "test_id": "t05_variations_linked",
+          "architecture": "polylang_free",
+          "recorded_utc": "2026-09-25T14:38:55Z",
+          "title": "Variable products and variations linked per language",
+          "status": "BLOCKED_NEEDS_PRO",
+          "criteria": [
+            {
+              "criterion": "every variable group has the same variation count in en and nl",
+              "required": 750,
+              "observed": 750,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "every en variation is linked to its nl variation (under the nl parent)",
+              "required": 2250,
+              "observed": 0,
+              "pass": false,
+              "pro_gated": true
+            }
+          ],
+          "evidence": {
+            "variable_groups": 750,
+            "variable_child_counts_equal": 750,
+            "variations_expected": 2250,
+            "variations_linked": 0,
+            "sample": "EXS-000004-GREY en=14 nl=0"
+          },
+          "notes": "",
+          "pro_feature": "Polylang for WooCommerce: 'Products metadata synchronization' - shared SKU, price, stock and variation translation across a product's translation group."
+        },
+        "t06_update_idempotent": {
+          "test_id": "t06_update_idempotent",
+          "architecture": "polylang_free",
+          "recorded_utc": "2026-09-25T14:44:41Z",
+          "title": "Update run is idempotent (no duplicates, translation group intact)",
+          "status": "PASS",
+          "criteria": [
+            {
+              "criterion": "update run creates nothing",
+              "required": 0,
+              "observed": 0,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "update run has no errors",
+              "required": 0,
+              "observed": 0,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "product post count unchanged",
+              "required": 6151,
+              "observed": 6151,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "variation post count unchanged",
+              "required": 4531,
+              "observed": 4531,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "translation groups intact (both locales)",
+              "required": 3000,
+              "observed": 3000,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "variation links unchanged",
+              "required": 0,
+              "observed": 0,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "new prices applied (simple, en, +10%)",
+              "required": 2250,
+              "observed": 2250,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "no orphans / no duplicate SKUs in a locale",
+              "required": 0,
+              "observed": 0,
+              "pass": true,
+              "pro_gated": false
+            }
+          ],
+          "evidence": {
+            "update_run": {
+              "tag": "update_run",
+              "products_per_locale": 3000,
+              "locales": {
+                "en": {
+                  "created": 0,
+                  "updated": 3000,
+                  "variations_created": 0,
+                  "variations_updated": 2250,
+                  "sku_rejected": 0,
+                  "errors": [],
+                  "wall_seconds": 145.2,
+                  "products_per_min": 1239.8
+                },
+                "nl": {
+                  "created": 0,
+                  "updated": 3000,
+                  "variations_created": 0,
+                  "variations_updated": 2250,
+                  "sku_rejected": 5250,
+                  "errors": [],
+                  "sku_rejected_first": "EXS-000001: Invalid or duplicated SKU.",
+                  "wall_seconds": 182.4,
+                  "products_per_min": 986.8
+                }
+              }
+            },
+            "integrity_after": {
+              "groups": 3000,
+              "groups_both_locales": 3000,
+              "nl_sku_equals_en": 0,
+              "brand_shared": 3000,
+              "category_consistent": 3000,
+              "price_equal": 2250,
+              "stock_equal": 2250,
+              "price_matches_catalogue": 2250,
+              "variable_groups": 750,
+              "variable_child_counts_equal": 750,
+              "variations_expected": 2250,
+              "variations_linked": 0,
+              "variations_price_equal": 0,
+              "variations_stock_equal": 0,
+              "brand_terms": 40,
+              "brand_terms_catalogue": 40,
+              "product_cat_terms": 122,
+              "posts_product": 6151,
+              "posts_variation": 4531,
+              "bulk_products_by_locale": {
+                "en": 3151,
+                "nl": 3000
+              },
+              "products_without_language": 0,
+              "orphan_translation_refs": 0,
+              "duplicate_sku_same_locale": 0,
+              "orphan_postmeta": 0,
+              "orphan_term_relationships": 0,
+              "orphan_lookup_rows": 0
+            }
+          },
+          "notes": ""
+        },
+        "t07_stock_price_sync": {
+          "test_id": "t07_stock_price_sync",
+          "architecture": "polylang_free",
+          "recorded_utc": "2026-09-25T14:39:02Z",
+          "title": "Stock / price sync across the translation group",
+          "status": "BLOCKED_NEEDS_PRO",
+          "criteria": [
+            {
+              "criterion": "price change on en reaches nl",
+              "required": 20,
+              "observed": 0,
+              "pass": false,
+              "pro_gated": true
+            },
+            {
+              "criterion": "stock decrease on en reaches nl",
+              "required": 20,
+              "observed": 0,
+              "pass": false,
+              "pro_gated": true
+            },
+            {
+              "criterion": "stock decrease on nl reaches en",
+              "required": 20,
+              "observed": 0,
+              "pass": false,
+              "pro_gated": true
+            },
+            {
+              "criterion": "wc_product_meta_lookup consistent with the synced values",
+              "required": 20,
+              "observed": 20,
+              "pass": true,
+              "pro_gated": false
+            }
+          ],
+          "evidence": {
+            "probe_default_config": {
+              "cases": 20,
+              "price_propagated": 0,
+              "stock_en_to_nl": 0,
+              "stock_nl_to_en": 0,
+              "lookup_consistent": 20,
+              "samples": [
+                "EXS-000134 en(price=219.45 stock=162) nl(price=218.34 stock=164) start_stock=167",
+                "EXS-000404-BLUE en(price=69.64 stock=48) nl(price=68.53 stock=50) start_stock=53",
+                "EXS-000135 en(price=362.31 stock=51) nl(price=361.20 stock=53) start_stock=56",
+                "EXS-000408-BLACK en(price=372.50 stock=41) nl(price=371.39 stock=43) start_stock=46"
+              ]
+            },
+            "probe_free_custom_field_sync": {
+              "cases": 20,
+              "price_propagated": 0,
+              "stock_en_to_nl": 0,
+              "stock_nl_to_en": 0,
+              "lookup_consistent": 20,
+              "samples": [
+                "EXS-000401 en(price=115.39 stock=175) nl(price=114.28 stock=177) start_stock=180",
+                "EXS-001204-GREY en(price=253.12 stock=-2) nl(price=252.01 stock=0) start_stock=3",
+                "EXS-000402 en(price=157.99 stock=178) nl(price=156.88 stock=180) start_stock=183",
+                "EXS-001208-BLUE en(price=165.24 stock=68) nl(price=164.13 stock=70) start_stock=73"
+              ]
+            }
+          },
+          "notes": "",
+          "pro_feature": "Polylang for WooCommerce: 'Products metadata synchronization' - shared SKU, price, stock and variation translation across a product's translation group."
+        },
+        "t08_canonical_hreflang_jsonld": {
+          "test_id": "t08_canonical_hreflang_jsonld",
+          "architecture": "polylang_free",
+          "recorded_utc": "2026-09-25T14:46:07Z",
+          "title": "Canonical + hreflang + one WebSite JSON-LD node per language",
+          "status": "PASS",
+          "criteria": [
+            {
+              "criterion": "hreflang_en_nl_xdefault_once (pages)",
+              "required": 18,
+              "observed": 18,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "hreflang_targets_correct (pages)",
+              "required": 18,
+              "observed": 18,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "html_lang (pages)",
+              "required": 18,
+              "observed": 18,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "http_200 (pages)",
+              "required": 18,
+              "observed": 18,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "listing_only_same_locale (pages)",
+              "required": 6,
+              "observed": 6,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "one_self_canonical (pages)",
+              "required": 18,
+              "observed": 18,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "one_website_node (pages)",
+              "required": 18,
+              "observed": 18,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "website_inlanguage (pages)",
+              "required": 18,
+              "observed": 18,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "website_node_is_locale_home (pages)",
+              "required": 18,
+              "observed": 18,
+              "pass": true,
+              "pro_gated": false
+            }
+          ],
+          "evidence": {
+            "pages_checked": 18,
+            "failing_pages": [],
+            "switch_links_present": 0,
+            "theme_unadapted_status": "FAIL",
+            "theme_unadapted_failures": [
+              "hreflang_en_nl_xdefault_once (pages)",
+              "hreflang_targets_correct (pages)",
+              "one_self_canonical (pages)",
+              "website_node_is_locale_home (pages)"
+            ]
+          },
+          "notes": "WebSite node + archive canonical come from mu-plugins/exsel-theme-standin.php (identical in both stacks, reproducing theme2exsel inc/seo.php); hreflang comes from the multilingual layer. Free Polylang headline status is WITH the two-line theme adaptation (pll_home_url() + x-default via pll_rel_hreflang_attributes); the unadapted run is t08_canonical_hreflang_jsonld_theme_unadapted.json."
+        },
+        "t09_rollback_one_locale": {
+          "test_id": "t09_rollback_one_locale",
+          "architecture": "polylang_free",
+          "recorded_utc": "2026-09-25T14:55:27Z",
+          "title": "Rollback of one locale (nl) without touching en, then restore",
+          "status": "PASS",
+          "criteria": [
+            {
+              "criterion": "other locale byte-identical after rollback (sha256 over id,sku,name,price,stock,status,cats,brand)",
+              "required": "2357a2353811eb772e9573402430e198636eb09f1d4c80e6a617c9963261dcf1",
+              "observed": "2357a2353811eb772e9573402430e198636eb09f1d4c80e6a617c9963261dcf1",
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "no nl objects remain",
+              "required": 0,
+              "observed": 0,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "no orphans (postmeta, term relationships, translation refs, lookup rows)",
+              "required": 0,
+              "observed": 0,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "en pages no longer advertise nl alternates",
+              "required": 0,
+              "observed": 0,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "rolled-back nl URLs return 404",
+              "required": [
+                404,
+                404,
+                404
+              ],
+              "observed": [
+                404,
+                404,
+                404
+              ],
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "re-import restores every translation group",
+              "required": 3000,
+              "observed": 3000,
+              "pass": true,
+              "pro_gated": false
+            }
+          ],
+          "evidence": {
+            "snapshot_before": {
+              "kept_objects": 5432,
+              "locale_objects": 5250,
+              "sha256": "2357a2353811eb772e9573402430e198636eb09f1d4c80e6a617c9963261dcf1"
+            },
+            "rollback": {
+              "deleted_objects": 5250,
+              "terms_removed": 60,
+              "seconds": 160.51
+            },
+            "snapshot_after": {
+              "kept_objects": 5432,
+              "locale_objects": 0,
+              "sha256": "2357a2353811eb772e9573402430e198636eb09f1d4c80e6a617c9963261dcf1"
+            },
+            "restore_seconds": 345.6,
+            "restore": {
+              "tag": "restore_after_rollback",
+              "products_per_locale": 3000,
+              "locales": {
+                "nl": {
+                  "created": 3000,
+                  "updated": 0,
+                  "variations_created": 2250,
+                  "variations_updated": 0,
+                  "sku_rejected": 5250,
+                  "errors": [],
+                  "sku_rejected_first": "EXS-000001: Invalid or duplicated SKU.",
+                  "wall_seconds": 345.6,
+                  "products_per_min": 520.8
+                }
+              }
+            },
+            "integrity_after_restore": {
+              "groups": 3000,
+              "groups_both_locales": 3000,
+              "nl_sku_equals_en": 0,
+              "brand_shared": 3000,
+              "category_consistent": 258,
+              "price_equal": 2250,
+              "stock_equal": 2250,
+              "price_matches_catalogue": 2250,
+              "variable_groups": 750,
+              "variable_child_counts_equal": 750,
+              "variations_expected": 2250,
+              "variations_linked": 0,
+              "variations_price_equal": 0,
+              "variations_stock_equal": 0,
+              "brand_terms": 40,
+              "brand_terms_catalogue": 40,
+              "product_cat_terms": 122,
+              "posts_product": 6151,
+              "posts_variation": 4531,
+              "bulk_products_by_locale": {
+                "en": 3151,
+                "nl": 3000
+              },
+              "products_without_language": 0,
+              "orphan_translation_refs": 0,
+              "duplicate_sku_same_locale": 0,
+              "orphan_postmeta": 0,
+              "orphan_term_relationships": 0,
+              "orphan_lookup_rows": 0
+            }
+          },
+          "notes": ""
+        },
+        "t10_performance_budgets": {
+          "test_id": "t10_performance_budgets",
+          "architecture": "polylang_free",
+          "recorded_utc": "2026-09-25T15:11:14Z",
+          "title": "Performance at scale with the §3.5 numeric budgets",
+          "status": "PASS",
+          "criteria": [
+            {
+              "criterion": "category listing p95 uncached <= 800 ms",
+              "required": 800,
+              "observed": 306.8,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "category listing p95 cached <= 200 ms",
+              "required": 200,
+              "observed": 23.3,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "product page p95 uncached <= 600 ms",
+              "required": 600,
+              "observed": 369.9,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "search p95 <= 1000 ms",
+              "required": 1000,
+              "observed": 349.9,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "admin product list p95 <= 2000 ms (authenticated, 200)",
+              "required": 2000,
+              "observed": 352.7,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "import >= 300 products/min per language (bulk importer)",
+              "required": 300,
+              "observed": {
+                "en": 574.4,
+                "nl": 502.5
+              },
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "DB growth <= 3x single-language baseline (3 languages, extrapolated linearly from 2)",
+              "required": 3.0,
+              "observed": 2.816,
+              "pass": true,
+              "pro_gated": false
+            }
+          ],
+          "evidence": {
+            "category_uncached": {
+              "requests": 50,
+              "p95_ms": 306.8,
+              "median_ms": 227.4,
+              "max_ms": 377.8,
+              "non_200": 0,
+              "cache_hits": 0,
+              "bodies_with_marker": 50,
+              "marker": null
+            },
+            "product_uncached": {
+              "requests": 50,
+              "p95_ms": 369.9,
+              "median_ms": 259.8,
+              "max_ms": 448.1,
+              "non_200": 0,
+              "cache_hits": 0,
+              "bodies_with_marker": 50,
+              "marker": null
+            },
+            "search": {
+              "requests": 50,
+              "p95_ms": 349.9,
+              "median_ms": 242.4,
+              "max_ms": 438.8,
+              "non_200": 0,
+              "cache_hits": 0,
+              "bodies_with_marker": 50,
+              "marker": null
+            },
+            "admin_product_list": {
+              "requests": 50,
+              "p95_ms": 352.7,
+              "median_ms": 287.3,
+              "max_ms": 364.2,
+              "non_200": 0,
+              "cache_hits": 0,
+              "bodies_with_marker": 50,
+              "marker": "wp-list-table"
+            },
+            "category_cached": {
+              "requests": 50,
+              "p95_ms": 23.3,
+              "median_ms": 3.1,
+              "max_ms": 24.7,
+              "non_200": 0,
+              "cache_hits": 50,
+              "bodies_with_marker": 50,
+              "marker": null
+            },
+            "import": {
+              "bulk_products_per_min": {
+                "en": 574.4,
+                "nl": 502.5
+              }
+            },
+            "db": {
+              "bytes_empty_install": 2752512,
+              "bytes_single_language": 30523392,
+              "bytes_two_languages": 58245120,
+              "ratio_two_languages": 1.908,
+              "ratio_three_languages_extrapolated": 2.816
+            }
+          },
+          "notes": "Scale measured: 3000 products x 2 languages (+2250 variations per language). §3.5 asks 12k x 3; see report for the scale caveat."
+        }
+      },
+      "summary": {
+        "t01_rest_batch_lang": "BLOCKED_NEEDS_PRO",
+        "t02_csv_importer_headless": "BLOCKED_NEEDS_PRO",
+        "t03_sku_across_languages": "BLOCKED_NEEDS_PRO",
+        "t04_brand_shared": "PASS",
+        "t05_variations_linked": "BLOCKED_NEEDS_PRO",
+        "t06_update_idempotent": "PASS",
+        "t07_stock_price_sync": "BLOCKED_NEEDS_PRO",
+        "t08_canonical_hreflang_jsonld": "PASS",
+        "t09_rollback_one_locale": "PASS",
+        "t10_performance_budgets": "PASS"
+      },
+      "t08_theme_unadapted": {
+        "test_id": "t08_canonical_hreflang_jsonld_theme_unadapted",
+        "architecture": "polylang_free",
+        "recorded_utc": "2026-09-25T14:45:24Z",
+        "title": "Canonical + hreflang + one WebSite JSON-LD node per language",
+        "status": "FAIL",
+        "criteria": [
+          {
+            "criterion": "hreflang_en_nl_xdefault_once (pages)",
+            "required": 18,
+            "observed": 0,
+            "pass": false,
+            "pro_gated": false
+          },
+          {
+            "criterion": "hreflang_targets_correct (pages)",
+            "required": 18,
+            "observed": 0,
+            "pass": false,
+            "pro_gated": false
+          },
+          {
+            "criterion": "html_lang (pages)",
+            "required": 18,
+            "observed": 18,
+            "pass": true,
+            "pro_gated": false
+          },
+          {
+            "criterion": "http_200 (pages)",
+            "required": 18,
+            "observed": 18,
+            "pass": true,
+            "pro_gated": false
+          },
+          {
+            "criterion": "listing_only_same_locale (pages)",
+            "required": 6,
+            "observed": 6,
+            "pass": true,
+            "pro_gated": false
+          },
+          {
+            "criterion": "one_self_canonical (pages)",
+            "required": 18,
+            "observed": 17,
+            "pass": false,
+            "pro_gated": false
+          },
+          {
+            "criterion": "one_website_node (pages)",
+            "required": 18,
+            "observed": 18,
+            "pass": true,
+            "pro_gated": false
+          },
+          {
+            "criterion": "website_inlanguage (pages)",
+            "required": 18,
+            "observed": 18,
+            "pass": true,
+            "pro_gated": false
+          },
+          {
+            "criterion": "website_node_is_locale_home (pages)",
+            "required": 18,
+            "observed": 9,
+            "pass": false,
+            "pro_gated": false
+          }
+        ],
+        "evidence": {
+          "pages_checked": 18,
+          "failing_pages": [
+            {
+              "url": "http://localhost:8081/",
+              "failed": [
+                "hreflang_en_nl_xdefault_once",
+                "hreflang_targets_correct"
+              ],
+              "canonical": [
+                "http://localhost:8081/"
+              ],
+              "alternates": {
+                "en": [
+                  "http://localhost:8081/"
+                ],
+                "nl": [
+                  "http://localhost:8081/nl/"
+                ]
+              },
+              "website_url": [
+                "http://localhost:8081/"
+              ]
+            },
+            {
+              "url": "http://localhost:8081/nl/",
+              "failed": [
+                "one_self_canonical",
+                "hreflang_en_nl_xdefault_once",
+                "hreflang_targets_correct",
+                "website_node_is_locale_home"
+              ],
+              "canonical": [
+                "http://localhost:8081/"
+              ],
+              "alternates": {
+                "en": [
+                  "http://localhost:8081/"
+                ],
+                "nl": [
+                  "http://localhost:8081/nl/"
+                ]
+              },
+              "website_url": [
+                "http://localhost:8081/"
+              ]
+            },
+            {
+              "url": "http://localhost:8081/product/brandonbg-foldable-tool-set-542/",
+              "failed": [
+                "hreflang_en_nl_xdefault_once",
+                "hreflang_targets_correct"
+              ],
+              "canonical": [
+                "http://localhost:8081/product/brandonbg-foldable-tool-set-542/"
+              ],
+              "alternates": {
+                "en": [
+                  "http://localhost:8081/product/brandonbg-foldable-tool-set-542/"
+                ],
+                "nl": [
+                  "http://localhost:8081/nl/product/brandonbg-opvouwbare-gereedschapsset-542/"
+                ]
+              },
+              "website_url": [
+                "http://localhost:8081/"
+              ]
+            },
+            {
+              "url": "http://localhost:8081/nl/product/brandonbg-opvouwbare-gereedschapsset-542/",
+              "failed": [
+                "hreflang_en_nl_xdefault_once",
+                "hreflang_targets_correct",
+                "website_node_is_locale_home"
+              ],
+              "canonical": [
+                "http://localhost:8081/nl/product/brandonbg-opvouwbare-gereedschapsset-542/"
+              ],
+              "alternates": {
+                "en": [
+                  "http://localhost:8081/product/brandonbg-foldable-tool-set-542/"
+                ],
+                "nl": [
+                  "http://localhost:8081/nl/product/brandonbg-opvouwbare-gereedschapsset-542/"
+                ]
+              },
+              "website_url": [
+                "http://localhost:8081/"
+              ]
+            },
+            {
+              "url": "http://localhost:8081/product/brandonam-classic-water-bottle-834/",
+              "failed": [
+                "hreflang_en_nl_xdefault_once",
+                "hreflang_targets_correct"
+              ],
+              "canonical": [
+                "http://localhost:8081/product/brandonam-classic-water-bottle-834/"
+              ],
+              "alternates": {
+                "en": [
+                  "http://localhost:8081/product/brandonam-classic-water-bottle-834/"
+                ],
+                "nl": [
+                  "http://localhost:8081/nl/product/brandonam-klassieke-drinkfles-834/"
+                ]
+              },
+              "website_url": [
+                "http://localhost:8081/"
+              ]
+            },
+            {
+              "url": "http://localhost:8081/nl/product/brandonam-klassieke-drinkfles-834/",
+              "failed": [
+                "hreflang_en_nl_xdefault_once",
+                "hreflang_targets_correct",
+                "website_node_is_locale_home"
+              ],
+              "canonical": [
+                "http://localhost:8081/nl/product/brandonam-klassieke-drinkfles-834/"
+              ],
+              "alternates": {
+                "en": [
+                  "http://localhost:8081/product/brandonam-classic-water-bottle-834/"
+                ],
+                "nl": [
+                  "http://localhost:8081/nl/product/brandonam-klassieke-drinkfles-834/"
+                ]
+              },
+              "website_url": [
+                "http://localhost:8081/"
+              ]
+            },
+            {
+              "url": "http://localhost:8081/product/brandonad-compact-storage-box-714/",
+              "failed": [
+                "hreflang_en_nl_xdefault_once",
+                "hreflang_targets_correct"
+              ],
+              "canonical": [
+                "http://localhost:8081/product/brandonad-compact-storage-box-714/"
+              ],
+              "alternates": {
+                "en": [
+                  "http://localhost:8081/product/brandonad-compact-storage-box-714/"
+                ],
+                "nl": [
+                  "http://localhost:8081/nl/product/brandonad-compacte-opbergdoos-714/"
+                ]
+              },
+              "website_url": [
+                "http://localhost:8081/"
+              ]
+            },
+            {
+              "url": "http://localhost:8081/nl/product/brandonad-compacte-opbergdoos-714/",
+              "failed": [
+                "hreflang_en_nl_xdefault_once",
+                "hreflang_targets_correct",
+                "website_node_is_locale_home"
+              ],
+              "canonical": [
+                "http://localhost:8081/nl/product/brandonad-compacte-opbergdoos-714/"
+              ],
+              "alternates": {
+                "en": [
+                  "http://localhost:8081/product/brandonad-compact-storage-box-714/"
+                ],
+                "nl": [
+                  "http://localhost:8081/nl/product/brandonad-compacte-opbergdoos-714/"
+                ]
+              },
+              "website_url": [
+                "http://localhost:8081/"
+              ]
+            }
+          ],
+          "switch_links_present": 0
+        },
+        "notes": "WebSite node + archive canonical come from mu-plugins/exsel-theme-standin.php (identical in both stacks, reproducing theme2exsel inc/seo.php); hreflang comes from the multilingual layer."
+      }
+    },
+    "fallback": {
+      "load": {
+        "db_bytes_empty": 2785280,
+        "tag": "initial",
+        "products_per_locale": 3000,
+        "locales": {
+          "en": {
+            "created": 3000,
+            "updated": 0,
+            "variations_created": 2250,
+            "variations_updated": 0,
+            "sku_rejected": 0,
+            "errors": [],
+            "wall_seconds": 297.2,
+            "products_per_min": 605.7
+          },
+          "nl": {
+            "created": 3000,
+            "updated": 0,
+            "variations_created": 2250,
+            "variations_updated": 0,
+            "sku_rejected": 0,
+            "errors": [],
+            "wall_seconds": 293.6,
+            "products_per_min": 613.1
+          }
+        },
+        "db_bytes_after_en": 29884416,
+        "db_bytes_after_nl": 57425920,
+        "versions": {
+          "wordpress": "7.1.2",
+          "php": "8.3.33",
+          "mariadb": "11.8.9-MariaDB-ubu2404",
+          "woocommerce": "11.1.2",
+          "polylang": null,
+          "theme": "twentytwentyfive 1.5"
+        }
+      },
+      "tests": {
+        "t01_rest_batch_lang": {
+          "test_id": "t01_rest_batch_lang",
+          "architecture": "fallback",
+          "recorded_utc": "2026-09-25T15:41:12Z",
+          "title": "REST POST /wc/v3/products/batch with lang + translations per item",
+          "status": "PASS",
+          "criteria": [
+            {
+              "criterion": "10 en products created with lang=en",
+              "required": 10,
+              "observed": 10,
+              "pass": true,
+              "pro_gated": true
+            },
+            {
+              "criterion": "lang=nl honoured on a single item with a unique SKU (no translation)",
+              "required": "nl",
+              "observed": "nl",
+              "pass": true,
+              "pro_gated": true
+            },
+            {
+              "criterion": "10 nl products created (same SKU as their en translation)",
+              "required": 10,
+              "observed": 10,
+              "pass": true,
+              "pro_gated": true
+            },
+            {
+              "criterion": "nl items carry lang=nl",
+              "required": 10,
+              "observed": 10,
+              "pass": true,
+              "pro_gated": true
+            },
+            {
+              "criterion": "nl items linked to their en translation via `translations`",
+              "required": 10,
+              "observed": 10,
+              "pass": true,
+              "pro_gated": true
+            },
+            {
+              "criterion": "nl items keep the shared SKU",
+              "required": 10,
+              "observed": 10,
+              "pass": true,
+              "pro_gated": true
+            },
+            {
+              "criterion": "variation created per language and linked",
+              "required": true,
+              "observed": true,
+              "pass": true,
+              "pro_gated": true
+            }
+          ],
+          "evidence": {
+            "sku_prefix": "R350835",
+            "en_http": 200,
+            "en_item_errors": [],
+            "nl_http": 200,
+            "nl_item_errors": [],
+            "response_has_lang_field": true,
+            "variable": {
+              "en_parent": 16145,
+              "en_parent_http": 201,
+              "en_variation": 16146,
+              "en_variation_error": null,
+              "nl_parent": 16147,
+              "nl_parent_http": 201,
+              "nl_variation": 16148,
+              "nl_variation_error": null
+            },
+            "lang_only_probe": {
+              "http": 201,
+              "id": 16149,
+              "stored_lang": "nl"
+            },
+            "post_info_sample": {
+              "16125": {
+                "type": "simple",
+                "sku": "R350835-0000",
+                "lang": "en",
+                "translations": {
+                  "en": 16125,
+                  "nl": 16135
+                },
+                "parent": 0,
+                "name": "REST probe 0 EN",
+                "price": "19.99",
+                "stock": null
+              },
+              "16126": {
+                "type": "simple",
+                "sku": "R350835-0001",
+                "lang": "en",
+                "translations": {
+                  "en": 16126,
+                  "nl": 16136
+                },
+                "parent": 0,
+                "name": "REST probe 1 EN",
+                "price": "19.99",
+                "stock": null
+              },
+              "16135": {
+                "type": "simple",
+                "sku": "R350835-0000",
+                "lang": "nl",
+                "translations": {
+                  "en": 16125,
+                  "nl": 16135
+                },
+                "parent": 0,
+                "name": "REST probe 0 NL",
+                "price": "19.99",
+                "stock": null
+              },
+              "16136": {
+                "type": "simple",
+                "sku": "R350835-0001",
+                "lang": "nl",
+                "translations": {
+                  "en": 16126,
+                  "nl": 16136
+                },
+                "parent": 0,
+                "name": "REST probe 1 NL",
+                "price": "19.99",
+                "stock": null
+              }
+            },
+            "rest_throughput": {
+              "en": {
+                "created": 100,
+                "wall_seconds": 9.74,
+                "products_per_min": 616.0
+              },
+              "nl": {
+                "created": 100,
+                "wall_seconds": 9.82,
+                "products_per_min": 610.7
+              }
+            }
+          },
+          "notes": ""
+        },
+        "t02_csv_importer_headless": {
+          "test_id": "t02_csv_importer_headless",
+          "architecture": "fallback",
+          "recorded_utc": "2026-09-25T15:23:22Z",
+          "title": "WooCommerce CSV importer via wp eval-file with Language + Translation group",
+          "status": "PASS",
+          "criteria": [
+            {
+              "criterion": "pass 1: no row failed or skipped",
+              "required": 0,
+              "observed": 0,
+              "pass": true,
+              "pro_gated": true
+            },
+            {
+              "criterion": "every (SKU, Language) row landed as its own post with that language and name",
+              "required": 80,
+              "observed": 80,
+              "pass": true,
+              "pro_gated": true
+            },
+            {
+              "criterion": "40 groups linked across en + nl",
+              "required": 80,
+              "observed": 80,
+              "pass": true,
+              "pro_gated": true
+            },
+            {
+              "criterion": "nl posts keep the group SKU",
+              "required": 40,
+              "observed": 40,
+              "pass": true,
+              "pro_gated": true
+            },
+            {
+              "criterion": "variations landed per language (30 + 30)",
+              "required": {
+                "en": 30,
+                "nl": 30
+              },
+              "observed": {
+                "en": 30,
+                "nl": 30
+              },
+              "pass": true,
+              "pro_gated": true
+            },
+            {
+              "criterion": "pass 2 (update_existing) creates no new posts",
+              "required": 140,
+              "observed": 140,
+              "pass": true,
+              "pro_gated": true
+            },
+            {
+              "criterion": "pass 2 never overwrites an en post with nl content",
+              "required": 0,
+              "observed": 0,
+              "pass": true,
+              "pro_gated": true
+            }
+          ],
+          "evidence": {
+            "pass1": {
+              "seconds": 9.549,
+              "imported": 80,
+              "updated": 0,
+              "skipped": 0,
+              "failed": 0,
+              "failed_messages": []
+            },
+            "pass2_update_existing": {
+              "seconds": 2.895,
+              "imported": 0,
+              "updated": 140,
+              "skipped": 0,
+              "failed": 0,
+              "failed_messages": []
+            },
+            "pass1_parent_landing": 80,
+            "pass1_variations_by_lang": {
+              "en": 30,
+              "nl": 30
+            },
+            "pass2_objects": 140,
+            "sample_landed": [
+              {
+                "id": 10734,
+                "type": "variable",
+                "sku": "CSV-003004",
+                "name": "BrandonAG Lightweight Phone Stand 484 CSV",
+                "lang": "en",
+                "linked": 2,
+                "status": "publish"
+              },
+              {
+                "id": 10735,
+                "type": "variable",
+                "sku": "CSV-003004",
+                "name": "BrandonAG Lichtgewicht Telefoonhouder 484 CSV",
+                "lang": "nl",
+                "linked": 2,
+                "status": "publish"
+              },
+              {
+                "id": 10736,
+                "type": "variable",
+                "sku": "CSV-003008",
+                "name": "BrandonAI Foldable Desk Lamp 425 CSV",
+                "lang": "en",
+                "linked": 2,
+                "status": "publish"
+              }
+            ],
+            "brands_column": "not mapped: core importer has no brand field"
+          },
+          "notes": ""
+        },
+        "t03_sku_across_languages": {
+          "test_id": "t03_sku_across_languages",
+          "architecture": "fallback",
+          "recorded_utc": "2026-09-25T15:23:52Z",
+          "title": "SKU uniqueness across languages (shared per translation group)",
+          "status": "PASS",
+          "criteria": [
+            {
+              "criterion": "every nl translation carries the en SKU (bulk catalogue)",
+              "required": 3000,
+              "observed": 3000,
+              "pass": true,
+              "pro_gated": true
+            },
+            {
+              "criterion": "translation can be given its group SKU via WC CRUD",
+              "required": true,
+              "observed": true,
+              "pass": true,
+              "pro_gated": true
+            },
+            {
+              "criterion": "no duplicate SKU inside one locale",
+              "required": 0,
+              "observed": 0,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "duplicate SKU inside a locale is still rejected",
+              "required": true,
+              "observed": true,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "re-saving an en product does not trip the unique-SKU check",
+              "required": true,
+              "observed": true,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "SKU lookup (default locale) returns the en post",
+              "required": true,
+              "observed": true,
+              "pass": true,
+              "pro_gated": false
+            }
+          ],
+          "evidence": {
+            "probe": {
+              "sku": "EXS-000201",
+              "a_translation_carries_group_sku": true,
+              "a_error": null,
+              "b_duplicate_in_locale_rejected": true,
+              "c_resave_en_ok": true,
+              "d_lookup_en": true
+            },
+            "groups_both_locales": 3000,
+            "sample": null
+          },
+          "notes": ""
+        },
+        "t04_brand_shared": {
+          "test_id": "t04_brand_shared",
+          "architecture": "fallback",
+          "recorded_utc": "2026-09-25T15:23:52Z",
+          "title": "Brand taxonomy (product_brand) shared, not duplicated",
+          "status": "PASS",
+          "criteria": [
+            {
+              "criterion": "product_brand terms not duplicated per language",
+              "required": 40,
+              "observed": 40,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "en + nl posts of every group share the same brand term",
+              "required": 3000,
+              "observed": 3000,
+              "pass": true,
+              "pro_gated": false
+            }
+          ],
+          "evidence": {
+            "brand_terms": 40,
+            "brand_terms_catalogue": 40,
+            "brand_shared": 3000,
+            "groups_both_locales": 3000
+          },
+          "notes": ""
+        },
+        "t05_variations_linked": {
+          "test_id": "t05_variations_linked",
+          "architecture": "fallback",
+          "recorded_utc": "2026-09-25T15:23:52Z",
+          "title": "Variable products and variations linked per language",
+          "status": "PASS",
+          "criteria": [
+            {
+              "criterion": "every variable group has the same variation count in en and nl",
+              "required": 750,
+              "observed": 750,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "every en variation is linked to its nl variation (under the nl parent)",
+              "required": 2250,
+              "observed": 2250,
+              "pass": true,
+              "pro_gated": true
+            }
+          ],
+          "evidence": {
+            "variable_groups": 750,
+            "variable_child_counts_equal": 750,
+            "variations_expected": 2250,
+            "variations_linked": 2250,
+            "sample": null
+          },
+          "notes": ""
+        },
+        "t06_update_idempotent": {
+          "test_id": "t06_update_idempotent",
+          "architecture": "fallback",
+          "recorded_utc": "2026-09-25T15:30:32Z",
+          "title": "Update run is idempotent (no duplicates, translation group intact)",
+          "status": "PASS",
+          "criteria": [
+            {
+              "criterion": "update run creates nothing",
+              "required": 0,
+              "observed": 0,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "update run has no errors",
+              "required": 0,
+              "observed": 0,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "product post count unchanged",
+              "required": 6302,
+              "observed": 6302,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "variation post count unchanged",
+              "required": 4562,
+              "observed": 4562,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "translation groups intact (both locales)",
+              "required": 3000,
+              "observed": 3000,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "variation links unchanged",
+              "required": 2250,
+              "observed": 2250,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "new prices applied (simple, en, +10%)",
+              "required": 2250,
+              "observed": 2250,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "no orphans / no duplicate SKUs in a locale",
+              "required": 0,
+              "observed": 0,
+              "pass": true,
+              "pro_gated": false
+            }
+          ],
+          "evidence": {
+            "update_run": {
+              "tag": "update_run",
+              "products_per_locale": 3000,
+              "locales": {
+                "en": {
+                  "created": 0,
+                  "updated": 3000,
+                  "variations_created": 0,
+                  "variations_updated": 2250,
+                  "sku_rejected": 0,
+                  "errors": [],
+                  "wall_seconds": 244.4,
+                  "products_per_min": 736.5
+                },
+                "nl": {
+                  "created": 0,
+                  "updated": 3000,
+                  "variations_created": 0,
+                  "variations_updated": 2250,
+                  "sku_rejected": 0,
+                  "errors": [],
+                  "wall_seconds": 149.4,
+                  "products_per_min": 1204.8
+                }
+              }
+            },
+            "integrity_after": {
+              "groups": 3000,
+              "groups_both_locales": 3000,
+              "nl_sku_equals_en": 3000,
+              "brand_shared": 3000,
+              "category_consistent": 3000,
+              "price_equal": 2250,
+              "stock_equal": 2250,
+              "price_matches_catalogue": 2250,
+              "variable_groups": 750,
+              "variable_child_counts_equal": 750,
+              "variations_expected": 2250,
+              "variations_linked": 2250,
+              "variations_price_equal": 2250,
+              "variations_stock_equal": 2250,
+              "brand_terms": 40,
+              "brand_terms_catalogue": 40,
+              "product_cat_terms": 61,
+              "posts_product": 6302,
+              "posts_variation": 4562,
+              "bulk_products_by_locale": {
+                "en:product": 3151,
+                "en:product_variation": 2281,
+                "nl:product": 3151,
+                "nl:product_variation": 2281
+              },
+              "products_without_language": 0,
+              "orphan_translation_refs": 0,
+              "duplicate_sku_same_locale": 0,
+              "orphan_postmeta": 0,
+              "orphan_term_relationships": 0,
+              "orphan_lookup_rows": 0
+            }
+          },
+          "notes": ""
+        },
+        "t07_stock_price_sync": {
+          "test_id": "t07_stock_price_sync",
+          "architecture": "fallback",
+          "recorded_utc": "2026-09-25T15:23:56Z",
+          "title": "Stock / price sync across the translation group",
+          "status": "PASS",
+          "criteria": [
+            {
+              "criterion": "price change on en reaches nl",
+              "required": 20,
+              "observed": 20,
+              "pass": true,
+              "pro_gated": true
+            },
+            {
+              "criterion": "stock decrease on en reaches nl",
+              "required": 20,
+              "observed": 20,
+              "pass": true,
+              "pro_gated": true
+            },
+            {
+              "criterion": "stock decrease on nl reaches en",
+              "required": 20,
+              "observed": 20,
+              "pass": true,
+              "pro_gated": true
+            },
+            {
+              "criterion": "wc_product_meta_lookup consistent with the synced values",
+              "required": 20,
+              "observed": 20,
+              "pass": true,
+              "pro_gated": false
+            }
+          ],
+          "evidence": {
+            "probe_default_config": {
+              "cases": 20,
+              "price_propagated": 20,
+              "stock_en_to_nl": 20,
+              "stock_nl_to_en": 20,
+              "lookup_consistent": 20,
+              "samples": [
+                "EXS-000134 en(price=219.45 stock=159) nl(price=219.45 stock=159) start_stock=167",
+                "EXS-000404-BLUE en(price=69.64 stock=45) nl(price=69.64 stock=45) start_stock=53",
+                "EXS-000135 en(price=362.31 stock=48) nl(price=362.31 stock=48) start_stock=56",
+                "EXS-000408-BLACK en(price=372.50 stock=38) nl(price=372.50 stock=38) start_stock=46"
+              ]
+            }
+          },
+          "notes": ""
+        },
+        "t08_canonical_hreflang_jsonld": {
+          "test_id": "t08_canonical_hreflang_jsonld",
+          "architecture": "fallback",
+          "recorded_utc": "2026-09-25T15:30:39Z",
+          "title": "Canonical + hreflang + one WebSite JSON-LD node per language",
+          "status": "PASS",
+          "criteria": [
+            {
+              "criterion": "hreflang_en_nl_xdefault_once (pages)",
+              "required": 18,
+              "observed": 18,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "hreflang_targets_correct (pages)",
+              "required": 18,
+              "observed": 18,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "html_lang (pages)",
+              "required": 18,
+              "observed": 18,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "http_200 (pages)",
+              "required": 18,
+              "observed": 18,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "listing_only_same_locale (pages)",
+              "required": 6,
+              "observed": 6,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "one_self_canonical (pages)",
+              "required": 18,
+              "observed": 18,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "one_website_node (pages)",
+              "required": 18,
+              "observed": 18,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "website_inlanguage (pages)",
+              "required": 18,
+              "observed": 18,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "website_node_is_locale_home (pages)",
+              "required": 18,
+              "observed": 18,
+              "pass": true,
+              "pro_gated": false
+            }
+          ],
+          "evidence": {
+            "pages_checked": 18,
+            "failing_pages": [],
+            "switch_links_present": 18
+          },
+          "notes": "WebSite node + archive canonical come from mu-plugins/exsel-theme-standin.php (identical in both stacks, reproducing theme2exsel inc/seo.php); hreflang comes from the multilingual layer."
+        },
+        "t09_rollback_one_locale": {
+          "test_id": "t09_rollback_one_locale",
+          "architecture": "fallback",
+          "recorded_utc": "2026-09-25T15:39:13Z",
+          "title": "Rollback of one locale (nl) without touching en, then restore",
+          "status": "PASS",
+          "criteria": [
+            {
+              "criterion": "other locale byte-identical after rollback (sha256 over id,sku,name,price,stock,status,cats,brand)",
+              "required": "c99aaaa919f1d7d7ad7da4fb358a444fca6d0c232af9023f85c12a0eb3551822",
+              "observed": "c99aaaa919f1d7d7ad7da4fb358a444fca6d0c232af9023f85c12a0eb3551822",
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "no nl objects remain",
+              "required": 0,
+              "observed": 0,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "no orphans (postmeta, term relationships, translation refs, lookup rows)",
+              "required": 0,
+              "observed": 0,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "en pages no longer advertise nl alternates",
+              "required": 0,
+              "observed": 0,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "rolled-back nl URLs return 404",
+              "required": [
+                404,
+                404,
+                404
+              ],
+              "observed": [
+                404,
+                404,
+                404
+              ],
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "re-import restores every translation group",
+              "required": 3000,
+              "observed": 3000,
+              "pass": true,
+              "pro_gated": false
+            }
+          ],
+          "evidence": {
+            "snapshot_before": {
+              "kept_objects": 5432,
+              "locale_objects": 5432,
+              "sha256": "c99aaaa919f1d7d7ad7da4fb358a444fca6d0c232af9023f85c12a0eb3551822"
+            },
+            "rollback": {
+              "deleted_objects": 5432,
+              "terms_removed": 60,
+              "seconds": 138.52
+            },
+            "snapshot_after": {
+              "kept_objects": 5432,
+              "locale_objects": 0,
+              "sha256": "c99aaaa919f1d7d7ad7da4fb358a444fca6d0c232af9023f85c12a0eb3551822"
+            },
+            "restore_seconds": 344.5,
+            "restore": {
+              "tag": "restore_after_rollback",
+              "products_per_locale": 3000,
+              "locales": {
+                "nl": {
+                  "created": 3000,
+                  "updated": 0,
+                  "variations_created": 2250,
+                  "variations_updated": 0,
+                  "sku_rejected": 0,
+                  "errors": [],
+                  "wall_seconds": 344.5,
+                  "products_per_min": 522.5
+                }
+              }
+            },
+            "integrity_after_restore": {
+              "groups": 3000,
+              "groups_both_locales": 3000,
+              "nl_sku_equals_en": 3000,
+              "brand_shared": 3000,
+              "category_consistent": 3000,
+              "price_equal": 2250,
+              "stock_equal": 2250,
+              "price_matches_catalogue": 2250,
+              "variable_groups": 750,
+              "variable_child_counts_equal": 750,
+              "variations_expected": 2250,
+              "variations_linked": 2250,
+              "variations_price_equal": 2250,
+              "variations_stock_equal": 2250,
+              "brand_terms": 40,
+              "brand_terms_catalogue": 40,
+              "product_cat_terms": 61,
+              "posts_product": 6151,
+              "posts_variation": 4531,
+              "bulk_products_by_locale": {
+                "en:product": 3151,
+                "en:product_variation": 2281,
+                "nl:product": 3000,
+                "nl:product_variation": 2250
+              },
+              "products_without_language": 0,
+              "orphan_translation_refs": 0,
+              "duplicate_sku_same_locale": 0,
+              "orphan_postmeta": 0,
+              "orphan_term_relationships": 0,
+              "orphan_lookup_rows": 0
+            }
+          },
+          "notes": ""
+        },
+        "t10_performance_budgets": {
+          "test_id": "t10_performance_budgets",
+          "architecture": "fallback",
+          "recorded_utc": "2026-09-25T15:40:23Z",
+          "title": "Performance at scale with the §3.5 numeric budgets",
+          "status": "PASS",
+          "criteria": [
+            {
+              "criterion": "category listing p95 uncached <= 800 ms",
+              "required": 800,
+              "observed": 318.1,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "category listing p95 cached <= 200 ms",
+              "required": 200,
+              "observed": 20.5,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "product page p95 uncached <= 600 ms",
+              "required": 600,
+              "observed": 216.7,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "search p95 <= 1000 ms",
+              "required": 1000,
+              "observed": 314.8,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "admin product list p95 <= 2000 ms (authenticated, 200)",
+              "required": 2000,
+              "observed": 270.4,
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "import >= 300 products/min per language (bulk importer)",
+              "required": 300,
+              "observed": {
+                "en": 605.7,
+                "nl": 613.1
+              },
+              "pass": true,
+              "pro_gated": false
+            },
+            {
+              "criterion": "DB growth <= 3x single-language baseline (3 languages, extrapolated linearly from 2)",
+              "required": 3.0,
+              "observed": 2.843,
+              "pass": true,
+              "pro_gated": false
+            }
+          ],
+          "evidence": {
+            "category_uncached": {
+              "requests": 50,
+              "p95_ms": 318.1,
+              "median_ms": 255.7,
+              "max_ms": 324.8,
+              "non_200": 0,
+              "cache_hits": 0,
+              "bodies_with_marker": 50,
+              "marker": null
+            },
+            "product_uncached": {
+              "requests": 50,
+              "p95_ms": 216.7,
+              "median_ms": 182.5,
+              "max_ms": 254.2,
+              "non_200": 0,
+              "cache_hits": 0,
+              "bodies_with_marker": 50,
+              "marker": null
+            },
+            "search": {
+              "requests": 50,
+              "p95_ms": 314.8,
+              "median_ms": 263.7,
+              "max_ms": 449.0,
+              "non_200": 0,
+              "cache_hits": 0,
+              "bodies_with_marker": 50,
+              "marker": null
+            },
+            "admin_product_list": {
+              "requests": 50,
+              "p95_ms": 270.4,
+              "median_ms": 234.9,
+              "max_ms": 282.2,
+              "non_200": 0,
+              "cache_hits": 0,
+              "bodies_with_marker": 50,
+              "marker": "wp-list-table"
+            },
+            "category_cached": {
+              "requests": 50,
+              "p95_ms": 20.5,
+              "median_ms": 3.2,
+              "max_ms": 28.4,
+              "non_200": 0,
+              "cache_hits": 50,
+              "bodies_with_marker": 50,
+              "marker": null
+            },
+            "import": {
+              "bulk_products_per_min": {
+                "en": 605.7,
+                "nl": 613.1
+              }
+            },
+            "db": {
+              "bytes_empty_install": 2785280,
+              "bytes_single_language": 29884416,
+              "bytes_two_languages": 57425920,
+              "ratio_two_languages": 1.922,
+              "ratio_three_languages_extrapolated": 2.843
+            }
+          },
+          "notes": "Scale measured: 3000 products x 2 languages (+2250 variations per language). §3.5 asks 12k x 3; see report for the scale caveat."
+        }
+      },
+      "summary": {
+        "t01_rest_batch_lang": "PASS",
+        "t02_csv_importer_headless": "PASS",
+        "t03_sku_across_languages": "PASS",
+        "t04_brand_shared": "PASS",
+        "t05_variations_linked": "PASS",
+        "t06_update_idempotent": "PASS",
+        "t07_stock_price_sync": "PASS",
+        "t08_canonical_hreflang_jsonld": "PASS",
+        "t09_rollback_one_locale": "PASS",
+        "t10_performance_budgets": "PASS"
+      }
+    }
+  },
+  "scale_pass_12k_x2": {
+    "fallback": {
+      "load": {
+        "db_bytes_empty": 2801664,
+        "tag": "initial",
+        "products_per_locale": 12000,
+        "locales": {
+          "en": {
+            "created": 12000,
+            "updated": 0,
+            "variations_created": 9000,
+            "variations_updated": 0,
+            "sku_rejected": 0,
+            "errors": [],
+            "wall_seconds": 1151.8,
+            "products_per_min": 625.1
+          },
+          "nl": {
+            "created": 12000,
+            "updated": 0,
+            "variations_created": 9000,
+            "variations_updated": 0,
+            "sku_rejected": 0,
+            "errors": [],
+            "wall_seconds": 1169.3,
+            "products_per_min": 615.7
+          }
+        },
+        "db_bytes_after_en": 113770496,
+        "db_bytes_after_nl": 210059264,
+        "versions": {
+          "wordpress": "7.1.2",
+          "php": "8.3.33",
+          "mariadb": "11.8.9-MariaDB-ubu2404",
+          "woocommerce": "11.1.2",
+          "polylang": null,
+          "theme": "twentytwentyfive 1.5"
+        }
+      },
+      "t10_performance_budgets": {
+        "test_id": "t10_performance_budgets",
+        "architecture": "fallback",
+        "recorded_utc": "2026-09-25T16:24:29Z",
+        "title": "Performance at scale with the §3.5 numeric budgets",
+        "status": "PASS",
+        "criteria": [
+          {
+            "criterion": "category listing p95 uncached <= 800 ms",
+            "required": 800,
+            "observed": 547.4,
+            "pass": true,
+            "pro_gated": false
+          },
+          {
+            "criterion": "category listing p95 cached <= 200 ms",
+            "required": 200,
+            "observed": 27.5,
+            "pass": true,
+            "pro_gated": false
+          },
+          {
+            "criterion": "product page p95 uncached <= 600 ms",
+            "required": 600,
+            "observed": 275.8,
+            "pass": true,
+            "pro_gated": false
+          },
+          {
+            "criterion": "search p95 <= 1000 ms",
+            "required": 1000,
+            "observed": 373.6,
+            "pass": true,
+            "pro_gated": false
+          },
+          {
+            "criterion": "admin product list p95 <= 2000 ms (authenticated, 200)",
+            "required": 2000,
+            "observed": 290.6,
+            "pass": true,
+            "pro_gated": false
+          },
+          {
+            "criterion": "import >= 300 products/min per language (bulk importer)",
+            "required": 300,
+            "observed": {
+              "en": 625.1,
+              "nl": 615.7
+            },
+            "pass": true,
+            "pro_gated": false
+          },
+          {
+            "criterion": "DB growth <= 3x single-language baseline (3 languages, extrapolated linearly from 2)",
+            "required": 3.0,
+            "observed": 2.693,
+            "pass": true,
+            "pro_gated": false
+          }
+        ],
+        "evidence": {
+          "category_uncached": {
+            "requests": 50,
+            "p95_ms": 547.4,
+            "median_ms": 297.5,
+            "max_ms": 882.0,
+            "non_200": 0,
+            "cache_hits": 0,
+            "bodies_with_marker": 50,
+            "marker": null
+          },
+          "product_uncached": {
+            "requests": 50,
+            "p95_ms": 275.8,
+            "median_ms": 185.1,
+            "max_ms": 301.7,
+            "non_200": 0,
+            "cache_hits": 0,
+            "bodies_with_marker": 50,
+            "marker": null
+          },
+          "search": {
+            "requests": 50,
+            "p95_ms": 373.6,
+            "median_ms": 323.2,
+            "max_ms": 413.0,
+            "non_200": 0,
+            "cache_hits": 0,
+            "bodies_with_marker": 50,
+            "marker": null
+          },
+          "admin_product_list": {
+            "requests": 50,
+            "p95_ms": 290.6,
+            "median_ms": 245.6,
+            "max_ms": 323.1,
+            "non_200": 0,
+            "cache_hits": 0,
+            "bodies_with_marker": 50,
+            "marker": "wp-list-table"
+          },
+          "category_cached": {
+            "requests": 50,
+            "p95_ms": 27.5,
+            "median_ms": 4.2,
+            "max_ms": 33.8,
+            "non_200": 0,
+            "cache_hits": 50,
+            "bodies_with_marker": 50,
+            "marker": null
+          },
+          "import": {
+            "bulk_products_per_min": {
+              "en": 625.1,
+              "nl": 615.7
+            }
+          },
+          "db": {
+            "bytes_empty_install": 2801664,
+            "bytes_single_language": 113770496,
+            "bytes_two_languages": 210059264,
+            "ratio_two_languages": 1.846,
+            "ratio_three_languages_extrapolated": 2.693
+          }
+        },
+        "notes": "Scale measured: 12000 products x 2 languages (+9000 variations per language). §3.5 asks 12k x 3; see report for the scale caveat."
+      }
+    }
+  },
+  "invalidated_runs": [
+    {
+      "path": "staging/polylang-spike/results/_invalid_run1_polylang_free_options_clobbered/",
+      "reason": "Setup wrote the polylang option with update_option(); a later read showed post_types=[] and taxonomies=[] (value not persisted - Polylang 3.8 manages the option through PLL()->options), so products were not a translated post type on the frontend. Setup now uses PLL()->options->set() + save(), verified from a fresh process; full re-run."
+    },
+    {
+      "path": "staging/polylang-spike/results/_invalid_timing_localhost_dns/",
+      "reason": "Timings via 'localhost' on Windows included a ~2 s IPv6->IPv4 resolver fallback on every request (even cached pages read 2.0 s). Harness now connects to 127.0.0.1 with the Host header; t10 re-run."
+    }
+  ]
+}

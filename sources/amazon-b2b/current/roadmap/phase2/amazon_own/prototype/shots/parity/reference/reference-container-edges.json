@@ -1,0 +1,719 @@
+[
+  {
+    "page": "home",
+    "image": {
+      "width": 1912,
+      "height": 6664
+    },
+    "voting_rows": 4883,
+    "content_rows": 5783,
+    "full_bleed_rows": 2375,
+    "full_bleed_share": 0.3564,
+    "left_edge_clusters": [
+      {
+        "px": 0,
+        "px_min": 0,
+        "px_max": 1,
+        "rows": 2122,
+        "share": 0.4346
+      },
+      {
+        "px": 172,
+        "px_min": 172,
+        "px_max": 179,
+        "rows": 2008,
+        "share": 0.4112
+      },
+      {
+        "px": 156,
+        "px_min": 156,
+        "px_max": 156,
+        "rows": 246,
+        "share": 0.0504
+      },
+      {
+        "px": 466,
+        "px_min": 464,
+        "px_max": 473,
+        "rows": 229,
+        "share": 0.0469
+      },
+      {
+        "px": 704,
+        "px_min": 703,
+        "px_max": 709,
+        "rows": 64,
+        "share": 0.0131
+      },
+      {
+        "px": 612,
+        "px_min": 611,
+        "px_max": 614,
+        "rows": 50,
+        "share": 0.0102
+      },
+      {
+        "px": 989,
+        "px_min": 988,
+        "px_max": 993,
+        "rows": 31,
+        "share": 0.0063
+      },
+      {
+        "px": 732,
+        "px_min": 732,
+        "px_max": 734,
+        "rows": 14,
+        "share": 0.0029
+      }
+    ],
+    "right_edge_clusters": [
+      {
+        "px": 1911,
+        "px_min": 1910,
+        "px_max": 1911,
+        "rows": 2122,
+        "share": 0.4346
+      },
+      {
+        "px": 1739,
+        "px_min": 1675,
+        "px_max": 1739,
+        "rows": 1444,
+        "share": 0.2957
+      },
+      {
+        "px": 1755,
+        "px_min": 1747,
+        "px_max": 1755,
+        "rows": 307,
+        "share": 0.0629
+      },
+      {
+        "px": 1651,
+        "px_min": 1637,
+        "px_max": 1656,
+        "rows": 251,
+        "share": 0.0514
+      },
+      {
+        "px": 1564,
+        "px_min": 1564,
+        "px_max": 1564,
+        "rows": 100,
+        "share": 0.0205
+      },
+      {
+        "px": 1391,
+        "px_min": 1382,
+        "px_max": 1402,
+        "rows": 92,
+        "share": 0.0188
+      },
+      {
+        "px": 1427,
+        "px_min": 1410,
+        "px_max": 1430,
+        "rows": 90,
+        "share": 0.0184
+      },
+      {
+        "px": 1369,
+        "px_min": 1364,
+        "px_max": 1378,
+        "rows": 42,
+        "share": 0.0086
+      }
+    ],
+    "left_edge_top": [
+      {
+        "px": 0,
+        "rows": 2093,
+        "share": 0.4286
+      },
+      {
+        "px": 172,
+        "rows": 1990,
+        "share": 0.4075
+      },
+      {
+        "px": 156,
+        "rows": 246,
+        "share": 0.0504
+      },
+      {
+        "px": 466,
+        "rows": 83,
+        "share": 0.017
+      },
+      {
+        "px": 465,
+        "rows": 67,
+        "share": 0.0137
+      },
+      {
+        "px": 704,
+        "rows": 46,
+        "share": 0.0094
+      },
+      {
+        "px": 467,
+        "rows": 40,
+        "share": 0.0082
+      },
+      {
+        "px": 612,
+        "rows": 35,
+        "share": 0.0072
+      }
+    ],
+    "right_edge_top": [
+      {
+        "px": 1911,
+        "rows": 2093,
+        "share": 0.4286
+      },
+      {
+        "px": 1739,
+        "rows": 799,
+        "share": 0.1636
+      },
+      {
+        "px": 1755,
+        "rows": 286,
+        "share": 0.0586
+      },
+      {
+        "px": 1651,
+        "rows": 203,
+        "share": 0.0416
+      },
+      {
+        "px": 1564,
+        "rows": 100,
+        "share": 0.0205
+      },
+      {
+        "px": 1708,
+        "rows": 100,
+        "share": 0.0205
+      },
+      {
+        "px": 1735,
+        "rows": 83,
+        "share": 0.017
+      },
+      {
+        "px": 1573,
+        "rows": 38,
+        "share": 0.0078
+      }
+    ],
+    "container": {
+      "left_edge_px": 172,
+      "right_edge_px": 1739,
+      "content_width_px": 1568,
+      "content_width_normalized": 0.820084,
+      "left_margin_px": 172,
+      "right_margin_px": 172,
+      "centre_offset_px": 0,
+      "symmetry": 1.0,
+      "left_edge_row_share": 0.4112,
+      "right_edge_row_share": 0.2957,
+      "confidence": 0.2957,
+      "runner_up": {
+        "left_edge_px": 156,
+        "right_edge_px": 1755,
+        "content_width_px": 1600,
+        "centre_offset_px": 0,
+        "symmetry": 1.0,
+        "left_share": 0.0504,
+        "right_share": 0.0629,
+        "score": 0.0504
+      }
+    },
+    "method": {
+      "content_delta": 18,
+      "row_vote_threshold": "content pixels > 2% of image width",
+      "note": "image-px and normalized only; viewport/DPR unproven so CSS-px comparison against this capture is NOT_APPLICABLE"
+    }
+  },
+  {
+    "page": "category",
+    "image": {
+      "width": 1912,
+      "height": 5874
+    },
+    "voting_rows": 3896,
+    "content_rows": 4318,
+    "full_bleed_rows": 609,
+    "full_bleed_share": 0.1037,
+    "left_edge_clusters": [
+      {
+        "px": 312,
+        "px_min": 311,
+        "px_max": 323,
+        "rows": 853,
+        "share": 0.2189
+      },
+      {
+        "px": 0,
+        "px_min": 0,
+        "px_max": 0,
+        "rows": 609,
+        "share": 0.1563
+      },
+      {
+        "px": 230,
+        "px_min": 230,
+        "px_max": 307,
+        "rows": 509,
+        "share": 0.1306
+      },
+      {
+        "px": 346,
+        "px_min": 326,
+        "px_max": 368,
+        "rows": 269,
+        "share": 0.069
+      },
+      {
+        "px": 466,
+        "px_min": 462,
+        "px_max": 475,
+        "rows": 234,
+        "share": 0.0601
+      },
+      {
+        "px": 671,
+        "px_min": 671,
+        "px_max": 686,
+        "rows": 216,
+        "share": 0.0554
+      },
+      {
+        "px": 1021,
+        "px_min": 1021,
+        "px_max": 1021,
+        "rows": 184,
+        "share": 0.0472
+      },
+      {
+        "px": 28,
+        "px_min": 28,
+        "px_max": 33,
+        "rows": 133,
+        "share": 0.0341
+      }
+    ],
+    "right_edge_clusters": [
+      {
+        "px": 1811,
+        "px_min": 1811,
+        "px_max": 1828,
+        "rows": 1190,
+        "share": 0.3054
+      },
+      {
+        "px": 1911,
+        "px_min": 1911,
+        "px_max": 1911,
+        "rows": 609,
+        "share": 0.1563
+      },
+      {
+        "px": 1806,
+        "px_min": 1758,
+        "px_max": 1808,
+        "rows": 408,
+        "share": 0.1047
+      },
+      {
+        "px": 1893,
+        "px_min": 1861,
+        "px_max": 1893,
+        "rows": 284,
+        "share": 0.0729
+      },
+      {
+        "px": 1707,
+        "px_min": 1665,
+        "px_max": 1709,
+        "rows": 199,
+        "share": 0.0511
+      },
+      {
+        "px": 1837,
+        "px_min": 1837,
+        "px_max": 1847,
+        "rows": 194,
+        "share": 0.0498
+      },
+      {
+        "px": 1411,
+        "px_min": 1410,
+        "px_max": 1430,
+        "rows": 116,
+        "share": 0.0298
+      },
+      {
+        "px": 1391,
+        "px_min": 1382,
+        "px_max": 1402,
+        "rows": 94,
+        "share": 0.0241
+      }
+    ],
+    "left_edge_top": [
+      {
+        "px": 312,
+        "rows": 776,
+        "share": 0.1992
+      },
+      {
+        "px": 0,
+        "rows": 609,
+        "share": 0.1563
+      },
+      {
+        "px": 1021,
+        "rows": 184,
+        "share": 0.0472
+      },
+      {
+        "px": 216,
+        "rows": 133,
+        "share": 0.0341
+      },
+      {
+        "px": 28,
+        "rows": 111,
+        "share": 0.0285
+      },
+      {
+        "px": 230,
+        "rows": 111,
+        "share": 0.0285
+      },
+      {
+        "px": 466,
+        "rows": 84,
+        "share": 0.0216
+      },
+      {
+        "px": 671,
+        "rows": 67,
+        "share": 0.0172
+      }
+    ],
+    "right_edge_top": [
+      {
+        "px": 1811,
+        "rows": 1160,
+        "share": 0.2977
+      },
+      {
+        "px": 1911,
+        "rows": 609,
+        "share": 0.1563
+      },
+      {
+        "px": 1893,
+        "rows": 165,
+        "share": 0.0424
+      },
+      {
+        "px": 1837,
+        "rows": 147,
+        "share": 0.0377
+      },
+      {
+        "px": 1806,
+        "rows": 96,
+        "share": 0.0246
+      },
+      {
+        "px": 792,
+        "rows": 68,
+        "share": 0.0175
+      },
+      {
+        "px": 1777,
+        "rows": 60,
+        "share": 0.0154
+      },
+      {
+        "px": 1755,
+        "rows": 42,
+        "share": 0.0108
+      }
+    ],
+    "container": {
+      "left_edge_px": 28,
+      "right_edge_px": 1893,
+      "content_width_px": 1866,
+      "content_width_normalized": 0.975941,
+      "left_margin_px": 28,
+      "right_margin_px": 18,
+      "centre_offset_px": 10,
+      "symmetry": 0.826,
+      "left_edge_row_share": 0.0341,
+      "right_edge_row_share": 0.0729,
+      "confidence": 0.02816,
+      "runner_up": {
+        "left_edge_px": 230,
+        "right_edge_px": 1707,
+        "content_width_px": 1478,
+        "centre_offset_px": 26,
+        "symmetry": 0.547,
+        "left_share": 0.1306,
+        "right_share": 0.0511,
+        "score": 0.02794
+      }
+    },
+    "method": {
+      "content_delta": 18,
+      "row_vote_threshold": "content pixels > 2% of image width",
+      "note": "image-px and normalized only; viewport/DPR unproven so CSS-px comparison against this capture is NOT_APPLICABLE"
+    }
+  },
+  {
+    "page": "pdp",
+    "image": {
+      "width": 1744,
+      "height": 14327
+    },
+    "voting_rows": 7804,
+    "content_rows": 10257,
+    "full_bleed_rows": 1586,
+    "full_bleed_share": 0.1107,
+    "left_edge_clusters": [
+      {
+        "px": 207,
+        "px_min": 206,
+        "px_max": 220,
+        "rows": 1700,
+        "share": 0.2178
+      },
+      {
+        "px": 609,
+        "px_min": 602,
+        "px_max": 660,
+        "rows": 1678,
+        "share": 0.215
+      },
+      {
+        "px": 0,
+        "px_min": 0,
+        "px_max": 0,
+        "rows": 1586,
+        "share": 0.2032
+      },
+      {
+        "px": 483,
+        "px_min": 482,
+        "px_max": 501,
+        "rows": 513,
+        "share": 0.0657
+      },
+      {
+        "px": 305,
+        "px_min": 302,
+        "px_max": 322,
+        "rows": 492,
+        "share": 0.063
+      },
+      {
+        "px": 681,
+        "px_min": 679,
+        "px_max": 725,
+        "rows": 442,
+        "share": 0.0566
+      },
+      {
+        "px": 258,
+        "px_min": 256,
+        "px_max": 263,
+        "rows": 249,
+        "share": 0.0319
+      },
+      {
+        "px": 427,
+        "px_min": 425,
+        "px_max": 439,
+        "rows": 243,
+        "share": 0.0311
+      }
+    ],
+    "right_edge_clusters": [
+      {
+        "px": 1743,
+        "px_min": 1743,
+        "px_max": 1743,
+        "rows": 1586,
+        "share": 0.2032
+      },
+      {
+        "px": 1275,
+        "px_min": 1155,
+        "px_max": 1277,
+        "rows": 1545,
+        "share": 0.198
+      },
+      {
+        "px": 1536,
+        "px_min": 1491,
+        "px_max": 1536,
+        "rows": 1531,
+        "share": 0.1962
+      },
+      {
+        "px": 857,
+        "px_min": 842,
+        "px_max": 860,
+        "rows": 802,
+        "share": 0.1028
+      },
+      {
+        "px": 1317,
+        "px_min": 1280,
+        "px_max": 1339,
+        "rows": 301,
+        "share": 0.0386
+      },
+      {
+        "px": 1110,
+        "px_min": 1083,
+        "px_max": 1130,
+        "rows": 242,
+        "share": 0.031
+      },
+      {
+        "px": 1062,
+        "px_min": 1027,
+        "px_max": 1072,
+        "rows": 233,
+        "share": 0.0299
+      },
+      {
+        "px": 761,
+        "px_min": 748,
+        "px_max": 769,
+        "rows": 155,
+        "share": 0.0199
+      }
+    ],
+    "left_edge_top": [
+      {
+        "px": 0,
+        "rows": 1586,
+        "share": 0.2032
+      },
+      {
+        "px": 207,
+        "rows": 1407,
+        "share": 0.1803
+      },
+      {
+        "px": 609,
+        "rows": 490,
+        "share": 0.0628
+      },
+      {
+        "px": 305,
+        "rows": 412,
+        "share": 0.0528
+      },
+      {
+        "px": 483,
+        "rows": 384,
+        "share": 0.0492
+      },
+      {
+        "px": 610,
+        "rows": 354,
+        "share": 0.0454
+      },
+      {
+        "px": 258,
+        "rows": 238,
+        "share": 0.0305
+      },
+      {
+        "px": 612,
+        "rows": 104,
+        "share": 0.0133
+      }
+    ],
+    "right_edge_top": [
+      {
+        "px": 1743,
+        "rows": 1586,
+        "share": 0.2032
+      },
+      {
+        "px": 1536,
+        "rows": 1277,
+        "share": 0.1636
+      },
+      {
+        "px": 857,
+        "rows": 406,
+        "share": 0.052
+      },
+      {
+        "px": 1275,
+        "rows": 386,
+        "share": 0.0495
+      },
+      {
+        "px": 860,
+        "rows": 234,
+        "share": 0.03
+      },
+      {
+        "px": 859,
+        "rows": 105,
+        "share": 0.0135
+      },
+      {
+        "px": 1642,
+        "rows": 96,
+        "share": 0.0123
+      },
+      {
+        "px": 1499,
+        "rows": 88,
+        "share": 0.0113
+      }
+    ],
+    "container": {
+      "left_edge_px": 207,
+      "right_edge_px": 1536,
+      "content_width_px": 1330,
+      "content_width_normalized": 0.762615,
+      "left_margin_px": 207,
+      "right_margin_px": 207,
+      "centre_offset_px": 0,
+      "symmetry": 1.0,
+      "left_edge_row_share": 0.2178,
+      "right_edge_row_share": 0.1962,
+      "confidence": 0.1962,
+      "runner_up": {
+        "left_edge_px": 483,
+        "right_edge_px": 1275,
+        "content_width_px": 793,
+        "centre_offset_px": 15,
+        "symmetry": 0.713,
+        "left_share": 0.0657,
+        "right_share": 0.198,
+        "score": 0.04686
+      }
+    },
+    "method": {
+      "content_delta": 18,
+      "row_vote_threshold": "content pixels > 2% of image width",
+      "note": "image-px and normalized only; viewport/DPR unproven so CSS-px comparison against this capture is NOT_APPLICABLE"
+    }
+  }
+]

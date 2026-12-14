@@ -1,0 +1,50 @@
+name: T2X ads engine tests
+
+on:
+  pull_request:
+    paths:
+      - 'scripts/t2x_envision/**'
+      - 'scripts/cloud/founder_vat_rule.py'
+      - 'scripts/marketing/ledger.py'
+      - 'tests/conftest.py'
+      - 'tests/t2x_envision/test_meta_halt_feed.py'
+      - 'tests/t2x_envision/test_ten_to_one.py'
+      - 'tests/t2x_envision/test_shield_429_pace_backoff.py'
+      - '.github/workflows/t2x-ads-engine-tests.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/t2x_envision/**'
+      - 'scripts/cloud/founder_vat_rule.py'
+      - 'scripts/marketing/ledger.py'
+      - 'tests/conftest.py'
+      - 'tests/t2x_envision/test_meta_halt_feed.py'
+      - 'tests/t2x_envision/test_ten_to_one.py'
+      - 'tests/t2x_envision/test_shield_429_pace_backoff.py'
+      - '.github/workflows/t2x-ads-engine-tests.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  offline-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTEST_DISABLE_PLUGIN_AUTOLOAD: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install test dependencies
+        run: python -m pip install pytest openpyxl requests
+      # Full checkout includes pricing imports, cloud/founder_vat_rule and marketing/ledger.
+      # Page/store/sheet reads are mocked; no credentials or live services are used.
+      - name: Run offline tests from repository root
+        run: >-
+          python -m pytest -q
+          tests/t2x_envision/test_meta_halt_feed.py
+          tests/t2x_envision/test_ten_to_one.py
+          tests/t2x_envision/test_shield_429_pace_backoff.py
+          scripts/t2x_envision/launch48h/test_launch48h.py

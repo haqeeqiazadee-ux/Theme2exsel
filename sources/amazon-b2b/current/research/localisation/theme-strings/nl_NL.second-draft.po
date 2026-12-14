@@ -1,0 +1,1607 @@
+# theme2exsel nl_NL SECOND DRAFT (gemma3:27b pod) -- for disagreement QA against the primary draft. Not reviewed.
+msgid ""
+msgstr ""
+"Project-Id-Version: theme2exsel 1.1.0-dev\n"
+"Report-Msgid-Bugs-To: admin@fairfields.shop\n"
+"PO-Revision-Date: 2026-09-25 20:09+0000\n"
+"Last-Translator: pod-draft (gemma3:27b, /api/chat); native review pending\n"
+"Language-Team: nl_NL native review pending\n"
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: theme2exsel\n"
+"X-Generator: scripts/localisation/second_draft.py\n"
+"X-Note: Independent second draft for disagreement QA; not the primary draft.\n"
+"X-Pot-Sha256: 1959f43423da61c9f8b7b4fb0810860427615bdc513a7500e3030c636d9dbcef\n"
+"X-Register: je\n"
+
+msgid "Page not found"
+msgstr ""
+
+msgid ""
+"That address does not lead to a page on this store. Search the catalogue, "
+"start from a department, or ask a person."
+msgstr ""
+
+msgid ""
+"That address does not lead to a page on this store. Search the catalogue or "
+"start from a department."
+msgstr ""
+
+msgid "Find what you were looking for"
+msgstr ""
+
+msgid "Search the catalogue"
+msgstr ""
+
+msgid "Largest departments by item count"
+msgstr ""
+
+msgid "Question from the website"
+msgstr ""
+
+msgid "Ask a person"
+msgstr ""
+
+msgid "Tell us what you need; a person replies."
+msgstr ""
+
+msgid "Shop by brand"
+msgstr ""
+
+msgid "See all departments"
+msgstr ""
+
+msgid "Shop by department"
+msgstr ""
+
+msgid "Skip to product"
+msgstr ""
+
+msgid "Skip to main content"
+msgstr ""
+
+msgid "Find a product"
+msgstr ""
+
+msgid "Delivery"
+msgstr ""
+
+msgid "Returns"
+msgstr ""
+
+msgid "Warranty"
+msgstr ""
+
+msgid "Getting a price"
+msgstr ""
+
+msgid "Ordering as a business"
+msgstr ""
+
+msgid "My quote list"
+msgstr ""
+
+#, php-format
+msgid "Source: %s"
+msgstr ""
+
+msgid "our contact page"
+msgstr ""
+
+#, php-format
+msgid "Help from %s — automated"
+msgstr ""
+
+msgid ""
+"This is an automated helper; it answers from this page and our published "
+"terms. A person replies to anything it can't:"
+msgstr ""
+
+msgid "Help"
+msgstr ""
+
+msgid "Close help"
+msgstr ""
+
+msgid "Common questions"
+msgstr ""
+
+msgid "Ask a question about this page"
+msgstr ""
+
+msgid "Ask"
+msgstr ""
+
+msgid "You asked"
+msgstr ""
+
+msgid "Automated answer from this page"
+msgstr ""
+
+msgid "Automated answer from our published terms"
+msgstr ""
+
+msgid "Automated answer"
+msgstr ""
+
+msgid ""
+"Type what you are looking for: a product name, brand, part number or EAN."
+msgstr ""
+
+msgid "Matching products loaded on this page:"
+msgstr ""
+
+msgid "Matching departments on this page:"
+msgstr ""
+
+msgid "Nothing loaded on this page matches that."
+msgstr ""
+
+msgid "Search the whole catalogue for it"
+msgstr ""
+
+msgid "Not what you needed? Ask a person"
+msgstr ""
+
+msgid ""
+"I can't answer that from this page or our terms, and I won't guess. A person"
+" can: send us the question and we reply."
+msgstr ""
+
+msgid "Send your question to a person"
+msgstr ""
+
+msgid "Your quote list holds"
+msgstr ""
+
+msgid "Your quote list is empty. Use Add to quote list on any product."
+msgstr ""
+
+msgid "It is saved in this browser only."
+msgstr ""
+
+msgid "Open your quote list"
+msgstr ""
+
+msgid "Ask a person instead"
+msgstr ""
+
+#, php-format
+msgid "%s items for trade buyers"
+msgstr ""
+
+#, php-format
+msgid "Enter a VAT number valid for %s: 8 to 15 letters and digits."
+msgstr ""
+
+msgid "Purchase order number"
+msgstr ""
+
+msgid "Printed on our invoice so your accounts team can match it."
+msgstr ""
+
+msgid "VAT number"
+msgstr ""
+
+msgid "With the country prefix, for example NL123456789B01."
+msgstr ""
+
+msgid ""
+"This VAT number could not be confirmed with the EU VAT register (VIES). "
+"Check it, or leave the field empty and we will contact you."
+msgstr ""
+
+msgid ""
+"Use letters, numbers, spaces, dots, dashes and slashes only, up to 35 "
+"characters."
+msgstr ""
+
+#, php-format
+msgid "Enter a VAT number valid for %1$s, for example %2$s."
+msgstr ""
+
+msgid "United Kingdom"
+msgstr ""
+
+msgid "United Kingdom, English"
+msgstr ""
+
+msgid "Trade supply · UK"
+msgstr ""
+
+msgid "Get to know us"
+msgstr ""
+
+msgid "Trade with us"
+msgstr ""
+
+msgid "Let us help you"
+msgstr ""
+
+msgid ""
+"theme2exsel shows prices only while WooCommerce calculates tax. Switch on "
+"WooCommerce > Settings > General > \"Enable tax rates and calculations\", "
+"then switch Show prices on. How each price is laid out (excluding VAT with "
+"VAT listed separately, one total price, or US sales tax) follows the "
+"destination and is set by the theme. Until then every page stays on price on"
+" enquiry."
+msgstr ""
+
+msgid ""
+"theme2exsel: prices are switched on, but no destination price presentation "
+"is available (the region layer is not active), so every page stays on price "
+"on enquiry and the basket, checkout and account pages are closed."
+msgstr ""
+
+msgid ""
+"theme2exsel: the basket, checkout and account pages are closed to shoppers "
+"(\"Basket unavailable until pricing is configured\"). Switch on WooCommerce "
+"> Settings > General > \"Enable tax rates and calculations\"."
+msgstr ""
+
+msgid "Pricing"
+msgstr ""
+
+msgid ""
+"This page carries no price: trade terms are quoted per customer. A quoted "
+"price is exclusive of VAT, and VAT is charged on our VAT invoice."
+msgstr ""
+
+msgid "Terms 9.3"
+msgstr ""
+
+msgid "Quantity"
+msgstr ""
+
+msgid "Single units welcome; any quantity quoted."
+msgstr ""
+
+msgid "Dropshipping page"
+msgstr ""
+
+msgid ""
+"To your address, or direct to your end customer. The contract forms when we "
+"email a Dispatch Confirmation - or, for goods sent straight to your "
+"customer, a Reservation Confirmation."
+msgstr ""
+
+msgid "Terms 5.4, 5.5 and 6.1"
+msgstr ""
+
+msgid "This page carries no price: trade terms are quoted per customer."
+msgstr ""
+
+msgid "Trade terms are quoted per customer."
+msgstr ""
+
+msgid ""
+"Request a return within 14 days of delivery, by email, quoting the invoice "
+"number. Authorised hardware returns must be unused and complete in unopened "
+"original packaging, returned at your cost within 28 business days of "
+"authorisation."
+msgstr ""
+
+msgid "Returns policy and Terms 12"
+msgstr ""
+
+msgid "theme2exsel"
+msgstr ""
+
+msgid "Store-wide options. Defaults are the certified theme2exsel values."
+msgstr ""
+
+msgid "Store and prices"
+msgstr ""
+
+msgid "Cancellation"
+msgstr ""
+
+msgid "Show prices"
+msgstr ""
+
+msgid ""
+"Off (default): every catalogue and product page says \"Price on enquiry\" "
+"and offers the quote list. On: the price in the presentation of the "
+"destination (excluding VAT with VAT listed separately for the United Kingdom"
+" and the Netherlands, one total price elsewhere, US sales tax for the United"
+" States), the add-to-basket form, and Product structured data with an offer."
+" Needs WooCommerce tax calculation enabled and a destination price "
+"presentation; otherwise it stays off."
+msgstr ""
+
+msgid ""
+"An order cancelled after dispatch carries a restocking fee; the amount is "
+"set out in the terms."
+msgstr ""
+
+msgid ""
+"Enquiry email (empty = the site admin email; no valid address = no enquiry "
+"links)"
+msgstr ""
+
+msgid ""
+"Contact page (a human route for questions when there is no enquiry email; "
+"none = no automated helper without an email)"
+msgstr ""
+
+msgid "Deliver-to label (header)"
+msgstr ""
+
+msgid "Locale pills (footer, comma-separated)"
+msgstr ""
+
+msgid ""
+"Automated helper endpoint (same-origin path, empty = answers from the page "
+"only)"
+msgstr ""
+
+msgid "Terms 6"
+msgstr ""
+
+msgid "Trade terms (nine rows)"
+msgstr ""
+
+msgid ""
+"Shown in the footer, the buy box, the trade FAQ and the automated helper. "
+"Restate your published terms only; cite the clause."
+msgstr ""
+
+#, php-format
+msgid "Term %1$d: %2$s"
+msgstr ""
+
+msgid "Home hero tiles (six)"
+msgstr ""
+
+msgid ""
+"Leave a field empty to use the default: the six largest product categories "
+"that have a thumbnail, their item counts, links and product photos."
+msgstr ""
+
+msgid "Resold goods"
+msgstr ""
+
+#, php-format
+msgid "Tile %d title"
+msgstr ""
+
+msgid ""
+"Once you have resold an item you cannot return it, unless it is found "
+"defective within 7 days of delivery."
+msgstr ""
+
+#, php-format
+msgid "Tile %d line"
+msgstr ""
+
+#, php-format
+msgid "Tile %d ground colour"
+msgstr ""
+
+#, php-format
+msgid "Tile %d link"
+msgstr ""
+
+msgid "Terms 12"
+msgstr ""
+
+#, php-format
+msgid "Tile %1$d image %2$d"
+msgstr ""
+
+msgid "Home answer card"
+msgstr ""
+
+msgid "Kicker"
+msgstr ""
+
+msgid "Heading (H1; empty = site name and tagline)"
+msgstr ""
+
+msgid "Answer paragraph (empty = built from your largest departments)"
+msgstr ""
+
+msgid "New-in rail length (4 to 24)"
+msgstr ""
+
+msgid "Footer link columns"
+msgstr ""
+
+msgid ""
+"Each column shows the menu assigned to Footer column N; with no menu it "
+"lists the store pages that exist (shop, account, basket, privacy policy, "
+"terms)."
+msgstr ""
+
+msgid "Damage"
+msgstr ""
+
+#, php-format
+msgid "Column %d heading"
+msgstr ""
+
+msgid ""
+"Report faulty, damaged or wrong items within 3 working days of receipt."
+msgstr ""
+
+msgid "Returns policy"
+msgstr ""
+
+msgid ""
+"We assign to you whatever guarantee or warranty rights we hold against the "
+"manufacturer. That transfers our rights; it does not add to them."
+msgstr ""
+
+msgid "Terms 10.1"
+msgstr ""
+
+msgid "Account"
+msgstr ""
+
+msgid ""
+"You must register an account and pass our credit checks before you can place"
+" an order; a credit account can be applied for and may be refused."
+msgstr ""
+
+msgid "Terms 4.1 and 9.8"
+msgstr ""
+
+msgid "Blue (white type)"
+msgstr ""
+
+msgid "Orange (ink type)"
+msgstr ""
+
+msgid "Purple (white type)"
+msgstr ""
+
+msgid "Lilac (ink type)"
+msgstr ""
+
+msgid "Lime (ink type)"
+msgstr ""
+
+msgid "Ink (white type)"
+msgstr ""
+
+msgid "excl. VAT"
+msgstr ""
+
+msgid "plus applicable sales tax"
+msgstr ""
+
+#, php-format
+msgid "Product %d"
+msgstr ""
+
+msgid ""
+"Could not save in this browser (storage blocked). Use \"Ask a question\" "
+"instead."
+msgstr ""
+
+#, php-format
+msgid "Removed %s."
+msgstr ""
+
+#, php-format
+msgid "%d items left."
+msgstr ""
+
+#, php-format
+msgid "Quantity for %1$s set to %2$d."
+msgstr ""
+
+msgid "Remove"
+msgstr ""
+
+#, php-format
+msgid "Quantity for %s"
+msgstr ""
+
+#, php-format
+msgid "Quote request (%d items)"
+msgstr ""
+
+msgid "Please quote trade pricing, availability and lead time."
+msgstr ""
+
+msgid ""
+"Company:\n"
+"Contact name:\n"
+"Delivery postcode:\n"
+"VAT number:\n"
+"Needed by:"
+msgstr ""
+
+#, php-format
+msgid "Loading page %1$d of %2$d..."
+msgstr ""
+
+#, php-format
+msgid "Showing page %1$d of %2$d."
+msgstr ""
+
+msgid "Could not load the next page. Use the button or the page links below."
+msgstr ""
+
+msgid "You have reached the end of the list."
+msgstr ""
+
+#, php-format
+msgid "%1$d of %2$d loaded results match your filters."
+msgstr ""
+
+#, php-format
+msgid "%1$d of %2$d rows match"
+msgstr ""
+
+#, php-format
+msgid "%d answers on this page"
+msgstr ""
+
+msgid "Reference copied."
+msgstr ""
+
+msgid "Reference selected - press Ctrl+C (Cmd+C on a Mac) to copy it."
+msgstr ""
+
+msgid ""
+"Nothing on this page answers that. The closest facts we hold are below - "
+"send us the question and we will answer it."
+msgstr ""
+
+msgid ""
+"Nothing on this page answers that. The closest facts we hold are below."
+msgstr ""
+
+msgid "Nothing on this page answers that - send it to us below and we will."
+msgstr ""
+
+msgid "Nothing on this page answers that."
+msgstr ""
+
+msgid "Pause slideshow"
+msgstr ""
+
+msgid "Play slideshow"
+msgstr ""
+
+msgid "Continue with your quote list"
+msgstr ""
+
+#, php-format
+msgid "Open your quote list (%d)"
+msgstr ""
+
+#, php-format
+msgid "Qty %d"
+msgstr ""
+
+#, php-format
+msgid ""
+"%1$d of %2$d loaded results contain those words. Press Refine to search the "
+"whole catalogue."
+msgstr ""
+
+msgid "Added to your quote list"
+msgstr ""
+
+#, php-format
+msgid "Added %d to your quote list."
+msgstr ""
+
+#, php-format
+msgid ""
+"Your quote list already holds %d of this item; the maximum per line is 999."
+msgstr ""
+
+msgid "Quantity must be a whole number from 1 to 999."
+msgstr ""
+
+msgid "Start a quote list"
+msgstr ""
+
+msgid "How trade buying works"
+msgstr ""
+
+msgid "New in"
+msgstr ""
+
+msgid "See all new in"
+msgstr ""
+
+#, php-format
+msgid "%1$s items in %2$s"
+msgstr ""
+
+msgid "and"
+msgstr ""
+
+msgid ""
+"Prices excl. VAT; VAT shown separately at checkout. Add to your basket, or "
+"build a quote list and we reply with trade terms."
+msgstr ""
+
+msgid ""
+"Sales tax calculated at checkout. Add to your basket, or build a quote list "
+"and we reply with trade terms."
+msgstr ""
+
+msgid ""
+"Total prices shown. Add to your basket, or build a quote list and we reply "
+"with trade terms."
+msgstr ""
+
+msgid ""
+"Price on enquiry, single units welcome: build a quote list and we reply with"
+" trade pricing."
+msgstr ""
+
+#, php-format
+msgid "%1$s supplies UK trade buyers: %2$s. %3$s"
+msgstr ""
+
+#, php-format
+msgid "Browse %s"
+msgstr ""
+
+msgid "How can we help?"
+msgstr ""
+
+msgid ""
+"Answers come from our published terms; a person replies to anything else."
+msgstr ""
+
+msgid "Answers come from our published terms."
+msgstr ""
+
+msgid "Page:"
+msgstr ""
+
+#, php-format
+msgid "Show slide %1$d of %2$d: %3$s"
+msgstr ""
+
+msgid "Price on enquiry"
+msgstr ""
+
+msgid "Recently added products, newest first."
+msgstr ""
+
+msgid ""
+"Recently added products, newest first. Every item is priced on enquiry."
+msgstr ""
+
+msgid "Scroll left"
+msgstr ""
+
+msgid "Scroll right"
+msgstr ""
+
+msgid "Trade account"
+msgstr ""
+
+msgid "Sign in for your saved quotes, orders and trade terms"
+msgstr ""
+
+msgid "Sign in"
+msgstr ""
+
+msgid "New customer?"
+msgstr ""
+
+msgid "Open a trade account"
+msgstr ""
+
+msgid "Shop now"
+msgstr ""
+
+#, php-format
+msgid "%1$d of %2$d: %3$s"
+msgstr ""
+
+msgid "slide"
+msgstr ""
+
+msgid "carousel"
+msgstr ""
+
+msgid "Featured departments"
+msgstr ""
+
+msgid "Choose a slide"
+msgstr ""
+
+msgid "Previous slide"
+msgstr ""
+
+msgid "Next slide"
+msgstr ""
+
+msgid "See more"
+msgstr ""
+
+#, php-format
+msgid "%s items"
+msgstr ""
+
+#, php-format
+msgid "in %s"
+msgstr ""
+
+#, php-format
+msgid "%1$s – %2$s"
+msgstr ""
+
+msgid "total price"
+msgstr ""
+
+#, php-format
+msgid "%s excl. VAT"
+msgstr ""
+
+#, php-format
+msgid "VAT %s"
+msgstr ""
+
+#, php-format
+msgid "Total incl. VAT %s"
+msgstr ""
+
+#, php-format
+msgid "Sales tax %s"
+msgstr ""
+
+#, php-format
+msgid "Total %s"
+msgstr ""
+
+msgid "Reverse charge: VAT is accounted for by the buyer."
+msgstr ""
+
+msgid "Prices are shown excluding VAT, with the VAT amount listed separately."
+msgstr ""
+
+msgid "Each price shown is the total price."
+msgstr ""
+
+msgid "Prices exclude applicable sales tax, which is shown before you pay."
+msgstr ""
+
+msgid "Weight"
+msgstr ""
+
+msgid "Dimensions"
+msgstr ""
+
+msgid "Product details"
+msgstr ""
+
+msgid ""
+"Not answered here? Send us the question with the product reference attached "
+"and we will answer it with your quotation."
+msgstr ""
+
+msgid "Email this question"
+msgstr ""
+
+#, php-format
+msgid ""
+"Ask a person on our contact page - quote the product reference %s in your "
+"message."
+msgstr ""
+
+msgid "Copy reference"
+msgstr ""
+
+#, php-format
+msgid "Enquiry: %1$s (%2$s)"
+msgstr ""
+
+msgid "Enquire about this product"
+msgstr ""
+
+msgid "In stock"
+msgstr ""
+
+msgid "Availability on request"
+msgstr ""
+
+msgid "Availability: confirmed on quotation"
+msgstr ""
+
+#, php-format
+msgid "Minimum order: %s"
+msgstr ""
+
+msgid "Ask a question"
+msgstr ""
+
+#, php-format
+msgid "Enquiry reference: %s"
+msgstr ""
+
+msgid "UK business supplier"
+msgstr ""
+
+msgid "Manufacturer-supplied specifications"
+msgstr ""
+
+msgid "Buying as a business"
+msgstr ""
+
+msgid "Quick actions"
+msgstr ""
+
+msgid "Add to quote"
+msgstr ""
+
+msgid "Full-size product photo"
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+msgid "Previous photo"
+msgstr ""
+
+msgid "Next photo"
+msgstr ""
+
+#, php-format
+msgid "%1$s, photo %2$d of %3$d"
+msgstr ""
+
+#, php-format
+msgid "Show: %s"
+msgstr ""
+
+msgid "Product photos"
+msgstr ""
+
+msgid "Zoom: open full-size photo"
+msgstr ""
+
+msgid "Zoom"
+msgstr ""
+
+msgid "Add to quote list"
+msgstr ""
+
+#, php-format
+msgid "Quote request: %1$s%2$s"
+msgstr ""
+
+msgid "Ask for a quote"
+msgstr ""
+
+#, php-format
+msgid "%s: specifications, documents and trade terms. Pricing on enquiry."
+msgstr ""
+
+#, php-format
+msgid ""
+"%1$s at %2$s: browse by department or brand and build a quote list; we reply"
+" with trade pricing, availability and lead time."
+msgstr ""
+
+msgid "This department"
+msgstr ""
+
+msgid "Department strip (under the header belt)"
+msgstr ""
+
+msgid "Footer column 1"
+msgstr ""
+
+msgid "Footer column 2"
+msgstr ""
+
+msgid "Footer column 3"
+msgstr ""
+
+msgid "Footer column 4"
+msgstr ""
+
+#, php-format
+msgid "Hello, %s"
+msgstr ""
+
+msgid "Hello, sign in"
+msgstr ""
+
+msgid "Deliver to"
+msgstr ""
+
+msgid "Account & Lists"
+msgstr ""
+
+msgid "& Orders"
+msgstr ""
+
+msgid "Your"
+msgstr ""
+
+msgid "Quote list"
+msgstr ""
+
+msgid "Basket"
+msgstr ""
+
+msgid "Departments"
+msgstr ""
+
+msgid "All"
+msgstr ""
+
+msgid "In this department"
+msgstr ""
+
+msgid "Home"
+msgstr ""
+
+#, php-format
+msgid "Results for “%s”"
+msgstr ""
+
+msgid "All departments"
+msgstr ""
+
+msgid "Breadcrumb"
+msgstr ""
+
+msgid "Brand"
+msgstr ""
+
+msgid "MPN / SKU"
+msgstr ""
+
+msgid "EAN"
+msgstr ""
+
+msgid "Available"
+msgstr ""
+
+msgid "Min. order"
+msgstr ""
+
+msgid "Trade terms quoted per customer"
+msgstr ""
+
+msgid "Add to basket"
+msgstr ""
+
+msgid "Full specification"
+msgstr ""
+
+msgid "Featured"
+msgstr ""
+
+msgid "Newest first"
+msgstr ""
+
+msgid "Price: low to high"
+msgstr ""
+
+msgid "Price: high to low"
+msgstr ""
+
+msgid "Relevance"
+msgstr ""
+
+#, php-format
+msgid "%1$s of %2$s %3$s"
+msgstr ""
+
+msgid "Sort by"
+msgstr ""
+
+msgid "Go"
+msgstr ""
+
+msgid "Previous"
+msgstr ""
+
+msgid "Next"
+msgstr ""
+
+#, php-format
+msgid "Page %1$s of %2$s"
+msgstr ""
+
+msgid "Pagination"
+msgstr ""
+
+msgid "Load more"
+msgstr ""
+
+msgid "results"
+msgstr ""
+
+#, php-format
+msgid "Page generated %s."
+msgstr ""
+
+msgid "No ratings and no reviews of any kind are shown on this page."
+msgstr ""
+
+msgid "Data provenance."
+msgstr ""
+
+msgid "Product data from our catalogue."
+msgstr ""
+
+#, php-format
+msgid "Product data from our catalogue, last updated %s."
+msgstr ""
+
+msgid "Quote request"
+msgstr ""
+
+msgid "Automated help"
+msgstr ""
+
+msgid "About us"
+msgstr ""
+
+msgid "Contact us"
+msgstr ""
+
+msgid "Dropshipping"
+msgstr ""
+
+msgid "Request a quote"
+msgstr ""
+
+msgid "Your orders"
+msgstr ""
+
+msgid "Your quote list"
+msgstr ""
+
+msgid "Privacy policy"
+msgstr ""
+
+msgid "Terms & conditions"
+msgstr ""
+
+msgid "items"
+msgstr ""
+
+msgid "Most stocked departments"
+msgstr ""
+
+msgid "Back to top"
+msgstr ""
+
+msgid "Footer"
+msgstr ""
+
+msgid "Nothing saved yet. Use \"Add to quote list\" on any product."
+msgstr ""
+
+msgid "Email this quote request"
+msgstr ""
+
+#, php-format
+msgid ""
+"Saved in this browser only. The email goes to %s with your items listed; we "
+"reply with trade pricing and availability."
+msgstr ""
+
+msgid "Saved in this browser only."
+msgstr ""
+
+msgid "Refine results"
+msgstr ""
+
+msgid "Department"
+msgstr ""
+
+msgid "Availability"
+msgstr ""
+
+msgid "In stock now"
+msgstr ""
+
+msgid ""
+"Filters narrow the results already loaded on this page; the links above open"
+" the full department lists."
+msgstr ""
+
+msgid "this product"
+msgstr ""
+
+#, php-format
+msgid "How do I get a price for %s?"
+msgstr ""
+
+msgid "Can I order a single unit?"
+msgstr ""
+
+msgid "Can you deliver direct to my customer?"
+msgstr ""
+
+msgid "How do I return an item?"
+msgstr ""
+
+msgid "What warranty applies?"
+msgstr ""
+
+msgid "Do I need a trade account to order?"
+msgstr ""
+
+msgid "Who you are buying from"
+msgstr ""
+
+#, php-format
+msgid "You are buying from %1$s. Questions: %2$s."
+msgstr ""
+
+#, php-format
+msgid "You are buying from %s."
+msgstr ""
+
+msgid "VAT"
+msgstr ""
+
+msgid "VAT is shown on our VAT invoice."
+msgstr ""
+
+msgid "Buying from us"
+msgstr ""
+
+msgid ""
+"This page shows no prices until pricing is configured for your destination."
+msgstr ""
+
+msgid "Basket unavailable until pricing is configured"
+msgstr ""
+
+msgid ""
+"Prices, VAT and delivery come from the store at the moment this page is "
+"shown."
+msgstr ""
+
+msgid "Published"
+msgstr ""
+
+msgid "Nothing is published here yet."
+msgstr ""
+
+#, php-format
+msgid ""
+"Signed in as %s. Orders, addresses and account details are on the tabs "
+"below."
+msgstr ""
+
+msgid ""
+"Sign in, or register for a trade account, to see your orders, addresses and "
+"trade terms."
+msgstr ""
+
+msgid "Your trade account"
+msgstr ""
+
+#, php-format
+msgid "Your basket holds %d item."
+msgid_plural "Your basket holds %d items."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid ""
+"Prices excl. VAT; VAT shown separately at checkout, and delivery is shown "
+"here before checkout."
+msgstr ""
+
+msgid ""
+"Sales tax calculated at checkout, and delivery is shown here before "
+"checkout."
+msgstr ""
+
+msgid "Total prices shown, and delivery is shown here before checkout."
+msgstr ""
+
+msgid "Delivery is shown here before checkout."
+msgstr ""
+
+msgid ""
+"Your basket is empty. Add products from any department, or build a quote "
+"list instead."
+msgstr ""
+
+#, php-format
+msgid "Quote request for basket (%d item)"
+msgid_plural "Quote request for basket (%d items)"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Request a quote for this basket"
+msgstr ""
+
+msgid "We reply by email with trade pricing, availability and lead time."
+msgstr ""
+
+msgid "Your basket"
+msgstr ""
+
+msgid ""
+"Your details, delivery and payment on one page. Prices excl. VAT; VAT shown "
+"separately at checkout, and the order total includes delivery."
+msgstr ""
+
+msgid ""
+"Your details, delivery and payment on one page. Sales tax calculated at "
+"checkout, and the order total includes delivery."
+msgstr ""
+
+msgid ""
+"Your details, delivery and payment on one page. Total prices shown, and the "
+"order total includes delivery."
+msgstr ""
+
+msgid ""
+"Your details, delivery and payment on one page. The order total includes "
+"delivery."
+msgstr ""
+
+msgid "Checkout"
+msgstr ""
+
+msgid "Page"
+msgstr ""
+
+#, php-format
+msgid "results for “%s”"
+msgstr ""
+
+msgid "Didn’t find it?"
+msgstr ""
+
+msgid "Narrow these results, browse the department, or ask a person."
+msgstr ""
+
+msgid "Narrow these results or browse the department."
+msgstr ""
+
+msgid "Refine within these results"
+msgstr ""
+
+msgid "Add words to narrow these results"
+msgstr ""
+
+msgid "Refine"
+msgstr ""
+
+msgid "Browse the department"
+msgstr ""
+
+#, php-format
+msgid "Browse all of %s"
+msgstr ""
+
+#, php-format
+msgid "I searched for “%s” and need help finding the right item."
+msgstr ""
+
+#, php-format
+msgid "Ask us about “%s”"
+msgstr ""
+
+msgid "Ask the automated helper"
+msgstr ""
+
+#, php-format
+msgid ""
+"No products match “%1$s” at %2$s. Try different words or a department below,"
+" or ask a person: we reply."
+msgstr ""
+
+#, php-format
+msgid ""
+"No products match “%1$s” at %2$s. Try different words or a department below."
+msgstr ""
+
+#, php-format
+msgid "Nothing matched “%s”"
+msgstr ""
+
+msgid "Try different words, start from a department, or ask a person."
+msgstr ""
+
+msgid "Try different words or start from a department."
+msgstr ""
+
+msgid "Search again"
+msgstr ""
+
+msgid "Try fewer or different words"
+msgstr ""
+
+msgid "Search"
+msgstr ""
+
+#, php-format
+msgid "I searched for “%s” and could not find what I need."
+msgstr ""
+
+#, php-format
+msgid "Product enquiry: %s"
+msgstr ""
+
+#, php-format
+msgid "%1$s result for “%2$s” at %3$s"
+msgid_plural "%1$s results for “%2$s” at %3$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#, php-format
+msgid ", led by %s"
+msgstr ""
+
+msgid ""
+". Add to your basket, or build a quote list and we reply with trade terms."
+msgstr ""
+
+msgid ""
+". Pricing is on enquiry: add items to a quote list and we reply with trade "
+"pricing."
+msgstr ""
+
+msgid "Key facts"
+msgstr ""
+
+msgid "Results"
+msgstr ""
+
+msgid "Brands on this page"
+msgstr ""
+
+msgid "Departments on this page"
+msgstr ""
+
+msgid "In stock on this page"
+msgstr ""
+
+#, php-format
+msgid "Search %s"
+msgstr ""
+
+msgid "Search in department"
+msgstr ""
+
+msgid "All Departments"
+msgstr ""
+
+msgid ""
+"A trade-catalogue theme for WordPress and WooCommerce. The proven "
+"information architecture of a large marketplace - header belt with "
+"department search, department strip, list-row results with a refinement "
+"sidebar, a datasheet product page with a sticky buy box, card-row home page "
+"- rendered in its own teal and amber design system. Price on enquiry by "
+"default with a client-side quote list; VAT-inclusive prices and the "
+"WooCommerce basket when switched on. No sale flashes, was-prices, star "
+"ratings, reviews or best-seller badges, ever. A first-party automated helper"
+" answers from the page and your published terms. One JSON-LD graph per page,"
+" AI search crawlers allowed in robots.txt. Fonts, scripts and styles are all"
+" local: no third-party request at page load; manufacturer documents open on "
+"demand as plain links."
+msgstr ""
+
+msgid "Fairfields / Exsel"
+msgstr ""
+
+msgid ""
+"Open a department in the list on the left to see only that kind of product."
+msgstr ""
+
+msgid ""
+"Check availability on each row: In stock, or Availability on request, with "
+"the delivery time where the store publishes it."
+msgstr ""
+
+#, php-format
+msgid "I need help choosing from %s."
+msgstr ""
+
+#, php-format
+msgid "Buying %s from us"
+msgstr ""
+
+#, php-format
+msgid "%1$s at %2$s: %3$s products from %4$s brands"
+msgstr ""
+
+#, php-format
+msgid "%1$s at %2$s: %3$s products"
+msgstr ""
+
+msgid ""
+". Browse by department or brand, add to your basket, or build a quote list "
+"and we reply with trade terms."
+msgstr ""
+
+msgid ""
+", supplied to trade with pricing on enquiry. Browse by department or brand, "
+"add what you need to a quote list, and we reply with trade pricing, "
+"availability and lead time."
+msgstr ""
+
+msgid "Products"
+msgstr ""
+
+msgid "Brands"
+msgstr ""
+
+msgid "List updated"
+msgstr ""
+
+#, php-format
+msgid "results in %s"
+msgstr ""
+
+msgid ""
+"No products are listed in this department yet. Ask us: we source trade "
+"products on request."
+msgstr ""
+
+msgid "Need help choosing?"
+msgstr ""
+
+msgid "A short guide built only from the facts listed on this page."
+msgstr ""
+
+#, php-format
+msgid "Narrow by brand under Refine results: this page lists %s and others."
+msgstr ""
+
+#, php-format
+msgid "%d fact"
+msgid_plural "%d facts"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Filter specifications"
+msgstr ""
+
+msgid "e.g. weight, colour, warranty"
+msgstr ""
+
+msgid "Product information"
+msgstr ""
+
+msgid ""
+"Specifications as listed in our catalogue. Rows naming a price, rating, "
+"review or rank are never shown."
+msgstr ""
+
+#, php-format
+msgid "%1$d facts in %2$d groups"
+msgstr ""
+
+#, php-format
+msgid "Open %s in a new tab"
+msgstr ""
+
+msgid "opens the manufacturer’s site"
+msgstr ""
+
+msgid "Product guides & documents"
+msgstr ""
+
+msgid "Manufacturer documents · opens here, loaded only when you open it"
+msgstr ""
+
+msgid "Manufacturer documents · links to the manufacturer’s site"
+msgstr ""
+
+msgid "What’s in the box"
+msgstr ""
+
+msgid "As listed by the manufacturer."
+msgstr ""
+
+#, php-format
+msgid "Question: %1$s (%2$s)"
+msgstr ""
+
+msgid "Ask the automated helper about this product"
+msgstr ""
+
+msgid "e.g. which interfaces, can you deliver to my customer"
+msgstr ""
+
+msgid "Questions and answers"
+msgstr ""
+
+msgid ""
+"Trade answers restate our published terms and name the clause. We do not "
+"publish other customers’ questions or answers."
+msgstr ""
+
+#, php-format
+msgid "%d question answered"
+msgid_plural "%d questions answered"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Summary"
+msgstr ""
+
+msgid "Key points"
+msgstr ""
+
+msgid "Description"
+msgstr ""
+
+msgid "Specifications"
+msgstr ""
+
+msgid "Documents"
+msgstr ""
+
+msgid "In the box"
+msgstr ""
+
+msgid "Questions"
+msgstr ""
+
+msgid "Buy"
+msgstr ""
+
+msgid "On this page"
+msgstr ""
+
+msgid ""
+"Only you can see this note: the product title is not shown to shoppers "
+"because it fails the theme’s DMCC content gate (a promotion name, a price, "
+"rating, rank or urgency claim, or a number that binds to no unit). Shoppers "
+"see the SKU as the heading and the product is hidden from listings until the"
+" title is edited."
+msgstr ""
+
+msgid "by"
+msgstr ""
+
+msgid "SKU"
+msgstr ""
+
+msgid "At a glance"
+msgstr ""
+
+msgid "About this item"
+msgstr ""
+
+#, php-format
+msgid "The %1$s"
+msgstr ""
+
+#, php-format
+msgid "(part number %s)"
+msgstr ""
+
+#, php-format
+msgid "is made by %s and"
+msgstr ""
+
+msgid "is supplied to trade, and quotes are available for larger quantities."
+msgstr ""
+
+msgid "is supplied to trade with pricing on enquiry."
+msgstr ""
+
+#, php-format
+msgid "In %s’s words"
+msgstr ""
+
+#, php-format
+msgid ""
+"Manufacturer copy reproduced from %s’s product data. Claims with conditions "
+"attached, and any not supported by the specification table, are omitted."
+msgstr ""
+
+msgid "Product description"
+msgstr ""

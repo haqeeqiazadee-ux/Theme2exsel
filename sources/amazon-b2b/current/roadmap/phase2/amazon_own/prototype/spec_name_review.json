@@ -1,0 +1,49 @@
+{
+ "note": "Held back by the classifier. Publishing any of these is a review decision: move the name into spec_name_allowlist.json only when you are satisfied it is a technical attribute.",
+ "generated_utc": "2026-09-22",
+ "held_by_vocabulary": [
+  {
+   "name": "Star rating",
+   "products": 11,
+   "why": "social proof: rating, review or endorsement vocabulary",
+   "example": "4*"
+  },
+  {
+   "name": "In-game purchases",
+   "products": 3,
+   "why": "rank or sales-volume vocabulary",
+   "example": "Yes"
+  },
+  {
+   "name": "Vendor collection name",
+   "products": 2,
+   "why": "marketplace or seller placement vocabulary",
+   "example": "Cucina Mediterranea"
+  },
+  {
+   "name": "ASIN",
+   "products": 2,
+   "why": "marketplace listing identifier",
+   "example": "B01M3XQ7AT"
+  },
+  {
+   "name": "Vendor code",
+   "products": 1,
+   "why": "marketplace or seller placement vocabulary",
+   "example": "20003058"
+  },
+  {
+   "name": "Copy margin (auto center)",
+   "products": 1,
+   "why": "commercial: price or margin vocabulary",
+   "example": "Yes"
+  },
+  {
+   "name": "Copy margin (custom)",
+   "products": 1,
+   "why": "commercial: price or margin vocabulary",
+   "example": "Yes"
+  }
+ ],
+ "held_as_rare": []
+}

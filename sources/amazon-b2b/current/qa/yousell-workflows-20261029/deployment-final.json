@@ -1,0 +1,22 @@
+{
+  "private_backup": "ys_final_20261029_135003",
+  "hashes": {
+    "integrations/yousell/mu-plugins/yousell-workflows.php": {
+      "remote": "wp-content/mu-plugins/yousell-workflows.php",
+      "sha256": "ad24e7ee98b4fd3bb5be069af1ad17a803c717af9e9aeb101afa12e20cc7a82f"
+    },
+    "integrations/yousell/mu-plugins/yousell-search.php": {
+      "remote": "wp-content/mu-plugins/yousell-search.php",
+      "sha256": "e53b8877573aa78f84b9576c8c187e344e2325f3edacc2c27f24afede850c196"
+    },
+    "integrations/yousell/theme2exsel-services/onepage.js": {
+      "remote": "wp-content/themes/theme2exsel-services/onepage.js",
+      "sha256": "92980af748ef8a6af806171384a297195f25fd920eb0704dfe1a68284adbe690"
+    },
+    "integrations/yousell/theme2exsel-services/signal.css": {
+      "remote": "wp-content/themes/theme2exsel-services/signal.css",
+      "sha256": "46e4118cb885842b89fb282b723225c7b7b920c0ef7e7f356210eb34d4e5ee32"
+    }
+  },
+  "new_sale_gates": "closed_pending_launch"
+}

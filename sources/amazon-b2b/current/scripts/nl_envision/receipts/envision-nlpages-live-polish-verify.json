@@ -1,0 +1,271 @@
+{
+ "ts": "2026-12-09T16:27:52Z",
+ "target": "live",
+ "checks": {
+  "all_dutch_pages_200": true,
+  "dutch_lang_attr": true,
+  "no_php_errors": true,
+  "no_visible_provenance": true,
+  "dutch_content_pages_not_english": true,
+  "english_home_and_shop_ok": true,
+  "french_still_inactive": true,
+  "landing_has_hreflang_nl": true,
+  "complete_page_set": true,
+  "staging_noindex": true
+ },
+ "pages": {
+  "nl/": {
+   "label": "landing",
+   "code": 200,
+   "final": "<base>nl/",
+   "lang": "nl-NL",
+   "title": "IT-hardware voor de zakelijke markt | Envision Connect",
+   "bytes": 145333,
+   "php_errors": 0,
+   "hreflang": [
+    "en",
+    "nl"
+   ],
+   "robots_noindex": false,
+   "provenance_visible": false,
+   "english_legal_leftover": 0
+  },
+  "nl/privacybeleid/": {
+   "label": "privacy-policy",
+   "code": 200,
+   "final": "<base>nl/privacybeleid/",
+   "lang": "nl-NL",
+   "title": "Privacybeleid - Envision Connect",
+   "bytes": 145514,
+   "php_errors": 0,
+   "hreflang": [
+    "en",
+    "nl"
+   ],
+   "robots_noindex": false,
+   "provenance_visible": false,
+   "english_legal_leftover": 0
+  },
+  "nl/retourbeleid/": {
+   "label": "returns-policy",
+   "code": 200,
+   "final": "<base>nl/retourbeleid/",
+   "lang": "nl-NL",
+   "title": "Retour- en RMA-beleid - Envision Connect",
+   "bytes": 136354,
+   "php_errors": 0,
+   "hreflang": [
+    "en",
+    "nl"
+   ],
+   "robots_noindex": false,
+   "provenance_visible": false,
+   "english_legal_leftover": 0
+  },
+  "nl/algemene-verkoopvoorwaarden/": {
+   "label": "terms-and-conditions-of-sale",
+   "code": 200,
+   "final": "<base>nl/algemene-verkoopvoorwaarden/",
+   "lang": "nl-NL",
+   "title": "Algemene verkoopvoorwaarden - Envision Connect",
+   "bytes": 144994,
+   "php_errors": 0,
+   "hreflang": [
+    "en",
+    "nl"
+   ],
+   "robots_noindex": false,
+   "provenance_visible": false,
+   "english_legal_leftover": 0
+  },
+  "nl/over-ons/": {
+   "label": "about-us",
+   "code": 200,
+   "final": "<base>nl/over-ons/",
+   "lang": "nl-NL",
+   "title": "Over ons - Envision Connect",
+   "bytes": 143436,
+   "php_errors": 0,
+   "hreflang": [
+    "en",
+    "nl"
+   ],
+   "robots_noindex": false,
+   "provenance_visible": false,
+   "english_legal_leftover": 0
+  },
+  "nl/offerte-aanvragen/": {
+   "label": "request-quote",
+   "code": 200,
+   "final": "<base>nl/offerte-aanvragen/",
+   "lang": "nl-NL",
+   "title": "Offerte aanvragen - Envision Connect",
+   "bytes": 234330,
+   "php_errors": 0,
+   "hreflang": [
+    "en",
+    "nl"
+   ],
+   "robots_noindex": false,
+   "provenance_visible": false,
+   "english_legal_leftover": 0
+  },
+  "nl/bedankt/": {
+   "label": "thank-you",
+   "code": 200,
+   "final": "<base>nl/bedankt/",
+   "lang": "nl-NL",
+   "title": "Bedankt - Envision Connect",
+   "bytes": 138789,
+   "php_errors": 0,
+   "hreflang": [
+    "en",
+    "nl"
+   ],
+   "robots_noindex": false,
+   "provenance_visible": false,
+   "english_legal_leftover": 0
+  },
+  "nl/contact/": {
+   "label": "contact-us",
+   "code": 200,
+   "final": "<base>nl/contact/",
+   "lang": "nl-NL",
+   "title": "Neem contact op - Envision Connect",
+   "bytes": 224555,
+   "php_errors": 0,
+   "hreflang": [
+    "en",
+    "nl"
+   ],
+   "robots_noindex": false,
+   "provenance_visible": false,
+   "english_legal_leftover": 0
+  },
+  "nl/veelgestelde-vragen/": {
+   "label": "faqs",
+   "code": 200,
+   "final": "<base>nl/veelgestelde-vragen/",
+   "lang": "nl-NL",
+   "title": "Veelgestelde vragen - Envision Connect",
+   "bytes": 147625,
+   "php_errors": 0,
+   "hreflang": [
+    "en",
+    "nl"
+   ],
+   "robots_noindex": false,
+   "provenance_visible": false,
+   "english_legal_leftover": 1
+  },
+  "nl/mijn-account/": {
+   "label": "my-account",
+   "code": 200,
+   "final": "<base>nl/mijn-account/",
+   "lang": "nl-NL",
+   "title": "Mijn account - Envision Connect",
+   "bytes": 153591,
+   "php_errors": 0,
+   "hreflang": [
+    "en",
+    "nl"
+   ],
+   "robots_noindex": false,
+   "provenance_visible": false,
+   "english_legal_leftover": 0
+  },
+  "nl/winkelwagen/": {
+   "label": "cart",
+   "code": 200,
+   "final": "<base>nl/winkelwagen/",
+   "lang": "nl-NL",
+   "title": "Winkelwagen - Envision Connect",
+   "bytes": 181273,
+   "php_errors": 0,
+   "hreflang": [
+    "en",
+    "nl"
+   ],
+   "robots_noindex": false,
+   "provenance_visible": false,
+   "english_legal_leftover": 0
+  },
+  "nl/afrekenen/": {
+   "label": "checkout",
+   "code": 200,
+   "final": "<base>nl/winkelwagen/",
+   "lang": "nl-NL",
+   "title": "Winkelwagen - Envision Connect",
+   "bytes": 181273,
+   "php_errors": 0,
+   "hreflang": [
+    "en",
+    "nl"
+   ],
+   "robots_noindex": false,
+   "provenance_visible": false,
+   "english_legal_leftover": 0
+  },
+  "nl/bestelling-volgen/": {
+   "label": "track-your-order",
+   "code": 200,
+   "final": "<base>nl/bestelling-volgen/",
+   "lang": "nl-NL",
+   "title": "Volg je bestelling - Envision Connect",
+   "bytes": 132107,
+   "php_errors": 0,
+   "hreflang": [
+    "en",
+    "nl"
+   ],
+   "robots_noindex": false,
+   "provenance_visible": false,
+   "english_legal_leftover": 0
+  },
+  "/": {
+   "label": "english-home",
+   "code": 200,
+   "final": "<base>",
+   "lang": "en-GB",
+   "title": "Trade IT Hardware Supplier – UK &amp; Netherlands | Envision",
+   "bytes": 646518,
+   "php_errors": 0,
+   "hreflang": [
+    "en",
+    "nl"
+   ],
+   "robots_noindex": false,
+   "provenance_visible": false,
+   "english_legal_leftover": 0
+  },
+  "shop/": {
+   "label": "english-shop",
+   "code": 200,
+   "final": "<base>shop/",
+   "lang": "en-GB",
+   "title": "All IT Hardware Products | Trade Supplier | Envision Connect",
+   "bytes": 190731,
+   "php_errors": 0,
+   "hreflang": [
+    "en",
+    "x-default"
+   ],
+   "robots_noindex": false,
+   "provenance_visible": false,
+   "english_legal_leftover": 0
+  },
+  "fr/": {
+   "label": "fr-stays-inactive",
+   "code": 404,
+   "final": "<base>fr/",
+   "lang": "en-GB",
+   "title": "Page not found - Envision Connect",
+   "bytes": 30000,
+   "php_errors": 0,
+   "hreflang": [],
+   "robots_noindex": true,
+   "provenance_visible": false,
+   "english_legal_leftover": 0
+  }
+ }
+}

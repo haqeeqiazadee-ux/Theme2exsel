@@ -1,0 +1,6 @@
+{
+  "source": "plan v4.2 section 13.3 release gates (accuracy): >= 90% correct products on the 50-case text set, >= 85% on the 20-case image set, 100% correct citations on the policy set; card C1: an identifier or GTIN query's exact match must be rank 1 (100%)",
+  "text_min_ratio": 0.9,
+  "image_min_ratio": 0.85,
+  "category_min_ratio": { "identifier": 1.0, "policy": 1.0 }
+}

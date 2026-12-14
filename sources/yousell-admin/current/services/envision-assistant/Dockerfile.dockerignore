@@ -1,0 +1,15 @@
+# Context = repository root. Allow-list only what the build reads.
+**
+!src/lib/**
+!packages/exsel-scope-manifest/src/**
+!services/envision-assistant/package.json
+!services/envision-assistant/package-lock.json
+!services/envision-assistant/build.mjs
+!services/envision-assistant/tsconfig.json
+!services/envision-assistant/config/**
+!services/envision-assistant/src/**
+**/*.test.ts
+**/*.test.tsx
+**/__tests__/**
+**/.env*
+**/node_modules/**

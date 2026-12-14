@@ -1,0 +1,46 @@
+{
+  "ref": "6c769d95b",
+  "hashes": {
+    "app/commissions/page.tsx": "04188d940440db9d8e88ef6b7c427cf2fd8530cf173ff2ddebc6561cd2af1a79",
+    "app/components/ControlPanel.tsx": "aa9fba4c88a6f287ac89a7a3a7445e5acb3b91fcc62c25ddf2f25396b529df86",
+    "app/components/EnrichmentPanel.tsx": "bc52b705ddc92004d3e6d0b5b4deac499765740202a9f2ce51084df97e9d3af1",
+    "app/components/IntelligenceChainPanel.tsx": "5bd54e7729ad6d3a54017d5595cf251d6ae62039cabe972e5029c87d37c54f12",
+    "app/components/ProvisioningPanel.tsx": "451dfc9de7316b8dfcaa6ae4e9effd253de37e78e5133dad8ad9da2fe2f14fcf",
+    "app/components/QueueHealthPanel.tsx": "6facdaa0768aca65eeb36120fea472ebbe8dcdbba5f2fe9108fbb29248df8a26",
+    "app/components/SheetsPanel.tsx": "f97abd2aeabc8843ef376e7793bc10edd58b32c9dc1156717b88e8fe577a3ed2",
+    "app/components/SystemControls.tsx": "ddef89859210a33402dee304a2409844d731a61f35aebcee8d27640317d635ee",
+    "app/components/UserVisibilityControls.tsx": "05c0692d11db269a2387ccfa231b89182101904f3e34af14a316f18837272e05",
+    "app/components/WorkflowControlCenter.tsx": "95724b1c2f7b92347c54262c0e26e907977b57a72656c2ea16c6bcd3646237e6",
+    "app/components/WorkflowRunHistoryPanel.tsx": "4a0117372d76e753298798a5b0c4d3fd3abfb9ac22be71211b758fe2bea7a497",
+    "app/page.tsx": "cc861fea483a54fb6ce014aa9e996563cc756fc351e2fe2b769989c0a9cb7450",
+    "app/products/page.tsx": "614aa60b1288ef1418821180baef57e12bcb05b9be64cd58def09de4e02e5356",
+    "app/products/[resultId]/page.tsx": "db00cca675a5066720bdf3a1628f1c523b29829a7e4ce82be0444b4e05fd8743",
+    "app/user-access/page.tsx": "a0b11cb380336f63ec4c766e143fa0033522c0a6d10a7f726453580733e522f9",
+    "app/workflows/page.tsx": "640e6c9903f8839ff664fb945443303aa4689fc4874f91f0a46acdc4a2781a0d",
+    "app/yousell/page.tsx": "871cc2ebf74ca1e7eec1f13227e38f9681d786b5551f27f74194661321c3151f",
+    "app/components/ProductControl.tsx": "d60926106301102b22f48f5044d8989e0ec7e5882598d4409ccc4176551b7a17"
+  },
+  "round8": "Authorized live-map fixes; layout assertions retained",
+  "wave2": {
+    "file": "app/products/page.tsx",
+    "prior_hash": "f9b3470d846c0de3417280a375039369261c42b7668984314bef72df352d94d0",
+    "change": "Authorized page-first loading, counting and facet skeletons, independent metadata errors and keyset pagination. All container/marker layout assertions retained."
+  },
+  "note": "2026-09-29 theme2exsel rebuild: home page PSS-first, product browser/passport, workflows results (PR #13).",
+  "purchases_2026_10_01": {
+    "file": "app/page.tsx",
+    "change": "Financial spine adds two purchase rows (Sales Log purchase orders, top suppliers, traced stock lots) and renames its heading; all container/marker layout assertions retained."
+  },
+  "workflow_inputs_2026_10_01": {
+    "file": "app/components/WorkflowControlCenter.tsx",
+    "change": "Workflow card renders WorkflowInputForm (per-workflow input fields from lib/workflowInputSchemas.ts) and sends validated inputs on start/rerun; refusal banner names invalid fields. All container/marker layout assertions retained."
+  },
+  "workflow_inputs_session_reset_2026_10_02": {
+    "file": "app/components/WorkflowControlCenter.tsx",
+    "prior_hash": "33b5c8fd3780fb432639bf9ebd8bade11feb85330c1641ac676f1de3eb16c84c",
+    "change": "clearProtectedState() also resets the typed workflow inputs, so a sign-out or workspace switch never carries one session's supplier, price or product choices into the next (Codex QA PR #17). All container/marker layout assertions retained."
+  },
+  "daily_fms_2026_10_18": {
+    "app/page.tsx": "cc861fea483a54fb6ce014aa9e996563cc756fc351e2fe2b769989c0a9cb7450"
+  }
+}

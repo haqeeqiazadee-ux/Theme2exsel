@@ -1,0 +1,10 @@
+{
+  "server_backup": "ys_vibrant_20261028T122121Z",
+  "css_before_sha256": "4bc922aa81eefda948d4fa0fc1d014cffb0380c676f07f95b7d4bf5a76028e38",
+  "css_after_sha256": "2cac61e99c122261c02664e32f74d90c49614d0a05b708d959d04a4756c96f1c",
+  "result": "Success: Purged all caches successfully.\n{\"pages\":2,\"packages_unchanged\":15,\"theme\":\"theme2exsel-services\"}",
+  "page_sha256": {
+    "1189": "7f53aae5bddb9b11d27b1cf5fd8cb4753883759e2b93c521bbf7d9f9dee0d855",
+    "2373": "75909df3ec305d785d7e41c40bcc00c2ed05b4c6bee269740ca00cf2394d17f6"
+  }
+}

@@ -1,0 +1,23 @@
+qa\envision-connect\test_assistant_bridge.php
+  function: 6 names; duplicates={}
+  class/trait/interface: 0 names; duplicates={}
+  constant: 3 names; duplicates={}
+  CRLF=0
+qa\envision-connect\test_assistant_bridge_runtime.php
+  function: 98 names; duplicates={}
+  class/trait/interface: 19 names; duplicates={}
+  constant: 6 names; duplicates={}
+  CRLF=0
+roadmap\phase2\amazon_own\envision-connect\mu-plugins\envision-assistant-bridge.php
+  function: 134 names; duplicates={}
+  class/trait/interface: 0 names; duplicates={}
+  constant: 32 names; duplicates={}
+  CRLF=0
+Added-line calls requiring PHP built-in or manual review: ['GET_LOCK', 'RELEASE_LOCK', 'VALUES', 'bin2hex', 'hash', 'hash_hmac', 'is_array', 'json_decode', 'json_encode', 'microtime', 'number_format', 'random_bytes', 'sprintf', 'substr', 'time']
+Added-line calls defined in harness/bridge: ['WC', 'add_action', 'apply_filters', 'do_action', 'set_transient', 't2x_bridge_log', 't2x_bridge_negotiation_settings', 't2x_bridge_probe_assess', 't2x_bridge_quote_minor', 't2x_bridge_quote_record_acceptance', 't2x_bridge_quote_retry_acceptance', 't2x_bridge_quote_tax_compatible', 't2x_bridge_quote_vat_factor', 't2x_bridge_response', 't2x_negotiation_platform_adapter', 'wc_add_notice', 'wc_get_order', 'wc_get_product', 'wc_tax_enabled', 'wp_next_scheduled', 'wp_schedule_single_event']
+test_assistant_bridge.php + bridge function collisions: []
+test_assistant_bridge.php + bridge class/trait/interface collisions: []
+test_assistant_bridge.php + bridge constant collisions: []
+test_assistant_bridge_runtime.php + bridge function collisions: []
+test_assistant_bridge_runtime.php + bridge class/trait/interface collisions: []
+test_assistant_bridge_runtime.php + bridge constant collisions: []

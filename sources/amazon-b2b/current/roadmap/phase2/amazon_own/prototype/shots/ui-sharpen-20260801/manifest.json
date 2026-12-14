@@ -1,0 +1,19 @@
+{
+  "schema": "storefront-ui-evidence/1",
+  "generated_date": "2026-08-01",
+  "claim": "Deterministic local fixture evidence; not deployment or pixel-parity certification.",
+  "browser": "System Google Chrome via Python Playwright, device_scale_factor=1",
+  "captures": [
+    {"file": "home-1440.png", "viewport": [1440, 900], "source": "homepage_build/homepage.html", "fresh": true, "document_overflow_px": 0, "sha256": "894121902DC627881E2B2F8F85BBA05B328FB3C088E2403F9B9D1214A920B1FC"},
+    {"file": "home-375.png", "viewport": [375, 812], "source": "homepage_build/homepage.html", "fresh": true, "document_overflow_px": 0, "sha256": "8087A063F77758F63CD10AE734B8B16C022184FD490F1F4646A209B254F17FA3"},
+    {"file": "pdp-1440.png", "viewport": [1440, 900], "source": "amazon_own/prototype/pdp-prototype.html", "fresh": true, "document_overflow_px": 0, "sha256": "CEF00A8DD5CC19EDD8CE3CDBBEF096D2562E47908489804506EA733A8E1FD79D"},
+    {"file": "pdp-375.png", "viewport": [375, 812], "source": "amazon_own/prototype/pdp-prototype.html", "fresh": true, "document_overflow_px": 0, "sha256": "7C613A5FC065FB1847BEA66598C6C13578CC55831755B95BB548DE01BDB1AC03"},
+    {"file": "category-1440.png", "viewport": [1440, 900], "source": "certified v7 fixture baseline v7-live-category-1440.png", "fresh": false, "sha256": "5A5A26074F605604CAAC7E0457D1837D274378456704DF77D256C65437C2882A"},
+    {"file": "category-375.png", "viewport": [375, 812], "source": "certified v7 fixture baseline v7-live-category-375.png", "fresh": false, "sha256": "D81E0DBE2D874DED326554B952DCCF73D954B10D121928AC4E07D8DBDB310093"}
+  ],
+  "limitations": [
+    "Public shop.exsel.ai category capture returned HTTP 403 to headless Chrome, so category evidence reuses the unchanged certified v7 fixture baseline.",
+    "No files were deployed; screenshots do not prove production parity.",
+    "Amazon reference captures are comparison inputs only; no Amazon marks, copy, or assets are shipped."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": 60733,
+ "slug": "contact-us",
+ "title": "Contact Us",
+ "content": "[metform form_id=\"60756\"]",
+ "template": "elementor_header_footer",
+ "elementor_data": "[{\"id\":\"7931125\",\"elType\":\"container\",\"settings\":{\"flex_direction\":\"column\"},\"elements\":[{\"id\":\"4483013\",\"elType\":\"widget\",\"settings\":{\"content_width\":\"full\",\"shortcode\":\"[metform form_id=\\\"60756\\\"]\"},\"elements\":[],\"widgetType\":\"shortcode\"}],\"isInner\":false}]",
+ "elementor_mode": "builder",
+ "status": "publish",
+ "parent": 0
+}

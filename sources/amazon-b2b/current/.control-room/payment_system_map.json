@@ -1,0 +1,2269 @@
+{
+ "generated_from": "disk scan (AST import graph + YAML + regex)",
+ "repo": "C:/Users/PC/Projects/amazon-dropship-scoring",
+ "layers": [
+  {
+   "id": "strategy",
+   "label": "Strategy \u2014 spec + task cards",
+   "color": "#c792ea"
+  },
+  {
+   "id": "theme",
+   "label": "Storefront \u2014 WordPress / WooCommerce",
+   "color": "#7fdbca"
+  },
+  {
+   "id": "engine",
+   "label": "Engine \u2014 pod-engine (FastAPI)",
+   "color": "#82aaff"
+  },
+  {
+   "id": "data",
+   "label": "Data \u2014 SQLite tables + config",
+   "color": "#f78c6c"
+  },
+  {
+   "id": "external",
+   "label": "External \u2014 Stripe / carrier / store",
+   "color": "#addb67"
+  }
+ ],
+ "status_vocabulary": {
+  "live": "proven against the real system by a recorded probe",
+  "wired": "reachable from app.py's import graph",
+  "unwired": "implemented and tested but not reachable \u2014 parked",
+  "dark": "shipped but inert until wp-config constants are defined",
+  "blocked": "cannot run until a credential arrives",
+  "implemented": "exists on disk",
+  "tooling": "build/ops script, not an operational component"
+ },
+ "nodes": [
+  {
+   "id": "strategy:1",
+   "layer": "strategy",
+   "label": "\u00a71",
+   "title": "Executive decision",
+   "file": "C:/Users/PC/yousell-admin/docs/strategy/cod-risk-module/COD_PAYMENT_MODULE_STRATEGY_2026-07-26.md",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "strategy:2",
+   "layer": "strategy",
+   "label": "\u00a72",
+   "title": "The four mandated statistical foundations",
+   "file": "C:/Users/PC/yousell-admin/docs/strategy/cod-risk-module/COD_PAYMENT_MODULE_STRATEGY_2026-07-26.md",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "strategy:3",
+   "layer": "strategy",
+   "label": "\u00a73",
+   "title": "Evidence base",
+   "file": "C:/Users/PC/yousell-admin/docs/strategy/cod-risk-module/COD_PAYMENT_MODULE_STRATEGY_2026-07-26.md",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "strategy:4",
+   "layer": "strategy",
+   "label": "\u00a74",
+   "title": "Payment portfolio & checkout design",
+   "file": "C:/Users/PC/yousell-admin/docs/strategy/cod-risk-module/COD_PAYMENT_MODULE_STRATEGY_2026-07-26.md",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "strategy:5",
+   "layer": "strategy",
+   "label": "\u00a75",
+   "title": "Provider architecture",
+   "file": "C:/Users/PC/yousell-admin/docs/strategy/cod-risk-module/COD_PAYMENT_MODULE_STRATEGY_2026-07-26.md",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "strategy:6",
+   "layer": "strategy",
+   "label": "\u00a76",
+   "title": "The POD rail \u2014 risk engine",
+   "file": "C:/Users/PC/yousell-admin/docs/strategy/cod-risk-module/COD_PAYMENT_MODULE_STRATEGY_2026-07-26.md",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "strategy:6B",
+   "layer": "strategy",
+   "label": "\u00a76B",
+   "title": "BNPL rail \u2014 consumer deferred payment: viability, placement, rollout",
+   "file": "C:/Users/PC/yousell-admin/docs/strategy/cod-risk-module/COD_PAYMENT_MODULE_STRATEGY_2026-07-26.md",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "strategy:7",
+   "layer": "strategy",
+   "label": "\u00a77",
+   "title": "B2B rail \u2014 B0 only; all credit dormant",
+   "file": "C:/Users/PC/yousell-admin/docs/strategy/cod-risk-module/COD_PAYMENT_MODULE_STRATEGY_2026-07-26.md",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "strategy:8",
+   "layer": "strategy",
+   "label": "\u00a78",
+   "title": "Fairness, accessibility & privacy",
+   "file": "C:/Users/PC/yousell-admin/docs/strategy/cod-risk-module/COD_PAYMENT_MODULE_STRATEGY_2026-07-26.md",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "strategy:9",
+   "layer": "strategy",
+   "label": "\u00a79",
+   "title": "Operations & funding",
+   "file": "C:/Users/PC/yousell-admin/docs/strategy/cod-risk-module/COD_PAYMENT_MODULE_STRATEGY_2026-07-26.md",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "strategy:10",
+   "layer": "strategy",
+   "label": "\u00a710",
+   "title": "Data & configuration contracts",
+   "file": "C:/Users/PC/yousell-admin/docs/strategy/cod-risk-module/COD_PAYMENT_MODULE_STRATEGY_2026-07-26.md",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "strategy:11",
+   "layer": "strategy",
+   "label": "\u00a711",
+   "title": "Statistical learning plan (rebuilt where the merge broke it)",
+   "file": "C:/Users/PC/yousell-admin/docs/strategy/cod-risk-module/COD_PAYMENT_MODULE_STRATEGY_2026-07-26.md",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "strategy:12",
+   "layer": "strategy",
+   "label": "\u00a712",
+   "title": "Dashboard & kill switches",
+   "file": "C:/Users/PC/yousell-admin/docs/strategy/cod-risk-module/COD_PAYMENT_MODULE_STRATEGY_2026-07-26.md",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "strategy:13",
+   "layer": "strategy",
+   "label": "\u00a713",
+   "title": "Rollout (concurrent, unified-round fix)",
+   "file": "C:/Users/PC/yousell-admin/docs/strategy/cod-risk-module/COD_PAYMENT_MODULE_STRATEGY_2026-07-26.md",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "strategy:14",
+   "layer": "strategy",
+   "label": "\u00a714",
+   "title": "Launch defaults (governance, not empirical claims)",
+   "file": "C:/Users/PC/yousell-admin/docs/strategy/cod-risk-module/COD_PAYMENT_MODULE_STRATEGY_2026-07-26.md",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "strategy:15",
+   "layer": "strategy",
+   "label": "\u00a715",
+   "title": "Deviations from the original sheet brief (cumulative)",
+   "file": "C:/Users/PC/yousell-admin/docs/strategy/cod-risk-module/COD_PAYMENT_MODULE_STRATEGY_2026-07-26.md",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "strategy:16",
+   "layer": "strategy",
+   "label": "\u00a716",
+   "title": "Entry criteria (unified)",
+   "file": "C:/Users/PC/yousell-admin/docs/strategy/cod-risk-module/COD_PAYMENT_MODULE_STRATEGY_2026-07-26.md",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "strategy:17",
+   "layer": "strategy",
+   "label": "\u00a717",
+   "title": "Changelog",
+   "file": "C:/Users/PC/yousell-admin/docs/strategy/cod-risk-module/COD_PAYMENT_MODULE_STRATEGY_2026-07-26.md",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "strategy:18",
+   "layer": "strategy",
+   "label": "\u00a718",
+   "title": "Source register",
+   "file": "C:/Users/PC/yousell-admin/docs/strategy/cod-risk-module/COD_PAYMENT_MODULE_STRATEGY_2026-07-26.md",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "strategy:19",
+   "layer": "strategy",
+   "label": "\u00a719",
+   "title": "Appendix \u2014 DORMANT variants",
+   "file": "C:/Users/PC/yousell-admin/docs/strategy/cod-risk-module/COD_PAYMENT_MODULE_STRATEGY_2026-07-26.md",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "card:pod-001-theme2exsel-pod-integration",
+   "layer": "strategy",
+   "label": "pod-001-theme2exsel-pod-integration",
+   "title": "Task card pod-001 \u2014 theme2exsel POD integration (Phase-0 first slice batch)",
+   "file": ".control-room/cards/pod-001-theme2exsel-pod-integration.md",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "card:pod-002-assignment-layer",
+   "layer": "strategy",
+   "label": "pod-002-assignment-layer",
+   "title": "Task card pod-002 \u2014 S4.1 assignment layer (holdout + randomization)",
+   "file": ".control-room/cards/pod-002-assignment-layer.md",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "card:pod-003-integration-spec",
+   "layer": "strategy",
+   "label": "pod-003-integration-spec",
+   "title": "pod-003 \u2014 INTEGRATION SPEC (\u26a0 NOW LARGELY EXECUTED \u2014 see status block)",
+   "file": ".control-room/cards/pod-003-integration-spec.md",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "card:pod-003-payment-ledger-shipping-visibility",
+   "layer": "strategy",
+   "label": "pod-003-payment-ledger-shipping-visibility",
+   "title": "Task card pod-003 \u2014 S0.3 PaymentLedger and carrier visibility contract",
+   "file": ".control-room/cards/pod-003-payment-ledger-shipping-visibility.md",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "card:pod-003-team-sprint",
+   "layer": "strategy",
+   "label": "pod-003-team-sprint",
+   "title": "Task card pod-003 \u2014 parallel executor sprint (60-minute team run)",
+   "file": ".control-room/cards/pod-003-team-sprint.md",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "card:pod-004-eushipments-integration-plan",
+   "layer": "strategy",
+   "label": "pod-004-eushipments-integration-plan",
+   "title": "pod-004 \u2014 euShipments live integration: PLAN + EXECUTION RECORD",
+   "file": ".control-room/cards/pod-004-eushipments-integration-plan.md",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "card:pod-005-platform-layer",
+   "layer": "strategy",
+   "label": "pod-005-platform-layer",
+   "title": "pod-005 \u2014 platform layer: closing the strategy audit gaps",
+   "file": ".control-room/cards/pod-005-platform-layer.md",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "card:pod-006-country-policy",
+   "layer": "strategy",
+   "label": "pod-006-country-policy",
+   "title": "pod-006 \u2014 per-country payment method availability",
+   "file": ".control-room/cards/pod-006-country-policy.md",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "card:pod-007-live-wiring",
+   "layer": "strategy",
+   "label": "pod-007-live-wiring",
+   "title": "pod-007 \u2014 live wiring: Stripe sandbox + WooCommerce store",
+   "file": ".control-room/cards/pod-007-live-wiring.md",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "card:pod-008-system-map-3d",
+   "layer": "strategy",
+   "label": "pod-008-system-map-3d",
+   "title": "pod-008 \u2014 Payment Integration 3D system map",
+   "file": ".control-room/cards/pod-008-system-map-3d.md",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "theme:ff-amz-assets.php",
+   "layer": "theme",
+   "label": "ff-amz-assets",
+   "file": "roadmap/phase2/amazon_own/ff-amz-assets.php",
+   "lines": 197,
+   "constants": [],
+   "hooks": [
+    "wp_enqueue_scripts",
+    "wp_head",
+    "wp_print_footer_scripts"
+   ],
+   "engine_calls": [],
+   "status": "implemented",
+   "active_on_load": false,
+   "source": "disk"
+  },
+  {
+   "id": "theme:ff-amz-checkout-policy.php",
+   "layer": "theme",
+   "label": "ff-amz-checkout-policy",
+   "file": "roadmap/phase2/amazon_own/ff-amz-checkout-policy.php",
+   "lines": 271,
+   "constants": [
+    "FF_CHECKOUT_DENOM_STEP_MINOR",
+    "FF_CHECKOUT_POLICY_ENABLED",
+    "FF_CHECKOUT_RANK_SALT",
+    "FF_CHECKOUT_RANK_SHARE"
+   ],
+   "hooks": [
+    "woocommerce_available_payment_gateways",
+    "woocommerce_cart_calculate_fees"
+   ],
+   "engine_calls": [],
+   "status": "dark",
+   "active_on_load": false,
+   "source": "disk"
+  },
+  {
+   "id": "theme:ff-amz-country-policy.php",
+   "layer": "theme",
+   "label": "ff-amz-country-policy",
+   "file": "roadmap/phase2/amazon_own/ff-amz-country-policy.php",
+   "lines": 415,
+   "constants": [
+    "FF_COUNTRY_POD_LOCK",
+    "FF_COUNTRY_POLICY_ENABLED"
+   ],
+   "hooks": [
+    "woocommerce_available_payment_gateways",
+    "woocommerce_get_sections_checkout",
+    "woocommerce_get_settings_checkout",
+    "woocommerce_settings_save_checkout"
+   ],
+   "engine_calls": [],
+   "status": "dark",
+   "active_on_load": false,
+   "source": "disk"
+  },
+  {
+   "id": "theme:ff-amz-own-shop-shell.php",
+   "layer": "theme",
+   "label": "ff-amz-own-shop-shell",
+   "file": "roadmap/phase2/amazon_own/ff-amz-own-shop-shell.php",
+   "lines": 959,
+   "constants": [],
+   "hooks": [],
+   "engine_calls": [],
+   "status": "implemented",
+   "active_on_load": false,
+   "source": "disk"
+  },
+  {
+   "id": "theme:ff-amz-payment-presentation.php",
+   "layer": "theme",
+   "label": "ff-amz-payment-presentation",
+   "file": "roadmap/phase2/amazon_own/ff-amz-payment-presentation.php",
+   "lines": 513,
+   "constants": [
+    "FF_PAYMENT_PRESENTATION_COPY"
+   ],
+   "hooks": [
+    "woocommerce_available_payment_gateways"
+   ],
+   "engine_calls": [],
+   "status": "implemented",
+   "active_on_load": true,
+   "source": "disk"
+  },
+  {
+   "id": "theme:ff-amz-pod.php",
+   "layer": "theme",
+   "label": "ff-amz-pod",
+   "file": "roadmap/phase2/amazon_own/ff-amz-pod.php",
+   "lines": 751,
+   "constants": [
+    "FF_POD_ENABLED",
+    "FF_POD_ENGINE_HMAC",
+    "FF_POD_ENGINE_URL",
+    "FF_VAT_FIELD_DISABLED"
+   ],
+   "hooks": [
+    "ff_pod_send_event",
+    "init",
+    "wc_order_statuses",
+    "woocommerce_available_payment_gateways",
+    "woocommerce_cart_calculate_fees",
+    "woocommerce_checkout_fields",
+    "woocommerce_checkout_update_order_meta",
+    "woocommerce_order_refunded",
+    "woocommerce_order_status_changed",
+    "woocommerce_payment_gateways",
+    "woocommerce_update_options_payment_gateways_"
+   ],
+   "engine_calls": [
+    "/events",
+    "/pod/eligibility"
+   ],
+   "status": "dark",
+   "active_on_load": false,
+   "source": "disk"
+  },
+  {
+   "id": "theme:ff-amz-prepaid.php",
+   "layer": "theme",
+   "label": "ff-amz-prepaid",
+   "file": "roadmap/phase2/amazon_own/ff-amz-prepaid.php",
+   "lines": 529,
+   "constants": [
+    "FF_POD_ENABLED",
+    "FF_POD_ENGINE_HMAC",
+    "FF_POD_ENGINE_URL"
+   ],
+   "hooks": [
+    "ff_prepaid_send_conversion",
+    "woocommerce_checkout_order_processed",
+    "woocommerce_order_status_changed",
+    "woocommerce_payment_complete"
+   ],
+   "engine_calls": [
+    "/prepaid/conversion"
+   ],
+   "status": "dark",
+   "active_on_load": false,
+   "source": "disk"
+  },
+  {
+   "id": "theme:ff-amz-privacy.php",
+   "layer": "theme",
+   "label": "ff-amz-privacy",
+   "file": "roadmap/phase2/amazon_own/ff-amz-privacy.php",
+   "lines": 54,
+   "constants": [],
+   "hooks": [
+    "wp_loaded"
+   ],
+   "engine_calls": [],
+   "status": "implemented",
+   "active_on_load": false,
+   "source": "disk"
+  },
+  {
+   "id": "theme:ff-amz-region.php",
+   "layer": "theme",
+   "label": "ff-amz-region",
+   "file": "roadmap/phase2/amazon_own/ff-amz-region.php",
+   "lines": 1428,
+   "constants": [
+    "FF_REGION_BASELINE_CURRENCY",
+    "FF_REGION_CONTRACT_VERSION",
+    "FF_REGION_CONVERSION_ENABLED",
+    "FF_REGION_DISABLED"
+   ],
+   "hooks": [
+    "admin_post_ff_region_set",
+    "admin_post_nopriv_ff_region_set",
+    "init",
+    "litespeed_vary_cookies",
+    "wp_footer"
+   ],
+   "engine_calls": [],
+   "status": "implemented",
+   "active_on_load": true,
+   "source": "disk"
+  },
+  {
+   "id": "theme:ff-amz-search.php",
+   "layer": "theme",
+   "label": "ff-amz-search",
+   "file": "roadmap/phase2/amazon_own/ff-amz-search.php",
+   "lines": 108,
+   "constants": [],
+   "hooks": [
+    "pre_get_posts"
+   ],
+   "engine_calls": [],
+   "status": "implemented",
+   "active_on_load": false,
+   "source": "disk"
+  },
+  {
+   "id": "theme:ff-amz-tokens.php",
+   "layer": "theme",
+   "label": "ff-amz-tokens",
+   "file": "roadmap/phase2/amazon_own/ff-amz-tokens.php",
+   "lines": 234,
+   "constants": [],
+   "hooks": [
+    "wp_head"
+   ],
+   "engine_calls": [],
+   "status": "implemented",
+   "active_on_load": false,
+   "source": "disk"
+  },
+  {
+   "id": "theme:ff-amz-verify.php",
+   "layer": "theme",
+   "label": "ff-amz-verify",
+   "file": "roadmap/phase2/amazon_own/ff-amz-verify.php",
+   "lines": 261,
+   "constants": [
+    "FF_VERIFY_DOMAIN",
+    "FF_VERIFY_ENABLED",
+    "FF_VERIFY_HMAC"
+   ],
+   "hooks": [
+    "rest_api_init"
+   ],
+   "engine_calls": [],
+   "status": "dark",
+   "active_on_load": false,
+   "source": "disk"
+  },
+  {
+   "id": "theme:ff-amz-woo-page-shell.php",
+   "layer": "theme",
+   "label": "ff-amz-woo-page-shell",
+   "file": "roadmap/phase2/amazon_own/ff-amz-woo-page-shell.php",
+   "lines": 450,
+   "constants": [],
+   "hooks": [],
+   "engine_calls": [],
+   "status": "implemented",
+   "active_on_load": false,
+   "source": "disk"
+  },
+  {
+   "id": "theme:functions.php",
+   "layer": "theme",
+   "label": "functions",
+   "file": "roadmap/phase2/amazon_own/functions.php",
+   "lines": 148,
+   "constants": [],
+   "hooks": [],
+   "engine_calls": [],
+   "status": "implemented",
+   "active_on_load": false,
+   "source": "disk"
+  },
+  {
+   "id": "engine:analysis.py",
+   "layer": "engine",
+   "label": "analysis",
+   "file": "services/pod-engine/analysis.py",
+   "lines": 748,
+   "public": [
+    "cannibalization_rate",
+    "eligible_for_itt",
+    "ipw_estimate",
+    "is_powered",
+    "itt_contribution_per_checkout",
+    "obrien_fleming_shares",
+    "power_n_per_arm",
+    "power_n_per_arm_continuous",
+    "stabilized_weights"
+   ],
+   "classes": [
+    "AlphaBudgetError",
+    "DecisionCalendar",
+    "Estimate",
+    "PreRegistrationError"
+   ],
+   "methods": [
+    "alpha_allocated",
+    "alpha_remaining",
+    "alpha_spent",
+    "half_width",
+    "looks",
+    "may_read_out",
+    "pre_register_schedule",
+    "refusals",
+    "register"
+   ],
+   "owner": "claude",
+   "status": "unwired",
+   "source": "disk"
+  },
+  {
+   "id": "engine:app.py",
+   "layer": "engine",
+   "label": "app",
+   "file": "services/pod-engine/app.py",
+   "lines": 1626,
+   "public": [
+    "event_payload_hash",
+    "healthz",
+    "logical_key",
+    "suspended_lanes"
+   ],
+   "classes": [
+    "CarrierEventRequest",
+    "EligibilityRequest",
+    "EventRequest",
+    "Line",
+    "OrderCreatedEvent",
+    "PaymentEventRequest",
+    "PrepaidConversionRequest",
+    "ReconciliationRequest",
+    "RefundedEvent",
+    "StatusChangedEvent",
+    "Store",
+    "VisibilityRequest"
+   ],
+   "methods": [
+    "count_open_pod",
+    "exploration_count",
+    "exploration_spend_this_month",
+    "holdout_count",
+    "is_blacklisted",
+    "outcome_rows",
+    "settled_count",
+    "sku_inflight_units"
+   ],
+   "owner": "claude",
+   "status": "wired",
+   "source": "disk"
+  },
+  {
+   "id": "engine:banktransfer.py",
+   "layer": "engine",
+   "label": "banktransfer",
+   "file": "services/pod-engine/banktransfer.py",
+   "lines": 276,
+   "public": [
+    "normalise_reference"
+   ],
+   "classes": [
+    "BankTransferLedger",
+    "LedgerError"
+   ],
+   "methods": [
+    "cancel",
+    "invoice",
+    "is_released",
+    "issue_proforma",
+    "record_credit",
+    "reverse_credit",
+    "settled_minor",
+    "unapplied_credits",
+    "underpaid",
+    "vat_id_cohort"
+   ],
+   "owner": "claude",
+   "status": "wired",
+   "source": "disk"
+  },
+  {
+   "id": "engine:build_payment_system_map.py",
+   "layer": "engine",
+   "label": "build_payment_system_map",
+   "file": "services/pod-engine/build_payment_system_map.py",
+   "lines": 481,
+   "public": [
+    "build",
+    "externals",
+    "flows",
+    "import_graph",
+    "scan_cards",
+    "scan_config",
+    "scan_endpoints",
+    "scan_engine",
+    "scan_strategy",
+    "scan_tables",
+    "scan_tests",
+    "scan_theme",
+    "wired_modules"
+   ],
+   "classes": [],
+   "methods": [],
+   "owner": "claude",
+   "status": "tooling",
+   "source": "disk"
+  },
+  {
+   "id": "engine:config_contract.py",
+   "layer": "engine",
+   "label": "config_contract",
+   "file": "services/pod-engine/config_contract.py",
+   "lines": 172,
+   "public": [
+    "validate"
+   ],
+   "classes": [
+    "ConfigError"
+   ],
+   "methods": [],
+   "owner": "codex",
+   "status": "wired",
+   "source": "disk"
+  },
+  {
+   "id": "engine:configure_woocommerce.py",
+   "layer": "engine",
+   "label": "configure_woocommerce",
+   "file": "services/pod-engine/configure_woocommerce.py",
+   "lines": 266,
+   "public": [
+    "apply_actions",
+    "main",
+    "plan",
+    "survey"
+   ],
+   "classes": [
+    "StoreUnreachable",
+    "_NoRedirect"
+   ],
+   "methods": [
+    "redirect_request"
+   ],
+   "owner": "claude",
+   "status": "tooling",
+   "source": "disk"
+  },
+  {
+   "id": "engine:courier_integrity.py",
+   "layer": "engine",
+   "label": "courier_integrity",
+   "file": "services/pod-engine/courier_integrity.py",
+   "lines": 969,
+   "public": [
+    "adapt",
+    "attribute_refusal",
+    "evidence_complete",
+    "known_carriers",
+    "map_label",
+    "map_label_detailed",
+    "map_status",
+    "migrate",
+    "two_proportion_z"
+   ],
+   "classes": [
+    "CarrierMappingError",
+    "CourierOutcome",
+    "CourierScorecard",
+    "LabelMapping"
+   ],
+   "methods": [
+    "attempt_number",
+    "carrier",
+    "event_time",
+    "is_anomalous",
+    "order_id",
+    "raw_code",
+    "shipment_id",
+    "should_suspend",
+    "unattributed_share"
+   ],
+   "owner": "claude",
+   "status": "wired",
+   "source": "disk"
+  },
+  {
+   "id": "engine:dashboard.py",
+   "layer": "engine",
+   "label": "dashboard",
+   "file": "services/pod-engine/dashboard.py",
+   "lines": 298,
+   "public": [
+    "assignment_per_cluster",
+    "dispute_ratio",
+    "evidence_anchor_coverage",
+    "guardrail_breaches",
+    "lane_state_transitions",
+    "module_pnl",
+    "retained_deposits",
+    "snapshot",
+    "to_json"
+   ],
+   "classes": [],
+   "methods": [],
+   "owner": "claude",
+   "status": "wired",
+   "source": "disk"
+  },
+  {
+   "id": "engine:dataquality.py",
+   "layer": "engine",
+   "label": "dataquality",
+   "file": "services/pod-engine/dataquality.py",
+   "lines": 141,
+   "public": [
+    "gate",
+    "linkage",
+    "terminal_reason_completeness"
+   ],
+   "classes": [],
+   "methods": [],
+   "owner": "claude",
+   "status": "unwired",
+   "source": "disk"
+  },
+  {
+   "id": "engine:engine.py",
+   "layer": "engine",
+   "label": "engine",
+   "file": "services/pod-engine/engine.py",
+   "lines": 415,
+   "public": [
+    "band_evs",
+    "cap_tier",
+    "decide",
+    "fee_amount",
+    "hard_gates",
+    "identity_key",
+    "lane_state_for",
+    "reliability_for",
+    "unit_economics"
+   ],
+   "classes": [
+    "BandEV",
+    "Decision"
+   ],
+   "methods": [],
+   "owner": "claude",
+   "status": "wired",
+   "source": "disk"
+  },
+  {
+   "id": "engine:eushipments.py",
+   "layer": "engine",
+   "label": "eushipments",
+   "file": "services/pod-engine/eushipments.py",
+   "lines": 438,
+   "public": [
+    "verify_booking"
+   ],
+   "classes": [
+    "AwbDetails",
+    "CallAction",
+    "Client",
+    "CodStatus",
+    "EuShipmentsError",
+    "Label",
+    "NotFound",
+    "StatusEvent"
+   ],
+   "methods": [
+    "call_actions",
+    "check_cod_by_order",
+    "create_awb",
+    "delete_awb",
+    "get_awb",
+    "get_status",
+    "get_status_history",
+    "paid_out",
+    "print_label",
+    "shipment_price"
+   ],
+   "owner": "claude",
+   "status": "wired",
+   "source": "disk"
+  },
+  {
+   "id": "engine:experiments.py",
+   "layer": "engine",
+   "label": "experiments",
+   "file": "services/pod-engine/experiments.py",
+   "lines": 194,
+   "public": [
+    "assign",
+    "coarse_bucket",
+    "decision_epoch",
+    "is_verified"
+   ],
+   "classes": [
+    "Assignment"
+   ],
+   "methods": [],
+   "owner": "claude",
+   "status": "wired",
+   "source": "disk"
+  },
+  {
+   "id": "engine:identity.py",
+   "layer": "engine",
+   "label": "identity",
+   "file": "services/pod-engine/identity.py",
+   "lines": 541,
+   "public": [
+    "canonical",
+    "linking_signals",
+    "migrate",
+    "signals"
+   ],
+   "classes": [
+    "IdentityGraph",
+    "IdentityGraphError"
+   ],
+   "methods": [
+    "aliases",
+    "anchor_conflict",
+    "is_staff_linked",
+    "mark_staff",
+    "members",
+    "resolve",
+    "root"
+   ],
+   "owner": "claude",
+   "status": "wired",
+   "source": "disk"
+  },
+  {
+   "id": "engine:ledger.py",
+   "layer": "engine",
+   "label": "ledger",
+   "file": "services/pod-engine/ledger.py",
+   "lines": 292,
+   "public": [
+    "migrate",
+    "post",
+    "reconciliation_state",
+    "transaction_balance"
+   ],
+   "classes": [
+    "LedgerConflict",
+    "PaymentFact"
+   ],
+   "methods": [],
+   "owner": "codex",
+   "status": "wired",
+   "source": "disk"
+  },
+  {
+   "id": "engine:outcomes.py",
+   "layer": "engine",
+   "label": "outcomes",
+   "file": "services/pod-engine/outcomes.py",
+   "lines": 877,
+   "public": [
+    "cac_breakdown",
+    "cac_for_decision",
+    "contribution_for_order",
+    "decision_rows",
+    "repeat_contribution",
+    "rollup_summary"
+   ],
+   "classes": [
+    "OrderContribution",
+    "OutcomeError"
+   ],
+   "methods": [],
+   "owner": "claude",
+   "status": "unwired",
+   "source": "disk"
+  },
+  {
+   "id": "engine:poller.py",
+   "layer": "engine",
+   "label": "poller",
+   "file": "services/pod-engine/poller.py",
+   "lines": 339,
+   "public": [
+    "cod_currency",
+    "migrate",
+    "open_shipments",
+    "poll_cod_settlements",
+    "poll_tracking",
+    "register_shipment",
+    "remittance_rows",
+    "run_once"
+   ],
+   "classes": [
+    "PollReport",
+    "UnknownCodCurrency"
+   ],
+   "methods": [
+    "as_dict"
+   ],
+   "owner": "claude",
+   "status": "wired",
+   "source": "disk"
+  },
+  {
+   "id": "engine:pricing.py",
+   "layer": "engine",
+   "label": "pricing",
+   "file": "services/pod-engine/pricing.py",
+   "lines": 539,
+   "public": [
+    "cash_price",
+    "cash_round",
+    "cycle_time_days",
+    "denomination",
+    "fx_convert",
+    "fx_variance",
+    "gmroi",
+    "migrate",
+    "variance_bps",
+    "writedown_minor"
+   ],
+   "classes": [
+    "Denomination",
+    "PricingError",
+    "ReturnsConflict",
+    "ReturnsLedger"
+   ],
+   "methods": [
+    "observations",
+    "record_grading",
+    "refurb_loss_rate"
+   ],
+   "owner": "claude",
+   "status": "wired",
+   "source": "disk"
+  },
+  {
+   "id": "engine:readiness.py",
+   "layer": "engine",
+   "label": "readiness",
+   "file": "services/pod-engine/readiness.py",
+   "lines": 85,
+   "public": [
+    "file_hash",
+    "inspect",
+    "main"
+   ],
+   "classes": [],
+   "methods": [],
+   "owner": "codex",
+   "status": "unwired",
+   "source": "disk"
+  },
+  {
+   "id": "engine:reconciliation.py",
+   "layer": "engine",
+   "label": "reconciliation",
+   "file": "services/pod-engine/reconciliation.py",
+   "lines": 627,
+   "public": [
+    "age_bucket",
+    "migrate",
+    "reconcile",
+    "settled_order_ids"
+   ],
+   "classes": [
+    "Break",
+    "ReconResult",
+    "ReconciliationError"
+   ],
+   "methods": [
+    "breaks_of",
+    "shortfall_minor"
+   ],
+   "owner": "claude",
+   "status": "wired",
+   "source": "disk"
+  },
+  {
+   "id": "engine:reliability.py",
+   "layer": "engine",
+   "label": "reliability",
+   "file": "services/pod-engine/reliability.py",
+   "lines": 541,
+   "public": [
+    "betainc",
+    "cap_for",
+    "challenged_credit",
+    "evidence_class",
+    "offset_log_odds",
+    "posterior",
+    "qbeta",
+    "tier_for",
+    "value_weight"
+   ],
+   "classes": [
+    "Reliability"
+   ],
+   "methods": [],
+   "owner": "claude",
+   "status": "wired",
+   "source": "disk"
+  },
+  {
+   "id": "engine:render_payment_map.py",
+   "layer": "engine",
+   "label": "render_payment_map",
+   "file": "services/pod-engine/render_payment_map.py",
+   "lines": 249,
+   "public": [
+    "render"
+   ],
+   "classes": [],
+   "methods": [],
+   "owner": "claude",
+   "status": "tooling",
+   "source": "disk"
+  },
+  {
+   "id": "engine:shipping.py",
+   "layer": "engine",
+   "label": "shipping",
+   "file": "services/pod-engine/shipping.py",
+   "lines": 267,
+   "public": [
+    "ingest",
+    "migrate",
+    "visibility"
+   ],
+   "classes": [
+    "CarrierEvent",
+    "ShippingConflict"
+   ],
+   "methods": [],
+   "owner": "codex",
+   "status": "wired",
+   "source": "disk"
+  },
+  {
+   "id": "engine:stripe_rail.py",
+   "layer": "engine",
+   "label": "stripe_rail",
+   "file": "services/pod-engine/stripe_rail.py",
+   "lines": 356,
+   "public": [
+    "conversion_payload",
+    "from_stripe_minor",
+    "to_stripe_minor",
+    "verify_webhook"
+   ],
+   "classes": [
+    "PaymentIntent",
+    "StripeError",
+    "StripeRail",
+    "UnknownCurrency"
+   ],
+   "methods": [
+    "account",
+    "available_methods",
+    "create_payment_intent",
+    "get_payment_intent",
+    "is_settled",
+    "live_mode"
+   ],
+   "owner": "claude",
+   "status": "wired",
+   "source": "disk"
+  },
+  {
+   "id": "engine:subsidy.py",
+   "layer": "engine",
+   "label": "subsidy",
+   "file": "services/pod-engine/subsidy.py",
+   "lines": 239,
+   "public": [
+    "load_expected_subsidy",
+    "rows_for_day"
+   ],
+   "classes": [
+    "BudgetExceeded",
+    "ReservationError",
+    "SubsidyLedger"
+   ],
+   "methods": [
+    "accrue",
+    "accrued_minor",
+    "committed_minor",
+    "headroom_minor",
+    "release",
+    "report",
+    "reserve",
+    "reserved_minor"
+   ],
+   "owner": "claude",
+   "status": "wired",
+   "source": "disk"
+  },
+  {
+   "id": "api:/healthz",
+   "layer": "engine",
+   "label": "/healthz",
+   "verb": "GET",
+   "desc": "",
+   "requires_env": [
+    "POD_ASSIGNMENT_SECRET",
+    "POD_CONFIG",
+    "POD_ENV"
+   ],
+   "blocking_env": [],
+   "file": "services/pod-engine/app.py",
+   "status": "wired",
+   "source": "derived"
+  },
+  {
+   "id": "api:/pod/eligibility",
+   "layer": "engine",
+   "label": "/pod/eligibility",
+   "verb": "POST",
+   "desc": "",
+   "requires_env": [
+    "POD_ASSIGNMENT_SECRET",
+    "POD_CONFIG",
+    "POD_DB_PATH",
+    "POD_ENV",
+    "POD_HMAC_SECRET"
+   ],
+   "blocking_env": [],
+   "file": "services/pod-engine/app.py",
+   "status": "wired",
+   "source": "derived"
+  },
+  {
+   "id": "api:/events",
+   "layer": "engine",
+   "label": "/events",
+   "verb": "POST",
+   "desc": "",
+   "requires_env": [
+    "POD_ASSIGNMENT_SECRET",
+    "POD_CONFIG",
+    "POD_DB_PATH",
+    "POD_ENV",
+    "POD_HMAC_SECRET"
+   ],
+   "blocking_env": [],
+   "file": "services/pod-engine/app.py",
+   "status": "wired",
+   "source": "derived"
+  },
+  {
+   "id": "api:/carrier/events",
+   "layer": "engine",
+   "label": "/carrier/events",
+   "verb": "POST",
+   "desc": "",
+   "requires_env": [
+    "POD_DB_PATH",
+    "POD_HMAC_SECRET"
+   ],
+   "blocking_env": [],
+   "file": "services/pod-engine/app.py",
+   "status": "wired",
+   "source": "derived"
+  },
+  {
+   "id": "api:/payments/events",
+   "layer": "engine",
+   "label": "/payments/events",
+   "verb": "POST",
+   "desc": "",
+   "requires_env": [
+    "POD_DB_PATH",
+    "POD_HMAC_SECRET"
+   ],
+   "blocking_env": [],
+   "file": "services/pod-engine/app.py",
+   "status": "wired",
+   "source": "derived"
+  },
+  {
+   "id": "api:/shipping/visibility",
+   "layer": "engine",
+   "label": "/shipping/visibility",
+   "verb": "POST",
+   "desc": "",
+   "requires_env": [
+    "POD_DB_PATH",
+    "POD_HMAC_SECRET"
+   ],
+   "blocking_env": [],
+   "file": "services/pod-engine/app.py",
+   "status": "wired",
+   "source": "derived"
+  },
+  {
+   "id": "api:/payments/reconciliation",
+   "layer": "engine",
+   "label": "/payments/reconciliation",
+   "verb": "POST",
+   "desc": "",
+   "requires_env": [
+    "POD_DB_PATH",
+    "POD_HMAC_SECRET"
+   ],
+   "blocking_env": [],
+   "file": "services/pod-engine/app.py",
+   "status": "wired",
+   "source": "derived"
+  },
+  {
+   "id": "api:/prepaid/conversion",
+   "layer": "engine",
+   "label": "/prepaid/conversion",
+   "verb": "POST",
+   "desc": "Record a prepaid conversion -- the control arm's only outcome.",
+   "requires_env": [
+    "POD_DB_PATH",
+    "POD_HMAC_SECRET"
+   ],
+   "blocking_env": [],
+   "file": "services/pod-engine/app.py",
+   "status": "wired",
+   "source": "derived"
+  },
+  {
+   "id": "api:/carrier/poll",
+   "layer": "engine",
+   "label": "/carrier/poll",
+   "verb": "POST",
+   "desc": "Run one carrier poll cycle (pod-004).",
+   "requires_env": [
+    "EUSHIPMENTS_TEST_MODE",
+    "EUSHIPMENTS_TOKEN",
+    "POD_ASSIGNMENT_SECRET",
+    "POD_CONFIG",
+    "POD_DB_PATH",
+    "POD_ENV",
+    "POD_HMAC_SECRET"
+   ],
+   "blocking_env": [
+    "EUSHIPMENTS_TOKEN"
+   ],
+   "file": "services/pod-engine/app.py",
+   "status": "blocked",
+   "source": "derived"
+  },
+  {
+   "id": "api:/ops/dashboard",
+   "layer": "engine",
+   "label": "/ops/dashboard",
+   "verb": "POST",
+   "desc": "Strategy-12 guardrail snapshot: metrics, breaches and their pause scopes.",
+   "requires_env": [
+    "POD_ASSIGNMENT_SECRET",
+    "POD_CONFIG",
+    "POD_DB_PATH",
+    "POD_ENV",
+    "POD_HMAC_SECRET"
+   ],
+   "blocking_env": [],
+   "file": "services/pod-engine/app.py",
+   "status": "wired",
+   "source": "derived"
+  },
+  {
+   "id": "api:/ops/subsidy",
+   "layer": "engine",
+   "label": "/ops/subsidy",
+   "verb": "POST",
+   "desc": "Reserve, release or report on the subsidy budget ledger (strategy 11).",
+   "requires_env": [
+    "POD_ASSIGNMENT_SECRET",
+    "POD_CONFIG",
+    "POD_DB_PATH",
+    "POD_ENV",
+    "POD_HMAC_SECRET"
+   ],
+   "blocking_env": [],
+   "file": "services/pod-engine/app.py",
+   "status": "wired",
+   "source": "derived"
+  },
+  {
+   "id": "api:/b2b/proforma",
+   "layer": "engine",
+   "label": "/b2b/proforma",
+   "verb": "POST",
+   "desc": "B0 pro-forma invoice rail (strategy 7). Prepaid only -- no credit.",
+   "requires_env": [
+    "POD_ASSIGNMENT_SECRET",
+    "POD_CONFIG",
+    "POD_DB_PATH",
+    "POD_ENV",
+    "POD_HMAC_SECRET"
+   ],
+   "blocking_env": [],
+   "file": "services/pod-engine/app.py",
+   "status": "wired",
+   "source": "derived"
+  },
+  {
+   "id": "api:/prepaid/intent",
+   "layer": "engine",
+   "label": "/prepaid/intent",
+   "verb": "POST",
+   "desc": "Create a PaymentIntent for the prepaid rail (strategy 5, control arm).",
+   "requires_env": [
+    "POD_ASSIGNMENT_SECRET",
+    "POD_CONFIG",
+    "POD_ENV",
+    "POD_HMAC_SECRET",
+    "STRIPE_SECRET_KEY"
+   ],
+   "blocking_env": [
+    "STRIPE_SECRET_KEY"
+   ],
+   "file": "services/pod-engine/app.py",
+   "status": "blocked",
+   "source": "derived"
+  },
+  {
+   "id": "api:/prepaid/stripe-webhook",
+   "layer": "engine",
+   "label": "/prepaid/stripe-webhook",
+   "verb": "POST",
+   "desc": "Stripe webhook -> the existing /prepaid/conversion seam.",
+   "requires_env": [
+    "POD_DB_PATH",
+    "STRIPE_WEBHOOK_SECRET"
+   ],
+   "blocking_env": [
+    "STRIPE_WEBHOOK_SECRET"
+   ],
+   "file": "services/pod-engine/app.py",
+   "status": "blocked",
+   "source": "derived"
+  },
+  {
+   "id": "api:/prepaid/methods",
+   "layer": "engine",
+   "label": "/prepaid/methods",
+   "verb": "POST",
+   "desc": "Live probe of which methods Stripe will offer for a currency.",
+   "requires_env": [
+    "POD_ASSIGNMENT_SECRET",
+    "POD_CONFIG",
+    "POD_ENV",
+    "POD_HMAC_SECRET",
+    "STRIPE_SECRET_KEY"
+   ],
+   "blocking_env": [
+    "STRIPE_SECRET_KEY"
+   ],
+   "file": "services/pod-engine/app.py",
+   "status": "blocked",
+   "source": "derived"
+  },
+  {
+   "id": "api:/ops/reconcile",
+   "layer": "engine",
+   "label": "/ops/reconcile",
+   "verb": "POST",
+   "desc": "Run the daily three-way close (strategy 6.2/9.4; pod-003 spec item).",
+   "requires_env": [
+    "POD_ASSIGNMENT_SECRET",
+    "POD_CONFIG",
+    "POD_DB_PATH",
+    "POD_ENV",
+    "POD_HMAC_SECRET"
+   ],
+   "blocking_env": [],
+   "file": "services/pod-engine/app.py",
+   "status": "wired",
+   "source": "derived"
+  },
+  {
+   "id": "table:b2b_bank_credit",
+   "layer": "data",
+   "label": "b2b_bank_credit",
+   "written_by": [
+    "banktransfer.py"
+   ],
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "table:b2b_proforma",
+   "layer": "data",
+   "label": "b2b_proforma",
+   "written_by": [
+    "banktransfer.py"
+   ],
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "table:blacklist",
+   "layer": "data",
+   "label": "blacklist",
+   "written_by": [
+    "app.py"
+   ],
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "table:carrier_events",
+   "layer": "data",
+   "label": "carrier_events",
+   "written_by": [
+    "shipping.py"
+   ],
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "table:carrier_payout_claims",
+   "layer": "data",
+   "label": "carrier_payout_claims",
+   "written_by": [
+    "poller.py"
+   ],
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "table:carrier_shipments",
+   "layer": "data",
+   "label": "carrier_shipments",
+   "written_by": [
+    "poller.py"
+   ],
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "table:carrier_status_seen",
+   "layer": "data",
+   "label": "carrier_status_seen",
+   "written_by": [
+    "poller.py"
+   ],
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "table:courier_outcome_events",
+   "layer": "data",
+   "label": "courier_outcome_events",
+   "written_by": [
+    "courier_integrity.py"
+   ],
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "table:courier_outcomes",
+   "layer": "data",
+   "label": "courier_outcomes",
+   "written_by": [
+    "courier_integrity.py"
+   ],
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "table:decision_calendar",
+   "layer": "data",
+   "label": "decision_calendar",
+   "written_by": [
+    "analysis.py"
+   ],
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "table:decisions",
+   "layer": "data",
+   "label": "decisions",
+   "written_by": [
+    "app.py"
+   ],
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "table:events",
+   "layer": "data",
+   "label": "events",
+   "written_by": [
+    "app.py"
+   ],
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "table:exploration_shipments",
+   "layer": "data",
+   "label": "exploration_shipments",
+   "written_by": [
+    "app.py"
+   ],
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "table:identity_clusters",
+   "layer": "data",
+   "label": "identity_clusters",
+   "written_by": [
+    "identity.py"
+   ],
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "table:identity_signals",
+   "layer": "data",
+   "label": "identity_signals",
+   "written_by": [
+    "identity.py"
+   ],
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "table:identity_staff_signals",
+   "layer": "data",
+   "label": "identity_staff_signals",
+   "written_by": [
+    "identity.py"
+   ],
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "table:lane_suspensions",
+   "layer": "data",
+   "label": "lane_suspensions",
+   "written_by": [
+    "app.py"
+   ],
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "table:payment_ledger_entries",
+   "layer": "data",
+   "label": "payment_ledger_entries",
+   "written_by": [
+    "ledger.py"
+   ],
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "table:payment_ledger_transactions",
+   "layer": "data",
+   "label": "payment_ledger_transactions",
+   "written_by": [
+    "ledger.py"
+   ],
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "table:pod_collection_instrument",
+   "layer": "data",
+   "label": "pod_collection_instrument",
+   "written_by": [
+    "app.py"
+   ],
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "table:prepaid_conversions",
+   "layer": "data",
+   "label": "prepaid_conversions",
+   "written_by": [
+    "app.py"
+   ],
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "table:readout_log",
+   "layer": "data",
+   "label": "readout_log",
+   "written_by": [
+    "analysis.py"
+   ],
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "table:reconciliation_settlements",
+   "layer": "data",
+   "label": "reconciliation_settlements",
+   "written_by": [
+    "reconciliation.py"
+   ],
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "table:returns_grading",
+   "layer": "data",
+   "label": "returns_grading",
+   "written_by": [
+    "pricing.py"
+   ],
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "table:shipment_visibility",
+   "layer": "data",
+   "label": "shipment_visibility",
+   "written_by": [
+    "shipping.py"
+   ],
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "table:subsidy_budget_ledger",
+   "layer": "data",
+   "label": "subsidy_budget_ledger",
+   "written_by": [
+    "subsidy.py"
+   ],
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "config:carrier",
+   "layer": "data",
+   "label": "carrier",
+   "kind": "dict",
+   "keys": [
+    "contracted_services",
+    "event_feed_required",
+    "ready",
+    "remittance_sla_days"
+   ],
+   "file": "services/pod-engine/config/ro.yaml",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "config:carrier_rate_card",
+   "layer": "data",
+   "label": "carrier_rate_card",
+   "kind": "dict",
+   "keys": [
+    "cod_declared_in_local_currency",
+    "cod_fee_waived_on_failure",
+    "couriers",
+    "currency",
+    "offer_valid_days",
+    "selected",
+    "source",
+    "vat_excluded"
+   ],
+   "file": "services/pod-engine/config/ro.yaml",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "config:checkout",
+   "layer": "data",
+   "label": "checkout",
+   "kind": "dict",
+   "keys": [
+    "denomination_enabled",
+    "denomination_step_minor",
+    "messaging_domain",
+    "ranking_randomization_share",
+    "surcharge_forbidden_classes",
+    "verify_lookup_path"
+   ],
+   "file": "services/pod-engine/config/ro.yaml",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "config:currency",
+   "layer": "data",
+   "label": "currency",
+   "kind": "str",
+   "keys": [],
+   "file": "services/pod-engine/config/ro.yaml",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "config:economics",
+   "layer": "data",
+   "label": "economics",
+   "kind": "dict",
+   "keys": [
+    "c_attempts",
+    "c_collect",
+    "c_cs_accept",
+    "c_cs_fail",
+    "c_forward",
+    "c_fx",
+    "c_return",
+    "c_return_stack",
+    "c_unattributed_share",
+    "chargeback_e",
+    "float_cost",
+    "margin_rate",
+    "r_base_return_rate",
+    "stockout_cost",
+    "writedown_rate"
+   ],
+   "file": "services/pod-engine/config/ro.yaml",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "config:experiments",
+   "layer": "data",
+   "label": "experiments",
+   "kind": "dict",
+   "keys": [
+    "assignment_secret",
+    "epsilon",
+    "exploration_budget_minor_per_month",
+    "exploration_max_order_minor",
+    "exploration_max_per_cluster_per_epoch",
+    "exploration_tail_p_hat",
+    "holdout_n_min_cumulative",
+    "holdout_share",
+    "holdout_share_catchup",
+    "holdout_share_ceiling"
+   ],
+   "file": "services/pod-engine/config/ro.yaml",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "config:fx",
+   "layer": "data",
+   "label": "fx",
+   "kind": "dict",
+   "keys": [
+    "as_of",
+    "eur_ron",
+    "source"
+   ],
+   "file": "services/pod-engine/config/ro.yaml",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "config:guardrails",
+   "layer": "data",
+   "label": "guardrails",
+   "kind": "dict",
+   "keys": [
+    "dispute_ratio_threshold",
+    "max_assignments_per_cluster_epoch",
+    "min_anchor_coverage"
+   ],
+   "file": "services/pod-engine/config/ro.yaml",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "config:lambda",
+   "layer": "data",
+   "label": "lambda",
+   "kind": "dict",
+   "keys": [
+    "daily_subsidy_cap_minor",
+    "lambda_0"
+   ],
+   "file": "services/pod-engine/config/ro.yaml",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "config:lane_state_default",
+   "layer": "data",
+   "label": "lane_state_default",
+   "kind": "str",
+   "keys": [],
+   "file": "services/pod-engine/config/ro.yaml",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "config:lanes",
+   "layer": "data",
+   "label": "lanes",
+   "kind": "dict",
+   "keys": [
+    "ro"
+   ],
+   "file": "services/pod-engine/config/ro.yaml",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "config:market",
+   "layer": "data",
+   "label": "market",
+   "kind": "str",
+   "keys": [],
+   "file": "services/pod-engine/config/ro.yaml",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "config:pi",
+   "layer": "data",
+   "label": "pi",
+   "kind": "dict",
+   "keys": [
+    "p_hat",
+    "pi_source"
+   ],
+   "file": "services/pod-engine/config/ro.yaml",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "config:pod",
+   "layer": "data",
+   "label": "pod",
+   "kind": "dict",
+   "keys": [
+    "cap_tiers",
+    "catalogue_skus",
+    "countries",
+    "enabled",
+    "fee",
+    "max_cod_contract_minor",
+    "max_open_orders_per_identity",
+    "max_order_minor",
+    "max_units",
+    "sku_inflight_caps"
+   ],
+   "file": "services/pod-engine/config/ro.yaml",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "config:priors",
+   "layer": "data",
+   "label": "priors",
+   "kind": "dict",
+   "keys": [
+    "c_friction",
+    "c_link",
+    "c_msg",
+    "c_reschedule",
+    "delta_L",
+    "deposit",
+    "q_c",
+    "r_recover",
+    "r_recover_when_built",
+    "rho_confirm",
+    "rho_hide",
+    "rho_show",
+    "s_confirm",
+    "s_d",
+    "s_show",
+    "u_c",
+    "u_c_when_built",
+    "u_d",
+    "u_d_when_built"
+   ],
+   "file": "services/pod-engine/config/ro.yaml",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "config:verification",
+   "layer": "data",
+   "label": "verification",
+   "kind": "dict",
+   "keys": [
+    "ready",
+    "required"
+   ],
+   "file": "services/pod-engine/config/ro.yaml",
+   "status": "implemented",
+   "source": "disk"
+  },
+  {
+   "id": "ext:stripe",
+   "layer": "external",
+   "label": "Stripe sandbox",
+   "detail": "acct_1TnKrDFqCE8rJBc0 \u00b7 test mode \u00b7 PMC restricted to card+apple_pay",
+   "status": "live",
+   "source": "probe",
+   "evidence": "pod-007: GET /v1/account + per-currency PaymentIntent probes"
+  },
+  {
+   "id": "ext:woo",
+   "layer": "external",
+   "label": "shop.exsel.ai",
+   "detail": "WooCommerce 10.9.4 \u00b7 WP 7.0.2 \u00b7 GBP \u00b7 classic checkout \u00b7 stripe+bacs render",
+   "status": "live",
+   "source": "probe",
+   "evidence": "pod-007: wc/v3/system_status + live checkout DOM read"
+  },
+  {
+   "id": "ext:eushipments",
+   "layer": "external",
+   "label": "euShipments API",
+   "detail": "api1.inout.bg \u00b7 PULL not push \u00b7 needs EUSHIPMENTS_TOKEN",
+   "status": "blocked",
+   "source": "assertion",
+   "evidence": "no token issued; never called"
+  },
+  {
+   "id": "ext:cargus",
+   "layer": "external",
+   "label": "Cargus courier",
+   "detail": "courierId 832 \u00b7 card-at-door free \u00b7 COD cap 5000 RON",
+   "status": "blocked",
+   "source": "assertion",
+   "evidence": "rate card read from contract PDF; no live call"
+  }
+ ],
+ "flows": [
+  {
+   "n": 1,
+   "name": "Checkout \u2192 eligibility \u2192 band decision",
+   "status": "dark",
+   "note": "engine side wired; theme side inert until FF_POD_* are defined",
+   "path": [
+    "theme:ff-amz-pod.php",
+    "api:/pod/eligibility",
+    "engine:engine.py",
+    "engine:identity.py",
+    "engine:reliability.py",
+    "table:decisions"
+   ],
+   "missing": []
+  },
+  {
+   "n": 2,
+   "name": "POD order \u2192 signed event \u2192 exposure",
+   "status": "dark",
+   "note": "/events inserts directly; outcomes.py is a later projection",
+   "path": [
+    "theme:ff-amz-pod.php",
+    "api:/events",
+    "table:events"
+   ],
+   "missing": []
+  },
+  {
+   "n": 3,
+   "name": "WooCommerce Stripe plugin \u2192 card payment",
+   "status": "live",
+   "note": "the ONLY live payment path; the store's own plugin, not our rail",
+   "path": [
+    "ext:woo",
+    "ext:stripe"
+   ],
+   "missing": []
+  },
+  {
+   "n": 4,
+   "name": "Our prepaid rail \u2192 PaymentIntent",
+   "status": "unwired",
+   "note": "endpoint + adapter built and probed, but NO theme file calls it",
+   "path": [
+    "api:/prepaid/intent",
+    "engine:stripe_rail.py",
+    "ext:stripe"
+   ],
+   "missing": []
+  },
+  {
+   "n": 5,
+   "name": "Stripe webhook \u2192 conversion \u2192 control arm",
+   "status": "blocked",
+   "note": "needs STRIPE_WEBHOOK_SECRET and a registered webhook",
+   "path": [
+    "ext:stripe",
+    "api:/prepaid/stripe-webhook",
+    "engine:stripe_rail.py",
+    "table:prepaid_conversions"
+   ],
+   "missing": []
+  },
+  {
+   "n": 6,
+   "name": "Carrier poll \u2192 tracking \u2192 attribution",
+   "status": "blocked",
+   "note": "in-process sink -> CourierScorecard.record(); shipping.ingest() is NOT called on this path",
+   "path": [
+    "api:/carrier/poll",
+    "engine:poller.py",
+    "engine:eushipments.py",
+    "ext:eushipments",
+    "engine:courier_integrity.py",
+    "table:courier_outcomes"
+   ],
+   "missing": []
+  },
+  {
+   "n": 7,
+   "name": "Pushed carrier event \u2192 attribution",
+   "status": "wired",
+   "note": "ingests the transport fact FIRST, then attributes",
+   "path": [
+    "api:/carrier/events",
+    "engine:shipping.py",
+    "table:carrier_events",
+    "engine:courier_integrity.py",
+    "table:courier_outcomes"
+   ],
+   "missing": []
+  },
+  {
+   "n": 8,
+   "name": "COD payout \u2192 settlement \u2192 trust ladder",
+   "status": "blocked",
+   "note": "FIXED 2026-08-11: poller now stages the carrier's CLAIM; only the three-way close via /ops/reconcile writes settlements",
+   "path": [
+    "ext:eushipments",
+    "engine:poller.py",
+    "table:carrier_payout_claims",
+    "api:/ops/reconcile",
+    "engine:reconciliation.py",
+    "table:reconciliation_settlements"
+   ],
+   "missing": []
+  },
+  {
+   "n": 9,
+   "name": "Country policy \u2192 gateway visibility",
+   "status": "dark",
+   "path": [
+    "theme:ff-amz-country-policy.php",
+    "ext:woo"
+   ],
+   "missing": []
+  },
+  {
+   "n": 10,
+   "name": "Guardrail snapshot \u2192 kill switches",
+   "status": "wired",
+   "note": "dashboard.snapshot() reads tables directly; analysis.py NOT involved",
+   "path": [
+    "table:decisions",
+    "api:/ops/dashboard",
+    "engine:dashboard.py"
+   ],
+   "missing": []
+  },
+  {
+   "n": 11,
+   "name": "ITT readout (parked)",
+   "status": "unwired",
+   "note": "analysis.py is deliberately not imported by app.py \u2014 awaits a calendar-gated readout endpoint and contribution_minor",
+   "path": [
+    "engine:analysis.py"
+   ],
+   "missing": []
+  },
+  {
+   "n": 12,
+   "name": "Subsidy reservation \u2192 \u03bb budget",
+   "status": "wired",
+   "note": "endpoint constructs the ledger; experiments.py does not call it",
+   "path": [
+    "api:/ops/subsidy",
+    "engine:subsidy.py",
+    "table:subsidy_budget_ledger"
+   ],
+   "missing": []
+  },
+  {
+   "n": 13,
+   "name": "Assignment \u2192 holdout / exploration",
+   "status": "wired",
+   "path": [
+    "engine:engine.py",
+    "engine:experiments.py",
+    "table:decisions"
+   ],
+   "missing": []
+  },
+  {
+   "n": 14,
+   "name": "B2B pro-forma \u2192 bank credit \u2192 goods release",
+   "status": "wired",
+   "path": [
+    "api:/b2b/proforma",
+    "engine:banktransfer.py",
+    "table:b2b_proforma",
+    "table:b2b_bank_credit"
+   ],
+   "missing": []
+  },
+  {
+   "n": 15,
+   "name": "Anti-phishing: message token \u2192 public verify",
+   "status": "dark",
+   "path": [
+    "theme:ff-amz-verify.php"
+   ],
+   "missing": []
+  },
+  {
+   "n": 17,
+   "name": "Prepaid telemetry \u2192 control arm feed",
+   "status": "dark",
+   "note": "constants-only (shares FF_POD_*); needs NO Stripe credential -- distinct from the webhook path (flow 5)",
+   "path": [
+    "theme:ff-amz-prepaid.php",
+    "api:/prepaid/conversion",
+    "table:prepaid_conversions"
+   ],
+   "missing": []
+  },
+  {
+   "n": 16,
+   "name": "Checkout policy \u2192 rounding / surcharge / ranking",
+   "status": "dark",
+   "path": [
+    "theme:ff-amz-checkout-policy.php",
+    "ext:woo"
+   ],
+   "missing": []
+  }
+ ],
+ "tests": {
+  "collected": 412,
+  "collection_status": "ok",
+  "exit_code": 0
+ },
+ "counts": {
+  "nodes": 130,
+  "by_layer": {
+   "strategy": 30,
+   "theme": 14,
+   "engine": 40,
+   "data": 42,
+   "external": 4
+  },
+  "by_status": {
+   "blocked": 6,
+   "dark": 5,
+   "implemented": 81,
+   "live": 2,
+   "tooling": 3,
+   "unwired": 4,
+   "wired": 29
+  },
+  "flows_by_status": {
+   "blocked": 3,
+   "dark": 6,
+   "live": 1,
+   "unwired": 2,
+   "wired": 5
+  }
+ }
+}
