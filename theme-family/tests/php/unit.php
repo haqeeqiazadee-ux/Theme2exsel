@@ -96,7 +96,9 @@ file_put_contents( "$tmp/a.csv", "EAN,Title,Qty\n4006381333931,Pen,5\n123,Bad,1\
 $v = T2XB_Upload::validate( 'list.csv', filesize( "$tmp/a.csv" ), "$tmp/a.csv" );
 ok( $v['ok'] && 'csv' === $v['type'], 'valid csv accepted' );
 $parsed = T2XB_Upload::parse_csv( "$tmp/a.csv" );
-ok( 1 === count( $parsed['lines'] ) && '04006381333931' === $parsed['lines'][0]['gtin'] && 3 === $parsed['skipped'], 'csv parse keeps valid GTIN lines, skips invalid check digits' );
+ok( 4 === count( $parsed['lines'] ) && '04006381333931' === $parsed['lines'][0]['gtin'] && 3 === $parsed['invalid'] && 0 === $parsed['skipped'], 'csv parse keeps invalid rows as INVALID lines (none disappear)' );
+ok( 'invalid_gtin' === $parsed['lines'][1]['reason'] && 'no_identifier' === $parsed['lines'][2]['reason'], 'invalid row reasons' );
+ok( 'no_identifier_column' === T2XB_Upload::map_rows( array( array( 'Name' ), array( 'x' ) ) )['error'], 'file without identifier column is an error, not an empty success' );
 ok( ! T2XB_Upload::validate( 'shell.php.csv', 10, "$tmp/a.csv" )['ok'], 'double extension php rejected' );
 ok( ! T2XB_Upload::validate( 'x.svg', 10, "$tmp/a.csv" )['ok'], 'svg rejected' );
 ok( ! T2XB_Upload::validate( 'list.csv', 99999999, "$tmp/a.csv" )['ok'], 'size mismatch / oversize rejected' );
@@ -112,6 +114,13 @@ $z->addFromString( '[Content_Types].xml', '<Types/>' );
 $z->addFromString( 'xl/workbook.xml', '<workbook/>' );
 $z->close();
 ok( T2XB_Upload::validate( 'e.xlsx', filesize( "$tmp/e.xlsx" ), "$tmp/e.xlsx" )['ok'], 'real xlsx container accepted' );
+$z = new ZipArchive();
+$z->open( "$tmp/f.xlsx", ZipArchive::CREATE );
+$z->addFromString( 'xl/sharedStrings.xml', '<sst><si><t>EAN</t></si><si><t>Pen</t></si><si><r><t>Rich </t></r><r><t>title</t></r></si></sst>' );
+$z->addFromString( 'xl/worksheets/sheet1.xml', '<worksheet><sheetData><row r="1"><c r="A1" t="s"><v>0</v></c><c r="C1" t="inlineStr"><is><t>Title</t></is></c></row><row r="2"><c r="A2"><v>4006381333931</v></c><c r="C2" t="s"><v>1</v></c></row><row r="3"><c r="A3"><v>12</v></c><c r="C3" t="s"><v>2</v></c></row></sheetData></worksheet>' );
+$z->close();
+$x = T2XB_Upload::parse_xlsx( "$tmp/f.xlsx" );
+ok( 2 === count( $x['lines'] ) && 'Pen' === $x['lines'][0]['title'] && '04006381333931' === $x['lines'][0]['gtin'] && 'INVALID' === $x['lines'][1]['status'] && 'Rich title' === $x['lines'][1]['title'], 'xlsx rows read (shared, inline, rich text, sparse columns)' );
 ok( "'=1+1" === T2XB_Upload::safe_cell( '=1+1' ) && "'@x" === T2XB_Upload::safe_cell( '@x' ) && 'abc' === T2XB_Upload::safe_cell( 'abc' ), 'export cells formula-safe' );
 ok( '' === T2XB_Upload::gtin( '4006381333932' ) && '00012345678905' === T2XB_Upload::gtin( '012345678905' ), 'gtin check digit' );
 
@@ -129,6 +138,19 @@ ok( ! T2XB_Idempotency::check( $get, 's', 'short' )['valid'], 'bad idempotency k
 $hits = 0;
 for ( $i = 0; $i < 7; $i++ ) { $hits += T2XB_RateLimit::hit( $get, $set, 'ip', 5, 600, $now ) ? 1 : 0; }
 ok( 5 === $hits, 'rate limit 5 per window' );
+
+$claims = array();
+$ins = function ( $slot, $v ) use ( &$claims ) { if ( isset( $claims[ $slot ] ) ) { return false; } $claims[ $slot ] = $v; return true; };
+ok( T2XB_Idempotency::claim( $ins, 's1' ) && ! T2XB_Idempotency::claim( $ins, 's1' ), 'only the first claim of a slot wins' );
+
+// Purchase guard.
+$p4 = T2XB_Config::load( 'P4', $cfg );
+ok( T2XB_Commerce::allowed( $p4, 4353 ) && T2XB_Commerce::allowed( $p4, 4352 ) && ! T2XB_Commerce::allowed( $p4, 4351 ), 'P4 allowlist' );
+$p4['gates']['two_package_exception']['open'] = false;
+ok( ! T2XB_Commerce::allowed( $p4, 4353 ), 'P4 allowlist needs its gate' );
+ok( ! T2XB_Commerce::allowed( T2XB_Config::load( 'P9', $cfg ), 1 ) && ! T2XB_Commerce::allowed( T2XB_Config::load( 'P10', $cfg ), 1 ), 'P9 closed, P10 gated shut' );
+ok( T2XB_Commerce::allowed( T2XB_Config::load( 'P1', $cfg ), 1 ), 'P1 unchanged' );
+ok( ! T2XB_Commerce::allowed( array(), 1 ) && ! T2XB_Commerce::allowed( array( 'commerce' => array( 'mode' => 'gated' ) ), 1 ), 'missing commerce config or gated without gates fails closed' );
 
 // Entitlements.
 $g = array( 'P5' => array( 'unit.compound' => 0, 'unit.predictive' => $now - 1 ) );

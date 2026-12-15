@@ -283,17 +283,117 @@ final class T2XB_Upload {
 	/**
 	 * Parse a CSV price list into identifier lines (bounded).
 	 *
-	 * @return array lines[{line, gtin, asin, mpn, brand, title, qty}], skipped, truncated
+	 * @return array lines[{line, status?, reason?, gtin, asin, mpn, brand, title, qty}], skipped, invalid, truncated, error
 	 */
 	public static function parse_csv( $path ) {
 		$fh = fopen( $path, 'r' );
-		$out = array( 'lines' => array(), 'skipped' => 0, 'truncated' => false );
 		if ( ! $fh ) {
+			return self::map_rows( array(), 'unreadable' );
+		}
+		$rows = array();
+		while ( ( $row = fgetcsv( $fh, 0, ',', '"', '' ) ) !== false ) {
+			$rows[] = $row;
+			if ( count( $rows ) > self::MAX_LINES + 1 ) {
+				break;
+			}
+		}
+		fclose( $fh );
+		return self::map_rows( $rows );
+	}
+
+	/**
+	 * Parse the first worksheet of an XLSX workbook (shared strings, inline strings and numbers).
+	 * Entity loading stays off (PHP 8 default); the worksheet's uncompressed size is bounded.
+	 */
+	public static function parse_xlsx( $path ) {
+		if ( ! class_exists( 'ZipArchive' ) ) {
+			return self::map_rows( array(), 'unreadable' );
+		}
+		$zip = new ZipArchive();
+		if ( true !== $zip->open( $path ) ) {
+			return self::map_rows( array(), 'unreadable' );
+		}
+		$sheet = 'xl/worksheets/sheet1.xml';
+		$wb    = $zip->getFromName( 'xl/workbook.xml' );
+		$rels  = $zip->getFromName( 'xl/_rels/workbook.xml.rels' );
+		if ( $wb && $rels && preg_match( '/<(?:\w+:)?sheet\b[^>]*\br:id="([^"]+)"/', $wb, $m ) && preg_match( '/<Relationship\b[^>]*Id="' . preg_quote( $m[1], '/' ) . '"[^>]*Target="([^"]+)"/', $rels, $t ) ) {
+			$target = ltrim( $t[1], '/' );
+			$sheet  = 0 === strpos( $target, 'xl/' ) ? $target : 'xl/' . $target;
+		}
+		$stat = $zip->statName( $sheet );
+		if ( ! $stat || $stat['size'] > 50 * 1048576 ) {
+			$zip->close();
+			return self::map_rows( array(), 'no_sheet' );
+		}
+		$shared = array();
+		$ss     = $zip->getFromName( 'xl/sharedStrings.xml' );
+		if ( $ss ) {
+			$x = simplexml_load_string( $ss, 'SimpleXMLElement', LIBXML_NONET );
+			if ( $x ) {
+				foreach ( $x->si as $si ) {
+					$text = '';
+					foreach ( $si->xpath( './/*[local-name()="t"]' ) as $tt ) {
+						$text .= (string) $tt;
+					}
+					$shared[] = $text;
+				}
+			}
+		}
+		$xml = $zip->getFromName( $sheet );
+		$zip->close();
+		$doc = $xml ? simplexml_load_string( $xml, 'SimpleXMLElement', LIBXML_NONET ) : false;
+		if ( ! $doc ) {
+			return self::map_rows( array(), 'no_sheet' );
+		}
+		$rows = array();
+		foreach ( $doc->sheetData->row as $r ) {
+			$row = array();
+			foreach ( $r->c as $c ) {
+				$ref = (string) $c['r'];
+				$col = 0;
+				foreach ( str_split( preg_replace( '/\d/', '', $ref ) ) as $ch ) {
+					$col = $col * 26 + ( ord( $ch ) - 64 );
+				}
+				$type = (string) $c['t'];
+				if ( 's' === $type ) {
+					$val = $shared[ (int) $c->v ] ?? '';
+				} elseif ( 'inlineStr' === $type ) {
+					$val = (string) $c->is->t;
+				} else {
+					$val = (string) $c->v;
+				}
+				$row[ max( 0, $col - 1 ) ] = $val;
+			}
+			if ( $row ) {
+				$max   = max( array_keys( $row ) );
+				$dense = array();
+				for ( $i = 0; $i <= $max; $i++ ) {
+					$dense[] = $row[ $i ] ?? '';
+				}
+				$rows[] = $dense;
+			}
+			if ( count( $rows ) > self::MAX_LINES + 1 ) {
+				break;
+			}
+		}
+		return self::map_rows( $rows );
+	}
+
+	/**
+	 * Header row -> identifier lines. A row without a valid identifier is kept as an INVALID line
+	 * with its reason (never silently dropped); blank rows are counted as skipped.
+	 */
+	public static function map_rows( $rows, $error = '' ) {
+		$out = array( 'lines' => array(), 'skipped' => 0, 'invalid' => 0, 'truncated' => false, 'error' => $error );
+		if ( ! $rows ) {
+			if ( '' === $error ) {
+				$out['error'] = 'empty';
+			}
 			return $out;
 		}
-		$header = fgetcsv( $fh, 0, ',', '"', '' );
-		$map = array();
-		$alias = array( 'gtin' => array( 'gtin', 'ean', 'upc', 'barcode', 'gtin14' ), 'asin' => array( 'asin' ), 'mpn' => array( 'mpn', 'part number', 'manufacturer part number' ), 'brand' => array( 'brand', 'manufacturer' ), 'title' => array( 'title', 'name', 'description', 'product' ), 'qty' => array( 'qty', 'quantity' ) );
+		$header = array_shift( $rows );
+		$map    = array();
+		$alias  = array( 'gtin' => array( 'gtin', 'ean', 'upc', 'barcode', 'gtin14' ), 'asin' => array( 'asin' ), 'mpn' => array( 'mpn', 'part number', 'manufacturer part number' ), 'brand' => array( 'brand', 'manufacturer' ), 'title' => array( 'title', 'name', 'description', 'product' ), 'qty' => array( 'qty', 'quantity' ) );
 		foreach ( (array) $header as $i => $h ) {
 			$h = strtolower( trim( (string) preg_replace( '/^\xEF\xBB\xBF/', '', (string) $h ) ) );
 			foreach ( $alias as $field => $names ) {
@@ -302,35 +402,48 @@ final class T2XB_Upload {
 				}
 			}
 		}
+		if ( ! isset( $map['gtin'] ) && ! isset( $map['asin'] ) && ! isset( $map['mpn'] ) ) {
+			$out['error'] = 'no_identifier_column';
+			return $out;
+		}
 		$n = 1;
-		while ( ( $row = fgetcsv( $fh, 0, ',', '"', '' ) ) !== false ) {
+		foreach ( $rows as $row ) {
 			++$n;
 			if ( count( $out['lines'] ) >= self::MAX_LINES ) {
 				$out['truncated'] = true;
 				break;
 			}
-			$line = array( 'line' => $n );
-			foreach ( $map as $field => $i ) {
-				$line[ $field ] = isset( $row[ $i ] ) ? trim( (string) $row[ $i ] ) : '';
-			}
-			$line['gtin'] = isset( $line['gtin'] ) ? self::gtin( $line['gtin'] ) : '';
-			if ( isset( $line['asin'] ) && 1 !== preg_match( '/^[A-Z0-9]{10}$/', strtoupper( $line['asin'] ) ) ) {
-				$line['asin'] = '';
-			}
-			if ( '' === $line['gtin'] && empty( $line['asin'] ) && empty( $line['mpn'] ) ) {
+			if ( '' === trim( implode( '', array_map( 'strval', (array) $row ) ) ) ) {
 				++$out['skipped'];
 				continue;
 			}
+			$line = array( 'line' => $n );
+			foreach ( $map as $field => $i ) {
+				$line[ $field ] = isset( $row[ $i ] ) ? mb_substr( trim( (string) $row[ $i ] ), 0, 200 ) : '';
+			}
+			$raw_gtin = $line['gtin'] ?? '';
+			$raw_asin = strtoupper( $line['asin'] ?? '' );
+			$line['gtin'] = '' !== $raw_gtin ? self::gtin( $raw_gtin ) : '';
+			$line['asin'] = 1 === preg_match( '/^[A-Z0-9]{10}$/', $raw_asin ) ? $raw_asin : '';
+			if ( '' === $line['gtin'] && '' === $line['asin'] && empty( $line['mpn'] ) ) {
+				$line['status'] = 'INVALID';
+				$line['reason'] = '' !== $raw_gtin ? 'invalid_gtin' : ( '' !== $raw_asin ? 'invalid_asin' : 'no_identifier' );
+				$line['raw']    = mb_substr( '' !== $raw_gtin ? $raw_gtin : $raw_asin, 0, 40 );
+				++$out['invalid'];
+			}
 			$out['lines'][] = $line;
 		}
-		fclose( $fh );
 		return $out;
 	}
 
-	/** Normalise a GTIN-8/12/13/14 with a valid check digit, else ''. */
+	/**
+	 * Normalise a GTIN-8/12/13/14 with a valid check digit, else ''. 9-11 digits are accepted
+	 * only as a GTIN whose leading zeros a spreadsheet dropped (numeric cell), and only when the
+	 * check digit still validates after zero-padding.
+	 */
 	public static function gtin( $raw ) {
 		$d = preg_replace( '/\D/', '', (string) $raw );
-		if ( ! in_array( strlen( $d ), array( 8, 12, 13, 14 ), true ) ) {
+		if ( strlen( $d ) < 8 || strlen( $d ) > 14 ) {
 			return '';
 		}
 		$d   = str_pad( $d, 14, '0', STR_PAD_LEFT );
@@ -364,6 +477,47 @@ final class T2XB_Idempotency {
 		$slot = 't2xb_idem_' . hash( 'sha256', $scope . '|' . $key );
 		$prev = call_user_func( $get, $slot );
 		return array( 'valid' => true, 'replay' => false === $prev ? null : $prev, 'slot' => $slot );
+	}
+
+	/**
+	 * Atomically claim a slot (an insert that fails if the slot exists). Exactly one of N
+	 * concurrent requests with the same key wins; the others replay or get "in progress".
+	 *
+	 * @param callable $insert fn(string $slot, string $value): bool, atomic insert-if-absent.
+	 * @return bool
+	 */
+	public static function claim( $insert, $slot ) {
+		return true === (bool) call_user_func( $insert, $slot, 'pending' );
+	}
+}
+
+/** Server-side purchase guard: closed gates make products unpurchasable, whatever the UI shows. */
+final class T2XB_Commerce {
+	/**
+	 * May this product be bought on this site?
+	 *
+	 * Modes (profile commerce.mode): unchanged (the site's existing checkout rules apply, P1),
+	 * closed (nothing is purchasable), gated (purchasable only while every listed gate is open),
+	 * allowlist (only the listed product ids, while every listed gate is open).
+	 */
+	public static function allowed( $profile, $product_id ) {
+		$c    = is_array( $profile['commerce'] ?? null ) ? $profile['commerce'] : array( 'mode' => 'closed' );
+		$mode = (string) ( $c['mode'] ?? 'closed' );
+		if ( 'unchanged' === $mode ) {
+			return true;
+		}
+		if ( 'closed' === $mode ) {
+			return false;
+		}
+		foreach ( (array) ( $c['gates'] ?? array() ) as $g ) {
+			if ( ! T2XB_Config::gate_open( $profile, (string) $g ) ) {
+				return false;
+			}
+		}
+		if ( 'allowlist' === $mode ) {
+			return in_array( (int) $product_id, array_map( 'intval', (array) ( $c['product_ids'] ?? array() ) ), true );
+		}
+		return 'gated' === $mode && ! empty( $c['gates'] );
 	}
 }
 

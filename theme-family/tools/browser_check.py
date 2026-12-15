@@ -23,7 +23,7 @@ REPO = ROOT.parent
 OUT = ROOT / "docs" / "screenshots"
 SITES = ["P1", "P10", "P4", "P5", "P6", "P7", "P8", "P9"]
 VIEWPORTS = [(360, 800), (768, 1024), (1366, 900)]
-KEY_PAGE = {"P1": "request-a-quote", "P10": "delivery-and-tax", "P4": "reports", "P5": "workspace", "P6": "trends", "P7": "work-with-us", "P8": "profit-sheet", "P9": "opportunities"}
+KEY_PAGE = {"P1": None, "P10": "delivery-and-tax", "P4": "reports", "P5": "workspace", "P6": "trends", "P7": "work-with-us", "P8": "profit-sheet", "P9": "opportunities"}
 
 
 BASE_URL = ""
@@ -107,8 +107,11 @@ def main():
             pr = profile(sid)
             pages = [pg["slug"] for pg in pr["pages"]]
             common = {"slug": pr["slug"], "site_id": sid, "bridge": True, "pages": pages}
+            if pr["home"]["template"] == "parent_direct":
+                common["child_dir"] = str(base)
             check_page(browser, render(dict(common, front=True), base), sid + "-home", VIEWPORTS, tmp, results)
-            check_page(browser, render(dict(common, post_name=KEY_PAGE[sid]), base), sid + "-" + KEY_PAGE[sid], [(360, 800)], tmp, results)
+            if KEY_PAGE[sid]:
+                check_page(browser, render(dict(common, post_name=KEY_PAGE[sid]), base), sid + "-" + KEY_PAGE[sid], [(360, 800)], tmp, results)
         pr = profile("P6")
         check_page(browser, render({"slug": pr["slug"], "site_id": "P6", "bridge": True, "post_name": "trends", "pages": [x["slug"] for x in pr["pages"]], "lang": "ur", "mode": "preview"}, base), "P6-trends-ur-preview", [(360, 800)], tmp, results)
         # P1 against the unchanged reference: same body through a non-family child vs the P1 child.
@@ -118,7 +121,7 @@ def main():
         (plain / "functions.php").write_text("<?php\n")
         ref_html = render({"slug": "plain", "child_dir": str(plain), "parent_dir": str(ref), "front": True}, ref)
         p1 = profile("P1")
-        p1_html = render({"slug": p1["slug"], "site_id": "P1", "bridge": True, "front": True}, base)
+        p1_html = render({"slug": p1["slug"], "site_id": "P1", "bridge": True, "front": True, "child_dir": str(base)}, base)
         compare = {}
         for w, h in [(360, 800), (1366, 900)]:
             imgs = []

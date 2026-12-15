@@ -1,6 +1,6 @@
 # Implementation report: theme2exsel family (eight variations)
 
-**Status: PARTIAL_WITH_BLOCKERS.** All eight variations are implemented and tested locally and ready for independent Codex QA. They are not production-ready: there is no WordPress runtime pass, every backend contract is unverified, and the briefs' business gates stay closed.
+**Status: PARTIAL_WITH_BLOCKERS.** Revised after Codex QA rejected c14fc14: see QA-RESPONSE-c14fc14.md for the six findings and their fixes. P1 now runs the parent directly (no child); purchase gates are enforced server-side. All eight variations are implemented and tested locally and ready for independent Codex QA. They are not production-ready: there is no WordPress runtime pass, every backend contract is unverified, and the briefs' business gates stay closed.
 
 ## Plan and what was done
 

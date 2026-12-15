@@ -380,5 +380,15 @@
   },
   "privacy": {
     "public_identifier_fields": []
+  },
+  "commerce": {
+    "mode": "allowlist",
+    "product_ids": [
+      4352,
+      4353
+    ],
+    "gates": [
+      "two_package_exception"
+    ]
   }
 }

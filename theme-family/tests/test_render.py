@@ -49,7 +49,8 @@ class Structure(unittest.TestCase):
                         self.assertNotIn(m, html, "private marker %s" % m)
                     for t in TRACKERS:
                         self.assertNotIn(t, html)
-                    self.assertNotIn("hreflang=\"nl", html)
+                    if p["home"]["template"] == "family":
+                        self.assertNotIn("hreflang=\"nl", html)
                     for other, terms in BRAND_TERMS.items():
                         if other == sid or other in ALLOWED_FOREIGN.get(sid, set()):
                             continue
@@ -125,14 +126,31 @@ class Sites(unittest.TestCase):
         html = render("P1")
         self.assertIn('<main id="main" class="home">', html)
         self.assertIn("hd__nav", html)
+        self.assertNotIn("t2x-family", html)
+        self.assertNotIn("t2x-family-data", html)
 
-    def test_p1(self):
-        self.assertIn("EU deliveries and EUR prices are not open yet.", render("P1", "eu-trade"))
-        q = render("P1", "request-a-quote")
-        self.assertIn('data-fam-form="quote"', q)
-        self.assertRegex(q, r"<fieldset>", "P1 quote form enabled with the bridge (local intake)")
-        self.assertIn('name="consent"', q)
-        self.assertIn("No zero or estimated price is shown.", render("P1", "prices-and-delivery"))
+    def test_p1_existing_enquiry_workflow_guard(self):
+        """envision-enquiries.php and envision-enquiry-record.php only run when
+        get_stylesheet() === 'theme2exsel' (Codex QA finding on c14fc14)."""
+        s = probe("P1", "stylesheet")
+        self.assertEqual(s["stylesheet"], "theme2exsel")
+        self.assertFalse(s["family"])
+        self.assertEqual(probe("P1", "mods")["deliver"], "United Kingdom", "P1 Customizer values are not overridden")
+        self.assertFalse((__import__("helpers").ROOT / "variants" / "theme2exsel-envision-connect").exists())
+
+    def test_p4_existing_reports_listed(self):
+        orders = [
+            {"id": 501, "customer": 7, "paid": True, "status": "completed", "items": [4353], "meta": {"_ys_reports": {"passports": {"title": "Existing passport report", "html": "<p>x</p>", "file": "a" * 32 + ".xlsx"}}}},
+            {"id": 502, "customer": 7, "paid": True, "status": "completed", "items": [4100], "meta": {"_ys_reports": {"audit": {"title": "Older package report", "html": "", "file": "b" * 32 + ".xlsx"}}}},
+            {"id": 503, "customer": 7, "paid": False, "status": "pending", "items": [4353], "meta": {"_ys_reports": {"x": {"title": "Unpaid order report", "html": "", "file": "c" * 32 + ".xlsx"}}}},
+            {"id": 504, "customer": 8, "paid": True, "status": "completed", "items": [4353], "meta": {"_ys_reports": {"y": {"title": "Another customer's report", "html": "", "file": "d" * 32 + ".xlsx"}}}},
+        ]
+        h = render("P4", "your-reports", user=7, ys_orders=orders)
+        self.assertIn("Existing passport report", h)
+        self.assertIn("Older package report", h)
+        self.assertIn("admin-post.php?action=ys_report_download&amp;order=501&amp;report=passports&amp;_wpnonce=", h)
+        self.assertNotIn("Unpaid order report", h)
+        self.assertNotIn("Another customer", h)
 
     def test_p10(self):
         h = render("P10", None, products=PRODUCTS)
@@ -222,7 +240,10 @@ class Sites(unittest.TestCase):
         self.assertIn("Not checked: matching service not connected", h)
         self.assertIn("Not calculated", h)
         self.assertNotIn("3.10", h, "no margin without an accepted fee model")
-        self.assertIn("3 lines read, 1 skipped", h)
+        self.assertIn("3 rows read: 0 could not be read (listed below), 1 blank rows skipped.", h)
+        bad = render("P8", "profit-sheet", user=9, results={"lines": [{"line": 5, "status": "INVALID", "reason": "invalid_gtin", "raw": "999"}], "skipped": 0, "invalid": 1})
+        self.assertIn("Not read: GTIN/EAN/UPC check digit is wrong", bad)
+        self.assertIn("<dd>999</dd>", bad)
 
     def test_p9(self):
         h = render("P9")

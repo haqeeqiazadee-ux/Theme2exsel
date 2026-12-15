@@ -21,7 +21,8 @@
     "forms",
     "modules",
     "gates",
-    "privacy"
+    "privacy",
+    "commerce"
   ],
   "properties": {
     "schema_version": {
@@ -204,6 +205,10 @@
           },
           "route": {
             "type": "string"
+          },
+          "url_path": {
+            "type": "string",
+            "pattern": "^/[a-z0-9/-]*$"
           }
         }
       }
@@ -216,7 +221,7 @@
       "properties": {
         "template": {
           "enum": [
-            "parent",
+            "parent_direct",
             "family"
           ]
         },
@@ -227,7 +232,7 @@
     },
     "pages": {
       "type": "array",
-      "minItems": 3,
+      "minItems": 0,
       "items": {
         "type": "object",
         "required": [
@@ -331,6 +336,31 @@
               "brand"
             ]
           }
+        }
+      }
+    },
+    "commerce": {
+      "type": "object",
+      "required": [
+        "mode"
+      ],
+      "properties": {
+        "mode": {
+          "enum": [
+            "unchanged",
+            "closed",
+            "gated",
+            "allowlist"
+          ]
+        },
+        "gates": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "product_ids": {
+          "type": "array"
         }
       }
     }

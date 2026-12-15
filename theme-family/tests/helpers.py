@@ -22,6 +22,7 @@ def render(sid, page=None, **kw):
     """HTML of the home page (page None) or a profile page, with stderr asserted empty."""
     p = profile(sid)
     opts = {"slug": p["slug"], "site_id": sid, "bridge": True, "pages": [pg["slug"] for pg in p["pages"]]}
+    opts.update(direct(p))
     if page is None:
         opts["front"] = True
     else:
@@ -33,9 +34,15 @@ def render(sid, page=None, **kw):
     return res.stdout
 
 
+def direct(p):
+    """A parent_direct site (P1) runs the parent itself as the active stylesheet."""
+    return {"child_dir": str(ROOT / "base" / "theme2exsel")} if p["home"]["template"] == "parent_direct" else {}
+
+
 def probe(sid, what, **kw):
     p = profile(sid)
     opts = {"slug": p["slug"], "site_id": sid, "bridge": True, "probe": what}
+    opts.update(direct(p))
     opts.update(kw)
     res = _run("render.php", opts)
     if res.returncode != 0 or res.stderr.strip():
@@ -46,6 +53,7 @@ def probe(sid, what, **kw):
 def rest(sid, **kw):
     p = profile(sid)
     opts = {"slug": p["slug"], "site_id": sid, "bridge": True}
+    opts.update(direct(p))
     opts.update(kw)
     res = _run("rest.php", opts)
     if res.returncode != 0 or res.stderr.strip():

@@ -252,5 +252,14 @@
       "mpn",
       "brand"
     ]
+  },
+  "commerce": {
+    "mode": "gated",
+    "gates": [
+      "checkout",
+      "card_payments",
+      "us_pricing",
+      "us_tax_matrix"
+    ]
   }
 }

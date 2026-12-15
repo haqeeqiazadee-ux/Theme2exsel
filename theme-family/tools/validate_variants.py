@@ -32,7 +32,7 @@ ALLOWED_FOREIGN = {"P7": {"P5"}}  # founder positioning rule: "Exsel.ai iPaaS is
 ENTITY_ALLOWED = {"Ejobber LLC": {"P9", "P10"}, "Envision Connect B.V.": {"P1"}}
 
 MUST_CLOSE = {
-    "P1": ["prices_public", "eu_routes", "card_payments", "assistant_handoff", "marketing", "trackers"],
+    "P1": ["eu_routes", "card_payments", "assistant_handoff", "marketing", "trackers"],
     "P10": ["checkout", "card_payments", "us_pricing", "us_tax_matrix", "returns_policy", "ambition_features", "marketing", "trackers"],
     "P4": ["other_packages", "class_c", "crm", "marketing", "trackers", "naming_other_businesses"],
     "P5": ["tenant_signup", "billing", "merchant_mutation", "oauth_attach", "own_store_writes", "marketing", "trackers"],
@@ -42,7 +42,8 @@ MUST_CLOSE = {
     "P9": ["trading_open", "payments", "prices_public", "resale_margin", "other_languages", "marketing", "trackers"],
 }
 PERMANENT = {"P4": ["class_c", "naming_other_businesses"], "P5": ["merchant_mutation", "oauth_attach", "own_store_writes"], "P7": ["prime_links"], "P9": ["payments"]}
-MAY_OPEN = {"P1": ["quote_intake"], "P4": ["two_package_exception", "intake_upload"], "P6": ["urdu_interface"], "P8": ["profit_sheet_upload"], "P9": ["quote_intake"]}
+COMMERCE = {"P1": "unchanged", "P10": "gated", "P4": "allowlist", "P5": "closed", "P6": "closed", "P7": "closed", "P8": "closed", "P9": "closed"}
+MAY_OPEN = {"P1": [], "P4": ["two_package_exception", "intake_upload"], "P6": ["urdu_interface"], "P8": ["profit_sheet_upload"], "P9": ["quote_intake"]}
 CURRENCY = {"P1": "GBP", "P10": "USD", "P4": "GBP", "P5": "USD", "P6": "PKR", "P7": None, "P8": "USD", "P9": "USD"}
 LANGS = {"P6": ["en", "ur"]}
 STATUSES = {"IMPLEMENTED_LOCAL", "ADAPTER_READY", "BLOCKED_EXTERNAL", "NOT_APPLICABLE"}
@@ -102,6 +103,18 @@ def validate_site(sid, profiles, schema, views_src, coverage, errors):
         e.append("id mismatch")
     if not (REPO / p["brief"]).is_file():
         e.append("brief not found: " + p["brief"])
+    direct = p["home"]["template"] == "parent_direct"
+    if direct and (p["pages"] or p["forms"]):
+        e.append("parent_direct site must not add pages or forms (existing workflows own them)")
+    if not direct and len(p["pages"]) < 3:
+        e.append("family site needs at least 3 pages")
+    expect = COMMERCE[sid]
+    if p["commerce"]["mode"] != expect:
+        e.append("commerce mode %r, expected %r" % (p["commerce"]["mode"], expect))
+    if sid == "P4" and sorted(p["commerce"].get("product_ids", [])) != [4352, 4353]:
+        e.append("P4 commerce allowlist must be exactly 4352, 4353")
+    if sid == "P10" and not {"checkout", "card_payments"} <= set(p["commerce"].get("gates", [])):
+        e.append("P10 purchases must require checkout and card_payments gates")
     slugs = {pg["slug"] for pg in p["pages"]}
     for r in p["required_pages"]:
         if r not in slugs:
@@ -109,7 +122,7 @@ def validate_site(sid, profiles, schema, views_src, coverage, errors):
     for n in p["nav"]:
         if "page" in n and n["page"] not in slugs:
             e.append("nav target not a page: " + n["page"])
-        if "page" not in n and "route" not in n:
+        if "page" not in n and "route" not in n and "url_path" not in n:
             e.append("nav item without target: " + n["label"])
     sections = list(p.get("home", {}).get("sections", []))
     for pg in p["pages"]:

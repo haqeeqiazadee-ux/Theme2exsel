@@ -36,7 +36,14 @@ function t2xb_profile() {
  */
 function t2xb_site_ok() {
 	$p = t2xb_profile();
-	if ( ! $p || ! function_exists( 'theme2exsel_family_profile' ) ) {
+	if ( ! $p ) {
+		return false;
+	}
+	if ( 'parent_direct' === ( $p['home']['template'] ?? '' ) ) {
+		// P1 runs the parent itself; the family layer stays inactive there.
+		return 'theme2exsel' === get_stylesheet();
+	}
+	if ( ! function_exists( 'theme2exsel_family_profile' ) ) {
 		return false;
 	}
 	$theme = theme2exsel_family_profile();
@@ -149,16 +156,39 @@ function t2xb_user_orders( $uid ) {
 		foreach ( $order->get_items() as $item ) {
 			$ids[] = (int) $item->get_product_id();
 		}
-		if ( array_intersect( $ids, array( 4352, 4353 ) ) ) {
+		$is_package = false;
+		foreach ( $ids as $pid ) {
+			$is_package = $is_package || in_array( $pid, array( 4352, 4353 ), true ) || '' !== (string) get_post_meta( $pid, '_ys_key', true );
+		}
+		if ( $is_package ) {
 			$out[] = array( 'number' => $order->get_id(), 'date' => $order->get_date_created() ? $order->get_date_created()->date( 'Y-m-d' ) : '', 'state_label' => wc_get_order_status_name( $order->get_status() ) );
 		}
 	}
 	return $out;
 }
 
-/** Reports attached to the user's orders (private files registered by the report worker). */
+/**
+ * Reports for the user: first the existing YouSell order reports (_ys_reports on the order,
+ * authorised by the live mu-plugin's ys_report_allowed() and downloaded through its own
+ * nonce-protected admin-post route, unchanged), then files registered for this bridge.
+ */
 function t2xb_user_reports( $uid ) {
 	$out = array();
+	if ( function_exists( 'wc_get_orders' ) && function_exists( 'ys_report_allowed' ) && function_exists( 'ys_order_reports' ) ) {
+		foreach ( wc_get_orders( array( 'customer_id' => (int) $uid, 'limit' => 50 ) ) as $order ) {
+			if ( ! ys_report_allowed( $order, (int) $uid ) ) {
+				continue;
+			}
+			foreach ( ys_order_reports( $order ) as $key => $report ) {
+				$out[] = array(
+					'id'    => (int) $order->get_id() * 1000 + count( $out ),
+					'title' => (string) $report['title'],
+					'date'  => $order->get_date_paid() ? $order->get_date_paid()->date( 'Y-m-d' ) : '',
+					'url'   => wp_nonce_url( admin_url( 'admin-post.php?action=ys_report_download&order=' . $order->get_id() . '&report=' . rawurlencode( (string) $key ) ), 'ys_report_' . $order->get_id() . '_' . $key ),
+				);
+			}
+		}
+	}
 	foreach ( get_posts( array( 'post_type' => 't2xb_file', 'post_status' => 'private', 'author' => (int) $uid, 'numberposts' => 20, 'meta_key' => '_t2xb_site', 'meta_value' => t2xb_site_id() ) ) as $p ) { // phpcs:ignore WordPress.DB.SlowDBQuery
 		$out[] = array( 'id' => $p->ID, 'title' => get_the_title( $p ), 'date' => get_the_date( 'Y-m-d', $p ), 'url' => t2xb_download_url( $p->ID ) );
 	}
@@ -173,12 +203,12 @@ function t2xb_user_results( $uid ) {
 
 /** Signed export link for the latest results. */
 function t2xb_export_url( $uid ) {
-	return t2xb_user_results( $uid ) ? add_query_arg( 'token', T2XB_Tokens::sign( array( 'site' => t2xb_site_id(), 'user' => (int) $uid, 'obj' => 'export' ), t2xb_secret(), 900, time() ), rest_url( 't2xb/v1/download' ) ) : '';
+	return t2xb_user_results( $uid ) ? add_query_arg( 't2xb_download', T2XB_Tokens::sign( array( 'site' => t2xb_site_id(), 'user' => (int) $uid, 'obj' => 'export' ), t2xb_secret(), 900, time() ), home_url( '/' ) ) : '';
 }
 
 /** Signed, user-bound, 15-minute download link. */
 function t2xb_download_url( $file_id ) {
-	return add_query_arg( 'token', T2XB_Tokens::sign( array( 'site' => t2xb_site_id(), 'user' => get_current_user_id(), 'obj' => (int) $file_id ), t2xb_secret(), 900, time() ), rest_url( 't2xb/v1/download' ) );
+	return add_query_arg( 't2xb_download', T2XB_Tokens::sign( array( 'site' => t2xb_site_id(), 'user' => get_current_user_id(), 'obj' => (int) $file_id ), t2xb_secret(), 900, time() ), home_url( '/' ) );
 }
 
 /** A WooCommerce product's URL and purchasability. */
@@ -244,8 +274,33 @@ add_action(
 	'rest_api_init',
 	static function () {
 		register_rest_route( 't2xb/v1', '/submit/(?P<form>[a-z_]{3,20})', array( 'methods' => 'POST', 'callback' => 't2xb_rest_submit', 'permission_callback' => '__return_true' ) );
-		register_rest_route( 't2xb/v1', '/download', array( 'methods' => 'GET', 'callback' => 't2xb_rest_download', 'permission_callback' => 'is_user_logged_in' ) );
 	}
+);
+
+/*
+ * Downloads are plain front-end links (?t2xb_download=<token>), authenticated by the normal
+ * WordPress login cookie. A REST route cannot serve them: without an X-WP-Nonce header the REST
+ * API treats a cookie as logged out, which is the HTTP 401 Codex QA found on c14fc14.
+ */
+add_action(
+	'template_redirect',
+	static function () {
+		if ( ! isset( $_GET['t2xb_download'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- the signed token is the authorisation.
+			return;
+		}
+		$res = t2xb_download_serve( sanitize_text_field( wp_unslash( $_GET['t2xb_download'] ) ), get_current_user_id() ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+		status_header( $res['status'] );
+		nocache_headers();
+		if ( 200 !== $res['status'] ) {
+			wp_die( esc_html( $res['message'] ), '', array( 'response' => (int) $res['status'] ) );
+		}
+		header( 'Content-Type: ' . $res['type'] );
+		header( 'X-Content-Type-Options: nosniff' );
+		header( 'Content-Disposition: attachment; filename="' . $res['filename'] . '"' );
+		echo $res['body']; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- file download.
+		exit;
+	},
+	1
 );
 
 /** A generic public error (details stay in the server log). */
@@ -277,12 +332,12 @@ function t2xb_rest_submit( WP_REST_Request $req ) {
 		return t2xb_error( 'nonce', 403 );
 	}
 	$uid  = get_current_user_id();
-	$idem = T2XB_Idempotency::check( 'get_transient', t2xb_site_id() . '|' . $form . '|' . $uid, strtolower( (string) $req->get_header( 'idempotency_key' ) ) );
+	$idem = T2XB_Idempotency::check( 't2xb_slot_value', t2xb_site_id() . '|' . $form . '|' . $uid, strtolower( (string) $req->get_header( 'idempotency_key' ) ) );
 	if ( ! $idem['valid'] ) {
 		return t2xb_error( 'idempotency', 400 );
 	}
 	if ( null !== $idem['replay'] ) {
-		return new WP_REST_Response( array( 'reference' => $idem['replay'], 'replayed' => true ), 200 );
+		return t2xb_replay( $idem['replay'] );
 	}
 	$ip = isset( $_SERVER['REMOTE_ADDR'] ) ? sanitize_text_field( wp_unslash( $_SERVER['REMOTE_ADDR'] ) ) : '';
 	if ( ! T2XB_RateLimit::hit( 'get_transient', 'set_transient', t2xb_site_id() . '|' . hash( 'sha256', $ip . wp_salt() ), 5, 600, time() ) ) {
@@ -327,48 +382,74 @@ function t2xb_rest_submit( WP_REST_Request $req ) {
 	if ( $errors ) {
 		return new WP_REST_Response( array( 'code' => 'invalid', 'fields' => array_values( array_unique( $errors ) ), 'message' => __( 'Please check the highlighted fields.', 'theme2exsel-platform-bridge' ) ), 422 );
 	}
-	$file_meta = null;
+	// Upload: validate and parse before anything is stored or claimed.
+	$file = null;
+	$parsed = null;
 	if ( in_array( 'file', (array) $def['fields'], true ) ) {
 		if ( ! $uid ) {
 			return t2xb_error( 'auth', 401, __( 'Sign in to upload a file.', 'theme2exsel-platform-bridge' ) );
 		}
 		$files = $req->get_file_params();
 		$f     = $files['file'] ?? null;
-		if ( ! is_array( $f ) || UPLOAD_ERR_OK !== (int) ( $f['error'] ?? 1 ) || ! is_uploaded_file( (string) $f['tmp_name'] ) ) {
+		if ( ! is_array( $f ) || UPLOAD_ERR_OK !== (int) ( $f['error'] ?? 1 ) || ! t2xb_is_upload( (string) $f['tmp_name'] ) ) {
 			return t2xb_error( 'upload', 422, __( 'Choose a CSV or XLSX file up to 5 MB.', 'theme2exsel-platform-bridge' ) );
 		}
 		$check = T2XB_Upload::validate( (string) $f['name'], (int) $f['size'], (string) $f['tmp_name'] );
 		if ( ! $check['ok'] ) {
 			return t2xb_error( 'upload', 422, __( 'Choose a CSV or XLSX file up to 5 MB.', 'theme2exsel-platform-bridge' ) );
 		}
-		$dest = t2xb_private_dir() . '/' . bin2hex( random_bytes( 16 ) ) . '.' . $check['type'];
-		if ( ! move_uploaded_file( (string) $f['tmp_name'], $dest ) ) {
+		if ( 'profit_sheet' === $form ) {
+			$parsed = 'xlsx' === $check['type'] ? T2XB_Upload::parse_xlsx( (string) $f['tmp_name'] ) : T2XB_Upload::parse_csv( (string) $f['tmp_name'] );
+			if ( '' !== $parsed['error'] || ! $parsed['lines'] ) {
+				$why = 'no_identifier_column' === $parsed['error'] ? __( 'No GTIN/EAN/UPC, ASIN or MPN column was found in the first row.', 'theme2exsel-platform-bridge' ) : __( 'No rows could be read from this file.', 'theme2exsel-platform-bridge' );
+				return new WP_REST_Response( array( 'code' => 'unreadable', 'message' => $why ), 422 );
+			}
+		}
+		$file = array( 'tmp' => (string) $f['tmp_name'], 'type' => $check['type'], 'name' => sanitize_file_name( (string) $f['name'] ) );
+	}
+	// Exactly one concurrent request with this key gets past this line.
+	if ( ! T2XB_Idempotency::claim( 't2xb_claim_slot', $idem['slot'] ) ) {
+		$now = t2xb_slot_value( $idem['slot'] );
+		return t2xb_replay( false === $now ? 'pending' : $now );
+	}
+	$file_meta = null;
+	if ( $file ) {
+		$dest = t2xb_private_dir() . '/' . bin2hex( random_bytes( 16 ) ) . '.' . $file['type'];
+		if ( ! t2xb_accept_upload( $file['tmp'], $dest ) ) {
+			t2xb_slot_release( $idem['slot'] );
 			return t2xb_error( 'upload', 500 );
 		}
-		$file_meta = array( 'path' => basename( $dest ), 'type' => $check['type'], 'name' => sanitize_file_name( (string) $f['name'] ) );
-		if ( 'profit_sheet' === $form ) {
-			$parsed = 'csv' === $check['type'] ? T2XB_Upload::parse_csv( $dest ) : array( 'lines' => array(), 'skipped' => 0, 'truncated' => false );
-			$res    = T2XB_Adapters::call( 'match_offers', array( 'lines' => $parsed['lines'] ), t2xb_env() );
-			$by_line = array();
-			foreach ( 'ok' === $res['status'] ? (array) ( $res['data']['lines'] ?? array() ) : array() as $m ) {
-				$by_line[ (int) ( $m['line'] ?? 0 ) ] = $m;
-			}
-			foreach ( $parsed['lines'] as &$line ) {
-				$m              = $by_line[ $line['line'] ] ?? null;
-				$id             = $m ? T2XB_Identity::classify( $m, (array) $profile['privacy']['public_identifier_fields'] ) : null;
-				$line['status'] = $id ? $id['status'] : 'NOT_CHECKED';
-				$line['offers'] = $m && $id['publishable'] ? array_map( static function ( $o ) {
-					return T2XB_Fields::allow( $o, array( 'marketplace', 'price', 'currency', 'stock', 'seller_count', 'fetched_at', 'margin' ) );
-				}, (array) ( $m['offers'] ?? array() ) ) : array();
-			}
-			unset( $line );
-			$parsed['preview'] = ! empty( $res['preview'] );
-			update_user_meta( $uid, 't2xb_results_' . t2xb_site_id(), $parsed );
+		$file_meta = array( 'path' => basename( $dest ), 'type' => $file['type'], 'name' => $file['name'] );
+	}
+	if ( $parsed ) {
+		$valid = array_values( array_filter( $parsed['lines'], static function ( $l ) {
+			return 'INVALID' !== ( $l['status'] ?? '' );
+		} ) );
+		$res     = T2XB_Adapters::call( 'match_offers', array( 'lines' => $valid ), t2xb_env() );
+		$by_line = array();
+		foreach ( 'ok' === $res['status'] ? (array) ( $res['data']['lines'] ?? array() ) : array() as $m ) {
+			$by_line[ (int) ( $m['line'] ?? 0 ) ] = $m;
 		}
+		foreach ( $parsed['lines'] as &$line ) {
+			if ( 'INVALID' === ( $line['status'] ?? '' ) ) {
+				$line['offers'] = array();
+				continue;
+			}
+			$m              = $by_line[ $line['line'] ] ?? null;
+			$id             = $m ? T2XB_Identity::classify( $m, (array) $profile['privacy']['public_identifier_fields'] ) : null;
+			$line['status'] = $id ? $id['status'] : 'NOT_CHECKED';
+			$line['offers'] = $m && $id['publishable'] ? array_map( static function ( $o ) {
+				return T2XB_Fields::allow( $o, array( 'marketplace', 'price', 'currency', 'stock', 'seller_count', 'fetched_at', 'margin' ) );
+			}, (array) ( $m['offers'] ?? array() ) ) : array();
+		}
+		unset( $line );
+		$parsed['preview'] = ! empty( $res['preview'] );
+		update_user_meta( $uid, 't2xb_results_' . t2xb_site_id(), $parsed );
 	}
 	$reference = strtoupper( t2xb_site_id() . '-' . substr( bin2hex( random_bytes( 6 ) ), 0, 10 ) );
 	$post_id   = wp_insert_post( array( 'post_type' => 't2xb_request', 'post_status' => 'private', 'post_title' => $form . ' ' . $reference, 'post_author' => $uid ), true );
 	if ( is_wp_error( $post_id ) ) {
+		t2xb_slot_release( $idem['slot'] );
 		return t2xb_error( 'store', 500 );
 	}
 	update_post_meta( $post_id, '_t2xb_site', t2xb_site_id() );
@@ -379,53 +460,235 @@ function t2xb_rest_submit( WP_REST_Request $req ) {
 	if ( $file_meta ) {
 		update_post_meta( $post_id, '_t2xb_file', $file_meta );
 	}
-	set_transient( $idem['slot'], $reference, DAY_IN_SECONDS );
-	return new WP_REST_Response( array( 'reference' => $reference ), 201 );
+	t2xb_slot_set( $idem['slot'], $reference );
+	$body = array( 'reference' => $reference );
+	if ( $parsed ) {
+		$body['lines']   = count( $parsed['lines'] );
+		$body['invalid'] = (int) $parsed['invalid'];
+	}
+	return new WP_REST_Response( $body, 201 );
 }
 
-/** Protected download: signed, unexpired, this site, this user, file registered to them. */
-function t2xb_rest_download( WP_REST_Request $req ) {
-	if ( ! t2xb_site_ok() ) {
-		return t2xb_error( 'site', 403 );
+/** Answer a repeated key: the first reference, or 409 while the first request is still running. */
+function t2xb_replay( $value ) {
+	if ( 'pending' === $value ) {
+		return new WP_REST_Response( array( 'code' => 'in_progress', 'message' => __( 'This request is already being processed.', 'theme2exsel-platform-bridge' ) ), 409 );
 	}
-	$uid = get_current_user_id();
-	$tok = T2XB_Tokens::verify( (string) $req->get_param( 'token' ), t2xb_secret(), time(), array( 'site' => t2xb_site_id(), 'user' => $uid ) );
+	return new WP_REST_Response( array( 'reference' => $value, 'replayed' => true ), 200 );
+}
+
+/**
+ * Is this a genuine HTTP upload? The CLI test harness (constant T2XB_TEST_HARNESS, never on a
+ * production environment) may substitute a fixture path.
+ */
+function t2xb_is_upload( $tmp ) {
+	if ( defined( 'T2XB_TEST_HARNESS' ) && 'production' !== wp_get_environment_type() ) {
+		return is_file( $tmp ) && 0 === strpos( realpath( $tmp ), realpath( sys_get_temp_dir() ) );
+	}
+	return is_uploaded_file( $tmp );
+}
+
+/** Move the upload into the private directory. */
+function t2xb_accept_upload( $tmp, $dest ) {
+	if ( defined( 'T2XB_TEST_HARNESS' ) && 'production' !== wp_get_environment_type() ) {
+		return copy( $tmp, $dest );
+	}
+	return move_uploaded_file( $tmp, $dest );
+}
+
+/**
+ * Protected download: signed, unexpired, this site, this user (must be signed in), and the
+ * file registered to them. Returns status, message, and for 200 the body and headers.
+ */
+function t2xb_download_serve( $token, $uid ) {
+	$deny = static function ( $status, $message ) {
+		return array( 'status' => $status, 'message' => $message );
+	};
+	if ( ! t2xb_site_ok() ) {
+		return $deny( 403, __( 'This site is not configured yet.', 'theme2exsel-platform-bridge' ) );
+	}
+	if ( $uid <= 0 ) {
+		return $deny( 403, __( 'Sign in to download this file.', 'theme2exsel-platform-bridge' ) );
+	}
+	$tok = T2XB_Tokens::verify( (string) $token, t2xb_secret(), time(), array( 'site' => t2xb_site_id(), 'user' => (int) $uid ) );
 	if ( isset( $tok['error'] ) ) {
-		return t2xb_error( 'token', 403, __( 'This link has expired. Reload the page for a new one.', 'theme2exsel-platform-bridge' ) );
+		return $deny( 403, __( 'This link has expired or is not yours. Reload the page for a new one.', 'theme2exsel-platform-bridge' ) );
 	}
 	if ( 'export' === $tok['obj'] ) {
 		$res = t2xb_user_results( $uid );
 		if ( ! $res ) {
-			return t2xb_error( 'missing', 404 );
+			return $deny( 404, __( 'Nothing to export.', 'theme2exsel-platform-bridge' ) );
 		}
 		$fh = fopen( 'php://temp', 'w+' );
-		fputcsv( $fh, array( 'line', 'status', 'gtin', 'asin', 'mpn', 'brand', 'title' ), ',', '"', '' );
+		fputcsv( $fh, array( 'line', 'status', 'reason', 'gtin', 'asin', 'mpn', 'brand', 'title' ), ',', '"', '' );
 		foreach ( (array) $res['lines'] as $l ) {
-			fputcsv( $fh, array_map( array( 'T2XB_Upload', 'safe_cell' ), array( $l['line'], $l['status'] ?? '', $l['gtin'] ?? '', $l['asin'] ?? '', $l['mpn'] ?? '', $l['brand'] ?? '', $l['title'] ?? '' ) ), ',', '"', '' );
+			fputcsv( $fh, array_map( array( 'T2XB_Upload', 'safe_cell' ), array( $l['line'], $l['status'] ?? '', $l['reason'] ?? '', $l['gtin'] ?? '', $l['asin'] ?? '', $l['mpn'] ?? '', $l['brand'] ?? '', $l['title'] ?? '' ) ), ',', '"', '' );
 		}
 		rewind( $fh );
-		$csv = stream_get_contents( $fh );
-		nocache_headers();
-		header( 'Content-Type: text/csv; charset=utf-8' );
-		header( 'Content-Disposition: attachment; filename="results.csv"' );
-		echo $csv; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- CSV download, formula-safe cells.
-		exit;
+		return array( 'status' => 200, 'message' => '', 'type' => 'text/csv; charset=utf-8', 'filename' => 'results.csv', 'body' => (string) stream_get_contents( $fh ) );
 	}
 	$post = get_post( (int) $tok['obj'] );
-	if ( ! $post || 't2xb_file' !== $post->post_type || (int) $post->post_author !== $uid || get_post_meta( $post->ID, '_t2xb_site', true ) !== t2xb_site_id() ) {
-		return t2xb_error( 'missing', 404 );
+	if ( ! $post || 't2xb_file' !== $post->post_type || (int) $post->post_author !== (int) $uid || get_post_meta( $post->ID, '_t2xb_site', true ) !== t2xb_site_id() ) {
+		return $deny( 404, __( 'File not found.', 'theme2exsel-platform-bridge' ) );
 	}
 	$name = basename( (string) get_post_meta( $post->ID, '_t2xb_path', true ) );
 	$path = t2xb_private_dir() . '/' . $name;
 	if ( '' === $name || ! is_readable( $path ) ) {
-		return t2xb_error( 'missing', 404 );
+		return $deny( 404, __( 'File not found.', 'theme2exsel-platform-bridge' ) );
 	}
-	nocache_headers();
-	header( 'Content-Type: application/octet-stream' );
-	header( 'Content-Disposition: attachment; filename="' . sanitize_file_name( get_the_title( $post ) ) . '.' . pathinfo( $name, PATHINFO_EXTENSION ) . '"' );
-	readfile( $path ); // phpcs:ignore WordPress.WP.AlternativeFunctions
-	exit;
+	return array( 'status' => 200, 'message' => '', 'type' => 'application/octet-stream', 'filename' => sanitize_file_name( get_the_title( $post ) ) . '.' . pathinfo( $name, PATHINFO_EXTENSION ), 'body' => (string) file_get_contents( $path ) ); // phpcs:ignore WordPress.WP.AlternativeFunctions
 }
+
+/**
+ * Atomic insert-if-absent for idempotency slots: INSERT IGNORE on the options table's unique
+ * option_name. add_option() is not used because it can upsert under a race.
+ */
+function t2xb_claim_slot( $slot, $value ) {
+	global $wpdb;
+	$n = $wpdb->query( $wpdb->prepare( "INSERT IGNORE INTO {$wpdb->options} (option_name, option_value, autoload) VALUES (%s, %s, 'no')", $slot, $value . '|' . time() ) ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery
+	return 1 === (int) $n;
+}
+
+/** Read a claimed slot (bypassing the options cache, which another request may not share). */
+function t2xb_slot_value( $slot ) {
+	global $wpdb;
+	$v = $wpdb->get_var( $wpdb->prepare( "SELECT option_value FROM {$wpdb->options} WHERE option_name = %s", $slot ) ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery
+	return null === $v ? false : explode( '|', (string) $v )[0];
+}
+
+/** Set a claimed slot's final value. */
+function t2xb_slot_set( $slot, $value ) {
+	global $wpdb;
+	$wpdb->update( $wpdb->options, array( 'option_value' => $value . '|' . time() ), array( 'option_name' => $slot ) ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery
+}
+
+/** Release a claim after a failure so the client can retry with the same key. */
+function t2xb_slot_release( $slot ) {
+	global $wpdb;
+	$wpdb->delete( $wpdb->options, array( 'option_name' => $slot ) ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery
+}
+
+/* ---- server-side purchase guard ---------------------------------------------------------- */
+
+/** May this product be bought here? Fails closed when the site/theme do not match. */
+function t2xb_purchase_allowed( $product_id ) {
+	$p = t2xb_profile();
+	if ( ! $p ) {
+		return true; // plugin installed but not configured: it does not touch commerce.
+	}
+	if ( 'unchanged' === ( $p['commerce']['mode'] ?? '' ) ) {
+		return true;
+	}
+	return t2xb_site_ok() && T2XB_Commerce::allowed( $p, (int) $product_id );
+}
+
+/** Product ids in a cart or order that may not be bought. */
+function t2xb_blocked_ids( $ids ) {
+	return array_values( array_filter( array_map( 'intval', (array) $ids ), static function ( $id ) {
+		return ! t2xb_purchase_allowed( $id );
+	} ) );
+}
+
+function t2xb_cart_product_ids() {
+	$ids = array();
+	if ( function_exists( 'WC' ) && WC()->cart ) {
+		foreach ( WC()->cart->get_cart() as $item ) {
+			$ids[] = (int) ( $item['product_id'] ?? 0 );
+		}
+	}
+	return $ids;
+}
+
+function t2xb_order_product_ids( $order ) {
+	$ids = array();
+	foreach ( $order ? $order->get_items() : array() as $item ) {
+		$ids[] = (int) $item->get_product_id();
+	}
+	return $ids;
+}
+
+function t2xb_closed_message() {
+	return __( 'Purchasing is not open for this item on this site yet. Nothing was charged.', 'theme2exsel-platform-bridge' );
+}
+
+add_filter(
+	'woocommerce_is_purchasable',
+	static function ( $ok, $product ) {
+		return $ok && t2xb_purchase_allowed( $product->get_parent_id() ? $product->get_parent_id() : $product->get_id() );
+	},
+	99,
+	2
+);
+add_filter(
+	'woocommerce_variation_is_purchasable',
+	static function ( $ok, $product ) {
+		return $ok && t2xb_purchase_allowed( $product->get_parent_id() );
+	},
+	99,
+	2
+);
+add_filter(
+	'woocommerce_add_to_cart_validation',
+	static function ( $ok, $product_id ) {
+		if ( $ok && ! t2xb_purchase_allowed( $product_id ) ) {
+			wc_add_notice( t2xb_closed_message(), 'error' );
+			return false;
+		}
+		return $ok;
+	},
+	99,
+	2
+);
+// Classic checkout.
+add_action(
+	'woocommerce_after_checkout_validation',
+	static function ( $data, $errors ) {
+		if ( t2xb_blocked_ids( t2xb_cart_product_ids() ) ) {
+			$errors->add( 't2xb_closed', t2xb_closed_message() );
+		}
+	},
+	99,
+	2
+);
+// Every order creation path (classic, Store API/blocks): the last line before an order exists.
+add_action(
+	'woocommerce_checkout_create_order',
+	static function ( $order ) {
+		if ( t2xb_blocked_ids( t2xb_order_product_ids( $order ) ) ) {
+			throw new Exception( t2xb_closed_message() );
+		}
+	},
+	1
+);
+add_action(
+	'woocommerce_store_api_checkout_update_order_from_request',
+	static function ( $order ) {
+		if ( t2xb_blocked_ids( t2xb_order_product_ids( $order ) ) ) {
+			if ( class_exists( '\Automattic\WooCommerce\StoreApi\Exceptions\RouteException' ) ) {
+				throw new \Automattic\WooCommerce\StoreApi\Exceptions\RouteException( 't2xb_closed', t2xb_closed_message(), 403 );
+			}
+			throw new Exception( t2xb_closed_message() );
+		}
+	},
+	1
+);
+// Pay-for-order links on existing orders that contain closed items.
+add_filter(
+	'woocommerce_order_needs_payment',
+	static function ( $needs, $order ) {
+		return $needs && ! t2xb_blocked_ids( t2xb_order_product_ids( $order ) );
+	},
+	99,
+	2
+);
+add_filter(
+	'woocommerce_valid_order_statuses_for_payment',
+	static function ( $statuses, $order ) {
+		return $order && t2xb_blocked_ids( t2xb_order_product_ids( $order ) ) ? array() : $statuses;
+	},
+	99,
+	2
+);
 
 /* ---- admin and CLI ------------------------------------------------------------------- */
 

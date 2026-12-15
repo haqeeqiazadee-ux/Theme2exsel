@@ -1,6 +1,6 @@
 {
  "summary": {
-  "pages_checked": 33,
+  "pages_checked": 32,
   "console_errors": 0,
   "failed_requests": 0,
   "overflow_pages": [],
@@ -78,26 +78,6 @@
    ],
    "small_header_targets": [],
    "screenshot": "docs/screenshots/P1-home-1366.png"
-  },
-  {
-   "page": "P1-request-a-quote",
-   "width": 360,
-   "console_errors": [],
-   "failed_requests": [],
-   "overflow_px": 0,
-   "focus_visible": true,
-   "focus_sequence": [
-    "Skip to main content",
-    "example.test",
-    "INPUT",
-    "BUTTON",
-    "Hello, sign inAccount & Lists",
-    "All",
-    "Trade account",
-    "INPUT"
-   ],
-   "small_header_targets": [],
-   "screenshot": "docs/screenshots/P1-request-a-quote-360.png"
   },
   {
    "page": "P10-home",

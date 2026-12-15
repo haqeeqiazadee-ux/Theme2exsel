@@ -5,7 +5,25 @@
  * "download": token. Prints JSON results.
  */
 $GLOBALS['t2x_rest_harness'] = true;
+define( 'T2XB_TEST_HARNESS', true );
 require __DIR__ . '/boot.php';
+/** Options-table stand-in with a real atomic insert (exclusive file create), shared across processes via store_dir. */
+class T2X_Test_WPDB {
+	public $options = 'wp_options';
+	public $dir;
+	public function __construct( $dir ) { $this->dir = $dir; if ( ! is_dir( $dir ) ) { mkdir( $dir, 0700, true ); } }
+	private function f( $name ) { return $this->dir . '/' . hash( 'sha256', $name ); }
+	public function prepare( $sql, ...$args ) { return array( $sql, $args ); }
+	public function query( $q ) {
+		list( $sql, $args ) = $q;
+		if ( 0 === strpos( $sql, 'INSERT IGNORE' ) ) { $h = @fopen( $this->f( $args[0] ), 'x' ); if ( ! $h ) { return 0; } fwrite( $h, $args[1] ); fclose( $h ); return 1; }
+		return false;
+	}
+	public function get_var( $q ) { $f = $this->f( $q[1][0] ); return is_file( $f ) ? file_get_contents( $f ) : null; }
+	public function update( $t, $data, $where ) { file_put_contents( $this->f( $where['option_name'] ), $data['option_value'] ); return 1; }
+	public function delete( $t, $where ) { @unlink( $this->f( $where['option_name'] ) ); return 1; }
+}
+$GLOBALS['wpdb'] = new T2X_Test_WPDB( $opt['store_dir'] ?? ( sys_get_temp_dir() . '/t2xb-store-' . getmypid() ) );
 class WP_REST_Request implements ArrayAccess {
 	public $p; public $h; public $f;
 	public function __construct( $p, $h, $f = array() ) { $this->p = $p; $this->h = $h; $this->f = $f; }
@@ -29,11 +47,29 @@ foreach ( (array) ( $opt['calls'] ?? array() ) as $c ) {
 	$out[] = array( 'status' => $res->status, 'data' => $res->data );
 }
 if ( isset( $opt['download'] ) ) {
-	$res = t2xb_rest_download( new WP_REST_Request( array( 'token' => $opt['download'] ), array() ) );
-	$out[] = array( 'status' => $res->status, 'data' => $res->data );
+	$res = t2xb_download_serve( $opt['download'], get_current_user_id() );
+	$out[] = array( 'status' => $res['status'], 'data' => array( 'message' => $res['message'], 'body' => $res['body'] ?? '' ) );
+}
+if ( isset( $opt['commerce'] ) ) {
+	class T2X_Test_WC_Product { public $id; public function __construct( $id ) { $this->id = $id; } public function get_id() { return $this->id; } public function get_parent_id() { return 0; } }
+	class T2X_Test_WC_Item { public $id; public function __construct( $id ) { $this->id = $id; } public function get_product_id() { return $this->id; } }
+	class T2X_Test_WC_Order { public $ids; public function __construct( $ids ) { $this->ids = $ids; } public function get_items() { return array_map( static function ( $i ) { return new T2X_Test_WC_Item( $i ); }, $this->ids ); } }
+	function wc_add_notice( $m, $t = '' ) {}
+	$res = array();
+	foreach ( (array) $opt['commerce'] as $pid ) {
+		$threw = false;
+		try { do_action( 'woocommerce_checkout_create_order', new T2X_Test_WC_Order( array( $pid ) ) ); } catch ( Exception $e ) { $threw = true; }
+		$res[ $pid ] = array(
+			'purchasable'   => apply_filters( 'woocommerce_is_purchasable', true, new T2X_Test_WC_Product( $pid ) ),
+			'add_to_cart'   => apply_filters( 'woocommerce_add_to_cart_validation', true, $pid, 1 ),
+			'order_blocked' => $threw,
+			'needs_payment' => apply_filters( 'woocommerce_order_needs_payment', true, new T2X_Test_WC_Order( array( $pid ) ) ),
+		);
+	}
+	$out[] = array( 'commerce' => $res );
 }
 if ( ! empty( $opt['mint_token'] ) ) {
 	$out[] = array( 'token' => T2XB_Tokens::sign( $opt['mint_token'], t2xb_secret(), (int) ( $opt['ttl'] ?? 900 ), time() + (int) ( $opt['shift'] ?? 0 ) ) );
 }
-$out[] = array( 'posts' => count( $GLOBALS['t2x_posts'] ) );
+$out[] = array( 'posts' => count( $GLOBALS['t2x_posts'] ), 'results' => $GLOBALS['t2x_state']['meta'][ (int) ( $opt['user'] ?? 0 ) ] ?? null );
 echo json_encode( $out );

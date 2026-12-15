@@ -229,7 +229,7 @@ final class T2XB_Views {
 		foreach ( $rows as $r ) {
 			$items[] = array( 'key' => 'r' . (int) $r['id'], 'title' => (string) $r['title'], 'subtitle' => (string) $r['date'], 'actions' => array( array( 'label' => self::t( 'Download' ), 'url' => (string) $r['url'], 'enabled' => ! empty( $r['url'] ) ) ) );
 		}
-		return $items ? array( 'state' => 'ok', 'items' => $items, 'message' => self::t( 'Download links are private to you and expire after 15 minutes; reload the page for a new one.' ) ) : self::state( 'empty', 'No reports are ready yet.' );
+		return $items ? array( 'state' => 'ok', 'items' => $items, 'message' => self::t( 'Download links are private to your account. New links expire after 15 minutes; reload the page for a fresh one.' ) ) : self::state( 'empty', 'No reports are ready yet.' );
 	}
 
 	private static function unit( $env, $feature ) {
@@ -419,7 +419,8 @@ final class T2XB_Views {
 		$items    = array();
 		foreach ( array_slice( $res['lines'], 0, 100 ) as $l ) {
 			$st     = (string) ( $l['status'] ?? 'NOT_CHECKED' );
-			$label  = 'RESOLVED' === $st ? 'Matched' : ( 'NOT_CHECKED' === $st ? 'Not checked: matching service not connected' : 'Unmatched' );
+			$reasons = array( 'invalid_gtin' => 'GTIN/EAN/UPC check digit is wrong', 'invalid_asin' => 'ASIN is not 10 letters or digits', 'no_identifier' => 'no GTIN, ASIN or MPN in this row' );
+			$label  = 'RESOLVED' === $st ? 'Matched' : ( 'NOT_CHECKED' === $st ? 'Not checked: matching service not connected' : ( 'INVALID' === $st ? 'Not read: ' . ( $reasons[ $l['reason'] ?? '' ] ?? 'invalid row' ) : 'Unmatched' ) );
 			$fields = array();
 			foreach ( array( 'gtin' => 'GTIN', 'asin' => 'ASIN', 'mpn' => 'MPN', 'brand' => 'Brand' ) as $k => $lab ) {
 				if ( ! empty( $l[ $k ] ) ) {
@@ -431,9 +432,9 @@ final class T2XB_Views {
 				$fields[] = array( 'label' => $m . ' price', 'value' => isset( $o['price'] ) && is_numeric( $o['price'] ) && $o['price'] > 0 ? 'USD ' . number_format( (float) $o['price'], 2 ) : 'Unavailable', 'name' => 'offer_price' );
 				$fields[] = array( 'label' => $m . ' margin', 'value' => in_array( $m, $accepted, true ) && isset( $o['margin'] ) ? 'USD ' . number_format( (float) $o['margin'], 2 ) : 'Not calculated', 'name' => 'offer_margin' );
 			}
-			$items[] = array( 'key' => 'l' . (int) $l['line'], 'title' => ! empty( $l['title'] ) ? (string) $l['title'] : sprintf( 'Line %d', (int) $l['line'] ), 'badges' => array( array( 'label' => $label, 'tone' => 'RESOLVED' === $st ? 'ok' : 'warn' ) ), 'fields' => $fields );
+			$items[] = array( 'key' => 'l' . (int) $l['line'], 'title' => ! empty( $l['title'] ) ? (string) $l['title'] : sprintf( 'Line %d', (int) $l['line'] ), 'badges' => array( array( 'label' => $label, 'tone' => 'RESOLVED' === $st ? 'ok' : ( 'INVALID' === $st ? 'bad' : 'warn' ) ) ), 'fields' => 'INVALID' === $st && ! empty( $l['raw'] ) ? array( array( 'label' => 'Value in file', 'value' => (string) $l['raw'], 'name' => 'raw' ) ) : $fields );
 		}
-		return array( 'state' => 'ok', 'items' => $items, 'message' => sprintf( self::t( '%1$d lines read, %2$d skipped without an identifier.' ), count( $res['lines'] ), (int) ( $res['skipped'] ?? 0 ) ), 'preview' => ! empty( $res['preview'] ) );
+		return array( 'state' => 'ok', 'items' => $items, 'message' => sprintf( self::t( '%1$d rows read: %2$d could not be read (listed below), %3$d blank rows skipped.' ), count( $res['lines'] ), (int) ( $res['invalid'] ?? 0 ), (int) ( $res['skipped'] ?? 0 ) ), 'preview' => ! empty( $res['preview'] ) );
 	}
 
 	private static function m_exports( $env ) {

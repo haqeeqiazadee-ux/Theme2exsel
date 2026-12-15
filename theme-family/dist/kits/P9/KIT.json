@@ -9,9 +9,10 @@
   ],
   "files": {
     "theme2exsel-parent-1.2.5-dev-family1.zip": "08a82cedc28e86196ffdea6ec67138a08a0d9c0d7b88ac7d777c0dc1ec6d0e99",
-    "theme2exsel-exsel-trade-1.0.0.zip": "a347f343c830b14aeebe894e385c5c5d02edc02e82a86b09383e3f71bb3b99c6",
-    "theme2exsel-platform-bridge-1.0.0.zip": "c32029bd8b352b031e17fc8093ffd89dd52d7c9692dcdf8b701847ea7c082ae5"
+    "theme2exsel-exsel-trade-1.0.0.zip": "3fba364872a057f547383b654072c5971b3d20736b2caf80422a8bf981dff34a",
+    "theme2exsel-platform-bridge-1.0.0.zip": "454a4e643d5d26ea6b071aa0b5b3e20e8cde7abc5904c9b096cf62426c95039e"
   },
+  "active_theme": "theme2exsel-exsel-trade",
   "config_example": "wp-config-example.php",
   "instructions": "theme-family/docs/INSTALL-AND-ROLLBACK.md",
   "closed_gates": [

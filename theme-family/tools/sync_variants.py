@@ -68,6 +68,13 @@ def main():
     for path in sorted(CONFIG.glob("*.json")):
         profile = json.loads(path.read_text(encoding="utf-8"))
         target = VARIANTS / profile["slug"]
+        if profile["home"]["template"] == "parent_direct":
+            # runs the parent itself (no child theme); a stale child folder is an error
+            if check and target.exists():
+                bad.append(profile["slug"] + " (parent_direct site must have no child)")
+            elif not check and target.exists():
+                shutil.rmtree(target)
+            continue
         if check:
             with tempfile.TemporaryDirectory() as tmp:
                 t = pathlib.Path(tmp) / profile["slug"]

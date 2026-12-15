@@ -155,6 +155,9 @@ function comments_open() { return false; }
 function get_comments_number() { return 0; }
 function wp_link_pages( $a = array() ) {}
 function get_the_date( $f = '', $p = null ) { return '2026-12-14'; }
+function admin_url( $p = '' ) { return 'https://example.test/wp-admin/' . ltrim( $p, '/' ); }
+function wp_nonce_url( $u, $a = -1 ) { return $u . '&_wpnonce=' . wp_create_nonce( $a ); }
+function wp_mkdir_p( $d ) { return is_dir( $d ) || mkdir( $d, 0700, true ); }
 function get_posts( $a = array() ) { return array(); }
 function is_home() { return false; }
 require __DIR__ . '/wp-autostubs.php';

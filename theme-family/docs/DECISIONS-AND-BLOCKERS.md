@@ -18,6 +18,18 @@
 | D12 | P6's Urdu strings live in the profile (a reviewed copy table), not a new .po file | Interface only, a handful of strings; no unlicensed fonts. The system font stack renders Urdu where the device has the glyphs | A proper translation pass |
 | D13 | Preview fixtures contain no prices, scores or customer data; trend scores are null ("Unavailable") | START §5: no invented numbers, even in preview | - |
 
+## Decisions changed after Codex QA on c14fc14
+
+| # | Decision | Reason |
+|---|---|---|
+| D3 (revised) | P1 runs the parent directly; no P1 child is shipped or activated | The live envision-connect.com mu-plugins require `get_stylesheet() === 'theme2exsel'`; any child switches the enquiry workflow off |
+| D4 (withdrawn) | The kit no longer forces P1 prices to "Price on request" | P1's own pricing guards own this; the kit must not change P1 workflows |
+| D7 (kept) | P9 quotes stay closed until trading opens | Unchanged |
+| D8 (revised) | P1 has no new forms; quotes use the existing /trade-enquiry/ flow | Preserve existing workflows |
+| D14 | Purchase gates are enforced server-side in WooCommerce for every family site; P1 is left unchanged; an unconfigured plugin does not touch commerce | QA: test orders were accepted with gates closed |
+| D15 | Downloads use a front-end signed link, not REST | REST ignores cookies without a nonce (HTTP 401) |
+| D16 | P4 Your reports defers to the live YouSell report authorisation and download route | Preserve existing authorised reports |
+
 ## Blockers by project (external owner or decision needed)
 
 | Project | Blocker | Owner |

@@ -56,190 +56,27 @@
       "route": "shop"
     },
     {
-      "label": "Request a quote",
-      "page": "request-a-quote"
-    },
-    {
-      "label": "Prices and delivery",
-      "page": "prices-and-delivery"
+      "label": "Trade enquiry",
+      "url_path": "/trade-enquiry/"
     },
     {
       "label": "Trade account",
-      "page": "trade-account"
-    },
-    {
-      "label": "EU trade",
-      "page": "eu-trade"
-    },
-    {
-      "label": "Help",
-      "page": "help"
+      "route": "account"
     }
   ],
   "home": {
-    "template": "parent"
+    "template": "parent_direct",
+    "note": "envision-connect.com mu-plugins (envision-enquiries.php, envision-enquiry-record.php) require get_stylesheet() === 'theme2exsel', so P1 runs the parent directly with no child and no family pages. Quotes use the existing /trade-enquiry/ workflow."
   },
-  "pages": [
-    {
-      "slug": "request-a-quote",
-      "title": "Request a trade quote",
-      "sections": [
-        {
-          "type": "hero",
-          "kicker": "Trade supply · UK",
-          "heading": "Request a trade quote",
-          "text": "Build a list on any product page with \"Add to quote list\", then send it here. We reply with trade pricing, MOQ and lead time."
-        },
-        {
-          "type": "module",
-          "module": "quote_list",
-          "heading": "Your quote list"
-        },
-        {
-          "type": "form",
-          "form": "quote",
-          "heading": "Send the request"
-        }
-      ]
-    },
-    {
-      "slug": "prices-and-delivery",
-      "title": "Prices, MOQ and delivery",
-      "sections": [
-        {
-          "type": "points",
-          "heading": "How prices are shown",
-          "items": [
-            {
-              "title": "Quantity tiers",
-              "text": "Where a product has approved quantity tiers, each tier shows its minimum quantity and its price per unit."
-            },
-            {
-              "title": "Delivery included",
-              "text": "A displayed trade price includes delivery to a UK address. No delivery charge is added at a later step."
-            },
-            {
-              "title": "No price yet",
-              "text": "When a tier price is missing, zero or out of date, the product shows \"Price on request\" instead of a number."
-            }
-          ]
-        },
-        {
-          "type": "module",
-          "module": "pricing_tiers",
-          "heading": "Tier pricing status"
-        },
-        {
-          "type": "module",
-          "module": "shipping",
-          "heading": "Delivery and order tracking"
-        }
-      ]
-    },
-    {
-      "slug": "trade-account",
-      "title": "Trade account",
-      "sections": [
-        {
-          "type": "points",
-          "heading": "What a trade account gives you",
-          "items": [
-            {
-              "title": "Saved quotes",
-              "text": "Quote requests you send while signed in are listed in your account."
-            },
-            {
-              "title": "Orders",
-              "text": "Orders and their delivery status, once ordering is open for your account."
-            },
-            {
-              "title": "VAT invoice",
-              "text": "Trade prices are quoted exclusive of VAT, with VAT shown on the invoice."
-            }
-          ]
-        },
-        {
-          "type": "module",
-          "module": "account_requests",
-          "heading": "Your requests"
-        },
-        {
-          "type": "link",
-          "label": "Sign in or register",
-          "route": "account"
-        }
-      ]
-    },
-    {
-      "slug": "eu-trade",
-      "title": "EU trade",
-      "sections": [
-        {
-          "type": "notice",
-          "tone": "gate",
-          "gate": "eu_routes",
-          "text": "EU deliveries and EUR prices are not open yet. They open only when the EU routes are switched on."
-        },
-        {
-          "type": "module",
-          "module": "eu_offers",
-          "heading": "EU offers"
-        }
-      ]
-    },
-    {
-      "slug": "help",
-      "title": "Help and the automated assistant",
-      "sections": [
-        {
-          "type": "points",
-          "heading": "Ask about a product",
-          "items": [
-            {
-              "title": "From the page",
-              "text": "On a product page the helper answers from that page's facts and our published terms."
-            },
-            {
-              "title": "A person",
-              "text": "Hand-off to a person is not connected yet; use the quote form for anything the helper cannot answer."
-            }
-          ]
-        },
-        {
-          "type": "module",
-          "module": "assistant",
-          "heading": "Assistant status"
-        }
-      ]
-    }
-  ],
-  "required_pages": [
-    "request-a-quote",
-    "prices-and-delivery",
-    "trade-account",
-    "eu-trade",
-    "help"
-  ],
-  "forms": {
-    "quote": {
-      "gate": "quote_intake",
-      "fields": [
-        "company",
-        "name",
-        "email",
-        "postcode",
-        "vat_number",
-        "message"
-      ]
-    }
-  },
+  "pages": [],
+  "required_pages": [],
+  "forms": {},
   "modules": [
     "catalogue",
     "pdp",
     "quote_list",
     "pricing_tiers",
     "shipping",
-    "account_requests",
     "eu_offers",
     "assistant",
     "identity",
@@ -247,16 +84,6 @@
     "analytics"
   ],
   "gates": {
-    "quote_intake": {
-      "open": true,
-      "requires": "Local storage of quote requests in this WordPress site; no external send.",
-      "approval": {
-        "ref": "START-CLAUDE.md §6 P1 quote/account flow",
-        "approved_by": "task scope (local only)",
-        "date": "2026-12-14"
-      },
-      "permanent": false
-    },
     "prices_public": {
       "open": false,
       "requires": "Tier-price-0 defect fixed and verified on the store (P1 §6 MVP item 1)",
@@ -300,5 +127,9 @@
       "mpn",
       "brand"
     ]
+  },
+  "commerce": {
+    "mode": "unchanged",
+    "note": "Existing envision-connect.com checkout, enquiry and pricing mu-plugins keep control; this kit changes no P1 purchase rule."
   }
 }

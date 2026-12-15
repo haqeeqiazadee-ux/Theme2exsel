@@ -362,5 +362,8 @@
   },
   "privacy": {
     "public_identifier_fields": []
+  },
+  "commerce": {
+    "mode": "closed"
   }
 }

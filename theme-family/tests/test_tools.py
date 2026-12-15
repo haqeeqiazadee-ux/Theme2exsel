@@ -37,7 +37,9 @@ class Tools(unittest.TestCase):
         b = copy.deepcopy(p); b["P10"]["pages"][0]["title"] = "Also at Envision Connect"; cases.append(("P10", b, "cross-brand leakage"))
         c = copy.deepcopy(p); c["P4"]["packages"][2]["state"] = "on_sale"; cases.append(("P4", c, "exactly 4352 and 4353"))
         d = copy.deepcopy(p); d["P9"]["market"]["public_languages"] = ["en", "fr"]; cases.append(("P9", d, "public languages"))
-        e = copy.deepcopy(p); e["P1"]["gates"]["quote_intake"]["approval"] = None; cases.append(("P1", e, "lacks approval record"))
+        e = copy.deepcopy(p); e["P9"]["gates"]["quote_intake"]["approval"] = None; cases.append(("P9", e, "lacks approval record"))
+        h = copy.deepcopy(p); h["P10"]["commerce"] = {"mode": "unchanged"}; cases.append(("P10", h, "commerce mode"))
+        i = copy.deepcopy(p); i["P1"]["pages"] = [{"slug": "x", "title": "x", "sections": [{"type": "hero"}]}]; cases.append(("P1", i, "parent_direct"))
         f = copy.deepcopy(p); f["P8"]["pages"][0]["sections"].append({"type": "module", "module": "ghost"}); cases.append(("P8", f, "not declared"))
         g = copy.deepcopy(p); g["P7"]["portfolio"]["public_allowlist"] = [{"name": "x"}]; cases.append(("P7", g, "public portfolio"))
         for sid, profs, needle in cases:

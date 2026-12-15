@@ -82,19 +82,19 @@ def common(site, cite):
 # P1 Envision Connect (P1 section 3)
 c = "P1 §3"
 common("P1", c)
-row("P1", "theme2exsel", c, "Parent home/search/PDP/cart unchanged; family pages", "IMPLEMENTED_LOCAL", "child theme2exsel-envision-connect", "-", REND + " (parent home renders)", "-")
-row("P1", "set_prices", c + "; §6 MVP 1", "prices-and-delivery: tier status; PDP Price on request", "ADAPTER_READY", "gates.prices_public=false", "Tier-price-0 fix verified", UNIT + " (zero/stale/invalid tiers)", "Pricing owner: fix defect; founder: reopen prices")
+row("P1", "theme2exsel", c, "Parent runs directly (no child): home/search/PDP/cart and existing mu-plugin workflows unchanged", "IMPLEMENTED_LOCAL", "active theme theme2exsel; home.template=parent_direct", "-", REND + " (stylesheet guard, parent home); browser pixel compare", "-")
+row("P1", "set_prices", c + "; §6 MVP 1", "None from this kit: existing envision-pricing-bridge/cart-price-guard mu-plugins keep control", "BLOCKED_EXTERNAL", "commerce.mode=unchanged", "Tier-price-0 fix (pricing owner)", UNIT + " (T2XB_Price available for reuse)", "Pricing owner")
 for k in ("fms", "fetch_suppliers", "keepa", "scoring", "funnel", "itscope"):
     row("P1", k, c, "None directly; feeds catalogue_offers fields (never cost/supplier)", "ADAPTER_READY" if k != "itscope" else "BLOCKED_EXTERNAL", "T2XB_ENDPOINT_CATALOGUE_OFFERS unset", "Backend contract", UNIT + " (field allowlist)", "Feed owner (none named)")
 row("P1", "media360", c, "Parent PDP m360 panels", "IMPLEMENTED_LOCAL", "parent", "Media360 batch (held)", "parent harnesses (inherited)", "Controller hold on next batch")
-row("P1", "upi", c + "; §6 MVP 2", "Catalogue publishes RESOLVED only (bridge)", "ADAPTER_READY", "T2XB_ENDPOINT_IDENTITY_RESOLVE unset", "UPI PRs 958/973/974", UNIT + " (no mint, no leak)", "Registry owner")
-row("P1", "assistant", c, "help page status; parent helper", "IMPLEMENTED_LOCAL", "parent t2x_assistant_endpoint", "Handoff not built", REND, "Founder: DPIA, spend ceiling")
-row("P1", "crm", c + " gaps", "request-a-quote form -> private local record", "IMPLEMENTED_LOCAL", "gates.quote_intake (local)", "CRM intake for real handoff", RST + " (nonce, replay, consent)", "CRM owner")
-row("P1", "shipping_dhl", c, "prices-and-delivery shipping panel (delivery included copy)", "BLOCKED_EXTERNAL", "-", "UPI on DHL tracker PR 971", REND, "Ops")
+row("P1", "upi", c + "; §6 MVP 2", "None from this kit (existing publication path)", "BLOCKED_EXTERNAL", "-", "UPI PRs 958/973/974", UNIT, "Registry owner")
+row("P1", "assistant", c, "Parent helper and existing envision-assistant mu-plugins, unchanged", "IMPLEMENTED_LOCAL", "parent t2x_assistant_endpoint", "Handoff not built", REND, "Founder: DPIA, spend ceiling")
+row("P1", "crm", c + " gaps", "Existing /trade-enquiry/ workflow (envision-enquiries.php, envision-enquiry-record.php), unchanged", "IMPLEMENTED_LOCAL", "active stylesheet must stay theme2exsel", "CRM intake for real handoff", REND + " (stylesheet guard)", "CRM owner", evidence=OWN + "/envision-connect/mu-plugins/envision-enquiries.php")
+row("P1", "shipping_dhl", c, "Existing checkout/DHL path, unchanged", "BLOCKED_EXTERNAL", "-", "UPI on DHL tracker PR 971", "-", "Ops")
 row("P1", "payments", c + "; §6 Next", "None: quote-only", "BLOCKED_EXTERNAL", "gates.card_payments=false", "Payment bridge gates", REND, "Founder")
 row("P1", "udmc", c, "None", "BLOCKED_EXTERNAL", "-", "UDMC PR", "-", "UDMC owner")
 row("P1", "spine", c + " gaps", "None (P1)", "BLOCKED_EXTERNAL", "-", "Scheduler disabled", "-", "Spine owner")
-row("P1", "entitlements", c, "Trade account page lists the user's own requests", "IMPLEMENTED_LOCAL", "-", "-", REND, "-")
+row("P1", "entitlements", c, "Existing WooCommerce trade account, unchanged", "NOT_APPLICABLE", "-", "-", "-", "-")
 
 # P10 exsel.shop (P10 section 3)
 c = "P10 §3"
@@ -107,7 +107,7 @@ row("P10", "itscope", c, "None", "BLOCKED_EXTERNAL", "-", "ITScope acceptance", 
 row("P10", "set_prices", c, "Catalogue price badge: Price on request until gates", "ADAPTER_READY", "gates.us_pricing=false", "Founder US GP rules (§11 item 5)", UNIT + "; " + REND, "Founder")
 row("P10", "assistant", c, "help: assistant not connected", "BLOCKED_EXTERNAL", "-", "Assistant stack for shop", REND, "Owner")
 row("P10", "upi", c + "; §1 hygiene", "Catalogue shows RESOLVED only", "ADAPTER_READY", "identity meta", "Registry", UNIT + "; " + REND, "Registry owner")
-row("P10", "payments", c + " gaps; §6", "Checkout disabled state; basket kept", "BLOCKED_EXTERNAL", "gates.checkout/card_payments=false", "GP1-GP10 + Gate B; legal entity text", REND, "Founder")
+row("P10", "payments", c + " gaps; §6", "Server-side purchase guard blocks add-to-cart, checkout and pay-for-order while gates are closed", "IMPLEMENTED_LOCAL", "commerce.mode=gated (checkout, card_payments, us_pricing, us_tax_matrix)", "GP1-GP10 + Gate B; legal entity text", RST + " (PurchaseGuard)", "Founder")
 row("P10", "shipping_dhl", c, "Delivery estimate: unavailable until lead times", "ADAPTER_READY", "-", "Supplier lead times", REND, "Ops")
 row("P10", "udmc", c, "None", "BLOCKED_EXTERNAL", "-", "UDMC R6", "-", "UDMC owner")
 
@@ -122,8 +122,8 @@ row("P4", "provider_adapters", c, "None (pinned Apify build in worker)", "BLOCKE
 row("P4", "funnel", c, "None", "NOT_APPLICABLE", "-", "-", "-", "-")
 row("P4", "fms", c, "None", "NOT_APPLICABLE", "-", "-", "-", "-")
 row("P4", "upi", c + "; §6", "Unmatched lines labelled in reports (worker side)", "ADAPTER_READY", "identity_resolve", "UPI acceptance (gate condition 2)", UNIT, "Registry owner")
-row("P4", "report_worker", c + " Provides", "send-your-list upload, order progress, signed downloads", "IMPLEMENTED_LOCAL", "gates.intake_upload (local); private dir", "Worker registers t2xb_file posts", UNIT + " (tokens, uploads); " + RST, "P4 owner: hosted runner")
-row("P4", "payments", c, "Order buttons link to the live WooCommerce products 4353/4352 only", "IMPLEMENTED_LOCAL", "WooCommerce product purchasable", "Existing Stripe set-up (not touched)", REND, "-")
+row("P4", "report_worker", c + " Provides", "Your reports lists existing _ys_reports via the live ys_report_allowed()/admin-post download, plus bridge files", "IMPLEMENTED_LOCAL", "gates.intake_upload (local); private dir", "Worker", REND + " (existing reports listed); " + RST, "P4 owner: hosted runner", evidence=SRC + "/integrations/yousell/mu-plugins/yousell-search.php")
+row("P4", "payments", c, "Server-side purchase guard: only 4353/4352 purchasable (cart, classic and Store API checkout, pay-for-order)", "IMPLEMENTED_LOCAL", "commerce.mode=allowlist", "Existing Stripe set-up (not touched)", RST + " (PurchaseGuard)", "-")
 row("P4", "crm", c + " gaps", "None", "BLOCKED_EXTERNAL", "gates.crm=false", "DM CRM workspace", "-", "Founder")
 
 # P5 exsel.ai (P5 section 3.1 layers + governance rail)
@@ -169,7 +169,7 @@ row("P7", "control_room", "P7 §6 MVP 4", "Claims register panel: no figure with
 c = "P8 §3"
 common("P8", c)
 row("P8", "theme2exsel", c, "Profit Sheet, Match API docs, Watch, custom feeds, plans, usage", "IMPLEMENTED_LOCAL", "child theme2exsel-exsel-io", "-", REND, "-")
-row("P8", "scraper", c, "Profit Sheet results via match_offers", "ADAPTER_READY", "T2XB_ENDPOINT_MATCH_OFFERS unset; local parse works", "Gate 0 certification", UNIT + " (csv parse); " + REND + " (unmatched, not calculated)", "exsel.io owner")
+row("P8", "scraper", c, "Profit Sheet: CSV and XLSX parsed locally, invalid rows listed with reasons; matching via match_offers", "ADAPTER_READY", "T2XB_ENDPOINT_MATCH_OFFERS unset; local parse works", "Gate 0 certification", UNIT + " (csv/xlsx parse); " + RST + " (uploads, concurrency); " + REND, "exsel.io owner")
 row("P8", "upi", c, "Matched/unmatched per line; no product id field (D7)", "ADAPTER_READY", "identity_resolve", "Live resolve check", UNIT + "; " + REND + " (fixture upi never rendered)", "Founder D7")
 row("P8", "fms", c, "None (supplier cost never output)", "NOT_APPLICABLE", "-", "-", UNIT, "-")
 row("P8", "keepa", c, "None (no raw resale)", "BLOCKED_EXTERNAL", "-", "D4 data-rights", "-", "Founder")
@@ -196,6 +196,6 @@ row("P9", "set_prices", c, "Lots show Price on request (no GBP conversion)", "IM
 row("P9", "assistant", c, "None", "BLOCKED_EXTERNAL", "-", "-", "-", "-")
 row("P9", "upi", c + " gaps", "Lots shown only when RESOLVED", "BLOCKED_EXTERNAL", "-", "exsel.trade not a registered store", UNIT, "Registry owner")
 row("P9", "crm", "P9 §6", "Quote form: local private record; disabled while trading closed", "IMPLEMENTED_LOCAL", "gates.quote_intake + trading_open", "Legal approval", RST, "Founder + counsel")
-row("P9", "payments", "P9 §1", "None: gateways off (permanent in profile)", "NOT_APPLICABLE", "gates.payments permanent", "-", UNIT, "-")
+row("P9", "payments", "P9 §1", "Server-side purchase guard: nothing purchasable (gateways off, permanent)", "IMPLEMENTED_LOCAL", "commerce.mode=closed; gates.payments permanent", "-", RST + " (PurchaseGuard)", "-")
 
 ROWS = [r for r in R if r]
