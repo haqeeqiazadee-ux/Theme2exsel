@@ -23,7 +23,7 @@ def render(sid, page=None, **kw):
     p = profile(sid)
     opts = {"slug": p["slug"], "site_id": sid, "bridge": True, "pages": [pg["slug"] for pg in p["pages"]]}
     opts.update(direct(p))
-    if page is None:
+    if page is None and "shortcode" not in kw:
         opts["front"] = True
     else:
         opts["post_name"] = page
@@ -36,7 +36,12 @@ def render(sid, page=None, **kw):
 
 def direct(p):
     """A parent_direct site (P1) runs the parent itself as the active stylesheet."""
-    return {"child_dir": str(ROOT / "base" / "theme2exsel")} if p["home"]["template"] == "parent_direct" else {}
+    if p["home"]["template"] == "parent_direct":
+        return {"child_dir": str(ROOT / "base" / "theme2exsel")}
+    if p["home"]["template"] == "existing_child":
+        # the real, unmodified existing child from sources/ (read-only) plus the live mu-plugins
+        return {"child_dir": str(REPO / p["home"]["theme_source"]), "ys_orders": []}
+    return {}
 
 
 def probe(sid, what, **kw):

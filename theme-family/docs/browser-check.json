@@ -1,6 +1,6 @@
 {
  "summary": {
-  "pages_checked": 32,
+  "pages_checked": 28,
   "console_errors": 0,
   "failed_requests": 0,
   "overflow_pages": [],
@@ -158,86 +158,6 @@
    ],
    "small_header_targets": [],
    "screenshot": "docs/screenshots/P10-delivery-and-tax-360.png"
-  },
-  {
-   "page": "P4-home",
-   "width": 360,
-   "console_errors": [],
-   "failed_requests": [],
-   "overflow_px": 0,
-   "focus_visible": true,
-   "focus_sequence": [
-    "Skip to main content",
-    "yousell.online",
-    "INPUT",
-    "BUTTON",
-    "Hello, sign inAccount",
-    "Reports",
-    "How it works",
-    "Send your list"
-   ],
-   "small_header_targets": [],
-   "screenshot": "docs/screenshots/P4-home-360.png"
-  },
-  {
-   "page": "P4-home",
-   "width": 768,
-   "console_errors": [],
-   "failed_requests": [],
-   "overflow_px": 0,
-   "focus_visible": true,
-   "focus_sequence": [
-    "Skip to main content",
-    "yousell.online",
-    "INPUT",
-    "BUTTON",
-    "Hello, sign inAccount",
-    "Reports",
-    "How it works",
-    "Send your list"
-   ],
-   "small_header_targets": [],
-   "screenshot": "docs/screenshots/P4-home-768.png"
-  },
-  {
-   "page": "P4-home",
-   "width": 1366,
-   "console_errors": [],
-   "failed_requests": [],
-   "overflow_px": 0,
-   "focus_visible": true,
-   "focus_sequence": [
-    "Skip to main content",
-    "yousell.online",
-    "INPUT",
-    "BUTTON",
-    "Hello, sign inAccount",
-    "Returns& Orders",
-    "Reports",
-    "How it works"
-   ],
-   "small_header_targets": [],
-   "screenshot": "docs/screenshots/P4-home-1366.png"
-  },
-  {
-   "page": "P4-reports",
-   "width": 360,
-   "console_errors": [],
-   "failed_requests": [],
-   "overflow_px": 0,
-   "focus_visible": true,
-   "focus_sequence": [
-    "Skip to main content",
-    "yousell.online",
-    "INPUT",
-    "BUTTON",
-    "Hello, sign inAccount",
-    "Reports",
-    "How it works",
-    "Send your list"
-   ],
-   "small_header_targets": [],
-   "screenshot": "docs/screenshots/P4-reports-360.png"
   },
   {
    "page": "P5-home",

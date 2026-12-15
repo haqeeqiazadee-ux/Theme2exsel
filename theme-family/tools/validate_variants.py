@@ -103,9 +103,16 @@ def validate_site(sid, profiles, schema, views_src, coverage, errors):
         e.append("id mismatch")
     if not (REPO / p["brief"]).is_file():
         e.append("brief not found: " + p["brief"])
-    direct = p["home"]["template"] == "parent_direct"
-    if direct and (p["pages"] or p["forms"]):
-        e.append("parent_direct site must not add pages or forms (existing workflows own them)")
+    tmpl = p["home"]["template"]
+    direct = tmpl != "family"
+    if direct and p["pages"]:
+        e.append("%s site must not add pages (existing workflows own them)" % tmpl)
+    if tmpl == "parent_direct" and p["forms"]:
+        e.append("parent_direct site must not add forms")
+    if tmpl == "existing_child":
+        src = REPO / p["home"].get("theme_source", "-") / "style.css"
+        if not src.is_file() or "Template: theme2exsel" not in src.read_text(encoding="utf-8", errors="replace") or ("Text Domain: " + p["home"].get("theme", "?")) not in src.read_text(encoding="utf-8", errors="replace"):
+            e.append("existing child theme not evidenced in the repository: " + str(src))
     if not direct and len(p["pages"]) < 3:
         e.append("family site needs at least 3 pages")
     expect = COMMERCE[sid]
@@ -226,7 +233,7 @@ def main():
         p = profiles[sid]
         key = (p["mode"], tuple(sorted(n["label"] for n in p["nav"])), tuple(sorted(p["required_pages"])))
         for other, okey in seen.items():
-            if okey[0] == key[0] or okey[1] == key[1] or okey[2] == key[2]:
+            if okey[0] == key[0] or okey[1] == key[1] or (key[2] and okey[2] == key[2]):
                 errors.append("%s and %s are not distinct (mode/nav/pages)" % (sid, other))
         seen[sid] = key
     slugs = [profiles[s]["slug"] for s in SITES]

@@ -143,6 +143,25 @@ $claims = array();
 $ins = function ( $slot, $v ) use ( &$claims ) { if ( isset( $claims[ $slot ] ) ) { return false; } $claims[ $slot ] = $v; return true; };
 ok( T2XB_Idempotency::claim( $ins, 's1' ) && ! T2XB_Idempotency::claim( $ins, 's1' ), 'only the first claim of a slot wins' );
 
+// Legacy catalogue adapter.
+$f = array( 'regular_price' => '20.00', 'currency' => 'GBP', 'modified' => $now - 60, 'manage_stock' => true, 'stock_quantity' => 3 );
+$id = T2XB_Legacy::identity( array( '_exsel_upi' => 'GTIN-04006381333931' ), array( 'global_unique_id' => '4006381333931' ) );
+ok( 'RESOLVED' === $id['status'] && $id['has_identity'] && array( 'gtin' => '04006381333931' ) === $id['attributes'], 'legacy _exsel_upi resolves; only attributes returned' );
+ok( 'UNRESOLVED' === T2XB_Legacy::identity( array( 'envision_gtin14' => '04006381333931' ), array() )['status'], 'identity stamp alone is not a resolution' );
+ok( 'malformed_upi' === T2XB_Legacy::identity( array( '_exsel_upi' => 'GTIN-123' ), array() )['source'], 'malformed legacy UPI rejected' );
+ok( 'RESOLVED' === T2XB_Legacy::identity( array( 'exsel_upi_gtin_state' => 'gtin', 'exsel_upi_gtin14' => '00012345678905' ), array() )['status'], 'M14 store-link GTIN resolves' );
+ok( 'UNRESOLVED' === T2XB_Legacy::identity( array( 'exsel_upi_gtin_state' => 'none|ambiguous' ), array() )['status'], 'M14 none state stays unresolved' );
+ok( 'UNRESOLVED' === T2XB_Legacy::identity( array( '_t2xb_identity_status' => 'UNRESOLVED', '_exsel_upi' => 'GTIN-04006381333931' ), array() )['status'], 'native bridge status takes precedence' );
+$o = T2XB_Legacy::offer( array( '_wcmmq_min_qty' => 10, '_tiered_price_rules_type' => 'percentage', '_percentage_price_rules' => array( 50 => '10' ) ), $f );
+$pp = T2XB_Price::present( $o, array( 'currency' => 'GBP', 'prices_open' => true, 'now' => $now ) );
+ok( 'priced' === $pp['state'] && array( array( 'min_qty' => 10, 'unit_price' => 20.0 ), array( 'min_qty' => 50, 'unit_price' => 18.0 ) ) === $pp['tiers'] && 'in_stock' === $pp['stock'], 'legacy tiers: base at MOQ, percentage rule applied' );
+$zero = T2XB_Legacy::offer( array(), array( 'regular_price' => '0' ) + $f );
+ok( 'quote' === T2XB_Price::present( $zero, array( 'currency' => 'GBP', 'prices_open' => true, 'now' => $now ) )['state'], 'legacy zero price -> quote (tier-0 defect never shown)' );
+$bad = T2XB_Legacy::offer( array( '_tiered_price_rules_type' => 'percentage', '_percentage_price_rules' => array( 20 => '100' ) ), $f );
+ok( 'invalid_tier' === T2XB_Price::present( $bad, array( 'currency' => 'GBP', 'prices_open' => true, 'now' => $now ) )['reason'], 'a 100% rule makes a zero tier -> quote' );
+ok( 'stale_price' === T2XB_Price::present( T2XB_Legacy::offer( array(), array( 'modified' => $now - 999999 ) + $f ), array( 'currency' => 'GBP', 'prices_open' => true, 'now' => $now ) )['reason'], 'old modified time -> stale' );
+ok( 'quote' === T2XB_Price::present( T2XB_Legacy::offer( array(), array( 'regular_price' => '' ) + $f ), array( 'currency' => 'GBP', 'prices_open' => true, 'now' => $now ) )['state'], 'empty legacy price -> quote' );
+
 // Purchase guard.
 $p4 = T2XB_Config::load( 'P4', $cfg );
 ok( T2XB_Commerce::allowed( $p4, 4353 ) && T2XB_Commerce::allowed( $p4, 4352 ) && ! T2XB_Commerce::allowed( $p4, 4351 ), 'P4 allowlist' );

@@ -30,6 +30,16 @@
 | D15 | Downloads use a front-end signed link, not REST | REST ignores cookies without a nonce (HTTP 401) |
 | D16 | P4 Your reports defers to the live YouSell report authorisation and download route | Preserve existing authorised reports |
 
+## Decisions after re-QA of dda2089
+
+| # | Decision | Reason |
+|---|---|---|
+| D17 | P4 keeps the existing `theme2exsel-services` child; no P4 child is shipped | That child owns the live report finder, checkout hand-off, CF7 forms and downloads |
+| D18 | P4 purchase guard follows the live `_ys_on_sale` release switch, allows 4352/4353, and always blocks Class C | Package openings are a one-line meta change on the live site (P4 §6) |
+| D19 | Order uploads attach to the existing intake contract only for services whose worker reads one file | No second intake store; e5_orders.php keeps working unchanged |
+| D20 | Legacy catalogue data is read, never backfilled | No writes to live product data; identity validation stays with the registry's own fields |
+| D21 | Family children inherit the parent's saved Customizer values | Switching a live site to a child must not drop its settings |
+
 ## Blockers by project (external owner or decision needed)
 
 | Project | Blocker | Owner |

@@ -74,7 +74,7 @@
       var fs = form.querySelector('fieldset'), status = form.querySelector('.fam-status');
       if (!fs || fs.disabled || !D.rest || busy) return;
       var ok = true, first = null;
-      Array.prototype.forEach.call(form.querySelectorAll('input,textarea'), function (el) {
+      Array.prototype.forEach.call(form.querySelectorAll('input,textarea,select'), function (el) {
         var err = document.getElementById(el.id + '-err'), msg = '';
         if (el.required && ((el.type === 'checkbox' && !el.checked) || (el.type !== 'checkbox' && !el.value.trim()))) msg = el.validationMessage || 'Required';
         else if (el.type === 'email' && el.value && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(el.value)) msg = el.validationMessage || 'Enter a valid email address';

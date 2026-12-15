@@ -35,6 +35,10 @@ class Structure(unittest.TestCase):
             p = profile(sid)
             for page, html in all_pages(sid):
                 with self.subTest(site=sid, page=page):
+                    if p["home"]["template"] == "existing_child":
+                        for m in PRIVATE_MARKERS:
+                            self.assertNotIn(m, html)
+                        continue
                     self.assertEqual(len(re.findall(r"<h1[\s>]", html)), 1, "exactly one h1")
                     self.assertIn('<main id="main"', html)
                     self.assertIn('class="skip" href="#main"', html)
@@ -66,7 +70,7 @@ class Structure(unittest.TestCase):
                             self.assertIn('for="%s"' % m.group(2), html, "label for " + m.group(2))
 
     def test_without_bridge(self):
-        for sid in SITES:
+        for sid in [s for s in SITES if profile(s)["home"]["template"] == "family"]:
             p = profile(sid)
             for pg in [None] + [x["slug"] for x in p["pages"]]:
                 with self.subTest(site=sid, page=pg):
@@ -122,6 +126,32 @@ class Languages(unittest.TestCase):
 
 
 class Sites(unittest.TestCase):
+    def test_p4_old_report_survives_many_newer_orders(self):
+        orders = [{"id": 100, "customer": 7, "paid": True, "status": "completed", "items": [4353], "meta": {"_ys_reports": {"p": {"title": "Oldest authorised report", "html": "", "file": "e" * 32 + ".xlsx"}}}}]
+        orders += [{"id": 200 + i, "customer": 7, "paid": True, "status": "completed", "items": [4353], "meta": {}} for i in range(120)]
+        h = render("P4", shortcode="t2xb_reports", user=7, ys_orders=orders)
+        self.assertIn("Oldest authorised report", h)
+
+    def test_legacy_catalogue_meta(self):
+        now = 1765670000
+        legacy = [
+            {"id": 21, "name": "Legacy UPI product", "regular_price": "19.99", "modified": now, "manage_stock": True, "stock_quantity": 4,
+             "meta": {"_exsel_upi": "GTIN-04006381333931", "_global_unique_id": "4006381333931", "_wcmmq_min_qty": 12, "_tiered_price_rules_type": "percentage", "_percentage_price_rules": {"24": "5"}}},
+            {"id": 22, "name": "Stamp only product", "regular_price": "5.00", "modified": now, "meta": {"envision_gtin14": "04006381333931"}},
+            {"id": 23, "name": "Malformed UPI product", "regular_price": "5.00", "modified": now, "meta": {"_exsel_upi": "guess-123"}},
+            {"id": 24, "name": "M14 GTIN product", "regular_price": "", "modified": now, "meta": {"exsel_upi_gtin_state": "gtin", "exsel_upi_gtin14": "00012345678905", "_wcmmq_min_qty": 6}},
+        ]
+        h = render("P9", "opportunities", products=legacy)
+        self.assertIn("Legacy UPI product", h)
+        self.assertIn("M14 GTIN product", h)
+        self.assertNotIn("Stamp only product", h)
+        self.assertNotIn("Malformed UPI product", h)
+        self.assertIn("<dd>12</dd>", h)
+        self.assertNotIn("GTIN-04006381333931", h, "the registry key never reaches HTML")
+        s = render("P10", None, products=legacy)
+        self.assertIn("Legacy UPI product", s)
+        self.assertIn("Price on request", s, "prices stay gated even with valid legacy prices")
+
     def test_p1_parent_home(self):
         html = render("P1")
         self.assertIn('<main id="main" class="home">', html)
@@ -138,6 +168,26 @@ class Sites(unittest.TestCase):
         self.assertEqual(probe("P1", "mods")["deliver"], "United Kingdom", "P1 Customizer values are not overridden")
         self.assertFalse((__import__("helpers").ROOT / "variants" / "theme2exsel-envision-connect").exists())
 
+    def test_p4_existing_services_theme_kept(self):
+        """YouSell keeps its approved Theme2Exsel Services child (report finder, checkout hand-off)."""
+        s = probe("P4", "stylesheet")
+        self.assertEqual(s["stylesheet"], "theme2exsel-services")
+        self.assertFalse(s["family"])
+        h = render("P4")
+        self.assertIn("ys-search-app", h, "the live report finder shortcode still renders")
+        self.assertIn('class="hero', h)
+        self.assertNotIn("t2x-family", h)
+        self.assertFalse((__import__("helpers").ROOT / "variants" / "theme2exsel-yousell-online").exists())
+
+    def test_p4_upload_shortcode(self):
+        self.assertIn("Sign in to the account that placed the order", render("P4", shortcode="t2xb_order_upload"))
+        h = render("P4", shortcode="t2xb_order_upload", user=7)
+        for field in ('name="order_number"', 'name="market"', 'name="establishment"', 'type="file"', 'role="status"'):
+            self.assertIn(field, h)
+        self.assertRegex(h, r'<label for="(t2xb-up-\d+-o)">')
+        mismatch = render("P4", shortcode="t2xb_order_upload", user=7, child_dir=str(__import__("helpers").ROOT / "variants" / "theme2exsel-exsel-trade"))
+        self.assertIn("Uploads are not available here.", mismatch)
+
     def test_p4_existing_reports_listed(self):
         orders = [
             {"id": 501, "customer": 7, "paid": True, "status": "completed", "items": [4353], "meta": {"_ys_reports": {"passports": {"title": "Existing passport report", "html": "<p>x</p>", "file": "a" * 32 + ".xlsx"}}}},
@@ -145,7 +195,7 @@ class Sites(unittest.TestCase):
             {"id": 503, "customer": 7, "paid": False, "status": "pending", "items": [4353], "meta": {"_ys_reports": {"x": {"title": "Unpaid order report", "html": "", "file": "c" * 32 + ".xlsx"}}}},
             {"id": 504, "customer": 8, "paid": True, "status": "completed", "items": [4353], "meta": {"_ys_reports": {"y": {"title": "Another customer's report", "html": "", "file": "d" * 32 + ".xlsx"}}}},
         ]
-        h = render("P4", "your-reports", user=7, ys_orders=orders)
+        h = render("P4", shortcode="t2xb_reports", user=7, ys_orders=orders)
         self.assertIn("Existing passport report", h)
         self.assertIn("Older package report", h)
         self.assertIn("admin-post.php?action=ys_report_download&amp;order=501&amp;report=passports&amp;_wpnonce=", h)
@@ -163,17 +213,6 @@ class Sites(unittest.TestCase):
         d = render("P10", "delivery-and-tax")
         self.assertIn("Estimated sales tax will be shown before checkout", d)
         self.assertIn("not published yet", render("P10", "returns"))
-
-    def test_p4(self):
-        h = render("P4", "reports")
-        self.assertEqual(h.count(">Available<"), 2)
-        self.assertIn("Profit passports 10-pack", h)
-        self.assertIn("GBP 49, VAT included, one payment", h)
-        self.assertIn(">Closed<", h)
-        self.assertGreaterEqual(h.count(">Not open yet<"), 6)
-        self.assertNotIn("GBP 79, VAT", h.split("Marketplace expansion check")[1].split("</li>")[0])
-        self.assertNotIn("licensed", h.lower())
-        self.assertIn("Sign in to see this.", render("P4", "your-reports"))
 
     def test_p5(self):
         self.assertIn("Sign in to see this.", render("P5", "workspace"))

@@ -77,7 +77,7 @@ def main():
                 if root + "/" + req not in z.namelist():
                     errors.append(name + ": missing " + req)
             prof = json.loads(z.read(root + "/site-profile.json"))
-            if prof["home"]["template"] == "parent_direct":
+            if prof["home"]["template"] != "family":
                 errors.append(name + ": a parent_direct site must not ship a child")
             if prof["slug"] != root or prof != profiles[prof["id"]]:
                 errors.append(name + ": profile differs from config/sites")

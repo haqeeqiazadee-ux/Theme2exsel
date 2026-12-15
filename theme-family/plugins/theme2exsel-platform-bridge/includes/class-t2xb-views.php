@@ -227,7 +227,7 @@ final class T2XB_Views {
 		$rows  = is_callable( $env['reports'] ?? null ) ? (array) call_user_func( $env['reports'], (int) $env['user']['id'] ) : array();
 		$items = array();
 		foreach ( $rows as $r ) {
-			$items[] = array( 'key' => 'r' . (int) $r['id'], 'title' => (string) $r['title'], 'subtitle' => (string) $r['date'], 'actions' => array( array( 'label' => self::t( 'Download' ), 'url' => (string) $r['url'], 'enabled' => ! empty( $r['url'] ) ) ) );
+			$items[] = array( 'key' => 'r-' . t2xb_report_key( (string) $r['id'] ), 'title' => (string) $r['title'], 'subtitle' => (string) $r['date'], 'actions' => array( array( 'label' => self::t( 'Download' ), 'url' => (string) $r['url'], 'enabled' => ! empty( $r['url'] ) ) ) );
 		}
 		return $items ? array( 'state' => 'ok', 'items' => $items, 'message' => self::t( 'Download links are private to your account. New links expire after 15 minutes; reload the page for a fresh one.' ) ) : self::state( 'empty', 'No reports are ready yet.' );
 	}
@@ -491,6 +491,11 @@ final class T2XB_Views {
 	private static function m_usage( $env ) {
 		return self::state( 'unavailable', 'Usage metering is not connected yet.' );
 	}
+}
+
+/** A stable item key from a report id. */
+function t2xb_report_key( $id ) {
+	return strtolower( (string) preg_replace( '/[^a-z0-9-]+/i', '-', $id ) );
 }
 
 /** A stable key from a plan name. */

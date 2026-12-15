@@ -491,6 +491,116 @@ final class T2XB_Idempotency {
 	}
 }
 
+/**
+ * Read-time adapter over the catalogue metadata the existing stores already hold, so the family
+ * views work on today's products without a backfill or any write:
+ *
+ * - Identity: '_exsel_upi' (written by the UPI migration; GTIN-<14> | ASIN-<CC>-<10> | MPN-<XX>-<part>,
+ *   the same format check as envision-assistant-bridge.php t2x_bridge_upi()) or the M14 store-link
+ *   read 'exsel_upi_gtin_state' = 'gtin' with a 14-digit 'exsel_upi_gtin14'. The identity stamp
+ *   ('envision_gtin14', 'envision_asin') is evidence, not a registry resolution: on its own it
+ *   leaves a product UNRESOLVED. The UPI value itself never leaves this function.
+ * - Offer: WooCommerce regular price (set_prices.py shelf price) plus the Tiered Pricing rules
+ *   '_tiered_price_rules_type' = 'percentage' / '_percentage_price_rules' {min_qty: percent},
+ *   freshness from the product's modified time, currency from the store.
+ * - MOQ: '_wcmmq_min_qty' (the min/max quantity plugin set_prices.py writes).
+ * Bridge-native '_t2xb_*' meta, when present, takes precedence.
+ */
+final class T2XB_Legacy {
+	const UPI_FORMAT = '/^(GTIN-\d{14}|ASIN-[A-Z]{2}-[A-Z0-9]{10}|MPN-[A-Z0-9]{2}-.+)$/D';
+
+	/**
+	 * @param array $m Post meta (key => single value).
+	 * @param array $f Product fields: global_unique_id.
+	 * @return array status RESOLVED|UNRESOLVED, has_identity (bool), source, attributes{gtin, asin}
+	 */
+	public static function identity( $m, $f ) {
+		$attrs = array();
+		$gtin  = '';
+		if ( 'gtin' === (string) ( $m['exsel_upi_gtin_state'] ?? '' ) && preg_match( '/^\d{14}$/', (string) ( $m['exsel_upi_gtin14'] ?? '' ) ) ) {
+			$gtin = (string) $m['exsel_upi_gtin14'];
+		}
+		if ( '' === $gtin ) {
+			$gtin = T2XB_Upload::gtin( (string) ( $f['global_unique_id'] ?? '' ) );
+		}
+		if ( '' === $gtin ) {
+			$gtin = T2XB_Upload::gtin( (string) ( $m['envision_gtin14'] ?? '' ) );
+		}
+		if ( '' !== $gtin ) {
+			$attrs['gtin'] = $gtin;
+		}
+		if ( preg_match( '/^[A-Z0-9]{10}$/', strtoupper( (string) ( $m['envision_asin'] ?? '' ) ) ) ) {
+			$attrs['asin'] = strtoupper( (string) $m['envision_asin'] );
+		}
+		$native = strtoupper( (string) ( $m['_t2xb_identity_status'] ?? '' ) );
+		if ( '' !== $native ) {
+			return array( 'status' => $native, 'has_identity' => 'RESOLVED' === $native && '' !== (string) ( $m['_t2xb_identity_ref'] ?? '' ), 'source' => 'bridge', 'attributes' => $attrs );
+		}
+		if ( preg_match( self::UPI_FORMAT, (string) ( $m['_exsel_upi'] ?? '' ) ) ) {
+			return array( 'status' => 'RESOLVED', 'has_identity' => true, 'source' => 'exsel_upi', 'attributes' => $attrs );
+		}
+		if ( 'gtin' === (string) ( $m['exsel_upi_gtin_state'] ?? '' ) && isset( $attrs['gtin'] ) && $attrs['gtin'] === (string) $m['exsel_upi_gtin14'] ) {
+			return array( 'status' => 'RESOLVED', 'has_identity' => true, 'source' => 'upi_gtin', 'attributes' => $attrs );
+		}
+		return array( 'status' => 'UNRESOLVED', 'has_identity' => false, 'source' => '' !== (string) ( $m['_exsel_upi'] ?? '' ) ? 'malformed_upi' : 'not_resolved', 'attributes' => $attrs );
+	}
+
+	/**
+	 * Minimum order quantity (0 = none): the bridge value when set, else the largest of the
+	 * parent theme's own sources (ff_moq, the Min/Max Quantities rule when enabled) and the
+	 * set_prices.py '_wcmmq_min_qty'. Same rule as theme2exsel_catv2_min_order() plus _wcmmq.
+	 */
+	public static function moq( $m ) {
+		if ( isset( $m['_t2xb_moq'] ) && is_numeric( $m['_t2xb_moq'] ) && (int) $m['_t2xb_moq'] > 0 ) {
+			return (int) $m['_t2xb_moq'];
+		}
+		$c = array( 0 );
+		foreach ( array( 'ff_moq', '_wcmmq_min_qty' ) as $k ) {
+			if ( isset( $m[ $k ] ) && is_numeric( $m[ $k ] ) ) {
+				$c[] = (int) $m[ $k ];
+			}
+		}
+		if ( 'yes' === (string) ( $m['min_max_rules'] ?? '' ) && is_numeric( $m['minimum_allowed_quantity'] ?? null ) ) {
+			$c[] = (int) $m['minimum_allowed_quantity'];
+		}
+		$min = max( $c );
+		return $min > 1 ? $min : 0;
+	}
+
+	/**
+	 * Offer for T2XB_Price::present(). Values are passed through, not repaired: an empty or zero
+	 * regular price, a percent of 100 or more, or a non-numeric rule produce a tier that
+	 * T2XB_Price rejects (quote state), never a free or invented price.
+	 *
+	 * @param array $f regular_price, currency, modified (unix), manage_stock, stock_quantity, stock_status.
+	 */
+	public static function offer( $m, $f ) {
+		if ( isset( $m['_t2xb_offer'] ) && is_array( $m['_t2xb_offer'] ) && $m['_t2xb_offer'] ) {
+			return $m['_t2xb_offer'];
+		}
+		$regular = $f['regular_price'] ?? '';
+		$base    = is_numeric( $regular ) ? (float) $regular : null;
+		$moq     = self::moq( $m );
+		$tiers   = array( array( 'min_qty' => max( 1, $moq ), 'unit_price' => $base ) );
+		if ( 'percentage' === (string) ( $m['_tiered_price_rules_type'] ?? '' ) && is_array( $m['_percentage_price_rules'] ?? null ) ) {
+			foreach ( $m['_percentage_price_rules'] as $qty => $pct ) {
+				$ok_pct  = is_numeric( $pct ) && (float) $pct >= 0 && (float) $pct < 100;
+				$tiers[] = array( 'min_qty' => $qty, 'unit_price' => ( null !== $base && $ok_pct ) ? round( $base * ( 1 - (float) $pct / 100 ), 2 ) : 0 );
+			}
+		}
+		$modified = (int) ( $f['modified'] ?? 0 );
+		$stock    = null;
+		if ( $modified > 0 ) {
+			if ( ! empty( $f['manage_stock'] ) && is_numeric( $f['stock_quantity'] ?? null ) ) {
+				$stock = array( 'state' => (int) $f['stock_quantity'] > 0 ? 'in_stock' : 'out_of_stock', 'fetched_at' => $modified );
+			} elseif ( in_array( $f['stock_status'] ?? '', array( 'instock', 'outofstock' ), true ) ) {
+				$stock = array( 'state' => 'instock' === $f['stock_status'] ? 'in_stock' : 'out_of_stock', 'fetched_at' => $modified );
+			}
+		}
+		return array( 'currency' => (string) ( $f['currency'] ?? '' ), 'fetched_at' => $modified, 'tiers' => $tiers, 'stock' => $stock );
+	}
+}
+
 /** Server-side purchase guard: closed gates make products unpurchasable, whatever the UI shows. */
 final class T2XB_Commerce {
 	/**
@@ -500,7 +610,7 @@ final class T2XB_Commerce {
 	 * closed (nothing is purchasable), gated (purchasable only while every listed gate is open),
 	 * allowlist (only the listed product ids, while every listed gate is open).
 	 */
-	public static function allowed( $profile, $product_id ) {
+	public static function allowed( $profile, $product_id, $meta = array() ) {
 		$c    = is_array( $profile['commerce'] ?? null ) ? $profile['commerce'] : array( 'mode' => 'closed' );
 		$mode = (string) ( $c['mode'] ?? 'closed' );
 		if ( 'unchanged' === $mode ) {
@@ -515,7 +625,15 @@ final class T2XB_Commerce {
 			}
 		}
 		if ( 'allowlist' === $mode ) {
-			return in_array( (int) $product_id, array_map( 'intval', (array) ( $c['product_ids'] ?? array() ) ), true );
+			if ( 'C' === (string) ( $meta['_ys_class'] ?? '' ) ) {
+				return false; // done-for-you services stay closed (P4 founder ruling), whatever else says.
+			}
+			if ( in_array( (int) $product_id, array_map( 'intval', (array) ( $c['product_ids'] ?? array() ) ), true ) ) {
+				return true;
+			}
+			// The live YouSell release mechanism: a package opens when its _ys_on_sale meta is 'yes'
+			// (yousell-e5.php ys_e5_gated()), so a founder-approved opening keeps working.
+			return 'yousell_on_sale' === ( $c['live_gate'] ?? '' ) && '' !== (string) ( $meta['_ys_key'] ?? '' ) && 'yes' === (string) ( $meta['_ys_on_sale'] ?? '' );
 		}
 		return 'gated' === $mode && ! empty( $c['gates'] );
 	}

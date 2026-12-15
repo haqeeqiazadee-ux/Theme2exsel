@@ -39,7 +39,7 @@ def packages():
         "theme2exsel-platform-bridge-%s.zip" % PLUGIN_VERSION: (ROOT / "plugins" / "theme2exsel-platform-bridge", "theme2exsel-platform-bridge"),
     }
     for sid, p in profiles().items():
-        if p["home"]["template"] == "parent_direct":
+        if p["home"]["template"] != "family":
             continue
         out["%s-%s.zip" % (p["slug"], CHILD_VERSION)] = (ROOT / "variants" / p["slug"], p["slug"])
     return out
@@ -62,7 +62,7 @@ define( 'T2XB_MODE', 'production' );        // 'preview' only on a non-productio
 
 
 def kit(sid, p, sums):
-    direct = p["home"]["template"] == "parent_direct"
+    direct = p["home"]["template"] != "family"
     child = None if direct else "%s-%s.zip" % (p["slug"], CHILD_VERSION)
     parent = "theme2exsel-parent-%s.zip" % PARENT_VERSION
     plugin = "theme2exsel-platform-bridge-%s.zip" % PLUGIN_VERSION
@@ -70,7 +70,7 @@ def kit(sid, p, sums):
         "site": sid, "name": p["brand"]["name"], "brief": p["brief"],
         "install_order": [f for f in (parent, child, plugin) if f],
         "files": {f: sums[f] for f in (parent, child, plugin) if f},
-        "active_theme": "theme2exsel (parent, no child: existing mu-plugins require get_stylesheet() === 'theme2exsel')" if direct else p["slug"],
+        "active_theme": {"parent_direct": "theme2exsel (parent, no child: existing mu-plugins require get_stylesheet() === 'theme2exsel')", "existing_child": "%s (existing child, kept active and not shipped here)" % p["home"].get("theme", "")}.get(p["home"]["template"], p["slug"]),
         "config_example": "wp-config-example.php",
         "instructions": "theme-family/docs/INSTALL-AND-ROLLBACK.md",
         "closed_gates": sorted(k for k, v in p["gates"].items() if not v["open"]),

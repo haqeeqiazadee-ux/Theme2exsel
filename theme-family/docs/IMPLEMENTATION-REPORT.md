@@ -1,6 +1,11 @@
 # Implementation report: theme2exsel family (eight variations)
 
-**Status: PARTIAL_WITH_BLOCKERS.** Revised after Codex QA rejected c14fc14: see QA-RESPONSE-c14fc14.md for the six findings and their fixes. P1 now runs the parent directly (no child); purchase gates are enforced server-side. All eight variations are implemented and tested locally and ready for independent Codex QA. They are not production-ready: there is no WordPress runtime pass, every backend contract is unverified, and the briefs' business gates stay closed.
+**Status: PARTIAL_WITH_BLOCKERS.** Revised after two QA rounds (QA-RESPONSE-c14fc14.md, QA-RESPONSE-dda2089.md). **Variation layout now:**
+- P1 runs the parent directly, with no child.
+- P4 keeps its existing Theme2Exsel Services child.
+- P5, P6, P7, P8, P9 and P10 are family children (six child packages).
+
+Purchase gates are enforced server-side. Legacy catalogue metadata is read through a read-only adapter. Compatibility with the existing code in the repository is mapped in COMPATIBILITY-MATRIX.md and exercised in tests/test_compat.py. All eight variations are implemented and tested locally and ready for independent Codex QA. They are not production-ready: there is no WordPress runtime pass, every backend contract is unverified, and the briefs' business gates stay closed.
 
 ## Plan and what was done
 

@@ -222,11 +222,16 @@
         "template": {
           "enum": [
             "parent_direct",
+            "existing_child",
             "family"
           ]
         },
         "sections": {
           "type": "array"
+        },
+        "theme": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
         }
       }
     },

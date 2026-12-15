@@ -260,6 +260,19 @@ function theme2exsel_family_theme_mods() {
 	if ( ! $profile ) {
 		return;
 	}
+	// WordPress keeps Customizer values per stylesheet, so switching a live site from the parent
+	// to its child would silently drop the site's logo, menus, enquiry mailbox and every t2x_*
+	// setting. The child reads the parent's saved values underneath its own (its own win).
+	$child  = get_stylesheet();
+	$parent = get_template();
+	if ( $child !== $parent ) {
+		$inherit = static function ( $mods ) use ( $parent ) {
+			$base = get_option( 'theme_mods_' . $parent, array() );
+			return array_merge( is_array( $base ) ? $base : array(), is_array( $mods ) ? $mods : array() );
+		};
+		add_filter( 'option_theme_mods_' . $child, $inherit );
+		add_filter( 'default_option_theme_mods_' . $child, $inherit );
+	}
 	$deliver = isset( $profile['header']['deliver_to'] ) ? (string) $profile['header']['deliver_to'] : '';
 	$region  = isset( $profile['market']['region'] ) ? (string) $profile['market']['region'] : '';
 	$map     = array(
@@ -687,6 +700,8 @@ function theme2exsel_family_field_defs() {
 		'notes'        => array( __( 'Notes', 'theme2exsel' ), 'textarea', 'off', false ),
 		'message'      => array( __( 'Message', 'theme2exsel' ), 'textarea', 'off', false ),
 		'file'         => array( __( 'File (CSV or XLSX, up to 5 MB)', 'theme2exsel' ), 'file', 'off', false ),
+		'market'       => array( __( 'Marketplace country', 'theme2exsel' ), 'select', 'off', true, array( 'UK' => 'UK', 'US' => 'US', 'DE' => 'DE', 'FR' => 'FR', 'IT' => 'IT', 'ES' => 'ES' ) ),
+		'establishment' => array( __( 'Where your seller business is established', 'theme2exsel' ), 'select', 'off', false, array( '' => __( 'Choose (needed for supplier analysis)', 'theme2exsel' ), 'UK' => 'UK', 'IT_ES' => 'Italy or Spain', 'OTHER' => __( 'Elsewhere', 'theme2exsel' ) ) ),
 		'consent'      => array( __( 'I agree that my details are stored to answer this request.', 'theme2exsel' ), 'checkbox', 'off', true ),
 	);
 }
@@ -720,6 +735,7 @@ function theme2exsel_family_form( $form, $heading, $id ) {
 			continue;
 		}
 		list( $label, $type, $auto, $req ) = $defs[ $f ];
+		$options = $defs[ $f ][4] ?? array();
 		$fid = $id . '-' . $f;
 		$r   = $req ? ' required aria-required="true"' : '';
 		echo '<div class="fam-field fam-field--' . esc_attr( $type ) . '">';
@@ -729,6 +745,12 @@ function theme2exsel_family_form( $form, $heading, $id ) {
 			echo '<label for="' . esc_attr( $fid ) . '">' . esc_html( $label ) . ( $req ? ' <span aria-hidden="true">*</span>' : '' ) . '</label>';
 			if ( 'textarea' === $type ) {
 				echo '<textarea id="' . esc_attr( $fid ) . '" name="' . esc_attr( $f ) . '" rows="4" maxlength="4000"' . $r . '></textarea>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- fixed.
+			} elseif ( 'select' === $type ) {
+				echo '<select id="' . esc_attr( $fid ) . '" name="' . esc_attr( $f ) . '"' . $r . '>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- fixed.
+				foreach ( $options as $value => $text ) {
+					echo '<option value="' . esc_attr( $value ) . '">' . esc_html( $text ) . '</option>';
+				}
+				echo '</select>';
 			} elseif ( 'file' === $type ) {
 				echo '<input type="file" id="' . esc_attr( $fid ) . '" name="file" accept=".csv,.xlsx,text/csv,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"' . $r . '>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- fixed.
 			} else {

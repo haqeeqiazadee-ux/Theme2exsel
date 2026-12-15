@@ -5,9 +5,12 @@
  * theme_mod filters, template lookup) is implemented, not faked as no-ops. This is NOT a
  * WordPress runtime; see docs/TEST-RESULTS.md for what still needs one.
  */
-define( 'ABSPATH', __DIR__ . '/' );
+define( 'ABSPATH', sys_get_temp_dir() . '/t2x-wp-' . getmypid() . '/public/' );
 define( 'DAY_IN_SECONDS', 86400 );
 define( 'HOUR_IN_SECONDS', 3600 );
+define( 'OBJECT', 'OBJECT' );
+define( 'ARRAY_A', 'ARRAY_A' );
+define( 'ARRAY_N', 'ARRAY_N' );
 define( 'MINUTE_IN_SECONDS', 60 );
 define( 'WEEK_IN_SECONDS', 604800 );
 define( 'MONTH_IN_SECONDS', 2592000 );
@@ -38,6 +41,23 @@ function do_action( $tag, ...$args ) {
 function add_theme_support( $f, ...$a ) { $GLOBALS['t2x_support'][ $f ] = true; }
 function remove_theme_support( $f ) { unset( $GLOBALS['t2x_support'][ $f ] ); }
 function current_theme_supports( $f ) { return ! empty( $GLOBALS['t2x_support'][ $f ] ); }
+$GLOBALS['t2x_shortcodes'] = array();
+function add_shortcode( $t, $c ) { $GLOBALS['t2x_shortcodes'][ $t ] = $c; }
+function get_stylesheet_uri() { return get_stylesheet_directory_uri() . '/style.css'; }
+function shortcode_atts( $d, $a ) { return array_merge( $d, (array) $a ); }
+function do_shortcode( $content ) {
+	return preg_replace_callback( '/\[([a-z0-9_-]+)([^\]]*)\]/', static function ( $m ) {
+		if ( ! isset( $GLOBALS['t2x_shortcodes'][ $m[1] ] ) ) { return $m[0]; }
+		preg_match_all( '/(\w+)="([^"]*)"/', $m[2], $kv, PREG_SET_ORDER );
+		$atts = array(); foreach ( $kv as $p ) { $atts[ $p[1] ] = $p[2]; }
+		return (string) call_user_func( $GLOBALS['t2x_shortcodes'][ $m[1] ], $atts );
+	}, (string) $content );
+}
+function checked( $a, $b = true, $echo = true ) { $o = ( (string) $a === (string) $b ) ? ' checked=\'checked\'' : ''; if ( $echo ) { echo $o; } return $o; }
+function selected( $a, $b = true, $echo = true ) { $o = ( (string) $a === (string) $b ) ? ' selected=\'selected\'' : ''; if ( $echo ) { echo $o; } return $o; }
+function get_template() { return basename( T2X_TEST_PARENT ); }
+function plugins_url( $p = '', $f = '' ) { return 'https://example.test/wp-content/plugins/x/' . $p; }
+function wp_rand( $a = 0, $b = 0 ) { return 4242; }
 function get_stylesheet() { return basename( T2X_TEST_CHILD ); }
 function get_stylesheet_directory() { return T2X_TEST_CHILD; }
 function get_template_directory() { return T2X_TEST_PARENT; }
@@ -72,7 +92,7 @@ function wp_kses_post( $s ) { return (string) $s; }
 function wp_json_encode( $d, $f = 0 ) { return json_encode( $d, $f ); }
 function wp_parse_args( $a, $d = array() ) { return array_merge( $d, (array) $a ); }
 function wp_parse_url( $u, $c = -1 ) { return parse_url( (string) $u, $c ); }
-function home_url( $p = '' ) { return 'https://example.test' . ( $p ? '/' . ltrim( $p, '/' ) : '/' ); }
+function home_url( $p = '' ) { return 'https://' . ( $GLOBALS['t2x_host'] ?? 'example.test' ) . ( $p ? '/' . ltrim( $p, '/' ) : '/' ); }
 function site_url( $p = '' ) { return home_url( $p ); }
 function rest_url( $p = '' ) { return 'https://example.test/wp-json/' . ltrim( $p, '/' ); }
 function add_query_arg( $k, $v = null, $u = null ) { if ( is_array( $k ) ) { $u = $v; $q = $k; } else { $q = array( $k => $v ); } $u = $u ?? $GLOBALS['t2x_state']['request_uri']; return $u . ( false === strpos( $u, '?' ) ? '?' : '&' ) . http_build_query( $q ); }
@@ -88,8 +108,16 @@ function wp_get_current_user() { return (object) array( 'ID' => $GLOBALS['t2x_st
 function current_user_can( $cap ) { return in_array( $cap, $GLOBALS['t2x_state']['can'], true ); }
 function get_user_meta( $u, $k, $s = false ) { return $GLOBALS['t2x_state']['meta'][ $u ][ $k ] ?? ''; }
 function update_user_meta( $u, $k, $v ) { $GLOBALS['t2x_state']['meta'][ $u ][ $k ] = $v; return true; }
-function get_theme_mod( $k, $d = false ) { return apply_filters( 'theme_mod_' . $k, $d ); }
-function get_option( $k, $d = false ) { return $GLOBALS['t2x_state']['options'][ $k ] ?? $d; }
+function get_theme_mods() { return (array) get_option( 'theme_mods_' . get_stylesheet() ); }
+function get_theme_mod( $k, $d = false ) { $m = get_theme_mods(); return apply_filters( 'theme_mod_' . $k, array_key_exists( $k, $m ) ? $m[ $k ] : $d ); }
+function get_option( $k, $d = false ) { return array_key_exists( $k, $GLOBALS['t2x_state']['options'] ) ? apply_filters( 'option_' . $k, $GLOBALS['t2x_state']['options'][ $k ] ) : apply_filters( 'default_option_' . $k, $d ); }
+function esc_js( $s ) { return addslashes( htmlspecialchars( (string) $s, ENT_QUOTES, 'UTF-8' ) ); }
+function content_url( $p = '' ) { return 'https://' . ( $GLOBALS['t2x_host'] ?? 'example.test' ) . '/wp-content/' . ltrim( $p, '/' ); }
+function update_option( $k, $v, $a = null ) { $GLOBALS['t2x_state']['options'][ $k ] = $v; return true; }
+function add_option( $k, $v = '', $d = '', $a = null ) { if ( array_key_exists( $k, $GLOBALS['t2x_state']['options'] ) ) { return false; } $GLOBALS['t2x_state']['options'][ $k ] = $v; return true; }
+function delete_option( $k ) { unset( $GLOBALS['t2x_state']['options'][ $k ] ); return true; }
+@mkdir( ABSPATH . 'wp-admin/includes', 0777, true );
+file_put_contents( ABSPATH . 'wp-admin/includes/upgrade.php', "<?php\nif ( ! function_exists( 'dbDelta' ) ) { function dbDelta( \$q ) { \$GLOBALS['t2x_dbdelta'][] = \$q; return array(); } }\n" );
 function get_transient( $k ) { return $GLOBALS['t2x_state']['transients'][ $k ] ?? false; }
 function set_transient( $k, $v, $t = 0 ) { $GLOBALS['t2x_state']['transients'][ $k ] = $v; return true; }
 function wp_date( $f, $t = null ) { return gmdate( $f, $t ?? 1765670400 ); }
@@ -160,4 +188,17 @@ function wp_nonce_url( $u, $a = -1 ) { return $u . '&_wpnonce=' . wp_create_nonc
 function wp_mkdir_p( $d ) { return is_dir( $d ) || mkdir( $d, 0700, true ); }
 function get_posts( $a = array() ) { return array(); }
 function is_home() { return false; }
+if ( empty( $GLOBALS['t2x_rest_harness'] ) ) {
+	function wp_insert_post( $a, $e = false ) { $GLOBALS['t2x_inserted'][] = $a; return 1000 + count( $GLOBALS['t2x_inserted'] ); }
+	$GLOBALS['wpdb'] = $GLOBALS['wpdb'] ?? new class() {
+		public $prefix = 'wp_'; public $options = 'wp_options'; public $postmeta = 'wp_postmeta'; public $posts = 'wp_posts';
+		public function prepare( $q, ...$a ) { return $q; }
+		public function query( $q ) { return false; }
+		public function get_var( $q ) { return null; }
+		public function get_col( $q ) { return array(); }
+		public function get_results( $q, $o = 'OBJECT' ) { return array(); }
+		public function get_charset_collate() { return ''; }
+		public function esc_like( $s ) { return $s; }
+	};
+}
 require __DIR__ . '/wp-autostubs.php';

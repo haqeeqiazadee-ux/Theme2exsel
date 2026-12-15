@@ -47,191 +47,33 @@
   "nav": [
     {
       "label": "Reports",
-      "page": "reports"
+      "url_path": "/"
     },
     {
-      "label": "How it works",
-      "page": "how-it-works"
+      "label": "Your account",
+      "route": "account"
     },
     {
-      "label": "Send your list",
-      "page": "send-your-list"
-    },
-    {
-      "label": "Your reports",
-      "page": "your-reports"
-    },
-    {
-      "label": "Help",
-      "page": "help"
+      "label": "Upload for an order",
+      "url_path": "/upload/"
     }
   ],
   "home": {
-    "template": "family",
-    "sections": [
-      {
-        "type": "hero",
-        "kicker": "Seller reports · fixed price · one payment",
-        "heading": "Know if it makes money before you buy stock",
-        "text": "Fixed-price reports for sellers on Amazon, eBay and TikTok Shop. Each report line is matched to one product identity; lines we cannot match are listed as unmatched, never guessed."
-      },
-      {
-        "type": "module",
-        "module": "service_packages",
-        "heading": "Reports you can order"
-      },
-      {
-        "type": "steps",
-        "heading": "How a report is made",
-        "items": [
-          {
-            "title": "Order",
-            "text": "Pay once. Nothing renews."
-          },
-          {
-            "title": "Send your list",
-            "text": "Upload a product list or links after ordering."
-          },
-          {
-            "title": "Get the report",
-            "text": "Download it from your account when it is ready."
-          }
-        ]
-      },
-      {
-        "type": "notice",
-        "tone": "info",
-        "text": "We guide; we do not operate your seller account, supply stock or promise earnings."
-      }
-    ]
+    "template": "existing_child",
+    "theme": "theme2exsel-services",
+    "theme_source": "sources/amazon-b2b/current/integrations/yousell/theme2exsel-services",
+    "note": "YouSell runs the approved Theme2Exsel Services child (E5 seller services edition), which owns the report finder, signup, cart/Stripe checkout hand-off, CF7 forms and the order-details report downloads. The kit keeps it active and ships no P4 child; the bridge adds a server-side purchase guard, an order-linked upload shortcode on the existing intake contract and an optional reports shortcode."
   },
-  "pages": [
-    {
-      "slug": "reports",
-      "title": "Reports",
-      "sections": [
-        {
-          "type": "module",
-          "module": "service_packages",
-          "heading": "All reports"
-        },
-        {
-          "type": "notice",
-          "tone": "info",
-          "text": "Done-for-you services are closed. Other reports open one at a time after their release checks."
-        }
-      ]
-    },
-    {
-      "slug": "how-it-works",
-      "title": "How it works",
-      "sections": [
-        {
-          "type": "steps",
-          "heading": "From order to report",
-          "items": [
-            {
-              "title": "1. Order",
-              "text": "Choose a report and pay once (VAT included)."
-            },
-            {
-              "title": "2. Upload",
-              "text": "Send a CSV or XLSX list, or product links, from the upload page."
-            },
-            {
-              "title": "3. Matching",
-              "text": "Each line is matched to one product identity. Unmatched lines are reported as unmatched."
-            },
-            {
-              "title": "4. Download",
-              "text": "Your report appears under Your reports with a private, expiring download link."
-            }
-          ]
-        },
-        {
-          "type": "points",
-          "heading": "What we do not do",
-          "items": [
-            {
-              "title": "No account operation",
-              "text": "We never sign in to, or change, your seller accounts."
-            },
-            {
-              "title": "No earnings claims",
-              "text": "Reports show arithmetic and evidence, not promises."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "send-your-list",
-      "title": "Send your product list",
-      "sections": [
-        {
-          "type": "form",
-          "form": "intake",
-          "heading": "Upload for an order"
-        },
-        {
-          "type": "notice",
-          "tone": "info",
-          "text": "Accepted: CSV or XLSX up to 5 MB, or product links. Files are stored privately and only used for your order."
-        }
-      ]
-    },
-    {
-      "slug": "your-reports",
-      "title": "Your reports",
-      "sections": [
-        {
-          "type": "module",
-          "module": "order_progress",
-          "heading": "Order progress"
-        },
-        {
-          "type": "module",
-          "module": "report_downloads",
-          "heading": "Downloads"
-        }
-      ]
-    },
-    {
-      "slug": "help",
-      "title": "Help",
-      "sections": [
-        {
-          "type": "points",
-          "heading": "Questions",
-          "items": [
-            {
-              "title": "Cancellation",
-              "text": "You have 14 days to cancel. If you ask us to start the report sooner, you confirm that at checkout."
-            },
-            {
-              "title": "Unmatched lines",
-              "text": "A line we cannot match to one product is shown as unmatched, so you can check it yourself."
-            }
-          ]
-        }
-      ]
-    }
-  ],
-  "required_pages": [
-    "reports",
-    "how-it-works",
-    "send-your-list",
-    "your-reports",
-    "help"
-  ],
+  "pages": [],
+  "required_pages": [],
   "forms": {
     "intake": {
       "gate": "intake_upload",
       "fields": [
         "order_number",
-        "file",
-        "links",
-        "notes"
+        "market",
+        "establishment",
+        "file"
       ]
     }
   },
@@ -389,6 +231,12 @@
     ],
     "gates": [
       "two_package_exception"
-    ]
+    ],
+    "live_gate": "yousell_on_sale",
+    "note": "Products 4352/4353 under the founder exception, plus any package the live YouSell release mechanism opens (_ys_on_sale=yes); Class C never."
+  },
+  "shortcodes": {
+    "t2xb_order_upload": "intake",
+    "t2xb_reports": "report_downloads"
   }
 }

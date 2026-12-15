@@ -22,3 +22,4 @@ require_once T2XB_DIR . '/includes/class-t2xb-core.php';
 require_once T2XB_DIR . '/includes/class-t2xb-adapters.php';
 require_once T2XB_DIR . '/includes/class-t2xb-views.php';
 require_once T2XB_DIR . '/includes/wp-integration.php';
+require_once T2XB_DIR . '/includes/shortcodes.php';

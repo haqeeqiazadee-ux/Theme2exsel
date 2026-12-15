@@ -43,6 +43,10 @@ function t2xb_site_ok() {
 		// P1 runs the parent itself; the family layer stays inactive there.
 		return 'theme2exsel' === get_stylesheet();
 	}
+	if ( 'existing_child' === ( $p['home']['template'] ?? '' ) ) {
+		// P4 keeps its approved existing child (theme2exsel-services) active.
+		return '' !== (string) ( $p['home']['theme'] ?? '' ) && $p['home']['theme'] === get_stylesheet() && 'theme2exsel' === get_template();
+	}
 	if ( ! function_exists( 'theme2exsel_family_profile' ) ) {
 		return false;
 	}
@@ -109,31 +113,76 @@ function t2xb_http( $url, $headers, $body, $timeout ) {
 	return array( (int) wp_remote_retrieve_response_code( $r ), (string) wp_remote_retrieve_body( $r ) );
 }
 
-/** Published products as view rows (identity status from backend-written meta; never guessed). */
+/** Published products as view rows, read through the legacy catalogue adapter (no writes). */
 function t2xb_products( $filter ) {
 	if ( ! function_exists( 'wc_get_products' ) ) {
 		return array();
 	}
-	$args = array( 'status' => 'publish', 'limit' => min( 48, (int) ( $filter['limit'] ?? 24 ) ), 'orderby' => 'date', 'order' => 'DESC' );
-	$rows = array();
+	$args     = array( 'status' => 'publish', 'limit' => min( 48, (int) ( $filter['limit'] ?? 24 ) ), 'orderby' => 'date', 'order' => 'DESC' );
+	$currency = function_exists( 'get_woocommerce_currency' ) ? (string) get_woocommerce_currency() : '';
+	$rows     = array();
 	foreach ( wc_get_products( $args ) as $product ) {
-		$id     = $product->get_id();
-		$status = (string) get_post_meta( $id, '_t2xb_identity_status', true );
-		$rows[] = array(
-			'ref'                => 'p' . $id,
-			'title'              => $product->get_name(),
-			'url'                => get_permalink( $id ),
-			'identity_status'    => $status,
-			'has_identity'       => 'RESOLVED' === $status && '' !== (string) get_post_meta( $id, '_t2xb_identity_ref', true ),
-			'gtin'               => (string) $product->get_meta( '_global_unique_id' ),
-			'brand'              => (string) $product->get_meta( '_t2xb_brand' ),
-			'moq'                => (int) get_post_meta( $id, '_t2xb_moq', true ),
-			'demand_band'        => (string) get_post_meta( $id, '_t2xb_demand_band', true ),
-			'lead_time_days'     => (int) get_post_meta( $id, '_t2xb_lead_time_days', true ),
-			'offer'              => (array) get_post_meta( $id, '_t2xb_offer', true ),
-		);
+		$row = t2xb_product_row( $product, $currency );
+		if ( $row ) {
+			$rows[] = $row;
+		}
 	}
 	return $rows;
+}
+
+/** One product through T2XB_Legacy; the registry key itself is never copied out. */
+function t2xb_product_row( $product, $currency ) {
+	$id   = (int) $product->get_id();
+	$keys = array( '_t2xb_identity_status', '_t2xb_identity_ref', '_t2xb_offer', '_t2xb_moq', '_t2xb_demand_band', '_t2xb_lead_time_days', '_t2xb_brand', '_exsel_upi', 'exsel_upi_gtin_state', 'exsel_upi_gtin14', 'envision_gtin14', 'envision_asin', '_tiered_price_rules_type', '_percentage_price_rules', '_wcmmq_min_qty', 'ff_moq', 'min_max_rules', 'minimum_allowed_quantity' );
+	$m    = array();
+	foreach ( $keys as $k ) {
+		$v = get_post_meta( $id, $k, true );
+		if ( '' !== $v && null !== $v ) {
+			$m[ $k ] = $v;
+		}
+	}
+	$modified = $product->get_date_modified();
+	$fields   = array(
+		'global_unique_id' => method_exists( $product, 'get_global_unique_id' ) ? (string) $product->get_global_unique_id() : (string) get_post_meta( $id, '_global_unique_id', true ),
+		'regular_price'    => (string) $product->get_regular_price(),
+		'currency'         => $currency,
+		'modified'         => $modified ? (int) $modified->getTimestamp() : 0,
+		'manage_stock'     => (bool) $product->get_manage_stock(),
+		'stock_quantity'   => $product->get_stock_quantity(),
+		'stock_status'     => (string) $product->get_stock_status(),
+	);
+	$identity = T2XB_Legacy::identity( $m, $fields );
+	return array_merge(
+		$identity['attributes'],
+		array(
+			'ref'             => 'p' . $id,
+			'title'           => $product->get_name(),
+			'url'             => get_permalink( $id ),
+			'identity_status' => $identity['status'],
+			'has_identity'    => $identity['has_identity'],
+			'brand'           => (string) ( $m['_t2xb_brand'] ?? '' ),
+			'moq'             => T2XB_Legacy::moq( $m ),
+			'demand_band'     => (string) ( $m['_t2xb_demand_band'] ?? '' ),
+			'lead_time_days'  => (int) ( $m['_t2xb_lead_time_days'] ?? 0 ),
+			'offer'           => T2XB_Legacy::offer( $m, $fields ),
+		)
+	);
+}
+
+/** Every order of a customer, page by page (no silent cap). */
+function t2xb_each_customer_order( $uid, $callback ) {
+	if ( ! function_exists( 'wc_get_orders' ) || $uid <= 0 ) {
+		return;
+	}
+	for ( $page = 1; $page <= 1000; $page++ ) {
+		$batch = wc_get_orders( array( 'customer_id' => (int) $uid, 'limit' => 50, 'page' => $page, 'orderby' => 'date', 'order' => 'DESC' ) );
+		foreach ( (array) $batch as $order ) {
+			call_user_func( $callback, $order );
+		}
+		if ( count( (array) $batch ) < 50 ) {
+			return;
+		}
+	}
 }
 
 /** Requests the user sent on this site. */
@@ -145,25 +194,21 @@ function t2xb_user_requests( $uid ) {
 	return $out;
 }
 
-/** The user's report orders (P4 packages only). */
+/** The user's report orders (any YouSell package), all pages. */
 function t2xb_user_orders( $uid ) {
-	if ( ! function_exists( 'wc_get_orders' ) ) {
-		return array();
-	}
 	$out = array();
-	foreach ( wc_get_orders( array( 'customer_id' => (int) $uid, 'limit' => 20 ) ) as $order ) {
-		$ids = array();
-		foreach ( $order->get_items() as $item ) {
-			$ids[] = (int) $item->get_product_id();
+	t2xb_each_customer_order(
+		(int) $uid,
+		static function ( $order ) use ( &$out ) {
+			foreach ( $order->get_items() as $item ) {
+				$pid = (int) $item->get_product_id();
+				if ( in_array( $pid, array( 4352, 4353 ), true ) || '' !== (string) get_post_meta( $pid, '_ys_key', true ) ) {
+					$out[] = array( 'number' => $order->get_id(), 'date' => $order->get_date_created() ? $order->get_date_created()->date( 'Y-m-d' ) : '', 'state_label' => wc_get_order_status_name( $order->get_status() ) );
+					return;
+				}
+			}
 		}
-		$is_package = false;
-		foreach ( $ids as $pid ) {
-			$is_package = $is_package || in_array( $pid, array( 4352, 4353 ), true ) || '' !== (string) get_post_meta( $pid, '_ys_key', true );
-		}
-		if ( $is_package ) {
-			$out[] = array( 'number' => $order->get_id(), 'date' => $order->get_date_created() ? $order->get_date_created()->date( 'Y-m-d' ) : '', 'state_label' => wc_get_order_status_name( $order->get_status() ) );
-		}
-	}
+	);
 	return $out;
 }
 
@@ -174,20 +219,23 @@ function t2xb_user_orders( $uid ) {
  */
 function t2xb_user_reports( $uid ) {
 	$out = array();
-	if ( function_exists( 'wc_get_orders' ) && function_exists( 'ys_report_allowed' ) && function_exists( 'ys_order_reports' ) ) {
-		foreach ( wc_get_orders( array( 'customer_id' => (int) $uid, 'limit' => 50 ) ) as $order ) {
-			if ( ! ys_report_allowed( $order, (int) $uid ) ) {
-				continue;
+	if ( function_exists( 'ys_report_allowed' ) && function_exists( 'ys_order_reports' ) ) {
+		t2xb_each_customer_order(
+			(int) $uid,
+			static function ( $order ) use ( &$out, $uid ) {
+				if ( ! ys_report_allowed( $order, (int) $uid ) ) {
+					return;
+				}
+				foreach ( ys_order_reports( $order ) as $key => $report ) {
+					$out[] = array(
+						'id'    => 'ys-' . (int) $order->get_id() . '-' . sanitize_key( (string) $key ),
+						'title' => (string) $report['title'],
+						'date'  => $order->get_date_paid() ? $order->get_date_paid()->date( 'Y-m-d' ) : '',
+						'url'   => wp_nonce_url( admin_url( 'admin-post.php?action=ys_report_download&order=' . $order->get_id() . '&report=' . rawurlencode( (string) $key ) ), 'ys_report_' . $order->get_id() . '_' . $key ),
+					);
+				}
 			}
-			foreach ( ys_order_reports( $order ) as $key => $report ) {
-				$out[] = array(
-					'id'    => (int) $order->get_id() * 1000 + count( $out ),
-					'title' => (string) $report['title'],
-					'date'  => $order->get_date_paid() ? $order->get_date_paid()->date( 'Y-m-d' ) : '',
-					'url'   => wp_nonce_url( admin_url( 'admin-post.php?action=ys_report_download&order=' . $order->get_id() . '&report=' . rawurlencode( (string) $key ) ), 'ys_report_' . $order->get_id() . '_' . $key ),
-				);
-			}
-		}
+		);
 	}
 	foreach ( get_posts( array( 'post_type' => 't2xb_file', 'post_status' => 'private', 'author' => (int) $uid, 'numberposts' => 20, 'meta_key' => '_t2xb_site', 'meta_value' => t2xb_site_id() ) ) as $p ) { // phpcs:ignore WordPress.DB.SlowDBQuery
 		$out[] = array( 'id' => $p->ID, 'title' => get_the_title( $p ), 'date' => get_the_date( 'Y-m-d', $p ), 'url' => t2xb_download_url( $p->ID ) );
@@ -356,7 +404,7 @@ function t2xb_rest_submit( WP_REST_Request $req ) {
 		}
 		$fields[ $f ] = mb_substr( $val, 0, 'message' === $f ? 4000 : 200 );
 	}
-	foreach ( array( 'name', 'email', 'order_number' ) as $required ) {
+	foreach ( array( 'name', 'email', 'order_number', 'market' ) as $required ) {
 		if ( in_array( $required, (array) $def['fields'], true ) && '' === $fields[ $required ] ) {
 			$errors[] = $required;
 		}
@@ -407,12 +455,29 @@ function t2xb_rest_submit( WP_REST_Request $req ) {
 		}
 		$file = array( 'tmp' => (string) $f['tmp_name'], 'type' => $check['type'], 'name' => sanitize_file_name( (string) $f['name'] ) );
 	}
+	$intake = null;
+	if ( 'intake' === $form ) {
+		$intake = t2xb_p4_intake_target( (string) $fields['order_number'], $uid, $profile, $req );
+		if ( isset( $intake['error'] ) ) {
+			return new WP_REST_Response( array( 'code' => $intake['error'], 'message' => $intake['message'] ), $intake['status'] );
+		}
+	}
 	// Exactly one concurrent request with this key gets past this line.
 	if ( ! T2XB_Idempotency::claim( 't2xb_claim_slot', $idem['slot'] ) ) {
 		$now = t2xb_slot_value( $idem['slot'] );
 		return t2xb_replay( false === $now ? 'pending' : $now );
 	}
 	$file_meta = null;
+	if ( $intake ) {
+		$done = t2xb_p4_intake_write( $intake, $req, $uid );
+		if ( isset( $done['error'] ) ) {
+			t2xb_slot_release( $idem['slot'] );
+			return new WP_REST_Response( array( 'code' => $done['error'], 'message' => $done['message'] ), $done['status'] );
+		}
+		$fields['order_item'] = (int) $intake['item_id'];
+		$fields['service']    = $intake['key'];
+		$file                 = null; // the existing intake store holds the data; no second copy.
+	}
 	if ( $file ) {
 		$dest = t2xb_private_dir() . '/' . bin2hex( random_bytes( 16 ) ) . '.' . $file['type'];
 		if ( ! t2xb_accept_upload( $file['tmp'], $dest ) ) {
@@ -469,6 +534,106 @@ function t2xb_rest_submit( WP_REST_Request $req ) {
 	return new WP_REST_Response( $body, 201 );
 }
 
+/**
+ * P4 order-linked upload, on the existing YouSell worker contract (integrations/yousell/
+ * mu-plugins/yousell-workflows.php and e5_orders.php): the order must exist, belong to the
+ * signed-in customer, be paid (processing/completed), and contain a purchasable package whose
+ * service takes exactly one uploaded file, with no intake attached yet and no fulfilment started.
+ * Nothing is accepted when the YouSell functions are not loaded.
+ *
+ * @return array target {order, item, item_id, key, file_field} or {error, message, status}
+ */
+function t2xb_p4_intake_target( $order_number, $uid, $profile, $req ) {
+	$fail = static function ( $code, $message, $status = 422 ) {
+		return array( 'error' => $code, 'message' => $message, 'status' => $status );
+	};
+	foreach ( array( 'ys_intake_table', 'ys_workflow_validate', 'ys_intake_directory', 'ys_intake_load', 'wc_get_order' ) as $fn ) {
+		if ( ! function_exists( $fn ) ) {
+			return $fail( 'intake_unavailable', __( 'Report uploads are not available on this site right now.', 'theme2exsel-platform-bridge' ), 503 );
+		}
+	}
+	$not_found = __( 'We could not find a paid order of yours with that number that takes an uploaded file.', 'theme2exsel-platform-bridge' );
+	if ( ! preg_match( '/^\d{1,12}$/', $order_number ) ) {
+		return $fail( 'order', $not_found );
+	}
+	$order = wc_get_order( (int) $order_number );
+	// Same answer for "no such order" and "someone else's order": no order enumeration.
+	if ( ! $order || ! method_exists( $order, 'get_customer_id' ) || (int) $order->get_customer_id() !== (int) $uid ) {
+		return $fail( 'order', $not_found );
+	}
+	if ( ! $order->is_paid() || ! $order->get_date_paid() || ! $order->has_status( array( 'processing', 'completed' ) ) ) {
+		return $fail( 'order_unpaid', __( 'This order is not paid yet. Upload your file after payment.', 'theme2exsel-platform-bridge' ) );
+	}
+	$needs = t2xb_p4_file_services();
+	foreach ( $order->get_items() as $item_id => $item ) {
+		$pid = (int) $item->get_product_id();
+		$key = (string) get_post_meta( $pid, '_ys_key', true );
+		if ( ! isset( $needs[ $key ] ) || ! t2xb_purchase_allowed( $pid ) ) {
+			continue;
+		}
+		if ( '' !== (string) $item->get_meta( '_ys_intake_ref' ) || '' !== (string) $order->get_meta( '_ys_fulfil_' . $key ) ) {
+			return $fail( 'intake_exists', __( 'This order already has its report details, or the report has started. Contact us to change them.', 'theme2exsel-platform-bridge' ), 409 );
+		}
+		return array( 'order' => $order, 'item' => $item, 'item_id' => (int) $item_id, 'key' => $key, 'file_field' => $needs[ $key ] );
+	}
+	return $fail( 'order', $not_found );
+}
+
+/**
+ * Services whose existing worker reads exactly one uploaded table (yousell-workflows.php
+ * $needed). Multi-file services keep their original pre-payment upload flow.
+ */
+function t2xb_p4_file_services() {
+	return array( 'supplier-analysis' => 'supplier', 'route-plan' => 'quotes' );
+}
+
+/**
+ * Write the intake exactly as yousell-workflows.php does (JSON envelope in ys_intake_directory(),
+ * 0600, owner/service/expiry) and attach _ys_intake_ref/_ys_intake_owner to the order item, so
+ * e5_orders.php loads it through ys_intake_load(). Parsing and validation are the live
+ * ys_intake_table()/ys_workflow_validate(), unchanged.
+ */
+function t2xb_p4_intake_write( $t, $req, $uid ) {
+	$lock = 't2xb_intake_' . (int) $t['order']->get_id() . '_' . (int) $t['item_id'];
+	if ( ! t2xb_claim_slot( $lock, 'pending' ) ) {
+		return array( 'error' => 'intake_exists', 'message' => __( 'This order already has its report details.', 'theme2exsel-platform-bridge' ), 'status' => 409 );
+	}
+	$files = $req->get_file_params();
+	try {
+		$data = array(
+			'market'        => strtoupper( sanitize_text_field( (string) $req->get_param( 'market' ) ) ),
+			'establishment' => strtoupper( sanitize_text_field( (string) $req->get_param( 'establishment' ) ) ),
+			'identifier'    => '',
+			'identifiers'   => array(),
+			'files'         => array( $t['file_field'] => ys_intake_table( $files['file'] ?? array() ) ),
+		);
+		ys_workflow_validate( $t['key'], $data );
+		$json = wp_json_encode( array( 'owner' => (int) $uid, 'created' => time(), 'expires' => time() + 35 * DAY_IN_SECONDS, 'service' => $t['key'], 'data' => $data ) );
+		if ( strlen( (string) $json ) > 10 * 1024 * 1024 ) {
+			throw new Exception( __( 'The file is too large.', 'theme2exsel-platform-bridge' ) );
+		}
+		$dir = ys_intake_directory();
+		if ( ! is_dir( $dir ) && ! mkdir( $dir, 0700, true ) ) {
+			throw new Exception( __( 'Secure file storage is unavailable. Please try again later.', 'theme2exsel-platform-bridge' ) );
+		}
+		$ref  = bin2hex( random_bytes( 16 ) );
+		$path = $dir . '/' . $ref . '.json';
+		if ( file_put_contents( $path, $json, LOCK_EX ) !== strlen( $json ) || ! chmod( $path, 0600 ) ) {
+			@unlink( $path ); // phpcs:ignore WordPress.PHP.NoSilencedErrors
+			throw new Exception( __( 'Secure file storage is unavailable. Please try again later.', 'theme2exsel-platform-bridge' ) );
+		}
+		ys_intake_load( $ref, (int) $uid, $t['key'] ); // read back through the worker's own loader.
+		$t['item']->add_meta_data( '_ys_intake_ref', $ref, true );
+		$t['item']->add_meta_data( '_ys_intake_owner', (int) $uid, true );
+		$t['item']->save();
+	} catch ( Exception $e ) {
+		t2xb_slot_release( $lock );
+		return array( 'error' => 'intake_invalid', 'message' => $e->getMessage(), 'status' => 422 );
+	}
+	t2xb_slot_set( $lock, $ref );
+	return array( 'ref' => $ref );
+}
+
 /** Answer a repeated key: the first reference, or 409 while the first request is still running. */
 function t2xb_replay( $value ) {
 	if ( 'pending' === $value ) {
@@ -520,9 +685,9 @@ function t2xb_download_serve( $token, $uid ) {
 			return $deny( 404, __( 'Nothing to export.', 'theme2exsel-platform-bridge' ) );
 		}
 		$fh = fopen( 'php://temp', 'w+' );
-		fputcsv( $fh, array( 'line', 'status', 'reason', 'gtin', 'asin', 'mpn', 'brand', 'title' ), ',', '"', '' );
+		fputcsv( $fh, array( 'line', 'status', 'reason', 'value_in_file', 'gtin', 'asin', 'mpn', 'brand', 'title' ), ',', '"', '' );
 		foreach ( (array) $res['lines'] as $l ) {
-			fputcsv( $fh, array_map( array( 'T2XB_Upload', 'safe_cell' ), array( $l['line'], $l['status'] ?? '', $l['reason'] ?? '', $l['gtin'] ?? '', $l['asin'] ?? '', $l['mpn'] ?? '', $l['brand'] ?? '', $l['title'] ?? '' ) ), ',', '"', '' );
+			fputcsv( $fh, array_map( array( 'T2XB_Upload', 'safe_cell' ), array( $l['line'], $l['status'] ?? '', $l['reason'] ?? '', $l['raw'] ?? '', $l['gtin'] ?? '', $l['asin'] ?? '', $l['mpn'] ?? '', $l['brand'] ?? '', $l['title'] ?? '' ) ), ',', '"', '' );
 		}
 		rewind( $fh );
 		return array( 'status' => 200, 'message' => '', 'type' => 'text/csv; charset=utf-8', 'filename' => 'results.csv', 'body' => (string) stream_get_contents( $fh ) );
@@ -579,7 +744,11 @@ function t2xb_purchase_allowed( $product_id ) {
 	if ( 'unchanged' === ( $p['commerce']['mode'] ?? '' ) ) {
 		return true;
 	}
-	return t2xb_site_ok() && T2XB_Commerce::allowed( $p, (int) $product_id );
+	$meta = array();
+	foreach ( array( '_ys_key', '_ys_class', '_ys_on_sale' ) as $k ) {
+		$meta[ $k ] = (string) get_post_meta( (int) $product_id, $k, true );
+	}
+	return t2xb_site_ok() && T2XB_Commerce::allowed( $p, (int) $product_id, $meta );
 }
 
 /** Product ids in a cart or order that may not be bought. */

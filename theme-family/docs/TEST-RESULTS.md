@@ -1,5 +1,16 @@
 # Test results
 
+**Re-run after re-QA of dda2089** (QA-RESPONSE-dda2089.md): 72 unittest tests OK, including test_compat, which loads the real envision-connect mu-plugins and the real YouSell mu-plugins and Services child. Also:
+
+- 94/94 PHP unit assertions.
+- 8 profiles PASS.
+- 8 packages (parent, bridge, 6 children) and 8 kits PASS.
+- compat_inventory: 0 static problems.
+- Inherited harnesses identical to the reference.
+- 28 browser checks clean; P1 home pixel-identical to the reference.
+- 0 whitespace warnings in new or modified files.
+- Three regression tests were each confirmed to fail on the pre-fix code.
+
 **Re-run after Codex QA on c14fc14** (see QA-RESPONSE-c14fc14.md): 51 unittest tests OK; 83/83 PHP unit assertions; 8 profiles PASS; 9 packages (parent, bridge, 7 children; P1 has no child) and 8 kits PASS; inherited harnesses identical to the reference; 32 browser checks with 0 console errors, 0 failed requests, 0 overflow, focus visible, P1 home pixel-identical to the reference at 360 and 1366 px; whitespace: 0 warnings in new or modified files. The concurrency regression test was run 8 times (all pass) and confirmed to fail against a non-atomic claim. Figures below this line describe the original c14fc14 run where they differ.
 
 Run on 2026-12-14 in the task sandbox: Python 3.11.18, PHP 8.3.6 CLI, Node 22, Playwright 1.63 with Chromium 158. Repository base commit `a08896d` (origin/main), branch `codex/theme-family-variants`. Every line below is from an actual run; nothing is extrapolated.

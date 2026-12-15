@@ -23,7 +23,7 @@ REPO = ROOT.parent
 OUT = ROOT / "docs" / "screenshots"
 SITES = ["P1", "P10", "P4", "P5", "P6", "P7", "P8", "P9"]
 VIEWPORTS = [(360, 800), (768, 1024), (1366, 900)]
-KEY_PAGE = {"P1": None, "P10": "delivery-and-tax", "P4": "reports", "P5": "workspace", "P6": "trends", "P7": "work-with-us", "P8": "profit-sheet", "P9": "opportunities"}
+KEY_PAGE = {"P1": None, "P10": "delivery-and-tax", "P4": None, "P5": "workspace", "P6": "trends", "P7": "work-with-us", "P8": "profit-sheet", "P9": "opportunities"}
 
 
 BASE_URL = ""
@@ -105,6 +105,8 @@ def main():
         browser = p.chromium.launch()
         for sid in SITES:
             pr = profile(sid)
+            if pr["home"]["template"] == "existing_child":
+                continue  # the existing child's own presentation is unchanged by this kit (see tests/test_compat.py)
             pages = [pg["slug"] for pg in pr["pages"]]
             common = {"slug": pr["slug"], "site_id": sid, "bridge": True, "pages": pages}
             if pr["home"]["template"] == "parent_direct":

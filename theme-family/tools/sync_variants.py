@@ -68,7 +68,7 @@ def main():
     for path in sorted(CONFIG.glob("*.json")):
         profile = json.loads(path.read_text(encoding="utf-8"))
         target = VARIANTS / profile["slug"]
-        if profile["home"]["template"] == "parent_direct":
+        if profile["home"]["template"] != "family":
             # runs the parent itself (no child theme); a stale child folder is an error
             if check and target.exists():
                 bad.append(profile["slug"] + " (parent_direct site must have no child)")

@@ -1,0 +1,828 @@
+{
+ "problems": [],
+ "sites": {
+  "P1": {
+   "kept_theme": "parent theme2exsel (no child)",
+   "active": [
+    "theme2exsel",
+    "theme2exsel"
+   ],
+   "files": [
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-assistant-bridge.php",
+     "functions": 148,
+     "collisions": [],
+     "theme_calls": 10,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [
+      "rest_api_init",
+      "woocommerce_checkout_create_order",
+      "woocommerce_store_api_checkout_update_order_from_request"
+     ],
+     "routes": [
+      "t2x-assistant/v1",
+      "t2x-catalogue/v1"
+     ],
+     "route_collisions": [],
+     "bridge_reads": [
+      "_exsel_upi",
+      "envision_gtin14",
+      "ff_moq"
+     ]
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-assistant-widget.php",
+     "functions": 18,
+     "collisions": [],
+     "theme_calls": 3,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [
+      "rest_api_init"
+     ],
+     "routes": [
+      "t2x-assistant/v1"
+     ],
+     "route_collisions": [],
+     "bridge_reads": []
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-cart-price-guard.php",
+     "functions": 17,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [
+      "woocommerce_checkout_create_order",
+      "woocommerce_is_purchasable",
+      "woocommerce_valid_order_statuses_for_payment",
+      "woocommerce_variation_is_purchasable"
+     ],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": [
+      "_percentage_price_rules",
+      "_tiered_price_rules_type"
+     ]
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-cart-session.php",
+     "functions": 4,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": []
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-checkout-guards.php",
+     "functions": 6,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": [
+      "ff_moq"
+     ]
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-click-id.php",
+     "functions": 12,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [
+      "rest_api_init",
+      "woocommerce_checkout_create_order"
+     ],
+     "routes": [
+      "envision/v1"
+     ],
+     "route_collisions": [],
+     "bridge_reads": []
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-com-css.php",
+     "functions": 1,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": []
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-company-details.php",
+     "functions": 8,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": []
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-consumer-terms.php",
+     "functions": 14,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": []
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-description-clean.php",
+     "functions": 2,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": []
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-dhl-tracking.php",
+     "functions": 0,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": []
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-display-names.php",
+     "functions": 3,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": []
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-email-blocks.php",
+     "functions": 7,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": []
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-emails.php",
+     "functions": 2,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": [
+      "ff_moq"
+     ]
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-enquiries.php",
+     "functions": 23,
+     "collisions": [],
+     "theme_calls": 1,
+     "missing_theme_functions": [],
+     "guards": [
+      {
+       "expects": "stylesheet == theme2exsel",
+       "kit_active": "theme2exsel",
+       "holds": true
+      }
+     ],
+     "shared_hooks": [
+      "init",
+      "template_redirect"
+     ],
+     "routes": [
+      "admin_post_envision_enquiry",
+      "admin_post_nopriv_envision_enquiry"
+     ],
+     "route_collisions": [],
+     "bridge_reads": []
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-enquiry-record.php",
+     "functions": 29,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [
+      {
+       "expects": "stylesheet == theme2exsel",
+       "kit_active": "theme2exsel",
+       "holds": true
+      }
+     ],
+     "shared_hooks": [
+      "init",
+      "rest_api_init"
+     ],
+     "routes": [
+      "wc/envision/v1"
+     ],
+     "route_collisions": [],
+     "bridge_reads": [
+      "envision_gtin14"
+     ]
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-google-tag.php",
+     "functions": 19,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [
+      "init",
+      "rest_api_init",
+      "template_redirect"
+     ],
+     "routes": [
+      "envision/v1"
+     ],
+     "route_collisions": [],
+     "bridge_reads": []
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-help-above-sticky.php",
+     "functions": 0,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": []
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-home-departments.php",
+     "functions": 4,
+     "collisions": [],
+     "theme_calls": 1,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": []
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-home-priced.php",
+     "functions": 17,
+     "collisions": [],
+     "theme_calls": 18,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": []
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-language-404.php",
+     "functions": 1,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [
+      "template_redirect"
+     ],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": []
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-legacy-redirects.php",
+     "functions": 1,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [
+      "template_redirect"
+     ],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": []
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-llms.php",
+     "functions": 4,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": []
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-merchant-feed.php",
+     "functions": 18,
+     "collisions": [],
+     "theme_calls": 3,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": [
+      "envision_gtin14",
+      "exsel_upi_gtin14",
+      "exsel_upi_gtin_state",
+      "ff_moq"
+     ]
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-meta-pixel.php",
+     "functions": 15,
+     "collisions": [],
+     "theme_calls": 1,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": []
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-nl-price.php",
+     "functions": 23,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [
+      "woocommerce_after_checkout_validation",
+      "woocommerce_is_purchasable",
+      "woocommerce_variation_is_purchasable"
+     ],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": [
+      "_percentage_price_rules",
+      "_tiered_price_rules_type",
+      "_wcmmq_min_qty",
+      "ff_moq"
+     ]
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-openai-pixel.php",
+     "functions": 9,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": []
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-order-attribution-consent.php",
+     "functions": 4,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": []
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-pdp-polish.php",
+     "functions": 3,
+     "collisions": [],
+     "theme_calls": 1,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": []
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-pricing-bridge.php",
+     "functions": 29,
+     "collisions": [],
+     "theme_calls": 2,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [
+      "woocommerce_checkout_create_order",
+      "woocommerce_is_purchasable",
+      "woocommerce_variation_is_purchasable"
+     ],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": []
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-redirects.php",
+     "functions": 4,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [
+      "template_redirect"
+     ],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": []
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-search-intent.php",
+     "functions": 1,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": []
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-seo.php",
+     "functions": 70,
+     "collisions": [],
+     "theme_calls": 4,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": [
+      "envision_gtin14",
+      "exsel_upi_gtin14",
+      "exsel_upi_gtin_state",
+      "ff_moq"
+     ]
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-shipping.php",
+     "functions": 42,
+     "collisions": [],
+     "theme_calls": 1,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [
+      "woocommerce_checkout_create_order"
+     ],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": []
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-show-password.php",
+     "functions": 1,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": []
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-social-login.php",
+     "functions": 0,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [
+      "init"
+     ],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": []
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-store-fixes.php",
+     "functions": 3,
+     "collisions": [],
+     "theme_calls": 1,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": [
+      "ff_moq"
+     ]
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-unsubscribe-key.php",
+     "functions": 0,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": []
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-unsubscribe.php",
+     "functions": 9,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [
+      "init",
+      "rest_api_init"
+     ],
+     "routes": [
+      "envision/v1"
+     ],
+     "route_collisions": [],
+     "bridge_reads": []
+    },
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/envision-connect/mu-plugins/envision-vat-invoice.php",
+     "functions": 0,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [
+      "template_redirect"
+     ],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": []
+    }
+   ],
+   "jobs": [
+    {
+     "job": "sources/amazon-b2b/current/scripts/t2x_envision/set_prices.py",
+     "exists": true,
+     "writes_read_by_bridge": [
+      "_percentage_price_rules",
+      "_tiered_price_rules_type",
+      "_wcmmq_min_qty",
+      "ff_moq"
+     ]
+    },
+    {
+     "job": "sources/amazon-b2b/current/scripts/t2x_envision/set_prices_hourly.py",
+     "exists": true,
+     "writes_read_by_bridge": []
+    },
+    {
+     "job": "sources/amazon-b2b/current/scripts/t2x_envision/moq_daily.py",
+     "exists": true,
+     "writes_read_by_bridge": []
+    },
+    {
+     "job": "sources/amazon-b2b/current/scripts/t2x_envision/identity_stamp/apply_stamp.php",
+     "exists": true,
+     "writes_read_by_bridge": [
+      "envision_asin",
+      "envision_gtin14"
+     ]
+    },
+    {
+     "job": "sources/amazon-b2b/current/scripts/seo/envision_upi_gtin/php/upi_gtin_meta.php",
+     "exists": true,
+     "writes_read_by_bridge": [
+      "exsel_upi_gtin14",
+      "exsel_upi_gtin_state"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  "P4": {
+   "kept_theme": "existing child theme2exsel-services",
+   "active": [
+    "theme2exsel-services",
+    "theme2exsel"
+   ],
+   "files": [
+    {
+     "file": "sources/amazon-b2b/current/integrations/yousell/mu-plugins/yousell-e5.php",
+     "functions": 3,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [
+      "template_redirect",
+      "woocommerce_is_purchasable"
+     ],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": [
+      "_ys_key",
+      "_ys_on_sale"
+     ]
+    },
+    {
+     "file": "sources/amazon-b2b/current/integrations/yousell/mu-plugins/yousell-mail.php",
+     "functions": 0,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": []
+    },
+    {
+     "file": "sources/amazon-b2b/current/integrations/yousell/mu-plugins/yousell-search.php",
+     "functions": 13,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [
+      "woocommerce_checkout_create_order",
+      "woocommerce_store_api_checkout_update_order_from_request"
+     ],
+     "routes": [
+      "admin_post_nopriv_ys_report_download",
+      "admin_post_ys_report_download",
+      "wp_ajax_nopriv_ys_search_checkout",
+      "wp_ajax_nopriv_ys_search_config",
+      "wp_ajax_nopriv_ys_search_prepare",
+      "wp_ajax_ys_search_checkout",
+      "wp_ajax_ys_search_config",
+      "wp_ajax_ys_search_prepare"
+     ],
+     "route_collisions": [],
+     "bridge_reads": [
+      "_ys_key",
+      "_ys_reports"
+     ]
+    },
+    {
+     "file": "sources/amazon-b2b/current/integrations/yousell/mu-plugins/yousell-workflows.php",
+     "functions": 18,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [
+      "init"
+     ],
+     "routes": [
+      "admin_post_nopriv_ys_intake_template",
+      "admin_post_ys_intake_template"
+     ],
+     "route_collisions": [],
+     "bridge_reads": [
+      "_ys_class",
+      "_ys_fulfil_",
+      "_ys_intake_owner",
+      "_ys_intake_ref",
+      "_ys_key"
+     ]
+    },
+    {
+     "file": "sources/amazon-b2b/current/integrations/yousell/theme2exsel-services/functions.php",
+     "functions": 5,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": [
+      "_ys_key"
+     ]
+    },
+    {
+     "file": "sources/amazon-b2b/current/integrations/yousell/e5_orders.php",
+     "functions": 2,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": [
+      "_ys_class",
+      "_ys_fulfil_",
+      "_ys_intake_owner",
+      "_ys_intake_ref",
+      "_ys_key",
+      "_ys_reports"
+     ]
+    }
+   ],
+   "jobs": [
+    {
+     "job": "sources/amazon-b2b/current/integrations/yousell/e5_orders.php",
+     "exists": true,
+     "writes_read_by_bridge": [
+      "_ys_class",
+      "_ys_fulfil_",
+      "_ys_intake_owner",
+      "_ys_intake_ref",
+      "_ys_key",
+      "_ys_reports"
+     ]
+    },
+    {
+     "job": "sources/amazon-b2b/current/integrations/yousell/e5_build.php",
+     "exists": true,
+     "writes_read_by_bridge": [
+      "_ys_class",
+      "_ys_key",
+      "_ys_on_sale"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  "P10": {
+   "kept_theme": "new family child (live site ran the parent)",
+   "active": [
+    "theme2exsel-exsel-shop",
+    "theme2exsel"
+   ],
+   "files": [
+    {
+     "file": "sources/amazon-b2b/current/roadmap/phase2/amazon_own/exsel-payment-bridge/exsel-payment-bridge.php",
+     "functions": 2,
+     "collisions": [],
+     "theme_calls": 0,
+     "missing_theme_functions": [],
+     "guards": [],
+     "shared_hooks": [],
+     "routes": [],
+     "route_collisions": [],
+     "bridge_reads": []
+    }
+   ],
+   "jobs": [
+    {
+     "job": "sources/amazon-b2b/current/scripts/t2x_envision/set_prices.py",
+     "exists": true,
+     "writes_read_by_bridge": [
+      "_percentage_price_rules",
+      "_tiered_price_rules_type",
+      "_wcmmq_min_qty",
+      "ff_moq"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  "P9": {
+   "kept_theme": "new family child (live site ran the parent)",
+   "active": [
+    "theme2exsel-exsel-trade",
+    "theme2exsel"
+   ],
+   "files": [],
+   "jobs": [],
+   "note": "No site-specific code for this site exists in this repository; its live mu-plugins/plugins (if any) are unverified."
+  }
+ }
+}

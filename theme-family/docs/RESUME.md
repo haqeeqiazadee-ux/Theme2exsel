@@ -12,6 +12,7 @@
   - `python theme-family/tools/check_whitespace.py` (after `git add`)
 - **After editing a profile:** run `tools/sync_variants.py` (regenerates the children and the plugin copies), then `tools/build_ledgers.py` if the module inventory changed, then `build_packages.py`.
 - **After QA round 1:** all six c14fc14 findings fixed with regression tests (QA-RESPONSE-c14fc14.md); awaiting a Codex runtime re-run.
+- **After QA round 2:** dda2089 findings fixed (QA-RESPONSE-dda2089.md). Add `python theme-family/tools/compat_inventory.py` to the re-verify list.
 - **Next steps, in order:**
   1. Codex QA with a WordPress runtime (recipe in TEST-RESULTS.md).
   2. Fix whatever the runtime finds; the most likely areas are WooCommerce page templates under family children and REST cookie auth.

@@ -10,3 +10,8 @@ function is_tax( ...$a ) { return false; }
 function get_query_var( ...$a ) { return false; }
 function get_pagenum_link( ...$a ) { return false; }
 function get_the_archive_title( ...$a ) { return false; }
+function wp_add_inline_script( ...$a ) { return false; }
+function wp_script_is( ...$a ) { return false; }
+function wp_doing_ajax( ...$a ) { return false; }
+function wp_doing_cron( ...$a ) { return false; }
+function is_paged( ...$a ) { return false; }
