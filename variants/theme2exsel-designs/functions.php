@@ -164,8 +164,16 @@ add_action(
 	}
 );
 
-// Quote only without that module: shoppers still get no price from WooCommerce.
-if ( t2xd_quote_only() && t2xd_no_pricing_module() ) {
+// Quote only without that module: shoppers still get no price from WooCommerce. Core loads its modules on this hook.
+add_action( 'after_setup_theme', 't2xd_withhold_without_core', 99 );
+
+/**
+ * Blank the price getters on a quote-only shop that has no Core pricing module.
+ */
+function t2xd_withhold_without_core() {
+	if ( ! t2xd_quote_only() || ! t2xd_no_pricing_module() ) {
+		return;
+	}
 	foreach ( array( 'product_get_price', 'product_get_regular_price', 'product_get_sale_price', 'product_variation_get_price', 'product_variation_get_regular_price', 'product_variation_get_sale_price', 'variation_prices_price', 'variation_prices_regular_price', 'variation_prices_sale_price' ) as $t2xd_hook ) {
 		add_filter(
 			'woocommerce_' . $t2xd_hook,
@@ -182,7 +190,6 @@ if ( t2xd_quote_only() && t2xd_no_pricing_module() ) {
 			return array_merge( (array) $hash, array( 't2xd-trade', current_user_can( 'edit_products' ) ) );
 		}
 	);
-	unset( $t2xd_hook );
 }
 
 add_filter( 'theme2exsel_guest_can_buy', function ( $can ) {
@@ -434,6 +441,17 @@ function t2xd_delivery( $product = null ) {
 }
 
 /**
+ * The delivery note beside a single price on the home page; nothing when that price is not shown.
+ *
+ * @param WC_Product $product Product.
+ */
+function t2xd_hero_delivery( $product ) {
+	if ( t2xd_retail() && '' !== t2xd_price( $product ) ) {
+		echo '<p class="t2xd-delivery">' . esc_html( t2xd_delivery( $product ) ) . '</p>';
+	}
+}
+
+/**
  * The parent's smaller sections: box contents, documents, safety and compliance, care, licence, warranty and returns.
  *
  * @param WC_Product $product Product.
@@ -561,13 +579,51 @@ add_action(
 	}
 );
 
+/**
+ * A new design or selling mode changes who sees prices: cached pages must not keep the old answer.
+ *
+ * @param mixed $old   Old theme settings.
+ * @param mixed $value New theme settings.
+ */
+function t2xd_purge_on_change( $old, $value ) {
+	foreach ( array( 't2xd_design', 't2xd_selling' ) as $name ) {
+		$before = is_array( $old ) && isset( $old[ $name ] ) ? $old[ $name ] : '';
+		$after  = is_array( $value ) && isset( $value[ $name ] ) ? $value[ $name ] : '';
+		if ( $before !== $after ) {
+			t2xd_purge();
+			return;
+		}
+	}
+}
+add_action( 'update_option_theme_mods_' . get_stylesheet(), 't2xd_purge_on_change', 10, 2 );
+add_action(
+	'add_option_theme_mods_' . get_stylesheet(),
+	function ( $option, $value ) {
+		t2xd_purge_on_change( array(), $value );
+	},
+	10,
+	2
+);
+add_action( 'after_switch_theme', 't2xd_purge', 20, 0 );
+
+/**
+ * Empty the page caches the Core plugin knows; without Core, only the object cache.
+ */
+function t2xd_purge() {
+	if ( function_exists( 'theme2exsel_core_purge_page_caches' ) ) {
+		theme2exsel_core_purge_page_caches( 't2xd_design' );
+		return;
+	}
+	wp_cache_flush();
+}
+
 // The parent keeps its settings (logo, enquiry address, terms) per theme: bring them along the first time.
 add_action(
 	'after_switch_theme',
 	function ( $old_name, $old_theme = null ) {
 		$mods = $old_theme instanceof WP_Theme && 'theme2exsel' === $old_theme->get_stylesheet() ? get_option( 'theme_mods_theme2exsel' ) : array();
 		foreach ( is_array( $mods ) ? $mods : array() as $name => $value ) {
-			if ( is_string( $name ) && 'sidebars_widgets' !== $name && null === get_theme_mod( $name, null ) ) {
+			if ( is_string( $name ) && ! in_array( $name, array( 'sidebars_widgets', 'custom_css_post_id' ), true ) && null === get_theme_mod( $name, null ) ) {
 				set_theme_mod( $name, $value );
 			}
 		}

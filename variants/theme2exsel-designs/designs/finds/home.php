@@ -16,6 +16,7 @@ $t2xd_url = get_permalink( $t2xd_hero->get_id() );
 		<span class="t2xd-tag"><?php esc_html_e( 'Featured', 'theme2exsel-designs' ); ?></span>
 		<h1><?php echo esc_html( theme2exsel_product_title( $t2xd_hero ) ); ?></h1>
 		<?php echo wp_kses_post( t2xd_price( $t2xd_hero ) ); ?>
+		<?php t2xd_hero_delivery( $t2xd_hero ); ?>
 		<a class="btn btn--primary" href="<?php echo esc_url( $t2xd_url ); ?>"><?php esc_html_e( 'View product', 'theme2exsel-designs' ); ?></a>
 	</div>
 </div>

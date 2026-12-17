@@ -14,6 +14,7 @@ if ( ! $t2xd_hero ) {
 		<p class="t2xd-kicker"><?php echo esc_html( get_bloginfo( 'name' ) ); ?></p>
 		<h1><?php echo esc_html( theme2exsel_product_title( $t2xd_hero ) ); ?></h1>
 		<?php echo wp_kses_post( t2xd_price( $t2xd_hero ) ); ?>
+		<?php t2xd_hero_delivery( $t2xd_hero ); ?>
 		<p><a class="btn btn--primary" href="<?php echo esc_url( get_permalink( $t2xd_hero->get_id() ) ); ?>"><?php esc_html_e( 'View product', 'theme2exsel-designs' ); ?></a></p>
 	</div>
 	<?php echo theme2exsel_product_image_html( $t2xd_hero, 'woocommerce_single', '(max-width:800px) 100vw, 640px', true ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>

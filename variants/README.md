@@ -41,6 +41,10 @@ text, trade wording on an online shop, and any price or basket form on a quote-o
 - WooCommerce crops shop-list pictures to a square by default. Set Appearance > Customise > WooCommerce > Product
   images to Uncropped, or wide products lose their edges. The design's own cards use the uncropped size.
 - The packaged parent leaves out the language registry, so it prints no hreflang links.
+- The shopper wording (instead of trade wording) is English only. Do not sell online in another language until that
+  language has its own wording.
+- Changing the design or the selling mode empties the page caches the Core plugin knows. Empty any other cache (a CDN or
+  the host's own) by hand.
 - Switching from the parent copies its settings to the child once, the first time.
 - Form shortcodes only (not form blocks) are handled: forms from MetForm, Contact Form 7, WPForms, Fluent Forms and Gravity Forms are printed after the page text, not in it.
 - The company footer, menus and legal pages are site content, not part of the theme.
