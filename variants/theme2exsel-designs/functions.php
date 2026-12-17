@@ -190,6 +190,42 @@ function t2xd_withhold_without_core() {
 			return array_merge( (array) $hash, array( 't2xd-trade', current_user_can( 'edit_products' ) ) );
 		}
 	);
+	// Price ranges, price filters and price order are read from a lookup table, not from the getters above.
+	add_filter( 'rest_pre_dispatch', 't2xd_block_store_products', 99, 3 );
+	add_filter( 'woocommerce_price_filter_widget_min_amount', '__return_zero', PHP_INT_MAX );
+	add_filter( 'woocommerce_price_filter_widget_max_amount', '__return_zero', PHP_INT_MAX );
+	add_action( 'init', 't2xd_drop_price_queries', 0 );
+}
+
+/**
+ * Without the Core module the public product API answers staff only: it has no setting that leaves prices out.
+ *
+ * @param mixed           $result  Earlier answer.
+ * @param WP_REST_Server  $server  Server.
+ * @param WP_REST_Request $request Request.
+ * @return mixed
+ */
+function t2xd_block_store_products( $result, $server, $request ) {
+	if ( ! preg_match( '#^/wc/(?:store|private)(?:/|$).*product#i', $request->get_route() ) || current_user_can( 'edit_products' ) ) {
+		return $result;
+	}
+	return new WP_Error( 't2xd_quote_only', __( 'This shop gives prices on request only.', 'theme2exsel-designs' ), array( 'status' => 403 ) );
+}
+
+/**
+ * Drop price filters and price order from a shopper's request, so prices cannot be worked out from the results.
+ */
+function t2xd_drop_price_queries() {
+	if ( ( is_admin() && ! wp_doing_ajax() ) || current_user_can( 'edit_products' ) ) {
+		return;
+	}
+	foreach ( array( 'min_price', 'max_price' ) as $name ) {
+		unset( $_GET[ $name ], $_POST[ $name ], $_REQUEST[ $name ] ); // phpcs:ignore WordPress.Security.NonceVerification -- only removed.
+	}
+	$order = isset( $_REQUEST['orderby'] ) ? $_REQUEST['orderby'] : ''; // phpcs:ignore WordPress.Security -- only compared.
+	if ( ! is_string( $order ) || false !== stripos( $order, 'price' ) ) {
+		unset( $_GET['orderby'], $_POST['orderby'], $_REQUEST['orderby'] ); // phpcs:ignore WordPress.Security.NonceVerification -- only removed.
+	}
 }
 
 add_filter( 'theme2exsel_guest_can_buy', function ( $can ) {
@@ -518,7 +554,7 @@ add_filter(
  * Forms of the current page. The parent's text check removes scripts and inputs, so a form printed inside the page
  * text comes out as plain text. The finished form is therefore taken out of the text and printed whole after it.
  *
- * @param string $key  Shortcode as written ('' returns and empties the list).
+ * @param string $key  Marker of the form ('' returns and empties the list).
  * @param string $html Finished form.
  * @return string[]
  */
@@ -533,7 +569,22 @@ function t2xd_forms( $key = '', $html = '' ) {
 	return $out;
 }
 
-// After the shortcode has run, so conditions around the form (members only, for example) still decide.
+/**
+ * Finished forms by the marker that holds their place in the page text.
+ *
+ * @param string $marker Marker ('' only returns the list).
+ * @param string $html   Finished form.
+ * @return string[]
+ */
+function t2xd_form_markers( $marker = '', $html = '' ) {
+	static $markers = array();
+	if ( '' !== $marker ) {
+		$markers[ $marker ] = $html;
+	}
+	return $markers;
+}
+
+// The marker stays in the text until all shortcodes have run, so conditions around the form (members only) decide.
 add_filter(
 	'do_shortcode_tag',
 	function ( $output, $tag, $attr, $m ) {
@@ -543,11 +594,25 @@ add_filter(
 		if ( is_admin() || ! doing_filter( 'the_content' ) || ! is_page() || ! in_the_loop() || ! is_main_query() ) {
 			return $output;
 		}
-		t2xd_forms( $m[0], $output );
-		return '';
+		$marker = 't2xdform' . wp_hash( $m[0] ) . 'x';
+		t2xd_form_markers( $marker, $output );
+		return $marker;
 	},
 	99,
 	4
+);
+add_filter(
+	'the_content',
+	function ( $content ) {
+		foreach ( t2xd_form_markers() as $marker => $html ) {
+			if ( false !== strpos( (string) $content, $marker ) ) {
+				$content = str_replace( $marker, '', $content );
+				t2xd_forms( $marker, $html );
+			}
+		}
+		return $content;
+	},
+	PHP_INT_MAX
 );
 
 /**
