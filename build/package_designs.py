@@ -2,8 +2,8 @@
 
 python build/package_designs.py --theme <path to the parent theme source> --out <folder>
 
-The parent source is copied first and site-specific CSS rules (selectors naming a store) are dropped from the copy,
-because package_suite.py refuses any store name in a package. The source itself is never changed.
+The parent source is copied first. The copy loses its CSS comments, its change log and the CSS rules of one store, so
+that no file a visitor can open names another shop. The source itself is never changed.
 Prints one JSON line with the SHA-256 of every zip. Exit 1 on any failure.
 """
 from __future__ import annotations
@@ -21,6 +21,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 CHILD = ROOT / "variants" / "theme2exsel-designs"
+CSS_COMMENT = re.compile(r"/\*.*?\*/\n?", re.S)
+STORE_NAME = re.compile(rb"envision|fairfields", re.I)
 STORE_RULE = re.compile(r"^[^{}\n]*\.envision-[^{}\n]*\{[^{}]*\}\n?", re.M)
 FIXED_DATE = (2026, 1, 1, 0, 0, 0)
 TEXT = {".php", ".css", ".js", ".txt", ".md"}
@@ -33,11 +35,21 @@ def clean_parent(source: Path, target: Path) -> int:
     dropped = 0
     for css in (target / "assets" / "css").rglob("*.css"):
         text = css.read_text(encoding="utf-8")
-        new, count = STORE_RULE.subn("", text)
-        if count:
+        new, count = STORE_RULE.subn("", CSS_COMMENT.sub("", text))
+        if new != text:
             css.write_text(new, encoding="utf-8", newline="\n")
             dropped += count
+    (target / "CHANGELOG.md").unlink(missing_ok=True)   # development notes, readable by visitors.
     return dropped
+
+
+def store_names(path: Path) -> list[str]:
+    """Files in a zip that a visitor can open and that name one of the owner's shops."""
+    with zipfile.ZipFile(path) as archive:
+        return [
+            f"{path.name}:{name}" for name in archive.namelist()
+            if not name.endswith((".php", ".zip")) and STORE_NAME.search(archive.read(name))
+        ]
 
 
 def child_files() -> list[str]:
@@ -95,6 +107,10 @@ def main() -> int:
         for name in SUITE_ZIPS:
             shutil.copy2(built / name, args.out / name)
     zips = [*(args.out / name for name in SUITE_ZIPS), zip_child(args.out)]
+    named = [hit for z in zips for hit in store_names(z)]
+    if named:
+        print(json.dumps({"status": "FAIL", "store_names": named[:20]}))
+        return 1
     hashes = {z.name: hashlib.sha256(z.read_bytes()).hexdigest() for z in zips}
     print(json.dumps({"status": "PASS", "store_rules_dropped": dropped, "sha256": hashes}))
     return 0
