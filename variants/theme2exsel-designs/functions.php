@@ -159,7 +159,7 @@ add_action(
 	'admin_notices',
 	function () {
 		if ( '' !== t2xd_design() && t2xd_no_pricing_module() && current_user_can( 'activate_plugins' ) ) {
-			echo '<div class="notice notice-error"><p>' . esc_html__( 'This design needs the theme2exsel Core plugin with its Pricing module switched on.', 'theme2exsel-designs' ) . '</p></div>';
+			echo '<div class="notice notice-error"><p>' . esc_html__( 'This design needs the theme2exsel Core plugin with its Pricing module switched on. A quote-only shop stays closed to visitors until then.', 'theme2exsel-designs' ) . '</p></div>';
 		}
 	}
 );
@@ -190,42 +190,35 @@ function t2xd_withhold_without_core() {
 			return array_merge( (array) $hash, array( 't2xd-trade', current_user_can( 'edit_products' ) ) );
 		}
 	);
-	// Price ranges, price filters and price order are read from a lookup table, not from the getters above.
-	add_filter( 'rest_pre_dispatch', 't2xd_block_store_products', 99, 3 );
-	add_filter( 'woocommerce_price_filter_widget_min_amount', '__return_zero', PHP_INT_MAX );
-	add_filter( 'woocommerce_price_filter_widget_max_amount', '__return_zero', PHP_INT_MAX );
-	add_action( 'init', 't2xd_drop_price_queries', 0 );
+	// Those getters do not cover price ranges, filters and sorting, which WooCommerce reads straight from a table in
+	// many places. So until the module is back, the shop is closed to everybody but staff.
+	add_action( 'template_redirect', 't2xd_close_shop', -1000 );
+	add_filter( 'rest_pre_dispatch', 't2xd_close_rest', 99 );
 }
 
 /**
- * Without the Core module the public product API answers staff only: it has no setting that leaves prices out.
- *
- * @param mixed           $result  Earlier answer.
- * @param WP_REST_Server  $server  Server.
- * @param WP_REST_Request $request Request.
- * @return mixed
+ * Show shoppers a short "back soon" page instead of the shop.
  */
-function t2xd_block_store_products( $result, $server, $request ) {
-	if ( ! preg_match( '#^/wc/(?:store|private)(?:/|$).*product#i', $request->get_route() ) || current_user_can( 'edit_products' ) ) {
-		return $result;
-	}
-	return new WP_Error( 't2xd_quote_only', __( 'This shop gives prices on request only.', 'theme2exsel-designs' ), array( 'status' => 403 ) );
-}
-
-/**
- * Drop price filters and price order from a shopper's request, so prices cannot be worked out from the results.
- */
-function t2xd_drop_price_queries() {
-	if ( ( is_admin() && ! wp_doing_ajax() ) || current_user_can( 'edit_products' ) ) {
+function t2xd_close_shop() {
+	if ( current_user_can( 'edit_products' ) ) {
 		return;
 	}
-	foreach ( array( 'min_price', 'max_price' ) as $name ) {
-		unset( $_GET[ $name ], $_POST[ $name ], $_REQUEST[ $name ] ); // phpcs:ignore WordPress.Security.NonceVerification -- only removed.
+	nocache_headers();
+	header( 'Retry-After: 3600' );
+	wp_die( esc_html__( 'This shop is being updated. Please come back soon.', 'theme2exsel-designs' ), esc_html( get_bloginfo( 'name' ) ), array( 'response' => 503 ) );
+}
+
+/**
+ * Refuse shoppers' API requests for the same reason.
+ *
+ * @param mixed $result Earlier answer.
+ * @return mixed
+ */
+function t2xd_close_rest( $result ) {
+	if ( ! defined( 'REST_REQUEST' ) || ! REST_REQUEST || current_user_can( 'edit_products' ) ) {
+		return $result;
 	}
-	$order = isset( $_REQUEST['orderby'] ) ? $_REQUEST['orderby'] : ''; // phpcs:ignore WordPress.Security -- only compared.
-	if ( ! is_string( $order ) || false !== stripos( $order, 'price' ) ) {
-		unset( $_GET['orderby'], $_POST['orderby'], $_REQUEST['orderby'] ); // phpcs:ignore WordPress.Security.NonceVerification -- only removed.
-	}
+	return new WP_Error( 't2xd_closed', __( 'This shop is being updated. Please come back soon.', 'theme2exsel-designs' ), array( 'status' => 503 ) );
 }
 
 add_filter( 'theme2exsel_guest_can_buy', function ( $can ) {
@@ -610,7 +603,7 @@ add_filter(
 				t2xd_forms( $marker, $html );
 			}
 		}
-		return $content;
+		return preg_replace( '/t2xdform[0-9a-f]{32}x/', '', (string) $content );   // a marker from cached text has no form.
 	},
 	PHP_INT_MAX
 );
@@ -670,6 +663,7 @@ add_action(
 	2
 );
 add_action( 'after_switch_theme', 't2xd_purge', 20, 0 );
+add_action( 'switch_theme', 't2xd_purge', 20, 0 );
 
 /**
  * Empty the page caches the Core plugin knows; without Core, only the object cache.

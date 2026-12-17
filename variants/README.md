@@ -41,6 +41,8 @@ text, trade wording on an online shop, and any price or basket form on a quote-o
 - WooCommerce crops shop-list pictures to a square by default. Set Appearance > Customise > WooCommerce > Product
   images to Uncropped, or wide products lose their edges. The design's own cards use the uncropped size.
 - The packaged parent leaves out the language registry, so it prints no hreflang links.
+- A quote-only shop without the Core plugin's Pricing module shows visitors a "back soon" page (503), so no price can
+  leak. Staff still see the shop, and wp-admin says what is missing.
 - The shopper wording (instead of trade wording) is English only. Do not sell online in another language until that
   language has its own wording.
 - Changing the design or the selling mode empties the page caches the Core plugin knows. Empty any other cache (a CDN or
