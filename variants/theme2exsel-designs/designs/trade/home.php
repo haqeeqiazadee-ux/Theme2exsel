@@ -27,7 +27,7 @@ if ( ! $t2xd_lines ) {
 ?>
 <h2><?php esc_html_e( 'Wholesale lines', 'theme2exsel-designs' ); ?></h2>
 <table class="t2xd-lots">
-	<thead><tr><th></th><th><?php esc_html_e( 'Product', 'theme2exsel-designs' ); ?></th><th class="t2xd-hide"><?php esc_html_e( 'Department', 'theme2exsel-designs' ); ?></th><th></th></tr></thead>
+	<thead><tr><th><span class="screen-reader-text"><?php esc_html_e( 'Picture', 'theme2exsel-designs' ); ?></span></th><th><?php esc_html_e( 'Product', 'theme2exsel-designs' ); ?></th><th class="t2xd-hide"><?php esc_html_e( 'Department', 'theme2exsel-designs' ); ?></th><th><span class="screen-reader-text"><?php esc_html_e( 'Quote', 'theme2exsel-designs' ); ?></span></th></tr></thead>
 	<?php foreach ( $t2xd_lines as $t2xd_p ) : ?>
 		<tr>
 			<td><?php echo theme2exsel_product_image_html( $t2xd_p, 'woocommerce_gallery_thumbnail', '64px' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></td>

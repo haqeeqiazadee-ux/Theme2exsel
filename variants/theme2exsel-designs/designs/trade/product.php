@@ -20,4 +20,5 @@ theme2exsel_breadcrumb();
 	</div>
 </div>
 <?php
+t2xd_more( $product );
 t2xd_grid( t2xd_related( $product, 4 ), __( 'Also in the catalogue', 'theme2exsel-designs' ) );

@@ -23,6 +23,9 @@ ROOT = Path(__file__).resolve().parents[1]
 CHILD = ROOT / "variants" / "theme2exsel-designs"
 STORE_RULE = re.compile(r"^[^{}\n]*\.envision-[^{}\n]*\{[^{}]*\}\n?", re.M)
 FIXED_DATE = (2026, 1, 1, 0, 0, 0)
+TEXT = {".php", ".css", ".js", ".txt", ".md"}
+BINARY = {".png", ".jpg", ".webp", ".woff2"}
+SUITE_ZIPS = ("theme2exsel.zip", "theme2exsel-core.zip")
 
 
 def clean_parent(source: Path, target: Path) -> int:
@@ -37,13 +40,33 @@ def clean_parent(source: Path, target: Path) -> int:
     return dropped
 
 
+def child_files() -> list[str]:
+    """Files git tracks in the child theme; refuses links, untracked files and unexpected types."""
+    def git(*args: str) -> list[str]:
+        done = subprocess.run(["git", "-C", str(CHILD), "ls-files", "-z", *args], capture_output=True, text=True, check=True)
+        return [entry for entry in done.stdout.split("\0") if entry]
+
+    extra = git("--others")
+    if extra:
+        raise SystemExit(f"not in git, refusing to package: {extra}")
+    names = []
+    for entry in git("--stage"):
+        mode, name = entry.split(" ", 1)[0], entry.split("\t", 1)[1]
+        if mode == "120000" or Path(name).suffix not in TEXT | BINARY:
+            raise SystemExit(f"link or unexpected file type: {name}")
+        names.append(name)
+    return sorted(names)
+
+
 def zip_child(out: Path) -> Path:
     path = out / "theme2exsel-designs.zip"
     with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as archive:
-        for file in sorted(p for p in CHILD.rglob("*") if p.is_file()):
-            info = zipfile.ZipInfo(f"theme2exsel-designs/{file.relative_to(CHILD).as_posix()}", FIXED_DATE)
+        for name in child_files():
+            file = CHILD / name
+            data = file.read_bytes()
+            info = zipfile.ZipInfo(f"theme2exsel-designs/{name}", FIXED_DATE)
             info.compress_type = zipfile.ZIP_DEFLATED
-            archive.writestr(info, file.read_bytes().replace(b"\r\n", b"\n"))
+            archive.writestr(info, data.replace(b"\r\n", b"\n") if file.suffix in TEXT else data)
     return path
 
 
@@ -60,15 +83,18 @@ def main() -> int:
             return 1
     with tempfile.TemporaryDirectory() as tmp:
         parent = Path(tmp) / "theme2exsel"
+        built = Path(tmp) / "out"   # package_suite.py empties its output folder, so it never gets the caller's.
         dropped = clean_parent(args.theme, parent)
         suite = subprocess.run(
-            [sys.executable, str(ROOT / "build" / "package_suite.py"), "--theme", str(parent), "--out", str(args.out)],
+            [sys.executable, str(ROOT / "build" / "package_suite.py"), "--theme", str(parent), "--out", str(built)],
             capture_output=True, text=True,
         )
-    if suite.returncode or '"status": "PASS"' not in suite.stdout:
-        print(json.dumps({"status": "FAIL", "suite": suite.stdout[-600:], "stderr": suite.stderr[-300:]}))
-        return 1
-    zips = [args.out / "theme2exsel.zip", args.out / "theme2exsel-core.zip", zip_child(args.out)]
+        if suite.returncode or '"status": "PASS"' not in suite.stdout:
+            print(json.dumps({"status": "FAIL", "suite": suite.stdout[-600:], "stderr": suite.stderr[-300:]}))
+            return 1
+        for name in SUITE_ZIPS:
+            shutil.copy2(built / name, args.out / name)
+    zips = [*(args.out / name for name in SUITE_ZIPS), zip_child(args.out)]
     hashes = {z.name: hashlib.sha256(z.read_bytes()).hexdigest() for z in zips}
     print(json.dumps({"status": "PASS", "store_rules_dropped": dropped, "sha256": hashes}))
     return 0

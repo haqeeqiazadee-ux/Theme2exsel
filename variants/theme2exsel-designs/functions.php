@@ -5,6 +5,8 @@
  * Settings (Appearance > Customise > Design):
  *   t2xd_design    '' (parent look) | 'trade' | 'shopfront' | 'finds'
  *   t2xd_colourway 'berry' | 'aqua' (finds only)
+ *   t2xd_selling   'quote' (no prices, no buying; the default) | 'online' (shopfront and finds only)
+ *   t2xd_company   legal name of the seller, named in the basket and checkout
  *   t2xd_seller    seller line shown on the home and product pages
  *
  * @package theme2exsel-designs
@@ -23,6 +25,24 @@ function t2xd_design() {
 }
 
 /**
+ * Does this shop sell online (guests buy, prices shown, no trade wording)?
+ *
+ * @return bool
+ */
+function t2xd_retail() {
+	return in_array( t2xd_design(), array( 'shopfront', 'finds' ), true ) && 'online' === get_theme_mod( 't2xd_selling', 'quote' );
+}
+
+/**
+ * Is this shop quote only: no price and nothing to buy?
+ *
+ * @return bool
+ */
+function t2xd_quote_only() {
+	return '' !== t2xd_design() && ! t2xd_retail();
+}
+
+/**
  * The seller line.
  *
  * @return string
@@ -34,6 +54,9 @@ function t2xd_seller() {
 add_action(
 	'wp_enqueue_scripts',
 	function () {
+		if ( '' === t2xd_design() ) {
+			return;
+		}
 		wp_enqueue_style( 'theme2exsel-designs', get_stylesheet_uri(), array( 'theme2exsel' ), (string) filemtime( get_stylesheet_directory() . '/style.css' ) );
 	},
 	30
@@ -45,6 +68,7 @@ add_filter(
 		$design = t2xd_design();
 		if ( '' !== $design ) {
 			$classes[] = 't2xd-' . $design;
+			$classes[] = t2xd_retail() ? 't2xd-online' : 't2xd-quoteonly';
 			if ( 'finds' === $design && 'aqua' === get_theme_mod( 't2xd_colourway', 'berry' ) ) {
 				$classes[] = 't2xd-aqua';
 			}
@@ -60,6 +84,8 @@ add_action(
 		$fields = array(
 			't2xd_design'    => array( __( 'Design', 'theme2exsel-designs' ), 'select', '', array( '' => __( 'theme2exsel default', 'theme2exsel-designs' ), 'trade' => __( 'Trade desk (quote only)', 'theme2exsel-designs' ), 'shopfront' => __( 'Shopfront', 'theme2exsel-designs' ), 'finds' => __( 'Finds', 'theme2exsel-designs' ) ) ),
 			't2xd_colourway' => array( __( 'Finds colours', 'theme2exsel-designs' ), 'select', 'berry', array( 'berry' => __( 'Berry and yellow', 'theme2exsel-designs' ), 'aqua' => __( 'Black and aqua', 'theme2exsel-designs' ) ) ),
+			't2xd_selling'   => array( __( 'Selling (Shopfront and Finds)', 'theme2exsel-designs' ), 'select', 'quote', array( 'quote' => __( 'Quote only: no prices', 'theme2exsel-designs' ), 'online' => __( 'Online: prices and basket', 'theme2exsel-designs' ) ) ),
+			't2xd_company'   => array( __( 'Company name of the seller', 'theme2exsel-designs' ), 'text', '', array() ),
 			't2xd_seller'    => array( __( 'Seller line', 'theme2exsel-designs' ), 'text', '', array() ),
 		);
 		foreach ( $fields as $id => $field ) {
@@ -77,15 +103,6 @@ add_action(
 		}
 	}
 );
-
-/**
- * Is the active design a retail shop (guests buy, all-inclusive prices, no trade wording)?
- *
- * @return bool
- */
-function t2xd_retail() {
-	return in_array( t2xd_design(), array( 'shopfront', 'finds' ), true );
-}
 
 // The parent lays prices out by destination through a region layer. A single-market retail shop has none, so this
 // supplies the parent's own rule for it: one total price, or the US form when the store is in the United States.
@@ -111,12 +128,69 @@ if ( t2xd_retail() && ! function_exists( 'ff_region_price_presentation' ) ) {
 	);
 }
 
+/*
+ * The design decides the buying model of the theme2exsel Core pricing module: quote only, or prices and guest
+ * buying. The module then withholds prices everywhere (pages, APIs, variations, filters) on a quote-only shop.
+ */
+$t2xd_model = function ( $values ) {
+	$values = is_array( $values ) ? $values : array();
+	if ( is_admin() && ! wp_doing_ajax() ) {
+		return $values;   // the settings screens show and save the stored values, not the design's.
+	}
+	if ( t2xd_quote_only() ) {
+		return array( 'model' => 'enquiry', 'guest_checkout' => false ) + $values;
+	}
+	return t2xd_retail() ? array( 'model' => 'public', 'guest_checkout' => true ) + $values : $values;
+};
+add_filter( 'option_t2xc_pricing', $t2xd_model );
+add_filter( 'default_option_t2xc_pricing', $t2xd_model );
+unset( $t2xd_model );
+
+/**
+ * Is the Core pricing module missing or switched off?
+ *
+ * @return bool
+ */
+function t2xd_no_pricing_module() {
+	return ! function_exists( 'theme2exsel_core_pricing_withheld' );
+}
+
+add_action(
+	'admin_notices',
+	function () {
+		if ( '' !== t2xd_design() && t2xd_no_pricing_module() && current_user_can( 'activate_plugins' ) ) {
+			echo '<div class="notice notice-error"><p>' . esc_html__( 'This design needs the theme2exsel Core plugin with its Pricing module switched on.', 'theme2exsel-designs' ) . '</p></div>';
+		}
+	}
+);
+
+// Quote only without that module: shoppers still get no price from WooCommerce.
+if ( t2xd_quote_only() && t2xd_no_pricing_module() ) {
+	foreach ( array( 'product_get_price', 'product_get_regular_price', 'product_get_sale_price', 'product_variation_get_price', 'product_variation_get_regular_price', 'product_variation_get_sale_price', 'variation_prices_price', 'variation_prices_regular_price', 'variation_prices_sale_price' ) as $t2xd_hook ) {
+		add_filter(
+			'woocommerce_' . $t2xd_hook,
+			function ( $value ) {
+				$staff = ( is_admin() && ! wp_doing_ajax() ) || wp_doing_cron() || ( defined( 'WP_CLI' ) && WP_CLI ) || ( did_action( 'set_current_user' ) && current_user_can( 'edit_products' ) );
+				return $staff ? $value : '';
+			},
+			PHP_INT_MAX
+		);
+	}
+	add_filter(
+		'woocommerce_get_variation_prices_hash',
+		function ( $hash ) {
+			return array_merge( (array) $hash, array( 't2xd-trade', current_user_can( 'edit_products' ) ) );
+		}
+	);
+	unset( $t2xd_hook );
+}
+
 add_filter( 'theme2exsel_guest_can_buy', function ( $can ) {
-	return t2xd_retail() ? true : $can;
+	return t2xd_retail() && t2xd_no_pricing_module() ? 'yes' === get_option( 'woocommerce_enable_guest_checkout' ) : $can;
 } );
 
 add_filter( 'theme2exsel_show_prices', function ( $show ) {
-	return 'trade' === t2xd_design() ? false : $show;
+	return t2xd_quote_only() ? false : $show;
 }, 99 );
 
 /**
@@ -135,7 +209,7 @@ foreach ( array( 'woocommerce_is_purchasable', 'woocommerce_variation_is_purchas
 	add_filter(
 		$t2xd_hook,
 		function ( $purchasable, $product ) {
-			if ( 'trade' === t2xd_design() ) {
+			if ( t2xd_quote_only() ) {
 				return false;
 			}
 			return t2xd_retail() && ! $product->is_type( 'variable' ) && (float) $product->get_price() <= 0 ? false : $purchasable;
@@ -156,44 +230,51 @@ add_filter(
 	3
 );
 
-// Consumer wording: the parent speaks to trade buyers.
+// Consumer wording: the parent speaks to trade buyers. English shops only; other languages keep their own pack.
+foreach ( array( 'theme2exsel', 'theme2exsel-core' ) as $t2xd_domain ) {
+	add_filter(
+		'gettext_' . $t2xd_domain,
+		function ( $translation, $text ) {
+			static $words = null;
+			if ( ! t2xd_retail() || 0 !== strpos( determine_locale(), 'en' ) ) {
+				return $translation;
+			}
+			if ( null === $words ) {
+				$words = array();   // the list itself is translated: no re-entry.
+				$words = require __DIR__ . '/wording.php';
+			}
+			return isset( $words[ $text ] ) ? $words[ $text ] : $translation;
+		},
+		10,
+		2
+	);
+}
+unset( $t2xd_domain );
+
+// The basket and checkout name the company that sells, not the site.
 add_filter(
 	'gettext_theme2exsel',
 	function ( $translation, $text ) {
-		if ( ! t2xd_retail() || $translation !== $text ) {
+		if ( '' === t2xd_design() || ! in_array( $text, array( 'You are buying from %1$s. Questions: %2$s.', 'You are buying from %s.' ), true ) ) {
 			return $translation;
 		}
-		static $words = null;
-		if ( null === $words ) {
-			$words = array();   // the list itself is translated: no re-entry.
-			$words = require __DIR__ . '/wording.php';
-		}
-		return isset( $words[ $text ] ) ? $words[ $text ] : $translation;
+		$company = trim( (string) get_theme_mod( 't2xd_company', '' ) );
+		return '' === $company ? $translation : str_replace( array( '%1$s', '%s' ), str_replace( '%', '%%', $company ), $translation );
 	},
-	10,
+	20,
 	2
 );
 
-// Quote only: no offer in structured data, no basket or checkout pages.
+// Quote only: no offer in structured data.
 add_filter(
 	'woocommerce_structured_data_product',
 	function ( $data ) {
-		if ( 'trade' === t2xd_design() ) {
+		if ( t2xd_quote_only() ) {
 			unset( $data['offers'] );
 		}
 		return $data;
 	},
 	99
-);
-
-add_action(
-	'template_redirect',
-	function () {
-		if ( 'trade' === t2xd_design() && function_exists( 'is_cart' ) && ( is_cart() || is_checkout() ) ) {
-			wp_safe_redirect( home_url( '/' ) );
-			exit;
-		}
-	}
 );
 
 /**
@@ -232,7 +313,7 @@ function t2xd_card( $product ) {
 	echo '<li><a href="' . esc_url( $url ) . '" tabindex="-1" aria-hidden="true">' . theme2exsel_product_image_html( $product, 'woocommerce_single', '(max-width:800px) 50vw, 300px' ) . '</a>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in the builder.
 	echo '<h3><a href="' . esc_url( $url ) . '">' . esc_html( theme2exsel_product_title( $product ) ) . '</a></h3>';
 	echo wp_kses_post( t2xd_price( $product ) );
-	if ( 'trade' === t2xd_design() ) {
+	if ( t2xd_quote_only() ) {
 		echo theme2exsel_quote_button_html( $product, array( 'row' => true ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in the builder.
 	} else {
 		echo '<a class="btn btn--primary" href="' . esc_url( $url ) . '">' . esc_html__( 'View product', 'theme2exsel-designs' ) . '</a>';
@@ -250,7 +331,9 @@ function t2xd_grid( $products, $heading ) {
 	if ( ! $products ) {
 		return;
 	}
-	echo '<h2>' . esc_html( $heading ) . '</h2><ul class="t2xd-grid">';
+	echo '<h2>' . esc_html( $heading ) . '</h2>';
+	echo t2xd_retail() && theme2exsel_show_prices() ? '<p class="t2xd-delivery">' . esc_html( t2xd_delivery() ) . '</p>' : '';
+	echo '<ul class="t2xd-grid">';
 	array_map( 't2xd_card', $products );
 	echo '</ul>';
 }
@@ -325,18 +408,83 @@ function t2xd_gallery( $product ) {
 }
 
 /**
+ * Availability in plain words.
+ *
+ * @param WC_Product $product Product.
+ * @return string
+ */
+function t2xd_stock( $product ) {
+	if ( 'onbackorder' === $product->get_stock_status() || ( $product->is_in_stock() && $product->is_on_backorder( 1 ) ) ) {
+		return __( 'Available on back order', 'theme2exsel-designs' );
+	}
+	return $product->is_in_stock() ? __( 'In stock', 'theme2exsel-designs' ) : __( 'Out of stock', 'theme2exsel-designs' );
+}
+
+/**
+ * What the shown price leaves out, for an online shop.
+ *
+ * @param WC_Product|null $product Product; null for a list.
+ * @return string
+ */
+function t2xd_delivery( $product = null ) {
+	if ( $product && theme2exsel_product_delivery_included( $product ) ) {
+		return __( 'Delivery is included in the price.', 'theme2exsel-designs' );
+	}
+	return __( 'Any delivery charge is added at checkout.', 'theme2exsel-designs' );
+}
+
+/**
+ * The parent's smaller sections: box contents, documents, safety and compliance, care, licence, warranty and returns.
+ *
+ * @param WC_Product $product Product.
+ */
+function t2xd_more( $product ) {
+	$parts = function_exists( 'theme2exsel_m360_sections' ) ? array_filter( theme2exsel_m360_sections( $product ) ) : array();
+	$box   = array_filter( array_map( 'theme2exsel_dmcc_clean', array_map( 'strval', theme2exsel_json_meta( $product->get_id(), 'ff_box_contents' ) ) ) );
+	$docs  = '';
+	foreach ( theme2exsel_pdp_documents( $product ) as $doc ) {
+		$docs .= '<li><a href="' . esc_url( $doc['href'] ) . '" rel="noopener">' . esc_html( $doc['label'] ) . '</a> ' . esc_html( $doc['meta'] ) . '</li>';
+	}
+	if ( '' !== $docs ) {
+		$parts['docs'] = theme2exsel_pdp_section( 'docs', esc_html__( 'Product guides & documents', 'theme2exsel-designs' ), '<ul>' . $docs . '</ul>' );
+	}
+	if ( $box ) {
+		$parts['box'] = theme2exsel_pdp_section( 'box', esc_html__( 'What’s in the box', 'theme2exsel-designs' ), '<ul><li>' . implode( '</li><li>', array_map( 'esc_html', array_map( 'wp_strip_all_tags', $box ) ) ) . '</li></ul>' );
+	}
+	$lines = theme2exsel_v2_lines( $parts, array( 'box', 'docs', 'compliance', 'sustainability', 'care', 'security', 'licence' ) );
+	echo $lines['html'] . ( isset( $parts['trust'] ) ? $parts['trust'] : '' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped above and in the parent builders.
+	theme2exsel_context_legal_links( array( 'product_info', 'delivery', 'returns', 'international', 'terms' ) );
+}
+
+/**
+ * A home page with no products yet: its heading and the departments.
+ */
+function t2xd_empty_home() {
+	echo '<h1>' . esc_html( theme2exsel_site_name() ) . '</h1>';
+	t2xd_departments();
+}
+
+/**
  * Buy controls, or a plain note when the product cannot be bought.
  *
  * @param WC_Product $product Product.
  */
 function t2xd_buy( $product ) {
-	if ( '' !== t2xd_price( $product ) && $product->is_purchasable() ) {
-		echo '<div id="t2xd-buy" class="bb__cart">';
+	if ( t2xd_quote_only() ) {
+		echo '<div id="col-buybox" class="t2xd-quote"><p>' . esc_html__( 'Price on enquiry. Choose a quantity and ask for a quote.', 'theme2exsel-designs' ) . '</p>'
+			. '<label for="t2xd-qty">' . esc_html__( 'Quantity', 'theme2exsel-designs' ) . '</label><input id="t2xd-qty" type="number" min="1" value="1">'
+			. theme2exsel_quote_button_html( $product, array( 'qty_from' => 't2xd-qty' ) ) . '</div>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in the parent builder.
+		return;
+	}
+	// Grouped and external products are never "purchasable" themselves; their own form handles buying.
+	if ( '' !== t2xd_price( $product ) && ( $product->is_purchasable() || $product->is_type( array( 'grouped', 'external' ) ) ) ) {
+		echo '<p class="t2xd-delivery">' . esc_html( t2xd_delivery( $product ) ) . '</p>';
+		echo '<div id="col-buybox" class="bb__cart">';
 		woocommerce_template_single_add_to_cart();
 		echo '</div>';
 		return;
 	}
-	echo '<p id="t2xd-buy">' . esc_html__( 'This product is not available to order online yet.', 'theme2exsel-designs' ) . '</p>';
+	echo '<p id="col-buybox">' . esc_html__( 'This product is not available to order online yet.', 'theme2exsel-designs' ) . '</p>';
 }
 
 // A part number that a spreadsheet turned into "8.81E+12" is not a part number: never show it to a shopper.
@@ -349,16 +497,17 @@ add_filter(
 );
 
 /**
- * Form shortcodes found in the page text, kept out of the parent's text check (it removes scripts and inputs, so a
- * form comes out as plain text) and printed whole after the text.
+ * Forms of the current page. The parent's text check removes scripts and inputs, so a form printed inside the page
+ * text comes out as plain text. The finished form is therefore taken out of the text and printed whole after it.
  *
- * @param string|null $add Shortcode to remember; null returns and empties the list.
+ * @param string $key  Shortcode as written ('' returns and empties the list).
+ * @param string $html Finished form.
  * @return string[]
  */
-function t2xd_forms( $add = null ) {
+function t2xd_forms( $key = '', $html = '' ) {
 	static $forms = array();
-	if ( null !== $add ) {
-		$forms[] = $add;
+	if ( '' !== $key ) {
+		$forms[ $key ] = $html;   // the text may be rendered twice (for example for a description tag): one form.
 		return $forms;
 	}
 	$out   = $forms;
@@ -366,40 +515,32 @@ function t2xd_forms( $add = null ) {
 	return $out;
 }
 
+// After the shortcode has run, so conditions around the form (members only, for example) still decide.
 add_filter(
-	'the_content',
-	function ( $content ) {
-		if ( '' === t2xd_design() || is_admin() || ! is_page() || ! in_the_loop() || ! is_main_query() ) {
-			return $content;
+	'do_shortcode_tag',
+	function ( $output, $tag, $attr, $m ) {
+		if ( '' === t2xd_design() || ! in_array( $tag, array( 'metform', 'contact-form-7', 'wpforms', 'fluentform', 'gravityform' ), true ) ) {
+			return $output;
 		}
-		$tags = array_filter( array( 'metform', 'contact-form-7', 'wpforms', 'fluentform', 'gravityform' ), 'shortcode_exists' );
-		if ( ! $tags ) {
-			return $content;
+		if ( is_admin() || ! doing_filter( 'the_content' ) || ! is_page() || ! in_the_loop() || ! is_main_query() ) {
+			return $output;
 		}
-		return preg_replace_callback(
-			'/' . get_shortcode_regex( $tags ) . '/s',
-			function ( $m ) {
-				if ( '[' === $m[1] && ']' === $m[6] ) {
-					return $m[0];   // escaped [[shortcode]].
-				}
-				t2xd_forms( $m[0] );
-				return '';
-			},
-			$content
-		);
+		t2xd_forms( $m[0], $output );
+		return '';
 	},
-	1
+	99,
+	4
 );
 
 /**
- * The remembered forms as HTML.
+ * The waiting forms as HTML.
  *
  * @return string
  */
 function t2xd_forms_html() {
 	$html = '';
 	foreach ( t2xd_forms() as $form ) {
-		$html .= '<div class="t2xd-form">' . do_shortcode( $form ) . '</div>';
+		$html .= '<div class="t2xd-form">' . $form . '</div>';
 	}
 	return $html;
 }
@@ -410,4 +551,27 @@ add_filter(
 	function ( $output ) {
 		return is_page() && ! is_front_page() ? $output . t2xd_forms_html() : $output;
 	}
+);
+
+// Layouts that print no page links (legal pages, translated home pages) get their forms above the footer.
+add_action(
+	'get_footer',
+	function () {
+		echo t2xd_forms_html(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- form plugin output.
+	}
+);
+
+// The parent keeps its settings (logo, enquiry address, terms) per theme: bring them along the first time.
+add_action(
+	'after_switch_theme',
+	function ( $old_name, $old_theme = null ) {
+		$mods = $old_theme instanceof WP_Theme && 'theme2exsel' === $old_theme->get_stylesheet() ? get_option( 'theme_mods_theme2exsel' ) : array();
+		foreach ( is_array( $mods ) ? $mods : array() as $name => $value ) {
+			if ( is_string( $name ) && 'sidebars_widgets' !== $name && null === get_theme_mod( $name, null ) ) {
+				set_theme_mod( $name, $value );
+			}
+		}
+	},
+	10,
+	2
 );

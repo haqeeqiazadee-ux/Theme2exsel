@@ -27,9 +27,9 @@ body[class*="t2xd-"] .ft.ft--amz{margin-top:40px}
 .t2xd .gal__thumbs{display:flex;order:1}
 .t2xd .gal__stage{border:0}
 .t2xd .gal__thumb:only-child,.t2xd .gal__thumbs:has(.gal__thumb:only-child),.t2xd .gal__thumbs:has(.gal__thumb:only-child) ~ .gal__stage .gal__count{display:none}
-/* retail: no quote list; trade: no basket */
-.t2xd-finds .hd__act--quote,.t2xd-shopfront .hd__act--quote,.t2xd-finds .ft__routes,.t2xd-shopfront .ft__routes,.t2xd-finds .ft [data-quote-open],.t2xd-shopfront .ft [data-quote-open],.t2xd-finds .js-quote,.t2xd-shopfront .js-quote,.t2xd-finds #quote-basket-box,.t2xd-shopfront #quote-basket-box,.t2xd-finds a[href$="/trade-enquiry/"],.t2xd-shopfront a[href$="/trade-enquiry/"],.t2xd-trade .hd__act--cart{display:none!important}
-.t2xd-finds .row__cart,.t2xd-shopfront .row__cart{background:var(--cta);color:var(--cta-ink);border-color:var(--cta)}
+/* online: no quote list; quote only: no basket */
+.t2xd-online .hd__act--quote,.t2xd-online .ft__routes,.t2xd-online .ft [data-quote-open],.t2xd-online .js-quote,.t2xd-online #quote-basket-box,.t2xd-online a[href$="/trade-enquiry/"],.t2xd-quoteonly .hd__act--cart{display:none!important}
+.t2xd-online .row__cart{background:var(--cta);color:var(--cta-ink);border-color:var(--cta)}
 .t2xd img{max-width:100%;height:auto}
 .t2xd-grid{list-style:none;margin:0;padding:0;display:grid;gap:14px;grid-template-columns:repeat(4,minmax(0,1fr))}
 .t2xd-grid li{display:flex;flex-direction:column;gap:6px;background:#fff;padding:14px;margin:0;min-width:0}
@@ -45,6 +45,8 @@ body[class*="t2xd-"] .ft.ft--amz{margin-top:40px}
 .t2xd-panel{background:#fff;padding:20px;min-width:0}
 .t2xd table{width:100%;border-collapse:collapse;background:#fff}
 .t2xd th,.t2xd td{text-align:left;padding:9px 12px;border-bottom:1px solid #e3e6e8;vertical-align:top}
+/* phone bar of the parent: nothing to press, nothing to show */
+.t2xd-online .sticky:not(:has(.btn)){display:none}
 
 /* trade desk */
 .t2xd-trade .t2xd-grid li{border:1px solid #d5dede;border-radius:2px}
@@ -52,7 +54,9 @@ body[class*="t2xd-"] .ft.ft--amz{margin-top:40px}
 .t2xd-desk > div{border-top:4px solid var(--t2xd-acc)}
 .t2xd-desk ul{columns:2;line-height:2.2}
 .t2xd-sheet{display:grid;grid-template-columns:280px minmax(0,1fr) 300px;gap:18px;align-items:start}
-.t2xd-quote{border-top:4px solid var(--cta);display:flex;flex-direction:column;gap:10px}
+.t2xd-quote{display:flex;flex-direction:column;gap:10px}
+.t2xd-sheet .t2xd-quote{border-top:4px solid var(--cta)}
+.t2xd-story .t2xd-quote p{font-size:17px}
 .t2xd-quote input{width:110px;min-height:44px;padding:8px}
 .t2xd .t2xd-lots img{width:64px;min-width:64px;max-width:none;height:64px;object-fit:contain}
 
@@ -76,15 +80,16 @@ body[class*="t2xd-"] .ft.ft--amz{margin-top:40px}
 .t2xd-spot h1,.t2xd-spot p,.t2xd-story h1,.t2xd-story p{color:#fff;margin:0}
 .t2x-price__main{font-weight:800}
 .t2xd-spot .t2x-price,.t2xd-story .t2x-price{font-size:36px;color:#fff}
-.t2xd-spot .t2x-price small,.t2xd-story .t2x-price small,.t2xd-buybar small{font-size:14px;color:#fff}
+.t2xd-spot .t2x-price small,.t2xd-story .t2x-price small{font-size:14px;color:#fff}
 .t2xd-tag{align-self:flex-start;background:var(--cta);color:var(--cta-ink);font-weight:800;padding:4px 10px;border-radius:6px;text-transform:uppercase;font-size:12px}
 .t2xd-finds .t2xd-grid li{border-radius:14px;border-bottom:5px solid var(--cta)}
 .t2xd-story{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center;background:var(--belt);color:#fff;border-radius:18px;padding:34px}
 .t2xd-story > div{display:flex;flex-direction:column;gap:12px;min-width:0}
+.t2xd-story table,.t2xd-story select,.t2xd-story input{color:#111}
+.t2xd-delivery{font-size:14px;margin:0 0 10px}
 .t2xd-story .t2xd-panel{border-radius:24px}
 .t2xd-why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .t2xd-why > div{border-radius:14px;border-top:5px solid var(--t2xd-acc)}
-.t2xd-buybar{display:none}
 
 @media (max-width:800px){
 	.t2xd{padding:12px}
@@ -99,8 +104,6 @@ body[class*="t2xd-"] .ft.ft--amz{margin-top:40px}
 	.t2xd .t2xd-lots img{width:48px;min-width:48px;height:48px}
 	.t2xd .t2xd-lots td{padding:8px 6px}
 	.t2xd .t2xd-lots .btn{padding:0 10px;font-size:13px;white-space:nowrap}
-	.t2xd-lots thead,.t2xd-lots .t2xd-hide{display:none}
-	body.t2xd-finds.single-product{padding-bottom:72px}
-	.t2xd-buybar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;justify-content:space-between;align-items:center;gap:12px;background:var(--belt);color:#fff;padding:10px 14px}
-	.t2xd-buybar .t2x-price{color:#fff}
+	.t2xd-lots .t2xd-hide{display:none}
+	.t2xd-lots thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 }

@@ -19,6 +19,9 @@ if ( post_password_required() ) {
 	echo get_the_password_form(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- core markup.
 	return;
 }
-echo '<div id="product-' . (int) $product->get_id() . '" class="t2xd">';
+echo '<div id="product-' . (int) $product->get_id() . '" ';
+wc_product_class( 't2xd', $product );
+echo '>';
 get_template_part( 'designs/' . t2xd_design() . '/product' );
 echo '</div>';
+do_action( 'woocommerce_after_single_product' );

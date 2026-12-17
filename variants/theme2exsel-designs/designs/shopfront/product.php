@@ -18,4 +18,5 @@ theme2exsel_breadcrumb();
 	</div>
 </div>
 <?php
+t2xd_more( $product );
 t2xd_grid( t2xd_related( $product, 3 ), __( 'You may also like', 'theme2exsel-designs' ) );

@@ -5,6 +5,7 @@ defined( 'ABSPATH' ) || exit;
 $t2xd_all  = t2xd_products( 13 );
 $t2xd_hero = array_shift( $t2xd_all );
 if ( ! $t2xd_hero ) {
+	t2xd_empty_home();
 	return;
 }
 $t2xd_url = get_permalink( $t2xd_hero->get_id() );
