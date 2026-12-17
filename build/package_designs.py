@@ -28,6 +28,37 @@ FIXED_DATE = (2026, 1, 1, 0, 0, 0)
 TEXT = {".php", ".css", ".js", ".txt", ".md"}
 BINARY = {".png", ".jpg", ".webp", ".woff2"}
 SUITE_ZIPS = ("theme2exsel.zip", "theme2exsel-core.zip")
+# The publisher's name outside the product name "theme2exsel" (theme2exsel, theme2exsel-core and t2x stay).
+PUBLISHER = re.compile(r"(?<![0-9a-z_])exsel", re.I)
+PUBLISHER_LINE = re.compile(r"^[^\n]*(?:Theme URI|Plugin URI|Author URI|Copyright|Report-Msgid-Bugs-To)[^\n]*(?<![0-9a-z_])exsel[^\n]*\n", re.I | re.M)
+AUTHOR_LINE = re.compile(r"^(\s*\*?\s*(?:Author|Contributors):\s*)[^\n]*$", re.I | re.M)
+COMMENT_LINE = re.compile(r"^\s*(?:\*|//|#|/\*)")
+
+
+def white_label(path: Path, company: str) -> list[str]:
+    """Rewrite a zip for a shop that is not the publisher's: the shop's company as author, the publisher's name and
+    links removed from every file a visitor can open. Returns what still names the publisher (should be empty)."""
+    left = []
+    with zipfile.ZipFile(path) as old:
+        entries = [(info, old.read(info)) for info in old.infolist()]
+    with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as new:
+        for info, data in entries:
+            name = info.filename
+            if name.endswith((".pot", "/plugins/theme2exsel-core.zip")):
+                continue   # translation templates and the bundled plugin copy: not needed, and they name the publisher.
+            if Path(name).suffix in TEXT | {".xml", ".json"} or Path(name).name == "LICENSE":
+                text = data.decode("utf-8")
+                text = PUBLISHER_LINE.sub("", text)
+                text = AUTHOR_LINE.sub(lambda m: m.group(1) + company, text) if Path(name).name in {"style.css", "readme.txt"} or name.endswith("/theme2exsel-core.php") else text
+                text = text.replace(",.wp-block-group.is-style-exsel-surface", "")
+                data = text.encode("utf-8")
+                for number, line in enumerate(text.split("\n"), 1):
+                    if PUBLISHER.search(line) and not (name.endswith(".php") and COMMENT_LINE.match(line)):
+                        left.append(f"{path.name}:{name}:{number}")
+            elif PUBLISHER.search(data.decode("latin-1")):
+                left.append(f"{path.name}:{name}")
+            new.writestr(info, data)
+    return left
 
 
 def clean_parent(source: Path, target: Path) -> int:
@@ -86,6 +117,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--theme", type=Path, required=True)
     parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument("--company", help="for a shop that is not the publisher's: its company, named as author instead")
     args = parser.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
     for php in CHILD.rglob("*.php"):
@@ -107,6 +139,11 @@ def main() -> int:
         for name in SUITE_ZIPS:
             shutil.copy2(built / name, args.out / name)
     zips = [*(args.out / name for name in SUITE_ZIPS), zip_child(args.out)]
+    if args.company:
+        left = [hit for z in zips for hit in white_label(z, args.company)]
+        if left:
+            print(json.dumps({"status": "FAIL", "publisher_named": left[:20]}))
+            return 1
     named = [hit for z in zips for hit in store_names(z)]
     if named:
         print(json.dumps({"status": "FAIL", "store_names": named[:20]}))
