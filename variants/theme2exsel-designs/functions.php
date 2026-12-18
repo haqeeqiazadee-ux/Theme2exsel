@@ -710,6 +710,15 @@ add_action(
 	1
 );
 
+// Page text may name the shop as {{site_name}}; it shows the Site Title, so a rename changes every page at once.
+add_filter(
+	'the_content',
+	function ( $content ) {
+		return false === strpos( (string) $content, '{{site_name}}' ) ? $content : str_replace( '{{site_name}}', esc_html( get_bloginfo( 'name' ) ), $content );
+	},
+	9
+);
+
 // Layouts that print no page links (legal pages, translated home pages) get their forms above the footer.
 add_action(
 	'get_footer',
