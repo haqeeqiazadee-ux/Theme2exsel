@@ -8,6 +8,7 @@
  *   t2xd_selling   'quote' (no prices, no buying; the default) | 'online' (shopfront, finds and feed only)
  *   t2xd_company   legal name of the seller, named in the basket and checkout
  *   t2xd_footer_note one plain line under the footer (any design), '' for none
+ *   t2xd_price_label the words after an all-inclusive price in Online mode (for example "incl. VAT"), '' for the parent's "total price"
  *   t2xd_seller    seller line shown on the home and product pages
  *
  * @package theme2exsel-designs
@@ -89,6 +90,7 @@ add_action(
 			't2xd_company'   => array( __( 'Company name of the seller', 'theme2exsel-designs' ), 'text', '', array() ),
 			't2xd_seller'    => array( __( 'Seller line', 'theme2exsel-designs' ), 'text', '', array() ),
 			't2xd_footer_note' => array( __( 'Footer note (for example, not affiliated with a platform)', 'theme2exsel-designs' ), 'text', '', array() ),
+			't2xd_price_label' => array( __( 'Price label in Online mode (for example, incl. VAT)', 'theme2exsel-designs' ), 'text', '', array() ),
 		);
 		foreach ( $fields as $id => $field ) {
 			$choices = $field[3];
@@ -765,6 +767,20 @@ add_action(
 				set_theme_mod( $name, $value );
 			}
 		}
+	},
+	10,
+	2
+);
+
+// Online mode: the shop's own words after an all-inclusive price (the parent's default is "total price").
+add_filter(
+	'gettext_theme2exsel',
+	function ( $translation, $text ) {
+		if ( 'total price' !== $text || '' === t2xd_design() || ! t2xd_retail() ) {
+			return $translation;
+		}
+		$label = trim( (string) get_theme_mod( 't2xd_price_label', '' ) );
+		return '' === $label ? $translation : $label;
 	},
 	10,
 	2
