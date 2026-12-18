@@ -110,7 +110,7 @@ body.t2xd-feed .t2xd th{color:var(--fd-muted);font-weight:400;background:transpa
 body.t2xd-feed .t2xd td{background:transparent}
 body.t2xd-feed .t2x-price__line,body.t2xd-feed .t2x-price small{color:var(--fd-muted)}
 body.t2xd-feed .t2xd-intro p{color:var(--fd-muted);max-width:56ch;margin:0}
-body.t2xd-feed .t2xd-chips{margin:0 0 8px;flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:8px;scrollbar-color:var(--fd-line) transparent;scrollbar-width:thin}
+body.t2xd-feed .t2xd-chips{margin:0 0 8px;flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:8px;scrollbar-color:var(--fd-line) transparent}
 body.t2xd-feed .t2xd-chips li{flex:0 0 auto;scroll-snap-align:start}
 body.t2xd-feed .t2xd-chips a,body.t2xd-feed .t2xd-chips span{display:block;background:var(--fd-surface);color:#fff;border:1px solid var(--fd-line);border-radius:999px;padding:9px 16px;font-weight:400;font-size:14px;text-decoration:none;white-space:nowrap}
 body.t2xd-feed .t2xd-chips a:hover{border-color:var(--fd-label)}
