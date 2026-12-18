@@ -95,7 +95,7 @@ body[class*="t2xd-"] .ft.ft--amz{margin-top:40px}
 body.t2xd-feed{--ink:#f2f2f7;--ink-2:#d4d4de;--ink-3:#ffffff;--muted:#b9b9c6;--muted-2:#9a9aa8;--muted-aa:#b9b9c6;--bg:#10141a;--ground:#10141a;--ground-2:#1a2029;--surface:#1a2029;--surface-2:#1a2029;--wash:#1a2029;--tint:#1a2029;--line:#2c3440;--line-strong:#4a4a58;--div:#2c3440;--link:#c4b5fd;--link-h:#ddd6fe;--green:#4ade80;--red:#ff8095;--focus-out:#c4b5fd;--cta:#c6f432;--cta-h:#d4f75e;--cta-ink:#10141a;--belt:#10141a;--belt-2:#1a2029;--t2xd-acc:#c4b5fd;--t2xd-ground:#10141a;--fd-surface:#1a2029;--fd-line:#2c3440;--fd-muted:#b9b9c6;--fd-label:#c4b5fd;--fd-cta:#c6f432;--fd-display:"Arial Narrow","Roboto Condensed","Helvetica Neue Condensed","Liberation Sans Narrow","Nimbus Sans Narrow",sans-serif;--fd-body:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#fff;font-family:var(--fd-body)}
 body.t2xd-feed :focus-visible{outline:3px solid var(--fd-label);outline-offset:3px;border-radius:4px}
 body.t2xd-feed a{color:inherit}
-body.t2xd-feed .hd{position:sticky;top:0;z-index:20;min-height:0;max-height:56px;background:rgba(16,20,26,.94);border-bottom:1px solid var(--fd-line);color:#fff;backdrop-filter:blur(8px)}
+body.t2xd-feed .hd{position:relative;z-index:20;background:rgba(16,20,26,.94);border-bottom:1px solid var(--fd-line);color:#fff;backdrop-filter:blur(8px)}
 body.t2xd-feed .hd .btn,body.t2xd-feed .t2xd .btn,body.t2xd-feed .t2xd-bar .btn{background:var(--fd-cta);color:#10141a;border:0;border-radius:999px;font-weight:700}
 body.t2xd-feed .sec,body.t2xd-feed .sec p,body.t2xd-feed .sec li,body.t2xd-feed .sec dd,body.t2xd-feed .sec dt,body.t2xd-feed .sec td,body.t2xd-feed .sec th{color:#e8e8ef}
 body.t2xd-feed .sec__kick{color:var(--fd-label)}
@@ -110,7 +110,7 @@ body.t2xd-feed .t2xd th{color:var(--fd-muted);font-weight:400;background:transpa
 body.t2xd-feed .t2xd td{background:transparent}
 body.t2xd-feed .t2x-price__line,body.t2xd-feed .t2x-price small{color:var(--fd-muted)}
 body.t2xd-feed .t2xd-intro p{color:var(--fd-muted);max-width:56ch;margin:0}
-body.t2xd-feed .t2xd-chips{margin:0 0 8px;flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:8px}
+body.t2xd-feed .t2xd-chips{margin:0 0 8px;flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:8px;scrollbar-color:var(--fd-line) transparent;scrollbar-width:thin}
 body.t2xd-feed .t2xd-chips li{flex:0 0 auto;scroll-snap-align:start}
 body.t2xd-feed .t2xd-chips a,body.t2xd-feed .t2xd-chips span{display:block;background:var(--fd-surface);color:#fff;border:1px solid var(--fd-line);border-radius:999px;padding:9px 16px;font-weight:400;font-size:14px;text-decoration:none;white-space:nowrap}
 body.t2xd-feed .t2xd-chips a:hover{border-color:var(--fd-label)}
@@ -189,3 +189,7 @@ body .t2xd-disclaimer{margin:0;padding:12px 16px 20px;text-align:center;font-siz
 	.t2xd-lots .t2xd-hide{display:none}
 	.t2xd-lots thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 }
+/* Feed: the header stays sticky only on wide screens, at its full height (a fixed max-height let its rows cover the page). */
+@media (min-width:1024px){body.t2xd-feed .hd{position:sticky;top:0}}
+/* Quote-only shops have no basket: hide the footer's Basket link (the parent prints it for every shop). */
+body.t2xd-quoteonly footer li:has(> a[href*="/cart"]){display:none}
