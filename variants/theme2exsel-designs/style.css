@@ -10,8 +10,8 @@ Text Domain: theme2exsel-designs
 /* Tokens per design; the parent stylesheet does the rest. */
 body.t2xd-trade{--cta:#f4b942;--cta-h:#e9ab2e;--cta-ink:#0f172a;--belt:#0b2e33;--belt-2:#124047;--t2xd-acc:#0f766e;--t2xd-ground:#eef2f2}
 body.t2xd-shopfront{--cta:#ff7a59;--cta-h:#f4674a;--cta-ink:#1f0a02;--belt:#3b0764;--belt-2:#4c1d80;--t2xd-acc:#c2410c;--t2xd-ground:#fffaf5}
-body.t2xd-finds{--cta:#ffd23f;--cta-h:#f5c41d;--cta-ink:#111111;--belt:#2a0a1e;--belt-2:#43142f;--t2xd-acc:#be185d;--t2xd-ground:#f7f3f6}
-body.t2xd-finds.t2xd-aqua{--cta:#25f4ee;--cta-h:#12d9d3;--cta-ink:#001616;--belt:#000000;--belt-2:#10201f;--t2xd-acc:#0e7490;--t2xd-ground:#f2f6f6}
+body.t2xd-finds{--cta:#ffd23f;--cta-h:#f5c41d;--cta-ink:#111111;--belt:#2a0a1e;--belt-2:#43142f;--belt-3:#5b1a40;--belt-teal:#ffd23f;--link:#9d174d;--link-h:#831843;--focus-out:#be185d;--t2xd-acc:#be185d;--t2xd-ground:#f7f3f6}
+body.t2xd-finds.t2xd-aqua{--cta:#25f4ee;--cta-h:#12d9d3;--cta-ink:#001616;--belt:#000000;--belt-2:#10201f;--belt-3:#1c3533;--belt-teal:#25f4ee;--link:#0e7490;--link-h:#155e75;--focus-out:#0e7490;--t2xd-acc:#0e7490;--t2xd-ground:#f2f6f6}
 
 body[class*="t2xd-"]{background:var(--t2xd-ground)}
 .t2xd{max-width:1280px;margin:0 auto;padding:18px;box-sizing:border-box}
@@ -192,3 +192,5 @@ body .t2xd-disclaimer{margin:0;padding:12px 16px 20px;text-align:center;font-siz
 /* Feed: the header scrolls away at its full height (a fixed max-height had let its rows cover the page). */
 /* Quote-only shops have no basket: hide the footer's Basket link (the parent prints it for every shop). */
 body.t2xd-quoteonly footer li:has(> a[href$="/cart/"]),body.t2xd-quoteonly footer li:has(> a[href$="/cart"]){display:none}
+/* Finds: the parent's footer language links use a literal teal; follow the colourway. */
+body.t2xd-finds .ft__language a:hover,body.t2xd-finds .ft__language a[aria-current]{color:var(--belt-teal)}
