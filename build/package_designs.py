@@ -109,6 +109,7 @@ def zip_child(out: Path) -> Path:
             data = file.read_bytes()
             info = zipfile.ZipInfo(f"theme2exsel-designs/{name}", FIXED_DATE)
             info.compress_type = zipfile.ZIP_DEFLATED
+            info.external_attr = 0o100644 << 16   # rw-r--r--: a plain unzip must leave files the web server can read.
             archive.writestr(info, data.replace(b"\r\n", b"\n") if file.suffix in TEXT else data)
     return path
 
