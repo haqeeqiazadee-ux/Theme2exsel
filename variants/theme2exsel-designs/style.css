@@ -176,6 +176,10 @@ body .t2xd-disclaimer{margin:0;padding:12px 16px 20px;text-align:center;font-siz
 body .ft:has(~ .t2xd-disclaimer) .ftz__legal{padding-bottom:4px}
 body .ft ~ .t2xd-disclaimer{padding-top:0;background:var(--fz-dir,var(--belt,#0f172a))}
 @media (max-width:767px){body:not(.single-product) .ft ~ .t2xd-disclaimer{padding-bottom:84px}}
+body:has(.as-launch) .ft:has(~ .t2xd-disclaimer)::after{display:none}
+body:has(.as-launch) .ft ~ .t2xd-disclaimer::after{content:"";display:block;height:calc(var(--tap,44px) + 32px + env(safe-area-inset-bottom))}
+body.t2xd-feed .as-launch{background:var(--cta);border-color:var(--cta);color:var(--cta-ink)}
+body.t2xd-feed .as-launch[aria-expanded="true"]{background:var(--surface);border-color:var(--line-strong);color:var(--ink)}
 
 @media (max-width:800px){
 	.t2xd{padding:12px}
