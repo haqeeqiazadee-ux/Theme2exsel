@@ -1,12 +1,13 @@
 <?php
 /**
- * theme2exsel Designs: three storefront designs on the theme2exsel parent.
+ * theme2exsel Designs: four storefront designs on the theme2exsel parent.
  *
  * Settings (Appearance > Customise > Design):
- *   t2xd_design    '' (parent look) | 'trade' | 'shopfront' | 'finds'
+ *   t2xd_design    '' (parent look) | 'trade' | 'shopfront' | 'finds' | 'feed'
  *   t2xd_colourway 'berry' | 'aqua' (finds only)
- *   t2xd_selling   'quote' (no prices, no buying; the default) | 'online' (shopfront and finds only)
+ *   t2xd_selling   'quote' (no prices, no buying; the default) | 'online' (shopfront, finds and feed only)
  *   t2xd_company   legal name of the seller, named in the basket and checkout
+ *   t2xd_footer_note one plain line under the footer (any design), '' for none
  *   t2xd_seller    seller line shown on the home and product pages
  *
  * @package theme2exsel-designs
@@ -21,7 +22,7 @@ defined( 'ABSPATH' ) || exit;
  */
 function t2xd_design() {
 	$design = (string) get_theme_mod( 't2xd_design', '' );
-	return in_array( $design, array( 'trade', 'shopfront', 'finds' ), true ) ? $design : '';
+	return in_array( $design, array( 'trade', 'shopfront', 'finds', 'feed' ), true ) ? $design : '';
 }
 
 /**
@@ -30,7 +31,7 @@ function t2xd_design() {
  * @return bool
  */
 function t2xd_retail() {
-	return in_array( t2xd_design(), array( 'shopfront', 'finds' ), true ) && 'online' === get_theme_mod( 't2xd_selling', 'quote' );
+	return in_array( t2xd_design(), array( 'shopfront', 'finds', 'feed' ), true ) && 'online' === get_theme_mod( 't2xd_selling', 'quote' );
 }
 
 /**
@@ -82,11 +83,12 @@ add_action(
 	function ( $wp_customize ) {
 		$wp_customize->add_section( 't2xd', array( 'title' => __( 'Design', 'theme2exsel-designs' ) ) );
 		$fields = array(
-			't2xd_design'    => array( __( 'Design', 'theme2exsel-designs' ), 'select', '', array( '' => __( 'theme2exsel default', 'theme2exsel-designs' ), 'trade' => __( 'Trade desk (quote only)', 'theme2exsel-designs' ), 'shopfront' => __( 'Shopfront', 'theme2exsel-designs' ), 'finds' => __( 'Finds', 'theme2exsel-designs' ) ) ),
+			't2xd_design'    => array( __( 'Design', 'theme2exsel-designs' ), 'select', '', array( '' => __( 'theme2exsel default', 'theme2exsel-designs' ), 'trade' => __( 'Trade desk (quote only)', 'theme2exsel-designs' ), 'shopfront' => __( 'Shopfront', 'theme2exsel-designs' ), 'finds' => __( 'Finds', 'theme2exsel-designs' ), 'feed' => __( 'Feed', 'theme2exsel-designs' ) ) ),
 			't2xd_colourway' => array( __( 'Finds colours', 'theme2exsel-designs' ), 'select', 'berry', array( 'berry' => __( 'Berry and yellow', 'theme2exsel-designs' ), 'aqua' => __( 'Black and aqua', 'theme2exsel-designs' ) ) ),
-			't2xd_selling'   => array( __( 'Selling (Shopfront and Finds)', 'theme2exsel-designs' ), 'select', 'quote', array( 'quote' => __( 'Quote only: no prices', 'theme2exsel-designs' ), 'online' => __( 'Online: prices and basket', 'theme2exsel-designs' ) ) ),
+			't2xd_selling'   => array( __( 'Selling (Shopfront, Finds and Feed)', 'theme2exsel-designs' ), 'select', 'quote', array( 'quote' => __( 'Quote only: no prices', 'theme2exsel-designs' ), 'online' => __( 'Online: prices and basket', 'theme2exsel-designs' ) ) ),
 			't2xd_company'   => array( __( 'Company name of the seller', 'theme2exsel-designs' ), 'text', '', array() ),
 			't2xd_seller'    => array( __( 'Seller line', 'theme2exsel-designs' ), 'text', '', array() ),
+			't2xd_footer_note' => array( __( 'Footer note (for example, not affiliated with a platform)', 'theme2exsel-designs' ), 'text', '', array() ),
 		);
 		foreach ( $fields as $id => $field ) {
 			$choices = $field[3];
@@ -386,9 +388,74 @@ function t2xd_departments( $class = 't2xd-chips' ) {
 	}
 	echo '<ul class="' . esc_attr( $class ) . '">';
 	foreach ( $terms as $term ) {
-		echo '<li><a href="' . esc_url( get_term_link( $term ) ) . '">' . esc_html( $term->name ) . '</a></li>';
+		$link  = get_term_link( $term );
+		$label = theme2exsel_term_label( $term );
+		if ( is_wp_error( $link ) || '' === $label ) {
+			continue;
+		}
+		echo '<li><a href="' . esc_url( $link ) . '">' . esc_html( $label ) . '</a></li>';
 	}
 	echo '</ul>';
+}
+
+/**
+ * Names of a product's own terms.
+ *
+ * @param WC_Product $product  Product.
+ * @param string     $taxonomy product_cat|product_tag.
+ * @param int        $limit    How many.
+ * @return string[]
+ */
+function t2xd_term_names( $product, $taxonomy, $limit = 3 ) {
+	$default = (int) get_option( 'default_product_cat' );
+	$names   = array();
+	foreach ( (array) wc_get_product_terms( $product->get_id(), $taxonomy, array( 'orderby' => 'name' ) ) as $term ) {
+		if ( $term instanceof WP_Term && ( 'product_cat' !== $taxonomy || $term->term_id !== $default ) ) {
+			$names[] = wp_strip_all_tags( theme2exsel_term_label( $term ) ); // '' when the parent's content gate rejects it.
+		}
+	}
+	return array_slice( array_values( array_filter( $names ) ), 0, $limit );
+}
+
+/**
+ * One feed tile: tall image, then category, title, a line from the product's own tags and "See it".
+ *
+ * @param WC_Product $product Product.
+ */
+function t2xd_feed_tile( $product ) {
+	$url  = get_permalink( $product->get_id() );
+	$cat  = t2xd_term_names( $product, 'product_cat', 1 );
+	$tags = t2xd_term_names( $product, 'product_tag', 3 );
+	$name = theme2exsel_product_title( $product );
+	echo '<li class="t2xd-tile">' . theme2exsel_product_image_html( $product, 'woocommerce_single', '(max-width:759px) 50vw, (max-width:1023px) 33vw, 25vw' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in the builder.
+	echo '<div class="t2xd-tile__body">';
+	echo $cat ? '<span class="t2xd-tile__cat">' . esc_html( $cat[0] ) . '</span>' : '';
+	echo '<h3>' . esc_html( $name ) . '</h3>';
+	echo $tags ? '<p>' . esc_html( implode( ' · ', $tags ) ) . '</p>' : '';
+	echo wp_kses_post( t2xd_price( $product ) );
+	/* translators: %s: product name, read out by screen readers. */
+	echo '<a class="t2xd-tile__link" href="' . esc_url( $url ) . '" aria-label="' . esc_attr( sprintf( __( 'See %s', 'theme2exsel-designs' ), $name ) ) . '">' . esc_html__( 'See it', 'theme2exsel-designs' ) . '</a>';
+	echo '</div></li>';
+}
+
+/**
+ * The "Shop by category" strip; nothing when the shop has no categories.
+ */
+function t2xd_feed_categories() {
+	$terms = get_terms( array( 'taxonomy' => 'product_cat', 'hide_empty' => true, 'parent' => 0, 'number' => 14, 'exclude' => array( (int) get_option( 'default_product_cat' ) ) ) );
+	if ( is_wp_error( $terms ) || ! $terms ) {
+		return;
+	}
+	echo '<section class="t2xd-strip" aria-labelledby="t2xd-strip-h"><h2 id="t2xd-strip-h">' . esc_html__( 'Shop by category', 'theme2exsel-designs' ) . '</h2><ul class="t2xd-chips">';
+	foreach ( $terms as $term ) {
+		$link  = get_term_link( $term );
+		$label = theme2exsel_term_label( $term );
+		if ( is_wp_error( $link ) || '' === $label ) {
+			continue;
+		}
+		echo '<li><a href="' . esc_url( $link ) . '">' . esc_html( $label ) . '</a></li>';
+	}
+	echo '</ul></section>';
 }
 
 /**
@@ -627,6 +694,18 @@ add_filter(
 	function ( $output ) {
 		return is_page() && ! is_front_page() ? $output . t2xd_forms_html() : $output;
 	}
+);
+
+// One plain line under the footer, set per shop: for example that the shop is independent of a platform it names.
+add_action(
+	'wp_footer',
+	function () {
+		$note = trim( (string) get_theme_mod( 't2xd_footer_note', '' ) );
+		if ( '' !== $note && '' !== t2xd_design() ) {
+			echo '<p class="t2xd-disclaimer">' . esc_html( $note ) . '</p>';
+		}
+	},
+	1
 );
 
 // Layouts that print no page links (legal pages, translated home pages) get their forms above the footer.
