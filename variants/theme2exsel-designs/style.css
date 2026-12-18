@@ -205,3 +205,32 @@ body.t2xd-feed .as-launch[aria-expanded="true"]{background:var(--surface);border
 body.t2xd-quoteonly footer li:has(> a[href$="/cart/"]),body.t2xd-quoteonly footer li:has(> a[href$="/cart"]){display:none}
 /* Finds: the parent's footer language links use a literal teal; follow the colourway. */
 body.t2xd-finds .ft__language a:hover,body.t2xd-finds .ft__language a[aria-current]{color:var(--belt-teal)}
+/* Public fee calculator (s15 plugin): its form is printed after the page text, so style its plain controls to the design. */
+.t2xd-form .s15-public-calc p{margin:0 0 14px}
+.t2xd-form .s15-public-calc label{display:block;margin:0 0 6px;font-weight:600}
+.t2xd-form .s15-public-calc input:not([type=hidden]),.t2xd-form .s15-public-calc select,.t2xd-tools .s15-fees input:not([type=hidden]),.t2xd-tools .s15-fees select{display:block;box-sizing:border-box;width:100%;max-width:420px;min-height:var(--tap,44px);padding:8px 12px;font:inherit;color:var(--ink,#0f172a);background:var(--surface,#fff);border:1px solid var(--muted-2,#64748b);border-radius:8px}
+.t2xd-form .s15-public-calc fieldset{margin:18px 0;padding:12px 16px 2px;border:1px solid var(--line-strong,#94a3b8);border-radius:10px}
+.t2xd-form .s15-public-calc legend{padding:0 6px;font-weight:700}
+.t2xd-form .s15-public-calc button[type=submit],.t2xd-tools .s15-fees button[type=submit]{min-height:var(--tap,44px);padding:10px 22px;font:inherit;font-weight:700;color:var(--cta-ink,#fff);background:var(--cta,#0f172a);border:1px solid var(--cta,#0f172a);border-radius:999px;cursor:pointer}
+.t2xd-form .s15-public-calc .s15-note{font-size:14px;opacity:.85}
+/* Per-product fee calculator (s15) under the buy box: each label holds its control. */
+.t2xd-tools .s15-fees label{display:block;margin:0 0 12px;font-weight:600}
+.t2xd-tools .s15-fees label > input,.t2xd-tools .s15-fees label > select{margin-top:6px;font-weight:400}
+/* Online selling: basket notices above a design's product page sit in the product's own column and look like notices. */
+body.single-product[class*="t2xd-"] main > .woocommerce-notices-wrapper{max-width:1244px;margin:12px auto 0;padding:0 18px;box-sizing:content-box}
+body.single-product[class*="t2xd-"] main > .woocommerce-notices-wrapper > *{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin:0 0 8px;padding:12px 16px;color:var(--ink,#0f172a);background:var(--surface,#fff);border:1px solid var(--line,#e2e8f0);border-left:4px solid var(--cta,#0f172a);border-radius:10px}
+body.single-product[class*="t2xd-"] main > .woocommerce-notices-wrapper .woocommerce-error{border-left-color:var(--red,#b91c1c)}
+body.single-product[class*="t2xd-"] main > .woocommerce-notices-wrapper .wc-forward{order:2;font-weight:700;text-decoration:underline;color:inherit}
+@media (max-width:767px){body.single-product[class*="t2xd-"] main > .woocommerce-notices-wrapper{padding:0 12px}}
+/* Checkout: the details column spans both rows, so the first row stays as tall as the "Your order" heading. */
+@media (min-width:1100px){.ff-woo--checkout form.checkout{grid-template-rows:auto 1fr}}
+/* Checkout errors: the parent leaves the notice group to fall below the form at 1100px+; put it on top, other rows move down. */
+@media (min-width:1100px){
+.ff-woo--checkout form.checkout:has(> .woocommerce-NoticeGroup-checkout){grid-template-rows:auto auto 1fr}
+.ff-woo--checkout form.checkout:has(> .woocommerce-NoticeGroup-checkout) > .woocommerce-NoticeGroup-checkout{grid-row:1}
+.ff-woo--checkout form.checkout:has(> .woocommerce-NoticeGroup-checkout) #order_review_heading{grid-row:2}
+.ff-woo--checkout form.checkout:has(> .woocommerce-NoticeGroup-checkout) #order_review{grid-row:3}
+.ff-woo--checkout form.checkout:has(> .woocommerce-NoticeGroup-checkout) #customer_details{grid-row:2 / span 2}
+}
+/* Dark designs: the country picker's chosen value keeps the page's text colour. */
+body.t2xd-feed .select2-container--default .select2-selection--single .select2-selection__rendered{color:var(--ink)}
