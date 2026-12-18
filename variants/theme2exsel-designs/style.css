@@ -157,6 +157,7 @@ body.t2xd-feed .t2xd-quote label{font-weight:700}
 body.t2xd-feed .t2xd-quote input,body.t2xd-feed .t2xd-buybox input.qty{background:#10141a;color:#fff;border:1px solid var(--fd-line);border-radius:999px;text-align:center}
 body.t2xd-feed .t2xd-note{margin:12px 0 0;font-size:14px;color:var(--fd-muted)}
 body.t2xd-feed .t2xd-delivery{color:var(--fd-muted)}
+.t2xd-tools{margin:16px 0 0}
 body.t2xd-feed .t2xd-story,body.t2xd-feed .t2xd-grid li{color:#fff}
 body.t2xd-feed .t2xd-grid li{background:var(--fd-surface);border:1px solid var(--fd-line);border-radius:14px}
 body.t2xd-feed .t2xd-grid li img{background:#fff;border-radius:10px;padding:6%}

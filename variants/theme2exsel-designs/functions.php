@@ -108,6 +108,30 @@ add_action(
 	}
 );
 
+// Tools that work on the product shown (for example a fee calculator), set as shortcodes; printed under the buy box.
+add_action(
+	'customize_register',
+	function ( $wp_customize ) {
+		$wp_customize->add_setting( 't2xd_product_tools', array( 'default' => '', 'sanitize_callback' => 'sanitize_text_field' ) );
+		$wp_customize->add_control( 't2xd_product_tools', array( 'section' => 't2xd', 'label' => __( 'Product page tools (shortcodes, for example [s15_fee_calculator])', 'theme2exsel-designs' ), 'type' => 'text' ) );
+	},
+	20
+);
+
+/**
+ * The product page tools box; nothing when no tool is set or every tool prints nothing for this visitor.
+ */
+function t2xd_product_tools() {
+	$codes = trim( (string) get_theme_mod( 't2xd_product_tools', '' ) );
+	if ( '' === $codes || '' === t2xd_design() ) {
+		return;
+	}
+	$html = do_shortcode( $codes );
+	if ( '' !== trim( wp_strip_all_tags( $html, true ) ) || false !== strpos( $html, '<form' ) ) {
+		echo '<div class="t2xd-tools">' . $html . '</div>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- shortcode output, escaped by the plugin that prints it.
+	}
+}
+
 // The parent lays prices out by destination through a region layer. A single-market retail shop has none, so this
 // supplies the parent's own rule for it: one total price, or the US form when the store is in the United States.
 if ( t2xd_retail() && ! function_exists( 'ff_region_price_presentation' ) ) {

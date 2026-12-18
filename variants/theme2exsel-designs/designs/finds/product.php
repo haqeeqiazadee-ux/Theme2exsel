@@ -14,6 +14,7 @@ theme2exsel_breadcrumb();
 		<h1><?php echo esc_html( theme2exsel_product_title( $product ) ); ?></h1>
 		<?php echo wp_kses_post( $t2xd_price . t2xd_moq_html( $product, 'buybox' ) ); ?>
 		<?php t2xd_buy( $product ); ?>
+		<?php t2xd_product_tools(); ?>
 	</div>
 </div>
 <h2><?php esc_html_e( 'At a glance', 'theme2exsel-designs' ); ?></h2>
