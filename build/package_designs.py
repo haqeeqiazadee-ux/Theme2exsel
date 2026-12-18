@@ -92,7 +92,9 @@ def child_files() -> list[str]:
     extra = git("--others")
     if extra:
         raise SystemExit(f"not in git, refusing to package: {extra}")
-    changed = git("--modified")
+    changed = git("--modified") + subprocess.run(
+        ["git", "-C", str(CHILD), "diff", "--cached", "--name-only", "-z", "HEAD", "--", "."], capture_output=True, text=True, check=True
+    ).stdout.split("\0")[:-1]
     if changed:
         raise SystemExit(f"changed since the last commit, refusing to package: {changed}")
     names = []
