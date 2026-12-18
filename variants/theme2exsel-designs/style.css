@@ -173,8 +173,9 @@ body.t2xd-feed .sticky{display:none}
 @media (max-width:899px){body.t2xd-feed.single-product{padding-bottom:76px}}
 body .t2xd-disclaimer{margin:0;padding:12px 16px 20px;text-align:center;font-size:13px;color:#cbd5e1;background:var(--belt,#0f172a)}
 /* With a footer note, the parent's space for the help button moves below the note, so the note sits right under the copyright line. */
-body .ft:has(+ .t2xd-disclaimer) .ftz__legal{padding-bottom:30px}
-body .ft:has(+ .t2xd-disclaimer) + .t2xd-disclaimer{padding-bottom:84px;background:var(--fz-dir,var(--belt,#0f172a))}
+body .ft:has(~ .t2xd-disclaimer) .ftz__legal{padding-bottom:4px}
+body .ft ~ .t2xd-disclaimer{padding-top:0;background:var(--fz-dir,var(--belt,#0f172a))}
+@media (max-width:767px){body:not(.single-product) .ft ~ .t2xd-disclaimer{padding-bottom:84px}}
 
 @media (max-width:800px){
 	.t2xd{padding:12px}
