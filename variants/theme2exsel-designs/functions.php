@@ -126,8 +126,15 @@ function t2xd_product_tools() {
 	if ( '' === $codes || '' === t2xd_design() ) {
 		return;
 	}
-	$html = do_shortcode( $codes );
-	if ( '' !== trim( wp_strip_all_tags( $html, true ) ) || false !== strpos( $html, '<form' ) ) {
+	// Only self-closing shortcodes that an active plugin provides: a switched-off plugin must not leave its raw [tag] on the page.
+	preg_match_all( '/\[([A-Za-z0-9_-]+)[^\]]*\]/', $codes, $found, PREG_SET_ORDER );
+	$codes = '';
+	foreach ( $found as $code ) {
+		$codes .= shortcode_exists( $code[1] ) ? $code[0] : '';
+	}
+	$html = '' === $codes ? '' : do_shortcode( $codes );
+	$text = trim( str_replace( "\xC2\xA0", ' ', html_entity_decode( wp_strip_all_tags( $html, true ), ENT_QUOTES | ENT_HTML5, 'UTF-8' ) ) );
+	if ( '' !== $text || preg_match( '/<form[\s>]/i', $html ) ) {
 		echo '<div class="t2xd-tools">' . $html . '</div>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- shortcode output, escaped by the plugin that prints it.
 	}
 }
