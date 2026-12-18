@@ -386,7 +386,12 @@ function t2xd_departments( $class = 't2xd-chips' ) {
 	}
 	echo '<ul class="' . esc_attr( $class ) . '">';
 	foreach ( $terms as $term ) {
-		echo '<li><a href="' . esc_url( get_term_link( $term ) ) . '">' . esc_html( $term->name ) . '</a></li>';
+		$link  = get_term_link( $term );
+		$label = theme2exsel_term_label( $term );
+		if ( is_wp_error( $link ) || '' === $label ) {
+			continue;
+		}
+		echo '<li><a href="' . esc_url( $link ) . '">' . esc_html( $label ) . '</a></li>';
 	}
 	echo '</ul>';
 }
@@ -404,7 +409,7 @@ function t2xd_term_names( $product, $taxonomy, $limit = 3 ) {
 	$names   = array();
 	foreach ( (array) wc_get_product_terms( $product->get_id(), $taxonomy, array( 'orderby' => 'name' ) ) as $term ) {
 		if ( $term instanceof WP_Term && ( 'product_cat' !== $taxonomy || $term->term_id !== $default ) ) {
-			$names[] = wp_strip_all_tags( html_entity_decode( $term->name ) );
+			$names[] = wp_strip_all_tags( theme2exsel_term_label( $term ) ); // '' when the parent's content gate rejects it.
 		}
 	}
 	return array_slice( array_values( array_filter( $names ) ), 0, $limit );
@@ -441,7 +446,12 @@ function t2xd_feed_categories() {
 	}
 	echo '<section class="t2xd-strip" aria-labelledby="t2xd-strip-h"><h2 id="t2xd-strip-h">' . esc_html__( 'Shop by category', 'theme2exsel-designs' ) . '</h2><ul class="t2xd-chips">';
 	foreach ( $terms as $term ) {
-		echo '<li><a href="' . esc_url( get_term_link( $term ) ) . '">' . esc_html( $term->name ) . '</a></li>';
+		$link  = get_term_link( $term );
+		$label = theme2exsel_term_label( $term );
+		if ( is_wp_error( $link ) || '' === $label ) {
+			continue;
+		}
+		echo '<li><a href="' . esc_url( $link ) . '">' . esc_html( $label ) . '</a></li>';
 	}
 	echo '</ul></section>';
 }
