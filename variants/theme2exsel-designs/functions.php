@@ -710,7 +710,7 @@ function t2xd_form_markers( $marker = '', $html = '' ) {
 add_filter(
 	'do_shortcode_tag',
 	function ( $output, $tag, $attr, $m ) {
-		if ( '' === t2xd_design() || ! in_array( $tag, array( 'metform', 'contact-form-7', 'wpforms', 'fluentform', 'gravityform' ), true ) ) {
+		if ( '' === t2xd_design() || ! in_array( $tag, array( 'metform', 'contact-form-7', 'wpforms', 'fluentform', 'gravityform', 's15_public_calculator' ), true ) ) {
 			return $output;
 		}
 		if ( is_admin() || ! doing_filter( 'the_content' ) || ! is_page() || ! in_the_loop() || ! is_main_query() ) {
