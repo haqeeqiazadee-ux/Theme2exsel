@@ -31,6 +31,7 @@ theme2exsel_breadcrumb();
 		<?php endif; ?>
 		<div class="t2xd-buybox">
 			<?php t2xd_buy( $product ); ?>
+			<?php t2xd_product_tools(); ?>
 			<?php if ( t2xd_quote_only() ) : ?>
 				<p class="t2xd-note"><?php esc_html_e( 'No payment is taken now. We reply with a quote; delivery details come with the quote.', 'theme2exsel-designs' ); ?></p>
 			<?php endif; ?>
