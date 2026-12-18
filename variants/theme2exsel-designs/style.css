@@ -1,6 +1,6 @@
 /*
 Theme Name: theme2exsel Designs
-Description: Four storefront designs (trade desk, shopfront, finds, feed) as a child theme of theme2exsel. Pick one in Appearance > Customise > Design.
+Description: Five storefront designs (trade desk, shopfront, finds, feed, outlet) as a child theme of theme2exsel. Pick one in Appearance > Customise > Design.
 Template: theme2exsel
 Version: 0.1.0
 License: GPL-2.0-or-later
@@ -12,6 +12,7 @@ body.t2xd-trade{--cta:#f4b942;--cta-h:#e9ab2e;--cta-ink:#0f172a;--belt:#0b2e33;-
 body.t2xd-shopfront{--cta:#ff7a59;--cta-h:#f4674a;--cta-ink:#1f0a02;--belt:#3b0764;--belt-2:#4c1d80;--t2xd-acc:#c2410c;--t2xd-ground:#fffaf5}
 body.t2xd-finds{--cta:#ffd23f;--cta-h:#f5c41d;--cta-ink:#111111;--belt:#2a0a1e;--belt-2:#43142f;--belt-3:#5b1a40;--belt-teal:#ffd23f;--link:#9d174d;--link-h:#831843;--focus-out:#be185d;--t2xd-acc:#be185d;--t2xd-ground:#f7f3f6}
 body.t2xd-finds.t2xd-aqua{--cta:#25f4ee;--cta-h:#12d9d3;--cta-ink:#001616;--belt:#000000;--belt-2:#10201f;--belt-3:#1c3533;--belt-teal:#25f4ee;--link:#0e7490;--link-h:#155e75;--focus-out:#0e7490;--t2xd-acc:#0e7490;--t2xd-ground:#f2f6f6}
+body.t2xd-outlet{--cta:#e4002b;--cta-h:#c00025;--cta-ink:#ffffff;--belt:#1b1b1b;--belt-2:#2d2d2d;--link:#b00020;--link-h:#8a0019;--focus-out:#b00020;--t2xd-acc:#b00020;--t2xd-ground:#f4f4f2}
 
 body[class*="t2xd-"]{background:var(--t2xd-ground)}
 .t2xd{max-width:1280px;margin:0 auto;padding:18px;box-sizing:border-box}
@@ -59,6 +60,26 @@ body[class*="t2xd-"] .ft.ft--amz{margin-top:40px}
 .t2xd-story .t2xd-quote p{font-size:17px}
 .t2xd-quote input{width:110px;min-height:44px;padding:8px}
 .t2xd .t2xd-lots img{width:64px;min-width:64px;max-width:none;height:64px;object-fit:contain}
+
+/* outlet: square, ruled and dense; a red line marks the lead product and the buy column */
+.t2xd-outlet .btn{border-radius:4px}
+.t2xd-outlet .t2xd-strip{flex-wrap:nowrap;gap:0;margin:0 0 16px;overflow-x:auto;scrollbar-width:none;background:#fff;border:1px solid #d9d9d6}
+.t2xd-outlet .t2xd-strip::-webkit-scrollbar{display:none}
+@media (min-width:801px){.t2xd-outlet .t2xd-strip{flex-wrap:wrap;overflow:visible}}
+.t2xd-outlet .t2xd-strip a{border:0;border-right:1px solid #e7e7e4;border-radius:0;background:transparent;color:#1b1b1b;padding:12px 16px;white-space:nowrap}
+.t2xd-outlet .t2xd-strip a:hover,.t2xd-outlet .t2xd-strip a:focus-visible{color:var(--t2xd-acc);box-shadow:inset 0 -3px 0 var(--t2xd-acc)}
+.t2xd-lead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);background:#fff;border:1px solid #d9d9d6;border-top:6px solid var(--cta)}
+.t2xd-lead img{width:100%;max-height:440px;object-fit:contain;padding:24px;background:#fff}
+.t2xd-lead > div{display:flex;flex-direction:column;justify-content:center;padding:32px;border-left:1px solid #ececea}
+.t2xd-lead h1{font-size:clamp(1.7rem,3.4vw,2.8rem);font-weight:800;letter-spacing:-.01em}
+.t2xd-outlet .t2xd-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border-top:1px solid #d9d9d6;border-left:1px solid #d9d9d6}
+.t2xd-outlet .t2xd-grid li{border-right:1px solid #d9d9d6;border-bottom:1px solid #d9d9d6;border-radius:0}
+.t2xd-outlet .t2xd-grid li:hover,.t2xd-outlet .t2xd-grid li:focus-within{box-shadow:inset 0 3px 0 var(--cta)}
+.t2xd-outpdp{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(320px,1fr);gap:18px;align-items:start}
+.t2xd-outpdp__main{display:grid;gap:18px;min-width:0}
+.t2xd-outpdp .t2xd-panel{border:1px solid #d9d9d6}
+.t2xd-outpdp .t2xd-buy{position:sticky;top:calc(var(--hd-h,64px) + 16px);border-top:6px solid var(--cta)}
+@media (max-width:1100px){.t2xd-outlet .t2xd-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 
 /* shopfront */
 .t2xd-shopfront .t2xd-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -187,7 +208,13 @@ body.t2xd-feed .as-launch[aria-expanded="true"]{background:var(--surface);border
 @media (max-width:800px){
 	.t2xd{padding:12px}
 	.t2xd .t2xd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-	.t2xd-desk,.t2xd-sheet,.t2xd-stage,.t2xd-shoppdp,.t2xd-spot,.t2xd-story,.t2xd-why{grid-template-columns:1fr}
+	.t2xd-desk,.t2xd-sheet,.t2xd-stage,.t2xd-shoppdp,.t2xd-spot,.t2xd-story,.t2xd-why,.t2xd-lead,.t2xd-outpdp{grid-template-columns:1fr}
+	.t2xd-outlet .t2xd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+	.t2xd-lead > div{border-left:0;border-top:1px solid #ececea;padding:20px}
+	.t2xd-outpdp__main{display:contents}
+	.t2xd-outpdp__gal{order:1}
+	.t2xd-outpdp .t2xd-buy{order:2;position:static}
+	.t2xd-outpdp__info{order:3}
 	.t2xd-grid .btn{padding:0 12px;font-size:14px;white-space:nowrap}
 	.t2xd-desk ul{columns:1}
 	.t2xd-stage,.t2xd-story{padding:18px}

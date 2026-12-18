@@ -9,6 +9,7 @@ Appearance > Customise > Design:
 | `shopfront` | retail shop |
 | `finds` (`berry` or `aqua`) | deal shop |
 | `feed` | dark, phone-first shop: tall 9:16 product tiles in a feed (2, 3, 4 or 5 columns by width) |
+| `outlet` | outlet shop: department strip, one lead product, dense ruled grid (5, 3 or 2 columns by width), buy column that stays in view |
 
 **Feed settings.** Choose `Feed` as the design; it has no colourway (the colours are fixed: blue-black ground, lime action
 colour and violet labels; no platform's trade dress). Everything on its pages comes from WooCommerce: category and tag terms, the product's own images and
@@ -22,7 +23,7 @@ whose name mentions a platform it is not part of sets it, for example "Independe
 endorsed by TikTok."
 
 **Selling** is a separate setting. `Quote only` is the default for every design: no price anywhere, nothing can be put
-in the basket, and each product has a quote button. `Online` (shopfront, finds and feed only) shows prices, lets guests buy
+in the basket, and each product has a quote button. `Online` (shopfront, finds, feed and outlet only) shows prices, lets guests buy
 and replaces the trade wording with shopper wording. Switch it on only when the price list is approved.
 
 **Company name of the seller** is named in the basket and checkout ("You are buying from ...") in place of the site name.
