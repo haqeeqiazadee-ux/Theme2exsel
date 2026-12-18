@@ -352,7 +352,7 @@ function t2xd_card( $product ) {
 	$url = get_permalink( $product->get_id() );
 	echo '<li><a href="' . esc_url( $url ) . '" tabindex="-1" aria-hidden="true">' . theme2exsel_product_image_html( $product, 'woocommerce_single', '(max-width:800px) 50vw, 300px' ) . '</a>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in the builder.
 	echo '<h3><a href="' . esc_url( $url ) . '">' . esc_html( theme2exsel_product_title( $product ) ) . '</a></h3>';
-	echo wp_kses_post( t2xd_price( $product ) );
+	echo wp_kses_post( t2xd_price( $product ) . t2xd_moq_html( $product ) );
 	if ( t2xd_quote_only() ) {
 		echo theme2exsel_quote_button_html( $product, array( 'row' => true ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in the builder.
 	} else {
@@ -434,7 +434,7 @@ function t2xd_feed_tile( $product ) {
 	echo $cat ? '<span class="t2xd-tile__cat">' . esc_html( $cat[0] ) . '</span>' : '';
 	echo '<h3>' . esc_html( $name ) . '</h3>';
 	echo $tags ? '<p>' . esc_html( implode( ' · ', $tags ) ) . '</p>' : '';
-	echo wp_kses_post( t2xd_price( $product ) );
+	echo wp_kses_post( t2xd_price( $product ) . t2xd_moq_html( $product ) );
 	/* translators: %s: product name, read out by screen readers. */
 	echo '<a class="t2xd-tile__link" href="' . esc_url( $url ) . '" aria-label="' . esc_attr( sprintf( __( 'See %s', 'theme2exsel-designs' ), $name ) ) . '">' . esc_html__( 'See it', 'theme2exsel-designs' ) . '</a>';
 	echo '</div></li>';
@@ -547,6 +547,35 @@ function t2xd_hero_delivery( $product ) {
 	if ( t2xd_retail() && '' !== t2xd_price( $product ) ) {
 		echo '<p class="t2xd-delivery">' . esc_html( t2xd_delivery( $product ) ) . '</p>';
 	}
+}
+
+/**
+ * Online shops with a minimum order: the minimum, and what that many cost, under the unit price.
+ * Shown only for one all-inclusive price, so the total carries the same label as the price.
+ *
+ * @param WC_Product $product Product.
+ * @param string     $context listing|buybox.
+ * @return string HTML, or '' when there is no minimum above 1 or no single all-inclusive price.
+ */
+function t2xd_moq_html( $product, $context = 'listing' ) {
+	if ( ! t2xd_retail() || ! function_exists( 'theme2exsel_catv2_min_order' ) || '' === t2xd_price( $product, $context ) ) {
+		return '';
+	}
+	$min = theme2exsel_catv2_min_order( $product );
+	if ( $min < 2 ) {
+		return '';
+	}
+	$view  = theme2exsel_price_view( $product, $context );
+	$gross = array_values( (array) ( isset( $view['gross'] ) ? $view['gross'] : array() ) );
+	$tag   = 'buybox' === $context ? 'p' : 'span';
+	/* translators: %s: minimum order quantity */
+	$html = '<' . $tag . ' class="t2xd-moq"><span>' . esc_html( sprintf( __( 'Minimum order: %s', 'theme2exsel-designs' ), number_format_i18n( $min ) ) ) . '</span>';
+	if ( 'price' === $view['state'] && 'all_inclusive' === $view['presentation'] && 1 === count( $gross ) && (float) $gross[0] > 0 ) {
+		$total = number_format( round( (float) $gross[0] * $min, (int) $view['decimals'] ), (int) $view['decimals'], '.', '' );
+		/* translators: 1: minimum order quantity, 2: price for that many, 3: price label such as incl. VAT */
+		$html .= ' <span>' . sprintf( esc_html__( '%1$s for %2$s', 'theme2exsel-designs' ), theme2exsel_format_money( $total, $view['currency'], $view['decimals'] ), esc_html( number_format_i18n( $min ) ) ) . ' <small class="woocommerce-price-suffix">' . esc_html( theme2exsel_total_price_label() ) . '</small></span>';
+	}
+	return $html . '</' . $tag . '>';
 }
 
 /**

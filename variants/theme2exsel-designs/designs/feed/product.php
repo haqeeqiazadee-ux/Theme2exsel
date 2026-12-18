@@ -18,7 +18,7 @@ theme2exsel_breadcrumb();
 		<?php echo $t2xd_cats ? '<span class="t2xd-eyebrow">' . esc_html( $t2xd_cats[0] ) . '</span>' : ''; ?>
 		<h1><?php echo esc_html( theme2exsel_product_title( $product ) ); ?></h1>
 		<?php echo '' === $t2xd_short ? '' : '<p class="t2xd-lede">' . esc_html( $t2xd_short ) . '</p>'; ?>
-		<?php echo wp_kses_post( $t2xd_price ); ?>
+		<?php echo wp_kses_post( $t2xd_price . t2xd_moq_html( $product, 'buybox' ) ); ?>
 		<?php if ( $t2xd_cats || $t2xd_tags ) : ?>
 			<h2><?php esc_html_e( 'Key points', 'theme2exsel-designs' ); ?></h2>
 			<ul class="t2xd-chips">
