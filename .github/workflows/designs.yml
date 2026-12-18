@@ -1,0 +1,42 @@
+name: designs
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - name: PHP syntax of the child theme
+        run: |
+          php --version
+          find variants/theme2exsel-designs -name '*.php' -print0 | xargs -0 -r -n1 php -l
+      - name: Page checker tests
+        run: |
+          python -m pip install --quiet beautifulsoup4==4.14.3
+          python -m unittest discover -s variants/tests -v
+      - name: Child theme zip
+        run: |
+          python -m py_compile build/package_designs.py build/package_suite.py
+          python - <<'PY'
+          import sys, tempfile, zipfile
+          from pathlib import Path
+          sys.path.insert(0, "build")
+          import package_designs
+          path = package_designs.zip_child(Path(tempfile.mkdtemp()))
+          entries = zipfile.ZipFile(path).infolist()
+          assert entries and all(e.create_system == 3 and e.external_attr >> 16 == 0o100644 for e in entries), "zip modes"
+          print(len(entries), "files, mode 644")
+          PY
