@@ -12,7 +12,7 @@ theme2exsel_breadcrumb();
 	<div>
 		<span class="t2xd-tag"><?php echo esc_html( wp_strip_all_tags( wc_get_product_category_list( $product->get_id() ) ) ); ?></span>
 		<h1><?php echo esc_html( theme2exsel_product_title( $product ) ); ?></h1>
-		<?php echo wp_kses_post( $t2xd_price ); ?>
+		<?php echo wp_kses_post( $t2xd_price . t2xd_moq_html( $product, 'buybox' ) ); ?>
 		<?php t2xd_buy( $product ); ?>
 	</div>
 </div>

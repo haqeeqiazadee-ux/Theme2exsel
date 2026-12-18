@@ -10,7 +10,7 @@ theme2exsel_breadcrumb();
 	<div class="t2xd-buy">
 		<p class="t2xd-kicker"><?php echo wp_kses_post( wc_get_product_category_list( $product->get_id() ) ); ?></p>
 		<h1><?php echo esc_html( theme2exsel_product_title( $product ) ); ?></h1>
-		<?php echo wp_kses_post( t2xd_price( $product, 'buybox' ) ); ?>
+		<?php echo wp_kses_post( t2xd_price( $product, 'buybox' ) . t2xd_moq_html( $product, 'buybox' ) ); ?>
 		<?php t2xd_buy( $product ); ?>
 		<?php if ( '' !== t2xd_seller() ) : ?><p><?php echo esc_html( t2xd_seller() ); ?></p><?php endif; ?>
 		<?php echo t2xd_description(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- cleaned by the parent gate. ?>
