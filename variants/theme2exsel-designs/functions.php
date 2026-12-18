@@ -133,7 +133,7 @@ function t2xd_product_tools() {
 		$codes .= shortcode_exists( $code[1] ) ? $code[0] : '';
 	}
 	$html = '' === $codes ? '' : do_shortcode( $codes );
-	$text = trim( str_replace( "\xC2\xA0", ' ', html_entity_decode( wp_strip_all_tags( $html, true ), ENT_QUOTES | ENT_HTML5, 'UTF-8' ) ) );
+	$text = (string) preg_replace( '/[\s\p{Z}\x{200B}\x{FEFF}]+/u', '', html_entity_decode( wp_strip_all_tags( $html, true ), ENT_QUOTES | ENT_HTML5, 'UTF-8' ) );
 	if ( '' !== $text || preg_match( '/<form[\s>]/i', $html ) ) {
 		echo '<div class="t2xd-tools">' . $html . '</div>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- shortcode output, escaped by the plugin that prints it.
 	}
