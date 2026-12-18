@@ -18,6 +18,14 @@ class CheckPages(unittest.TestCase):
     def test_quote_only_retail_design_allows_no_price(self):
         self.assertIn("price on a quote-only shop", check(PAGE.format(design="finds", body="<p>£5</p>"), "/", "finds", online=False))
 
+    def test_feed_design_is_checked_in_both_modes(self):
+        tiles = '<ul class="t2xd-tiles"><li><img src="a.png" alt="Mug"><h3>Mug</h3><a href="#feed">See it</a></li></ul><section id="feed"></section>'
+        self.assertEqual([], check(PAGE.format(design="feed", body=tiles), "/", "feed", online=True))
+        self.assertEqual([], check(PAGE.format(design="feed", body=tiles), "/", "feed", online=False))
+        self.assertIn("price on a quote-only shop", check(PAGE.format(design="feed", body="<p>£5</p>"), "/", "feed", online=False))
+        self.assertIn("design class missing", check(PAGE.format(design="finds", body=tiles), "/", "feed", online=True))
+        self.assertTrue(any("trade wording" in f for f in check(PAGE.format(design="feed", body="<p>Ask for a quote</p>"), "/", "feed", online=True)))
+
     def test_product_api(self):
         self.assertEqual([], check_api('[{"id":1,"prices":{"price":"","regular_price":"0"}}]'))
         self.assertEqual(["price in the product API"], check_api('[{"prices":{"price":"1200"}}]'))
