@@ -189,7 +189,6 @@ body .t2xd-disclaimer{margin:0;padding:12px 16px 20px;text-align:center;font-siz
 	.t2xd-lots .t2xd-hide{display:none}
 	.t2xd-lots thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 }
-/* Feed: the header stays sticky only on wide screens, at its full height (a fixed max-height let its rows cover the page). */
-@media (min-width:1024px){body.t2xd-feed .hd{position:sticky;top:0}}
+/* Feed: the header scrolls away at its full height (a fixed max-height had let its rows cover the page). */
 /* Quote-only shops have no basket: hide the footer's Basket link (the parent prints it for every shop). */
-body.t2xd-quoteonly footer li:has(> a[href*="/cart"]){display:none}
+body.t2xd-quoteonly footer li:has(> a[href$="/cart/"]),body.t2xd-quoteonly footer li:has(> a[href$="/cart"]){display:none}
