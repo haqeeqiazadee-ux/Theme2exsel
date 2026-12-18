@@ -7,6 +7,7 @@
  *   t2xd_colourway 'berry' | 'aqua' (finds only)
  *   t2xd_selling   'quote' (no prices, no buying; the default) | 'online' (shopfront, finds and feed only)
  *   t2xd_company   legal name of the seller, named in the basket and checkout
+ *   t2xd_footer_note one plain line under the footer (any design), '' for none
  *   t2xd_seller    seller line shown on the home and product pages
  *
  * @package theme2exsel-designs
@@ -87,6 +88,7 @@ add_action(
 			't2xd_selling'   => array( __( 'Selling (Shopfront, Finds and Feed)', 'theme2exsel-designs' ), 'select', 'quote', array( 'quote' => __( 'Quote only: no prices', 'theme2exsel-designs' ), 'online' => __( 'Online: prices and basket', 'theme2exsel-designs' ) ) ),
 			't2xd_company'   => array( __( 'Company name of the seller', 'theme2exsel-designs' ), 'text', '', array() ),
 			't2xd_seller'    => array( __( 'Seller line', 'theme2exsel-designs' ), 'text', '', array() ),
+			't2xd_footer_note' => array( __( 'Footer note (for example, not affiliated with a platform)', 'theme2exsel-designs' ), 'text', '', array() ),
 		);
 		foreach ( $fields as $id => $field ) {
 			$choices = $field[3];
@@ -692,6 +694,18 @@ add_filter(
 	function ( $output ) {
 		return is_page() && ! is_front_page() ? $output . t2xd_forms_html() : $output;
 	}
+);
+
+// One plain line under the footer, set per shop: for example that the shop is independent of a platform it names.
+add_action(
+	'wp_footer',
+	function () {
+		$note = trim( (string) get_theme_mod( 't2xd_footer_note', '' ) );
+		if ( '' !== $note && '' !== t2xd_design() ) {
+			echo '<p class="t2xd-disclaimer">' . esc_html( $note ) . '</p>';
+		}
+	},
+	1
 );
 
 // Layouts that print no page links (legal pages, translated home pages) get their forms above the footer.

@@ -10,12 +10,16 @@ Appearance > Customise > Design:
 | `finds` (`berry` or `aqua`) | deal shop |
 | `feed` | dark, phone-first shop: tall 9:16 product tiles in a feed (2, 3, 4 or 5 columns by width) |
 
-**Feed settings.** Choose `Feed` as the design; it has no colourway (the colours are fixed: near-black ground, aqua and
-red-pink accents). Everything on its pages comes from WooCommerce: category and tag terms, the product's own images and
+**Feed settings.** Choose `Feed` as the design; it has no colourway (the colours are fixed: blue-black ground, lime action
+colour and violet labels; no platform's trade dress). Everything on its pages comes from WooCommerce: category and tag terms, the product's own images and
 attributes. It shows no ratings, reviews, sold counts, countdowns or discounts. The seller line (Customise > Design >
 Seller line) and the company name work as in the other designs. In quote mode the home page has a "How quotes work"
 band and product pages have a phone-only bottom "Ask for a quote" bar; in online mode that bar is "Add to basket" and
 the quote wording is absent. The product specification table shows only for a product that has attributes.
+
+**Footer note** (Customise > Design > Footer note, any design): one plain line under the footer, empty by default. A shop
+whose name mentions a platform it is not part of sets it, for example "Independent service, not affiliated with or
+endorsed by TikTok."
 
 **Selling** is a separate setting. `Quote only` is the default for every design: no price anywhere, nothing can be put
 in the basket, and each product has a quote button. `Online` (shopfront, finds and feed only) shows prices, lets guests buy
