@@ -1,0 +1,29 @@
+name: designs
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: PHP syntax of the child theme
+        run: |
+          php --version
+          find variants/theme2exsel-designs -name '*.php' -print0 | xargs -0 -n1 php -l
+      - name: Page checker tests
+        run: python -m unittest discover -s variants/tests -v
+      - name: Packager compiles
+        run: python -m py_compile build/package_designs.py build/package_suite.py

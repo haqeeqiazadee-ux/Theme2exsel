@@ -92,6 +92,9 @@ def child_files() -> list[str]:
     extra = git("--others")
     if extra:
         raise SystemExit(f"not in git, refusing to package: {extra}")
+    changed = git("--modified")
+    if changed:
+        raise SystemExit(f"changed since the last commit, refusing to package: {changed}")
     names = []
     for entry in git("--stage"):
         mode, name = entry.split(" ", 1)[0], entry.split("\t", 1)[1]
@@ -109,6 +112,7 @@ def zip_child(out: Path) -> Path:
             data = file.read_bytes()
             info = zipfile.ZipInfo(f"theme2exsel-designs/{name}", FIXED_DATE)
             info.compress_type = zipfile.ZIP_DEFLATED
+            info.create_system = 3   # Unix: otherwise unzip ignores the mode below.
             info.external_attr = 0o100644 << 16   # rw-r--r--: a plain unzip must leave files the web server can read.
             archive.writestr(info, data.replace(b"\r\n", b"\n") if file.suffix in TEXT else data)
     return path
