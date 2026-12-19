@@ -2,7 +2,7 @@
 
 python variants/tests/check_pages.py --base http://127.0.0.1:8794 --design finds --online --path / --path /product/x/ ...
 
-online (finds, shopfront, feed): no trade or quote wording a shopper can see, every price has its label, one H1, no zero price.
+online (finds, shopfront, feed, outlet): no trade or quote wording a shopper can see, every price has its label, one H1, no zero price.
 quote only: no price, no offer in structured data, no add-to-basket form, a quote button on products.
 Elements the child stylesheet hides are ignored. Prints one line per page; exit 1 on any failure.
 """
@@ -77,8 +77,8 @@ def check_api(text: str) -> list[str]:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--base", required=True)
-    parser.add_argument("--design", choices=["trade", "shopfront", "finds", "feed"], required=True)
-    parser.add_argument("--online", action="store_true", help="the shop sells online (shopfront, finds and feed); otherwise quote only")
+    parser.add_argument("--design", choices=["trade", "shopfront", "finds", "feed", "outlet"], required=True)
+    parser.add_argument("--online", action="store_true", help="the shop sells online (shopfront, finds, feed and outlet); otherwise quote only")
     parser.add_argument("--expect-buy", action="store_true", help="every product page must have an add-to-basket form")
     parser.add_argument("--path", action="append", required=True)
     args = parser.parse_args()

@@ -3,9 +3,9 @@
  * theme2exsel Designs: four storefront designs on the theme2exsel parent.
  *
  * Settings (Appearance > Customise > Design):
- *   t2xd_design    '' (parent look) | 'trade' | 'shopfront' | 'finds' | 'feed'
+ *   t2xd_design    '' (parent look) | 'trade' | 'shopfront' | 'finds' | 'feed' | 'outlet'
  *   t2xd_colourway 'berry' | 'aqua' (finds only)
- *   t2xd_selling   'quote' (no prices, no buying; the default) | 'online' (shopfront, finds and feed only)
+ *   t2xd_selling   'quote' (no prices, no buying; the default) | 'online' (shopfront, finds, feed and outlet only)
  *   t2xd_company   legal name of the seller, named in the basket and checkout
  *   t2xd_footer_note one plain line under the footer (any design), '' for none
  *   t2xd_price_label the words after an all-inclusive price in Online mode (for example "incl. VAT"), '' for the parent's "total price"
@@ -23,7 +23,7 @@ defined( 'ABSPATH' ) || exit;
  */
 function t2xd_design() {
 	$design = (string) get_theme_mod( 't2xd_design', '' );
-	return in_array( $design, array( 'trade', 'shopfront', 'finds', 'feed' ), true ) ? $design : '';
+	return in_array( $design, array( 'trade', 'shopfront', 'finds', 'feed', 'outlet' ), true ) ? $design : '';
 }
 
 /**
@@ -32,7 +32,7 @@ function t2xd_design() {
  * @return bool
  */
 function t2xd_retail() {
-	return in_array( t2xd_design(), array( 'shopfront', 'finds', 'feed' ), true ) && 'online' === get_theme_mod( 't2xd_selling', 'quote' );
+	return in_array( t2xd_design(), array( 'shopfront', 'finds', 'feed', 'outlet' ), true ) && 'online' === get_theme_mod( 't2xd_selling', 'quote' );
 }
 
 /**
@@ -84,9 +84,9 @@ add_action(
 	function ( $wp_customize ) {
 		$wp_customize->add_section( 't2xd', array( 'title' => __( 'Design', 'theme2exsel-designs' ) ) );
 		$fields = array(
-			't2xd_design'    => array( __( 'Design', 'theme2exsel-designs' ), 'select', '', array( '' => __( 'theme2exsel default', 'theme2exsel-designs' ), 'trade' => __( 'Trade desk (quote only)', 'theme2exsel-designs' ), 'shopfront' => __( 'Shopfront', 'theme2exsel-designs' ), 'finds' => __( 'Finds', 'theme2exsel-designs' ), 'feed' => __( 'Feed', 'theme2exsel-designs' ) ) ),
+			't2xd_design'    => array( __( 'Design', 'theme2exsel-designs' ), 'select', '', array( '' => __( 'theme2exsel default', 'theme2exsel-designs' ), 'trade' => __( 'Trade desk (quote only)', 'theme2exsel-designs' ), 'shopfront' => __( 'Shopfront', 'theme2exsel-designs' ), 'finds' => __( 'Finds', 'theme2exsel-designs' ), 'feed' => __( 'Feed', 'theme2exsel-designs' ), 'outlet' => __( 'Outlet', 'theme2exsel-designs' ) ) ),
 			't2xd_colourway' => array( __( 'Finds colours', 'theme2exsel-designs' ), 'select', 'berry', array( 'berry' => __( 'Berry and yellow', 'theme2exsel-designs' ), 'aqua' => __( 'Black and aqua', 'theme2exsel-designs' ) ) ),
-			't2xd_selling'   => array( __( 'Selling (Shopfront, Finds and Feed)', 'theme2exsel-designs' ), 'select', 'quote', array( 'quote' => __( 'Quote only: no prices', 'theme2exsel-designs' ), 'online' => __( 'Online: prices and basket', 'theme2exsel-designs' ) ) ),
+			't2xd_selling'   => array( __( 'Selling (Shopfront, Finds, Feed and Outlet)', 'theme2exsel-designs' ), 'select', 'quote', array( 'quote' => __( 'Quote only: no prices', 'theme2exsel-designs' ), 'online' => __( 'Online: prices and basket', 'theme2exsel-designs' ) ) ),
 			't2xd_company'   => array( __( 'Company name of the seller', 'theme2exsel-designs' ), 'text', '', array() ),
 			't2xd_seller'    => array( __( 'Seller line', 'theme2exsel-designs' ), 'text', '', array() ),
 			't2xd_footer_note' => array( __( 'Footer note (for example, not affiliated with a platform)', 'theme2exsel-designs' ), 'text', '', array() ),
