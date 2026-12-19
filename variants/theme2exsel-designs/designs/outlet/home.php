@@ -21,4 +21,4 @@ t2xd_departments( 't2xd-chips t2xd-strip' );
 	</div>
 </div>
 <?php
-t2xd_grid( array_slice( $t2xd_all, 0, max( 5, count( $t2xd_all ) - count( $t2xd_all ) % 5 ) ), __( 'All products', 'theme2exsel-designs' ) );
+t2xd_grid( $t2xd_all, __( 'All products', 'theme2exsel-designs' ) );
